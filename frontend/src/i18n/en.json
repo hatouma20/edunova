@@ -18,12 +18,13 @@
     "courses": "Courses",
     "myCourses": "Progress",
     "teacherCourses": "My courses",
-    "assessments": "Homework and exams"
+    "assessments": "Homework and exams",
+    "games": "Games"
   },
   "home": {
     "title": "Welcome to EduNova",
     "intro": "The platform for pupils, parents and teachers in Tunisia.",
-    "available": "You can search for a teacher and book a lesson. Online courses and the learning assistant are not available yet.",
+    "available": "Find a teacher, follow courses with quizzes and homework, and play to practise. The learning assistant is not available yet.",
     "parents": "For parents: create your children's accounts and book for them.",
     "teachers": "For teachers: publish your profile and time slots."
   },
@@ -303,5 +304,24 @@
       "diligent": "Five assignments handed in",
       "graduate": "First certificate"
     }
+  },
+  "games": {
+    "local": "Your best scores stay on this device and earn no points.",
+    "mental": "Mental arithmetic",
+    "mentalHelp": "Ten calculations, as accurately as you can.",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "best": "Best: {score}/10",
+    "yourAnswer": "Your answer",
+    "was": "The answer was {answer}.",
+    "result": "{score} out of {total} in {seconds} s",
+    "pairs": "Calculation pairs",
+    "pairsHelp": "Match each calculation with its result.",
+    "play": "Play",
+    "again": "New game",
+    "hidden": "Card {number}, hidden",
+    "complete": "Board completed in {moves} moves",
+    "check": "Check"
   }
 }

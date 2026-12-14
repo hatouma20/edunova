@@ -18,12 +18,13 @@
     "courses": "Cours",
     "myCourses": "Ma progression",
     "teacherCourses": "Mes cours",
-    "assessments": "Devoirs et examens"
+    "assessments": "Devoirs et examens",
+    "games": "Jeux"
   },
   "home": {
     "title": "Bienvenue sur EduNova",
     "intro": "La plateforme des élèves, des parents et des enseignants en Tunisie.",
-    "available": "Vous pouvez chercher un enseignant et réserver une séance. Les cours en ligne et l’assistant pédagogique ne sont pas encore disponibles.",
+    "available": "Trouvez un enseignant, suivez des cours avec quiz et devoirs, et jouez pour vous entraîner. L’assistant d’apprentissage n’est pas encore disponible.",
     "parents": "Pour les parents : créez les comptes de vos enfants et réservez pour eux.",
     "teachers": "Pour les enseignants : publiez votre profil et vos disponibilités."
   },
@@ -303,5 +304,24 @@
       "diligent": "Cinq devoirs rendus",
       "graduate": "Première attestation"
     }
+  },
+  "games": {
+    "local": "Vos meilleurs scores restent sur cet appareil et ne rapportent pas de points.",
+    "mental": "Calcul mental",
+    "mentalHelp": "Dix calculs, le plus juste possible.",
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile",
+    "best": "Record : {score}/10",
+    "yourAnswer": "Votre réponse",
+    "was": "La réponse était {answer}.",
+    "result": "{score} sur {total} en {seconds} s",
+    "pairs": "Paires de calcul",
+    "pairsHelp": "Retrouvez chaque calcul et son résultat.",
+    "play": "Jouer",
+    "again": "Nouvelle partie",
+    "hidden": "Carte {number}, cachée",
+    "complete": "Plateau terminé en {moves} coups",
+    "check": "Valider"
   }
 }

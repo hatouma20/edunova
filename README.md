@@ -9,6 +9,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Cours, leçons, quiz corrigés automatiquement, suivi de la progression.
 - Attestations de fin de cours imprimables (non officielles), visibles par l'élève et ses parents.
 - Points et badges calculés à partir du travail fait, sans classement entre élèves.
+- Deux jeux d'entraînement : calcul mental et paires de calcul, scores gardés sur l'appareil.
 - Fichiers PDF joints aux leçons par les enseignants validés, réservés aux élèves inscrits.
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.
@@ -17,7 +18,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
   brouillon depuis la bibliothèque.
 
 ## Non disponible
-Envoi d'e-mails, paiements, photos et vidéos hébergées, jeux, académies,
+Envoi d'e-mails, paiements, photos et vidéos hébergées, académies,
 assistant IA.
 
 La configuration de production est prête mais n'a jamais été déployée sur un serveur.
