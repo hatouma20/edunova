@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Vérifie la variante « derrière un proxy » : un vrai Caddy devant la pile, sur un projet jetable.
 # Usage : bash deploy/scripts/smoke-proxy.sh   (port 8443 libre)
-set -euo pipefail
+set -Eeuo pipefail
 cd "$(dirname "$0")/../.."
 
 export COMPOSE_PROJECT_NAME=edunova-smoke-proxy EDGE_NETWORK=edunova-smoke-edge
@@ -18,7 +18,10 @@ anonymous() { curl -ks --max-time 15 "$@"; }
 get() { anonymous -u "$access" "$@"; }
 status() { anonymous -o /dev/null -w '%{http_code}' "$@"; }
 ok() { echo "ok : $1"; }
-fail() { echo "ÉCHEC : $1" >&2; compose logs --tail 30 >&2 || true; docker logs --tail 30 $proxy >&2 || true; exit 1; }
+# En CI, l'annotation est lisible sans ouvrir les journaux.
+report() { [ -z "${GITHUB_ACTIONS:-}" ] || echo "::error::$1"; }
+trap 'report "commande en échec ligne $LINENO"' ERR
+fail() { report "ÉCHEC : $1"; echo "ÉCHEC : $1" >&2; compose logs --tail 30 >&2 || true; docker logs --tail 30 $proxy >&2 || true; exit 1; }
 cleanup() {
   docker rm -f $proxy > /dev/null 2>&1 || true
   compose down -v --remove-orphans > /dev/null 2>&1 || true
@@ -84,7 +87,8 @@ grep -q ' 429' <<< "$(register 21)" || fail "la limite d'inscriptions est contou
 ok "cookie protégé et limite non contournable"
 
 # Sans cela, tous les visiteurs auraient l'adresse de Caddy et partageraient les mêmes limites.
-caddy_ip=$(docker inspect $proxy --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}')
+caddy_ip=$(docker inspect $proxy --format "{{(index .NetworkSettings.Networks \"$EDGE_NETWORK\").IPAddress}}")
+[ -n "$caddy_ip" ] || fail "adresse de Caddy introuvable"
 seen=$(compose logs backend | grep 'POST /api/v1/auth/register' || true)
 [ -n "$seen" ] || fail "aucune inscription dans les journaux de l'API"
 grep -qF " $caddy_ip:" <<< "$seen" && fail "l'API voit l'adresse de Caddy au lieu de celle du visiteur"
