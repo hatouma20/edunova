@@ -21,6 +21,7 @@ coverage/
 uploads/
 backups/
 .smoke/
+acces.txt
 *.sql.gz
 *.gguf
 # Suivi interne (dépôt public)

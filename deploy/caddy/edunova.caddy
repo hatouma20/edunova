@@ -1,0 +1,9 @@
+# Site EduNova pour un Caddy déjà en place devant le serveur. Voir docs/DEPLOYMENT.md.
+# L'accès est protégé par mot de passe tant que la plateforme n'est pas ouverte au public.
+{$EDUNOVA_DOMAIN} {
+	basic_auth {
+		{$EDUNOVA_USER} {$EDUNOVA_PASSWORD_HASH}
+	}
+	header X-Robots-Tag "noindex, nofollow"
+	reverse_proxy edunova-web:80
+}

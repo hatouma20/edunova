@@ -32,6 +32,40 @@ dc exec backend python -m app.cli create-admin <email> "<nom>"
 ```
 Avant `init-https.sh`, le site répond avec un certificat auto-signé provisoire.
 
+## Derrière un Caddy déjà en service
+Si un autre Caddy occupe déjà les ports 80 et 443, il assure HTTPS et EduNova ne publie aucun port
+(`compose.proxy.yaml`). Le site est protégé par mot de passe et non indexé : ce montage convient à un
+essai privé, pas à l'ouverture au public. Vérifié avec `deploy/scripts/smoke-proxy.sh`.
+
+```bash
+git clone https://github.com/hatouma20/edunova.git /opt/edunova && cd /opt/edunova
+cp .env.prod.example .env.prod && chmod 600 .env.prod
+# Renseigner DOMAIN et POSTGRES_PASSWORD (openssl rand -hex 24)
+docker network create edge
+alias dc='docker compose -f compose.prod.yaml -f compose.proxy.yaml --env-file .env.prod'
+dc up -d --build --wait
+DOMAIN=<domaine> CADDY=<conteneur-caddy> CADDYFILE=<chemin>/Caddyfile bash deploy/scripts/attach-caddy.sh
+cat acces.txt   # adresse, identifiant et mot de passe de l'essai
+```
+
+Le script ajoute un bloc à la fin du Caddyfile, le valide et recharge Caddy sans le redémarrer ; en cas
+de refus, il remet l'ancien fichier. Pour que le rattachement survive à une recréation du conteneur
+Caddy, ajouter aussi au fichier Compose de l'autre projet :
+
+```yaml
+services:
+  caddy:
+    networks: [default, edge]
+networks:
+  edge:
+    external: true
+```
+**Reporter ce changement et le bloc Caddy dans les sources de cet autre projet**, sinon son prochain
+déploiement les efface.
+
+Pour retirer EduNova : supprimer le bloc entre `# >>> EduNova` et `# <<< EduNova`, recharger Caddy,
+puis `dc down` (les données restent dans le volume).
+
 ## Sauvegardes
 - Fichiers dans `./backups`, lisibles par `root` seul, conservés 14 jours (`BACKUP_RETENTION_DAYS`).
 - `dc ps` montre `backup` en mauvaise santé sans sauvegarde depuis 26 heures. Aucune alerte n'est
@@ -56,6 +90,8 @@ Le script demande confirmation, arrête l'API, sauvegarde l'état actuel
 (`avant-restauration-….dump`), restaure à côté puis remplace la base.
 
 ## Mise à jour
+Derrière un Caddy, utiliser l'alias `dc` de la section correspondante.
+
 ```bash
 dc exec backup sh /scripts/backup.sh avant-maj
 git pull

@@ -1,0 +1,21 @@
+# Variante « derrière un proxy déjà en place » : il assure HTTPS, EduNova ne publie aucun port.
+# Usage : docker compose -f compose.prod.yaml -f compose.proxy.yaml ...  (docs/DEPLOYMENT.md)
+services:
+  web:
+    environment:
+      NGINX_ENVSUBST_TEMPLATE_DIR: /etc/nginx/templates-proxy
+    ports: !reset []
+    volumes: !reset []
+    # Seuls le proxy et EduNova partagent ce réseau : jamais celui d'un autre projet.
+    networks: !override
+      app:
+      edge:
+        aliases: [edunova-web]
+
+  certbot:
+    profiles: [tls]
+
+networks:
+  edge:
+    name: ${EDGE_NETWORK:-edge}
+    external: true

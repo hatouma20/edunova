@@ -70,3 +70,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: bash deploy/scripts/smoke-test.sh
+      - run: bash deploy/scripts/smoke-proxy.sh
