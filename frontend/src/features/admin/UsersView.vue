@@ -27,6 +27,21 @@ async function resetPassword(user: User) {
   asking.value = ''
 }
 
+// La suppression d'un enseignant montre d'abord ce qui disparaîtra avec lui.
+const impact = ref<{ id: string; courses: number; students: number; bookings: number }>()
+
+async function askDeletion(user: User) {
+  await action.run(async () => {
+    const counts = await api<{ courses: number; students: number; bookings: number }>('GET', `/admin/users/${user.id}/deletion`)
+    impact.value = { id: user.id, ...counts }
+  })
+}
+
+async function deleteTeacher(user: User) {
+  if (await action.run(() => api('DELETE', `/admin/users/${user.id}`))) await reload()
+  impact.value = undefined
+}
+
 async function toggle(user: User) {
   const body = { is_active: !user.is_active }
   if (await action.run(() => api('PATCH', `/admin/users/${user.id}`, body))) await reload()
@@ -52,7 +67,12 @@ function go(next: number) {
           <button v-if="asking === user.id" class="btn" :data-test="`confirm-reset-${user.id}`" :disabled="action.busy.value" @click="resetPassword(user)">{{ t('admin.confirmReset') }}</button>
           <button v-else class="btn-light" :data-test="`reset-${user.id}`" @click="asking = user.id">{{ t('admin.resetPassword') }}</button>
           <button class="btn-light" @click="toggle(user)">{{ t(user.is_active ? 'admin.suspend' : 'admin.activate') }}</button>
+          <button v-if="user.role === 'teacher'" class="btn-light text-red-700" :data-test="`delete-${user.id}`" @click="askDeletion(user)">{{ t('deletion.account') }}</button>
         </span>
+        <div v-if="impact?.id === user.id" role="alert" class="flex w-full flex-col gap-2 rounded-lg bg-amber-50 p-3">
+          <p>{{ t('deletion.impact', impact) }}</p>
+          <button class="btn self-start bg-red-700" :data-test="`confirm-delete-${user.id}`" :disabled="action.busy.value" @click="deleteTeacher(user)">{{ t('deletion.confirm') }}</button>
+        </div>
         <p v-if="temporary.id === user.id" role="status" class="w-full rounded-lg bg-amber-50 p-3" data-test="temporary-password">
           {{ t('admin.temporaryPassword') }} <code dir="ltr" class="select-all font-semibold">{{ temporary.password }}</code>
         </p>

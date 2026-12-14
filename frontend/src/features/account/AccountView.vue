@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRouter } from 'vue-router'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction } from '../../lib/use'
@@ -8,6 +9,16 @@ import { useAuthStore } from '../../stores/auth'
 
 const { t } = useI18n()
 const auth = useAuthStore()
+const router = useRouter()
+const deleting = ref(false)
+const password = ref('')
+const removal = useAction()
+
+async function deleteAccount() {
+  if (!(await removal.run(() => api('POST', '/auth/delete-account', { password: password.value })))) return
+  await auth.logout()
+  router.push('/')
+}
 const form = reactive({ current_password: '', new_password: '' })
 const saved = ref(false)
 const action = useAction()
@@ -35,5 +46,22 @@ async function save() {
     <h2 class="font-semibold">{{ t('privacy.title') }}</h2>
     <p class="my-2 text-sm text-slate-600">{{ t('privacy.hint') }}</p>
     <a href="/api/v1/auth/export" download class="btn-light inline-block">{{ t('privacy.download') }}</a>
+  </section>
+
+  <section v-if="auth.user && !['admin', 'super_admin'].includes(auth.user.role)" class="card mt-6 max-w-sm">
+    <h2 class="font-semibold">{{ t('deletion.title') }}</h2>
+    <p v-if="auth.user.role === 'teacher'" class="mt-2 text-sm">{{ t('deletion.teacher') }}</p>
+    <p v-else-if="auth.user.is_minor" class="mt-2 text-sm">{{ t('deletion.minor') }}</p>
+    <button v-else-if="!deleting" type="button" class="btn-light mt-2 text-red-700" data-test="delete-account" @click="deleting = true">
+      {{ t('deletion.title') }}
+    </button>
+    <form v-else class="mt-2 flex flex-col gap-3" data-test="delete-form" @submit.prevent="deleteAccount">
+      <p role="alert" class="rounded-lg bg-amber-50 p-3 text-sm">
+        {{ t('deletion.warning') }} <template v-if="auth.user.role === 'parent'">{{ t('deletion.children') }}</template>
+      </p>
+      <label class="field">{{ t('auth.password') }}<input v-model="password" type="password" class="input" required autocomplete="current-password" /></label>
+      <ErrorMessage :code="removal.error.value" />
+      <button class="btn bg-red-700" :disabled="removal.busy.value">{{ t('deletion.confirm') }}</button>
+    </form>
   </section>
 </template>

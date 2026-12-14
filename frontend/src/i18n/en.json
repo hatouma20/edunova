@@ -120,7 +120,9 @@
     "password_unchanged": "Choose a different password.",
     "password_change_required": "Change your temporary password first.",
     "course_blocked": "The administration took this course down.",
-    "course_reported": "This course has a report awaiting a decision."
+    "course_reported": "This course has a report awaiting a decision.",
+    "ask_administrator": "Ask the administrator.",
+    "ask_parent": "Ask your parent."
   },
   "teachers": {
     "subject": "Subject",
@@ -219,7 +221,8 @@
     "assessment_graded": "“{title}” has been graded.",
     "content_reported": "A lesson was reported: “{title}”.",
     "course_blocked": "The administration took down your course “{title}”.",
-    "course_unblocked": "Your course “{title}” can be published again."
+    "course_unblocked": "Your course “{title}” can be published again.",
+    "course_removed": "The course “{title}” is no longer available: its teacher’s account was deleted."
   },
   "courses": {
     "title": "Title",
@@ -364,5 +367,15 @@
     "hint": "A file with everything EduNova records about you. It holds personal information: keep it to yourself.",
     "download": "Download my data",
     "childData": "Download their data"
+  },
+  "deletion": {
+    "title": "Delete my account",
+    "account": "Delete account",
+    "warning": "This is immediate and permanent: results, certificates, bookings and reviews disappear. Download your data first if you want to keep it.",
+    "children": "The accounts of your children under age are deleted too.",
+    "confirm": "Delete permanently",
+    "teacher": "Your pupils have courses and marks with you: ask the administrator to delete your account.",
+    "minor": "Please ask your parent: they manage your account.",
+    "impact": "Permanent: {courses} courses, {students} enrolled pupils, {bookings} upcoming sessions. Warn the pupils first."
   }
 }

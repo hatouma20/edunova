@@ -49,8 +49,14 @@
   enfants. Un administrateur ne peut pas retirer un fichier seul depuis l'interface.
 - Compteurs de tentatives en mémoire : remis à zéro au redémarrage, un seul processus API.
 - Sauvegardes non chiffrées sur le serveur et sans copie externe automatique.
-- Pas de suppression de compte par l'utilisateur. Chacun télécharge ses données (et le parent celles de
-  son enfant) ; le fichier, non chiffré, est ensuite sous la seule responsabilité de la personne.
+- Le fichier « mes données » n'est pas chiffré : il est ensuite sous la seule responsabilité de la
+  personne.
+- Suppression de compte : immédiate pour un élève majeur ou un parent (avec ses enfants mineurs), par
+  l'administrateur pour un enseignant. **Les sauvegardes gardent les données jusqu'à 14 jours, et
+  restaurer une sauvegarde fait revenir les comptes supprimés** : les supprimer de nouveau après une
+  restauration. Restent aussi le nom de l'enseignant sur les attestations déjà délivrées, et les
+  actions du journal, sans adresse IP ni lien vers la personne. Les signalements d'une personne
+  supprimée disparaissent. Un parent ne supprime pas un seul de ses enfants.
 - Les attestations de fin de cours ne prouvent pas un niveau : les quiz se refont sans limite et le
   corrigé est montré. Elles se présentent comme non officielles et n'ont pas de vérification publique.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note

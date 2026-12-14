@@ -2,12 +2,13 @@ from fastapi import APIRouter, Request, Response
 
 from app.core.errors import ApiError
 from app.core.security import hash_password, verify_password
-from app.modules.users import export, service
+from app.modules.users import deletion, export, service
 from app.modules.users.deps import SESSION_COOKIE, CurrentAuth, Db
-from app.modules.users.models import User
+from app.modules.users.models import ADMIN_ROLES, User
 from app.modules.users.schemas import (
     LoginIn,
     PasswordChangeIn,
+    PasswordConfirmIn,
     ProfileIn,
     RegisterIn,
     SessionOut,
@@ -117,3 +118,26 @@ def change_password(body: PasswordChangeIn, auth: CurrentAuth, request: Request,
     service.revoke_sessions(db, auth.user.id, keep=auth.session.id)
     service.audit(db, "user.password_changed", auth.user.id, ip=client_ip(request))
     db.commit()
+
+
+@router.post("/delete-account", status_code=204)
+def delete_account(
+    body: PasswordConfirmIn, auth: CurrentAuth, request: Request, response: Response, db: Db
+) -> None:
+    """Immédiat et définitif, pour un adulte qui n'a pas d'élèves à prévenir."""
+    user, adult_age = auth.user, request.app.state.settings.adult_age
+    if user.role == "teacher":
+        raise ApiError(403, "ask_administrator", "Ask the administrator to delete this account")
+    if user.role in ADMIN_ROLES:
+        raise ApiError(403, "forbidden", "You are not allowed to do this")
+    if service.to_out(user, adult_age).is_minor:
+        raise ApiError(403, "ask_parent", "A parent manages this account")
+    limiter = request.app.state.login_limiter
+    key = f"password|{user.id}"
+    limiter.check(key)
+    if not verify_password(user.password_hash, body.password):
+        limiter.hit(key)
+        raise ApiError(403, "invalid_credentials", "Wrong current password")
+    deletion.delete_account(db, user, None, adult_age)
+    db.commit()
+    response.delete_cookie(SESSION_COOKIE)

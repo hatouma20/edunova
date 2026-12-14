@@ -5,10 +5,11 @@ from fastapi import APIRouter, Depends, Query, Request
 from sqlalchemy import func, select
 
 from app.core.errors import ApiError
-from app.modules.users import service
+from app.modules.users import deletion, service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ADMIN_ROLES, User
 from app.modules.users.schemas import (
+    DeletionImpactOut,
     TemporaryPasswordOut,
     UserOut,
     UserPage,
@@ -80,3 +81,23 @@ def reset_password(user_id: uuid.UUID, admin: Admin, db: Db) -> TemporaryPasswor
     service.audit(db, "admin.password_reset", admin.id, str(user.id))
     db.commit()
     return TemporaryPasswordOut(password=password)
+
+
+def deletable_teacher(db: Db, admin: User, user_id: uuid.UUID) -> User:
+    """Les élèves et les parents suppriment eux-mêmes leur compte."""
+    user = manageable(db, admin, user_id)
+    if user.role != "teacher":
+        raise ApiError(403, "forbidden", "You are not allowed to do this")
+    return user
+
+
+@router.get("/{user_id}/deletion")
+def deletion_impact(user_id: uuid.UUID, admin: Admin, db: Db) -> DeletionImpactOut:
+    return DeletionImpactOut(**deletion.impact(db, deletable_teacher(db, admin, user_id)))
+
+
+@router.delete("/{user_id}", status_code=204)
+def delete_teacher(user_id: uuid.UUID, admin: Admin, request: Request, db: Db) -> None:
+    teacher = deletable_teacher(db, admin, user_id)
+    deletion.delete_account(db, teacher, admin, request.app.state.settings.adult_age)
+    db.commit()

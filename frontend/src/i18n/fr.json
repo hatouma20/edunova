@@ -120,7 +120,9 @@
     "password_unchanged": "Choisissez un mot de passe différent.",
     "password_change_required": "Changez d’abord votre mot de passe temporaire.",
     "course_blocked": "L’administration a retiré ce cours.",
-    "course_reported": "Ce cours fait l’objet d’un signalement en attente."
+    "course_reported": "Ce cours fait l’objet d’un signalement en attente.",
+    "ask_administrator": "Demandez à l’administrateur.",
+    "ask_parent": "Demandez à votre parent."
   },
   "teachers": {
     "subject": "Matière",
@@ -219,7 +221,8 @@
     "assessment_graded": "« {title} » a été corrigé.",
     "content_reported": "Une leçon a été signalée : « {title} ».",
     "course_blocked": "Votre cours « {title} » a été retiré par l’administration.",
-    "course_unblocked": "Votre cours « {title} » peut de nouveau être publié."
+    "course_unblocked": "Votre cours « {title} » peut de nouveau être publié.",
+    "course_removed": "Le cours « {title} » n’est plus disponible : le compte de son enseignant a été supprimé."
   },
   "courses": {
     "title": "Titre",
@@ -364,5 +367,15 @@
     "hint": "Un fichier avec tout ce qu’EduNova enregistre sur vous. Il contient des informations personnelles : gardez-le pour vous.",
     "download": "Télécharger mes données",
     "childData": "Télécharger ses données"
+  },
+  "deletion": {
+    "title": "Supprimer mon compte",
+    "account": "Supprimer le compte",
+    "warning": "Suppression immédiate et définitive : résultats, attestations, réservations et avis disparaissent. Téléchargez d’abord vos données si vous voulez les garder.",
+    "children": "Les comptes de vos enfants mineurs sont supprimés aussi.",
+    "confirm": "Supprimer définitivement",
+    "teacher": "Vos élèves ont des cours et des notes chez vous : demandez à l’administrateur de supprimer votre compte.",
+    "minor": "Demandez à votre parent : c’est lui qui gère votre compte.",
+    "impact": "Définitif : {courses} cours, {students} élèves inscrits, {bookings} séances à venir. Prévenez les élèves avant."
   }
 }

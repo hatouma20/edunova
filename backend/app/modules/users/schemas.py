@@ -50,6 +50,16 @@ class PasswordResetIn(BaseModel):
     new_password: Password
 
 
+class PasswordConfirmIn(BaseModel):
+    password: Annotated[str, Field(max_length=128)]
+
+
+class DeletionImpactOut(BaseModel):
+    courses: int
+    students: int
+    bookings: int
+
+
 class TemporaryPasswordOut(BaseModel):
     password: str
 
