@@ -40,9 +40,12 @@ ok "aucun port publié, pas de second certificat"
 
 # Un Caddy déjà en service avec le site d'un autre projet, comme sur le serveur.
 printf 'http://:81 {\n\trespond "autre projet"\n}\n' > .smoke/Caddyfile
+# Le conteneur lit une copie : c'est ce qui arrive quand le fichier du serveur a été remplacé après le
+# démarrage. Le script doit donc charger le fichier du disque, pas celui que voit le conteneur.
+cp .smoke/Caddyfile .smoke/vu-par-caddy
 here=$(pwd -W 2> /dev/null || pwd)
 MSYS_NO_PATHCONV=1 docker run -d --name $proxy -p 127.0.0.1:8443:443 -p 127.0.0.1:8081:81 \
-  -v "$here/.smoke/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2.10-alpine > /dev/null
+  -v "$here/.smoke/vu-par-caddy:/etc/caddy/Caddyfile:ro" caddy:2.10-alpine > /dev/null
 other() { [ "$(anonymous --retry 10 --retry-delay 1 --retry-all-errors http://localhost:8081/)" = "autre projet" ]; }
 other || fail "le Caddy de départ ne répond pas"
 
