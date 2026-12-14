@@ -4,7 +4,7 @@ Monolithe modulaire destiné à un seul VPS.
 
 ## En place
 - `backend/app/core` : configuration, base, erreurs, sécurité, limitation de débit.
-- `backend/app/modules/` : `users`, `catalog`, `teachers`, `booking`, `courses`, `assessments`, `rewards`,
+- `backend/app/modules/` : `users`, `catalog`, `teachers`, `booking`, `courses`, `assessments`, `rewards`, `ai` (seul accès au modèle local),
   `notifications`, `health`.
 - `frontend/src` : `features/<domaine>`, `components`, `stores` (Pinia), `lib`, `api`, `i18n`.
 - PostgreSQL 16, source de vérité ; schéma géré par Alembic.

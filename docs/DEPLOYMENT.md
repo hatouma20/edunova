@@ -66,6 +66,22 @@ déploiement les efface.
 Pour retirer EduNova : supprimer le bloc entre `# >>> EduNova` et `# <<< EduNova`, recharger Caddy,
 puis `dc down` (les données restent dans le volume).
 
+## Assistant local (facultatif)
+Il propose à l'enseignant des questions de quiz à partir d'une leçon. Le modèle tourne sur le serveur
+(llama.cpp, Qwen3 4B), sans accès à Internet et sans être exposé. Compter environ 2,5 Go de disque et
+4 Go de mémoire ; une génération occupe 3 processeurs pendant plusieurs minutes.
+
+Mesuré le 2026-12-14 sur un portable de développement (i5-8250U, 4 fils, sans carte graphique) :
+chargement du modèle environ 2 minutes, 3,7 Go de mémoire, puis 80 à 90 secondes pour 4 questions en
+français, arabe ou anglais. Non mesuré sur un serveur.
+
+```bash
+sh deploy/scripts/get-model.sh
+printf 'COMPOSE_PROFILES=ai\nAI_URL=http://ai:8080\n' >> .env.prod
+dc up -d --wait
+```
+Pour le retirer : supprimer ces deux lignes, puis `dc --profile ai rm -sf ai && dc up -d`.
+
 ## Sauvegardes
 - Fichiers dans `./backups`, lisibles par `root` seul, conservés 14 jours (`BACKUP_RETENTION_DAYS`).
 - `dc ps` montre `backup` en mauvaise santé sans sauvegarde depuis 26 heures. Aucune alerte n'est

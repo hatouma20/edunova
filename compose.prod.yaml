@@ -42,7 +42,7 @@ services:
     depends_on:
       db:
         condition: service_healthy
-    networks: [data, app]
+    networks: [data, app, inference]
     read_only: true
     tmpfs: [/tmp]
     security_opt: ["no-new-privileges:true"]
@@ -51,6 +51,22 @@ services:
       interval: 10s
       timeout: 5s
       retries: 10
+
+  # Assistant local, facultatif : COMPOSE_PROFILES=ai et AI_URL=http://ai:8080 (docs/DEPLOYMENT.md).
+  ai:
+    <<: *common
+    profiles: [ai]
+    image: ghcr.io/ggml-org/llama.cpp@sha256:9547102e04ebb17443c8251ee0dd7fddfe4ecfe5a770d8a8dfba6ad12abc84b0
+    command: >-
+      --model /models/Qwen3-4B-Q4_K_M.gguf --host 0.0.0.0 --port 8080
+      --ctx-size 6144 --threads 3 --parallel 1 --jinja
+    volumes:
+      - ./models:/models:ro
+    # Joignable par la seule API, sans accès à Internet.
+    networks: [inference]
+    cpus: 3
+    mem_limit: 5g
+    security_opt: ["no-new-privileges:true"]
 
   web:
     <<: *common
@@ -114,6 +130,8 @@ networks:
   data:
     internal: true
   app:
+    internal: true
+  inference:
     internal: true
   public:
 

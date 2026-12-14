@@ -105,7 +105,7 @@ docker run -d --name edunova-smoke-model --network "${COMPOSE_PROJECT_NAME}_app"
   "${COMPOSE_PROJECT_NAME}-backend" python -c '
 import json, time
 from http.server import BaseHTTPRequestHandler, HTTPServer
-question = {"prompt": "1 + 1 ?", "choices": ["2", "3", "4"], "answer": 0, "explanation": ""}
+question = {"fact": "", "prompt": "1 + 1 ?", "correct": "2", "wrong": ["3", "4"]}
 body = json.dumps({"choices": [{"message": {"content": json.dumps({"questions": [question]})}}]}).encode()
 class Model(BaseHTTPRequestHandler):
     def do_POST(self):

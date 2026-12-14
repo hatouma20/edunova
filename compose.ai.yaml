@@ -1,0 +1,17 @@
+# Assistant local en développement (facultatif) :
+#   sh deploy/scripts/get-model.sh
+#   docker compose -f compose.yaml -f compose.ai.yaml up -d
+services:
+  backend:
+    environment:
+      AI_URL: http://ai:8080
+
+  ai:
+    image: ghcr.io/ggml-org/llama.cpp@sha256:9547102e04ebb17443c8251ee0dd7fddfe4ecfe5a770d8a8dfba6ad12abc84b0
+    command: >-
+      --model /models/Qwen3-4B-Q4_K_M.gguf --host 0.0.0.0 --port 8080
+      --ctx-size 6144 --threads 4 --parallel 1 --jinja
+    volumes:
+      - ./models:/models:ro
+    cpus: 4
+    mem_limit: 5g

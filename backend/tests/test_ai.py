@@ -16,10 +16,10 @@ from tests.helpers import approved_teacher
 from tests.test_courses import COURSE
 
 GOOD = {
+    "fact": "Deux moitiés font un entier.",
     "prompt": "Combien font 1/2 + 1/2 ?",
-    "choices": ["Un", "Deux", "Un quart"],
-    "answer": 0,
-    "explanation": "Deux moitiés font un entier.",
+    "correct": "Un",
+    "wrong": ["Deux", "Un quart"],
 }
 LESSON_TEXT = "Une fraction représente une partie d'un tout."
 
@@ -81,8 +81,9 @@ def test_the_teacher_gets_a_draft_that_is_not_saved(
     assert response.status_code == 200, response.text
     [question] = response.json()["questions"]
     assert question["prompt"] == GOOD["prompt"]
-    assert sorted(question["choices"]) == sorted(GOOD["choices"])
+    assert sorted(question["choices"]) == ["Deux", "Un", "Un quart"]
     assert question["choices"][question["answer"]] == "Un"  # la bonne réponse suit le mélange
+    assert question["explanation"] == GOOD["fact"]  # la phrase de la leçon sert de justification
     assert teacher.get("/api/v1/teacher/courses").json()[0]["lessons"] == []
     sent = json.dumps(model.requests[0], ensure_ascii=False)
     assert LESSON_TEXT in sent and "French" in sent
@@ -91,13 +92,13 @@ def test_the_teacher_gets_a_draft_that_is_not_saved(
 def test_unusable_output_is_dropped(signup: Signup, admin: TestClient, model: FakeModel) -> None:
     teacher, _ = approved_teacher(signup, admin)
     course_id = draft_course(teacher)
-    wrong_index = {**GOOD, "answer": 7}
-    twice = {**GOOD, "choices": ["Un", "Un", "Deux"]}
+    no_answer = {**GOOD, "correct": ""}
+    twice = {**GOOD, "wrong": ["un ", "Deux"]}
 
-    model.reply = json.dumps({"questions": [wrong_index, GOOD, twice]})
+    model.reply = json.dumps({"questions": [no_answer, GOOD, twice, "texte"]})
     assert len(ask(teacher, course_id).json()["questions"]) == 1
 
-    for reply in (json.dumps({"questions": [wrong_index]}), "Bien sûr ! Voici", "[1, 2]"):
+    for reply in (json.dumps({"questions": [no_answer]}), "Bien sûr ! Voici", "[1, 2]"):
         model.reply = reply
         response = ask(teacher, course_id)
         assert (response.status_code, response.json()["error"]["code"]) == (502, "ai_unusable")
@@ -106,6 +107,7 @@ def test_unusable_output_is_dropped(signup: Signup, admin: TestClient, model: Fa
 def test_without_a_model_the_rest_keeps_working(
     app: FastAPI, signup: Signup, admin: TestClient
 ) -> None:
+    app.state.settings.ai_url = ""  # quel que soit l'environnement qui lance les tests
     teacher, _ = approved_teacher(signup, admin)
     course_id = draft_course(teacher)
 

@@ -18,6 +18,19 @@
 - Production : HTTPS et en-têtes de sécurité (dont une CSP sans script externe), base et API non
   exposées, hôtes inconnus refusés, documentation de l'API masquée, adresse du client non falsifiable.
 
+## Assistant local
+- Aucun service d'IA externe : le modèle tourne sur le serveur, sur un réseau sans Internet, joignable
+  par la seule API. Seuls le titre et le texte de la leçon lui sont transmis, jamais les PDF ni des
+  données d'élèves.
+- Réservé à l'enseignant validé, sur son propre cours ; une génération à la fois.
+- La sortie est revalidée comme une saisie et **n'est jamais enregistrée sans l'enseignant**. Un petit
+  modèle se trompe : la relecture de chaque question et de sa réponse est indispensable.
+- Essai du 2026-12-14 (une génération par langue, 12 questions) : aucune réponse marquée fausse, mais
+  une question admettait plusieurs bonnes réponses et une autre tournait en rond ; plusieurs choix faux
+  étaient trop évidents. Une première version du format donnait des réponses fausses : remesurer après
+  tout changement de modèle ou de consigne.
+- Aucun élève ne dialogue avec le modèle.
+
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.
 - Il ne peut pas réserver ; les avis sont publiés sans nom d'auteur.
