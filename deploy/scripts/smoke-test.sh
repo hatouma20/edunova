@@ -100,6 +100,19 @@ head -c 7000000 /dev/zero > .smoke/trop-gros.pdf
 [ "$(send .smoke/trop-gros.pdf -o /dev/null -w '%{http_code}')" = 413 ] || fail "un fichier de 7 Mo est accepté"
 ok "PDF envoyé, relu à l'identique, et trop gros refusé"
 
+# Une photo de plus d'1 Mo doit aussi traverser Nginx ; l'API la réencode.
+compose exec -T backend python -c 'import os, sys; from PIL import Image
+Image.frombytes("RGB", (900, 900), os.urandom(900 * 900 * 3)).save(sys.stdout.buffer, "PNG")' > .smoke/photo.png
+photo=$(api -H 'Content-Type: image/png' --data-binary @.smoke/photo.png \
+  $https/api/v1/teacher/profile/photo | field photo_url)
+[ -n "$photo" ] || fail "l'envoi d'une photo de 2 Mo est refusé"
+shown() { [ "$(api -o /dev/null -w '%{http_code} %{content_type}' "$https$photo")" = "200 image/jpeg" ]; }
+shown || fail "la photo n'est pas servie à son auteur"
+[ "$(status "$https$photo")" = 404 ] || fail "une photo non validée est publique"
+sql "update teacher_profiles set status = 'approved'"  # la photo remet le profil en validation
+[ "$(status "$https$photo")" = 200 ] || fail "la photo validée n'est pas publique"
+ok "photo envoyée, publique seulement après validation"
+
 # Sur processeur, une génération dépasse la minute : un faux modèle répond après 70 secondes.
 docker run -d --name edunova-smoke-model --network "${COMPOSE_PROJECT_NAME}_app" --network-alias fake-model \
   "${COMPOSE_PROJECT_NAME}-backend" python -c '
@@ -148,6 +161,7 @@ MSYS_NO_PATHCONV=1 CONFIRM=RESTAURER sh deploy/scripts/restore.sh "$dump" > /dev
 [ "$(users)" = 20 ] || fail "les comptes ne sont pas revenus après restauration"
 [ "$(status $https/api/v1/health/ready)" = 200 ] || fail "l'API ne repart pas après restauration"
 download || fail "le PDF n'est pas revenu après restauration"
+shown || fail "la photo n'est pas revenue après restauration"
 ok "restauration complète après effacement, fichiers compris"
 
 # Un certificat obtenu après le démarrage doit remplacer le certificat provisoire.

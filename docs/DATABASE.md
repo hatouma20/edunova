@@ -3,7 +3,7 @@
 | Domaine | Tables |
 |---|---|
 | Comptes | `users`, `auth_sessions`, `parent_links`, `audit_logs` |
-| Enseignants | `teacher_profiles` |
+| Enseignants | `teacher_profiles`, `teacher_photos` |
 | Réservations | `teacher_slots`, `bookings`, `reviews` |
 | Cours | `courses`, `lessons`, `questions`, `attachments`, `enrollments`, `lesson_results`, `certificates` |
 | Évaluations | `assessments`, `submissions` |
@@ -21,6 +21,7 @@ de l'élève. Elle est délivrée quand tous les quiz du cours sont faits avec 5
 
 Les PDF joints aux leçons sont stockés dans la base (`attachments`) : la sauvegarde habituelle les
 inclut. Limites : 5 Mo par fichier, 3 fichiers par leçon, 100 Mo par enseignant.
+Les photos d'enseignants (`teacher_photos`, une par enseignant, 512 × 512) y sont aussi.
 
 Migrations : `backend/migrations/versions/`. Elles s'appliquent au démarrage en développement. Les
 tests vérifient qu'elles sont réversibles et concordent avec les modèles. **Un retour en arrière

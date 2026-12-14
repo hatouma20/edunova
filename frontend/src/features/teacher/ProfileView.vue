@@ -12,6 +12,8 @@ const { t } = useI18n()
 const { store, text } = useCatalog()
 const status = ref<Teacher['status']>()
 const saved = ref(false)
+const name = ref('')
+const photo = ref<string | null>(null)
 const form = reactive({
   headline: '',
   bio: '',
@@ -28,6 +30,8 @@ const form = reactive({
 
 function fill(teacher: Teacher) {
   status.value = teacher.status
+  name.value = teacher.full_name
+  photo.value = teacher.photo_url
   for (const key of Object.keys(form) as (keyof typeof form)[]) {
     if (key in teacher) Object.assign(form, { [key]: teacher[key as keyof Teacher] ?? '' })
   }
@@ -55,12 +59,53 @@ async function save() {
   }
   saved.value = await action.run(async () => fill(await api<Teacher>('PUT', '/teacher/profile', body)))
 }
+
+const photoAction = useAction()
+/** Même limite que le serveur, pour refuser avant l'envoi. */
+const MAX_PHOTO = 5 * 1024 * 1024
+
+async function upload(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  if (!file) return
+  if (file.size > MAX_PHOTO) photoAction.error.value = 'image_too_large'
+  else {
+    await photoAction.run(async () => {
+      // Sans recharger le formulaire : la saisie en cours est gardée.
+      const teacher = await api<Teacher>('POST', '/teacher/profile/photo', file)
+      photo.value = teacher.photo_url
+      status.value = teacher.status
+    })
+  }
+  input.value = '' // permet de rechoisir le même fichier après une erreur
+}
+
+async function removePhoto() {
+  await photoAction.run(async () => {
+    await api('DELETE', '/teacher/profile/photo')
+    photo.value = null
+  })
+}
 </script>
 
 <template>
   <h1 class="title">{{ t('nav.profile') }}</h1>
   <StateBlock :loading="loading" :error="error">
     <p v-if="status" class="mb-4 rounded-lg bg-brand-50 p-3">{{ t(`profile.${status}`) }}</p>
+    <section v-if="status" class="card mb-4 flex max-w-2xl flex-col gap-2">
+      <div class="flex flex-wrap items-center gap-3">
+        <img v-if="photo" :src="photo" :alt="name" class="h-24 w-24 rounded-full object-cover" />
+        <button v-if="photo" type="button" data-test="remove-photo" class="btn-light" :disabled="photoAction.busy.value" @click="removePhoto">
+          {{ t('profile.removePhoto') }}
+        </button>
+      </div>
+      <label class="field">
+        {{ t('profile.photo') }}
+        <input type="file" accept="image/jpeg,image/png,image/webp" class="input" :disabled="photoAction.busy.value" @change="upload" />
+      </label>
+      <p class="text-sm text-slate-500">{{ t('profile.photoHint') }}</p>
+      <ErrorMessage :code="photoAction.error.value" />
+    </section>
     <form class="flex max-w-2xl flex-col gap-4" @submit.prevent="save">
       <label class="field">{{ t('profile.headline') }}<input v-model="form.headline" class="input" required minlength="3" maxlength="120" /></label>
       <label class="field">{{ t('teachers.about') }}<textarea v-model="form.bio" class="input" rows="4" maxlength="2000" /></label>

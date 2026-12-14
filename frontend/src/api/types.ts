@@ -38,6 +38,7 @@ export interface Teacher {
   mode: 'online' | 'in_person' | 'both'
   governorate: string | null
   video_url: string | null
+  photo_url: string | null
   status: 'pending' | 'approved' | 'rejected'
   rating: number | null
   review_count: number

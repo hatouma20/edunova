@@ -48,6 +48,7 @@ async function book(slot: Slot) {
 <template>
   <StateBlock :loading="loading && !data" :error="error">
     <template v-if="data">
+      <img v-if="data.teacher.photo_url" :src="data.teacher.photo_url" :alt="data.teacher.full_name" class="mb-3 h-32 w-32 rounded-full object-cover" />
       <h1 class="text-2xl font-bold">{{ data.teacher.full_name }}</h1>
       <p class="text-lg text-slate-600">{{ data.teacher.headline }}</p>
       <p class="mt-2 font-medium">{{ price(data.teacher.price_millimes) }} {{ t('teachers.perHour') }}</p>

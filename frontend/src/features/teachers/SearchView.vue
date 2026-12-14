@@ -62,6 +62,7 @@ function go(next: number) {
   <StateBlock :loading="loading" :error="error" :empty="!data?.items.length" :empty-text="t('teachers.noResults')">
     <ul class="grid gap-4 sm:grid-cols-2">
       <li v-for="teacher in data!.items" :key="teacher.id" class="card">
+        <img v-if="teacher.photo_url" :src="teacher.photo_url" :alt="teacher.full_name" loading="lazy" class="mb-2 h-16 w-16 rounded-full object-cover" />
         <RouterLink :to="`/teachers/${teacher.id}`" class="text-lg font-semibold text-brand-700">
           {{ teacher.full_name }}
         </RouterLink>

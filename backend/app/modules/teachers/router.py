@@ -10,7 +10,7 @@ from app.core.errors import ApiError
 from app.modules.booking.models import Booking, Review, TeacherSlot
 from app.modules.catalog.data import CODES
 from app.modules.notifications.service import notify
-from app.modules.teachers.models import TeacherProfile
+from app.modules.teachers.models import TeacherPhoto, TeacherProfile
 from app.modules.users import service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ADMIN_ROLES, User
@@ -69,6 +69,7 @@ class ProfileOut(BaseModel):
     mode: str
     governorate: str | None
     video_url: str | None
+    photo_url: str | None
     status: str
     rating: float | None
     review_count: int
@@ -104,17 +105,25 @@ _ratings = (
 )
 
 
-def profiles_query() -> Select[TeacherProfile, str, float | None, int | None]:
+def profiles_query() -> Select[TeacherProfile, str, float | None, int | None, str | None]:
     return (
-        select(TeacherProfile, User.full_name, _ratings.c.rating, _ratings.c.review_count)
+        select(
+            TeacherProfile,
+            User.full_name,
+            _ratings.c.rating,
+            _ratings.c.review_count,
+            TeacherPhoto.version,
+        )
         .join(User, User.id == TeacherProfile.user_id)
         .outerjoin(_ratings, _ratings.c.teacher_id == TeacherProfile.user_id)
+        .outerjoin(TeacherPhoto, TeacherPhoto.user_id == TeacherProfile.user_id)
         .where(User.is_active)
     )
 
 
-def to_out(row: Row[TeacherProfile, str, float | None, int | None]) -> ProfileOut:
-    profile, full_name, rating, review_count = row
+def to_out(row: Row[TeacherProfile, str, float | None, int | None, str | None]) -> ProfileOut:
+    profile, full_name, rating, review_count, photo = row
+    photo_url = f"/api/v1/teachers/{profile.user_id}/photo?v={photo}" if photo else None
     data = {
         field: getattr(profile, field)
         for field in ProfileOut.model_fields
@@ -125,6 +134,7 @@ def to_out(row: Row[TeacherProfile, str, float | None, int | None]) -> ProfileOu
         full_name=full_name,
         rating=None if rating is None else round(float(rating), 1),
         review_count=review_count or 0,
+        photo_url=photo_url,
         **data,
     )
 

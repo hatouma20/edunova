@@ -73,6 +73,7 @@ export const teacher = {
   mode: 'online',
   governorate: null,
   video_url: null,
+  photo_url: null,
   status: 'approved',
   rating: null,
   review_count: 0,

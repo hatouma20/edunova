@@ -22,6 +22,7 @@ from app.modules.health.router import router as health_router
 from app.modules.moderation.router import router as moderation_router
 from app.modules.notifications.router import router as notifications_router
 from app.modules.rewards.router import router as rewards_router
+from app.modules.teachers.photos import router as photos_router
 from app.modules.teachers.router import router as teachers_router
 from app.modules.users.admin_router import router as admin_users_router
 from app.modules.users.auth_router import router as auth_router
@@ -34,6 +35,7 @@ ROUTERS = (
     admin_users_router,
     catalog_router,
     teachers_router,
+    photos_router,
     booking_router,
     notifications_router,
     courses_router,

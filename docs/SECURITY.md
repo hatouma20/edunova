@@ -11,6 +11,10 @@
 - Contenus affichés en texte brut ; liens vidéo en `https` uniquement.
 - Fichiers joints : PDF uniquement (signature vérifiée), envoyés par l'auteur validé, taille et
   quota limités, noms nettoyés, lus avec les mêmes droits que la leçon et toujours en téléchargement.
+- Photos d'enseignants : JPEG, PNG ou WebP de 5 Mo et 40 mégapixels au plus, toujours réencodées en
+  carré JPEG (position GPS et autres métadonnées retirées). Chaque nouvelle photo remet le profil en
+  validation ; avant cela, seuls l'enseignant et l'administrateur la voient. Aucune photo d'élève.
+  L'administrateur doit refuser une photo montrant un mineur : aucun contrôle automatique.
 
 - Examens : questions masquées avant le démarrage, temps contrôlé par le serveur, corrigé révélé
   après la date limite. Seuls les élèves inscrits composent.
