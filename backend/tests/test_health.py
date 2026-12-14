@@ -10,12 +10,6 @@ UNREACHABLE_DB = "postgresql+psycopg://edunova:x@127.0.0.1:1/edunova"
 
 
 @pytest.fixture
-def client() -> Iterator[TestClient]:
-    with TestClient(create_app()) as test_client:
-        yield test_client
-
-
-@pytest.fixture
 def client_without_db() -> Iterator[TestClient]:
     with TestClient(create_app(Settings(database_url=UNREACHABLE_DB))) as test_client:
         yield test_client

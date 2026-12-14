@@ -1,0 +1,109 @@
+from fastapi import APIRouter, Request, Response
+
+from app.core.errors import ApiError
+from app.core.security import hash_password, verify_password
+from app.modules.users import service
+from app.modules.users.deps import SESSION_COOKIE, CurrentAuth, Db
+from app.modules.users.models import User
+from app.modules.users.schemas import (
+    LoginIn,
+    PasswordChangeIn,
+    ProfileIn,
+    RegisterIn,
+    SessionOut,
+)
+
+router = APIRouter(prefix="/auth", tags=["auth"])
+
+
+def client_ip(request: Request) -> str:
+    return request.client.host if request.client else "unknown"
+
+
+def start_session(request: Request, response: Response, db: Db, user: User) -> SessionOut:
+    settings = request.app.state.settings
+    token, csrf = service.open_session(db, user, settings.session_ttl_hours)
+    db.commit()
+    response.set_cookie(
+        SESSION_COOKIE,
+        token,
+        max_age=settings.session_ttl_hours * 3600,
+        httponly=True,
+        secure=settings.cookie_secure,
+        samesite="lax",
+    )
+    return SessionOut(user=service.to_out(user, settings.adult_age), csrf_token=csrf)
+
+
+@router.post("/register", status_code=201)
+def register(body: RegisterIn, request: Request, response: Response, db: Db) -> SessionOut:
+    limiter = request.app.state.registration_limiter
+    limiter.check(client_ip(request))
+    limiter.hit(client_ip(request))
+    if body.role == "student":
+        if body.birth_date is None:
+            raise ApiError(422, "birth_date_required", "Students must give their birth date")
+        if service.age_of(body.birth_date) < request.app.state.settings.adult_age:
+            raise ApiError(422, "parent_required", "A parent must create this account")
+    user = service.add_user(
+        db,
+        email=body.email.lower(),
+        password=body.password,
+        full_name=body.full_name,
+        role=body.role,
+        birth_date=body.birth_date if body.role == "student" else None,
+        locale=body.locale,
+    )
+    service.audit(db, "user.registered", user.id, ip=client_ip(request))
+    return start_session(request, response, db, user)
+
+
+@router.post("/login")
+def login(body: LoginIn, request: Request, response: Response, db: Db) -> SessionOut:
+    limiter = request.app.state.login_limiter
+    key = f"{client_ip(request)}|{body.identifier.strip().lower()}"
+    limiter.check(key)
+    user = service.authenticate(db, body.identifier, body.password)
+    if user is None:
+        limiter.hit(key)
+        raise ApiError(401, "invalid_credentials", "Wrong identifier or password")
+    limiter.reset(key)
+    service.audit(db, "user.login", user.id, ip=client_ip(request))
+    return start_session(request, response, db, user)
+
+
+@router.post("/logout", status_code=204)
+def logout(auth: CurrentAuth, response: Response, db: Db) -> None:
+    db.delete(auth.session)
+    db.commit()
+    response.delete_cookie(SESSION_COOKIE)
+
+
+@router.get("/me")
+def me(auth: CurrentAuth, request: Request) -> SessionOut:
+    return SessionOut(
+        user=service.to_out(auth.user, request.app.state.settings.adult_age),
+        csrf_token=auth.session.csrf_token,
+    )
+
+
+@router.patch("/me")
+def update_me(body: ProfileIn, auth: CurrentAuth, request: Request, db: Db) -> SessionOut:
+    for field, value in body.model_dump(exclude_none=True).items():
+        setattr(auth.user, field, value)
+    db.commit()
+    return me(auth, request)
+
+
+@router.post("/password", status_code=204)
+def change_password(body: PasswordChangeIn, auth: CurrentAuth, request: Request, db: Db) -> None:
+    limiter = request.app.state.login_limiter
+    key = f"password|{auth.user.id}"
+    limiter.check(key)
+    if not verify_password(auth.user.password_hash, body.current_password):
+        limiter.hit(key)
+        raise ApiError(403, "invalid_credentials", "Wrong current password")
+    auth.user.password_hash = hash_password(body.new_password)
+    service.revoke_sessions(db, auth.user.id, keep=auth.session.id)
+    service.audit(db, "user.password_changed", auth.user.id, ip=client_ip(request))
+    db.commit()

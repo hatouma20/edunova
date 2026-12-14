@@ -2,11 +2,18 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
+from sqlalchemy.orm import sessionmaker
 
 from app.core.config import Settings
 from app.core.db import build_engine
 from app.core.errors import register_error_handlers
+from app.core.ratelimit import RateLimiter
 from app.modules.health.router import router as health_router
+from app.modules.users.admin_router import router as admin_users_router
+from app.modules.users.auth_router import router as auth_router
+from app.modules.users.family_router import router as family_router
+
+ROUTERS = (health_router, auth_router, family_router, admin_users_router)
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -15,6 +22,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         app.state.engine = build_engine(settings)
+        app.state.session_factory = sessionmaker(app.state.engine, expire_on_commit=False)
         yield
         app.state.engine.dispose()
 
@@ -26,6 +34,12 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         redoc_url=None,
         openapi_url="/api/openapi.json",
     )
+    app.state.settings = settings
+    app.state.login_limiter = RateLimiter(
+        settings.login_max_attempts, settings.login_window_seconds
+    )
+    app.state.registration_limiter = RateLimiter(settings.registrations_per_hour, 3600)
     register_error_handlers(app)
-    app.include_router(health_router, prefix="/api/v1")
+    for router in ROUTERS:
+        app.include_router(router, prefix="/api/v1")
     return app

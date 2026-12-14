@@ -6,6 +6,8 @@ dependencies = [
   "fastapi",
   "uvicorn[standard]",
   "pydantic-settings",
+  "pydantic[email]",
+  "argon2-cffi",
   "sqlalchemy>=2",
   "alembic",
   "psycopg[binary]>=3",
