@@ -39,5 +39,6 @@ async function submit() {
       {{ t('auth.noAccount') }}
       <RouterLink to="/register" class="text-brand-700 underline">{{ t('nav.register') }}</RouterLink>
     </p>
+    <p class="text-sm text-slate-600">{{ t('auth.forgotPassword') }}</p>
   </form>
 </template>

@@ -1,3 +1,4 @@
+import secrets
 import uuid
 from datetime import UTC, date, datetime, timedelta
 
@@ -51,9 +52,27 @@ def create_admin(db: Session, email: str, password: str, full_name: str) -> User
     return user
 
 
-def authenticate(db: Session, identifier: str, password: str) -> User | None:
+# Sans les caractères que l'on confond en recopiant (i, l, 1, o, 0).
+TEMPORARY_ALPHABET = "abcdefghjkmnpqrstuvwxyz23456789"
+
+
+def temporary_password() -> str:
+    return "".join(secrets.choice(TEMPORARY_ALPHABET) for _ in range(12))
+
+
+def set_password(db: Session, user: User, password: str) -> None:
+    """Remplace un mot de passe oublié et ferme toutes les sessions, sans valider."""
+    user.password_hash = hash_password(password)
+    revoke_sessions(db, user.id)
+
+
+def find_user(db: Session, identifier: str) -> User | None:
     value = identifier.strip().lower()
-    user = db.scalar(select(User).where(or_(User.email == value, User.username == value)))
+    return db.scalar(select(User).where(or_(User.email == value, User.username == value)))
+
+
+def authenticate(db: Session, identifier: str, password: str) -> User | None:
+    user = find_user(db, identifier)
     if user is None:
         verify_password(DUMMY_HASH, password)
         return None

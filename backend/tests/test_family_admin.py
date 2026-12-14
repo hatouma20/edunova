@@ -1,8 +1,11 @@
 from datetime import date, timedelta
 
+import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
+from app import cli
+from app.modules.users.models import User
 from tests.conftest import PASSWORD, Signup
 
 CHILDREN = "/api/v1/family/children"
@@ -67,3 +70,57 @@ def test_suspending_an_account_ends_its_sessions(signup: Signup, admin: TestClie
     assert teacher.get("/api/v1/auth/me").status_code == 401
     login = teacher.post(LOGIN, json={"identifier": "teacher@example.com", "password": PASSWORD})
     assert login.status_code == 401
+
+
+def user_id(client: TestClient) -> str:
+    return str(client.get("/api/v1/auth/me").json()["user"]["id"])
+
+
+def test_an_admin_gives_a_temporary_password(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    teacher = signup("teacher")
+
+    response = admin.post(f"/api/v1/admin/users/{user_id(teacher)}/password")
+
+    assert response.status_code == 200, response.text
+    temporary = response.json()["password"]
+    assert len(temporary) >= 12
+    assert teacher.get("/api/v1/auth/me").status_code == 401  # les sessions ouvertes sont fermées
+    again = TestClient(app)
+    credentials = {"identifier": "teacher@example.com", "password": PASSWORD}
+    assert again.post(LOGIN, json=credentials).status_code == 401
+    assert again.post(LOGIN, json={**credentials, "password": temporary}).status_code == 200
+
+
+def test_temporary_passwords_respect_the_admin_hierarchy(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    teacher = signup("teacher")
+    helper = signup("parent", "helper@example.com")
+    with app.state.session_factory() as db:
+        db.query(User).filter(User.email == "helper@example.com").update({"role": "admin"})
+        db.commit()
+    boss = f"/api/v1/admin/users/{user_id(admin)}/password"
+
+    assert teacher.post(f"/api/v1/admin/users/{user_id(helper)}/password").status_code == 403
+    assert helper.post(boss).status_code == 403  # un admin ne touche pas au super administrateur
+    assert admin.post(boss).status_code == 403  # pour soi : « Mon compte »
+    assert helper.post(f"/api/v1/admin/users/{user_id(teacher)}/password").status_code == 200
+
+
+def test_the_server_command_recovers_a_locked_out_admin(
+    app: FastAPI, admin: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    engine = app.state.session_factory.kw["bind"]
+    monkeypatch.setattr(cli, "build_engine", lambda _: engine)
+    monkeypatch.setattr(cli.getpass, "getpass", lambda _: "Nouveau-secret-2026")
+    monkeypatch.setattr("sys.argv", ["edunova", "reset-password", "Admin@Example.com"])
+
+    assert cli.main() == 0
+
+    assert admin.get("/api/v1/auth/me").status_code == 401
+    credentials = {"identifier": "admin@example.com", "password": "Nouveau-secret-2026"}
+    assert TestClient(app).post(LOGIN, json=credentials).status_code == 200
+    monkeypatch.setattr("sys.argv", ["edunova", "reset-password", "nobody@example.com"])
+    assert cli.main() == 1

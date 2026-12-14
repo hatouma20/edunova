@@ -32,6 +32,10 @@ dc exec backend python -m app.cli create-admin <email> "<nom>"
 ```
 Avant `init-https.sh`, le site répond avec un certificat auto-signé provisoire.
 
+Mot de passe oublié : l'administrateur en crée un temporaire dans « Utilisateurs ». Si c'est le sien
+qui est perdu, le remplacer depuis le serveur (demandé deux fois, jamais affiché) :
+`dc exec backend python -m app.cli reset-password <e-mail>`
+
 ## Derrière un Caddy déjà en service
 Si un autre Caddy occupe déjà les ports 80 et 443, il assure HTTPS et EduNova ne publie aucun port
 (`compose.proxy.yaml`). Le site est protégé par mot de passe et non indexé : ce montage convient à un

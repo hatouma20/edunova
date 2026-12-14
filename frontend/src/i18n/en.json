@@ -62,7 +62,8 @@
     "role": "I am",
     "minorHint": "Under 18? Ask a parent to create your account.",
     "noAccount": "No account yet?",
-    "changePassword": "Change password"
+    "changePassword": "Change password",
+    "forgotPassword": "Forgot your password? Ask the administrator for a new one; a pupil under age asks their parent."
   },
   "roles": {
     "teacher": "Teacher",
@@ -195,7 +196,10 @@
     "noPending": "No profile to review.",
     "suspend": "Suspend",
     "activate": "Reactivate",
-    "suspended": "Suspended"
+    "suspended": "Suspended",
+    "resetPassword": "Temporary password",
+    "confirmReset": "Confirm: replace their password",
+    "temporaryPassword": "Temporary password, shown only once. Give it to the person, who should change it in “My account”:"
   },
   "notifications": {
     "empty": "No notification.",

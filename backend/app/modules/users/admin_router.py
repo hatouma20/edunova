@@ -8,7 +8,12 @@ from app.core.errors import ApiError
 from app.modules.users import service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ADMIN_ROLES, User
-from app.modules.users.schemas import UserOut, UserPage, UserStatusIn
+from app.modules.users.schemas import (
+    TemporaryPasswordOut,
+    UserOut,
+    UserPage,
+    UserStatusIn,
+)
 
 router = APIRouter(prefix="/admin/users", tags=["admin"])
 Admin = Annotated[User, Depends(require_role(*ADMIN_ROLES))]
@@ -41,15 +46,21 @@ def list_users(
     )
 
 
-@router.patch("/{user_id}")
-def set_status(
-    user_id: uuid.UUID, body: UserStatusIn, admin: Admin, request: Request, db: Db
-) -> UserOut:
+def manageable(db: Db, admin: User, user_id: uuid.UUID) -> User:
+    """Jamais soi-même ; un autre administrateur seulement pour le super administrateur."""
     user = db.get(User, user_id)
     if user is None:
         raise ApiError(404, "not_found", "User not found")
     if user.id == admin.id or (user.role in ADMIN_ROLES and admin.role != "super_admin"):
         raise ApiError(403, "forbidden", "You are not allowed to do this")
+    return user
+
+
+@router.patch("/{user_id}")
+def set_status(
+    user_id: uuid.UUID, body: UserStatusIn, admin: Admin, request: Request, db: Db
+) -> UserOut:
+    user = manageable(db, admin, user_id)
     user.is_active = body.is_active
     if not body.is_active:
         service.revoke_sessions(db, user.id)
@@ -57,3 +68,14 @@ def set_status(
     service.audit(db, action, admin.id, str(user.id))
     db.commit()
     return service.to_out(user, request.app.state.settings.adult_age)
+
+
+@router.post("/{user_id}/password")
+def reset_password(user_id: uuid.UUID, admin: Admin, db: Db) -> TemporaryPasswordOut:
+    """Il n'y a pas d'e-mail : l'administrateur transmet ce mot de passe, affiché une seule fois."""
+    user = manageable(db, admin, user_id)
+    password = service.temporary_password()
+    service.set_password(db, user, password)
+    service.audit(db, "admin.password_reset", admin.id, str(user.id))
+    db.commit()
+    return TemporaryPasswordOut(password=password)

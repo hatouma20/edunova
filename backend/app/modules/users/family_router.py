@@ -5,7 +5,6 @@ from fastapi import APIRouter, Depends, Request
 from sqlalchemy import select
 
 from app.core.errors import ApiError
-from app.core.security import hash_password
 from app.modules.users import service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ParentLink, User
@@ -63,7 +62,6 @@ def reset_child_password(
     child_id: uuid.UUID, body: PasswordResetIn, parent: Parent, db: Db
 ) -> None:
     child = own_child(db, parent, child_id)
-    child.password_hash = hash_password(body.new_password)
-    service.revoke_sessions(db, child.id)
+    service.set_password(db, child, body.new_password)
     service.audit(db, "family.child_password_reset", parent.id, str(child.id))
     db.commit()

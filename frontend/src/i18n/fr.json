@@ -62,7 +62,8 @@
     "role": "Je suis",
     "minorHint": "Moins de 18 ans ? Demandez à un parent de créer votre compte.",
     "noAccount": "Pas encore de compte ?",
-    "changePassword": "Changer le mot de passe"
+    "changePassword": "Changer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ? Demandez-en un nouveau à l’administrateur ; un élève mineur le demande à son parent."
   },
   "roles": {
     "teacher": "Enseignant",
@@ -195,7 +196,10 @@
     "noPending": "Aucun profil à valider.",
     "suspend": "Suspendre",
     "activate": "Réactiver",
-    "suspended": "Suspendu"
+    "suspended": "Suspendu",
+    "resetPassword": "Mot de passe temporaire",
+    "confirmReset": "Confirmer : remplacer son mot de passe",
+    "temporaryPassword": "Mot de passe temporaire, affiché une seule fois. Transmettez-le à la personne, qui le changera dans « Mon compte » :"
   },
   "notifications": {
     "empty": "Aucune notification.",

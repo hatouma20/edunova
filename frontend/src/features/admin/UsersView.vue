@@ -6,6 +6,7 @@ import type { User } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useAction, useLoad } from '../../lib/use'
+import { useAuthStore } from '../../stores/auth'
 
 const { t } = useI18n()
 const page = ref(1)
@@ -13,6 +14,18 @@ const { data, error, loading, reload } = useLoad(() =>
   api<{ items: User[]; total: number; page_size: number }>('GET', `/admin/users?page=${page.value}`),
 )
 const action = useAction()
+const auth = useAuthStore()
+// Deux clics : remplacer un mot de passe empêche la personne d'utiliser l'ancien.
+const asking = ref('')
+const temporary = ref({ id: '', password: '' })
+
+async function resetPassword(user: User) {
+  await action.run(async () => {
+    const { password } = await api<{ password: string }>('POST', `/admin/users/${user.id}/password`)
+    temporary.value = { id: user.id, password }
+  })
+  asking.value = ''
+}
 
 async function toggle(user: User) {
   const body = { is_active: !user.is_active }
@@ -35,7 +48,14 @@ function go(next: number) {
           {{ user.full_name }} · {{ user.email ?? user.username }} · {{ t(`roles.${user.role}`) }}
           <strong v-if="!user.is_active"> · {{ t('admin.suspended') }}</strong>
         </span>
-        <button class="btn-light" @click="toggle(user)">{{ t(user.is_active ? 'admin.suspend' : 'admin.activate') }}</button>
+        <span v-if="user.id !== auth.user?.id" class="flex flex-wrap gap-2">
+          <button v-if="asking === user.id" class="btn" :data-test="`confirm-reset-${user.id}`" :disabled="action.busy.value" @click="resetPassword(user)">{{ t('admin.confirmReset') }}</button>
+          <button v-else class="btn-light" :data-test="`reset-${user.id}`" @click="asking = user.id">{{ t('admin.resetPassword') }}</button>
+          <button class="btn-light" @click="toggle(user)">{{ t(user.is_active ? 'admin.suspend' : 'admin.activate') }}</button>
+        </span>
+        <p v-if="temporary.id === user.id" role="status" class="w-full rounded-lg bg-amber-50 p-3" data-test="temporary-password">
+          {{ t('admin.temporaryPassword') }} <code dir="ltr" class="select-all font-semibold">{{ temporary.password }}</code>
+        </p>
       </li>
     </ul>
     <div class="mt-4 flex justify-center gap-2">

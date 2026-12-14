@@ -50,6 +50,10 @@ class PasswordResetIn(BaseModel):
     new_password: Password
 
 
+class TemporaryPasswordOut(BaseModel):
+    password: str
+
+
 class ChildIn(BaseModel):
     full_name: FullName
     username: Username
