@@ -10,6 +10,8 @@ from app.core.errors import register_error_handlers
 from app.core.ratelimit import RateLimiter
 from app.modules.booking.router import router as booking_router
 from app.modules.catalog.router import router as catalog_router
+from app.modules.courses.router import router as courses_router
+from app.modules.courses.teacher_router import router as teacher_courses_router
 from app.modules.health.router import router as health_router
 from app.modules.notifications.router import router as notifications_router
 from app.modules.teachers.router import router as teachers_router
@@ -26,6 +28,8 @@ ROUTERS = (
     teachers_router,
     booking_router,
     notifications_router,
+    courses_router,
+    teacher_courses_router,
 )
 
 

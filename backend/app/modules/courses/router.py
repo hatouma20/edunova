@@ -1,0 +1,123 @@
+import uuid
+
+from fastapi import APIRouter, Request
+from sqlalchemy import select
+from sqlalchemy.dialects.postgresql import insert
+
+from app.core.errors import ApiError
+from app.modules.booking.service import resolve_student
+from app.modules.courses import service
+from app.modules.courses.models import Course, Enrollment, Lesson, LessonResult
+from app.modules.courses.schemas import (
+    Correction,
+    CourseOut,
+    EnrollIn,
+    LessonOut,
+    Progress,
+    PublicQuestion,
+    ResultOut,
+    SubmitIn,
+)
+from app.modules.users.deps import CurrentUser, Db
+from app.modules.users.models import ADMIN_ROLES, ParentLink, User
+
+router = APIRouter(tags=["courses"])
+NOT_FOUND = ApiError(404, "not_found", "Not found")
+
+
+@router.get("/courses")
+def catalogue(
+    db: Db, subject: str | None = None, level: str | None = None, language: str | None = None
+) -> list[CourseOut]:
+    filters = service.publicly_visible()
+    for column, value in ((Course.subject, subject), (Course.level, level)):
+        if value:
+            filters.append(column == value)
+    if language:
+        filters.append(Course.language == language)
+    return service.courses_out(db, *filters)
+
+
+@router.get("/courses/{course_id}")
+def course_outline(course_id: uuid.UUID, db: Db) -> CourseOut:
+    found = service.courses_out(db, Course.id == course_id, *service.publicly_visible())
+    if not found:
+        raise NOT_FOUND
+    return found[0]
+
+
+@router.post("/courses/{course_id}/enroll", status_code=204)
+def enroll(
+    course_id: uuid.UUID, body: EnrollIn, user: CurrentUser, request: Request, db: Db
+) -> None:
+    course_outline(course_id, db)
+    if user.role == "student" and body.student_id in (None, user.id):
+        student: User = user  # apprendre n'exige pas d'être majeur
+    else:
+        student = resolve_student(db, user, body.student_id, request.app.state.settings.adult_age)
+    db.execute(
+        insert(Enrollment)
+        .values(course_id=course_id, student_id=student.id)
+        .on_conflict_do_nothing()
+    )
+    db.commit()
+
+
+@router.get("/my/courses")
+def followed_courses(user: CurrentUser, db: Db) -> list[Progress]:
+    if user.role == "parent":
+        children = select(ParentLink.child_id).where(ParentLink.parent_id == user.id)
+        return service.progress(db, Enrollment.student_id.in_(children))
+    return service.progress(db, Enrollment.student_id == user.id)
+
+
+def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
+    """Élève inscrit, auteur du cours ou administrateur. Sinon la leçon « n'existe pas »."""
+    lesson = db.get(Lesson, lesson_id)
+    course = db.get(Course, lesson.course_id) if lesson else None
+    if lesson is None or course is None:
+        raise NOT_FOUND
+    if course.teacher_id == user.id or user.role in ADMIN_ROLES:
+        return lesson
+    if course.status == "published" and service.is_enrolled(db, course.id, user.id):
+        return lesson
+    raise NOT_FOUND
+
+
+@router.get("/lessons/{lesson_id}")
+def read_lesson(lesson_id: uuid.UUID, user: CurrentUser, db: Db) -> LessonOut:
+    lesson = readable_lesson(db, user, lesson_id)
+    return LessonOut(
+        id=lesson.id,
+        course_id=lesson.course_id,
+        title=lesson.title,
+        content=lesson.content,
+        video_url=lesson.video_url,
+        questions=[PublicQuestion(prompt=q.prompt, choices=q.choices) for q in lesson.questions],
+    )
+
+
+@router.post("/lessons/{lesson_id}/submit")
+def submit(lesson_id: uuid.UUID, body: SubmitIn, user: CurrentUser, db: Db) -> ResultOut:
+    """Correction déterministe : aucune IA n'intervient."""
+    lesson = readable_lesson(db, user, lesson_id)
+    if len(body.answers) != len(lesson.questions):
+        raise ApiError(422, "validation_error", "Answer every question")
+    corrections = [
+        Correction(correct=given == q.answer, answer=q.answer, explanation=q.explanation)
+        for q, given in zip(lesson.questions, body.answers, strict=True)
+    ]
+    score, total = sum(c.correct for c in corrections), len(corrections)
+    if service.is_enrolled(db, lesson.course_id, user.id):
+        statement = insert(LessonResult).values(
+            lesson_id=lesson.id, student_id=user.id, score=score, total=total
+        )
+        db.execute(
+            statement.on_conflict_do_update(
+                index_elements=["lesson_id", "student_id"],
+                set_={"score": score, "total": total},
+                where=LessonResult.score < score,
+            )
+        )
+        db.commit()
+    return ResultOut(score=score, total=total, corrections=corrections)
