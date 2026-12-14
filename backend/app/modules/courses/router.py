@@ -79,7 +79,9 @@ def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
         raise NOT_FOUND
     if course.teacher_id == user.id or user.role in ADMIN_ROLES:
         return lesson
-    if course.status == "published" and service.is_enrolled(db, course.id, user.id):
+    teacher = db.get(User, course.teacher_id)
+    available = course.status == "published" and teacher is not None and teacher.is_active
+    if available and service.is_enrolled(db, course.id, user.id):
         return lesson
     raise NOT_FOUND
 

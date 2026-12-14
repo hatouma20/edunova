@@ -131,3 +131,14 @@ def test_sample_courses_are_loaded_as_drafts_to_review(
     assert created == len(courses) >= 3
     assert {c["status"] for c in courses} == {"draft"}
     assert "ar" in {c["language"] for c in courses}
+
+
+def test_a_suspended_teachers_lessons_are_closed(signup: Signup, admin: TestClient) -> None:
+    teacher, teacher_id = approved_teacher(signup, admin)
+    course_id, lesson_id = published_course(teacher)
+    student = signup("student")
+    student.post(f"/api/v1/courses/{course_id}/enroll", json={})
+
+    admin.patch(f"/api/v1/admin/users/{teacher_id}", json={"is_active": False})
+
+    assert student.get(f"/api/v1/lessons/{lesson_id}").status_code == 404
