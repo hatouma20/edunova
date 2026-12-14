@@ -10,11 +10,11 @@ type Reply = unknown | ((body: unknown) => unknown)
 
 /** Faux serveur : « MÉTHODE /chemin » → réponse JSON. Une route absente répond 404. */
 export function fakeApi(routes: Record<string, Reply>) {
-  const calls: { key: string; body: unknown; headers: Record<string, string> }[] = []
+  const calls: { key: string; url: string; body: unknown; headers: Record<string, string> }[] = []
   vi.stubGlobal('fetch', async (url: string, init: RequestInit = {}) => {
     const key = `${init.method ?? 'GET'} ${url.split('?')[0].replace('/api/v1', '')}`
     const body = init.body ? JSON.parse(init.body as string) : undefined
-    calls.push({ key, body, headers: (init.headers ?? {}) as Record<string, string> })
+    calls.push({ key, url, body, headers: (init.headers ?? {}) as Record<string, string> })
     if (!(key in routes)) {
       const status = key === 'GET /auth/me' ? 401 : 404
       return new Response(JSON.stringify({ error: { code: 'not_found' } }), { status })

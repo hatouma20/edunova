@@ -8,16 +8,23 @@ from app.modules.courses.schemas import CourseOut, LessonTitle, Progress
 from app.modules.teachers.models import TeacherProfile
 from app.modules.users.models import User
 
+PAGE_SIZE = 24  # catalogue public ; l'écran affiche « suivant » quand la page est pleine
 
-def courses_out(db: Session, *filters: ColumnElement[bool]) -> list[CourseOut]:
-    rows = db.execute(
+
+def courses_out(
+    db: Session, *filters: ColumnElement[bool], page: int | None = None
+) -> list[CourseOut]:
+    """Toutes les lignes, ou seulement la page demandée."""
+    query = (
         select(Course, User.full_name)
         .join(User, User.id == Course.teacher_id)
         .where(*filters)
         .options(selectinload(Course.lessons))
         .order_by(Course.created_at.desc(), Course.id)
-        .limit(100)
     )
+    if page is not None:
+        query = query.offset((page - 1) * PAGE_SIZE).limit(PAGE_SIZE)
+    rows = db.execute(query)
     return [
         CourseOut(
             id=course.id,

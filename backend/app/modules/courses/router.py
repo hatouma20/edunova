@@ -1,6 +1,7 @@
 import uuid
+from typing import Annotated
 
-from fastapi import APIRouter, Request
+from fastapi import APIRouter, Query, Request
 from sqlalchemy import select
 from sqlalchemy.dialects.postgresql import insert
 
@@ -27,7 +28,11 @@ NOT_FOUND = ApiError(404, "not_found", "Not found")
 
 @router.get("/courses")
 def catalogue(
-    db: Db, subject: str | None = None, level: str | None = None, language: str | None = None
+    db: Db,
+    subject: str | None = None,
+    level: str | None = None,
+    language: str | None = None,
+    page: Annotated[int, Query(ge=1, le=10_000)] = 1,
 ) -> list[CourseOut]:
     filters = service.publicly_visible()
     for column, value in ((Course.subject, subject), (Course.level, level)):
@@ -35,7 +40,7 @@ def catalogue(
             filters.append(column == value)
     if language:
         filters.append(Course.language == language)
-    return service.courses_out(db, *filters)
+    return service.courses_out(db, *filters, page=page)
 
 
 @router.get("/courses/{course_id}")
