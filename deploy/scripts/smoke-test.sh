@@ -29,6 +29,11 @@ trap cleanup EXIT
 compose up -d --build --wait --quiet-pull || fail "la pile ne démarre pas"
 ok "les services sont sains"
 
+# La sauvegarde faite au premier démarrage, avant toute action, doit déjà contenir le schéma.
+compose exec -T backup sh /scripts/verify-restore.sh > /dev/null 2>&1 ||
+  fail "la sauvegarde faite au démarrage est inutilisable"
+ok "première sauvegarde exploitable"
+
 [ "$(get -o /dev/null -w '%{http_code} %{redirect_url}' $http/my/courses)" = "301 https://localhost/my/courses" ] ||
   fail "HTTP ne redirige pas vers HTTPS"
 ok "HTTP redirige vers HTTPS"
@@ -105,6 +110,10 @@ compose exec -T backup sh /scripts/backup.sh > /dev/null || fail "la sauvegarde 
 dump=$(compose exec -T backup sh -c 'cd /backups && ls -1 edunova-*.dump | tail -n 1')
 grep -q '20 compte' <<< "$(compose exec -T backup sh /scripts/verify-restore.sh)" ||
   fail "la sauvegarde ne se restaure pas"
+# « La dernière » est la plus récente, quel que soit son préfixe.
+compose exec -T backup sh /scripts/backup.sh avant-maj > /dev/null || fail "la sauvegarde échoue"
+grep -q 'avant-maj' <<< "$(compose exec -T backup sh /scripts/verify-restore.sh)" ||
+  fail "la vérification n'a pas pris la sauvegarde la plus récente"
 ok "sauvegarde relue dans une base temporaire"
 
 compose exec -T db psql -U edunova -d edunova -qc 'delete from users'

@@ -2,7 +2,7 @@
 # Restaure une sauvegarde (la dernière par défaut) dans une base temporaire, puis la supprime.
 # La base en service n'est pas touchée.
 set -eu
-dump=${1:-$(ls -1 /backups/edunova-*.dump | tail -n 1)}
+dump=${1:-$(ls -1t /backups/*.dump | head -n 1)}
 check=edunova_restore_check
 
 dropdb --if-exists "$check"
