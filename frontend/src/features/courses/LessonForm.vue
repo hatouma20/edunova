@@ -1,6 +1,9 @@
 <script setup lang="ts">
-import { reactive } from 'vue'
+import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { api } from '../../api/client'
+import ErrorMessage from '../../components/ErrorMessage.vue'
+import { useAction } from '../../lib/use'
 
 export interface LessonData {
   title: string
@@ -9,18 +12,34 @@ export interface LessonData {
   questions: { prompt: string; choices: string[]; answer: number; explanation: string }[]
 }
 
-const props = defineProps<{ lesson?: LessonData }>()
+/** `draftFor` : cours pour lequel l'assistant local peut proposer des questions. */
+const props = defineProps<{ lesson?: LessonData; draftFor?: string }>()
 const emit = defineEmits<{ save: [body: LessonData] }>()
 const { t } = useI18n()
+const drafting = useAction()
+const drafted = ref(false)
+// Saisie : un choix par ligne, réponse numérotée à partir de 1.
+function toFields(q: LessonData['questions'][number]) {
+  return { ...q, choices: q.choices.join('\n'), answer: q.answer + 1 }
+}
 const form = reactive({
   title: props.lesson?.title ?? '',
   content: props.lesson?.content ?? '',
   video_url: props.lesson?.video_url ?? '',
-  // Saisie : un choix par ligne, réponse numérotée à partir de 1.
-  questions: (props.lesson?.questions ?? []).map((q) => ({ ...q, choices: q.choices.join('\n'), answer: q.answer + 1 })),
+  questions: (props.lesson?.questions ?? []).map(toFields),
 })
 
 const add = () => form.questions.push({ prompt: '', choices: '', answer: 1, explanation: '' })
+
+/** Les propositions rejoignent le formulaire : rien n'est enregistré sans l'enseignant. */
+async function draft() {
+  await drafting.run(async () => {
+    const body = { title: form.title, content: form.content }
+    const { questions } = await api<Pick<LessonData, 'questions'>>('POST', `/teacher/courses/${props.draftFor}/quiz-draft`, body)
+    form.questions.push(...questions.map(toFields))
+    drafted.value = true
+  })
+}
 
 function save() {
   emit('save', {
@@ -37,7 +56,7 @@ function save() {
 </script>
 
 <template>
-  <form class="flex flex-col gap-3" @submit.prevent="save">
+  <form class="flex flex-col gap-3" data-test="lesson-form" @submit.prevent="save">
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
     <label class="field">{{ t('courses.content') }}<textarea v-model="form.content" class="input" dir="auto" rows="8" required maxlength="20000" /></label>
     <label class="field">{{ t('profile.videoUrl') }}<input v-model="form.video_url" type="url" pattern="https://.*" class="input" /></label>
@@ -49,7 +68,20 @@ function save() {
       <label class="field">{{ t('courses.explanation') }}<input v-model="question.explanation" class="input" dir="auto" maxlength="2000" /></label>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
+    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">{{ t('assistant.review') }}</p>
+    <p v-if="drafting.busy.value" role="status" class="text-sm text-slate-600">{{ t('assistant.wait') }}</p>
+    <ErrorMessage :code="drafting.error.value" />
     <div class="flex flex-wrap gap-2">
+      <button
+        v-if="draftFor"
+        type="button"
+        class="btn-light"
+        data-test="draft-quiz"
+        :disabled="drafting.busy.value || form.title.trim().length < 3 || form.content.trim().length < 20"
+        @click="draft"
+      >
+        {{ t('assistant.draft') }}
+      </button>
       <button type="button" class="btn-light" @click="add">{{ t('courses.addQuestion') }}</button>
       <button class="btn">{{ t('common.save') }}</button>
     </div>

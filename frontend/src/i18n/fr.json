@@ -110,7 +110,10 @@
     "not_a_pdf": "Seuls les fichiers PDF sont acceptés.",
     "file_too_large": "Ce fichier dépasse 5 Mo.",
     "too_many_files": "Cette leçon a déjà 3 fichiers.",
-    "quota_exceeded": "Votre espace de stockage est plein."
+    "quota_exceeded": "Votre espace de stockage est plein.",
+    "ai_unavailable": "L’assistant n’est pas disponible pour le moment.",
+    "ai_busy": "L’assistant travaille déjà : réessayez dans quelques minutes.",
+    "ai_unusable": "L’assistant n’a produit aucune question exploitable. Réessayez."
   },
   "teachers": {
     "subject": "Matière",
@@ -323,5 +326,10 @@
     "hidden": "Carte {number}, cachée",
     "complete": "Plateau terminé en {moves} coups",
     "check": "Valider"
+  },
+  "assistant": {
+    "draft": "Proposer des questions (assistant IA)",
+    "wait": "L’assistant rédige… cela peut prendre quelques minutes.",
+    "review": "Questions proposées par une IA : relisez chaque question et sa réponse avant d’enregistrer."
   }
 }

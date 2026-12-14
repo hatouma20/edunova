@@ -8,6 +8,7 @@ from app.core.config import Settings
 from app.core.db import build_engine
 from app.core.errors import register_error_handlers
 from app.core.ratelimit import RateLimiter
+from app.modules.ai.router import router as ai_router
 from app.modules.assessments.router import router as assessments_router
 from app.modules.assessments.teacher_router import router as teacher_assessments_router
 from app.modules.booking.router import router as booking_router
@@ -42,6 +43,7 @@ ROUTERS = (
     assessments_router,
     teacher_assessments_router,
     rewards_router,
+    ai_router,
 )
 
 

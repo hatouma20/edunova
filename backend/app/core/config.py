@@ -18,3 +18,6 @@ class Settings(BaseSettings):
     login_max_attempts: int = 5
     login_window_seconds: int = 900
     registrations_per_hour: int = 20
+    # Assistant local (llama.cpp). Vide : désactivé, le reste de l'application fonctionne sans.
+    ai_url: str = ""
+    ai_timeout_seconds: int = 280

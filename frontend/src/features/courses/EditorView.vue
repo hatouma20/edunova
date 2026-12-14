@@ -29,6 +29,8 @@ const { data, error, loading, reload } = useLoad(async () => {
   return { course: courses.find((c) => c.id === id)!, students, assessments }
 })
 const action = useAction()
+// Sans assistant (ou s'il répond mal), l'éditeur reste entièrement utilisable.
+const assistant = useLoad(() => api<{ enabled: boolean }>('GET', '/teacher/ai'))
 
 async function act(method: string, path: string, body?: unknown) {
   if (!(await action.run(() => api(method, path, body)))) return false
@@ -84,7 +86,7 @@ async function remove() {
         </li>
       </ol>
       <h3 class="mt-4 mb-2 font-semibold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
-      <LessonForm :key="formKey" :lesson="editing?.data" @save="saveLesson" />
+      <LessonForm :key="formKey" :lesson="editing?.data" :draft-for="assistant.data.value?.enabled ? id : undefined" @save="saveLesson" />
       <LessonFiles v-if="editing" :key="editing.id" :files="editing.data.attachments" :upload-to="editing.id" />
       <p v-else class="mt-2 text-sm text-slate-500">{{ t('courses.saveFirst') }}</p>
 

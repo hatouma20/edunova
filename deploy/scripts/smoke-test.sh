@@ -9,7 +9,7 @@ export DOMAIN=localhost HTTP_PORT=8080 HTTPS_PORT=8443 BACKUP_DIR=./.smoke/backu
 export POSTGRES_PASSWORD="smoke$RANDOM$RANDOM" ENV_FILE=.smoke/env
 
 mkdir -p "$BACKUP_DIR"
-: > "$ENV_FILE"
+echo "AI_URL=http://fake-model:8080" > "$ENV_FILE"
 
 # MSYS_NO_PATHCONV : sous Git Bash, ne pas réécrire les chemins destinés aux conteneurs.
 compose() { MSYS_NO_PATHCONV=1 docker compose -f compose.prod.yaml --env-file "$ENV_FILE" "$@"; }
@@ -21,6 +21,7 @@ ok() { echo "ok : $1"; }
 fail() { echo "ÉCHEC : $1" >&2; compose logs --tail 30 >&2 || true; exit 1; }
 cleanup() {
   [ "${KEEP:-}" = 1 ] && return
+  docker rm -f edunova-smoke-model > /dev/null 2>&1 || true
   compose down -v --remove-orphans > /dev/null 2>&1 || true
   rm -rf .smoke
 }
@@ -98,6 +99,31 @@ download || fail "le PDF téléchargé diffère de celui envoyé"
 head -c 7000000 /dev/zero > .smoke/trop-gros.pdf
 [ "$(send .smoke/trop-gros.pdf -o /dev/null -w '%{http_code}')" = 413 ] || fail "un fichier de 7 Mo est accepté"
 ok "PDF envoyé, relu à l'identique, et trop gros refusé"
+
+# Sur processeur, une génération dépasse la minute : un faux modèle répond après 70 secondes.
+docker run -d --name edunova-smoke-model --network "${COMPOSE_PROJECT_NAME}_app" --network-alias fake-model \
+  "${COMPOSE_PROJECT_NAME}-backend" python -c '
+import json, time
+from http.server import BaseHTTPRequestHandler, HTTPServer
+question = {"prompt": "1 + 1 ?", "choices": ["2", "3", "4"], "answer": 0, "explanation": ""}
+body = json.dumps({"choices": [{"message": {"content": json.dumps({"questions": [question]})}}]}).encode()
+class Model(BaseHTTPRequestHandler):
+    def do_POST(self):
+        self.rfile.read(int(self.headers["Content-Length"]))
+        time.sleep(70)
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(body)
+HTTPServer(("0.0.0.0", 8080), Model).serve_forever()
+' > /dev/null
+for i in $(seq 1 30); do
+  compose exec -T backend python -c 'import socket; socket.create_connection(("fake-model", 8080), 2)' 2> /dev/null && break
+  sleep 1
+done
+draft=$(json --max-time 150 -d '{"title":"Essai","content":"Une lecon assez longue pour etre envoyee."}' \
+  $https/api/v1/teacher/courses/$course/quiz-draft)
+grep -q '"questions"' <<< "$draft" || fail "une génération de plus d'une minute est coupée : $draft"
+ok "génération lente menée à son terme"
 
 # 20 inscriptions par heure et par adresse : un X-Forwarded-For inventé ne doit pas y échapper.
 for i in $(seq 2 19); do register "$i" > /dev/null; done
