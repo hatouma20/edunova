@@ -134,6 +134,7 @@ export function createAppRouter(history: RouterHistory, pinia: Pinia) {
   router.beforeEach(async (to) => {
     const auth = useAuthStore(pinia)
     await auth.ensureLoaded()
+    if (auth.user?.must_change_password && to.path !== '/account') return '/account'
     if (!to.meta.auth) return true
     if (!auth.user) return { path: '/login', query: { next: to.fullPath } }
     return !to.meta.roles || to.meta.roles.includes(auth.user.role) ? true : '/'

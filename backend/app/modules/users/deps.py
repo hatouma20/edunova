@@ -15,6 +15,12 @@ from app.modules.users.models import AuthSession, User
 
 SESSION_COOKIE = "edunova_session"
 SAFE_METHODS = {"GET", "HEAD", "OPTIONS"}
+# Seules routes ouvertes tant qu'un mot de passe temporaire n'a pas été remplacé.
+ALLOWED_WITH_TEMPORARY_PASSWORD = {
+    "/api/v1/auth/me",
+    "/api/v1/auth/password",
+    "/api/v1/auth/logout",
+}
 
 Db = Annotated[Session, Depends(get_db)]
 
@@ -45,6 +51,8 @@ def current_auth(request: Request, db: Db) -> Auth:
         sent = request.headers.get("X-CSRF-Token", "")
         if not secrets.compare_digest(sent.encode(), session.csrf_token.encode()):
             raise ApiError(403, "csrf_failed", "Missing or invalid CSRF token")
+    if user.must_change_password and request.url.path not in ALLOWED_WITH_TEMPORARY_PASSWORD:
+        raise ApiError(403, "password_change_required", "Choose a new password first")
     return Auth(user=user, session=session)
 
 

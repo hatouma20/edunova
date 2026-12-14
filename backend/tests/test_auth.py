@@ -25,7 +25,7 @@ def test_register_signs_in_with_a_protected_cookie(client: TestClient) -> None:
 
     assert response.status_code == 201
     assert response.json()["user"]["email"] == "amal@example.com"
-    assert "password" not in response.text
+    assert not any(secret in response.text for secret in (PASSWORD, "password_hash", "argon2"))
     cookie = response.headers["set-cookie"].lower()
     assert "httponly" in cookie and "samesite=lax" in cookie
     assert client.get(ME).json()["user"]["role"] == "parent"

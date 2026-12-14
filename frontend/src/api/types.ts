@@ -9,6 +9,7 @@ export interface User {
   locale: string
   is_active: boolean
   is_minor: boolean
+  must_change_password?: boolean
 }
 
 export interface Session {

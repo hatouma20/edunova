@@ -28,6 +28,7 @@ def to_out(user: User, adult_age: int) -> UserOut:
         locale=user.locale,
         is_active=user.is_active,
         is_minor=user.birth_date is not None and age_of(user.birth_date) < adult_age,
+        must_change_password=user.must_change_password,
     )
 
 
@@ -63,6 +64,7 @@ def temporary_password() -> str:
 def set_password(db: Session, user: User, password: str) -> None:
     """Remplace un mot de passe oublié et ferme toutes les sessions, sans valider."""
     user.password_hash = hash_password(password)
+    user.must_change_password = False
     revoke_sessions(db, user.id)
 
 

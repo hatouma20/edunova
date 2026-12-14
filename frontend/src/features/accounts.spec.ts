@@ -13,6 +13,26 @@ const user = (id: string, full_name: string, role: string) => ({
 })
 
 describe('forgotten password', () => {
+  it('keeps the person on their account until the temporary password is replaced', async () => {
+    fakeApi({
+      'GET /auth/me': session('student', { must_change_password: true }),
+      'POST /auth/password': () => new Response(null, { status: 204 }),
+    })
+    const { wrapper, router } = await visit('/my/courses')
+
+    expect(router.currentRoute.value.path).toBe('/account')
+    expect(wrapper.text()).toContain('temporary password')
+
+    const [current, next] = wrapper.findAll('input[type="password"]')
+    await current.setValue('abcd2345efgh')
+    await next.setValue('Mon-nouveau-secret-1')
+    await wrapper.get('main form').trigger('submit')
+    await settle()
+
+    await router.push('/games')
+    expect(router.currentRoute.value.path).toBe('/games')
+  })
+
   it('tells the person who to ask', async () => {
     fakeApi({})
     const { wrapper } = await visit('/login')

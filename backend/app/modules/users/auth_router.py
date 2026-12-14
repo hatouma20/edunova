@@ -103,7 +103,10 @@ def change_password(body: PasswordChangeIn, auth: CurrentAuth, request: Request,
     if not verify_password(auth.user.password_hash, body.current_password):
         limiter.hit(key)
         raise ApiError(403, "invalid_credentials", "Wrong current password")
+    if body.new_password == body.current_password:
+        raise ApiError(422, "password_unchanged", "Choose a different password")
     auth.user.password_hash = hash_password(body.new_password)
+    auth.user.must_change_password = False
     service.revoke_sessions(db, auth.user.id, keep=auth.session.id)
     service.audit(db, "user.password_changed", auth.user.id, ip=client_ip(request))
     db.commit()

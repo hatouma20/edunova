@@ -63,7 +63,8 @@
     "minorHint": "Under 18? Ask a parent to create your account.",
     "noAccount": "No account yet?",
     "changePassword": "Change password",
-    "forgotPassword": "Forgot your password? Ask the administrator for a new one; a pupil under age asks their parent."
+    "forgotPassword": "Forgot your password? Ask the administrator for a new one; a pupil under age asks their parent.",
+    "mustChangePassword": "Choose a new password to continue. The temporary password is your current password."
   },
   "roles": {
     "teacher": "Teacher",
@@ -114,7 +115,9 @@
     "quota_exceeded": "Your storage space is full.",
     "ai_unavailable": "The assistant is not available right now.",
     "ai_busy": "The assistant is already working: try again in a few minutes.",
-    "ai_unusable": "The assistant produced no usable question. Try again."
+    "ai_unusable": "The assistant produced no usable question. Try again.",
+    "password_unchanged": "Choose a different password.",
+    "password_change_required": "Change your temporary password first."
   },
   "teachers": {
     "subject": "Subject",

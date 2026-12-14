@@ -71,6 +71,7 @@ class UserOut(BaseModel):
     locale: str
     is_active: bool
     is_minor: bool
+    must_change_password: bool
 
 
 class SessionOut(BaseModel):

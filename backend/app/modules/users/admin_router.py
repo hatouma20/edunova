@@ -76,6 +76,7 @@ def reset_password(user_id: uuid.UUID, admin: Admin, db: Db) -> TemporaryPasswor
     user = manageable(db, admin, user_id)
     password = service.temporary_password()
     service.set_password(db, user, password)
+    user.must_change_password = True
     service.audit(db, "admin.password_reset", admin.id, str(user.id))
     db.commit()
     return TemporaryPasswordOut(password=password)

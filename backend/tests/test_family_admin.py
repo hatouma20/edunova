@@ -124,3 +124,32 @@ def test_the_server_command_recovers_a_locked_out_admin(
     assert TestClient(app).post(LOGIN, json=credentials).status_code == 200
     monkeypatch.setattr("sys.argv", ["edunova", "reset-password", "nobody@example.com"])
     assert cli.main() == 1
+
+
+def test_a_temporary_password_only_serves_to_choose_a_new_one(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    teacher_id = user_id(signup("teacher"))
+    temporary = admin.post(f"/api/v1/admin/users/{teacher_id}/password").json()["password"]
+    client = TestClient(app)
+    signed_in = client.post(
+        LOGIN, json={"identifier": "teacher@example.com", "password": temporary}
+    ).json()
+    client.headers["X-CSRF-Token"] = signed_in["csrf_token"]
+
+    assert signed_in["user"]["must_change_password"] is True
+    blocked = client.get("/api/v1/teacher/courses")
+    assert (blocked.status_code, blocked.json()["error"]["code"]) == (
+        403,
+        "password_change_required",
+    )
+    same = {"current_password": temporary, "new_password": temporary}
+    assert client.post("/api/v1/auth/password", json=same).json()["error"]["code"] == (
+        "password_unchanged"
+    )
+
+    chosen = {"current_password": temporary, "new_password": "Mon-nouveau-secret-1"}
+    assert client.post("/api/v1/auth/password", json=chosen).status_code == 204
+
+    assert client.get("/api/v1/auth/me").json()["user"]["must_change_password"] is False
+    assert client.get("/api/v1/teacher/courses").status_code == 200

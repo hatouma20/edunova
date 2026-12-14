@@ -63,7 +63,8 @@
     "minorHint": "Moins de 18 ans ? Demandez à un parent de créer votre compte.",
     "noAccount": "Pas encore de compte ?",
     "changePassword": "Changer le mot de passe",
-    "forgotPassword": "Mot de passe oublié ? Demandez-en un nouveau à l’administrateur ; un élève mineur le demande à son parent."
+    "forgotPassword": "Mot de passe oublié ? Demandez-en un nouveau à l’administrateur ; un élève mineur le demande à son parent.",
+    "mustChangePassword": "Choisissez un nouveau mot de passe pour continuer. Le mot de passe temporaire est votre mot de passe actuel."
   },
   "roles": {
     "teacher": "Enseignant",
@@ -114,7 +115,9 @@
     "quota_exceeded": "Votre espace de stockage est plein.",
     "ai_unavailable": "L’assistant n’est pas disponible pour le moment.",
     "ai_busy": "L’assistant travaille déjà : réessayez dans quelques minutes.",
-    "ai_unusable": "L’assistant n’a produit aucune question exploitable. Réessayez."
+    "ai_unusable": "L’assistant n’a produit aucune question exploitable. Réessayez.",
+    "password_unchanged": "Choisissez un mot de passe différent.",
+    "password_change_required": "Changez d’abord votre mot de passe temporaire."
   },
   "teachers": {
     "subject": "Matière",

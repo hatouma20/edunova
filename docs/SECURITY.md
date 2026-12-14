@@ -38,8 +38,8 @@
 ## Limites connues (à traiter avant la mise en ligne)
 - La date de naissance et le lien de parenté sont déclaratifs, et aucun e-mail n'est vérifié.
 - Mot de passe oublié : pas d'e-mail. L'administrateur crée un mot de passe temporaire (journalisé,
-  sessions fermées) et doit vérifier lui-même l'identité du demandeur. Il peut ainsi entrer dans le
-  compte, et rien n'oblige encore la personne à changer ce mot de passe.
+  sessions fermées) et doit vérifier lui-même l'identité du demandeur. Il pourrait entrer dans le
+  compte avec ; la personne doit le remplacer avant de pouvoir faire quoi que ce soit.
 - Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
 - **Les PDF joints ne sont ni analysés par un antivirus ni relus** : la vérification de la signature
   n'empêche pas un PDF piégé ou inapproprié. Ajouter une analyse ou une relecture avant d'ouvrir aux
