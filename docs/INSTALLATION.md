@@ -1,0 +1,24 @@
+# Installation (développement)
+
+Prérequis : Docker avec Compose, Node 24. Python 3.13 sur le poste est facultatif.
+
+```bash
+cp .env.example .env          # puis remplacer le mot de passe aux deux endroits
+docker compose up -d --build --wait
+cd frontend && npm ci && npm run dev
+```
+
+- Application : http://localhost:5173
+- Documentation de l'API : http://localhost:8000/api/docs
+- PostgreSQL : 127.0.0.1:5435
+
+Arrêt : `docker compose stop`. Les données restent dans le volume `edunova_db_data`.
+
+## Dépendances du backend
+Les versions sont figées dans `backend/requirements.lock`. Pour les mettre à jour : supprimer le
+fichier, reconstruire, puis le régénérer et relancer les tests.
+
+```bash
+docker compose build backend
+docker compose run --rm --no-deps -T backend pip freeze --exclude edunova-backend > backend/requirements.lock
+```

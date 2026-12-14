@@ -4,7 +4,11 @@ Plateforme éducative SaaS pour les élèves, les enseignants et les parents : m
 
 ## État du projet
 
-En phase de préparation. **Aucune fonctionnalité n'est encore implémentée.**
+Socle technique en place (API, base de données, interface FR/EN). **Aucune fonctionnalité métier n'est encore implémentée.**
+
+## Démarrer
+
+Voir [l'installation](docs/INSTALLATION.md), [l'architecture](docs/ARCHITECTURE.md) et [les tests](docs/TESTING.md).
 
 ## Cible technique
 
