@@ -88,7 +88,8 @@ Pour le retirer : supprimer ces deux lignes, puis `dc --profile ai rm -sf ai && 
 
 ## E-mails : mot de passe oublié (facultatif)
 Sans configuration, la page de connexion invite à s'adresser à l'administrateur. Avec un serveur
-SMTP (le vôtre ou celui d'un fournisseur), elle propose un lien à usage unique, valable 30 minutes.
+SMTP (le vôtre ou celui d'un fournisseur), elle propose un lien à usage unique, valable 30 minutes. Il n'est envoyé qu'aux adresses confirmées :
+un message part à l'inscription ; les comptes plus anciens le demandent depuis « Mon compte ».
 
 Renseigner `SMTP_HOST`, `SMTP_FROM` et, selon le fournisseur, `SMTP_USER`, `SMTP_PASSWORD`,
 `SMTP_PORT`, `SMTP_SECURITY` (`starttls` par défaut, ou `ssl`) dans `.env.prod`, puis ajouter

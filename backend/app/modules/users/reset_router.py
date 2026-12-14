@@ -62,7 +62,13 @@ def send_link(factory: sessionmaker[Session], settings: Settings, email: str) ->
     with factory() as db:
         user = db.scalar(
             select(User)
-            .where(User.email == email, User.is_active, User.role.not_in(ADMIN_ROLES))
+            .where(
+                User.email == email,
+                # Une adresse jamais confirmée est peut-être celle d'un inconnu.
+                User.email_verified_at.is_not(None),
+                User.is_active,
+                User.role.not_in(ADMIN_ROLES),
+            )
             .with_for_update()
         )
         if user is None:

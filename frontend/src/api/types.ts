@@ -10,6 +10,7 @@ export interface User {
   is_active: boolean
   is_minor: boolean
   must_change_password?: boolean
+  email_verified?: boolean
 }
 
 export interface Session {

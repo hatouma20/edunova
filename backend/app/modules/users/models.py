@@ -24,6 +24,8 @@ class User(Base):
     role: Mapped[str] = mapped_column(String(20), index=True)
     birth_date: Mapped[date | None]
     locale: Mapped[str] = mapped_column(String(2), default="fr")
+    # Vide tant que la personne n'a pas confirmé, connectée, le lien reçu à cette adresse.
+    email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     is_active: Mapped[bool] = mapped_column(default=True)
     # Vrai tant qu'un mot de passe temporaire, connu de l'administrateur, n'a pas été remplacé.
     must_change_password: Mapped[bool] = mapped_column(default=False, server_default=false())
@@ -47,6 +49,18 @@ class PasswordReset(Base):
     """Au plus un lien en attente par personne ; seule l'empreinte du jeton est gardée."""
 
     __tablename__ = "password_resets"
+
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    token_hash: Mapped[str] = mapped_column(String(64), unique=True)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+
+
+class EmailVerification(Base):
+    """Au plus un lien de confirmation en attente par personne."""
+
+    __tablename__ = "email_verifications"
 
     user_id: Mapped[uuid.UUID] = mapped_column(
         ForeignKey("users.id", ondelete="CASCADE"), primary_key=True

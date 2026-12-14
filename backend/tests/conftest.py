@@ -10,12 +10,18 @@ from fastapi import FastAPI
 from fastapi.testclient import TestClient
 from sqlalchemy import create_engine, make_url, text
 
+from app.core import mail
 from app.core.config import Settings
 from app.core.db import Base
 from app.main import create_app
 
 PASSWORD = "Tr3s-long-secret"
 ROOT = Path(__file__).resolve().parents[1]
+MAIL = {
+    "smtp_host": "smtp.example.com",
+    "smtp_from": "EduNova <no-reply@edunova.example>",
+    "public_url": "https://edunova.example/",
+}
 
 
 @pytest.fixture(scope="session")
@@ -58,6 +64,15 @@ def app(test_database_url: str) -> Iterator[FastAPI]:
 @pytest.fixture
 def client(app: FastAPI) -> TestClient:
     return TestClient(app)
+
+
+@pytest.fixture
+def outbox(app: FastAPI, monkeypatch: pytest.MonkeyPatch) -> list[tuple[str, str, str]]:
+    """Active l'envoi d'e-mails et retient les messages : (destinataire, sujet, texte)."""
+    app.state.settings = app.state.settings.model_copy(update=MAIL)
+    sent: list[tuple[str, str, str]] = []
+    monkeypatch.setattr(mail, "send", lambda _settings, *message: sent.append(message))
+    return sent
 
 
 Signup = Callable[..., TestClient]

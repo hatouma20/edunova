@@ -1,8 +1,9 @@
-from fastapi import APIRouter, Request, Response
+from fastapi import APIRouter, BackgroundTasks, Request, Response
 
+from app.core import mail
 from app.core.errors import ApiError
 from app.core.security import hash_password, verify_password
-from app.modules.users import deletion, export, service
+from app.modules.users import deletion, export, service, verification
 from app.modules.users.deps import SESSION_COOKIE, CurrentAuth, Db
 from app.modules.users.models import ADMIN_ROLES, User
 from app.modules.users.schemas import (
@@ -37,7 +38,9 @@ def start_session(request: Request, response: Response, db: Db, user: User) -> S
 
 
 @router.post("/register", status_code=201)
-def register(body: RegisterIn, request: Request, response: Response, db: Db) -> SessionOut:
+def register(
+    body: RegisterIn, request: Request, response: Response, db: Db, tasks: BackgroundTasks
+) -> SessionOut:
     limiter = request.app.state.registration_limiter
     limiter.check(client_ip(request))
     limiter.hit(client_ip(request))
@@ -56,7 +59,11 @@ def register(body: RegisterIn, request: Request, response: Response, db: Db) -> 
         locale=body.locale,
     )
     service.audit(db, "user.registered", user.id, ip=client_ip(request))
-    return start_session(request, response, db, user)
+    session = start_session(request, response, db, user)
+    state = request.app.state
+    if mail.enabled(state.settings):
+        tasks.add_task(verification.send_link, state.session_factory, state.settings, user.id)
+    return session
 
 
 @router.post("/login")

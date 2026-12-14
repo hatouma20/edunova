@@ -169,17 +169,32 @@ for i in $(seq 1 30); do
   sleep 1
 done
 post() { get -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json' -d "$2" "$https/api/v1/auth/$1"; }
+mailed() { # $1 = page du lien ; affiche le jeton du dernier message reçu
+  for i in $(seq 1 30); do
+    docker logs edunova-smoke-mail 2>&1 | grep -o "https://localhost/$1#token=[A-Za-z0-9_-]*" | tail -1 |
+      cut -d= -f2 | grep . && return
+    sleep 1
+  done
+  return 1
+}
+# L'adresse doit d'abord être confirmée par son titulaire, connecté.
+rm -f .smoke/jar
+csrf=$(json -d "{\"identifier\":\"essai2@example.com\",\"password\":\"Essai-$POSTGRES_PASSWORD\"}" \
+  $https/api/v1/auth/login | field csrf_token)
+json -o /dev/null -X POST $https/api/v1/auth/email/verification
+token=$(mailed verify-email) || fail "aucun lien de confirmation reçu"
+[ "$(json -o /dev/null -w '%{http_code}' -d "{\"token\":\"$token\"}" $https/api/v1/auth/email/verify)" = 204 ] ||
+  fail "le lien de confirmation est refusé"
 [ "$(post password-reset '{"email":"essai2@example.com"}')" = 202 ] || fail "la demande de lien est refusée"
-for i in $(seq 1 30); do
-  token=$(docker logs edunova-smoke-mail 2>&1 | grep -o 'https://localhost/reset-password#token=[A-Za-z0-9_-]*' | cut -d= -f2) && break
-  sleep 1
-done
-[ -n "$token" ] || fail "aucun lien reçu par e-mail"
+token=$(mailed reset-password) || fail "aucun lien reçu par e-mail"
 [ "$(post password-reset/confirm "{\"token\":\"$token\",\"new_password\":\"Nouveau-$POSTGRES_PASSWORD\"}")" = 204 ] ||
   fail "le lien reçu est refusé"
 [ "$(post login "{\"identifier\":\"essai2@example.com\",\"password\":\"Nouveau-$POSTGRES_PASSWORD\"}")" = 200 ] ||
   fail "le nouveau mot de passe ne fonctionne pas"
-ok "lien reçu par e-mail et mot de passe changé"
+ok "adresse confirmée, lien reçu par e-mail et mot de passe changé"
+rm -f .smoke/jar
+csrf=$(json -d "{\"identifier\":\"prof@example.com\",\"password\":\"Essai-$POSTGRES_PASSWORD\"}" \
+  $https/api/v1/auth/login | field csrf_token)
 
 users() { compose exec -T db psql -U edunova -d edunova -tAc 'select count(*) from users'; }
 [ "$(users)" = 20 ] || fail "20 comptes attendus, $(users) trouvés"

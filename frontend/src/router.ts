@@ -63,6 +63,11 @@ const pages: RouteRecordRaw[] = [
     meta: signedIn(),
   },
   {
+    path: 'verify-email',
+    component: () => import('./features/account/VerifyEmailView.vue'),
+    meta: signedIn(),
+  },
+  {
     path: 'account',
     component: () => import('./features/account/AccountView.vue'),
     meta: signedIn(),

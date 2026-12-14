@@ -29,8 +29,11 @@
 - Un nouveau lien ou tout changement de mot de passe annule le précédent ; les sessions sont fermées.
 - 3 demandes par heure et par adresse e-mail, 10 par adresse IP.
 - Exclus : les administrateurs (commande `reset-password`) et les enfants, qui n'ont pas d'e-mail.
-- **Les adresses e-mail ne sont pas vérifiées à l'inscription** : une adresse mal saisie appartient
-  peut-être à quelqu'un d'autre, qui pourrait alors reprendre le compte.
+- Le lien n'est envoyé qu'à une adresse **confirmée** : le titulaire, connecté, ouvre un lien reçu à
+  cette adresse (24 heures). Recevoir le message ne suffit pas. Changer d'adresse demande le mot de
+  passe et annule la confirmation.
+- L'inscription reste possible sans confirmation : une personne peut donc occuper l'adresse d'une
+  autre, sans pouvoir la faire confirmer.
 
 ## Assistant local
 - Aucun service d'IA externe : le modèle tourne sur le serveur, sur un réseau sans Internet, joignable

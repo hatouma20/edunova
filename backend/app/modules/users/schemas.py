@@ -82,6 +82,7 @@ class UserOut(BaseModel):
     is_active: bool
     is_minor: bool
     must_change_password: bool
+    email_verified: bool
 
 
 class SessionOut(BaseModel):

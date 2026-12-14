@@ -29,6 +29,7 @@ def to_out(user: User, adult_age: int) -> UserOut:
         is_active=user.is_active,
         is_minor=user.birth_date is not None and age_of(user.birth_date) < adult_age,
         must_change_password=user.must_change_password,
+        email_verified=user.email_verified_at is not None,
     )
 
 

@@ -6,6 +6,7 @@ import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import EmailSection from './EmailSection.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
@@ -42,6 +43,7 @@ async function save() {
     <p v-if="saved" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('common.saved') }}</p>
     <button class="btn" :disabled="action.busy.value">{{ t('common.save') }}</button>
   </form>
+  <EmailSection />
   <section class="card mt-6 max-w-sm">
     <h2 class="font-semibold">{{ t('privacy.title') }}</h2>
     <p class="my-2 text-sm text-slate-600">{{ t('privacy.hint') }}</p>

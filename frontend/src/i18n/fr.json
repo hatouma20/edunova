@@ -69,7 +69,7 @@
     "forgotTitle": "Mot de passe oublié",
     "forgotHint": "Indiquez l’adresse e-mail de votre compte. Un élève mineur demande à son parent.",
     "sendLink": "Recevoir un lien",
-    "linkSent": "Si un compte utilise cette adresse, un lien vient de lui être envoyé. Il est valable 30 minutes.",
+    "linkSent": "Si un compte utilise cette adresse et l’a confirmée, un lien vient de lui être envoyé. Il est valable 30 minutes.",
     "resetTitle": "Nouveau mot de passe",
     "passwordChanged": "Votre mot de passe est changé. Connectez-vous avec le nouveau.",
     "newLink": "Demander un nouveau lien",
@@ -130,6 +130,8 @@
     "image_too_small": "Cette image est trop petite : au moins 200 pixels de côté.",
     "profile_required": "Enregistrez d’abord votre profil.",
     "reset_link_invalid": "Ce lien n’est plus valable. Demandez-en un nouveau.",
+    "verification_link_invalid": "Ce lien n’est plus valable. Demandez-en un nouveau depuis « Mon compte ».",
+    "nothing_to_verify": "Cette adresse est déjà confirmée.",
     "password_unchanged": "Choisissez un mot de passe différent.",
     "password_change_required": "Changez d’abord votre mot de passe temporaire.",
     "course_blocked": "L’administration a retiré ce cours.",
@@ -393,5 +395,16 @@
     "teacher": "Vos élèves ont des cours et des notes chez vous : demandez à l’administrateur de supprimer votre compte.",
     "minor": "Demandez à votre parent : c’est lui qui gère votre compte.",
     "impact": "Définitif : {courses} cours, {students} élèves inscrits, {bookings} séances à venir. Prévenez les élèves avant."
+  },
+  "email": {
+    "confirmed": "Adresse confirmée.",
+    "unconfirmed": "Adresse non confirmée : elle ne permet pas de retrouver un mot de passe oublié.",
+    "send": "Recevoir le lien de confirmation",
+    "sent": "Un lien a été envoyé à cette adresse. Ouvrez-le dans les 24 heures.",
+    "new": "Nouvelle adresse e-mail",
+    "change": "Changer d’adresse",
+    "verifyTitle": "Confirmer mon adresse",
+    "verify": "Confirmer cette adresse",
+    "done": "Votre adresse est confirmée."
   }
 }

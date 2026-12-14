@@ -10,24 +10,11 @@ from sqlalchemy import update
 from app.core import mail
 from app.core.config import Settings
 from app.modules.users.models import PasswordReset
-from tests.conftest import PASSWORD, Signup
+from tests.conftest import MAIL, PASSWORD, Signup
 
 ASK = "/api/v1/auth/password-reset"
 CONFIRM = "/api/v1/auth/password-reset/confirm"
 NEW = "Un-autre-secret-2"
-MAIL = {
-    "smtp_host": "smtp.example.com",
-    "smtp_from": "EduNova <no-reply@edunova.example>",
-    "public_url": "https://edunova.example/",
-}
-
-
-@pytest.fixture
-def outbox(app: FastAPI, monkeypatch: pytest.MonkeyPatch) -> list[tuple[str, str, str]]:
-    app.state.settings = app.state.settings.model_copy(update=MAIL)
-    sent: list[tuple[str, str, str]] = []
-    monkeypatch.setattr(mail, "send", lambda _settings, *message: sent.append(message))
-    return sent
 
 
 def token_in(body: str) -> str:
@@ -41,6 +28,13 @@ def login(client: TestClient, password: str, identifier: str = "parent@example.c
     return client.post("/api/v1/auth/login", json=body).status_code
 
 
+def verify(client: TestClient, outbox: list[tuple[str, str, str]]) -> None:
+    """Confirme l'adresse avec le lien envoyé à l'inscription, puis vide la boîte."""
+    token = outbox[-1][2].split("#token=")[1].split()[0]
+    assert client.post("/api/v1/auth/email/verify", json={"token": token}).status_code == 204
+    outbox.clear()
+
+
 def test_without_a_mail_server_the_feature_does_not_exist(client: TestClient) -> None:
     assert client.get(ASK).json() == {"enabled": False}
     assert client.post(ASK, json={"email": "parent@example.com"}).status_code == 404
@@ -50,6 +44,7 @@ def test_the_link_sets_a_new_password_once_and_closes_sessions(
     signup: Signup, client: TestClient, outbox: list[tuple[str, str, str]]
 ) -> None:
     parent = signup("parent", locale="ar")
+    verify(parent, outbox)
     assert client.get(ASK).json() == {"enabled": True}
 
     assert client.post(ASK, json={"email": "Parent@Example.com"}).status_code == 202
@@ -70,7 +65,7 @@ def test_the_link_sets_a_new_password_once_and_closes_sessions(
 def test_an_unknown_address_gets_the_same_answer_and_no_mail(
     signup: Signup, admin: TestClient, client: TestClient, outbox: list[tuple[str, str, str]]
 ) -> None:
-    signup("parent")
+    verify(signup("parent"), outbox)
 
     known = client.post(ASK, json={"email": "parent@example.com"})
     unknown = client.post(ASK, json={"email": "personne@example.com"})
@@ -85,7 +80,7 @@ def test_an_unknown_address_gets_the_same_answer_and_no_mail(
 def test_only_the_latest_link_works_and_it_expires(
     app: FastAPI, signup: Signup, client: TestClient, outbox: list[tuple[str, str, str]]
 ) -> None:
-    signup("parent")
+    verify(signup("parent"), outbox)
     client.post(ASK, json={"email": "parent@example.com"})
     client.post(ASK, json={"email": "parent@example.com"})
     first, second = (token_in(message[2]) for message in outbox)
@@ -104,6 +99,7 @@ def test_changing_the_password_cancels_a_pending_link(
     signup: Signup, client: TestClient, outbox: list[tuple[str, str, str]]
 ) -> None:
     parent = signup("parent")
+    verify(parent, outbox)
     client.post(ASK, json={"email": "parent@example.com"})
     change = {"current_password": PASSWORD, "new_password": NEW}
     assert parent.post("/api/v1/auth/password", json=change).status_code == 204
@@ -116,7 +112,7 @@ def test_changing_the_password_cancels_a_pending_link(
 def test_requests_are_limited_per_address(
     signup: Signup, client: TestClient, outbox: list[tuple[str, str, str]]
 ) -> None:
-    signup("parent")
+    verify(signup("parent"), outbox)
     answers = [client.post(ASK, json={"email": "parent@example.com"}).status_code for _ in range(4)]
 
     assert answers == [202, 202, 202, 429]
@@ -129,7 +125,7 @@ def test_a_mail_server_failure_reveals_nothing(
     outbox: list[tuple[str, str, str]],
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    signup("parent")
+    verify(signup("parent"), outbox)
 
     def fail(*_: object) -> None:
         raise smtplib.SMTPException("no route")

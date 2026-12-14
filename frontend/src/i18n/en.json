@@ -69,7 +69,7 @@
     "forgotTitle": "Forgotten password",
     "forgotHint": "Enter the e-mail address of your account. A pupil under 18 asks a parent.",
     "sendLink": "Send me a link",
-    "linkSent": "If an account uses this address, a link has just been sent to it. It works for 30 minutes.",
+    "linkSent": "If an account uses this address and has confirmed it, a link has just been sent. It works for 30 minutes.",
     "resetTitle": "New password",
     "passwordChanged": "Your password has been changed. Log in with the new one.",
     "newLink": "Ask for a new link",
@@ -130,6 +130,8 @@
     "image_too_small": "This image is too small: at least 200 pixels on each side.",
     "profile_required": "Save your profile first.",
     "reset_link_invalid": "This link is no longer valid. Ask for a new one.",
+    "verification_link_invalid": "This link is no longer valid. Ask for a new one from “My account”.",
+    "nothing_to_verify": "This address is already confirmed.",
     "password_unchanged": "Choose a different password.",
     "password_change_required": "Change your temporary password first.",
     "course_blocked": "The administration took this course down.",
@@ -393,5 +395,16 @@
     "teacher": "Your pupils have courses and marks with you: ask the administrator to delete your account.",
     "minor": "Please ask your parent: they manage your account.",
     "impact": "Permanent: {courses} courses, {students} enrolled pupils, {bookings} upcoming sessions. Warn the pupils first."
+  },
+  "email": {
+    "confirmed": "Address confirmed.",
+    "unconfirmed": "Not confirmed: it cannot be used to recover a forgotten password.",
+    "send": "Send me the confirmation link",
+    "sent": "A link has been sent to this address. Open it within 24 hours.",
+    "new": "New e-mail address",
+    "change": "Change address",
+    "verifyTitle": "Confirm my address",
+    "verify": "Confirm this address",
+    "done": "Your address is confirmed."
   }
 }

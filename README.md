@@ -5,7 +5,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 
 ## Disponible
 - Comptes élève, parent, enseignant, administrateur ; un mineur est inscrit par son parent.
-- Mot de passe oublié par e-mail, facultatif (désactivé sans serveur SMTP).
+- Confirmation de l'adresse e-mail et mot de passe oublié, facultatifs (désactivés sans serveur SMTP).
 - Photo de profil des enseignants, visible après validation par un administrateur.
 - Profils enseignants validés par un administrateur, recherche, créneaux, réservations, avis.
 - Cours, leçons, quiz corrigés automatiquement, suivi de la progression.
@@ -21,7 +21,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
   brouillon depuis la bibliothèque.
 
 ## Non disponible
-Vérification des adresses e-mail, notifications par e-mail, paiements, vidéos hébergées, académies,
+Notifications par e-mail, paiements, vidéos hébergées, académies,
 tuteur IA pour les élèves.
 
 La configuration de production est prête mais n'a jamais été déployée sur un serveur.
