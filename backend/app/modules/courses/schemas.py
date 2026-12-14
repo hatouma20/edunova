@@ -1,4 +1,5 @@
 import uuid
+from datetime import datetime
 from typing import Annotated, Literal
 
 from pydantic import (
@@ -55,6 +56,16 @@ class AttachmentOut(BaseModel):
 
 class LessonEdit(LessonIn):
     attachments: list[AttachmentOut]
+
+
+class CertificateOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: uuid.UUID
+    student_name: str
+    course_title: str
+    teacher_name: str
+    issued_at: datetime
 
 
 class PublishIn(BaseModel):

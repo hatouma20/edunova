@@ -13,6 +13,7 @@ from app.modules.assessments.teacher_router import router as teacher_assessments
 from app.modules.booking.router import router as booking_router
 from app.modules.catalog.router import router as catalog_router
 from app.modules.courses.attachments import router as attachments_router
+from app.modules.courses.certificates import router as certificates_router
 from app.modules.courses.library_router import router as library_router
 from app.modules.courses.router import router as courses_router
 from app.modules.courses.teacher_router import router as teacher_courses_router
@@ -36,6 +37,7 @@ ROUTERS = (
     teacher_courses_router,
     library_router,
     attachments_router,
+    certificates_router,
     assessments_router,
     teacher_assessments_router,
 )

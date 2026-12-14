@@ -32,6 +32,8 @@
 - Compteurs de tentatives en mémoire : remis à zéro au redémarrage, un seul processus API.
 - Sauvegardes non chiffrées sur le serveur et sans copie externe automatique.
 - Pas de suppression ni d'export de compte par l'utilisateur.
+- Les attestations de fin de cours ne prouvent pas un niveau : les quiz se refont sans limite et le
+  corrigé est montré. Elles se présentent comme non officielles et n'ont pas de vérification publique.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note
   d'une copie entièrement en QCM est visible dès la remise.
 - Aucun audit de sécurité indépendant.

@@ -47,7 +47,7 @@ async function logout() {
 <template>
   <div class="flex min-h-screen flex-col bg-white text-slate-900">
     <a href="#content" class="sr-only focus:not-sr-only focus:p-2">{{ t('nav.skip') }}</a>
-    <header class="border-b border-slate-200">
+    <header class="border-b border-slate-200 print:hidden">
       <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3">
         <RouterLink to="/" class="text-lg font-bold text-brand-700">EduNova</RouterLink>
         <p v-if="auth.user" class="text-sm text-slate-500">
@@ -73,7 +73,7 @@ async function logout() {
     <main id="content" class="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
       <RouterView :key="$route.fullPath" />
     </main>
-    <footer class="border-t border-slate-200">
+    <footer class="border-t border-slate-200 print:hidden">
       <div class="mx-auto max-w-5xl px-4 py-3">
         <ApiStatus />
       </div>

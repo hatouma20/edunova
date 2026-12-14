@@ -7,6 +7,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Comptes élève, parent, enseignant, administrateur ; un mineur est inscrit par son parent.
 - Profils enseignants validés par un administrateur, recherche, créneaux, réservations, avis.
 - Cours, leçons, quiz corrigés automatiquement, suivi de la progression.
+- Attestations de fin de cours imprimables (non officielles), visibles par l'élève et ses parents.
 - Fichiers PDF joints aux leçons par les enseignants validés, réservés aux élèves inscrits.
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.
@@ -15,7 +16,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
   brouillon depuis la bibliothèque.
 
 ## Non disponible
-Envoi d'e-mails, paiements, photos et vidéos hébergées, certificats, jeux, académies,
+Envoi d'e-mails, paiements, photos et vidéos hébergées, jeux, académies,
 assistant IA.
 
 La configuration de production est prête mais n'a jamais été déployée sur un serveur.

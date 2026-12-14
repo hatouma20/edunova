@@ -277,5 +277,16 @@
     "add": "Add to my courses",
     "open": "Open in my courses",
     "lessons": "{count} lesson(s)"
+  },
+  "certificates": {
+    "title": "My certificates",
+    "heading": "Course completion certificate",
+    "awardedTo": "Awarded to",
+    "reason": "for completing every quiz of the course",
+    "teacher": "Teacher:",
+    "issued": "Issued on {date}",
+    "reference": "Reference:",
+    "disclaimer": "Issued by EduNova. This is not an official diploma.",
+    "print": "Print or save as PDF"
   }
 }

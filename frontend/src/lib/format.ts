@@ -22,6 +22,13 @@ export function formatKilobytes(bytes: number, locale: string): string {
   }).format(Math.max(1, Math.round(bytes / 1024)))
 }
 
+export function formatDate(iso: string, locale: string): string {
+  return new Intl.DateTimeFormat(tags[locale], {
+    dateStyle: 'long',
+    timeZone: 'Africa/Tunis',
+  }).format(new Date(iso))
+}
+
 /** La Tunisie est à UTC+1 toute l'année. */
 export function toTunisIso(local: string): string {
   return `${local}:00+01:00`

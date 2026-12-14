@@ -8,6 +8,7 @@ from sqlalchemy.dialects.postgresql import insert
 from app.core.errors import ApiError
 from app.modules.booking.service import resolve_student
 from app.modules.courses import service
+from app.modules.courses.certificates import issue_certificate
 from app.modules.courses.models import Course, Enrollment, Lesson, LessonResult
 from app.modules.courses.schemas import (
     AttachmentOut,
@@ -128,5 +129,6 @@ def submit(lesson_id: uuid.UUID, body: SubmitIn, user: CurrentUser, db: Db) -> R
                 where=LessonResult.score < score,
             )
         )
+        issue_certificate(db, lesson.course_id, user)
         db.commit()
     return ResultOut(score=score, total=total, corrections=corrections)

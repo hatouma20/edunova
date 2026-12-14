@@ -277,5 +277,16 @@
     "add": "Ajouter à mes cours",
     "open": "Ouvrir dans mes cours",
     "lessons": "{count} leçon(s)"
+  },
+  "certificates": {
+    "title": "Mes attestations",
+    "heading": "Attestation de fin de cours",
+    "awardedTo": "Décernée à",
+    "reason": "pour avoir terminé tous les quiz du cours",
+    "teacher": "Enseignant :",
+    "issued": "Délivrée le {date}",
+    "reference": "Référence :",
+    "disclaimer": "Attestation délivrée par EduNova. Ce n'est pas un diplôme officiel.",
+    "print": "Imprimer ou enregistrer en PDF"
   }
 }

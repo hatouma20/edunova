@@ -167,3 +167,11 @@ export interface Attachment {
   filename: string
   size: number
 }
+
+export interface Certificate {
+  id: string
+  student_name: string
+  course_title: string
+  teacher_name: string
+  issued_at: string
+}
