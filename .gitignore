@@ -1,0 +1,27 @@
+# Secrets et environnement
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+# Données locales
+uploads/
+backups/
+*.sql.gz
+*.gguf
+# Suivi interne (dépôt public)
+docs/EDUNOVA_PROGRESS.md
+# Captures des tests navigateur
+.playwright-mcp/
