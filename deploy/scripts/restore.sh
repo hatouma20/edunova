@@ -19,5 +19,6 @@ fi
 compose stop backend
 compose exec -T backup sh /scripts/backup.sh avant-restauration
 compose exec -T backup sh /scripts/apply-restore.sh "/backups/$dump"
-compose up -d --wait backend
+# Sans recréer le conteneur : il garde les fichiers Compose facultatifs avec lesquels il a été lancé.
+compose up -d --no-recreate --wait backend
 echo "Base restaurée depuis $dump."

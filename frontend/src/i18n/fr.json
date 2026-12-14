@@ -65,6 +65,14 @@
     "noAccount": "Pas encore de compte ?",
     "changePassword": "Changer le mot de passe",
     "forgotPassword": "Mot de passe oublié ? Demandez-en un nouveau à l’administrateur ; un élève mineur le demande à son parent.",
+    "forgotLink": "Mot de passe oublié ?",
+    "forgotTitle": "Mot de passe oublié",
+    "forgotHint": "Indiquez l’adresse e-mail de votre compte. Un élève mineur demande à son parent.",
+    "sendLink": "Recevoir un lien",
+    "linkSent": "Si un compte utilise cette adresse, un lien vient de lui être envoyé. Il est valable 30 minutes.",
+    "resetTitle": "Nouveau mot de passe",
+    "passwordChanged": "Votre mot de passe est changé. Connectez-vous avec le nouveau.",
+    "newLink": "Demander un nouveau lien",
     "mustChangePassword": "Choisissez un nouveau mot de passe pour continuer. Le mot de passe temporaire est votre mot de passe actuel."
   },
   "roles": {
@@ -121,6 +129,7 @@
     "image_too_large": "Cette image dépasse 5 Mo ou 40 mégapixels.",
     "image_too_small": "Cette image est trop petite : au moins 200 pixels de côté.",
     "profile_required": "Enregistrez d’abord votre profil.",
+    "reset_link_invalid": "Ce lien n’est plus valable. Demandez-en un nouveau.",
     "password_unchanged": "Choisissez un mot de passe différent.",
     "password_change_required": "Changez d’abord votre mot de passe temporaire.",
     "course_blocked": "L’administration a retiré ce cours.",

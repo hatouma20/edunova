@@ -86,6 +86,20 @@ dc up -d --wait
 ```
 Pour le retirer : supprimer ces deux lignes, puis `dc --profile ai rm -sf ai && dc up -d`.
 
+## E-mails : mot de passe oublié (facultatif)
+Sans configuration, la page de connexion invite à s'adresser à l'administrateur. Avec un serveur
+SMTP (le vôtre ou celui d'un fournisseur), elle propose un lien à usage unique, valable 30 minutes.
+
+Renseigner `SMTP_HOST`, `SMTP_FROM` et, selon le fournisseur, `SMTP_USER`, `SMTP_PASSWORD`,
+`SMTP_PORT`, `SMTP_SECURITY` (`starttls` par défaut, ou `ssl`) dans `.env.prod`, puis ajouter
+`-f compose.mail.yaml` à l'alias `dc` :
+```bash
+dc up -d --wait   # avec -f compose.mail.yaml
+```
+Ce fichier donne à l'API une sortie vers Internet, qu'elle n'a pas sinon. **L'oublier lors d'une mise
+à jour désactive l'envoi.** Le domaine d'envoi doit publier SPF et DKIM chez le fournisseur, faute de
+quoi les messages finissent en indésirables.
+
 ## Sauvegardes
 - Fichiers dans `./backups`, lisibles par `root` seul, conservés 14 jours (`BACKUP_RETENTION_DAYS`).
 - `dc ps` montre `backup` en mauvaise santé sans sauvegarde depuis 26 heures. Aucune alerte n'est

@@ -1,3 +1,5 @@
+from typing import Literal
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -21,3 +23,12 @@ class Settings(BaseSettings):
     # Assistant local (llama.cpp). Vide : désactivé, le reste de l'application fonctionne sans.
     ai_url: str = ""
     ai_timeout_seconds: int = 280
+    # E-mails (mot de passe oublié). Sans serveur, expéditeur ou adresse publique : désactivé.
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_security: Literal["starttls", "ssl", "none"] = "starttls"
+    smtp_user: str = ""
+    smtp_password: str = ""
+    smtp_from: str = ""
+    # Base des liens envoyés : jamais déduite de la requête.
+    public_url: str = ""

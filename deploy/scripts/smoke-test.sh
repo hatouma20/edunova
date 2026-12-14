@@ -9,10 +9,11 @@ export DOMAIN=localhost HTTP_PORT=8080 HTTPS_PORT=8443 BACKUP_DIR=./.smoke/backu
 export POSTGRES_PASSWORD="smoke$RANDOM$RANDOM" ENV_FILE=.smoke/env
 
 mkdir -p "$BACKUP_DIR"
-echo "AI_URL=http://fake-model:8080" > "$ENV_FILE"
+printf '%s\n' AI_URL=http://fake-model:8080 SMTP_HOST=fake-mail SMTP_PORT=2525 SMTP_SECURITY=none \
+  'SMTP_FROM=essai@example.com' > "$ENV_FILE"
 
 # MSYS_NO_PATHCONV : sous Git Bash, ne pas réécrire les chemins destinés aux conteneurs.
-compose() { MSYS_NO_PATHCONV=1 docker compose -f compose.prod.yaml --env-file "$ENV_FILE" "$@"; }
+compose() { MSYS_NO_PATHCONV=1 docker compose -f compose.prod.yaml -f compose.mail.yaml --env-file "$ENV_FILE" "$@"; }
 http=http://localhost:8080
 https=https://localhost:8443
 get() { curl -ks --max-time 15 "$@"; }
@@ -21,7 +22,7 @@ ok() { echo "ok : $1"; }
 fail() { echo "ÉCHEC : $1" >&2; compose logs --tail 30 >&2 || true; exit 1; }
 cleanup() {
   [ "${KEEP:-}" = 1 ] && return
-  docker rm -f edunova-smoke-model > /dev/null 2>&1 || true
+  docker rm -f edunova-smoke-model edunova-smoke-mail > /dev/null 2>&1 || true
   compose down -v --remove-orphans > /dev/null 2>&1 || true
   rm -rf .smoke
 }
@@ -143,6 +144,43 @@ for i in $(seq 2 19); do register "$i" > /dev/null; done
 grep -q ' 429' <<< "$(register 21)" || fail "la limite d'inscriptions est contournable par X-Forwarded-For"
 ok "limite par adresse non contournable"
 
+# Mot de passe oublié : un faux serveur d'e-mails reçoit le lien, qui sert ensuite pour de vrai.
+docker run -d --name edunova-smoke-mail --network "${COMPOSE_PROJECT_NAME}_mail" --network-alias fake-mail \
+  "${COMPOSE_PROJECT_NAME}-backend" python -u -c '
+import email, socketserver
+from email import policy
+class Mail(socketserver.StreamRequestHandler):
+    def say(self, line):
+        self.wfile.write(line + b"\r\n")
+    def handle(self):
+        self.say(b"220 essai")
+        while line := self.rfile.readline():
+            if line.upper().startswith(b"DATA"):
+                self.say(b"354 go")
+                data = b""
+                while (part := self.rfile.readline()) not in (b".\r\n", b""):
+                    data += part
+                print(email.message_from_bytes(data, policy=policy.default).get_content())
+            self.say(b"221 bye" if line.upper().startswith(b"QUIT") else b"250 ok")
+socketserver.ThreadingTCPServer(("0.0.0.0", 2525), Mail).serve_forever()
+' > /dev/null
+for i in $(seq 1 30); do
+  compose exec -T backend python -c 'import socket; socket.create_connection(("fake-mail", 2525), 2)' 2> /dev/null && break
+  sleep 1
+done
+post() { get -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json' -d "$2" "$https/api/v1/auth/$1"; }
+[ "$(post password-reset '{"email":"essai2@example.com"}')" = 202 ] || fail "la demande de lien est refusée"
+for i in $(seq 1 30); do
+  token=$(docker logs edunova-smoke-mail 2>&1 | grep -o 'https://localhost/reset-password#token=[A-Za-z0-9_-]*' | cut -d= -f2) && break
+  sleep 1
+done
+[ -n "$token" ] || fail "aucun lien reçu par e-mail"
+[ "$(post password-reset/confirm "{\"token\":\"$token\",\"new_password\":\"Nouveau-$POSTGRES_PASSWORD\"}")" = 204 ] ||
+  fail "le lien reçu est refusé"
+[ "$(post login "{\"identifier\":\"essai2@example.com\",\"password\":\"Nouveau-$POSTGRES_PASSWORD\"}")" = 200 ] ||
+  fail "le nouveau mot de passe ne fonctionne pas"
+ok "lien reçu par e-mail et mot de passe changé"
+
 users() { compose exec -T db psql -U edunova -d edunova -tAc 'select count(*) from users'; }
 [ "$(users)" = 20 ] || fail "20 comptes attendus, $(users) trouvés"
 compose exec -T backup sh /scripts/backup.sh > /dev/null || fail "la sauvegarde échoue"
@@ -160,6 +198,7 @@ rm -f .smoke/recu.pdf
 MSYS_NO_PATHCONV=1 CONFIRM=RESTAURER sh deploy/scripts/restore.sh "$dump" > /dev/null || fail "la restauration échoue"
 [ "$(users)" = 20 ] || fail "les comptes ne sont pas revenus après restauration"
 [ "$(status $https/api/v1/health/ready)" = 200 ] || fail "l'API ne repart pas après restauration"
+grep -q true <<< "$(get $https/api/v1/auth/password-reset)" || fail "la restauration a perdu la configuration d'e-mail"
 download || fail "le PDF n'est pas revenu après restauration"
 shown || fail "la photo n'est pas revenue après restauration"
 ok "restauration complète après effacement, fichiers compris"

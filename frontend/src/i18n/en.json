@@ -65,6 +65,14 @@
     "noAccount": "No account yet?",
     "changePassword": "Change password",
     "forgotPassword": "Forgot your password? Ask the administrator for a new one; a pupil under age asks their parent.",
+    "forgotLink": "Forgot your password?",
+    "forgotTitle": "Forgotten password",
+    "forgotHint": "Enter the e-mail address of your account. A pupil under 18 asks a parent.",
+    "sendLink": "Send me a link",
+    "linkSent": "If an account uses this address, a link has just been sent to it. It works for 30 minutes.",
+    "resetTitle": "New password",
+    "passwordChanged": "Your password has been changed. Log in with the new one.",
+    "newLink": "Ask for a new link",
     "mustChangePassword": "Choose a new password to continue. The temporary password is your current password."
   },
   "roles": {
@@ -121,6 +129,7 @@
     "image_too_large": "This image is larger than 5 MB or 40 megapixels.",
     "image_too_small": "This image is too small: at least 200 pixels on each side.",
     "profile_required": "Save your profile first.",
+    "reset_link_invalid": "This link is no longer valid. Ask for a new one.",
     "password_unchanged": "Choose a different password.",
     "password_change_required": "Change your temporary password first.",
     "course_blocked": "The administration took this course down.",

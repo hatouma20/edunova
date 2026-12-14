@@ -18,6 +18,8 @@ const pages: RouteRecordRaw[] = [
   { path: '', component: () => import('./features/home/HomeView.vue') },
   { path: 'login', component: () => import('./features/auth/LoginView.vue') },
   { path: 'register', component: () => import('./features/auth/RegisterView.vue') },
+  { path: 'forgot-password', component: () => import('./features/auth/ForgotView.vue') },
+  { path: 'reset-password', component: () => import('./features/auth/ResetView.vue') },
   { path: 'teachers', component: () => import('./features/teachers/SearchView.vue') },
   { path: 'teachers/:id', component: () => import('./features/teachers/TeacherView.vue') },
   {

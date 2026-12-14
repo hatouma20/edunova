@@ -116,6 +116,7 @@ def change_password(body: PasswordChangeIn, auth: CurrentAuth, request: Request,
     auth.user.password_hash = hash_password(body.new_password)
     auth.user.must_change_password = False
     service.revoke_sessions(db, auth.user.id, keep=auth.session.id)
+    service.cancel_reset(db, auth.user.id)
     service.audit(db, "user.password_changed", auth.user.id, ip=client_ip(request))
     db.commit()
 

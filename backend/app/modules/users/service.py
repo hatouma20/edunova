@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.core.security import DUMMY_HASH, hash_password, hash_token, new_token, verify_password
-from app.modules.users.models import AuditLog, AuthSession, User
+from app.modules.users.models import AuditLog, AuthSession, PasswordReset, User
 from app.modules.users.schemas import UserOut
 
 
@@ -66,6 +66,12 @@ def set_password(db: Session, user: User, password: str) -> None:
     user.password_hash = hash_password(password)
     user.must_change_password = False
     revoke_sessions(db, user.id)
+    cancel_reset(db, user.id)
+
+
+def cancel_reset(db: Session, user_id: uuid.UUID) -> None:
+    """Un lien envoyé par e-mail ne survit pas à un changement de mot de passe."""
+    db.execute(delete(PasswordReset).where(PasswordReset.user_id == user_id))
 
 
 def find_user(db: Session, identifier: str) -> User | None:

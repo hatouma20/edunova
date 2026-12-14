@@ -27,10 +27,12 @@ from app.modules.teachers.router import router as teachers_router
 from app.modules.users.admin_router import router as admin_users_router
 from app.modules.users.auth_router import router as auth_router
 from app.modules.users.family_router import router as family_router
+from app.modules.users.reset_router import router as reset_router
 
 ROUTERS = (
     health_router,
     auth_router,
+    reset_router,
     family_router,
     admin_users_router,
     catalog_router,
@@ -74,6 +76,8 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         settings.login_max_attempts, settings.login_window_seconds
     )
     app.state.registration_limiter = RateLimiter(settings.registrations_per_hour, 3600)
+    app.state.reset_ip_limiter = RateLimiter(10, 3600)
+    app.state.reset_address_limiter = RateLimiter(3, 3600)
     register_error_handlers(app)
     for router in ROUTERS:
         app.include_router(router, prefix="/api/v1")

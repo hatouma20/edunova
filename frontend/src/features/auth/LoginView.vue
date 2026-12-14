@@ -2,8 +2,9 @@
 import { reactive } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
+import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
-import { useAction } from '../../lib/use'
+import { useAction, useLoad } from '../../lib/use'
 import { homeOf, useAuthStore } from '../../stores/auth'
 
 const { t } = useI18n()
@@ -12,6 +13,8 @@ const router = useRouter()
 const route = useRoute()
 const form = reactive({ identifier: '', password: '' })
 const { error, busy, run } = useAction()
+// Sans serveur d'e-mails, on garde la consigne de demander à l'administrateur.
+const { data: reset } = useLoad(() => api<{ enabled: boolean }>('GET', '/auth/password-reset'))
 
 async function submit() {
   if (!(await run(() => auth.login(form.identifier, form.password)))) return
@@ -39,6 +42,7 @@ async function submit() {
       {{ t('auth.noAccount') }}
       <RouterLink to="/register" class="text-brand-700 underline">{{ t('nav.register') }}</RouterLink>
     </p>
-    <p class="text-sm text-slate-600">{{ t('auth.forgotPassword') }}</p>
+    <RouterLink v-if="reset?.enabled" to="/forgot-password" class="text-sm text-brand-700 underline">{{ t('auth.forgotLink') }}</RouterLink>
+    <p v-else class="text-sm text-slate-600">{{ t('auth.forgotPassword') }}</p>
   </form>
 </template>

@@ -1,0 +1,17 @@
+# Envoi d'e-mails (mot de passe oublié), facultatif. Ouvre à l'API une sortie vers Internet.
+#   docker compose -f compose.prod.yaml -f compose.mail.yaml --env-file .env.prod up -d
+# Variables dans .env.prod : voir docs/DEPLOYMENT.md.
+services:
+  backend:
+    environment:
+      SMTP_HOST: ${SMTP_HOST:?SMTP_HOST manquant}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_SECURITY: ${SMTP_SECURITY:-starttls}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:?SMTP_FROM manquant}
+      PUBLIC_URL: https://${DOMAIN:?DOMAIN manquant}
+    networks: [mail]
+
+networks:
+  mail:

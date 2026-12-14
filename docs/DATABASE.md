@@ -2,7 +2,7 @@
 
 | Domaine | Tables |
 |---|---|
-| Comptes | `users`, `auth_sessions`, `parent_links`, `audit_logs` |
+| Comptes | `users`, `auth_sessions`, `password_resets`, `parent_links`, `audit_logs` |
 | Enseignants | `teacher_profiles`, `teacher_photos` |
 | Réservations | `teacher_slots`, `bookings`, `reviews` |
 | Cours | `courses`, `lessons`, `questions`, `attachments`, `enrollments`, `lesson_results`, `certificates` |

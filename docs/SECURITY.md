@@ -22,6 +22,16 @@
 - Production : HTTPS et en-têtes de sécurité (dont une CSP sans script externe), base et API non
   exposées, hôtes inconnus refusés, documentation de l'API masquée, adresse du client non falsifiable.
 
+## Mot de passe oublié par e-mail (désactivé sans serveur SMTP)
+- Même réponse qu'un compte existe ou non ; l'envoi a lieu après la réponse.
+- Jeton à usage unique, 30 minutes, seule son empreinte est stockée ; placé après le `#` du lien, il
+  n'entre dans aucun journal. L'adresse du lien vient de la configuration, jamais de la requête.
+- Un nouveau lien ou tout changement de mot de passe annule le précédent ; les sessions sont fermées.
+- 3 demandes par heure et par adresse e-mail, 10 par adresse IP.
+- Exclus : les administrateurs (commande `reset-password`) et les enfants, qui n'ont pas d'e-mail.
+- **Les adresses e-mail ne sont pas vérifiées à l'inscription** : une adresse mal saisie appartient
+  peut-être à quelqu'un d'autre, qui pourrait alors reprendre le compte.
+
 ## Assistant local
 - Aucun service d'IA externe : le modèle tourne sur le serveur, sur un réseau sans Internet, joignable
   par la seule API. Seuls le titre et le texte de la leçon lui sont transmis, jamais les PDF ni des
