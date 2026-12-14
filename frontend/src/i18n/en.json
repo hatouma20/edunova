@@ -1,0 +1,14 @@
+{
+  "nav": { "skip": "Skip to content", "language": "Language selection" },
+  "home": {
+    "title": "Welcome to EduNova",
+    "intro": "Learn with teachers, at your own pace.",
+    "construction": "The platform is under construction: no feature is available yet."
+  },
+  "notFound": { "title": "Page not found", "back": "Back to home" },
+  "status": {
+    "loading": "Checking the service…",
+    "ok": "Service available",
+    "unavailable": "Service unavailable"
+  }
+}

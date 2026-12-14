@@ -1,0 +1,14 @@
+{
+  "nav": { "skip": "Aller au contenu", "language": "Choix de la langue" },
+  "home": {
+    "title": "Bienvenue sur EduNova",
+    "intro": "Apprendre avec des enseignants, à votre rythme.",
+    "construction": "La plateforme est en construction : aucune fonctionnalité n’est encore disponible."
+  },
+  "notFound": { "title": "Page introuvable", "back": "Retour à l’accueil" },
+  "status": {
+    "loading": "Vérification du service…",
+    "ok": "Service disponible",
+    "unavailable": "Service indisponible"
+  }
+}
