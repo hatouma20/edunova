@@ -23,11 +23,28 @@
     "reports": "Signalements"
   },
   "home": {
-    "title": "Bienvenue sur EduNova",
-    "intro": "La plateforme des élèves, des parents et des enseignants en Tunisie.",
-    "available": "Trouvez un enseignant, suivez des cours avec quiz et devoirs, et jouez pour vous entraîner. L’assistant d’apprentissage n’est pas encore disponible.",
-    "parents": "Pour les parents : créez les comptes de vos enfants et réservez pour eux.",
-    "teachers": "Pour les enseignants : publiez votre profil et vos disponibilités."
+    "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
+    "kicker": "Collège et lycée en Tunisie",
+    "intro": "Des cours clairs avec quiz, des devoirs notés sur 20 et des enseignants dont le profil est vérifié. En arabe, en français et en anglais.",
+    "chooseLevel": "Choisir mon niveau",
+    "mySpace": "Mon espace",
+    "levelsTitle": "Choisissez votre niveau",
+    "levelsIntro": "Un programme par niveau, matière par matière, du collège au baccalauréat.",
+    "college": "Collège",
+    "lycee": "Lycée",
+    "seeProgram": "Voir le programme",
+    "primary": "Vous êtes au primaire ? Parcourez tous les cours.",
+    "featuresTitle": "Tout pour apprendre et progresser",
+    "stepsTitle": "Commencer en trois étapes",
+    "safetyTitle": "La sécurité des élèves d’abord",
+    "safety1": "Le compte d’un mineur est créé et suivi par son parent.",
+    "safety2": "Chaque profil d’enseignant est validé par un administrateur.",
+    "safety3": "Une leçon inappropriée peut être signalée, et le cours retiré.",
+    "safety4": "Vous téléchargez vos données et pouvez supprimer votre compte.",
+    "finalTitle": "Prêt à commencer ?",
+    "finalText": "Créez un compte élève, parent ou enseignant.",
+    "sampleSubject": "Mathématiques · 9ᵉ année",
+    "sampleQuestion": "Triangle rectangle de côtés 3 cm et 4 cm : l’hypoténuse ?"
   },
   "notFound": {
     "title": "Page introuvable",
@@ -406,5 +423,55 @@
     "verifyTitle": "Confirmer mon adresse",
     "verify": "Confirmer cette adresse",
     "done": "Votre adresse est confirmée."
+  },
+  "badge": {
+    "b7": "7ᵉ",
+    "b8": "8ᵉ",
+    "b9": "9ᵉ",
+    "s1": "1ʳᵉ",
+    "s2": "2ᵉ",
+    "s3": "3ᵉ",
+    "s4": "BAC"
+  },
+  "levelHint": {
+    "b7": "Entrer au collège du bon pied.",
+    "b8": "Consolider les bases.",
+    "b9": "L’année du concours.",
+    "s1": "La première année du lycée.",
+    "s2": "Préparer son orientation.",
+    "s3": "Approfondir avant le bac.",
+    "s4": "L’année du baccalauréat."
+  },
+  "features": {
+    "courses": "Cours et quiz",
+    "coursesText": "Des leçons courtes suivies de quiz corrigés aussitôt, avec l’explication.",
+    "exams": "Devoirs et examens",
+    "examsText": "Épreuves chronométrées, corrigées et notées sur 20.",
+    "teachers": "Enseignants vérifiés",
+    "teachersText": "Cherchez par matière, niveau et gouvernorat, puis réservez une séance.",
+    "parents": "Suivi des parents",
+    "parentsText": "Résultats, notes et réservations de vos enfants au même endroit.",
+    "games": "Jeux et badges",
+    "gamesText": "Calcul mental et paires, des points gagnés par le travail, sans classement entre élèves.",
+    "languages": "Trois langues",
+    "languagesText": "Interface en arabe, français et anglais, avec affichage de droite à gauche."
+  },
+  "steps": {
+    "title1": "Créer un compte",
+    "text1": "Le parent inscrit son enfant ; l’élève majeur et l’enseignant s’inscrivent eux-mêmes.",
+    "title2": "Choisir son niveau",
+    "text2": "Retrouvez les matières et les cours de votre classe.",
+    "title3": "Apprendre et mesurer",
+    "text3": "Leçons, quiz et devoirs : la progression se voit au fil du travail."
+  },
+  "level": {
+    "intro": "Les matières de l’année, les cours disponibles et les enseignants qui peuvent vous accompagner.",
+    "planned": "En préparation : relecture par un enseignant",
+    "soon": "Cours à venir.",
+    "findTeacher": "Trouver un enseignant"
+  },
+  "footer": {
+    "about": "La plateforme des élèves, des parents et des enseignants en Tunisie. Les cours de départ sont relus par un enseignant avant publication.",
+    "links": "Explorer"
   }
 }

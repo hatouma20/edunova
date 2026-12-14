@@ -1,0 +1,79 @@
+[
+{"s":"arabic","l":"s1","g":"ar","t":"تحليل النصّ السردي","d":"الراوي والشخصيات والزمان والمكان.",
+"lessons":[
+["مقوّمات السرد","يقوم النصّ السردي على راو يحكي، وشخصيات تفعل، وزمان ومكان يؤطّران الأحداث.\n\nقد يكون الراوي مشاركا يتكلّم بضمير المتكلّم، أو غير مشارك بضمير الغائب.",[["الراوي المشارك يستعمل غالبا:",["ضمير المتكلّم","ضمير المخاطب","لا ضمير"],0,"هو طرف في الأحداث."],["الزمان والمكان يمثّلان:",["إطار الأحداث","موضوع الحوار","العنوان"],0,"يؤطّران الحكاية."]]],
+["بنية الحكاية","تنطلق الحكاية غالبا من وضع أوّل، ثم حدث يخلّ بالتوازن، فأحداث متتالية، فحلّ، فوضع ختامي.",[["ما يقطع الوضع الأوّل هو:",["الحدث القادح","الخاتمة","العنوان"],0,"يطلق التحوّل."],["يأتي الحلّ:",["قبل الوضع الختامي","في العنوان","قبل الوضع الأوّل"],0,"يعيد التوازن."]]]],
+"homework":["أحلّل وأكتب","طبّق مقوّمات السرد.",[["«دخلتُ الدار فوجدتها خالية»: الراوي",["مشارك","غير مشارك","غائب تماما"],0,"ضمير المتكلّم."],["الوصف داخل السرد:",["يبطئ نسق الأحداث","يسرّعه","يلغيه"],0,"يتوقّف الزمن للوصف."]],["اكتب فقرة سردية قصيرة فيها وضع أوّل وحدث قادح.","ترابط، ضمير ثابت، حدث واضح يغيّر الوضع."]]},
+
+{"s":"french","l":"s1","g":"fr","t":"Le texte argumentatif","d":"Défendre un point de vue.",
+"lessons":[
+["Thèse, arguments, exemples","La thèse est l'opinion défendue. Les arguments la justifient. Les exemples illustrent les arguments.",[["L'opinion défendue s'appelle :",["la thèse","l'exemple","le titre"],0,"C'est la position de l'auteur."],["Un exemple sert à :",["illustrer un argument","remplacer la thèse","conclure seul"],0,"Il rend l'argument concret."]]],
+["Les connecteurs logiques","Cause : car, parce que. Conséquence : donc, par conséquent. Opposition : mais, cependant. Addition : de plus, en outre.",[["Quel connecteur exprime l'opposition ?",["donc","cependant","car"],1,"Cependant oppose."],["« Il pleut, ___ je prends un parapluie. »",["donc","mais","pourtant"],0,"Conséquence."]]]],
+"homework":["Argumenter","Choisissez puis rédigez.",[["« Parce que » introduit :",["la cause","la conséquence","l'opposition"],0,"Il explique pourquoi."],["« De plus » sert à :",["ajouter un argument","contredire","conclure"],0,"Addition."]],["Le téléphone portable doit-il être interdit au lycée ? Rédigez un paragraphe argumenté.","Thèse claire, deux arguments, un exemple, connecteurs."]]},
+
+{"s":"computer_science","l":"s1","g":"fr","t":"Représentation de l'information","d":"Bits, octets et nombres binaires.",
+"lessons":[
+["Le bit et l'octet","Un ordinateur manipule des bits valant 0 ou 1. Huit bits forment un octet. Avec 8 bits on peut coder 256 valeurs différentes.",[["Un octet contient :",["4 bits","8 bits","16 bits"],1,"Par définition."],["Combien de valeurs avec 8 bits ?",["128","256","512"],1,"2 puissance 8."]]],
+["La numération binaire","En base 2, chaque position vaut une puissance de 2. Le nombre binaire 101 vaut 4 + 0 + 1 = 5.",[["Le binaire 110 vaut :",["6","3","12"],0,"4 + 2 + 0."],["Le décimal 3 s'écrit en binaire :",["10","11","101"],1,"2 + 1."]]]],
+"homework":["Coder des nombres","Détaillez vos calculs.",[["Le binaire 1000 vaut :",["4","8","16"],1,"2 puissance 3."],["1 kibioctet vaut :",["1000 octets","1024 octets","8 octets"],1,"2 puissance 10."]],["Convertissez 13 en binaire et expliquez la méthode.","13 = 8 + 4 + 1, soit 1101."]]},
+
+{"s":"history_geography","l":"s1","g":"ar","t":"الثورة الصناعية","d":"تحوّل الإنتاج في أوروبا.",
+"lessons":[
+["انطلاق الثورة الصناعية","انطلقت في إنقلترا خلال القرن الثامن عشر، وساعدت عليها وفرة الفحم والحديد ورؤوس الأموال، واختراع الآلة البخارية التي طوّرها جيمس واط.",[["انطلقت الثورة الصناعية في:",["إنقلترا","اليابان","تونس"],0,"في القرن 18."],["من طوّر الآلة البخارية؟",["جيمس واط","نيوتن","ابن خلدون"],0,"حسّن مردودها."]]],
+["نتائجها","ظهرت المصانع، ونمت المدن، وتكوّنت طبقة عمّالية وبرجوازية صناعية، واشتدّ البحث عن مواد أولية وأسواق.",[["من نتائج التصنيع:",["نموّ المدن","اختفاء المصانع","تراجع السكّان"],0,"هجرة نحو المدن."],["البحث عن الأسواق غذّى:",["التوسّع الاستعماري","العزلة","الاقتصاد المعيشي"],0,"حاجة الصناعة."]]]],
+"homework":["أفهم التحوّل","اربط الأسباب بالنتائج.",[["مصدر الطاقة الأساسي في بدايتها:",["الفحم","النفط","الطاقة النووية"],0,"لتشغيل الآلة البخارية."],["الطبقة التي تعمل في المصانع:",["العمّالية","النبلاء","الفلاحون الملّاكون"],0,"تعيش من أجرها."]],["اشرح علاقة الثورة الصناعية بالاستعمار.","الحاجة إلى المواد الأولية والأسواق واستثمار الأموال."]]},
+
+{"s":"islamic_education","l":"s1","g":"ar","t":"طلب العلم","d":"مكانة العلم ومسؤولية المتعلّم.",
+"lessons":[
+["مكانة العلم","أوّل ما نزل من القرآن «اقرأ». ورُفع شأن أهل العلم: «يرفع الله الذين آمنوا منكم والذين أوتوا العلم درجات».",[["أوّل كلمة نزلت:",["اقرأ","قم","قل"],0,"أمر بالقراءة."],["العلم في الإسلام:",["مطلوب","مكروه","لا قيمة له"],0,"حثّ على طلبه."]]],
+["أخلاق المتعلّم","من أخلاقه التواضع، والتثبّت من المعلومة، ونسبة القول إلى صاحبه، ونفع الناس بما تعلّم.",[["التثبّت من الخبر قبل نشره:",["من أخلاق العلم","مضيعة للوقت","غير مطلوب"],0,"تبيّنوا."],["نسخ عمل غيرك ونسبته إليك:",["مخالف للأمانة العلمية","اجتهاد","مباح"],0,"سرقة علمية."]]]],
+"homework":["العلم ومسؤوليته","أجب ثم ناقش.",[["العلم النافع هو الذي:",["يفيد صاحبه والناس","يُكتم","يُستعمل للإضرار"],0,"نفع عامّ."],["التواضع العلمي يعني:",["الإقرار بما لا نعلم","ادّعاء المعرفة","احتقار الناس"],0,"من قال لا أدري."]],["كيف تتثبّت من معلومة قرأتها على الإنترنت؟","مقارنة مصادر موثوقة، معرفة الكاتب والتاريخ."]]},
+
+{"s":"civic_education","l":"s1","g":"ar","t":"الدستور ودولة القانون","d":"الفصل بين السلط وحماية الحقوق.",
+"lessons":[
+["ما هو الدستور؟","الدستور هو القانون الأعلى في الدولة: ينظّم السلط ويضمن الحقوق والحرّيات، ولا يجوز لقانون آخر أن يخالفه.",[["أعلى القوانين في الدولة:",["الدستور","قرار البلدية","النظام الداخلي"],0,"كل القوانين تحترمه."],["من أدوار الدستور:",["ضمان الحقوق","تحديد أسعار السوق","ضبط توقيت المدارس"],0,"يحمي الحرّيات."]]],
+["السلط الثلاث","السلطة التشريعية تسنّ القوانين، والتنفيذية تطبّقها، والقضائية تفصل في النزاعات وفق القانون.",[["من يسنّ القوانين أساسا؟",["السلطة التشريعية","القضاء","البلدية"],0,"وظيفة التشريع."],["الفصل في النزاعات من دور:",["القضاء","الإعلام","الجمعيات"],0,"السلطة القضائية."]]]],
+"homework":["دولة القانون","أجب ثم علّل.",[["دولة القانون هي التي:",["يخضع فيها الجميع للقانون","يُعفى فيها الحكّام","لا قانون فيها"],0,"لا أحد فوق القانون."],["تطبيق القوانين من دور السلطة:",["التنفيذية","التشريعية","القضائية فقط"],0,"الحكومة والإدارة."]],["لماذا يُعدّ استقلال القضاء ضمانة للمواطن؟","يحكم دون ضغط، ويحمي الحقوق من التعسّف."]]},
+
+{"s":"arabic","l":"s2","g":"ar","t":"الحجاج في النصّ","d":"الأطروحة والحجج وأساليب الإقناع.",
+"lessons":[
+["بنية الحجاج","يقوم النصّ الحجاجي على أطروحة مدعومة، وقد يعرض أطروحة مدحوضة، ثم يسوق الحجج وينتهي إلى استنتاج.",[["الرأي الذي يدافع عنه الكاتب:",["الأطروحة المدعومة","الأطروحة المدحوضة","المقدّمة"],0,"موقفه."],["الأطروحة المدحوضة هي:",["الرأي الذي يردّ عليه","الخاتمة","المثال"],0,"يفنّدها."]]],
+["أنواع الحجج","منها الحجّة العقلية، والحجّة الواقعية من التجربة، وحجّة الشاهد من قول أو نصّ معتبر.",[["الاستشهاد بقول عالم:",["حجّة بالشاهد","حجّة عقلية","ليس حجّة"],0,"سلطة القول."],["«أثبتت التجربة أنّ...» حجّة:",["واقعية","شعرية","بالشاهد الديني"],0,"من الواقع."]]]],
+"homework":["أقنع قارئك","حلّل ثم حرّر.",[["من أدوات الاستنتاج:",["لذلك","ربّما","لكن"],0,"تقدّم النتيجة."],["«لكنّ» في الحجاج تفيد:",["الاستدراك","التعليل","التمثيل"],0,"تعديل أو ردّ."]],["حرّر فقرة حجاجية في فائدة المطالعة.","أطروحة، حجّتان، مثال، استنتاج."]]},
+
+{"s":"french","l":"s2","g":"fr","t":"Le discours rapporté","d":"Passer du style direct au style indirect.",
+"lessons":[
+["Au présent","Quand le verbe introducteur est au présent, les temps ne changent pas : Il dit : « Je suis prêt. » devient Il dit qu'il est prêt.",[["Elle dit : « J'ai faim. » devient :",["Elle dit qu'elle a faim.","Elle dit que j'ai faim.","Elle dit qu'elle avait faim."],0,"Verbe introducteur au présent."],["Une question fermée est introduite par :",["si","que","quoi"],0,"Il demande si…"]]],
+["Au passé","Avec un verbe introducteur au passé, le présent devient imparfait et le passé composé devient plus-que-parfait.",[["Il a dit : « Je travaille. » devient :",["Il a dit qu'il travaillait.","Il a dit qu'il travaille hier.","Il a dit qu'il a travaillé."],0,"Présent vers imparfait."],["Le futur devient :",["le conditionnel présent","le présent","l'impératif"],0,"Futur dans le passé."]]]],
+"homework":["Rapporter des paroles","Transformez puis rédigez.",[["« Venez ! » Il leur demande :",["de venir","qu'ils viennent hier","si venir"],0,"Impératif vers « de » et infinitif."],["« demain » au récit passé devient :",["le lendemain","la veille","aujourd'hui"],0,"Repère dans le passé."]],["Rapportez au passé un court dialogue de quatre répliques.","Concordance des temps, pronoms et repères adaptés."]]},
+
+{"s":"life_sciences","l":"s2","g":"fr","t":"La cellule et ses échanges","d":"Membrane, diffusion et osmose.",
+"lessons":[
+["La membrane plasmique","La membrane limite la cellule et contrôle les échanges. Elle est faite d'une double couche de phospholipides et de protéines.",[["La membrane plasmique :",["contrôle les échanges","produit la lumière","contient tout l'ADN"],0,"Barrière sélective."],["Elle contient surtout :",["des phospholipides et des protéines","de la cellulose seule","de l'amidon"],0,"Modèle en mosaïque fluide."]]],
+["Diffusion et osmose","La diffusion déplace des molécules du plus concentré vers le moins concentré. L'osmose est le passage de l'eau vers le milieu le plus concentré en solutés, à travers une membrane semi-perméable.",[["Dans de l'eau pure, un globule rouge :",["gonfle","se ride","ne change pas"],0,"L'eau entre par osmose."],["La diffusion se fait :",["vers le moins concentré","vers le plus concentré","seulement avec de l'énergie"],0,"Transport passif."]]]],
+"homework":["Les échanges cellulaires","Expliquez avec vos mots.",[["Dans une solution très salée, une cellule végétale :",["perd de l'eau","gonfle","se divise"],0,"Plasmolyse."],["L'osmose concerne le passage :",["de l'eau","de la lumière","de l'ADN"],0,"Solvant."]],["Pourquoi la salade arrosée de sel trop tôt devient-elle molle ?","L'eau sort des cellules vers le milieu salé par osmose."]]},
+
+{"s":"technology","l":"s2","g":"fr","t":"Transmission du mouvement","d":"Engrenages, poulies et rapport de vitesse.",
+"lessons":[
+["Les engrenages","Deux roues dentées en prise tournent en sens contraires. Le rapport de transmission vaut le nombre de dents de la roue menante divisé par celui de la roue menée.",[["Deux roues en prise tournent :",["en sens contraires","dans le même sens","sans lien"],0,"Contact par les dents."],["Menante 20 dents, menée 40 : la menée tourne :",["deux fois moins vite","deux fois plus vite","à la même vitesse"],0,"Rapport 0,5."]]],
+["Poulies et courroie","Une courroie relie deux poulies éloignées, qui tournent alors dans le même sens. La vitesse dépend du rapport des diamètres.",[["Avec une courroie non croisée, les poulies tournent :",["dans le même sens","en sens contraires","alternativement"],0,"La courroie entraîne du même côté."],["Une petite poulie menée par une grande tourne :",["plus vite","moins vite","pas du tout"],0,"Vitesse inverse du diamètre."]]]],
+"homework":["Calculer une transmission","Écrivez la relation utilisée.",[["Menante à 100 tr/min, rapport 2 : vitesse menée ?",["200 tr/min","50 tr/min","102 tr/min"],0,"100 × 2."],["Une roue intermédiaire change :",["le sens de rotation","le rapport global","la puissance du moteur"],0,"Elle ne modifie pas le rapport."]],["Sur un vélo, pourquoi change-t-on de pignon en montée ?","Un grand pignon réduit la vitesse mais augmente le couple."]]},
+
+{"s":"history_geography","l":"s2","g":"ar","t":"الحرب العالمية الأولى","d":"الأسباب والنتائج، من 1914 إلى 1918.",
+"lessons":[
+["أسباب الحرب","منها التنافس الاستعماري والاقتصادي، وسياسة الأحلاف، وصعود النزعات القومية. وكان اغتيال وليّ عهد النمسا في سراييفو سنة 1914 السبب المباشر.",[["السبب المباشر للحرب:",["اغتيال سراييفو","الأزمة الاقتصادية 1929","سقوط جدار برلين"],0,"جوان 1914."],["انتهت الحرب سنة:",["1918","1945","1914"],0,"هدنة 11 نوفمبر 1918."]]],
+["النتائج","خلّفت ملايين القتلى، وسقطت إمبراطوريات، وفُرضت معاهدة فرساي على ألمانيا، وتأسّست عصبة الأمم.",[["المعاهدة المفروضة على ألمانيا:",["فرساي","باردو","روما"],0,"سنة 1919."],["المنظّمة التي تأسّست لحفظ السلم:",["عصبة الأمم","الأمم المتحدة","الاتحاد الأوروبي"],0,"سبقت الأمم المتحدة."]]]],
+"homework":["أفهم الحرب","رتّب وفسّر.",[["سياسة الأحلاف:",["وسّعت النزاع","منعت الحرب","لا أثر لها"],0,"انجرّ الحلفاء."],["شارك تونسيون في الحرب لأنّ تونس كانت:",["تحت الحماية الفرنسية","محايدة","مستقلّة حليفة"],0,"جُنّدوا في الجيش الفرنسي."]],["بيّن كيف مهّدت نتائج الحرب لتوتّرات لاحقة.","قسوة معاهدة فرساي، ضعف عصبة الأمم، الأزمات."]]},
+
+{"s":"islamic_education","l":"s2","g":"ar","t":"العمل وإتقانه","d":"قيمة العمل في بناء المجتمع.",
+"lessons":[
+["قيمة العمل","قال تعالى: «وقل اعملوا فسيرى الله عملكم ورسوله والمؤمنون». فالعمل سبيل الكسب الكريم وخدمة المجتمع.",[["العمل الشريف:",["يحفظ الكرامة","عيب","لا ينفع"],0,"كسب بجهد."],["من آداب العمل:",["الإتقان","الغشّ","التواكل"],0,"إحسان الصنعة."]]],
+["حقوق العامل وواجباته","للعامل أجر عادل وظروف آمنة، وعليه الإتقان والمواظبة والأمانة.",[["من حقوق العامل:",["أجر عادل","العمل بلا راحة","الإهانة"],0,"عدل في المعاملة."],["التواكل:",["ترك الأخذ بالأسباب","هو التوكّل نفسه","محمود"],0,"يختلف عن التوكّل."]]]],
+"homework":["العمل مسؤولية","أجب ثم ناقش.",[["الغشّ في العمل:",["خيانة للأمانة","مهارة","مقبول"],0,"يضرّ بالناس."],["التوكّل الصحيح:",["أخذ بالأسباب مع الثقة بالله","انتظار دون عمل","يأس"],0,"يجمعهما."]],["كيف يساهم إتقان العمل في تقدّم المجتمع؟","جودة الخدمات والثقة والإنتاج، مع أمثلة."]]},
+
+{"s":"civic_education","l":"s2","g":"ar","t":"حقوق الإنسان","d":"الإعلان العالمي وحماية الحقوق.",
+"lessons":[
+["الإعلان العالمي","اعتمدت الأمم المتحدة الإعلان العالمي لحقوق الإنسان يوم 10 ديسمبر 1948، ونصّ على أنّ الناس يولدون أحرارا متساوين في الكرامة والحقوق.",[["سنة اعتماد الإعلان:",["1948","1918","1989"],0,"10 ديسمبر 1948."],["الحقوق في الإعلان:",["لكل إنسان دون تمييز","للرجال فقط","لمواطني دولة واحدة"],0,"عالمية."]]],
+["أصناف الحقوق","حقوق مدنية وسياسية كحرّية التعبير والانتخاب، وحقوق اقتصادية واجتماعية كالتعليم والشغل والصحّة.",[["الحقّ في التعليم حقّ:",["اجتماعي وثقافي","سياسي فقط","تجاري"],0,"من الحقوق الاجتماعية."],["حرّية التعبير تقف عند:",["احترام حقوق الغير","لا حدود لها","رغبة الأقوى"],0,"لا تبيح الإساءة."]]]],
+"homework":["حقوق ومسؤوليات","أجب ثم مثّل.",[["التمييز على أساس الأصل:",["انتهاك للحقوق","حقّ","ضرورة"],0,"يخالف المساواة."],["يوم حقوق الإنسان:",["10 ديسمبر","20 مارس","1 ماي"],0,"ذكرى الإعلان."]],["اختر حقّا وبيّن كيف يمكن للمجتمع حمايته.","حقّ محدّد ودور القانون والمؤسّسات والأفراد."]]}
+]

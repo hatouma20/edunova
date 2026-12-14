@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import select
 
 from app.modules.assessments.schemas import AssessmentIn
-from app.modules.catalog.data import CODES
+from app.modules.catalog.data import CODES, PROGRAM
 from app.modules.courses.schemas import CourseIn, LessonIn
 from app.modules.users.models import User
 from app.samples import SAMPLES, load_samples
@@ -26,6 +26,27 @@ def test_every_subject_is_covered_and_every_level_has_five() -> None:
     for level in CODES["levels"]:
         subjects = {sample["subject"] for sample in SAMPLES if sample["level"] == level}
         assert len(subjects) >= 5, level
+
+
+def test_each_program_subject_from_seventh_year_to_baccalaureate_has_a_course() -> None:
+    covered = {(sample["level"], sample["subject"]) for sample in SAMPLES}
+    wanted = {(level, subject) for level, subjects in PROGRAM.items() for subject in subjects}
+
+    assert set(PROGRAM) == {"b7", "b8", "b9", "s1", "s2", "s3", "s4"}
+    assert sorted(wanted - covered) == []
+
+
+def test_a_level_page_lists_its_program_without_revealing_the_lessons(client: TestClient) -> None:
+    subjects = client.get("/api/v1/catalog/levels/s4").json()["subjects"]
+
+    codes = [subject["code"] for subject in subjects]
+    assert codes[:3] == ["arabic", "french", "english"]
+    assert set(PROGRAM["s4"]) <= set(codes)
+    assert "spanish" in codes  # option, après le tronc commun
+    course = subjects[0]["outline"][0]
+    assert set(course) == {"title", "language", "lessons"}
+    assert all(isinstance(title, str) for title in course["lessons"])
+    assert client.get("/api/v1/catalog/levels/zz").status_code == 404
 
 
 def test_every_starter_course_is_valid_content() -> None:

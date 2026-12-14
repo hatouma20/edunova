@@ -23,11 +23,28 @@
     "reports": "Reports"
   },
   "home": {
-    "title": "Welcome to EduNova",
-    "intro": "The platform for pupils, parents and teachers in Tunisia.",
-    "available": "Find a teacher, follow courses with quizzes and homework, and play to practise. The learning assistant is not available yet.",
-    "parents": "For parents: create your children's accounts and book for them.",
-    "teachers": "For teachers: publish your profile and time slots."
+    "title": "EduNova: succeed from 7th year to the baccalaureate",
+    "kicker": "Middle and high school in Tunisia",
+    "intro": "Clear lessons with quizzes, homework marked out of 20 and teachers whose profiles are checked. In Arabic, French and English.",
+    "chooseLevel": "Choose my level",
+    "mySpace": "My space",
+    "levelsTitle": "Choose your level",
+    "levelsIntro": "A programme for each year, subject by subject, up to the baccalaureate.",
+    "college": "Middle school",
+    "lycee": "High school",
+    "seeProgram": "See the programme",
+    "primary": "In primary school? Browse all courses.",
+    "featuresTitle": "Everything to learn and improve",
+    "stepsTitle": "Start in three steps",
+    "safetyTitle": "Pupil safety comes first",
+    "safety1": "A minor’s account is created and followed by a parent.",
+    "safety2": "Every teacher profile is approved by an administrator.",
+    "safety3": "An unsuitable lesson can be reported and the course taken down.",
+    "safety4": "You can download your data and delete your account.",
+    "finalTitle": "Ready to start?",
+    "finalText": "Create a pupil, parent or teacher account.",
+    "sampleSubject": "Mathematics · 9th year",
+    "sampleQuestion": "Right triangle with sides 3 cm and 4 cm: the hypotenuse?"
   },
   "notFound": {
     "title": "Page not found",
@@ -406,5 +423,55 @@
     "verifyTitle": "Confirm my address",
     "verify": "Confirm this address",
     "done": "Your address is confirmed."
+  },
+  "badge": {
+    "b7": "7th",
+    "b8": "8th",
+    "b9": "9th",
+    "s1": "1st",
+    "s2": "2nd",
+    "s3": "3rd",
+    "s4": "BAC"
+  },
+  "levelHint": {
+    "b7": "Start middle school well.",
+    "b8": "Strengthen the basics.",
+    "b9": "The national exam year.",
+    "s1": "First year of high school.",
+    "s2": "Prepare your track.",
+    "s3": "Go further before the bac.",
+    "s4": "The baccalaureate year."
+  },
+  "features": {
+    "courses": "Lessons and quizzes",
+    "coursesText": "Short lessons followed by quizzes marked at once, with explanations.",
+    "exams": "Homework and exams",
+    "examsText": "Timed tests, corrected and marked out of 20.",
+    "teachers": "Checked teachers",
+    "teachersText": "Search by subject, level and region, then book a session.",
+    "parents": "Parent follow-up",
+    "parentsText": "Your children’s results, marks and bookings in one place.",
+    "games": "Games and badges",
+    "gamesText": "Mental maths and pairs, points earned by working, no ranking between pupils.",
+    "languages": "Three languages",
+    "languagesText": "Arabic, French and English, with right-to-left display."
+  },
+  "steps": {
+    "title1": "Create an account",
+    "text1": "Parents register their child; adult pupils and teachers register themselves.",
+    "title2": "Choose your level",
+    "text2": "Find the subjects and courses for your year.",
+    "title3": "Learn and measure",
+    "text3": "Lessons, quizzes and homework: progress shows as you work."
+  },
+  "level": {
+    "intro": "This year’s subjects, the courses available and teachers who can help.",
+    "planned": "Being prepared: awaiting a teacher’s review",
+    "soon": "Courses coming.",
+    "findTeacher": "Find a teacher"
+  },
+  "footer": {
+    "about": "The platform for pupils, parents and teachers in Tunisia. Starter courses are reviewed by a teacher before publication.",
+    "links": "Explore"
   }
 }

@@ -1,0 +1,97 @@
+[
+{"s":"arabic","l":"s3","g":"ar","t":"الشعر العربي القديم: المدح","d":"أغراض القصيدة وأساليبها.",
+"lessons":[
+["بنية القصيدة المدحية","كثيرا ما تبدأ القصيدة القديمة بمقدّمة طللية أو غزلية، ثم رحلة، فالتخلّص إلى الممدوح وتعداد خصاله كالكرم والشجاعة.",[["الانتقال من المقدّمة إلى المدح يسمّى:",["التخلّص","المطلع","القافية"],0,"حسن التخلّص."],["من خصال الممدوح المألوفة:",["الكرم والشجاعة","البخل","الجبن"],0,"قيم عربية."]]],
+["أساليب المدح","يعتمد الشاعر التشبيه والاستعارة والمبالغة لإعلاء صورة الممدوح، كأن يشبّهه بالبحر في الكرم والأسد في الشجاعة.",[["تشبيه الممدوح بالبحر يدلّ على:",["الكرم","البخل","الضعف"],0,"سعة العطاء."],["المبالغة في المدح غايتها:",["تعظيم الممدوح","تحقيره","التوثيق التاريخي"],0,"صورة مثالية."]]]],
+"homework":["دراسة قصيدة","حلّل الأساليب.",[["المقدّمة الطللية تقف على:",["آثار الديار","قصر الممدوح","ساحة السوق"],0,"الأطلال."],["«هو الأسد في الوغى» صورة تفيد:",["الشجاعة","الكرم","الحلم"],0,"في الحرب."]],["حلّل صورة بلاغية من بيت مدحي تعرفه.","تحديد الطرفين ووجه الشبه والأثر."]]},
+
+{"s":"french","l":"s3","g":"fr","t":"Le résumé de texte","d":"Reformuler l'essentiel avec fidélité.",
+"lessons":[
+["Comprendre et sélectionner","On repère la thèse, les idées principales et leur enchaînement. On écarte les exemples et les répétitions.",[["Dans un résumé, on garde :",["les idées essentielles","tous les exemples","les citations longues"],0,"Seul l'essentiel."],["Le résumé suit :",["l'ordre du texte","un ordre libre","l'ordre alphabétique"],0,"Fidélité à la progression."]]],
+["Reformuler","On écrit avec ses propres mots, sans donner son avis, en respectant la longueur demandée, souvent un quart du texte.",[["Dans un résumé, donner son avis est :",["interdit","obligatoire","conseillé"],0,"Neutralité."],["Recopier des phrases du texte :",["est à éviter","est la méthode","rapporte des points"],0,"Il faut reformuler."]]]],
+"homework":["S'entraîner au résumé","Respectez la méthode.",[["Un texte de 400 mots résumé au quart fait environ :",["100 mots","200 mots","40 mots"],0,"400 / 4."],["Au début du résumé, on écrit « L'auteur dit que » :",["non, on adopte son point de vue","oui, toujours","seulement deux fois"],0,"On reformule directement."]],["Résumez en 60 mots un article court de votre choix.","Idées essentielles, ordre respecté, propres mots, sans avis."]]},
+
+{"s":"philosophy","l":"s3","g":"ar","t":"الدهشة والسؤال الفلسفي","d":"من الرأي الشائع إلى التفكير النقدي.",
+"lessons":[
+["منطلق التفلسف","يبدأ التفلسف بالدهشة أمام ما يبدو عاديا، فيتحوّل إلى سؤال. والفيلسوف لا يكتفي بالرأي الشائع بل يطلب أسبابه.",[["يبدأ التفلسف بـ:",["الدهشة والسؤال","التسليم","الحفظ"],0,"مساءلة البديهي."],["الرأي الشائع:",["يُفحص قبل قبوله","يقين دائما","لا يُناقش"],0,"موقف نقدي."]]],
+["خصائص السؤال الفلسفي","هو سؤال عامّ يتعلّق بالمعنى والقيمة، ولا يُحسم بتجربة واحدة، ويقتضي الحجّة والمناقشة.",[["أيّ سؤال فلسفي؟",["ما العدل؟","كم الساعة؟","أين القلم؟"],0,"عن المعنى."],["الجواب الفلسفي يقوم على:",["الحجّة","الصوت المرتفع","العادة"],0,"برهنة."]]]],
+"homework":["أتفلسف","صُغ وناقش.",[["سقراط اشتهر بطريقة:",["الحوار والسؤال","التجربة المخبرية","الإحصاء"],0,"المنهج السقراطي."],["التفكير النقدي يعني:",["فحص الأدلّة","رفض كل شيء","قبول كل شيء"],0,"تمحيص."]],["اختر رأيا شائعا واطرح عليه ثلاثة أسئلة نقدية.","أسئلة عن المعنى والأساس والاستثناءات."]]},
+
+{"s":"computer_science","l":"s3","g":"fr","t":"Les structures de contrôle","d":"Conditions et boucles.",
+"lessons":[
+["La condition","L'instruction Si… Alors… Sinon exécute un bloc selon qu'une condition est vraie ou fausse.",[["Le bloc Sinon s'exécute quand la condition est :",["fausse","vraie","inconnue"],0,"Alternative."],["« x > 0 et x < 10 » est vraie pour x =",["5","10","-1"],0,"Entre 0 et 10 exclus."]]],
+["Les boucles","La boucle Pour répète un nombre connu de fois. La boucle Tant que répète tant qu'une condition reste vraie.",[["Pour i de 1 à 4 répète :",["4 fois","3 fois","5 fois"],0,"Bornes incluses."],["Une boucle Tant que dont la condition reste vraie :",["ne s'arrête pas","s'arrête aussitôt","donne une erreur de type"],0,"Boucle infinie."]]]],
+"homework":["Écrire des algorithmes","Déroulez à la main.",[["S vaut 0, puis pour i de 1 à 3, S reçoit S + i. S vaut :",["6","3","4"],0,"1 + 2 + 3."],["Quelle boucle pour saisir jusqu'à une valeur valide ?",["Répéter jusqu'à","Pour","Aucune"],0,"Nombre de saisies inconnu."]],["Écrivez l'algorithme qui affiche la somme des entiers de 1 à n.","Saisie de n, initialisation, boucle, affichage."]]},
+
+{"s":"technology","l":"s3","g":"fr","t":"Logique combinatoire","d":"Fonctions ET, OU et NON.",
+"lessons":[
+["Les opérateurs de base","ET vaut 1 seulement si toutes les entrées valent 1. OU vaut 1 si au moins une entrée vaut 1. NON inverse l'entrée.",[["1 ET 0 vaut :",["0","1","2"],0,"Il faut deux 1."],["1 OU 0 vaut :",["1","0","2"],0,"Une entrée suffit."]]],
+["La table de vérité","Une table de vérité liste toutes les combinaisons des entrées. Avec n entrées, il y a 2 puissance n lignes.",[["Avec 3 entrées, le nombre de lignes est :",["8","6","9"],0,"2 puissance 3."],["NON(NON a) vaut :",["a","NON a","0"],0,"Double négation."]]]],
+"homework":["Concevoir une logique","Dressez la table de vérité.",[["Une alarme sonne si porte ouverte ET système armé. Porte ouverte, système désarmé :",["elle ne sonne pas","elle sonne","cela dépend de l'heure"],0,"ET non satisfait."],["a OU NON a vaut toujours :",["1","0","a"],0,"Tautologie."]],["Une lampe s'allume avec l'un ou l'autre de deux boutons. Donnez la table et la fonction.","Quatre lignes, fonction OU."]]},
+
+{"s":"economics","l":"s3","g":"fr","t":"Le marché et les prix","d":"Offre, demande et équilibre.",
+"lessons":[
+["Offre et demande","La demande diminue en général quand le prix augmente ; l'offre augmente quand le prix augmente.",[["Si le prix d'un bien monte, la demande en général :",["baisse","monte","ne change jamais"],0,"Loi de la demande."],["L'offre émane :",["des producteurs","des consommateurs","de l'État seul"],0,"Ceux qui vendent."]]],
+["Le prix d'équilibre","Le prix d'équilibre égalise les quantités offertes et demandées. Au-dessus, il y a un excédent ; en dessous, une pénurie.",[["Un prix inférieur à l'équilibre provoque :",["une pénurie","un excédent","rien"],0,"Demande supérieure à l'offre."],["À l'équilibre :",["offre égale demande","offre nulle","demande infinie"],0,"Définition."]]]],
+"homework":["Analyser un marché","Raisonnez avec les courbes.",[["Une mauvaise récolte entraîne en général :",["une hausse du prix","une baisse du prix","aucun effet"],0,"L'offre diminue."],["Un prix plafond sous l'équilibre crée :",["une pénurie","un excédent","un monopole"],0,"Demande excédentaire."]],["Expliquez la hausse du prix de l'huile d'olive après une année sèche.","Offre réduite, demande stable, nouvel équilibre à un prix plus élevé."]]},
+
+{"s":"management","l":"s3","g":"fr","t":"L'entreprise et ses fonctions","d":"Organiser pour produire et vendre.",
+"lessons":[
+["Les finalités","Une entreprise produit des biens ou des services destinés à être vendus, cherche à être rentable et joue un rôle social en employant.",[["Une entreprise marchande :",["vend ce qu'elle produit","distribue gratuitement","ne produit rien"],0,"Production marchande."],["La rentabilité signifie :",["des recettes couvrant les coûts avec un surplus","ne rien dépenser","ne pas vendre"],0,"Condition de survie."]]],
+["Les fonctions","On distingue notamment la production, la commercialisation, la finance, l'approvisionnement et les ressources humaines.",[["Le recrutement relève de :",["la fonction ressources humaines","la production","l'approvisionnement"],0,"Gestion du personnel."],["Acheter les matières premières relève de :",["l'approvisionnement","la finance","le marketing"],0,"Achats et stocks."]]]],
+"homework":["Étude d'une entreprise","Appliquez à un cas.",[["La publicité relève de la fonction :",["commerciale","technique","juridique"],0,"Faire connaître et vendre."],["Le chiffre d'affaires est :",["le total des ventes","le bénéfice","le capital"],0,"Prix fois quantités."]],["Décrivez les fonctions d'une boulangerie de quartier.","Achats, fabrication, vente, comptabilité, personnel, avec exemples."]]},
+
+{"s":"history_geography","l":"s3","g":"ar","t":"الحرب العالمية الثانية","d":"من 1939 إلى 1945.",
+"lessons":[
+["اندلاع الحرب","ساهمت في اندلاعها نتائج الحرب الأولى، والأزمة الاقتصادية لسنة 1929، وصعود الأنظمة الكليانية. وبدأت بغزو ألمانيا لبولونيا في سبتمبر 1939.",[["بدأت الحرب بغزو:",["بولونيا","اليابان","تونس"],0,"سبتمبر 1939."],["أزمة 1929 كانت:",["اقتصادية عالمية","حربا","ثورة صناعية"],0,"انطلقت من الولايات المتحدة."]]],
+["نهايتها ونتائجها","انتهت سنة 1945 بهزيمة دول المحور، وخلّفت عشرات الملايين من الضحايا، وتأسّست الأمم المتحدة. ودارت معارك في تونس سنتي 1942 و1943.",[["انتهت الحرب سنة:",["1945","1918","1956"],0,"استسلام ألمانيا ثم اليابان."],["المنظّمة التي تأسّست سنة 1945:",["الأمم المتحدة","عصبة الأمم","جامعة قرطاج"],0,"لحفظ السلم."]]]],
+"homework":["أحلّل الحرب","رتّب واشرح.",[["دول المحور تضمّ:",["ألمانيا وإيطاليا واليابان","فرنسا وإنقلترا","الولايات المتحدة والاتحاد السوفياتي"],0,"تحالف المحور."],["شهدت تونس معارك سنة:",["1943","1881","1970"],0,"حملة تونس."]],["بيّن أثر الحرب في الحركات الوطنية.","ضعف القوى الاستعمارية وانتشار مبدأ تقرير المصير."]]},
+
+{"s":"islamic_education","l":"s3","g":"ar","t":"مقاصد الشريعة","d":"حفظ الضرورات الخمس.",
+"lessons":[
+["معنى المقاصد","المقاصد هي الغايات التي جاءت الأحكام لتحقيقها، وأساسها جلب المصلحة ودفع المفسدة.",[["المقاصد تعني:",["غايات الأحكام","أسماء السور","أوقات الصلاة"],0,"الحِكَم المرادة."],["من أسسها:",["جلب المصلحة ودفع المفسدة","التشديد","الإهمال"],0,"قاعدة عامّة."]]],
+["الضرورات الخمس","حفظ الدين والنفس والعقل والنسل والمال. وقد توسّع علماء، منهم الطاهر ابن عاشور، في دراسة المقاصد.",[["تحريم المسكرات يحفظ أساسا:",["العقل","المال فقط","الوقت"],0,"حفظ العقل."],["من أعلام المقاصد بتونس:",["الطاهر ابن عاشور","ابن بطوطة","حنّبعل"],0,"صاحب «مقاصد الشريعة الإسلامية»."]]]],
+"homework":["أفهم المقاصد","اربط الحكم بغايته.",[["تحريم السرقة يحفظ:",["المال","النسل","العقل"],0,"حماية الملك."],["التداوي يحقّق مقصد حفظ:",["النفس","المال","الدين فقط"],0,"صيانة الحياة."]],["اختر حكما وبيّن المقصد الذي يحقّقه.","حكم صحيح ومقصد مناسب وتعليل."]]},
+
+{"s":"arabic","l":"s4","g":"ar","t":"منهجية المقال","d":"فهم الموضوع وبناء المقال لامتحان الباكالوريا.",
+"lessons":[
+["تفكيك الموضوع","نحدّد المعطى والمطلوب والكلمات المفاتيح، ثم نضبط الإشكالية التي سيجيب عنها المقال.",[["أوّل خطوة:",["فهم المعطى والمطلوب","كتابة الخاتمة","عدّ الأسطر"],0,"تجنّب الخروج عن الموضوع."],["الإشكالية هي:",["السؤال المركزي للمقال","عنوان الكتاب","خاتمة"],0,"توجّه التحليل."]]],
+["التخطيط","مقدّمة تمهّد وتطرح الإشكالية، وجوهر يحلّل ثم يناقش بحجج وشواهد، وخاتمة تستنتج وتفتح أفقا.",[["مناقشة الرأي تأتي في:",["الجوهر","العنوان","قبل المقدّمة"],0,"بعد التحليل."],["الخاتمة:",["تستنتج وتفتح أفقا","تعيد المقدّمة حرفيا","تضيف محورا جديدا كاملا"],0,"حصيلة."]]]],
+"homework":["تدرّب على المقال","خطّط قبل أن تكتب.",[["الشاهد في المقال:",["يدعم الحجّة","يغني عن التحليل","يُكتب دون علاقة"],0,"في خدمة الفكرة."],["التخلّص الجيّد بين الأقسام:",["يربط الأفكار","يقطعها","غير مهمّ"],0,"تماسك."]],["ضع تخطيطا لموضوع: «هل التقدّم العلمي خير دائما؟».","إشكالية، تحليل، مناقشة، استنتاج."]]},
+
+{"s":"french","l":"s4","g":"fr","t":"L'essai argumenté","d":"Méthode pour l'épreuve du baccalauréat.",
+"lessons":[
+["Analyser le sujet","On identifie le thème, la question posée et le type de plan attendu : dialectique pour discuter une opinion, analytique pour expliquer.",[["Pour « Discutez cette opinion », le plan est :",["dialectique","chronologique","alphabétique"],0,"Thèse, nuances, synthèse."],["La problématique est :",["la question à résoudre","le titre du manuel","la conclusion"],0,"Elle guide le devoir."]]],
+["Rédiger","Introduction : amorce, problématique, annonce du plan. Développement : un argument et un exemple par paragraphe. Conclusion : bilan et ouverture.",[["L'annonce du plan se place :",["à la fin de l'introduction","dans la conclusion","au milieu"],0,"Avant le développement."],["Un paragraphe contient :",["une idée et son exemple","dix idées","seulement une citation"],0,"Unité du paragraphe."]]]],
+"homework":["Préparer un essai","Faites le plan détaillé.",[["La conclusion doit :",["répondre à la problématique","introduire un nouvel argument long","recopier l'introduction"],0,"Bilan."],["« En revanche » introduit :",["une opposition","une cause","un exemple"],0,"Nuance."]],["Internet rapproche-t-il vraiment les gens ? Rédigez l'introduction et le plan.","Amorce, problématique, plan en deux ou trois parties."]]},
+
+{"s":"computer_science","l":"s4","g":"fr","t":"Bases de données","d":"Tables, clés et requêtes SQL.",
+"lessons":[
+["Le modèle relationnel","Les données sont rangées en tables. La clé primaire identifie chaque ligne ; la clé étrangère relie une table à une autre.",[["Une clé primaire :",["identifie chaque ligne","peut se répéter","est toujours un nom"],0,"Unicité."],["Une clé étrangère :",["référence une autre table","chiffre la base","supprime les doublons"],0,"Lien entre tables."]]],
+["Interroger avec SQL","SELECT choisit les colonnes, FROM la table, WHERE filtre les lignes, ORDER BY trie.",[["Pour filtrer les lignes on utilise :",["WHERE","ORDER BY","FROM"],0,"Condition."],["SELECT nom FROM eleve renvoie :",["la colonne nom","toutes les tables","le nombre de lignes"],0,"Projection."]]]],
+"homework":["Écrire des requêtes","Table eleve(id, nom, moyenne).",[["Élèves de moyenne au moins 10 :",["SELECT nom FROM eleve WHERE moyenne >= 10","SELECT moyenne FROM 10","DELETE FROM eleve"],0,"Filtre sur la moyenne."],["Pour trier du meilleur au moins bon :",["ORDER BY moyenne DESC","ORDER BY moyenne ASC","WHERE DESC"],0,"Décroissant."]],["Proposez deux tables pour une bibliothèque et leurs clés.","Livre et emprunt, clés primaires et étrangère cohérentes."]]},
+
+{"s":"technology","l":"s4","g":"fr","t":"Énergie et rendement","d":"Puissance utile et pertes.",
+"lessons":[
+["Puissance et énergie","L'énergie est la puissance multipliée par la durée. Un appareil de 1000 W pendant 2 h consomme 2 kWh.",[["100 W pendant 10 h consomment :",["1 kWh","10 kWh","100 kWh"],0,"1000 Wh."],["L'unité de puissance est :",["le watt","le joule","le volt"],0,"W."]]],
+["Le rendement","Le rendement est la puissance utile divisée par la puissance absorbée. Il est toujours inférieur à 1 à cause des pertes.",[["Absorbée 500 W, utile 400 W : rendement ?",["0,8","1,25","0,5"],0,"400 / 500."],["Les pertes d'un moteur sont surtout :",["de la chaleur","de la matière","de l'information"],0,"Effet Joule et frottements."]]]],
+"homework":["Calculs de rendement","Indiquez les unités.",[["Rendement global de deux étages 0,9 et 0,5 :",["0,45","1,4","0,7"],0,"On multiplie."],["Pertes pour absorbée 1000 W et rendement 0,7 :",["300 W","700 W","70 W"],0,"1000 − 700."]],["Pourquoi préférer une lampe LED à une lampe à incandescence ?","Meilleur rendement lumineux, moins de chaleur, moins d'énergie."]]},
+
+{"s":"economics","l":"s4","g":"fr","t":"La croissance économique","d":"PIB, facteurs et limites.",
+"lessons":[
+["Mesurer la croissance","La croissance est l'augmentation de la production, mesurée par la variation du PIB réel, c'est-à-dire corrigé de l'inflation.",[["Le PIB réel est corrigé :",["de l'inflation","de la population","du climat"],0,"À prix constants."],["Un PIB passant de 100 à 103 donne une croissance de :",["3 %","103 %","0,3 %"],0,"Variation relative."]]],
+["Facteurs et limites","Les facteurs sont le travail, le capital et le progrès technique. La croissance ne mesure ni la répartition ni les dégâts sur l'environnement.",[["Lequel est un facteur de croissance ?",["le progrès technique","l'inflation","la couleur des billets"],0,"Gains de productivité."],["Le PIB mesure mal :",["la répartition des richesses","la production marchande","la valeur ajoutée"],0,"Limite connue."]]]],
+"homework":["Analyser la croissance","Calculez et commentez.",[["PIB par habitant :",["PIB divisé par la population","PIB fois la population","PIB moins les impôts"],0,"Niveau de vie moyen."],["Si les prix montent de 5 % et le PIB en valeur de 5 %, le PIB réel :",["stagne","monte de 10 %","monte de 5 %"],0,"Volume inchangé."]],["La croissance suffit-elle au développement ? Argumentez.","Répartition, santé, éducation, environnement."]]},
+
+{"s":"history_geography","l":"s4","g":"ar","t":"العولمة","d":"ترابط الاقتصادات وتفاوت المجالات.",
+"lessons":[
+["مظاهر العولمة","تتمثّل في تكثّف المبادلات ورؤوس الأموال والمعلومات عبر العالم، بفضل النقل والاتصالات وتحرير التجارة.",[["من عوامل العولمة:",["تطوّر النقل والاتصال","إغلاق الحدود التامّ","انعدام التبادل"],0,"يقرّب المسافات."],["الشركات عبر القطرية:",["تنشط في عدّة بلدان","تنشط في حيّ واحد","لا تتبادل"],0,"فاعل أساسي."]]],
+["تفاوت الاستفادة","تتركّز القوّة الاقتصادية في أقطاب كبرى كأمريكا الشمالية وأوروبا وشرق آسيا، وتبقى مناطق أقلّ اندماجا.",[["من أقطاب الاقتصاد العالمي:",["شرق آسيا","القطب الجنوبي","الصحراء الكبرى"],0,"قطب صناعي وتجاري."],["العولمة أدّت إلى:",["استفادة متفاوتة","مساواة تامّة","زوال المبادلات"],0,"فوارق بين الدول."]]]],
+"homework":["أفهم العولمة","أجب ثم ناقش.",[["المنظّمة المعنية بقواعد التجارة الدولية:",["المنظمة العالمية للتجارة","اليونسكو","منظمة الصحّة"],0,"تأسّست سنة 1995."],["يمرّ أغلب حجم التجارة العالمية عبر:",["البحر","الدرّاجات","السكك فقط"],0,"النقل البحري."]],["اذكر فرصة وخطرا للعولمة على الاقتصاد التونسي.","أسواق واستثمار مقابل منافسة وتبعية، مع أمثلة."]]},
+
+{"s":"islamic_education","l":"s4","g":"ar","t":"الإسلام وقضايا العلم","d":"أخلاقيات البحث والتقنية.",
+"lessons":[
+["العقل والعلم","يدعو القرآن إلى التفكّر والنظر في الكون. والعلم وسيلة لعمارة الأرض ضمن ضوابط أخلاقية.",[["الدعوة إلى التفكّر:",["حثّ على إعمال العقل","منع للبحث","دعوة إلى التقليد"],0,"أفلا تتفكّرون."],["عمارة الأرض تقتضي:",["علما ومسؤولية","إهمالا","إفسادا"],0,"الإصلاح."]]],
+["أخلاقيات التقنية","التقنيات الحديثة تطرح أسئلة حول الكرامة والخصوصية والبيئة. والمعيار تحقيق النفع ومنع الضرر.",[["المعيار في استعمال التقنية:",["النفع ومنع الضرر","الربح وحده","التقليد"],0,"لا ضرر ولا ضرار."],["نشر صور الغير دون إذنهم:",["انتهاك للخصوصية","حرّية مطلقة","بحث علمي"],0,"يمسّ الكرامة."]]]],
+"homework":["العلم والقيم","ناقش بحجج.",[["قاعدة «لا ضرر ولا ضرار» تفيد:",["منع الإضرار","إباحة الإضرار","ترك العمل"],0,"قاعدة كبرى."],["حماية البيئة:",["من مسؤولية الإنسان","لا تعنيه","ترف"],0,"الأمانة في الأرض."]],["كيف يوازن الإنسان بين منافع الذكاء الاصطناعي ومخاطره؟","منافع، مخاطر على الخصوصية والعمل، ضوابط ومسؤولية."]]}
+]

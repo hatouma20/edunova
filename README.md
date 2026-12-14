@@ -17,8 +17,9 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.
 - Notifications internes, référentiel scolaire tunisien, affichage de droite à gauche.
-- 68 cours de départ couvrant les 18 matières et au moins cinq par niveau, avec quiz et devoir : l'enseignant les ajoute en
-  brouillon depuis la bibliothèque.
+- Page d'accueil et une page par niveau, de la 7e année de base au baccalauréat.
+- 115 cours de départ couvrant les 18 matières ; de la 7e au bac, chaque matière du programme a au
+  moins un cours, avec quiz et devoir : l'enseignant les ajoute en brouillon depuis la bibliothèque.
 
 ## Non disponible
 Notifications par e-mail, paiements, vidéos hébergées, académies,

@@ -72,6 +72,7 @@ const pages: RouteRecordRaw[] = [
     component: () => import('./features/account/AccountView.vue'),
     meta: signedIn(),
   },
+  { path: 'levels/:code', component: () => import('./features/levels/LevelView.vue') },
   { path: 'courses', component: () => import('./features/courses/CatalogueView.vue') },
   { path: 'courses/:id', component: () => import('./features/courses/CourseView.vue') },
   {
@@ -141,6 +142,7 @@ export function createAppRouter(history: RouterHistory, pinia: Pinia) {
   const router = createRouter({
     history,
     routes: [{ path: '/', component: AppLayout, children: pages }],
+    scrollBehavior: (_to, _from, saved) => saved ?? { top: 0 },
   })
   // Confort d'affichage seulement : chaque droit est vérifié par le serveur.
   router.beforeEach(async (to) => {

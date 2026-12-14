@@ -57,6 +57,9 @@ for path in /api/docs /api/openapi.json; do
   [ "$(status $https$path)" = 404 ] || fail "$path est exposé"
 done
 ok "API accessible, documentation masquée"
+# Le programme par niveau vient des cours livrés dans l'image.
+grep -q '"outline":\[{"title"' <<< "$(get $https/api/v1/catalog/levels/s4)" || fail "le programme d'un niveau est vide"
+ok "programme par niveau servi"
 
 if get -o /dev/null https://127.0.0.1:8443/; then fail "un hôte inconnu est servi en HTTPS"; fi
 if get -o /dev/null -H 'Host: autre.example' $http/; then fail "un hôte inconnu est servi en HTTP"; fi

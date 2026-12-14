@@ -25,6 +25,9 @@ SAMPLES: list[dict[str, Any]] = (
     + read("primary.json")
     + read("upper.json")
     + read("options.json")
+    + read("program_college.json")
+    + read("program_lycee_a.json")
+    + read("program_lycee_b.json")
 )
 HOMEWORK_DELAY = timedelta(days=30)  # date provisoire, à ajuster avant publication
 

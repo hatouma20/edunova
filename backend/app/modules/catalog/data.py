@@ -55,6 +55,21 @@ SUBJECTS = [
     item("spanish", "الإسبانية", "Espagnol", "Spanish"),
 ]
 
+# Matières de chaque niveau, du collège au baccalauréat (tronc commun, sans les filières).
+_COMMON = ["arabic", "french", "english", "math", "physics"]
+_HUMANITIES = ["history_geography", "islamic_education"]
+_COLLEGE = _COMMON + ["life_sciences", "computer_science", "technology"]
+_COLLEGE += _HUMANITIES + ["civic_education"]
+_SECOND = _COLLEGE + ["economics"]
+_UPPER = _COMMON + ["philosophy", "life_sciences", "computer_science", "technology"]
+_UPPER += ["economics", "management"] + _HUMANITIES
+PROGRAM = {
+    **{level: _COLLEGE for level in ("b7", "b8", "b9", "s1")},
+    "s2": _SECOND,
+    "s3": _UPPER,
+    "s4": _UPPER,
+}
+
 GOVERNORATES = [
     item("tunis", "تونس", "Tunis", "Tunis"),
     item("ariana", "أريانة", "Ariana", "Ariana"),

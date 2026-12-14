@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { RouterLink } from 'vue-router'
+import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { Teacher } from '../../api/types'
 import StateBlock from '../../components/StateBlock.vue'
@@ -11,7 +11,15 @@ import { useCatalog } from '../../stores/catalog'
 const { t } = useI18n()
 const { store, label, text } = useCatalog()
 const { price } = useFormat()
-const filters = reactive({ subject: '', level: '', language: '', governorate: '', mode: '', max: '' })
+const { query: preset } = useRoute() // liens venant d'une page de niveau
+const filters = reactive({
+  subject: String(preset.subject ?? ''),
+  level: String(preset.level ?? ''),
+  language: '',
+  governorate: '',
+  mode: '',
+  max: '',
+})
 const page = ref(1)
 
 const { data, error, loading, reload } = useLoad(() => {
