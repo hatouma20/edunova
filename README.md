@@ -14,8 +14,10 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 
 ## Non disponible
 Envoi d'e-mails, paiements, fichiers et photos, certificats, jeux, académies,
-assistant IA, configuration de production.
+assistant IA.
+
+La configuration de production est prête mais n'a jamais été déployée sur un serveur.
 
 ## Documentation
-[Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) ·
+[Installation](docs/INSTALLATION.md) · [Déploiement](docs/DEPLOYMENT.md) · [Architecture](docs/ARCHITECTURE.md) ·
 [Base de données](docs/DATABASE.md) · [Sécurité](docs/SECURITY.md) · [Tests](docs/TESTING.md)

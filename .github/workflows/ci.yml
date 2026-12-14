@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      db:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: edunova
+          POSTGRES_DB: edunova
+          POSTGRES_PASSWORD: ci-password # base jetable du runner
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U edunova -d edunova" --health-interval 5s --health-retries 20
+    env:
+      DATABASE_URL: postgresql+psycopg://edunova:ci-password@localhost:5432/edunova
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: backend/requirements.lock
+      - run: pip install -e ".[dev]" -c requirements.lock
+      - run: ruff check .
+      - run: ruff format --check app tests
+      - run: mypy
+      - run: pytest
+
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build # vérifie aussi les types
+
+  production:
+    # Construit les images, démarre la pile de production, teste HTTPS, sauvegarde et restauration.
+    needs: [backend, frontend]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: bash deploy/scripts/smoke-test.sh

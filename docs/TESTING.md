@@ -19,6 +19,10 @@ alors les tests dans le conteneur.
 
 Frontend : `cd frontend && npm test && npm run typecheck && npm run lint && npm run build`
 
+Pile de production (projet Docker jetable `edunova-smoke`, ports 8080 et 8443 libres) :
+`bash deploy/scripts/smoke-test.sh`. Elle vérifie HTTPS, les en-têtes, l'exposition des services, la
+sauvegarde et la restauration, puis efface tout ce qu'elle a créé.
+
 Les tests du backend créent et vident une base séparée `edunova_test` ; la base de développement
-n'est pas touchée. Les parcours dans le navigateur ont été vérifiés à la demande, mais ne sont pas
-encore automatisés (ni CI).
+n'est pas touchée. La CI (`.github/workflows/ci.yml`) lance ces trois
+vérifications. Les parcours dans le navigateur ne sont pas encore automatisés.

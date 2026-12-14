@@ -1,0 +1,121 @@
+# Production sur un seul VPS. Voir docs/DEPLOYMENT.md.
+# Seul le service web publie des ports ; la base et l'API restent sur des réseaux internes.
+name: edunova-prod
+
+x-common: &common
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "3" }
+
+services:
+  db:
+    <<: *common
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: edunova
+      POSTGRES_DB: edunova
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD manquant}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    networks: [data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U edunova -d edunova"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  backend:
+    <<: *common
+    build:
+      context: ./backend
+      target: runtime
+    # Un seul processus : le compteur de tentatives est en mémoire.
+    # Les en-têtes du proxy sont fiables car seul web atteint ce port, et il les réécrit.
+    command: >-
+      sh -c "alembic upgrade head && exec uvicorn app.main:create_app --factory
+      --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips='*'"
+    environment:
+      DATABASE_URL: postgresql+psycopg://edunova:${POSTGRES_PASSWORD}@db:5432/edunova
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [data, app]
+    read_only: true
+    tmpfs: [/tmp]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  web:
+    <<: *common
+    build: ./frontend
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN manquant}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+    volumes:
+      - certs:/etc/letsencrypt:ro
+      - acme:/var/www/certbot:ro
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks: [app, public]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null --header \"Host: $$DOMAIN\" http://127.0.0.1/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  certbot:
+    <<: *common
+    image: certbot/certbot:v5.11.0
+    # Renouvelle deux fois par jour ce qui approche de l'expiration (rien avant init-https.sh).
+    entrypoint:
+      - sh
+      - -c
+      - "trap exit TERM; while :; do certbot renew --webroot -w /var/www/certbot --quiet; sleep 43200 & wait $$!; done"
+    volumes:
+      - certs:/etc/letsencrypt
+      - acme:/var/www/certbot
+    networks: [public]
+
+  backup:
+    <<: *common
+    image: postgres:16-alpine
+    entrypoint: ["sh", "/scripts/run.sh"]
+    environment:
+      PGHOST: db
+      PGUSER: edunova
+      PGDATABASE: edunova
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      BACKUP_RETENTION_DAYS: ${BACKUP_RETENTION_DAYS:-14}
+    volumes:
+      - ./deploy/backup:/scripts:ro
+      - ${BACKUP_DIR:-./backups}:/backups
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [data]
+    healthcheck:
+      # En alerte si aucune sauvegarde depuis 26 heures.
+      test: ["CMD-SHELL", "find /backups -name '*.dump' -mmin -1560 | grep -q ."]
+      interval: 1m
+      start_period: 1m
+
+networks:
+  data:
+    internal: true
+  app:
+    internal: true
+  public:
+
+volumes:
+  db_data:
+  certs:
+  acme:

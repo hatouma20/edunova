@@ -13,6 +13,9 @@
 - Examens : questions masquées avant le démarrage, temps contrôlé par le serveur, corrigé révélé
   après la date limite. Seuls les élèves inscrits composent.
 
+- Production : HTTPS et en-têtes de sécurité (dont une CSP sans script externe), base et API non
+  exposées, hôtes inconnus refusés, documentation de l'API masquée, adresse du client non falsifiable.
+
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.
 - Il ne peut pas réserver ; les avis sont publiés sans nom d'auteur.
@@ -21,7 +24,8 @@
 - La date de naissance et le lien de parenté sont déclaratifs, et aucun e-mail n'est vérifié.
 - Aucune récupération de mot de passe pour un adulte.
 - Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
-- Compteurs de tentatives en mémoire ; derrière un proxy, activer `--proxy-headers`.
+- Compteurs de tentatives en mémoire : remis à zéro au redémarrage, un seul processus API.
+- Sauvegardes non chiffrées sur le serveur et sans copie externe automatique.
 - Pas de suppression ni d'export de compte par l'utilisateur.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note
   d'une copie entièrement en QCM est visible dès la remise.

@@ -8,7 +8,10 @@ Monolithe modulaire destiné à un seul VPS.
   `notifications`, `health`.
 - `frontend/src` : `features/<domaine>`, `components`, `stores` (Pinia), `lib`, `api`, `i18n`.
 - PostgreSQL 16, source de vérité ; schéma géré par Alembic.
-- `compose.yaml` : développement uniquement. Le frontend tourne sur le poste.
+- `compose.yaml` : développement. Le frontend tourne sur le poste.
+- `compose.prod.yaml` : production (Nginx avec HTTPS, API, base, sauvegardes, certbot). Voir
+  [DEPLOYMENT.md](DEPLOYMENT.md).
+- CI GitHub Actions : tests, lint, types et vérification de la pile de production.
 
 ## Conventions
 - API sous `/api/v1`, documentée sur `/api/docs`.
@@ -29,4 +32,4 @@ Monolithe modulaire destiné à un seul VPS.
   copie expirée est close à sa consultation suivante, avec les réponses enregistrées.
 
 ## Prévu, non réalisé
-Worker, stockage de fichiers, IA locale (Ollama derrière une interface interne), Nginx et HTTPS.
+Worker, stockage de fichiers, IA locale (Ollama derrière une interface interne).
