@@ -288,5 +288,20 @@
     "reference": "Référence :",
     "disclaimer": "Attestation délivrée par EduNova. Ce n'est pas un diplôme officiel.",
     "print": "Imprimer ou enregistrer en PDF"
+  },
+  "rewards": {
+    "title": "Points et badges",
+    "rules": "Quiz réussi : 10 points, sans faute : 5 de plus. Devoir rendu : 10. Attestation : 50.",
+    "points": "{points} points",
+    "earned": "Obtenu",
+    "progress": "{value} sur {target}",
+    "badges": {
+      "first_quiz": "Premier quiz réussi",
+      "ten_quizzes": "Dix quiz réussis",
+      "perfect": "Cinq sans-faute",
+      "explorer": "Trois matières explorées",
+      "diligent": "Cinq devoirs rendus",
+      "graduate": "Première attestation"
+    }
   }
 }

@@ -6,6 +6,7 @@ import type { Certificate, Progress } from '../../api/types'
 import StateBlock from '../../components/StateBlock.vue'
 import { useLoad } from '../../lib/use'
 import ProgressList from './ProgressList.vue'
+import RewardsSection from './RewardsSection.vue'
 
 const { t } = useI18n()
 const { data, error, loading } = useLoad(() => api<Progress[]>('GET', '/my/courses'))
@@ -28,4 +29,5 @@ const certificates = useLoad(() => api<Certificate[]>('GET', '/my/certificates')
       </li>
     </ul>
   </section>
+  <RewardsSection />
 </template>

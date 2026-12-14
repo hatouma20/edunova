@@ -288,5 +288,20 @@
     "reference": "Reference:",
     "disclaimer": "Issued by EduNova. This is not an official diploma.",
     "print": "Print or save as PDF"
+  },
+  "rewards": {
+    "title": "Points and badges",
+    "rules": "Quiz passed: 10 points, no mistakes: 5 more. Homework handed in: 10. Certificate: 50.",
+    "points": "{points} points",
+    "earned": "Earned",
+    "progress": "{value} of {target}",
+    "badges": {
+      "first_quiz": "First quiz passed",
+      "ten_quizzes": "Ten quizzes passed",
+      "perfect": "Five flawless quizzes",
+      "explorer": "Three subjects explored",
+      "diligent": "Five assignments handed in",
+      "graduate": "First certificate"
+    }
   }
 }

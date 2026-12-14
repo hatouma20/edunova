@@ -8,6 +8,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Profils enseignants validés par un administrateur, recherche, créneaux, réservations, avis.
 - Cours, leçons, quiz corrigés automatiquement, suivi de la progression.
 - Attestations de fin de cours imprimables (non officielles), visibles par l'élève et ses parents.
+- Points et badges calculés à partir du travail fait, sans classement entre élèves.
 - Fichiers PDF joints aux leçons par les enseignants validés, réservés aux élèves inscrits.
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.

@@ -175,3 +175,10 @@ export interface Certificate {
   teacher_name: string
   issued_at: string
 }
+
+export interface Rewards {
+  student_id: string
+  student_name: string
+  points: number
+  badges: { code: string; value: number; target: number }[]
+}
