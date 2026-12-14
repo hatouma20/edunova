@@ -17,7 +17,14 @@ from app.samples.sciences import SCIENCES
 from app.samples.secondary import SECONDARY
 
 SAMPLES: list[dict[str, Any]] = (
-    PRIMARY + COLLEGE + SECONDARY + LANGUAGES + SCIENCES + read("primary.json") + read("upper.json")
+    PRIMARY
+    + COLLEGE
+    + SECONDARY
+    + LANGUAGES
+    + SCIENCES
+    + read("primary.json")
+    + read("upper.json")
+    + read("options.json")
 )
 HOMEWORK_DELAY = timedelta(days=30)  # date provisoire, à ajuster avant publication
 

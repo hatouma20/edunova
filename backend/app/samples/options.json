@@ -1,0 +1,97 @@
+[
+{"s":"islamic_education","l":"b1","g":"ar","t":"آداب الأكل","d":"ماذا نفعل قبل الأكل وبعده.",
+"lessons":[
+["قبل الأكل","أغسل يديّ، وأقول «بسم الله»، وآكل بيميني.",[["ماذا أقول قبل الأكل؟",["بسم الله","الحمد لله","مع السلامة"],0,"نبدأ باسم الله."],["بأيّ يد آكل؟",["اليسرى","اليمنى"],1,"نأكل باليمين."]]],
+["بعد الأكل","أقول «الحمد لله»، وأغسل يديّ، وأنظّف مكاني، ولا أبذّر الطعام.",[["ماذا أقول بعد الأكل؟",["الحمد لله","صباح الخير","بسم الله"],0,"نشكر الله على الطعام."],["بقي خبز في صحني. ماذا أفعل؟",["أرميه","أحتفظ به ولا أبذّره"],1,"لا نبذّر النعمة."]]]],
+"homework":["تمارين على آداب الأكل","تذكّر ما تفعله في بيتك.",[["قبل الأكل:",["ألعب بالتراب","أغسل يديّ","أنام"],1,"النظافة أولا."],["تبذير الطعام:",["سلوك حسن","سلوك سيّئ"],1,"نحافظ على الطعام."]],["اذكر أدبين من آداب الأكل.","مثل: غسل اليدين، التسمية، الأكل باليمين، الحمد."]]},
+
+{"s":"islamic_education","l":"b2","g":"ar","t":"أركان الإسلام","d":"الأركان الخمسة والصلوات.",
+"lessons":[
+["الأركان الخمسة","أركان الإسلام خمسة: الشهادتان، وإقام الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت لمن استطاع إليه سبيلا.",[["كم عدد أركان الإسلام؟",["ثلاثة","خمسة","سبعة"],1,"خمسة أركان."],["في أيّ شهر يصوم المسلمون الصوم المفروض؟",["رمضان","شعبان","محرّم"],0,"شهر رمضان."]]],
+["الصلوات الخمس","يصلّي المسلم خمس صلوات في اليوم: الصبح، والظهر، والعصر، والمغرب، والعشاء.",[["كم صلاة مفروضة في اليوم؟",["خمس","ثلاث","سبع"],0,"خمس صلوات."],["أول صلاة في النهار:",["العشاء","الصبح","العصر"],1,"عند الفجر."]]]],
+"homework":["تمارين على أركان الإسلام","راجع الدرس ثم أجب.",[["أيّ مما يلي من أركان الإسلام؟",["الزكاة","الرياضة","السفر"],0,"الزكاة ركن."],["الحج واجب على:",["كل طفل","من استطاع إليه سبيلا"],1,"بشرط الاستطاعة."]],["اذكر أركان الإسلام الخمسة بالترتيب.","الشهادتان، الصلاة، الزكاة، الصوم، الحج."]]},
+
+{"s":"technology","l":"b3","g":"ar","t":"المواد وخصائصها","d":"ممّ تُصنع الأشياء.",
+"lessons":[
+["مواد من حولنا","نصنع الأشياء من مواد مختلفة: الخشب، والمعدن، والبلاستيك، والزجاج، والورق.",[["من أيّ مادة يُصنع المسمار عادة؟",["المعدن","الورق","الزجاج"],0,"لأنه صلب."],["أيّ مادة تأتي من الأشجار؟",["البلاستيك","الخشب","الحديد"],1,"من جذوع الأشجار."]]],
+["نختار المادة المناسبة","الزجاج شفاف لكنه ينكسر، والمعدن صلب، والبلاستيك خفيف.",[["لماذا نصنع النوافذ من الزجاج؟",["لأنه شفاف","لأنه لا ينكسر","لأنه طريّ"],0,"يمرّ منه الضوء."],["أيّ مادة تنكسر بسهولة؟",["الحديد","الزجاج","المطاط"],1,"نتعامل معه بحذر."]]]],
+"homework":["تمارين على المواد","لاحظ الأشياء في بيتك.",[["يُصنع الورق أساسا من:",["الخشب","الحديد","الرمل"],0,"من ألياف الخشب."],["أين أضع قارورة البلاستيك الفارغة؟",["في الشارع","في حاوية الرسكلة"],1,"لتُستعمل من جديد."]],["اختر شيئا من قسمك، واذكر المادة التي صُنع منها ولماذا اختيرت.","مادة صحيحة مع خاصية مناسبة، مثل: الطاولة من خشب لأنه متين."]]},
+
+{"s":"civic_education","l":"b4","g":"ar","t":"حقوق الطفل وواجباته","d":"ما لي وما عليّ.",
+"lessons":[
+["حقوقي","لكل طفل حقوق، منها: التعليم، والصحة، والحماية، واللعب، وأن يكون له اسم وجنسية.\n\nومن يتعرّض للأذى يخبر شخصا كبيرا يثق فيه، وفي تونس مندوب لحماية الطفولة.",[["أيّ مما يلي حقّ للطفل؟",["التعليم","قيادة السيارة","العمل في المصنع"],0,"التعليم حقّ."],["طفل يتعرّض للأذى. ماذا يفعل؟",["يخفي ذلك","يخبر شخصا كبيرا يثق فيه"],1,"الحماية حقّه."]]],
+["واجباتي","ومن واجبات الطفل: احترام الآخرين، والاجتهاد في دراسته، والمحافظة على الممتلكات العامة.",[["أيّ مما يلي واجب؟",["احترام الآخرين","إتلاف الطاولات","التغيّب عن المدرسة"],0,"الاحترام واجب."],["مقعد الحديقة العمومية:",["نكتب عليه","ملك للجميع ونحافظ عليه"],1,"ممتلكات عامة."]]]],
+"homework":["تمارين على الحقوق والواجبات","فرّق بين الحقّ والواجب.",[["من حقوقي:",["العلاج عند المرض","أخذ أشياء غيري"],0,"الحق في الصحة."],["من واجباتي:",["رمي الأوساخ في الطريق","إنجاز دروسي"],1,"الاجتهاد واجب."]],["اذكر حقّين وواجبين.","حقّان صحيحان وواجبان صحيحان."]]},
+
+{"s":"english","l":"b5","g":"en","t":"My family","d":"Family words and have got.",
+"lessons":[
+["Family members","father, mother, brother, sister, grandfather, grandmother.\n\nThis is my mother. Her name is Leila.",[["My mother's mother is my ___.",["grandmother","aunt","sister"],0,"Grandmother."],["This is my brother. ___ name is Adam.",["Her","His","Its"],1,"His for a boy."]]],
+["Have got","I have got one sister.\nHe has got two brothers.\nShe has got a cat.",[["She ___ got a cat.",["have","has","is"],1,"He, she, it: has."],["I ___ got two sisters.",["have","has","am"],0,"I: have."]]]],
+"homework":["About my family","Think about the people at home.",[["My father's son is my ___.",["uncle","brother","grandfather"],1,"Your brother."],["He ___ got a bike.",["has","have","are"],0,"He: has."]],["Write three sentences about your family.","Three sentences with family words and have got or has got."]]},
+
+{"s":"history_geography","l":"b6","g":"ar","t":"تضاريس تونس","d":"الجبال والسهول والصحراء والأودية.",
+"lessons":[
+["الجبال والسهول","في تونس جبال في الشمال الغربي والوسط، وسهول أهمها سهل مجردة، وصحراء في الجنوب.\n\nوأعلى قمة هي جبل الشعانبي بولاية القصرين (1544 م).",[["أعلى قمة في تونس:",["جبل زغوان","جبل الشعانبي","جبل بوقرنين"],1,"1544 م."],["توجد الصحراء أساسا في:",["الشمال","الجنوب"],1,"جنوب البلاد."]]],
+["الأودية والشطوط","وادي مجردة أهم أودية تونس، ينبع من الجزائر ويصبّ في البحر الأبيض المتوسط.\n\nوفي الجنوب شطوط، أكبرها شط الجريد.",[["أين يصبّ وادي مجردة؟",["في البحر الأبيض المتوسط","في شط الجريد","في المحيط"],0,"في خليج تونس."],["شط الجريد:",["بحر","منخفض مالح","جبل"],1,"أرض منخفضة مالحة."]]]],
+"homework":["تمارين على التضاريس","استعن بخريطة تونس.",[["يُعرف سهل مجردة بـ:",["الفلاحة","الثلوج الدائمة","الكثبان الرملية"],0,"أرض خصبة."],["في ولاية القصرين:",["ميناء رادس","جبل الشعانبي"],1,"أعلى قمة."]],["صف تضاريس تونس من الشمال إلى الجنوب.","الشمال: جبال وسهل مجردة؛ الوسط: جبال وسباسب؛ الجنوب: شطوط وصحراء."]]},
+
+{"s":"technology","l":"b7","g":"ar","t":"مصادر الطاقة","d":"المتجدّدة وغير المتجدّدة.",
+"lessons":[
+["نوعان من المصادر","مصادر متجدّدة لا تنفد، مثل الشمس والرياح والماء.\n\nومصادر غير متجدّدة تنفد، مثل النفط والغاز الطبيعي والفحم.",[["أيّ مصدر متجدّد؟",["الفحم","الرياح","النفط"],1,"الرياح لا تنفد."],["الغاز الطبيعي مصدر:",["متجدّد","غير متجدّد"],1,"ينفد."]]],
+["تحويل الطاقة","اللوح الشمسي الضوئي يحوّل طاقة الضوء إلى كهرباء، والمولّد الهوائي يحوّل طاقة الرياح إلى كهرباء.",[["اللوح الشمسي الضوئي يحوّل:",["الضوء إلى كهرباء","الكهرباء إلى ضوء"],0,"من الضوء."],["المولّد الهوائي يستغلّ:",["الرياح","الفحم","البترول"],0,"طاقة الرياح."]]]],
+"homework":["تمارين على الطاقة","فكّر في استهلاك بيتك.",[["لنقتصد في الطاقة:",["نترك الأضواء مشتعلة","نطفئ الأجهزة غير المستعملة"],1,"نقلّل الاستهلاك."],["أيّ مصدر ينفد؟",["الشمس","النفط","الرياح"],1,"غير متجدّد."]],["اذكر فائدتين لاستعمال الطاقة الشمسية في تونس.","مثل: متوفّرة، لا تنفد، لا تلوّث، تقلّل استيراد الوقود."]]},
+
+{"s":"history_geography","l":"b8","g":"ar","t":"من قرطاج إلى القيروان","d":"محطّتان في تاريخ تونس.",
+"lessons":[
+["قرطاج","أسّس الفينيقيون قرطاج، وتربط الرواية تأسيسها بالأميرة عليسة سنة 814 ق.م.\n\nومن أشهر قادتها حنبعل الذي عبر جبال الألب في الحرب البونيقية الثانية. ودمّرها الرومان سنة 146 ق.م.",[["من أسّس قرطاج؟",["الرومان","الفينيقيون","الإغريق"],1,"جاؤوا من شرق المتوسط."],["من القائد الذي عبر جبال الألب؟",["حنبعل","يوغرطة","عقبة بن نافع"],0,"القائد القرطاجي."]]],
+["القيروان","أسّس عقبة بن نافع مدينة القيروان سنة 50 هـ (670 م)، وفيها الجامع المعروف بجامع عقبة.",[["مؤسّس القيروان:",["حسّان بن النعمان","عقبة بن نافع","طارق بن زياد"],1,"سنة 50 هـ."],["دمّر الرومان قرطاج سنة:",["146 ق.م","814 ق.م","670 م"],0,"في الحرب البونيقية الثالثة."]]]],
+"homework":["تمارين على التاريخ","رتّب الأحداث على خط زمني.",[["أيّ الحدثين أقدم؟",["تأسيس قرطاج","تأسيس القيروان"],0,"قبل الميلاد."],["القائد حنبعل من:",["روما","قرطاج","أثينا"],1,"قرطاجي."]],["اذكر ثلاثة أحداث من الدرس مرتّبة مع تواريخها.","814 ق.م تأسيس قرطاج، 146 ق.م تدميرها، 670 م تأسيس القيروان."]]},
+
+{"s":"french","l":"b9","g":"fr","t":"La cause et la conséquence","d":"Expliquer pourquoi et dire ce qui en résulte.",
+"lessons":[
+["Exprimer la cause","La cause répond à la question « pourquoi ? » : parce que, car, puisque, à cause de + nom, grâce à + nom (cause favorable).",[["Il est resté à la maison ___ il était malade.",["parce qu'","donc","pourtant"],0,"Il donne la cause."],["J'ai réussi ___ tes conseils.",["à cause de","grâce à","parce que"],1,"Cause favorable."]]],
+["Exprimer la conséquence","La conséquence : donc, alors, c'est pourquoi, si bien que.",[["Il pleuvait, ___ nous sommes rentrés.",["car","donc","puisque"],1,"Résultat."],["« Si bien que » exprime :",["la conséquence","la cause","le but"],0,"Il annonce le résultat."]]]],
+"homework":["Cause ou conséquence","Cherchez ce qui explique et ce qui résulte.",[["Le match est annulé ___ la pluie.",["grâce à","à cause de","car"],1,"Cause défavorable + nom."],["Elle a beaucoup révisé, ___ elle a réussi.",["c'est pourquoi","parce que","à cause de"],0,"Conséquence."]],["Reliez de deux façons : « La route est glissante. Les voitures roulent lentement. »","Une phrase avec la cause (parce que, car) et une avec la conséquence (donc, si bien que)."]]},
+
+{"s":"technology","l":"s1","g":"fr","t":"Analyse d'un objet technique","d":"Fonctions, chaîne d'information et chaîne d'énergie.",
+"lessons":[
+["Les fonctions","Un objet technique répond à un besoin. Sa fonction d'usage dit à quoi il sert ; sa fonction d'estime tient à son apparence et au goût de l'utilisateur.",[["La fonction d'usage d'un stylo est :",["écrire","être joli","coûter cher"],0,"Ce à quoi il sert."],["La couleur d'un téléphone relève surtout de la fonction :",["d'usage","d'estime"],1,"Question de goût."]]],
+["Information et énergie","Dans un système automatisé, la chaîne d'information acquiert, traite et communique ; la chaîne d'énergie alimente, distribue, convertit et transmet.",[["Un capteur appartient à la chaîne :",["d'information","d'énergie"],0,"Il acquiert une information."],["Un moteur électrique :",["acquiert une information","convertit l'énergie","stocke des données"],1,"Électrique vers mécanique."]]]],
+"homework":["Étude d'un système","Prenez un système que vous connaissez.",[["Le microcontrôleur :",["traite l'information","transporte l'énergie mécanique","mesure une longueur"],0,"Unité de traitement."],["La batterie d'un robot assure la fonction :",["acquérir","alimenter","communiquer"],1,"Source d'énergie."]],["Pour une porte automatique, citez un capteur, l'unité de traitement et l'actionneur.","Capteur de présence, microcontrôleur ou automate, moteur."]]},
+
+{"s":"economics","l":"s2","g":"fr","t":"Les agents économiques","d":"Qui fait quoi dans l'économie.",
+"lessons":[
+["Les agents et leurs fonctions","Les ménages consomment ; les entreprises produisent des biens et services marchands ; les administrations publiques produisent des services non marchands et redistribuent ; les institutions financières financent.",[["La fonction principale des ménages est :",["consommer","produire pour vendre","émettre la monnaie"],0,"La consommation."],["L'enseignement dans une école publique est un service :",["marchand","non marchand"],1,"Fourni gratuitement ou presque."]]],
+["Le circuit économique","Les ménages offrent leur travail et reçoivent des revenus, qu'ils dépensent en partie pour acheter les biens produits. On distingue les flux réels et les flux monétaires.",[["Le salaire versé à un employé est un flux :",["réel","monétaire"],1,"De la monnaie."],["Le travail fourni est un flux :",["réel","monétaire"],0,"Un service rendu."]]]],
+"homework":["Flux et agents","Schématisez avant de répondre.",[["La part du revenu qui n'est pas consommée est :",["l'épargne","l'impôt","la production"],0,"Revenu disponible moins consommation."],["Une banque est :",["un ménage","une institution financière","une administration"],1,"Elle finance."]],["Décrivez les flux entre un ménage et une boulangerie où il achète son pain.","Flux réel : le pain ; flux monétaire : le paiement."]]},
+
+{"s":"german","l":"s3","g":"fr","t":"Allemand : se présenter","d":"Sich vorstellen : nom, âge, ville.",
+"lessons":[
+["Les premières phrases","Hallo! Ich heiße Sami.\nIch komme aus Tunesien.\nIch wohne in Tunis.\nIch bin siebzehn Jahre alt.",[["« Ich heiße » signifie :",["Je m'appelle","J'habite","Je viens"],0,"heißen : s'appeler."],["« Ich wohne in Sfax » signifie :",["Je viens de Sfax","J'habite à Sfax","J'aime Sfax"],1,"wohnen : habiter."]]],
+["Le présent","wohnen : ich wohne, du wohnst, er / sie wohnt.\nsein : ich bin, du bist, er / sie ist.",[["Du ___ in Sousse. (wohnen)",["wohnst","wohne","wohnt"],0,"du : -st."],["Er ___ Schüler. (sein)",["bin","ist","bist"],1,"er ist."]]]],
+"homework":["Sich vorstellen","Attention aux terminaisons.",[["Ich ___ aus Tunesien. (kommen)",["komme","kommst","kommt"],0,"ich : -e."],["Wie ___ du? (heißen)",["heiße","heißt","heißen"],1,"du heißt."]],["Présentez-vous en quatre phrases en allemand.","Nom, pays, ville et âge avec des verbes bien conjugués."]]},
+
+{"s":"italian","l":"s3","g":"fr","t":"Italien : se présenter","d":"Presentarsi : nom, âge, ville.",
+"lessons":[
+["Les premières phrases","Ciao! Mi chiamo Amira.\nSono tunisina.\nAbito a Tunisi.\nHo diciassette anni.",[["« Mi chiamo » signifie :",["Je m'appelle","J'habite","J'ai"],0,"chiamarsi : s'appeler."],["Pour dire son âge en italien, on emploie :",["essere (être)","avere (avoir)"],1,"Ho diciassette anni."]]],
+["Les verbes en -are","abitare : abito, abiti, abita, abitiamo, abitate, abitano.",[["Tu ___ a Sfax. (abitare)",["abito","abiti","abita"],1,"tu : -i."],["Noi ___ italiano. (parlare)",["parliamo","parlate","parlano"],0,"noi : -iamo."]]]],
+"homework":["Presentarsi","Repérez le sujet de chaque phrase.",[["Io ___ sedici anni.",["sono","ho","abito"],1,"L'âge avec avere."],["Lei ___ a Bizerte.",["abita","abiti","abito"],0,"lei : -a."]],["Présentez-vous en quatre phrases en italien.","Nom, nationalité, ville et âge avec des verbes bien conjugués."]]},
+
+{"s":"spanish","l":"s4","g":"fr","t":"Espagnol : se présenter","d":"Presentarse : nom, âge, ville.",
+"lessons":[
+["Les premières phrases","¡Hola! Me llamo Yassine.\nSoy tunecino.\nVivo en Túnez.\nTengo dieciocho años.",[["« Me llamo » signifie :",["Je m'appelle","Je vis","J'ai"],0,"llamarse : s'appeler."],["« Tengo dieciocho años » signifie :",["J'ai seize ans","J'ai dix-huit ans","J'ai huit ans"],1,"dieciocho : dix-huit."]]],
+["Ser et les verbes en -ar","ser : soy, eres, es, somos, sois, son.\nhablar : hablo, hablas, habla, hablamos, habláis, hablan.",[["Nosotros ___ tunecinos. (ser)",["somos","sois","son"],0,"nosotros somos."],["Tú ___ español. (hablar)",["habla","hablas","hablo"],1,"tú : -as."]]]],
+"homework":["Presentarse","Attention aux accords.",[["Yo ___ en Sousse. (vivir)",["vivo","vives","vive"],0,"yo : -o."],["Ella ___ estudiante. (ser)",["soy","es","eres"],1,"ella es."]],["Présentez-vous en quatre phrases en espagnol.","Nom, nationalité (accordée), ville et âge."]]},
+
+{"s":"philosophy","l":"s4","g":"ar","t":"الاستنباط والاستقراء","d":"طريقان في الاستدلال.",
+"lessons":[
+["الاستنباط","الاستنباط انتقال من مقدّمات إلى نتيجة تلزم عنها بالضرورة.\n\nمثال: كل إنسان فانٍ، وسقراط إنسان، إذن سقراط فانٍ.",[["في استنباط صحيح مقدّماته صادقة، تكون النتيجة:",["صادقة بالضرورة","محتملة فقط","كاذبة"],0,"تلزم عن المقدّمات."],["«كل المعادن تتمدّد بالحرارة، والحديد معدن، إذن الحديد يتمدّد» مثال على:",["الاستقراء","الاستنباط"],1,"من العامّ إلى الخاصّ."]]],
+["الاستقراء","الاستقراء انتقال من ملاحظة حالات جزئية إلى حكم عامّ.\n\nنتيجته مرجّحة وليست يقينية، فقد تظهر حالة تناقضها.",[["نتيجة الاستقراء:",["يقينية دائما","مرجّحة وقابلة للمراجعة"],1,"لأن الملاحظة محدودة."],["«لاحظنا ألف بجعة بيضاء، إذن كل البجع أبيض» مثال على:",["الاستقراء","الاستنباط"],0,"من الجزئيّ إلى العامّ."]]]],
+"homework":["تمارين على الاستدلال","حدّد منطلق كل استدلال.",[["صحّة الاستنباط تتعلّق:",["بلزوم النتيجة عن المقدّمات","بعدد الملاحظات"],0,"صحّة منطقية."],["ما الذي يكفي لإبطال «كل البجع أبيض»؟",["ملاحظة بجعات بيضاء أخرى","ملاحظة بجعة سوداء واحدة"],1,"مثال مضادّ واحد."]],["قارن بين الاستنباط والاستقراء من حيث المنطلق ويقين النتيجة.","الاستنباط: من العامّ وبنتيجة ضرورية؛ الاستقراء: من الجزئيّ وبنتيجة مرجّحة."]]},
+
+{"s":"management","l":"s4","g":"fr","t":"Le seuil de rentabilité","d":"Charges, marge et résultat.",
+"lessons":[
+["Charges et marge","Les charges fixes ne dépendent pas du volume d'activité (le loyer) ; les charges variables en dépendent (les matières).\n\nMarge sur coût variable = chiffre d'affaires − charges variables.",[["Le loyer d'un local est une charge :",["fixe","variable"],0,"Il ne dépend pas des ventes."],["CA de 1000 D, charges variables de 600 D : la marge sur coût variable est",["1600 D","400 D","600 D"],1,"1000 − 600."]]],
+["Le seuil","Le seuil de rentabilité est le chiffre d'affaires pour lequel le résultat est nul.\n\nSeuil = charges fixes / taux de marge sur coût variable.",[["Au seuil de rentabilité, le résultat est :",["nul","maximal","négatif"],0,"Ni bénéfice ni perte."],["Charges fixes 200 D, taux de marge 40 % : le seuil vaut",["80 D","500 D","240 D"],1,"200 / 0,4."]]]],
+"homework":["Calculer le seuil","Posez chaque calcul.",[["Les matières premières consommées sont des charges :",["fixes","variables"],1,"Elles suivent la production."],["Si le chiffre d'affaires dépasse le seuil, l'entreprise :",["réalise un bénéfice","subit une perte"],0,"La marge couvre plus que les charges fixes."]],["CA 5000 D, charges variables 3000 D, charges fixes 1000 D : calculez la marge, son taux, le seuil et le résultat.","Marge 2000 D, taux 40 %, seuil 2500 D, résultat 1000 D."]]}
+]

@@ -25,11 +25,11 @@ Sous Windows, le rechargement automatique du backend ne détecte pas toujours le
 
 ```bash
 docker compose exec backend python -m app.cli create-admin <email> "<nom>"
-# Après l'inscription d'un enseignant : ajouter les 52 cours de départ et leurs devoirs, en brouillon
+# Après l'inscription d'un enseignant : ajouter les 68 cours de départ et leurs devoirs, en brouillon
 docker compose exec backend python -m app.cli load-samples <email-enseignant>
 ```
 
-Les cours de départ (`backend/app/samples/`, quatre par niveau) sont des brouillons : un enseignant doit
+Les cours de départ (`backend/app/samples/`, au moins cinq par niveau) sont des brouillons : un enseignant doit
 les relire, vérifier leur place dans le programme et ajuster la date limite du devoir avant de les
 publier. Le référentiel des niveaux et matières est aussi à vérifier contre les programmes officiels.
 

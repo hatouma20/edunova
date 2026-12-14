@@ -21,10 +21,11 @@ def test_there_is_a_starter_course_for_every_school_level() -> None:
     assert {sample["level"] for sample in SAMPLES} == CODES["levels"]
 
 
-def test_every_level_has_four_subjects() -> None:
+def test_every_subject_is_covered_and_every_level_has_five() -> None:
+    assert {sample["subject"] for sample in SAMPLES} == CODES["subjects"]
     for level in CODES["levels"]:
         subjects = {sample["subject"] for sample in SAMPLES if sample["level"] == level}
-        assert len(subjects) >= 4, level
+        assert len(subjects) >= 5, level
 
 
 def test_every_starter_course_is_valid_content() -> None:
