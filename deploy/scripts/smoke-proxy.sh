@@ -71,7 +71,9 @@ ok "site ajouté à un Caddy en service, l'autre site continue de répondre"
 ok "accès protégé par mot de passe"
 
 page=$(get -D - $https/my/courses)
-grep -q '<div id="app">' <<< "$page" || fail "l'application n'est pas servie"
+# Le code HTTP et la dernière erreur de Caddy, pour comprendre un échec qui ne se reproduit pas ici.
+reason() { echo "$(head -n 1 <<< "$page" | tr -d '\r') | $(docker logs $proxy 2>&1 | grep '"level":"error"' | tail -n 1 | cut -c 1-400 || true)"; }
+grep -q '<div id="app">' <<< "$page" || fail "l'application n'est pas servie : $(reason)"
 for header in strict-transport-security content-security-policy x-content-type-options x-robots-tag; do
   grep -qi "^$header:" <<< "$page" || fail "en-tête $header absent"
 done
