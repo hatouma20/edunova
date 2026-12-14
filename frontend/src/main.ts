@@ -1,3 +1,4 @@
+import { createPinia } from 'pinia'
 import { createApp } from 'vue'
 import { createWebHistory } from 'vue-router'
 import App from './App.vue'
@@ -8,7 +9,9 @@ import './style.css'
 const locale = detectLocale(savedLocale(), navigator.language)
 applyLocale(locale)
 
+const pinia = createPinia()
 createApp(App)
-  .use(createAppRouter(createWebHistory()))
+  .use(pinia)
+  .use(createAppRouter(createWebHistory(), pinia))
   .use(createAppI18n(locale))
   .mount('#app')

@@ -1,19 +1,80 @@
-import { createRouter, type RouterHistory } from 'vue-router'
-import PublicLayout from './layouts/PublicLayout.vue'
+import type { Pinia } from 'pinia'
+import { createRouter, type RouteRecordRaw, type RouterHistory } from 'vue-router'
+import type { Role } from './api/types'
+import AppLayout from './layouts/AppLayout.vue'
+import { useAuthStore } from './stores/auth'
 
-// Chaque portail (élève, enseignant, parent, admin) aura sa propre route parente avec son layout.
-export function createAppRouter(history: RouterHistory) {
-  return createRouter({
+declare module 'vue-router' {
+  interface RouteMeta {
+    auth?: boolean
+    roles?: Role[]
+  }
+}
+
+const admins: Role[] = ['admin', 'super_admin']
+const signedIn = (roles?: Role[]) => ({ auth: true, roles })
+
+const pages: RouteRecordRaw[] = [
+  { path: '', component: () => import('./features/home/HomeView.vue') },
+  { path: 'login', component: () => import('./features/auth/LoginView.vue') },
+  { path: 'register', component: () => import('./features/auth/RegisterView.vue') },
+  { path: 'teachers', component: () => import('./features/teachers/SearchView.vue') },
+  { path: 'teachers/:id', component: () => import('./features/teachers/TeacherView.vue') },
+  {
+    path: 'bookings',
+    component: () => import('./features/bookings/BookingsView.vue'),
+    meta: signedIn(['teacher', 'student', 'parent']),
+  },
+  {
+    path: 'children',
+    component: () => import('./features/parent/ChildrenView.vue'),
+    meta: signedIn(['parent']),
+  },
+  {
+    path: 'teacher/profile',
+    component: () => import('./features/teacher/ProfileView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
+    path: 'teacher/slots',
+    component: () => import('./features/teacher/SlotsView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
+    path: 'admin/profiles',
+    component: () => import('./features/admin/ProfilesView.vue'),
+    meta: signedIn(admins),
+  },
+  {
+    path: 'admin/users',
+    component: () => import('./features/admin/UsersView.vue'),
+    meta: signedIn(admins),
+  },
+  {
+    path: 'notifications',
+    component: () => import('./features/account/NotificationsView.vue'),
+    meta: signedIn(),
+  },
+  {
+    path: 'account',
+    component: () => import('./features/account/AccountView.vue'),
+    meta: signedIn(),
+  },
+  { path: ':path(.*)*', component: () => import('./features/home/NotFoundView.vue') },
+]
+
+export function createAppRouter(history: RouterHistory, pinia: Pinia) {
+  const router = createRouter({
     history,
-    routes: [
-      {
-        path: '/',
-        component: PublicLayout,
-        children: [
-          { path: '', component: () => import('./features/home/HomeView.vue') },
-          { path: ':path(.*)*', component: () => import('./features/home/NotFoundView.vue') },
-        ],
-      },
-    ],
+    routes: [{ path: '/', component: AppLayout, children: pages }],
   })
+  // Confort d'affichage seulement : chaque droit est vérifié par le serveur.
+  router.beforeEach(async (to) => {
+    const auth = useAuthStore(pinia)
+    await auth.ensureLoaded()
+    if (!to.meta.auth) return true
+    if (!auth.user) return { path: '/login', query: { next: to.fullPath } }
+    return !to.meta.roles || to.meta.roles.includes(auth.user.role) ? true : '/'
+  })
+  return router
 }

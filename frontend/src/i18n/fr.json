@@ -1,14 +1,184 @@
 {
-  "nav": { "skip": "Aller au contenu", "language": "Choix de la langue" },
+  "nav": {
+    "skip": "Aller au contenu",
+    "language": "Choix de la langue",
+    "main": "Navigation principale",
+    "teachers": "Trouver un enseignant",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Se déconnecter",
+    "bookings": "Mes séances",
+    "children": "Mes enfants",
+    "profile": "Mon profil enseignant",
+    "slots": "Mes disponibilités",
+    "reviewProfiles": "Profils à valider",
+    "users": "Utilisateurs",
+    "notifications": "Notifications",
+    "account": "Mon compte"
+  },
   "home": {
     "title": "Bienvenue sur EduNova",
-    "intro": "Apprendre avec des enseignants, à votre rythme.",
-    "construction": "La plateforme est en construction : aucune fonctionnalité n’est encore disponible."
+    "intro": "La plateforme des élèves, des parents et des enseignants en Tunisie.",
+    "available": "Vous pouvez chercher un enseignant et réserver une séance. Les cours en ligne et l’assistant pédagogique ne sont pas encore disponibles.",
+    "parents": "Pour les parents : créez les comptes de vos enfants et réservez pour eux.",
+    "teachers": "Pour les enseignants : publiez votre profil et vos disponibilités."
   },
-  "notFound": { "title": "Page introuvable", "back": "Retour à l’accueil" },
+  "notFound": {
+    "title": "Page introuvable",
+    "back": "Retour à l’accueil"
+  },
   "status": {
     "loading": "Vérification du service…",
     "ok": "Service disponible",
     "unavailable": "Service indisponible"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "loading": "Chargement…",
+    "saved": "Modifications enregistrées.",
+    "all": "Tous",
+    "search": "Rechercher",
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+  "auth": {
+    "loginTitle": "Connexion",
+    "registerTitle": "Créer un compte",
+    "identifier": "E-mail ou nom d’utilisateur",
+    "email": "E-mail",
+    "username": "Nom d’utilisateur",
+    "password": "Mot de passe",
+    "currentPassword": "Mot de passe actuel",
+    "newPassword": "Nouveau mot de passe",
+    "passwordHint": "10 caractères minimum.",
+    "fullName": "Nom et prénom",
+    "birthDate": "Date de naissance",
+    "role": "Je suis",
+    "minorHint": "Moins de 18 ans ? Demandez à un parent de créer votre compte.",
+    "noAccount": "Pas encore de compte ?",
+    "changePassword": "Changer le mot de passe"
+  },
+  "roles": {
+    "teacher": "Enseignant",
+    "student": "Élève",
+    "parent": "Parent",
+    "admin": "Administrateur",
+    "super_admin": "Super administrateur"
+  },
+  "errors": {
+    "generic": "Une erreur est survenue. Réessayez.",
+    "network": "Serveur injoignable.",
+    "invalid_credentials": "Identifiant ou mot de passe incorrect.",
+    "identifier_taken": "Cet identifiant est déjà utilisé.",
+    "too_many_attempts": "Trop de tentatives. Réessayez plus tard.",
+    "validation_error": "Vérifiez les champs saisis.",
+    "parent_required": "Un parent doit le faire pour un élève mineur.",
+    "birth_date_required": "Indiquez la date de naissance.",
+    "not_a_minor": "Un adulte crée son propre compte.",
+    "forbidden": "Action non autorisée.",
+    "unauthenticated": "Connectez-vous pour continuer.",
+    "csrf_failed": "Session expirée. Rechargez la page.",
+    "not_found": "Élément introuvable.",
+    "slot_overlap": "Ce créneau en chevauche un autre.",
+    "slot_in_the_past": "Choisissez une date à venir.",
+    "profile_not_approved": "Votre profil doit d’abord être validé.",
+    "slot_full": "Plus de place disponible.",
+    "already_booked": "Cette séance est déjà réservée.",
+    "student_busy": "L’élève a déjà une séance à cette heure.",
+    "not_cancellable": "Cette séance ne peut plus être modifiée.",
+    "not_confirmable": "Cette demande ne peut pas être acceptée.",
+    "not_reviewable": "Seule une séance terminée peut être notée.",
+    "already_reviewed": "Cette séance a déjà été notée."
+  },
+  "teachers": {
+    "subject": "Matière",
+    "level": "Niveau",
+    "language": "Langue",
+    "governorate": "Gouvernorat",
+    "mode": "Mode",
+    "maxPrice": "Tarif maximum (DT)",
+    "online": "En ligne",
+    "in_person": "En présentiel",
+    "both": "En ligne ou en présentiel",
+    "perHour": "par séance",
+    "experience": "{years} an(s) d’expérience",
+    "about": "Présentation",
+    "diplomas": "Diplômes",
+    "video": "Voir la vidéo de présentation",
+    "noResults": "Aucun enseignant ne correspond à votre recherche.",
+    "reviews": "Avis",
+    "noReviews": "Aucun avis pour le moment.",
+    "availability": "Disponibilités",
+    "noSlots": "Aucun créneau disponible.",
+    "book": "Réserver",
+    "booked": "Demande envoyée à l’enseignant.",
+    "bookFor": "Réserver pour",
+    "addChildFirst": "Ajoutez d’abord un enfant.",
+    "loginToBook": "Connectez-vous comme parent ou élève pour réserver.",
+    "askParent": "Pour réserver, demande à un parent.",
+    "places": "{count} place(s) libre(s)"
+  },
+  "languages": {
+    "ar": "Arabe",
+    "fr": "Français",
+    "en": "Anglais"
+  },
+  "profile": {
+    "headline": "Titre",
+    "experience": "Années d’expérience",
+    "subjects": "Matières",
+    "levels": "Niveaux",
+    "languages": "Langues d’enseignement",
+    "price": "Tarif par séance (DT)",
+    "videoUrl": "Lien vidéo (https, facultatif)",
+    "pending": "En attente de validation par un administrateur : votre profil n’est pas encore visible.",
+    "approved": "Profil validé et visible dans la recherche.",
+    "rejected": "Profil refusé. Corrigez-le puis enregistrez."
+  },
+  "slots": {
+    "startsAt": "Début (heure de Tunis)",
+    "duration": "Durée (minutes)",
+    "capacity": "Nombre de places",
+    "add": "Ajouter le créneau",
+    "remove": "Annuler le créneau",
+    "empty": "Vous n’avez aucun créneau à venir."
+  },
+  "bookings": {
+    "empty": "Aucune séance pour le moment.",
+    "pending": "En attente",
+    "confirmed": "Confirmée",
+    "cancelled": "Annulée",
+    "teacher": "Enseignant",
+    "student": "Élève",
+    "accept": "Accepter",
+    "reschedule": "Reporter",
+    "newSlot": "Nouveau créneau",
+    "rate": "Noter la séance",
+    "rating": "Note sur 5",
+    "comment": "Commentaire",
+    "rated": "Séance notée"
+  },
+  "children": {
+    "add": "Ajouter un enfant",
+    "empty": "Aucun compte enfant.",
+    "hint": "Votre enfant se connecte avec ce nom d’utilisateur (lettres latines, chiffres).",
+    "resetPassword": "Changer son mot de passe"
+  },
+  "admin": {
+    "approve": "Valider",
+    "reject": "Refuser",
+    "noPending": "Aucun profil à valider.",
+    "suspend": "Suspendre",
+    "activate": "Réactiver",
+    "suspended": "Suspendu"
+  },
+  "notifications": {
+    "empty": "Aucune notification.",
+    "booking_requested": "{student} demande une séance le {at}.",
+    "booking_confirmed": "Séance du {at} confirmée.",
+    "booking_cancelled": "Séance du {at} annulée.",
+    "profile_approved": "Votre profil a été validé.",
+    "profile_rejected": "Votre profil a été refusé."
   }
 }

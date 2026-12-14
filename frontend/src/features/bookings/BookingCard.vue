@@ -1,0 +1,66 @@
+<script setup lang="ts">
+import { computed, reactive, ref } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { api } from '../../api/client'
+import type { Booking, Slot } from '../../api/types'
+import ErrorMessage from '../../components/ErrorMessage.vue'
+import { useAction, useFormat } from '../../lib/use'
+import { useAuthStore } from '../../stores/auth'
+
+const props = defineProps<{ booking: Booking }>()
+const emit = defineEmits<{ changed: [] }>()
+const { t } = useI18n()
+const auth = useAuthStore()
+const { date, price } = useFormat()
+const action = useAction()
+const slots = ref<Slot[]>()
+const target = ref('')
+const review = reactive({ rating: 5, comment: '' })
+
+const isTeacher = computed(() => auth.user?.role === 'teacher')
+// Un élève mineur consulte ; c'est le parent qui agit.
+const canManage = computed(() => !(auth.user?.role === 'student' && auth.user.is_minor))
+const upcoming = computed(() => props.booking.status !== 'cancelled' && new Date(props.booking.starts_at) > new Date())
+const finished = computed(() => props.booking.status === 'confirmed' && new Date(props.booking.ends_at) <= new Date())
+
+async function send(path: string, body?: unknown) {
+  if (await action.run(() => api('POST', `/bookings/${props.booking.id}/${path}`, body))) emit('changed')
+}
+
+async function showSlots() {
+  await action.run(async () => {
+    slots.value = await api<Slot[]>('GET', `/teachers/${props.booking.teacher_id}/slots`)
+  })
+}
+</script>
+
+<template>
+  <li class="card flex flex-col gap-2">
+    <p class="font-semibold">{{ date(booking.starts_at) }} · {{ t(`teachers.${booking.mode}`) }}</p>
+    <p class="text-sm">
+      {{ t('bookings.teacher') }} : {{ booking.teacher_name }} · {{ t('bookings.student') }} : {{ booking.student_name }}
+    </p>
+    <p class="text-sm">{{ price(booking.price_millimes) }} · {{ t(`bookings.${booking.status}`) }}</p>
+    <div v-if="upcoming && canManage" class="flex flex-wrap gap-2">
+      <button v-if="isTeacher && booking.status === 'pending'" class="btn" @click="send('confirm')">{{ t('bookings.accept') }}</button>
+      <button class="btn-light" @click="send('cancel')">{{ t('common.cancel') }}</button>
+      <button v-if="!isTeacher" class="btn-light" @click="showSlots">{{ t('bookings.reschedule') }}</button>
+    </div>
+    <form v-if="slots && upcoming" class="flex flex-wrap items-end gap-2" @submit.prevent="send('reschedule', { slot_id: target })">
+      <label class="field">
+        {{ t('bookings.newSlot') }}
+        <select v-model="target" class="input" required>
+          <option v-for="slot in slots.filter((s) => s.remaining)" :key="slot.id" :value="slot.id">{{ date(slot.starts_at) }}</option>
+        </select>
+      </label>
+      <button class="btn">{{ t('common.save') }}</button>
+    </form>
+    <p v-if="booking.reviewed" class="text-sm text-slate-500">{{ t('bookings.rated') }}</p>
+    <form v-else-if="finished && !isTeacher && canManage" class="flex flex-wrap items-end gap-2" @submit.prevent="send('review', review)">
+      <label class="field">{{ t('bookings.rating') }}<input v-model.number="review.rating" type="number" min="1" max="5" class="input w-24" /></label>
+      <label class="field flex-1">{{ t('bookings.comment') }}<input v-model="review.comment" class="input" maxlength="1000" /></label>
+      <button class="btn">{{ t('bookings.rate') }}</button>
+    </form>
+    <ErrorMessage :code="action.error.value" />
+  </li>
+</template>

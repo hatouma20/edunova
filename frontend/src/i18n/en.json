@@ -1,14 +1,184 @@
 {
-  "nav": { "skip": "Skip to content", "language": "Language selection" },
+  "nav": {
+    "skip": "Skip to content",
+    "language": "Language selection",
+    "main": "Main navigation",
+    "teachers": "Find a teacher",
+    "login": "Sign in",
+    "register": "Create an account",
+    "logout": "Sign out",
+    "bookings": "My lessons",
+    "children": "My children",
+    "profile": "My teacher profile",
+    "slots": "My time slots",
+    "reviewProfiles": "Profiles to review",
+    "users": "Users",
+    "notifications": "Notifications",
+    "account": "My account"
+  },
   "home": {
     "title": "Welcome to EduNova",
-    "intro": "Learn with teachers, at your own pace.",
-    "construction": "The platform is under construction: no feature is available yet."
+    "intro": "The platform for pupils, parents and teachers in Tunisia.",
+    "available": "You can search for a teacher and book a lesson. Online courses and the learning assistant are not available yet.",
+    "parents": "For parents: create your children's accounts and book for them.",
+    "teachers": "For teachers: publish your profile and time slots."
   },
-  "notFound": { "title": "Page not found", "back": "Back to home" },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  },
   "status": {
     "loading": "Checking the service…",
     "ok": "Service available",
     "unavailable": "Service unavailable"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "saved": "Changes saved.",
+    "all": "All",
+    "search": "Search",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create an account",
+    "identifier": "E-mail or username",
+    "email": "E-mail",
+    "username": "Username",
+    "password": "Password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "passwordHint": "At least 10 characters.",
+    "fullName": "Full name",
+    "birthDate": "Date of birth",
+    "role": "I am",
+    "minorHint": "Under 18? Ask a parent to create your account.",
+    "noAccount": "No account yet?",
+    "changePassword": "Change password"
+  },
+  "roles": {
+    "teacher": "Teacher",
+    "student": "Student",
+    "parent": "Parent",
+    "admin": "Administrator",
+    "super_admin": "Super administrator"
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "network": "The server cannot be reached.",
+    "invalid_credentials": "Wrong identifier or password.",
+    "identifier_taken": "This identifier is already used.",
+    "too_many_attempts": "Too many attempts. Try again later.",
+    "validation_error": "Check the fields you entered.",
+    "parent_required": "A parent must do this for a minor.",
+    "birth_date_required": "Give the date of birth.",
+    "not_a_minor": "Adults create their own account.",
+    "forbidden": "You are not allowed to do this.",
+    "unauthenticated": "Sign in to continue.",
+    "csrf_failed": "Session expired. Reload the page.",
+    "not_found": "Not found.",
+    "slot_overlap": "This slot overlaps another one.",
+    "slot_in_the_past": "Choose a future date.",
+    "profile_not_approved": "Your profile must be approved first.",
+    "slot_full": "No place left.",
+    "already_booked": "This lesson is already booked.",
+    "student_busy": "The student already has a lesson at this time.",
+    "not_cancellable": "This lesson can no longer be changed.",
+    "not_confirmable": "This request cannot be accepted.",
+    "not_reviewable": "Only finished lessons can be rated.",
+    "already_reviewed": "This lesson has already been rated."
+  },
+  "teachers": {
+    "subject": "Subject",
+    "level": "Level",
+    "language": "Language",
+    "governorate": "Governorate",
+    "mode": "Mode",
+    "maxPrice": "Maximum price (TND)",
+    "online": "Online",
+    "in_person": "In person",
+    "both": "Online or in person",
+    "perHour": "per lesson",
+    "experience": "{years} year(s) of experience",
+    "about": "About",
+    "diplomas": "Diplomas",
+    "video": "Watch the introduction video",
+    "noResults": "No teacher matches your search.",
+    "reviews": "Reviews",
+    "noReviews": "No review yet.",
+    "availability": "Availability",
+    "noSlots": "No time slot available.",
+    "book": "Book",
+    "booked": "Request sent to the teacher.",
+    "bookFor": "Book for",
+    "addChildFirst": "Add a child first.",
+    "loginToBook": "Sign in as a parent or student to book.",
+    "askParent": "To book, ask a parent.",
+    "places": "{count} place(s) left"
+  },
+  "languages": {
+    "ar": "Arabic",
+    "fr": "French",
+    "en": "English"
+  },
+  "profile": {
+    "headline": "Headline",
+    "experience": "Years of experience",
+    "subjects": "Subjects",
+    "levels": "Levels",
+    "languages": "Teaching languages",
+    "price": "Price per lesson (TND)",
+    "videoUrl": "Video link (https, optional)",
+    "pending": "Waiting for an administrator: your profile is not visible yet.",
+    "approved": "Profile approved and visible in search.",
+    "rejected": "Profile rejected. Fix it and save."
+  },
+  "slots": {
+    "startsAt": "Start (Tunis time)",
+    "duration": "Duration (minutes)",
+    "capacity": "Number of places",
+    "add": "Add the slot",
+    "remove": "Cancel the slot",
+    "empty": "You have no upcoming slot."
+  },
+  "bookings": {
+    "empty": "No lesson yet.",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled",
+    "teacher": "Teacher",
+    "student": "Student",
+    "accept": "Accept",
+    "reschedule": "Reschedule",
+    "newSlot": "New time slot",
+    "rate": "Rate the lesson",
+    "rating": "Rating out of 5",
+    "comment": "Comment",
+    "rated": "Lesson rated"
+  },
+  "children": {
+    "add": "Add a child",
+    "empty": "No child account yet.",
+    "hint": "Your child signs in with this username (latin letters, digits).",
+    "resetPassword": "Change their password"
+  },
+  "admin": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "noPending": "No profile to review.",
+    "suspend": "Suspend",
+    "activate": "Reactivate",
+    "suspended": "Suspended"
+  },
+  "notifications": {
+    "empty": "No notification.",
+    "booking_requested": "{student} requests a lesson on {at}.",
+    "booking_confirmed": "Lesson on {at} confirmed.",
+    "booking_cancelled": "Lesson on {at} cancelled.",
+    "profile_approved": "Your profile has been approved.",
+    "profile_rejected": "Your profile has been rejected."
   }
 }
