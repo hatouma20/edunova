@@ -358,5 +358,11 @@
     "blockedCourses": "Courses taken down",
     "lift": "Restore",
     "blockedNotice": "The administration took this course down:"
+  },
+  "privacy": {
+    "title": "My data",
+    "hint": "A file with everything EduNova records about you. It holds personal information: keep it to yourself.",
+    "download": "Download my data",
+    "childData": "Download their data"
   }
 }

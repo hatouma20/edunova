@@ -2,7 +2,7 @@ from fastapi import APIRouter, Request, Response
 
 from app.core.errors import ApiError
 from app.core.security import hash_password, verify_password
-from app.modules.users import service
+from app.modules.users import export, service
 from app.modules.users.deps import SESSION_COOKIE, CurrentAuth, Db
 from app.modules.users.models import User
 from app.modules.users.schemas import (
@@ -85,6 +85,13 @@ def me(auth: CurrentAuth, request: Request) -> SessionOut:
         user=service.to_out(auth.user, request.app.state.settings.adult_age),
         csrf_token=auth.session.csrf_token,
     )
+
+
+@router.get("/export")
+def export_my_data(auth: CurrentAuth, request: Request, db: Db) -> Response:
+    service.audit(db, "user.data_exported", auth.user.id, ip=client_ip(request))
+    db.commit()
+    return export.download(db, auth.user)
 
 
 @router.patch("/me")

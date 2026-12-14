@@ -30,6 +30,8 @@ const { data, error, loading, reload } = useLoad(async () => {
 })
 
 const enrolled = computed(() => role.value === 'student' && data.value?.mine.some((p) => p.course_id === id))
+// Le parent lit les leçons qu'au moins un de ses enfants suit.
+const readable = computed(() => learner.value && data.value?.mine.some((p) => p.course_id === id))
 const action = useAction()
 
 async function enroll() {
@@ -73,7 +75,7 @@ async function enroll() {
       <h2 class="mb-2 text-xl font-semibold">{{ t('courses.lessons') }}</h2>
       <ol class="flex flex-col gap-2" :dir="data.course.language === 'ar' ? 'rtl' : 'ltr'">
         <li v-for="lesson in data.course.lessons" :key="lesson.id" class="card">
-          <RouterLink v-if="enrolled" :to="`/lessons/${lesson.id}`" class="text-brand-700 underline">{{ lesson.title }}</RouterLink>
+          <RouterLink v-if="readable" :to="`/lessons/${lesson.id}`" class="text-brand-700 underline">{{ lesson.title }}</RouterLink>
           <span v-else>{{ lesson.title }}</span>
         </li>
       </ol>

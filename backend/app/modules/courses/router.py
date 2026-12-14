@@ -78,8 +78,20 @@ def followed_courses(user: CurrentUser, db: Db) -> list[Progress]:
     return service.progress(db, Enrollment.student_id == user.id)
 
 
+def child_enrolled(db: Db, course_id: uuid.UUID, user: User) -> bool:
+    """Un parent peut lire ce que son enfant suit, pour l'accompagner ou le signaler."""
+    if user.role != "parent":
+        return False
+    query = (
+        select(Enrollment.course_id)
+        .join(ParentLink, ParentLink.child_id == Enrollment.student_id)
+        .where(ParentLink.parent_id == user.id, Enrollment.course_id == course_id)
+    )
+    return db.scalar(query.limit(1)) is not None
+
+
 def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
-    """Élève inscrit, auteur du cours ou administrateur. Sinon la leçon « n'existe pas »."""
+    """Élève inscrit ou son parent, auteur ou administrateur. Sinon la leçon « n'existe pas »."""
     lesson = db.get(Lesson, lesson_id)
     course = db.get(Course, lesson.course_id) if lesson else None
     if lesson is None or course is None:
@@ -88,7 +100,9 @@ def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
         return lesson
     teacher = db.get(User, course.teacher_id)
     available = course.status == "published" and teacher is not None and teacher.is_active
-    if available and service.is_enrolled(db, course.id, user.id):
+    if available and (
+        service.is_enrolled(db, course.id, user.id) or child_enrolled(db, course.id, user)
+    ):
         return lesson
     raise NOT_FOUND
 

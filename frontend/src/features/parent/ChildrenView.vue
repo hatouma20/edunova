@@ -37,7 +37,10 @@ async function changePassword() {
     <ul class="flex flex-col gap-2">
       <li v-for="child in data" :key="child.id" class="card flex flex-wrap items-center justify-between gap-2">
         <span>{{ child.full_name }} · {{ child.username }}</span>
-        <button class="btn-light" @click="reset.id = child.id">{{ t('children.resetPassword') }}</button>
+        <span class="flex flex-wrap gap-2">
+          <a :href="`/api/v1/family/children/${child.id}/export`" download class="btn-light">{{ t('privacy.childData') }}</a>
+          <button class="btn-light" @click="reset.id = child.id">{{ t('children.resetPassword') }}</button>
+        </span>
         <form v-if="reset.id === child.id" class="flex w-full flex-wrap gap-2" @submit.prevent="changePassword">
           <input v-model="reset.password" type="password" class="input" required minlength="10" autocomplete="new-password" :aria-label="t('auth.newPassword')" />
           <button class="btn">{{ t('common.save') }}</button>

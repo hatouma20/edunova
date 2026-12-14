@@ -31,4 +31,9 @@ async function save() {
     <p v-if="saved" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('common.saved') }}</p>
     <button class="btn" :disabled="action.busy.value">{{ t('common.save') }}</button>
   </form>
+  <section class="card mt-6 max-w-sm">
+    <h2 class="font-semibold">{{ t('privacy.title') }}</h2>
+    <p class="my-2 text-sm text-slate-600">{{ t('privacy.hint') }}</p>
+    <a href="/api/v1/auth/export" download class="btn-light inline-block">{{ t('privacy.download') }}</a>
+  </section>
 </template>

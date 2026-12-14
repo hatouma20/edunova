@@ -43,13 +43,14 @@
 - Les cours d'un enseignant validé sont publiés sans relecture préalable. Un élève inscrit peut
   signaler une leçon ; l'administrateur classe ou retire le cours. Personne n'est prévenu hors de
   l'application : consulter les signalements régulièrement. Les profils, les avis et les devoirs ne se
-  signalent pas, et un parent ne lit pas les leçons de son enfant.
+  signalent pas.
 - **Les PDF joints ne sont ni analysés par un antivirus ni relus** : la vérification de la signature
   n'empêche pas un PDF piégé ou inapproprié. Ajouter une analyse ou une relecture avant d'ouvrir aux
   enfants. Un administrateur ne peut pas retirer un fichier seul depuis l'interface.
 - Compteurs de tentatives en mémoire : remis à zéro au redémarrage, un seul processus API.
 - Sauvegardes non chiffrées sur le serveur et sans copie externe automatique.
-- Pas de suppression ni d'export de compte par l'utilisateur.
+- Pas de suppression de compte par l'utilisateur. Chacun télécharge ses données (et le parent celles de
+  son enfant) ; le fichier, non chiffré, est ensuite sous la seule responsabilité de la personne.
 - Les attestations de fin de cours ne prouvent pas un niveau : les quiz se refont sans limite et le
   corrigé est montré. Elles se présentent comme non officielles et n'ont pas de vérification publique.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note

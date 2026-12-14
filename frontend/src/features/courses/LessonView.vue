@@ -77,7 +77,7 @@ async function submit() {
         <button class="btn self-start" :disabled="action.busy.value">{{ t('courses.check') }}</button>
       </form>
 
-      <section v-if="auth.user?.role === 'student'" class="mt-10 border-t border-slate-200 pt-4">
+      <section v-if="auth.user?.role === 'student' || auth.user?.role === 'parent'" class="mt-10 border-t border-slate-200 pt-4">
         <p v-if="sent" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('reports.sent') }}</p>
         <button v-else-if="!reporting" type="button" class="text-sm text-slate-600 underline" data-test="report" @click="reporting = true">
           {{ t('reports.report') }}

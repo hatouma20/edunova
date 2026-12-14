@@ -358,5 +358,11 @@
     "blockedCourses": "Cours retirés",
     "lift": "Rétablir",
     "blockedNotice": "Ce cours a été retiré par l’administration :"
+  },
+  "privacy": {
+    "title": "Mes données",
+    "hint": "Un fichier avec tout ce qu’EduNova enregistre sur vous. Il contient des informations personnelles : gardez-le pour vous.",
+    "download": "Télécharger mes données",
+    "childData": "Télécharger ses données"
   }
 }

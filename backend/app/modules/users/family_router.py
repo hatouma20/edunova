@@ -1,11 +1,11 @@
 import uuid
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Request, Response
 from sqlalchemy import select
 
 from app.core.errors import ApiError
-from app.modules.users import service
+from app.modules.users import export, service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ParentLink, User
 from app.modules.users.schemas import ChildIn, PasswordResetIn, UserOut
@@ -65,3 +65,11 @@ def reset_child_password(
     service.set_password(db, child, body.new_password)
     service.audit(db, "family.child_password_reset", parent.id, str(child.id))
     db.commit()
+
+
+@router.get("/children/{child_id}/export")
+def export_child_data(child_id: uuid.UUID, parent: Parent, db: Db) -> Response:
+    child = own_child(db, parent, child_id)
+    service.audit(db, "family.child_data_exported", parent.id, str(child.id))
+    db.commit()
+    return export.download(db, child)
