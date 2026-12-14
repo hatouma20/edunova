@@ -21,6 +21,12 @@ def test_there_is_a_starter_course_for_every_school_level() -> None:
     assert {sample["level"] for sample in SAMPLES} == CODES["levels"]
 
 
+def test_every_level_has_two_subjects() -> None:
+    for level in CODES["levels"]:
+        subjects = {sample["subject"] for sample in SAMPLES if sample["level"] == level}
+        assert len(subjects) >= 2, level
+
+
 def test_every_starter_course_is_valid_content() -> None:
     due = datetime.now(UTC) + timedelta(days=7)
     titles = [sample["title"] for sample in SAMPLES]
@@ -75,3 +81,5 @@ def test_arabic_content_keeps_calculations_left_to_right() -> None:
         for value in texts(sample):
             outside = re.sub("⁦.*?⁩", "", value)
             assert not re.search(r"[\d²]\s*[+\-−×÷=]\s*[(\d]|=\s*؟", outside), value
+            # Un nombre signé isolé s'affiche « 3− ».
+            assert not re.search(r"(?:^|[\s(])[−+]\d", outside), value

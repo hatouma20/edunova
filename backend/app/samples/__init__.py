@@ -10,10 +10,12 @@ from app.modules.assessments.models import Assessment
 from app.modules.courses.models import Course, Lesson, Question
 from app.modules.users.models import User
 from app.samples.college import COLLEGE
+from app.samples.languages import LANGUAGES
 from app.samples.primary import PRIMARY
+from app.samples.sciences import SCIENCES
 from app.samples.secondary import SECONDARY
 
-SAMPLES: list[dict[str, Any]] = PRIMARY + COLLEGE + SECONDARY
+SAMPLES: list[dict[str, Any]] = PRIMARY + COLLEGE + SECONDARY + LANGUAGES + SCIENCES
 HOMEWORK_DELAY = timedelta(days=30)  # date provisoire, à ajuster avant publication
 
 

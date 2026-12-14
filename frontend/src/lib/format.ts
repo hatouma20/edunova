@@ -25,9 +25,11 @@ export function fromIso(iso: string): string {
 }
 
 // Un terme : nombre ou variable d'une à trois lettres, avec parenthèses et exposant éventuels.
-const TERM = String.raw`\(*[−-]?\(*(?:\d+(?:[.,]\d+)?|(?<![A-Za-z])[A-Za-z]{1,3}(?![A-Za-z]))[²³]?%?\)*`
+const TERM = String.raw`\(*[−+-]?\(*(?:\d+(?:[.,]\d+)?|(?<![A-Za-z])[A-Za-z]{1,3}(?![A-Za-z]))[²³]?%?\)*`
 const OPERATOR = String.raw`[ \t]*[+−×÷=<>≤≥*/-][ \t]*`
-const CALCULATION = new RegExp(`${TERM}(?:${OPERATOR}(?:${TERM}|[؟?]))+`, 'g')
+// « −3 » seul s'afficherait « 3− ».
+const SIGNED = String.raw`(?<![\p{L}\d²)])\(?[−+-]\d+(?:[.,]\d+)?\)?`
+const CALCULATION = new RegExp(`${TERM}(?:${OPERATOR}(?:${TERM}|[؟?]))+|${SIGNED}`, 'gu')
 
 /**
  * Dans un paragraphe arabe, « 4 - 1 » s'affiche « 1 - 4 ». Isole chaque calcul pour qu'il se lise
