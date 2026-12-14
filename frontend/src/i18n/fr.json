@@ -105,7 +105,11 @@
     "not_started": "Commencez d’abord l’examen.",
     "not_submitted": "Cette copie n’a pas été remise.",
     "course_has_results": "Des élèves ont rendu des travaux : le cours ne peut pas être supprimé.",
-    "already_added": "Ce cours est déjà dans vos cours."
+    "already_added": "Ce cours est déjà dans vos cours.",
+    "not_a_pdf": "Seuls les fichiers PDF sont acceptés.",
+    "file_too_large": "Ce fichier dépasse 5 Mo.",
+    "too_many_files": "Cette leçon a déjà 3 fichiers.",
+    "quota_exceeded": "Votre espace de stockage est plein."
   },
   "teachers": {
     "subject": "Matière",
@@ -232,7 +236,10 @@
     "addQuestion": "Ajouter une question",
     "removeQuestion": "Retirer cette question",
     "students": "Élèves inscrits",
-    "review": "Relisez et corrigez chaque leçon avant de publier."
+    "review": "Relisez et corrigez chaque leçon avant de publier.",
+    "files": "Fichiers PDF",
+    "addFile": "Ajouter un PDF (5 Mo maximum, 3 par leçon)",
+    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre."
   },
   "assessments": {
     "homework": "Devoir",

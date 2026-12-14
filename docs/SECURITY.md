@@ -9,6 +9,8 @@
 - Limitation des tentatives de connexion et des inscriptions.
 - Journal d'audit des actions sensibles. Secrets dans `.env`, hors de Git.
 - Contenus affichés en texte brut ; liens vidéo en `https` uniquement.
+- Fichiers joints : PDF uniquement (signature vérifiée), envoyés par l'auteur validé, taille et
+  quota limités, noms nettoyés, lus avec les mêmes droits que la leçon et toujours en téléchargement.
 
 - Examens : questions masquées avant le démarrage, temps contrôlé par le serveur, corrigé révélé
   après la date limite. Seuls les élèves inscrits composent.
@@ -24,6 +26,9 @@
 - La date de naissance et le lien de parenté sont déclaratifs, et aucun e-mail n'est vérifié.
 - Aucune récupération de mot de passe pour un adulte.
 - Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
+- **Les PDF joints ne sont ni analysés par un antivirus ni relus** : la vérification de la signature
+  n'empêche pas un PDF piégé ou inapproprié. Ajouter une analyse ou une relecture avant d'ouvrir aux
+  enfants. Un administrateur ne peut pas retirer un fichier seul depuis l'interface.
 - Compteurs de tentatives en mémoire : remis à zéro au redémarrage, un seul processus API.
 - Sauvegardes non chiffrées sur le serveur et sans copie externe automatique.
 - Pas de suppression ni d'export de compte par l'utilisateur.

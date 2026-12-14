@@ -9,8 +9,10 @@ from app.modules.assessments.models import Assessment, Submission
 from app.modules.courses import service
 from app.modules.courses.models import Course, Lesson, Question
 from app.modules.courses.schemas import (
+    AttachmentOut,
     CourseIn,
     CourseOut,
+    LessonEdit,
     LessonIn,
     LessonTitle,
     Progress,
@@ -111,13 +113,14 @@ def add_lesson(course_id: uuid.UUID, body: LessonIn, teacher: Teacher, db: Db) -
 
 
 @router.get("/lessons/{lesson_id}")
-def read_lesson(lesson_id: uuid.UUID, teacher: Teacher, db: Db) -> LessonIn:
+def read_lesson(lesson_id: uuid.UUID, teacher: Teacher, db: Db) -> LessonEdit:
     lesson = own_lesson(db, teacher, lesson_id)
     questions = [
         QuestionIn(prompt=q.prompt, choices=q.choices, answer=q.answer, explanation=q.explanation)
         for q in lesson.questions
     ]
-    return LessonIn(
+    return LessonEdit(
+        attachments=[AttachmentOut.model_validate(item) for item in lesson.attachments],
         title=lesson.title,
         content=lesson.content,
         video_url=lesson.video_url,

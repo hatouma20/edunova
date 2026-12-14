@@ -13,7 +13,7 @@ export function fakeApi(routes: Record<string, Reply>) {
   const calls: { key: string; url: string; body: unknown; headers: Record<string, string> }[] = []
   vi.stubGlobal('fetch', async (url: string, init: RequestInit = {}) => {
     const key = `${init.method ?? 'GET'} ${url.split('?')[0].replace('/api/v1', '')}`
-    const body = init.body ? JSON.parse(init.body as string) : undefined
+    const body = typeof init.body === 'string' ? JSON.parse(init.body) : (init.body ?? undefined)
     calls.push({ key, url, body, headers: (init.headers ?? {}) as Record<string, string> })
     if (!(key in routes)) {
       const status = key === 'GET /auth/me' ? 401 : 404

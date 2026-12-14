@@ -161,3 +161,9 @@ export interface LibraryItem {
   lessons: number
   course_id: string | null
 }
+
+export interface Attachment {
+  id: string
+  filename: string
+  size: number
+}

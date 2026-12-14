@@ -8,6 +8,7 @@ const lesson = {
   content: 'A fraction is part of a whole.',
   video_url: null,
   questions: [{ prompt: '1/2 + 1/2?', choices: ['1', '2'] }],
+  attachments: [],
 }
 
 describe('following a course', () => {

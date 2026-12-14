@@ -37,6 +37,8 @@ Avant `init-https.sh`, le site répond avec un certificat auto-signé provisoire
 - `dc ps` montre `backup` en mauvaise santé sans sauvegarde depuis 26 heures. Aucune alerte n'est
   envoyée : à consulter.
 - Sauvegarde immédiate : `dc exec backup sh /scripts/backup.sh`
+- Les PDF des leçons sont dans la base : chaque sauvegarde les recopie. Surveiller l'espace disque
+  (jusqu'à 100 Mo par enseignant, multipliés par 14 jours de conservation).
 - Vérifier la dernière, sans toucher à la base : `dc exec backup sh /scripts/verify-restore.sh`
 
 **Une copie hors du serveur est indispensable et n'est pas automatisée.** Depuis une autre machine :

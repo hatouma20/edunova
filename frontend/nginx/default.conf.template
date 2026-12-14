@@ -60,6 +60,13 @@ server {
         # Remplacé, jamais complété : le client ne choisit pas son adresse.
         proxy_set_header X-Forwarded-For $remote_addr;
         proxy_set_header X-Forwarded-Proto https;
+
+        # Seul l'envoi de PDF accepte un corps plus gros ; l'API s'arrête à 5 Mo.
+        location ~ /attachments$ {
+            client_max_body_size 6m;
+            set $api http://backend:8000;
+            proxy_pass $api;
+        }
     }
 
     location /assets/ { expires 1y; try_files $uri =404; }

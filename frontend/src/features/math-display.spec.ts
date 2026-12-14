@@ -35,6 +35,7 @@ describe('calculations in right-to-left text', () => {
         content: 'مثال: 9 - 4 = 5',
         video_url: null,
         questions: [{ prompt: 'احسب: 8 - 2', choices: ['8 - 2 = 6'] }],
+        attachments: [],
       },
     })
     const { wrapper } = await visit('/lessons/l1')

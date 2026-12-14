@@ -10,6 +10,7 @@ from app.modules.booking.service import resolve_student
 from app.modules.courses import service
 from app.modules.courses.models import Course, Enrollment, Lesson, LessonResult
 from app.modules.courses.schemas import (
+    AttachmentOut,
     Correction,
     CourseOut,
     EnrollIn,
@@ -101,6 +102,7 @@ def read_lesson(lesson_id: uuid.UUID, user: CurrentUser, db: Db) -> LessonOut:
         content=lesson.content,
         video_url=lesson.video_url,
         questions=[PublicQuestion(prompt=q.prompt, choices=q.choices) for q in lesson.questions],
+        attachments=[AttachmentOut.model_validate(item) for item in lesson.attachments],
     )
 
 

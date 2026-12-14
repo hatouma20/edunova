@@ -70,8 +70,32 @@ for flag in HttpOnly Secure SameSite=lax; do
 done
 ok "cookie de session protégé"
 
+# Un PDF de 2 Mo doit traverser Nginx ; le compte enseignant compte parmi les 20 inscriptions.
+api() { get -c .smoke/jar -b .smoke/jar -H "X-CSRF-Token: ${csrf:-}" "$@"; }
+json() { api -H 'Content-Type: application/json' "$@"; }
+field() { grep -o "\"$1\":\"[^\"]*\"" | head -1 | cut -d'"' -f4; }
+sql() { compose exec -T db psql -U edunova -d edunova -tAqc "$1"; }
+csrf=$(json -d "{\"role\":\"teacher\",\"full_name\":\"Essai prof\",\"email\":\"prof@example.com\",\"password\":\"Essai-$POSTGRES_PASSWORD\"}" \
+  $https/api/v1/auth/register | field csrf_token)
+json -o /dev/null -X PUT -d '{"headline":"Essai","bio":"Essai","diplomas":"Essai","experience_years":1,"subjects":["math"],"levels":["b7"],"languages":["fr"],"price_millimes":0,"mode":"online"}' \
+  $https/api/v1/teacher/profile
+sql "update teacher_profiles set status = 'approved'"
+course=$(json -d '{"title":"Essai","description":"","subject":"math","level":"b7","language":"fr"}' \
+  $https/api/v1/teacher/courses | field id)
+lesson=$(json -d '{"title":"Essai","content":"Essai"}' $https/api/v1/teacher/courses/$course/lessons | field id)
+{ printf '%%PDF-1.7\n'; head -c 2000000 /dev/urandom; } > .smoke/fiche.pdf
+send() { api -H 'Content-Type: application/pdf' --data-binary "@$1" \
+  "$https/api/v1/teacher/lessons/$lesson/attachments?filename=fiche.pdf" "${@:2}"; }
+attachment=$(send .smoke/fiche.pdf | field id)
+[ -n "$attachment" ] || fail "l'envoi d'un PDF de 2 Mo est refusé"
+download() { api -o .smoke/recu.pdf $https/api/v1/attachments/$attachment && cmp -s .smoke/fiche.pdf .smoke/recu.pdf; }
+download || fail "le PDF téléchargé diffère de celui envoyé"
+head -c 7000000 /dev/zero > .smoke/trop-gros.pdf
+[ "$(send .smoke/trop-gros.pdf -o /dev/null -w '%{http_code}')" = 413 ] || fail "un fichier de 7 Mo est accepté"
+ok "PDF envoyé, relu à l'identique, et trop gros refusé"
+
 # 20 inscriptions par heure et par adresse : un X-Forwarded-For inventé ne doit pas y échapper.
-for i in $(seq 2 20); do register "$i" > /dev/null; done
+for i in $(seq 2 19); do register "$i" > /dev/null; done
 grep -q ' 429' <<< "$(register 21)" || fail "la limite d'inscriptions est contournable par X-Forwarded-For"
 ok "limite par adresse non contournable"
 
@@ -84,10 +108,12 @@ grep -q '20 compte' <<< "$(compose exec -T backup sh /scripts/verify-restore.sh)
 ok "sauvegarde relue dans une base temporaire"
 
 compose exec -T db psql -U edunova -d edunova -qc 'delete from users'
+rm -f .smoke/recu.pdf
 MSYS_NO_PATHCONV=1 CONFIRM=RESTAURER sh deploy/scripts/restore.sh "$dump" > /dev/null || fail "la restauration échoue"
 [ "$(users)" = 20 ] || fail "les comptes ne sont pas revenus après restauration"
 [ "$(status $https/api/v1/health/ready)" = 200 ] || fail "l'API ne repart pas après restauration"
-ok "restauration complète après effacement"
+download || fail "le PDF n'est pas revenu après restauration"
+ok "restauration complète après effacement, fichiers compris"
 
 # Un certificat obtenu après le démarrage doit remplacer le certificat provisoire.
 subject() {

@@ -1,7 +1,14 @@
 import uuid
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field, HttpUrl, StringConstraints, model_validator
+from pydantic import (
+    BaseModel,
+    ConfigDict,
+    Field,
+    HttpUrl,
+    StringConstraints,
+    model_validator,
+)
 
 from app.modules.teachers.router import known
 
@@ -36,6 +43,18 @@ class LessonIn(BaseModel):
     content: Annotated[str, StringConstraints(min_length=1, max_length=20_000)]
     video_url: HttpUrl | None = None
     questions: Annotated[list[QuestionIn], Field(max_length=30)] = []
+
+
+class AttachmentOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: uuid.UUID
+    filename: str
+    size: int
+
+
+class LessonEdit(LessonIn):
+    attachments: list[AttachmentOut]
 
 
 class PublishIn(BaseModel):
@@ -79,6 +98,7 @@ class LessonOut(BaseModel):
     content: str
     video_url: str | None
     questions: list[PublicQuestion]
+    attachments: list[AttachmentOut]
 
 
 class Correction(BaseModel):

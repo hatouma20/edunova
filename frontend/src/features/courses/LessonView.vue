@@ -3,10 +3,12 @@ import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
+import type { Attachment } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
+import LessonFiles from './LessonFiles.vue'
 
 interface Lesson {
   course_id: string
@@ -14,6 +16,7 @@ interface Lesson {
   content: string
   video_url: string | null
   questions: { prompt: string; choices: string[] }[]
+  attachments: Attachment[]
 }
 interface Result {
   score: number
@@ -45,6 +48,7 @@ async function submit() {
       <a v-if="data.video_url" :href="data.video_url" rel="noopener noreferrer" target="_blank" class="mt-3 inline-block text-brand-700 underline">
         {{ t('teachers.video') }}
       </a>
+      <LessonFiles :files="data.attachments" />
 
       <form v-if="data.questions.length" class="mt-8 flex flex-col gap-4" @submit.prevent="submit">
         <h2 class="text-xl font-semibold">{{ t('courses.quiz') }}</h2>

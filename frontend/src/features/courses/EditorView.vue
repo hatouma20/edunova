@@ -3,11 +3,12 @@ import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { api } from '../../api/client'
-import type { Assessment, Course, Progress } from '../../api/types'
+import type { Assessment, Attachment, Course, Progress } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useAction, useLoad } from '../../lib/use'
 import CourseForm from './CourseForm.vue'
+import LessonFiles from './LessonFiles.vue'
 import LessonForm, { type LessonData } from './LessonForm.vue'
 import ProgressList from './ProgressList.vue'
 
@@ -15,7 +16,8 @@ const { t } = useI18n()
 const router = useRouter()
 const id = String(useRoute().params.id)
 const base = `/teacher/courses/${id}`
-const editing = ref<{ id: string; data: LessonData }>()
+type EditedLesson = LessonData & { attachments: Attachment[] }
+const editing = ref<{ id: string; data: EditedLesson }>()
 const formKey = ref(0)
 
 const { data, error, loading, reload } = useLoad(async () => {
@@ -36,7 +38,7 @@ async function act(method: string, path: string, body?: unknown) {
 
 async function edit(lessonId: string) {
   await action.run(async () => {
-    editing.value = { id: lessonId, data: await api<LessonData>('GET', `/teacher/lessons/${lessonId}`) }
+    editing.value = { id: lessonId, data: await api<EditedLesson>('GET', `/teacher/lessons/${lessonId}`) }
     formKey.value++
   })
 }
@@ -77,12 +79,14 @@ async function remove() {
       <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('courses.lessons') }}</h2>
       <ol class="flex flex-col gap-2">
         <li v-for="lesson in data.course.lessons" :key="lesson.id" class="card flex justify-between gap-2">
-          <button type="button" class="cursor-pointer text-start text-brand-700 underline" dir="auto" @click="edit(lesson.id)">{{ lesson.title }}</button>
+          <button type="button" data-test="edit-lesson" class="cursor-pointer text-start text-brand-700 underline" dir="auto" @click="edit(lesson.id)">{{ lesson.title }}</button>
           <button type="button" class="btn-light" @click="act('DELETE', `/teacher/lessons/${lesson.id}`)">{{ t('courses.delete') }}</button>
         </li>
       </ol>
       <h3 class="mt-4 mb-2 font-semibold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
       <LessonForm :key="formKey" :lesson="editing?.data" @save="saveLesson" />
+      <LessonFiles v-if="editing" :key="editing.id" :files="editing.data.attachments" :upload-to="editing.id" />
+      <p v-else class="mt-2 text-sm text-slate-500">{{ t('courses.saveFirst') }}</p>
 
       <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('nav.assessments') }}</h2>
       <ul class="mb-3 flex flex-col gap-2">
