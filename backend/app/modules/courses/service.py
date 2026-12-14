@@ -35,6 +35,7 @@ def courses_out(
             language=course.language,
             status=course.status,
             teacher_name=teacher_name,
+            blocked_note=course.blocked_note,
             lessons=[LessonTitle(id=item.id, title=item.title) for item in course.lessons],
         )
         for course, teacher_name in rows

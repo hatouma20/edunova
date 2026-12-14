@@ -3,8 +3,17 @@
 from app.modules.assessments import models as assessments
 from app.modules.booking import models as booking
 from app.modules.courses import models as courses
+from app.modules.moderation import models as moderation
 from app.modules.notifications import models as notifications
 from app.modules.teachers import models as teachers
 from app.modules.users import models as users
 
-__all__ = ["assessments", "booking", "courses", "notifications", "teachers", "users"]
+__all__ = [
+    "assessments",
+    "booking",
+    "courses",
+    "moderation",
+    "notifications",
+    "teachers",
+    "users",
+]

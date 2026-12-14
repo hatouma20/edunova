@@ -19,6 +19,7 @@ from app.modules.courses.library_router import router as library_router
 from app.modules.courses.router import router as courses_router
 from app.modules.courses.teacher_router import router as teacher_courses_router
 from app.modules.health.router import router as health_router
+from app.modules.moderation.router import router as moderation_router
 from app.modules.notifications.router import router as notifications_router
 from app.modules.rewards.router import router as rewards_router
 from app.modules.teachers.router import router as teachers_router
@@ -44,6 +45,7 @@ ROUTERS = (
     teacher_assessments_router,
     rewards_router,
     ai_router,
+    moderation_router,
 )
 
 

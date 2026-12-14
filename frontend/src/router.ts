@@ -51,6 +51,11 @@ const pages: RouteRecordRaw[] = [
     meta: signedIn(admins),
   },
   {
+    path: 'admin/reports',
+    component: () => import('./features/admin/ReportsView.vue'),
+    meta: signedIn(admins),
+  },
+  {
     path: 'notifications',
     component: () => import('./features/account/NotificationsView.vue'),
     meta: signedIn(),

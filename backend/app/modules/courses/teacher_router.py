@@ -19,6 +19,7 @@ from app.modules.courses.schemas import (
     PublishIn,
     QuestionIn,
 )
+from app.modules.moderation.models import Report
 from app.modules.teachers.models import TeacherProfile
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import User
@@ -33,6 +34,9 @@ def own_course(db: Db, teacher: User, course_id: uuid.UUID) -> Course:
     if course is None or course.teacher_id != teacher.id:
         raise NOT_FOUND
     return course
+
+
+BLOCKED = ApiError(409, "course_blocked", "The administration took this course down")
 
 
 def own_lesson(db: Db, teacher: User, lesson_id: uuid.UUID) -> Lesson:
@@ -80,6 +84,12 @@ def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
     course = own_course(db, teacher, course_id)
     if course.status == "published":
         raise ApiError(409, "course_published", "Unpublish the course first")
+    # Supprimer le cours effacerait le signalement avant que l'administration l'ait lu.
+    if course.blocked_note:
+        raise BLOCKED
+    pending = select(Report.id).where(Report.course_id == course_id, Report.status == "open")
+    if db.scalar(pending.limit(1)):
+        raise ApiError(409, "course_reported", "This course has a report awaiting a decision")
     copies = select(Submission.student_id).join(Assessment).where(Assessment.course_id == course_id)
     if db.scalar(copies.limit(1)):
         raise ApiError(409, "course_has_results", "Students have handed in work for this course")
@@ -91,6 +101,8 @@ def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
 def publish(course_id: uuid.UUID, body: PublishIn, teacher: Teacher, db: Db) -> CourseOut:
     course = own_course(db, teacher, course_id)
     if body.published:
+        if course.blocked_note:
+            raise BLOCKED
         profile = db.get(TeacherProfile, teacher.id)
         if not profile or profile.status != "approved":
             raise ApiError(403, "profile_not_approved", "Your profile must be approved first")

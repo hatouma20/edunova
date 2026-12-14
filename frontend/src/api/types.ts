@@ -67,6 +67,7 @@ export interface Booking {
 }
 
 export interface Course {
+  blocked_note?: string | null
   id: string
   title: string
   description: string

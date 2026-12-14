@@ -19,7 +19,8 @@
     "myCourses": "Ma progression",
     "teacherCourses": "Mes cours",
     "assessments": "Devoirs et examens",
-    "games": "Jeux"
+    "games": "Jeux",
+    "reports": "Signalements"
   },
   "home": {
     "title": "Bienvenue sur EduNova",
@@ -117,7 +118,9 @@
     "ai_busy": "L’assistant travaille déjà : réessayez dans quelques minutes.",
     "ai_unusable": "L’assistant n’a produit aucune question exploitable. Réessayez.",
     "password_unchanged": "Choisissez un mot de passe différent.",
-    "password_change_required": "Changez d’abord votre mot de passe temporaire."
+    "password_change_required": "Changez d’abord votre mot de passe temporaire.",
+    "course_blocked": "L’administration a retiré ce cours.",
+    "course_reported": "Ce cours fait l’objet d’un signalement en attente."
   },
   "teachers": {
     "subject": "Matière",
@@ -213,7 +216,10 @@
     "profile_rejected": "Votre profil a été refusé.",
     "homework_published": "Nouveau devoir « {title} », à rendre avant le {at}.",
     "exam_published": "Nouvel examen « {title} », à passer avant le {at}.",
-    "assessment_graded": "« {title} » a été corrigé."
+    "assessment_graded": "« {title} » a été corrigé.",
+    "content_reported": "Une leçon a été signalée : « {title} ».",
+    "course_blocked": "Votre cours « {title} » a été retiré par l’administration.",
+    "course_unblocked": "Votre cours « {title} » peut de nouveau être publié."
   },
   "courses": {
     "title": "Titre",
@@ -338,5 +344,19 @@
     "draft": "Proposer des questions (assistant IA)",
     "wait": "L’assistant rédige… cela peut prendre quelques minutes.",
     "review": "Questions proposées par une IA : relisez chaque question et sa réponse avant d’enregistrer."
+  },
+  "reports": {
+    "report": "Signaler un problème dans cette leçon",
+    "why": "Que se passe-t-il ?",
+    "send": "Envoyer",
+    "sent": "Merci, l’administrateur va regarder.",
+    "none": "Aucun signalement à traiter.",
+    "open": "Lire la leçon",
+    "dismiss": "Classer sans suite",
+    "note": "Motif, visible par l’enseignant",
+    "block": "Retirer le cours",
+    "blockedCourses": "Cours retirés",
+    "lift": "Rétablir",
+    "blockedNotice": "Ce cours a été retiré par l’administration :"
   }
 }

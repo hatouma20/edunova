@@ -31,6 +31,8 @@ class Course(Base):
     level: Mapped[str] = mapped_column(String(8))
     language: Mapped[str] = mapped_column(String(2))
     status: Mapped[str] = mapped_column(String(10), default="draft")
+    # Motif du retrait par l'administration ; tant qu'il est là, le cours ne se republie pas.
+    blocked_note: Mapped[str | None] = mapped_column(String(500))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
     lessons: Mapped[list["Lesson"]] = relationship(
         order_by="Lesson.position", cascade="all, delete-orphan", passive_deletes=True

@@ -19,7 +19,8 @@
     "myCourses": "التقدّم",
     "teacherCourses": "دروسي",
     "assessments": "الفروض والامتحانات",
-    "games": "الألعاب"
+    "games": "الألعاب",
+    "reports": "البلاغات"
   },
   "home": {
     "title": "مرحبا بكم في EduNova",
@@ -117,7 +118,9 @@
     "ai_busy": "المساعد مشغول: أعد المحاولة بعد بضع دقائق.",
     "ai_unusable": "لم ينتج المساعد أي سؤال صالح. أعد المحاولة.",
     "password_unchanged": "اختر كلمة سر مختلفة.",
-    "password_change_required": "غيّر كلمة السر المؤقتة أولاً."
+    "password_change_required": "غيّر كلمة السر المؤقتة أولاً.",
+    "course_blocked": "سحبت الإدارة هذا الدرس.",
+    "course_reported": "يوجد بلاغ على هذا الدرس في انتظار القرار."
   },
   "teachers": {
     "subject": "المادة",
@@ -213,7 +216,10 @@
     "profile_rejected": "تم رفض ملفكم.",
     "homework_published": "فرض جديد «{title}»، آخر أجل {at}.",
     "exam_published": "امتحان جديد «{title}»، آخر أجل {at}.",
-    "assessment_graded": "تم إصلاح «{title}»."
+    "assessment_graded": "تم إصلاح «{title}».",
+    "content_reported": "تم الإبلاغ عن حصة: « {title} ».",
+    "course_blocked": "سحبت الإدارة درسك « {title} ».",
+    "course_unblocked": "يمكنك نشر درسك « {title} » من جديد."
   },
   "courses": {
     "title": "العنوان",
@@ -338,5 +344,19 @@
     "draft": "اقترح أسئلة (المساعد الذكي)",
     "wait": "المساعد يكتب… قد يستغرق ذلك بضع دقائق.",
     "review": "أسئلة اقترحها ذكاء اصطناعي: راجع كل سؤال وإجابته قبل الحفظ."
+  },
+  "reports": {
+    "report": "أبلغ عن مشكلة في هذه الحصة",
+    "why": "ما المشكلة؟",
+    "send": "إرسال",
+    "sent": "شكرًا، سيطّلع المشرف على البلاغ.",
+    "none": "لا توجد بلاغات للمعالجة.",
+    "open": "قراءة الحصة",
+    "dismiss": "حفظ دون إجراء",
+    "note": "السبب، يظهر للمدرّس",
+    "block": "سحب الدرس",
+    "blockedCourses": "الدروس المسحوبة",
+    "lift": "إعادة",
+    "blockedNotice": "سحبت الإدارة هذا الدرس:"
   }
 }

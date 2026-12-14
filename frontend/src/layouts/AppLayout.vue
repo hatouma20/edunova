@@ -18,6 +18,7 @@ const common = [
 const admin = [
   ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
+  ['/admin/reports', 'reports'],
   ...common,
 ]
 const menus: Record<Role, string[][]> = {

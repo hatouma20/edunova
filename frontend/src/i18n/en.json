@@ -19,7 +19,8 @@
     "myCourses": "Progress",
     "teacherCourses": "My courses",
     "assessments": "Homework and exams",
-    "games": "Games"
+    "games": "Games",
+    "reports": "Reports"
   },
   "home": {
     "title": "Welcome to EduNova",
@@ -117,7 +118,9 @@
     "ai_busy": "The assistant is already working: try again in a few minutes.",
     "ai_unusable": "The assistant produced no usable question. Try again.",
     "password_unchanged": "Choose a different password.",
-    "password_change_required": "Change your temporary password first."
+    "password_change_required": "Change your temporary password first.",
+    "course_blocked": "The administration took this course down.",
+    "course_reported": "This course has a report awaiting a decision."
   },
   "teachers": {
     "subject": "Subject",
@@ -213,7 +216,10 @@
     "profile_rejected": "Your profile has been rejected.",
     "homework_published": "New homework “{title}”, due by {at}.",
     "exam_published": "New exam “{title}”, to take by {at}.",
-    "assessment_graded": "“{title}” has been graded."
+    "assessment_graded": "“{title}” has been graded.",
+    "content_reported": "A lesson was reported: “{title}”.",
+    "course_blocked": "The administration took down your course “{title}”.",
+    "course_unblocked": "Your course “{title}” can be published again."
   },
   "courses": {
     "title": "Title",
@@ -338,5 +344,19 @@
     "draft": "Suggest questions (AI assistant)",
     "wait": "The assistant is writing… this can take a few minutes.",
     "review": "Questions suggested by an AI: check every question and its answer before saving."
+  },
+  "reports": {
+    "report": "Report a problem in this lesson",
+    "why": "What is wrong?",
+    "send": "Send",
+    "sent": "Thank you, the administrator will look at it.",
+    "none": "No report to handle.",
+    "open": "Read the lesson",
+    "dismiss": "Dismiss",
+    "note": "Reason, shown to the teacher",
+    "block": "Take the course down",
+    "blockedCourses": "Courses taken down",
+    "lift": "Restore",
+    "blockedNotice": "The administration took this course down:"
   }
 }

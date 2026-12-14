@@ -95,6 +95,7 @@ class CourseOut(BaseModel):
     status: str
     teacher_name: str
     lessons: list[LessonTitle]
+    blocked_note: str | None = None
 
 
 class PublicQuestion(BaseModel):

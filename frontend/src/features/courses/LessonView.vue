@@ -8,6 +8,7 @@ import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
+import { useAuthStore } from '../../stores/auth'
 import LessonFiles from './LessonFiles.vue'
 
 interface Lesson {
@@ -30,6 +31,15 @@ const answers = ref<number[]>([])
 const result = ref<Result>()
 const { data, error, loading } = useLoad(() => api<Lesson>('GET', `/lessons/${id}`))
 const action = useAction()
+const auth = useAuthStore()
+const reporting = ref(false)
+const reason = ref('')
+const sent = ref(false)
+const report = useAction()
+
+async function sendReport() {
+  sent.value = await report.run(() => api('POST', `/lessons/${id}/report`, { reason: reason.value }))
+}
 
 async function submit() {
   await action.run(async () => {
@@ -66,6 +76,18 @@ async function submit() {
         <p v-if="result" role="status" class="text-lg font-semibold">{{ t('courses.score', { score: result.score, total: result.total }) }}</p>
         <button class="btn self-start" :disabled="action.busy.value">{{ t('courses.check') }}</button>
       </form>
+
+      <section v-if="auth.user?.role === 'student'" class="mt-10 border-t border-slate-200 pt-4">
+        <p v-if="sent" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('reports.sent') }}</p>
+        <button v-else-if="!reporting" type="button" class="text-sm text-slate-600 underline" data-test="report" @click="reporting = true">
+          {{ t('reports.report') }}
+        </button>
+        <form v-else class="flex flex-col gap-2" data-test="report-form" @submit.prevent="sendReport">
+          <label class="field">{{ t('reports.why') }}<textarea v-model="reason" class="input" dir="auto" rows="3" required minlength="3" maxlength="500" /></label>
+          <ErrorMessage :code="report.error.value" />
+          <button class="btn-light self-start" :disabled="report.busy.value">{{ t('reports.send') }}</button>
+        </form>
+      </section>
     </article>
   </StateBlock>
 </template>

@@ -40,7 +40,10 @@
 - Mot de passe oublié : pas d'e-mail. L'administrateur crée un mot de passe temporaire (journalisé,
   sessions fermées) et doit vérifier lui-même l'identité du demandeur. Il pourrait entrer dans le
   compte avec ; la personne doit le remplacer avant de pouvoir faire quoi que ce soit.
-- Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
+- Les cours d'un enseignant validé sont publiés sans relecture préalable. Un élève inscrit peut
+  signaler une leçon ; l'administrateur classe ou retire le cours. Personne n'est prévenu hors de
+  l'application : consulter les signalements régulièrement. Les profils, les avis et les devoirs ne se
+  signalent pas, et un parent ne lit pas les leçons de son enfant.
 - **Les PDF joints ne sont ni analysés par un antivirus ni relus** : la vérification de la signature
   n'empêche pas un PDF piégé ou inapproprié. Ajouter une analyse ou une relecture avant d'ouvrir aux
   enfants. Un administrateur ne peut pas retirer un fichier seul depuis l'interface.

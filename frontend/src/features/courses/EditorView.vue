@@ -6,6 +6,7 @@ import { api } from '../../api/client'
 import type { Assessment, Attachment, Course, Progress } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
 import CourseForm from './CourseForm.vue'
 import LessonFiles from './LessonFiles.vue'
@@ -68,13 +69,16 @@ async function remove() {
         <h1 class="text-2xl font-bold" dir="auto">{{ data.course.title }}</h1>
         <span class="text-sm">{{ t(`courses.${data.course.status}`) }}</span>
         <div class="flex gap-2">
-          <button class="btn" @click="act('POST', `${base}/publish`, { published: data.course.status === 'draft' })">
+          <button v-if="!data.course.blocked_note" class="btn" data-test="publish" @click="act('POST', `${base}/publish`, { published: data.course.status === 'draft' })">
             {{ t(data.course.status === 'draft' ? 'courses.publish' : 'courses.unpublish') }}
           </button>
-          <button v-if="data.course.status === 'draft'" class="btn-light" @click="remove">{{ t('courses.delete') }}</button>
+          <button v-if="data.course.status === 'draft' && !data.course.blocked_note" class="btn-light" @click="remove">{{ t('courses.delete') }}</button>
         </div>
       </div>
-      <p v-if="data.course.status === 'draft'" class="mb-4 rounded-lg bg-brand-50 p-3">{{ t('courses.review') }}</p>
+      <p v-if="data.course.blocked_note" role="alert" class="mb-4 rounded-lg bg-amber-50 p-3" dir="auto">
+        {{ t('reports.blockedNotice') }} <strong>{{ isolateMath(data.course.blocked_note) }}</strong>
+      </p>
+      <p v-else-if="data.course.status === 'draft'" class="mb-4 rounded-lg bg-brand-50 p-3">{{ t('courses.review') }}</p>
       <ErrorMessage :code="action.error.value" class="mb-4" />
       <CourseForm :course="data.course" :submit-label="t('common.save')" @save="(body) => act('PUT', base, body)" />
 
