@@ -1,0 +1,77 @@
+"""Le contenu de départ respecte les mêmes règles que la saisie d'un enseignant."""
+
+import re
+from collections.abc import Iterator
+from datetime import UTC, datetime, timedelta
+
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+from sqlalchemy import select
+
+from app.modules.assessments.schemas import AssessmentIn
+from app.modules.catalog.data import CODES
+from app.modules.courses.schemas import CourseIn, LessonIn
+from app.modules.users.models import User
+from app.samples import SAMPLES, load_samples
+from tests.conftest import Signup
+from tests.test_courses import approved_teacher
+
+
+def test_there_is_a_starter_course_for_every_school_level() -> None:
+    assert {sample["level"] for sample in SAMPLES} == CODES["levels"]
+
+
+def test_every_starter_course_is_valid_content() -> None:
+    due = datetime.now(UTC) + timedelta(days=7)
+    titles = [sample["title"] for sample in SAMPLES]
+    assert len(titles) == len(set(titles))
+
+    for sample in SAMPLES:
+        CourseIn.model_validate(sample)
+        assert sample["lessons"]
+        for lesson in sample["lessons"]:
+            checked = LessonIn.model_validate(lesson)
+            assert checked.questions
+            for question in checked.questions:
+                assert len(set(question.choices)) == len(question.choices), question.prompt
+
+        homework = AssessmentIn(kind="homework", due_at=due, **sample["homework"])
+        assert {item.type for item in homework.questions} == {"choice", "text"}
+        # Un barème ou un corrigé accompagne chaque question.
+        assert all(item.explanation for item in homework.questions)
+
+
+def test_each_loaded_course_comes_with_a_draft_homework(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+
+    with app.state.session_factory() as db:
+        load_samples(db, db.scalar(select(User).where(User.email == "teacher@example.com")))
+
+    courses = teacher.get("/api/v1/teacher/courses").json()
+    assert len(courses) == len(SAMPLES)
+    for course in courses:
+        url = f"/api/v1/teacher/courses/{course['id']}/assessments"
+        [homework] = teacher.get(url).json()
+        assert (homework["kind"], homework["status"]) == ("homework", "draft")
+        assert datetime.fromisoformat(homework["due_at"]) > datetime.now(UTC)
+
+
+def texts(value: object) -> Iterator[str]:
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for child in value.values():
+            yield from texts(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from texts(child)
+
+
+def test_arabic_content_keeps_calculations_left_to_right() -> None:
+    # Sans isolation, « 5 - 3 » s'affiche inversé dans un paragraphe arabe.
+    for sample in (s for s in SAMPLES if s["language"] == "ar"):
+        for value in texts(sample):
+            outside = re.sub("⁦.*?⁩", "", value)
+            assert not re.search(r"[\d²]\s*[+\-−×÷=]\s*[(\d]|=\s*؟", outside), value

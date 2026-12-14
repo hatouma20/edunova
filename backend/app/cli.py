@@ -31,7 +31,7 @@ def main() -> int:
             if teacher is None or teacher.role != "teacher":
                 print("Aucun enseignant avec cet e-mail.", file=sys.stderr)
                 return 1
-            print(f"{load_samples(db, teacher)} cours créés en brouillon.")
+            print(f"{load_samples(db, teacher)} cours créés en brouillon, avec leur devoir.")
         return 0
 
     password = getpass.getpass("Mot de passe (10 caractères minimum) : ")
