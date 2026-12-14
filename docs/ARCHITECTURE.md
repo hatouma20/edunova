@@ -16,6 +16,9 @@ Monolithe modulaire destiné à un seul VPS.
 - Prix en millimes (entiers). Dates stockées en UTC, affichées à l'heure de Tunis.
 - Traductions : `frontend/src/i18n/{ar,fr,en}.json`, mêmes clés (vérifié par un test).
 
+- Calculs en arabe : isolés de gauche à droite à l'affichage (`isolateMath`), texte enregistré
+  inchangé. Les champs de saisie ne sont pas concernés.
+
 ## Décisions
 - Pas d'organisations (écoles, centres) en V1.
 - Pas de Redis : sessions dans PostgreSQL. Le compteur de tentatives est en mémoire (un processus).
