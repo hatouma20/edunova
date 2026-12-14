@@ -6,6 +6,7 @@ import { api } from '../../api/client'
 import type { Sheet } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import { isolateMath } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
 
 const { t } = useI18n()
@@ -73,7 +74,7 @@ onUnmounted(() => clearInterval(timer))
         {{ t(`assessments.${sheet.kind}`) }} · {{ t('assessments.dueAt', { date: date(sheet.due_at) }) }}
         <span v-if="sheet.duration_minutes"> · {{ t('assessments.minutes', { minutes: sheet.duration_minutes }) }}</span>
       </p>
-      <p v-if="sheet.instructions" class="mt-3 whitespace-pre-line" dir="auto">{{ sheet.instructions }}</p>
+      <p v-if="sheet.instructions" class="mt-3 whitespace-pre-line" dir="auto">{{ isolateMath(sheet.instructions) }}</p>
       <ErrorMessage :code="action.error.value" class="mt-3" />
 
       <div v-if="!sheet.questions" class="card mt-4 flex flex-col items-start gap-3">
@@ -86,22 +87,22 @@ onUnmounted(() => clearInterval(timer))
           {{ t(`assessments.status_${sheet.status}`) }}
           <strong v-if="sheet.mark !== null" dir="ltr"> · {{ sheet.mark }}/20</strong>
         </p>
-        <p v-if="sheet.feedback" class="mt-2 whitespace-pre-line" dir="auto">{{ sheet.feedback }}</p>
+        <p v-if="sheet.feedback" class="mt-2 whitespace-pre-line" dir="auto">{{ isolateMath(sheet.feedback) }}</p>
         <p v-if="open && remaining !== null" role="timer" class="sticky top-0 mt-4 rounded-lg bg-amber-100 p-2 text-center text-xl font-bold" dir="ltr">{{ clock }}</p>
 
         <form class="mt-4 flex flex-col gap-4" @submit.prevent="confirming = true" @input="changed">
           <fieldset v-for="(question, index) in sheet.questions" :key="index" class="card" :disabled="!open" dir="auto">
-            <legend class="px-1 font-medium">{{ question.prompt }} <span class="text-sm text-slate-500">({{ t('assessments.points', { points: question.points }) }})</span></legend>
+            <legend class="px-1 font-medium">{{ isolateMath(question.prompt) }} <span class="text-sm text-slate-500">({{ t('assessments.points', { points: question.points }) }})</span></legend>
             <template v-if="question.type === 'choice'">
               <label v-for="(choice, value) in question.choices" :key="value" class="flex items-center gap-2 py-1">
-                <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" /> {{ choice }}
+                <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" /> {{ isolateMath(choice) }}
               </label>
             </template>
             <textarea v-else v-model="answers[index] as string" class="input w-full" rows="4" maxlength="5000" :aria-label="question.prompt" />
             <p v-if="sheet.corrections?.[index]" class="mt-2 rounded-lg bg-slate-100 p-2 text-sm">
               <span dir="ltr">{{ sheet.corrections[index]!.awarded ?? '–' }}/{{ question.points }}</span>
-              <span v-if="sheet.corrections[index]!.answer !== null"> · {{ question.choices[sheet.corrections[index]!.answer!] }}</span>
-              <span v-if="sheet.corrections[index]!.explanation"> — {{ sheet.corrections[index]!.explanation }}</span>
+              <span v-if="sheet.corrections[index]!.answer !== null"> · {{ isolateMath(question.choices[sheet.corrections[index]!.answer!] ?? '') }}</span>
+              <span v-if="sheet.corrections[index]!.explanation"> — {{ isolateMath(sheet.corrections[index]!.explanation) }}</span>
             </p>
           </fieldset>
 

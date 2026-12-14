@@ -36,13 +36,13 @@ describe('taking a test', () => {
       }),
     })
     const { wrapper } = await visit('/assessments/a1')
-    expect(wrapper.text()).not.toContain('1/2 + 1/2?')
+    expect(wrapper.text()).not.toContain('1/2 + 1/2')
 
     await wrapper.get('[data-test="start"]').trigger('click')
     await settle()
 
     expect(calls.at(-1)?.key).toBe('POST /assessments/a1/start')
-    expect(wrapper.text()).toContain('1/2 + 1/2?')
+    expect(wrapper.text()).toContain('1/2 + 1/2')
     expect(wrapper.text()).toContain('30:00')
   })
 

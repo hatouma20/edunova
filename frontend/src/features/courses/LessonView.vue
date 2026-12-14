@@ -5,6 +5,7 @@ import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
 
 interface Lesson {
@@ -40,7 +41,7 @@ async function submit() {
       <RouterLink :to="`/courses/${data.course_id}`" class="text-sm text-brand-700 underline">{{ t('courses.back') }}</RouterLink>
       <h1 class="title mt-2" dir="auto">{{ data.title }}</h1>
       <!-- Texte brut uniquement : aucun HTML saisi n'est interprété. -->
-      <p class="whitespace-pre-line leading-relaxed" dir="auto">{{ data.content }}</p>
+      <p class="whitespace-pre-line leading-relaxed" dir="auto">{{ isolateMath(data.content) }}</p>
       <a v-if="data.video_url" :href="data.video_url" rel="noopener noreferrer" target="_blank" class="mt-3 inline-block text-brand-700 underline">
         {{ t('teachers.video') }}
       </a>
@@ -48,13 +49,13 @@ async function submit() {
       <form v-if="data.questions.length" class="mt-8 flex flex-col gap-4" @submit.prevent="submit">
         <h2 class="text-xl font-semibold">{{ t('courses.quiz') }}</h2>
         <fieldset v-for="(question, index) in data.questions" :key="index" class="card" dir="auto">
-          <legend class="px-1 font-medium">{{ question.prompt }}</legend>
+          <legend class="px-1 font-medium">{{ isolateMath(question.prompt) }}</legend>
           <label v-for="(choice, value) in question.choices" :key="value" class="flex items-center gap-2 py-1">
-            <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" required /> {{ choice }}
+            <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" required /> {{ isolateMath(choice) }}
           </label>
           <p v-if="result" class="mt-2 rounded-lg p-2" :class="result.corrections[index]?.correct ? 'bg-emerald-50' : 'bg-amber-50'">
             <strong>{{ t(result.corrections[index]?.correct ? 'courses.right' : 'courses.wrong') }}</strong>
-            — {{ result.corrections[index]?.explanation }}
+            — {{ isolateMath(result.corrections[index]?.explanation ?? '') }}
           </p>
         </fieldset>
         <ErrorMessage :code="action.error.value" />
