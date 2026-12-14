@@ -1,0 +1,162 @@
+import uuid
+from datetime import UTC, datetime
+from typing import Annotated
+
+from fastapi import APIRouter, Depends, Request
+from sqlalchemy import select
+from sqlalchemy.exc import IntegrityError
+
+from app.core.errors import ApiError
+from app.modules.booking import service
+from app.modules.booking.models import ACTIVE_STATUSES, Booking, Review, TeacherSlot
+from app.modules.booking.schemas import (
+    BookingIn,
+    BookingOut,
+    LessonReviewIn,
+    RescheduleIn,
+    SlotIn,
+    SlotOut,
+)
+from app.modules.notifications.service import notify
+from app.modules.teachers.models import TeacherProfile
+from app.modules.users.deps import CurrentUser, Db, require_role
+from app.modules.users.models import User
+
+router = APIRouter(tags=["booking"])
+Teacher = Annotated[User, Depends(require_role("teacher"))]
+
+
+def adult_age(request: Request) -> int:
+    return int(request.app.state.settings.adult_age)
+
+
+def upcoming(db: Db, teacher_id: uuid.UUID) -> list[SlotOut]:
+    slots = db.scalars(
+        select(TeacherSlot)
+        .where(
+            TeacherSlot.teacher_id == teacher_id,
+            TeacherSlot.cancelled_at.is_(None),
+            TeacherSlot.starts_at > datetime.now(UTC),
+        )
+        .order_by(TeacherSlot.starts_at)
+        .limit(100)
+    )
+    return [service.slot_out(db, slot) for slot in slots]
+
+
+@router.get("/teachers/{teacher_id}/slots")
+def teacher_availability(teacher_id: uuid.UUID, db: Db) -> list[SlotOut]:
+    profile = db.get(TeacherProfile, teacher_id)
+    if not profile or profile.status != "approved":
+        raise service.NOT_FOUND
+    return upcoming(db, teacher_id)
+
+
+@router.get("/teacher/slots")
+def my_slots(teacher: Teacher, db: Db) -> list[SlotOut]:
+    return upcoming(db, teacher.id)
+
+
+@router.post("/teacher/slots", status_code=201)
+def create_slot(body: SlotIn, teacher: Teacher, db: Db) -> SlotOut:
+    profile = db.get(TeacherProfile, teacher.id)
+    if not profile or profile.status != "approved":
+        raise ApiError(403, "profile_not_approved", "Your profile must be approved first")
+    if body.starts_at <= datetime.now(UTC):
+        raise ApiError(422, "slot_in_the_past", "A slot must start in the future")
+    slot = TeacherSlot(teacher_id=teacher.id, **body.model_dump())
+    db.add(slot)
+    try:
+        db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+        raise ApiError(409, "slot_overlap", "This slot overlaps another one") from exc
+    return service.slot_out(db, slot)
+
+
+@router.delete("/teacher/slots/{slot_id}", status_code=204)
+def cancel_slot(slot_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
+    slot = db.scalar(
+        select(TeacherSlot)
+        .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
+        .with_for_update()
+    )
+    if slot is None or slot.cancelled_at or slot.starts_at <= datetime.now(UTC):
+        raise service.NOT_FOUND
+    slot.cancelled_at = datetime.now(UTC)
+    bookings = db.scalars(
+        select(Booking).where(Booking.slot_id == slot.id, Booking.status.in_(ACTIVE_STATUSES))
+    )
+    for booking in bookings:
+        booking.status = "cancelled"
+        family = service.family_of(db, booking.student_id)
+        notify(db, family, "booking_cancelled", at=service.iso(slot))
+    db.commit()
+
+
+@router.get("/bookings")
+def my_bookings(user: CurrentUser, db: Db) -> list[BookingOut]:
+    return service.list_bookings(db, user)
+
+
+@router.post("/bookings", status_code=201)
+def book(body: BookingIn, user: CurrentUser, request: Request, db: Db) -> BookingOut:
+    student = service.resolve_student(db, user, body.student_id, adult_age(request))
+    booking = service.create_booking(db, student, body.slot_id)
+    db.commit()
+    return service.list_bookings(db, user, booking.id)[0]
+
+
+@router.post("/bookings/{booking_id}/confirm")
+def confirm(booking_id: uuid.UUID, teacher: Teacher, db: Db) -> BookingOut:
+    booking, slot = service.own_booking(db, teacher, booking_id)
+    if booking.status != "pending" or slot.starts_at <= datetime.now(UTC):
+        raise ApiError(409, "not_confirmable", "This booking cannot be confirmed")
+    booking.status = "confirmed"
+    notify(db, service.family_of(db, booking.student_id), "booking_confirmed", at=service.iso(slot))
+    db.commit()
+    return service.list_bookings(db, teacher, booking_id)[0]
+
+
+@router.post("/bookings/{booking_id}/cancel")
+def cancel(booking_id: uuid.UUID, user: CurrentUser, request: Request, db: Db) -> BookingOut:
+    booking, slot = service.own_booking(db, user, booking_id)
+    if user.role != "teacher":
+        service.resolve_student(db, user, booking.student_id, adult_age(request))
+    service.cancel(db, user, booking, slot)
+    db.commit()
+    return service.list_bookings(db, user, booking_id)[0]
+
+
+@router.post("/bookings/{booking_id}/reschedule", status_code=201)
+def reschedule(
+    booking_id: uuid.UUID, body: RescheduleIn, user: CurrentUser, request: Request, db: Db
+) -> BookingOut:
+    """Annulation et nouvelle réservation dans la même transaction."""
+    booking, slot = service.own_booking(db, user, booking_id)
+    student = service.resolve_student(db, user, booking.student_id, adult_age(request))
+    target = db.get(TeacherSlot, body.slot_id)
+    if target is None or target.teacher_id != slot.teacher_id:
+        raise service.NOT_FOUND
+    service.cancel(db, user, booking, slot)
+    db.flush()
+    created = service.create_booking(db, student, body.slot_id)
+    db.commit()
+    return service.list_bookings(db, user, created.id)[0]
+
+
+@router.post("/bookings/{booking_id}/review", status_code=201)
+def review(
+    booking_id: uuid.UUID, body: LessonReviewIn, user: CurrentUser, request: Request, db: Db
+) -> BookingOut:
+    booking, slot = service.own_booking(db, user, booking_id)
+    service.resolve_student(db, user, booking.student_id, adult_age(request))
+    if booking.status != "confirmed" or slot.ends_at > datetime.now(UTC):
+        raise ApiError(409, "not_reviewable", "Only finished lessons can be reviewed")
+    db.add(Review(booking_id=booking.id, **body.model_dump()))
+    try:
+        db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+        raise ApiError(409, "already_reviewed", "This lesson was already reviewed") from exc
+    return service.list_bookings(db, user, booking_id)[0]

@@ -8,12 +8,25 @@ from app.core.config import Settings
 from app.core.db import build_engine
 from app.core.errors import register_error_handlers
 from app.core.ratelimit import RateLimiter
+from app.modules.booking.router import router as booking_router
+from app.modules.catalog.router import router as catalog_router
 from app.modules.health.router import router as health_router
+from app.modules.notifications.router import router as notifications_router
+from app.modules.teachers.router import router as teachers_router
 from app.modules.users.admin_router import router as admin_users_router
 from app.modules.users.auth_router import router as auth_router
 from app.modules.users.family_router import router as family_router
 
-ROUTERS = (health_router, auth_router, family_router, admin_users_router)
+ROUTERS = (
+    health_router,
+    auth_router,
+    family_router,
+    admin_users_router,
+    catalog_router,
+    teachers_router,
+    booking_router,
+    notifications_router,
+)
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
