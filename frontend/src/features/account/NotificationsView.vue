@@ -7,7 +7,7 @@ import { useFormat, useLoad } from '../../lib/use'
 interface Notification {
   id: number
   type: string
-  params: { at?: string; student?: string }
+  params: { at?: string; student?: string; title?: string }
   read: boolean
 }
 

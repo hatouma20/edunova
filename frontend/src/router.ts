@@ -82,6 +82,31 @@ const pages: RouteRecordRaw[] = [
     component: () => import('./features/courses/EditorView.vue'),
     meta: signedIn(['teacher']),
   },
+  {
+    path: 'my/assessments',
+    component: () => import('./features/assessments/ListView.vue'),
+    meta: signedIn(['student', 'parent']),
+  },
+  {
+    path: 'assessments/:id',
+    component: () => import('./features/assessments/SheetView.vue'),
+    meta: signedIn(['student']),
+  },
+  {
+    path: 'teacher/courses/:courseId/assessments/new',
+    component: () => import('./features/assessments/EditorView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
+    path: 'teacher/assessments/:id',
+    component: () => import('./features/assessments/EditorView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
+    path: 'teacher/assessments/:id/copies/:studentId',
+    component: () => import('./features/assessments/GradingView.vue'),
+    meta: signedIn(['teacher']),
+  },
   { path: ':path(.*)*', component: () => import('./features/home/NotFoundView.vue') },
 ]
 

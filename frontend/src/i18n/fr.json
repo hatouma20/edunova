@@ -17,7 +17,8 @@
     "account": "Mon compte",
     "courses": "Cours",
     "myCourses": "Ma progression",
-    "teacherCourses": "Mes cours"
+    "teacherCourses": "Mes cours",
+    "assessments": "Devoirs et examens"
   },
   "home": {
     "title": "Bienvenue sur EduNova",
@@ -94,7 +95,16 @@
     "not_reviewable": "Seule une séance terminée peut être notée.",
     "already_reviewed": "Cette séance a déjà été notée.",
     "course_published": "Retirez d’abord le cours de la publication.",
-    "course_empty": "Ajoutez une leçon avant de publier."
+    "course_empty": "Ajoutez une leçon avant de publier.",
+    "assessment_published": "Retirez d’abord la publication.",
+    "assessment_started": "Des élèves ont déjà commencé.",
+    "course_not_published": "Publiez d’abord le cours.",
+    "due_in_the_past": "La date limite doit être à venir.",
+    "already_submitted": "Cette copie a déjà été remise.",
+    "assessment_closed": "La date limite est passée.",
+    "not_started": "Commencez d’abord l’examen.",
+    "not_submitted": "Cette copie n’a pas été remise.",
+    "course_has_results": "Des élèves ont rendu des travaux : le cours ne peut pas être supprimé."
   },
   "teachers": {
     "subject": "Matière",
@@ -184,7 +194,10 @@
     "booking_confirmed": "Séance du {at} confirmée.",
     "booking_cancelled": "Séance du {at} annulée.",
     "profile_approved": "Votre profil a été validé.",
-    "profile_rejected": "Votre profil a été refusé."
+    "profile_rejected": "Votre profil a été refusé.",
+    "homework_published": "Nouveau devoir « {title} », à rendre avant le {at}.",
+    "exam_published": "Nouvel examen « {title} », à passer avant le {at}.",
+    "assessment_graded": "« {title} » a été corrigé."
   },
   "courses": {
     "title": "Titre",
@@ -219,5 +232,35 @@
     "removeQuestion": "Retirer cette question",
     "students": "Élèves inscrits",
     "review": "Relisez et corrigez chaque leçon avant de publier."
+  },
+  "assessments": {
+    "homework": "Devoir",
+    "exam": "Examen",
+    "empty": "Aucun devoir ni examen pour le moment.",
+    "dueAt": "À rendre avant le {date}",
+    "minutes": "{minutes} minutes",
+    "points": "{points} pt",
+    "status_todo": "À faire",
+    "status_in_progress": "En cours",
+    "status_submitted": "En attente de correction par l’enseignant",
+    "status_graded": "Corrigé",
+    "status_missed": "Non rendu",
+    "examWarning": "Une seule tentative. Le chronomètre de {minutes} minutes démarre dès que vous commencez.",
+    "start": "Commencer l’examen",
+    "submit": "Remettre ma copie",
+    "confirmSubmit": "Après la remise, vous ne pourrez plus modifier vos réponses.",
+    "create": "Nouveau devoir ou examen",
+    "kind": "Type",
+    "instructions": "Consignes",
+    "due": "Date limite (heure de Tunis)",
+    "type_choice": "QCM",
+    "type_text": "Réponse rédigée",
+    "correction": "Corrigé ou barème",
+    "maxPoints": "Points",
+    "saveAndPublish": "Enregistrer et publier",
+    "copies": "Copies des élèves",
+    "noCopies": "Aucune copie pour le moment.",
+    "outOf": "Points sur {points}",
+    "feedback": "Commentaire à l’élève"
   }
 }

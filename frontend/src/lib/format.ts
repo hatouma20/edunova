@@ -18,3 +18,8 @@ export function formatDateTime(iso: string, locale: string): string {
 export function toTunisIso(local: string): string {
   return `${local}:00+01:00`
 }
+
+/** Inverse de toTunisIso, pour préremplir un champ date et heure. */
+export function fromIso(iso: string): string {
+  return new Date(new Date(iso).getTime() + 3_600_000).toISOString().slice(0, 16)
+}

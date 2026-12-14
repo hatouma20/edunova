@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useRoute, useRouter } from 'vue-router'
+import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { api } from '../../api/client'
-import type { Course, Progress } from '../../api/types'
+import type { Assessment, Course, Progress } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useAction, useLoad } from '../../lib/use'
@@ -19,11 +19,12 @@ const editing = ref<{ id: string; data: LessonData }>()
 const formKey = ref(0)
 
 const { data, error, loading, reload } = useLoad(async () => {
-  const [courses, students] = await Promise.all([
+  const [courses, students, assessments] = await Promise.all([
     api<Course[]>('GET', '/teacher/courses'),
     api<Progress[]>('GET', `${base}/students`),
+    api<Assessment[]>('GET', `${base}/assessments`),
   ])
-  return { course: courses.find((c) => c.id === id)!, students }
+  return { course: courses.find((c) => c.id === id)!, students, assessments }
 })
 const action = useAction()
 
@@ -82,6 +83,15 @@ async function remove() {
       </ol>
       <h3 class="mt-4 mb-2 font-semibold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
       <LessonForm :key="formKey" :lesson="editing?.data" @save="saveLesson" />
+
+      <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('nav.assessments') }}</h2>
+      <ul class="mb-3 flex flex-col gap-2">
+        <li v-for="item in data.assessments" :key="item.id" class="card flex flex-wrap justify-between gap-2">
+          <RouterLink :to="`/teacher/assessments/${item.id}`" class="font-semibold text-brand-700" dir="auto">{{ item.title }}</RouterLink>
+          <span class="text-sm text-slate-500">{{ t(`assessments.${item.kind}`) }} · {{ t(`courses.${item.status}`) }}</span>
+        </li>
+      </ul>
+      <RouterLink :to="`/teacher/courses/${id}/assessments/new`" class="btn-light inline-block">{{ t('assessments.create') }}</RouterLink>
 
       <h2 v-if="data.students.length" class="mt-8 mb-2 text-xl font-semibold">{{ t('courses.students') }}</h2>
       <ProgressList :items="data.students" />

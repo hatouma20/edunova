@@ -17,7 +17,8 @@
     "account": "حسابي",
     "courses": "الدروس",
     "myCourses": "التقدّم",
-    "teacherCourses": "دروسي"
+    "teacherCourses": "دروسي",
+    "assessments": "الفروض والامتحانات"
   },
   "home": {
     "title": "مرحبا بكم في EduNova",
@@ -94,7 +95,16 @@
     "not_reviewable": "لا يمكن تقييم إلا الحصص المنتهية.",
     "already_reviewed": "تم تقييم هذه الحصة من قبل.",
     "course_published": "اسحبوا الدرس من النشر أولا.",
-    "course_empty": "أضيفوا حصة قبل النشر."
+    "course_empty": "أضيفوا حصة قبل النشر.",
+    "assessment_published": "اسحبوا النشر أولا.",
+    "assessment_started": "بدأ بعض التلاميذ بالفعل.",
+    "course_not_published": "انشروا الدرس أولا.",
+    "due_in_the_past": "يجب أن يكون آخر أجل في المستقبل.",
+    "already_submitted": "تم تسليم هذه الورقة من قبل.",
+    "assessment_closed": "انتهى الأجل.",
+    "not_started": "ابدأوا الامتحان أولا.",
+    "not_submitted": "لم يتم تسليم هذه الورقة.",
+    "course_has_results": "سلّم التلاميذ أعمالا: لا يمكن حذف الدرس."
   },
   "teachers": {
     "subject": "المادة",
@@ -184,7 +194,10 @@
     "booking_confirmed": "تم تأكيد حصة {at}.",
     "booking_cancelled": "تم إلغاء حصة {at}.",
     "profile_approved": "تمت المصادقة على ملفكم.",
-    "profile_rejected": "تم رفض ملفكم."
+    "profile_rejected": "تم رفض ملفكم.",
+    "homework_published": "فرض جديد «{title}»، آخر أجل {at}.",
+    "exam_published": "امتحان جديد «{title}»، آخر أجل {at}.",
+    "assessment_graded": "تم إصلاح «{title}»."
   },
   "courses": {
     "title": "العنوان",
@@ -219,5 +232,35 @@
     "removeQuestion": "حذف هذا السؤال",
     "students": "التلاميذ المسجّلون",
     "review": "راجعوا كل حصة وأصلحوها قبل النشر."
+  },
+  "assessments": {
+    "homework": "فرض منزلي",
+    "exam": "امتحان",
+    "empty": "لا توجد فروض أو امتحانات حاليا.",
+    "dueAt": "آخر أجل {date}",
+    "minutes": "{minutes} دقيقة",
+    "points": "{points} ن",
+    "status_todo": "للإنجاز",
+    "status_in_progress": "بصدد الإنجاز",
+    "status_submitted": "في انتظار إصلاح المدرّس",
+    "status_graded": "تم الإصلاح",
+    "status_missed": "لم يسلَّم",
+    "examWarning": "محاولة واحدة فقط. ينطلق التوقيت ({minutes} دقيقة) بمجرد البدء.",
+    "start": "ابدأ الامتحان",
+    "submit": "تسليم الورقة",
+    "confirmSubmit": "بعد التسليم لا يمكن تغيير الإجابات.",
+    "create": "فرض أو امتحان جديد",
+    "kind": "النوع",
+    "instructions": "التعليمات",
+    "due": "آخر أجل (بتوقيت تونس)",
+    "type_choice": "اختيار من متعدد",
+    "type_text": "إجابة محرّرة",
+    "correction": "الإصلاح أو سلّم الأعداد",
+    "maxPoints": "النقاط",
+    "saveAndPublish": "حفظ ونشر",
+    "copies": "أوراق التلاميذ",
+    "noCopies": "لا توجد أوراق حاليا.",
+    "outOf": "النقاط من {points}",
+    "feedback": "ملاحظة للتلميذ"
   }
 }

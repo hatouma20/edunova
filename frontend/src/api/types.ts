@@ -86,3 +86,68 @@ export interface Progress {
   completed: number
   average: number | null
 }
+
+export type AssessmentStatus = 'todo' | 'in_progress' | 'submitted' | 'graded' | 'missed'
+
+export interface Item {
+  type: 'choice' | 'text'
+  prompt: string
+  choices: string[]
+  answer: number | null
+  explanation: string
+  points: number
+}
+
+export interface Assessment {
+  id: string
+  course_id: string
+  status: 'draft' | 'published'
+  kind: 'homework' | 'exam'
+  title: string
+  instructions: string
+  due_at: string
+  duration_minutes: number | null
+  questions: Item[]
+}
+
+export interface AssessmentSummary {
+  id: string
+  kind: 'homework' | 'exam'
+  title: string
+  course_title: string
+  due_at: string
+  student_id: string
+  student_name: string
+  status: AssessmentStatus
+  mark: number | null
+}
+
+export interface Sheet {
+  id: string
+  kind: 'homework' | 'exam'
+  title: string
+  instructions: string
+  due_at: string
+  duration_minutes: number | null
+  status: AssessmentStatus
+  seconds_left: number | null
+  questions: Pick<Item, 'type' | 'prompt' | 'choices' | 'points'>[] | null
+  answers: (number | string | null)[] | null
+  mark: number | null
+  feedback: string
+  corrections: { answer: number | null; explanation: string; awarded: number | null }[] | null
+}
+
+export interface Copy {
+  student_id: string
+  student_name: string
+  status: AssessmentStatus
+  mark: number | null
+}
+
+export interface CopyDetail extends Copy {
+  answers: (number | string | null)[]
+  awarded: (number | null)[] | null
+  feedback: string
+  questions: Item[]
+}

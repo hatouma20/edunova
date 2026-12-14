@@ -17,7 +17,8 @@
     "account": "My account",
     "courses": "Courses",
     "myCourses": "Progress",
-    "teacherCourses": "My courses"
+    "teacherCourses": "My courses",
+    "assessments": "Homework and exams"
   },
   "home": {
     "title": "Welcome to EduNova",
@@ -94,7 +95,16 @@
     "not_reviewable": "Only finished lessons can be rated.",
     "already_reviewed": "This lesson has already been rated.",
     "course_published": "Unpublish the course first.",
-    "course_empty": "Add a lesson before publishing."
+    "course_empty": "Add a lesson before publishing.",
+    "assessment_published": "Unpublish it first.",
+    "assessment_started": "Students have already started.",
+    "course_not_published": "Publish the course first.",
+    "due_in_the_past": "The due date must be in the future.",
+    "already_submitted": "This copy was already handed in.",
+    "assessment_closed": "The due date has passed.",
+    "not_started": "Start the exam first.",
+    "not_submitted": "This copy has not been handed in.",
+    "course_has_results": "Students have handed in work: the course cannot be deleted."
   },
   "teachers": {
     "subject": "Subject",
@@ -184,7 +194,10 @@
     "booking_confirmed": "Lesson on {at} confirmed.",
     "booking_cancelled": "Lesson on {at} cancelled.",
     "profile_approved": "Your profile has been approved.",
-    "profile_rejected": "Your profile has been rejected."
+    "profile_rejected": "Your profile has been rejected.",
+    "homework_published": "New homework “{title}”, due by {at}.",
+    "exam_published": "New exam “{title}”, to take by {at}.",
+    "assessment_graded": "“{title}” has been graded."
   },
   "courses": {
     "title": "Title",
@@ -219,5 +232,35 @@
     "removeQuestion": "Remove this question",
     "students": "Enrolled students",
     "review": "Read and correct every lesson before publishing."
+  },
+  "assessments": {
+    "homework": "Homework",
+    "exam": "Exam",
+    "empty": "No homework or exam yet.",
+    "dueAt": "Due by {date}",
+    "minutes": "{minutes} minutes",
+    "points": "{points} pt",
+    "status_todo": "To do",
+    "status_in_progress": "In progress",
+    "status_submitted": "Waiting for the teacher",
+    "status_graded": "Graded",
+    "status_missed": "Not handed in",
+    "examWarning": "One attempt only. The {minutes}-minute clock starts as soon as you begin.",
+    "start": "Start the exam",
+    "submit": "Hand in",
+    "confirmSubmit": "Once handed in, you cannot change your answers.",
+    "create": "New homework or exam",
+    "kind": "Type",
+    "instructions": "Instructions",
+    "due": "Due date (Tunis time)",
+    "type_choice": "Multiple choice",
+    "type_text": "Written answer",
+    "correction": "Model answer or marking scheme",
+    "maxPoints": "Points",
+    "saveAndPublish": "Save and publish",
+    "copies": "Students’ work",
+    "noCopies": "No work yet.",
+    "outOf": "Points out of {points}",
+    "feedback": "Comment for the student"
   }
 }
