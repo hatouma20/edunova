@@ -10,6 +10,9 @@
 - Journal d'audit des actions sensibles. Secrets dans `.env`, hors de Git.
 - Contenus affichés en texte brut ; liens vidéo en `https` uniquement.
 
+- Examens : questions masquées avant le démarrage, temps contrôlé par le serveur, corrigé révélé
+  après la date limite. Seuls les élèves inscrits composent.
+
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.
 - Il ne peut pas réserver ; les avis sont publiés sans nom d'auteur.
@@ -20,6 +23,8 @@
 - Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
 - Compteurs de tentatives en mémoire ; derrière un proxy, activer `--proxy-headers`.
 - Pas de suppression ni d'export de compte par l'utilisateur.
+- Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note
+  d'une copie entièrement en QCM est visible dès la remise.
 - Aucun audit de sécurité indépendant.
 
 ## Droit tunisien — à vérifier avec un juriste

@@ -4,8 +4,8 @@ Monolithe modulaire destiné à un seul VPS.
 
 ## En place
 - `backend/app/core` : configuration, base, erreurs, sécurité, limitation de débit.
-- `backend/app/modules/` : `users`, `catalog`, `teachers`, `booking`, `courses`, `notifications`,
-  `health`.
+- `backend/app/modules/` : `users`, `catalog`, `teachers`, `booking`, `courses`, `assessments`,
+  `notifications`, `health`.
 - `frontend/src` : `features/<domaine>`, `components`, `stores` (Pinia), `lib`, `api`, `i18n`.
 - PostgreSQL 16, source de vérité ; schéma géré par Alembic.
 - `compose.yaml` : développement uniquement. Le frontend tourne sur le poste.
@@ -21,7 +21,9 @@ Monolithe modulaire destiné à un seul VPS.
 - Pas de Redis : sessions dans PostgreSQL. Le compteur de tentatives est en mémoire (un processus).
 - Un seul layout avec une navigation propre à chaque rôle ; à scinder si les portails divergent.
 - Référentiel scolaire dans le code (`modules/catalog/data.py`), pas en base.
-- Correction des quiz par le code, jamais par une IA.
+- Correction des quiz et des QCM par le code, jamais par une IA.
+- Devoirs et examens : le temps est arbitré par le serveur (30 s de marge réseau). Sans worker, une
+  copie expirée est close à sa consultation suivante, avec les réponses enregistrées.
 
 ## Prévu, non réalisé
 Worker, stockage de fichiers, IA locale (Ollama derrière une interface interne), Nginx et HTTPS.

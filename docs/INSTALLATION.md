@@ -8,6 +8,10 @@ docker compose up -d --build --wait
 cd frontend && npm ci && npm run dev
 ```
 
+Si la construction échoue avec « additional privileges requested » ou « failed to execute bake »,
+désactiver Bake : `COMPOSE_BAKE=false docker compose up -d --build --wait` (PowerShell :
+`$env:COMPOSE_BAKE = "false"` avant la commande).
+
 - Application : http://localhost:5173
 - Documentation de l'API : http://localhost:8000/api/docs
 - PostgreSQL : 127.0.0.1:5435
