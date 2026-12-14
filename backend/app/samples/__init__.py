@@ -22,37 +22,38 @@ SAMPLES: list[dict[str, Any]] = (
 HOMEWORK_DELAY = timedelta(days=30)  # date provisoire, à ajuster avant publication
 
 
+def add_sample(db: Session, teacher: User, sample: dict[str, Any]) -> Course:
+    """Copie un cours de départ et son devoir chez cet enseignant, sans valider la transaction."""
+    fields = {k: v for k, v in sample.items() if k not in ("lessons", "homework")}
+    course = Course(teacher_id=teacher.id, status="draft", **fields)
+    course.lessons = [
+        Lesson(
+            position=index,
+            title=lesson["title"],
+            content=lesson["content"],
+            questions=[Question(position=i, **item) for i, item in enumerate(lesson["questions"])],
+        )
+        for index, lesson in enumerate(sample["lessons"], start=1)
+    ]
+    db.add(course)
+    db.flush()
+    db.add(
+        Assessment(
+            course_id=course.id,
+            kind="homework",
+            status="draft",
+            due_at=datetime.now(UTC) + HOMEWORK_DELAY,
+            **sample["homework"],
+        )
+    )
+    return course
+
+
 def load_samples(db: Session, teacher: User) -> int:
     """Ajoute à cet enseignant les cours qu'il n'a pas encore. Renvoie le nombre créé."""
     existing = set(db.scalars(select(Course.title).where(Course.teacher_id == teacher.id)))
-    created = 0
-    for sample in SAMPLES:
-        if sample["title"] in existing:
-            continue
-        fields = {k: v for k, v in sample.items() if k not in ("lessons", "homework")}
-        course = Course(teacher_id=teacher.id, status="draft", **fields)
-        course.lessons = [
-            Lesson(
-                position=index,
-                title=lesson["title"],
-                content=lesson["content"],
-                questions=[
-                    Question(position=i, **item) for i, item in enumerate(lesson["questions"])
-                ],
-            )
-            for index, lesson in enumerate(sample["lessons"], start=1)
-        ]
-        db.add(course)
-        db.flush()
-        db.add(
-            Assessment(
-                course_id=course.id,
-                kind="homework",
-                status="draft",
-                due_at=datetime.now(UTC) + HOMEWORK_DELAY,
-                **sample["homework"],
-            )
-        )
-        created += 1
+    missing = [sample for sample in SAMPLES if sample["title"] not in existing]
+    for sample in missing:
+        add_sample(db, teacher, sample)
     db.commit()
-    return created
+    return len(missing)

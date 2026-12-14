@@ -23,6 +23,7 @@ async function create(body: object) {
 
 <template>
   <h1 class="title">{{ t('nav.teacherCourses') }}</h1>
+  <RouterLink to="/teacher/library" class="btn-light mb-4 inline-block">{{ t('library.title') }}</RouterLink>
   <StateBlock :loading="loading" :error="error" :empty="!data?.length" :empty-text="t('courses.empty')">
     <ul class="flex flex-col gap-2">
       <li v-for="course in data" :key="course.id" class="card flex flex-wrap justify-between gap-2">

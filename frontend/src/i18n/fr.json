@@ -104,7 +104,8 @@
     "assessment_closed": "La date limite est passée.",
     "not_started": "Commencez d’abord l’examen.",
     "not_submitted": "Cette copie n’a pas été remise.",
-    "course_has_results": "Des élèves ont rendu des travaux : le cours ne peut pas être supprimé."
+    "course_has_results": "Des élèves ont rendu des travaux : le cours ne peut pas être supprimé.",
+    "already_added": "Ce cours est déjà dans vos cours."
   },
   "teachers": {
     "subject": "Matière",
@@ -262,5 +263,12 @@
     "noCopies": "Aucune copie pour le moment.",
     "outOf": "Points sur {points}",
     "feedback": "Commentaire à l’élève"
+  },
+  "library": {
+    "title": "Bibliothèque de cours",
+    "review": "Ces cours sont des brouillons : relisez-les et vérifiez leur place dans le programme avant de les publier.",
+    "add": "Ajouter à mes cours",
+    "open": "Ouvrir dans mes cours",
+    "lessons": "{count} leçon(s)"
   }
 }

@@ -104,7 +104,8 @@
     "assessment_closed": "The due date has passed.",
     "not_started": "Start the exam first.",
     "not_submitted": "This copy has not been handed in.",
-    "course_has_results": "Students have handed in work: the course cannot be deleted."
+    "course_has_results": "Students have handed in work: the course cannot be deleted.",
+    "already_added": "This course is already in your courses."
   },
   "teachers": {
     "subject": "Subject",
@@ -262,5 +263,12 @@
     "noCopies": "No work yet.",
     "outOf": "Points out of {points}",
     "feedback": "Comment for the student"
+  },
+  "library": {
+    "title": "Course library",
+    "review": "These courses are drafts: check them and their fit with the curriculum before publishing.",
+    "add": "Add to my courses",
+    "open": "Open in my courses",
+    "lessons": "{count} lesson(s)"
   }
 }

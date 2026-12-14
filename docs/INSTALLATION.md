@@ -18,15 +18,18 @@ désactiver Bake : `COMPOSE_BAKE=false docker compose up -d --build --wait` (Pow
 
 Arrêt : `docker compose stop`. Les données restent dans le volume `edunova_db_data`.
 
+Sous Windows, le rechargement automatique du backend ne détecte pas toujours les changements :
+`docker compose restart backend`.
+
 ## Premiers comptes
 
 ```bash
 docker compose exec backend python -m app.cli create-admin <email> "<nom>"
-# Après l'inscription d'un enseignant : ajouter les 26 cours de départ et leurs devoirs, en brouillon
+# Après l'inscription d'un enseignant : ajouter les 52 cours de départ et leurs devoirs, en brouillon
 docker compose exec backend python -m app.cli load-samples <email-enseignant>
 ```
 
-Les cours de départ (`backend/app/samples/`, deux par niveau) sont des brouillons : un enseignant doit
+Les cours de départ (`backend/app/samples/`, quatre par niveau) sont des brouillons : un enseignant doit
 les relire, vérifier leur place dans le programme et ajuster la date limite du devoir avant de les
 publier. Le référentiel des niveaux et matières est aussi à vérifier contre les programmes officiels.
 

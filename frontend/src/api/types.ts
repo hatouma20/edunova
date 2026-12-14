@@ -151,3 +151,13 @@ export interface CopyDetail extends Copy {
   feedback: string
   questions: Item[]
 }
+
+export interface LibraryItem {
+  title: string
+  description: string
+  subject: string
+  level: string
+  language: 'ar' | 'fr' | 'en'
+  lessons: number
+  course_id: string | null
+}
