@@ -8,6 +8,7 @@ export COMPOSE_PROJECT_NAME=edunova-smoke-proxy EDGE_NETWORK=edunova-smoke-edge
 export DOMAIN=localhost BACKUP_DIR=./.smoke/backups ENV_FILE=.smoke/env
 export POSTGRES_PASSWORD="smoke$RANDOM$RANDOM"
 proxy=edunova-smoke-caddy
+other_network=edunova-smoke-other # celui de « l'autre projet »
 
 mkdir -p "$BACKUP_DIR"
 : > "$ENV_FILE"
@@ -25,7 +26,7 @@ fail() { report "ÉCHEC : $1"; echo "ÉCHEC : $1" >&2; compose logs --tail 30 >&
 cleanup() {
   docker rm -f $proxy > /dev/null 2>&1 || true
   compose down -v --remove-orphans > /dev/null 2>&1 || true
-  docker network rm $EDGE_NETWORK > /dev/null 2>&1 || true
+  docker network rm $EDGE_NETWORK $other_network > /dev/null 2>&1 || true
   rm -rf .smoke
 }
 trap cleanup EXIT
@@ -43,8 +44,11 @@ printf 'http://:81 {\n\trespond "autre projet"\n}\n' > .smoke/Caddyfile
 # Le conteneur lit une copie : c'est ce qui arrive quand le fichier du serveur a été remplacé après le
 # démarrage. Le script doit donc charger le fichier du disque, pas celui que voit le conteneur.
 cp .smoke/Caddyfile .smoke/vu-par-caddy
+# Sur son propre réseau, comme un projet Compose : sur le réseau par défaut, Docker change le serveur
+# DNS du conteneur au raccordement, et Caddy garde l'ancien quelques secondes (502).
+docker network create $other_network > /dev/null
 here=$(pwd -W 2> /dev/null || pwd)
-MSYS_NO_PATHCONV=1 docker run -d --name $proxy -p 127.0.0.1:8443:443 -p 127.0.0.1:8081:81 \
+MSYS_NO_PATHCONV=1 docker run -d --name $proxy --network $other_network -p 127.0.0.1:8443:443 -p 127.0.0.1:8081:81 \
   -v "$here/.smoke/vu-par-caddy:/etc/caddy/Caddyfile:ro" caddy:2.10-alpine > /dev/null
 other() { [ "$(anonymous --retry 10 --retry-delay 1 --retry-all-errors http://localhost:8081/)" = "autre projet" ]; }
 other || fail "le Caddy de départ ne répond pas"
