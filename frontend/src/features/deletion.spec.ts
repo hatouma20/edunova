@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { fakeApi, session, settle, visit } from '../test-utils'
 
 describe('account deletion', () => {
@@ -18,7 +18,8 @@ describe('account deletion', () => {
 
     const sent = calls.find((call) => call.key === 'POST /auth/delete-account')
     expect(sent?.body).toEqual({ password: 'my-long-password' })
-    expect(router.currentRoute.value.path).toBe('/')
+    // La page d'accueil se charge à la demande : attendre la navigation, pas un délai fixe.
+    await vi.waitFor(() => expect(router.currentRoute.value.path).toBe('/'))
   })
 
   it('sends teachers and pupils under age to the right person', async () => {
