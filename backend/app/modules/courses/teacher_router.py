@@ -5,6 +5,7 @@ from fastapi import APIRouter, Depends
 from sqlalchemy import func, select
 
 from app.core.errors import ApiError
+from app.modules.assessments.models import Assessment, Submission
 from app.modules.courses import service
 from app.modules.courses.models import Course, Lesson, Question
 from app.modules.courses.schemas import (
@@ -77,6 +78,9 @@ def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
     course = own_course(db, teacher, course_id)
     if course.status == "published":
         raise ApiError(409, "course_published", "Unpublish the course first")
+    copies = select(Submission.student_id).join(Assessment).where(Assessment.course_id == course_id)
+    if db.scalar(copies.limit(1)):
+        raise ApiError(409, "course_has_results", "Students have handed in work for this course")
     db.delete(course)
     db.commit()
 

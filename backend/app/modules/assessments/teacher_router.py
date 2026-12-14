@@ -1,0 +1,184 @@
+import uuid
+
+from fastapi import APIRouter
+from sqlalchemy import select
+
+from app.core.errors import ApiError
+from app.modules.assessments import service
+from app.modules.assessments.models import Assessment, Submission
+from app.modules.assessments.schemas import (
+    AssessmentIn,
+    AssessmentOut,
+    CopyDetail,
+    CopyOut,
+    GradeIn,
+    ItemIn,
+    PublishIn,
+)
+from app.modules.courses.teacher_router import NOT_FOUND, Teacher, own_course
+from app.modules.users.deps import Db
+from app.modules.users.models import User
+
+router = APIRouter(prefix="/teacher", tags=["assessments"])
+
+
+def own_assessment(db: Db, teacher: User, assessment_id: uuid.UUID) -> Assessment:
+    assessment = db.get(Assessment, assessment_id)
+    if assessment is None:
+        raise NOT_FOUND
+    own_course(db, teacher, assessment.course_id)
+    return assessment
+
+
+def to_out(assessment: Assessment) -> AssessmentOut:
+    data = {name: getattr(assessment, name) for name in AssessmentOut.model_fields}
+    return AssessmentOut.model_validate(data)
+
+
+def require_draft(assessment: Assessment) -> None:
+    if assessment.status == "published":
+        raise ApiError(409, "assessment_published", "Unpublish it before changing it")
+
+
+def has_copies(db: Db, assessment_id: uuid.UUID) -> bool:
+    query = select(Submission.student_id).where(Submission.assessment_id == assessment_id)
+    return db.scalar(query.limit(1)) is not None
+
+
+def values(body: AssessmentIn) -> dict[str, object]:
+    data = body.model_dump()
+    data["questions"] = [question.model_dump() for question in body.questions]
+    return data
+
+
+@router.get("/courses/{course_id}/assessments")
+def course_assessments(course_id: uuid.UUID, teacher: Teacher, db: Db) -> list[AssessmentOut]:
+    own_course(db, teacher, course_id)
+    query = select(Assessment).where(Assessment.course_id == course_id)
+    return [to_out(item) for item in db.scalars(query.order_by(Assessment.due_at))]
+
+
+@router.post("/courses/{course_id}/assessments", status_code=201)
+def create(course_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: Db) -> AssessmentOut:
+    own_course(db, teacher, course_id)
+    assessment = Assessment(course_id=course_id, **values(body))
+    db.add(assessment)
+    db.commit()
+    return to_out(assessment)
+
+
+@router.get("/assessments/{assessment_id}")
+def read(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> AssessmentOut:
+    return to_out(own_assessment(db, teacher, assessment_id))
+
+
+@router.put("/assessments/{assessment_id}")
+def update(assessment_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: Db) -> AssessmentOut:
+    assessment = own_assessment(db, teacher, assessment_id)
+    require_draft(assessment)
+    for field, value in values(body).items():
+        setattr(assessment, field, value)
+    db.commit()
+    return to_out(assessment)
+
+
+@router.delete("/assessments/{assessment_id}", status_code=204)
+def delete(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
+    assessment = own_assessment(db, teacher, assessment_id)
+    require_draft(assessment)
+    db.delete(assessment)
+    db.commit()
+
+
+@router.post("/assessments/{assessment_id}/publish")
+def publish(assessment_id: uuid.UUID, body: PublishIn, teacher: Teacher, db: Db) -> AssessmentOut:
+    assessment = own_assessment(db, teacher, assessment_id)
+    if not body.published:
+        if has_copies(db, assessment_id):
+            raise ApiError(409, "assessment_started", "Students have already started")
+        assessment.status = "draft"
+    elif assessment.status != "published":
+        if own_course(db, teacher, assessment.course_id).status != "published":
+            raise ApiError(409, "course_not_published", "Publish the course first")
+        if assessment.due_at <= service.now():
+            raise ApiError(422, "due_in_the_past", "The due date must be in the future")
+        assessment.status = "published"
+        service.announce_publication(db, assessment)
+    db.commit()
+    return to_out(assessment)
+
+
+@router.get("/assessments/{assessment_id}/submissions")
+def submissions(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> list[CopyOut]:
+    assessment = own_assessment(db, teacher, assessment_id)
+    rows = db.execute(
+        select(Submission, User.full_name)
+        .join(User, User.id == Submission.student_id)
+        .where(Submission.assessment_id == assessment_id)
+        .order_by(User.full_name)
+        .with_for_update(of=Submission)
+    ).all()
+    copies = []
+    for copy, name in rows:
+        service.close_if_expired(db, assessment, copy)
+        copies.append(
+            CopyOut(
+                student_id=copy.student_id,
+                student_name=name,
+                status=service.status_of(assessment, copy),
+                mark=service.mark_of(assessment, copy),
+            )
+        )
+    db.commit()
+    return copies
+
+
+def detail(db: Db, assessment: Assessment, copy: Submission) -> CopyDetail:
+    student = db.get(User, copy.student_id)
+    return CopyDetail(
+        student_id=copy.student_id,
+        student_name=student.full_name if student else "",
+        status=service.status_of(assessment, copy),
+        mark=service.mark_of(assessment, copy),
+        answers=copy.answers,
+        awarded=copy.awarded,
+        feedback=copy.feedback,
+        questions=[ItemIn.model_validate(question) for question in assessment.questions],
+    )
+
+
+@router.get("/assessments/{assessment_id}/submissions/{student_id}")
+def read_copy(
+    assessment_id: uuid.UUID, student_id: uuid.UUID, teacher: Teacher, db: Db
+) -> CopyDetail:
+    assessment = own_assessment(db, teacher, assessment_id)
+    copy = service.locked_copy(db, assessment_id, student_id)
+    if copy is None:
+        raise NOT_FOUND
+    service.close_if_expired(db, assessment, copy)
+    db.commit()
+    return detail(db, assessment, copy)
+
+
+@router.post("/assessments/{assessment_id}/submissions/{student_id}/grade")
+def grade(
+    assessment_id: uuid.UUID, student_id: uuid.UUID, body: GradeIn, teacher: Teacher, db: Db
+) -> CopyDetail:
+    assessment = own_assessment(db, teacher, assessment_id)
+    copy = service.locked_copy(db, assessment_id, student_id)
+    if copy is None:
+        raise NOT_FOUND
+    service.close_if_expired(db, assessment, copy)
+    if copy.awarded is None:
+        raise ApiError(409, "not_submitted", "This copy has not been handed in")
+    awarded = list(copy.awarded)
+    for index, points in body.points.items():
+        if not 0 <= index < len(awarded) or points > assessment.questions[index]["points"]:
+            raise ApiError(422, "validation_error", "Points out of range")
+        awarded[index] = points
+    was_graded = service.mark_of(assessment, copy) is not None
+    copy.awarded, copy.feedback = awarded, body.feedback
+    if not was_graded and service.mark_of(assessment, copy) is not None:
+        service.announce_grade(db, assessment, student_id)
+    db.commit()
+    return detail(db, assessment, copy)
