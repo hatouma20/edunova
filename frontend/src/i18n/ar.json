@@ -14,7 +14,10 @@
     "reviewProfiles": "ملفات للمراجعة",
     "users": "المستخدمون",
     "notifications": "الإشعارات",
-    "account": "حسابي"
+    "account": "حسابي",
+    "courses": "الدروس",
+    "myCourses": "التقدّم",
+    "teacherCourses": "دروسي"
   },
   "home": {
     "title": "مرحبا بكم في EduNova",
@@ -89,7 +92,9 @@
     "not_cancellable": "لم يعد بالإمكان تغيير هذه الحصة.",
     "not_confirmable": "لا يمكن قبول هذا الطلب.",
     "not_reviewable": "لا يمكن تقييم إلا الحصص المنتهية.",
-    "already_reviewed": "تم تقييم هذه الحصة من قبل."
+    "already_reviewed": "تم تقييم هذه الحصة من قبل.",
+    "course_published": "اسحبوا الدرس من النشر أولا.",
+    "course_empty": "أضيفوا حصة قبل النشر."
   },
   "teachers": {
     "subject": "المادة",
@@ -180,5 +185,39 @@
     "booking_cancelled": "تم إلغاء حصة {at}.",
     "profile_approved": "تمت المصادقة على ملفكم.",
     "profile_rejected": "تم رفض ملفكم."
+  },
+  "courses": {
+    "title": "العنوان",
+    "description": "الوصف",
+    "empty": "لا توجد دروس متاحة حاليا.",
+    "lessons": "الحصص",
+    "enroll": "التسجيل",
+    "enrolled": "تم التسجيل.",
+    "signInToEnroll": "سجّلوا الدخول لمتابعة هذا الدرس.",
+    "quiz": "اختبار قصير",
+    "check": "تصحيح الإجابات",
+    "score": "النتيجة: {score}/{total}",
+    "right": "إجابة صحيحة",
+    "wrong": "إجابة خاطئة",
+    "back": "العودة إلى الدرس",
+    "noProgress": "لا توجد دروس متابَعة حاليا.",
+    "done": "أُنجزت {completed} من {lessons} حصص",
+    "average": "معدل الاختبارات: {average}%",
+    "create": "إنشاء الدرس",
+    "draft": "مسودة",
+    "published": "منشور",
+    "publish": "نشر",
+    "unpublish": "سحب النشر",
+    "delete": "حذف",
+    "addLesson": "حصة جديدة",
+    "content": "محتوى الحصة",
+    "question": "السؤال",
+    "choices": "الاختيارات (واحد في كل سطر)",
+    "answer": "رقم الإجابة الصحيحة",
+    "explanation": "التفسير",
+    "addQuestion": "إضافة سؤال",
+    "removeQuestion": "حذف هذا السؤال",
+    "students": "التلاميذ المسجّلون",
+    "review": "راجعوا كل حصة وأصلحوها قبل النشر."
   }
 }

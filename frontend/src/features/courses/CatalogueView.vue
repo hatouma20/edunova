@@ -1,0 +1,49 @@
+<script setup lang="ts">
+import { reactive } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { RouterLink } from 'vue-router'
+import { api } from '../../api/client'
+import type { Course } from '../../api/types'
+import StateBlock from '../../components/StateBlock.vue'
+import { useLoad } from '../../lib/use'
+import { useCatalog } from '../../stores/catalog'
+
+const { t } = useI18n()
+const { store, label, text } = useCatalog()
+const filters = reactive({ subject: '', level: '', language: '' })
+const { data, error, loading, reload } = useLoad(() => {
+  const query = new URLSearchParams(Object.entries(filters).filter(([, value]) => value))
+  return api<Course[]>('GET', `/courses?${query}`)
+})
+</script>
+
+<template>
+  <h1 class="title">{{ t('nav.courses') }}</h1>
+  <div class="card mb-6 grid gap-3 sm:grid-cols-3">
+    <label v-for="[key, group] in ([['subject', 'subjects'], ['level', 'levels']] as const)" :key="key" class="field">
+      {{ t(`teachers.${key}`) }}
+      <select v-model="filters[key]" class="input" @change="reload">
+        <option value="">{{ t('common.all') }}</option>
+        <option v-for="item in store.data[group]" :key="item.code" :value="item.code">{{ text(item) }}</option>
+      </select>
+    </label>
+    <label class="field">
+      {{ t('teachers.language') }}
+      <select v-model="filters.language" class="input" @change="reload">
+        <option value="">{{ t('common.all') }}</option>
+        <option v-for="code in ['ar', 'fr', 'en']" :key="code" :value="code">{{ t(`languages.${code}`) }}</option>
+      </select>
+    </label>
+  </div>
+  <StateBlock :loading="loading" :error="error" :empty="!data?.length" :empty-text="t('courses.empty')">
+    <ul class="grid gap-4 sm:grid-cols-2">
+      <li v-for="course in data" :key="course.id" class="card" :dir="course.language === 'ar' ? 'rtl' : 'ltr'">
+        <RouterLink :to="`/courses/${course.id}`" class="text-lg font-semibold text-brand-700">{{ course.title }}</RouterLink>
+        <p>{{ course.description }}</p>
+        <p class="mt-2 text-sm text-slate-500">
+          {{ label('subjects', course.subject) }} · {{ label('levels', course.level) }} · {{ course.teacher_name }}
+        </p>
+      </li>
+    </ul>
+  </StateBlock>
+</template>

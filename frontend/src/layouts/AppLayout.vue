@@ -21,9 +21,9 @@ const admin = [
   ...common,
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/teacher/profile', 'profile'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
-  student: [['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
-  parent: [['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
+  teacher: [['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
+  student: [['/courses', 'courses'], ['/my/courses', 'myCourses'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
+  parent: [['/courses', 'courses'], ['/my/courses', 'myCourses'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
   admin,
   super_admin: admin,
 }
@@ -31,6 +31,7 @@ const links = computed(() =>
   auth.user
     ? menus[auth.user.role]
     : [
+        ['/courses', 'courses'],
         ['/teachers', 'teachers'],
         ['/login', 'login'],
         ['/register', 'register'],

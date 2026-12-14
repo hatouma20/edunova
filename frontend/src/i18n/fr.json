@@ -14,7 +14,10 @@
     "reviewProfiles": "Profils à valider",
     "users": "Utilisateurs",
     "notifications": "Notifications",
-    "account": "Mon compte"
+    "account": "Mon compte",
+    "courses": "Cours",
+    "myCourses": "Ma progression",
+    "teacherCourses": "Mes cours"
   },
   "home": {
     "title": "Bienvenue sur EduNova",
@@ -89,7 +92,9 @@
     "not_cancellable": "Cette séance ne peut plus être modifiée.",
     "not_confirmable": "Cette demande ne peut pas être acceptée.",
     "not_reviewable": "Seule une séance terminée peut être notée.",
-    "already_reviewed": "Cette séance a déjà été notée."
+    "already_reviewed": "Cette séance a déjà été notée.",
+    "course_published": "Retirez d’abord le cours de la publication.",
+    "course_empty": "Ajoutez une leçon avant de publier."
   },
   "teachers": {
     "subject": "Matière",
@@ -180,5 +185,39 @@
     "booking_cancelled": "Séance du {at} annulée.",
     "profile_approved": "Votre profil a été validé.",
     "profile_rejected": "Votre profil a été refusé."
+  },
+  "courses": {
+    "title": "Titre",
+    "description": "Description",
+    "empty": "Aucun cours disponible pour le moment.",
+    "lessons": "Leçons",
+    "enroll": "S’inscrire",
+    "enrolled": "Inscription enregistrée.",
+    "signInToEnroll": "Connectez-vous pour suivre ce cours.",
+    "quiz": "Quiz",
+    "check": "Corriger",
+    "score": "Score : {score}/{total}",
+    "right": "Bonne réponse",
+    "wrong": "À revoir",
+    "back": "Retour au cours",
+    "noProgress": "Aucun cours suivi pour le moment.",
+    "done": "{completed} leçon(s) terminée(s) sur {lessons}",
+    "average": "Moyenne aux quiz : {average} %",
+    "create": "Créer le cours",
+    "draft": "Brouillon",
+    "published": "Publié",
+    "publish": "Publier",
+    "unpublish": "Retirer",
+    "delete": "Supprimer",
+    "addLesson": "Nouvelle leçon",
+    "content": "Contenu de la leçon",
+    "question": "Question",
+    "choices": "Choix (un par ligne)",
+    "answer": "Numéro de la bonne réponse",
+    "explanation": "Explication",
+    "addQuestion": "Ajouter une question",
+    "removeQuestion": "Retirer cette question",
+    "students": "Élèves inscrits",
+    "review": "Relisez et corrigez chaque leçon avant de publier."
   }
 }

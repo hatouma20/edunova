@@ -60,6 +60,28 @@ const pages: RouteRecordRaw[] = [
     component: () => import('./features/account/AccountView.vue'),
     meta: signedIn(),
   },
+  { path: 'courses', component: () => import('./features/courses/CatalogueView.vue') },
+  { path: 'courses/:id', component: () => import('./features/courses/CourseView.vue') },
+  {
+    path: 'lessons/:id',
+    component: () => import('./features/courses/LessonView.vue'),
+    meta: signedIn(),
+  },
+  {
+    path: 'my/courses',
+    component: () => import('./features/courses/ProgressView.vue'),
+    meta: signedIn(['student', 'parent']),
+  },
+  {
+    path: 'teacher/courses',
+    component: () => import('./features/courses/TeacherCoursesView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
+    path: 'teacher/courses/:id',
+    component: () => import('./features/courses/EditorView.vue'),
+    meta: signedIn(['teacher']),
+  },
   { path: ':path(.*)*', component: () => import('./features/home/NotFoundView.vue') },
 ]
 

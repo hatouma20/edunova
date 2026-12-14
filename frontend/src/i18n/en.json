@@ -14,7 +14,10 @@
     "reviewProfiles": "Profiles to review",
     "users": "Users",
     "notifications": "Notifications",
-    "account": "My account"
+    "account": "My account",
+    "courses": "Courses",
+    "myCourses": "Progress",
+    "teacherCourses": "My courses"
   },
   "home": {
     "title": "Welcome to EduNova",
@@ -89,7 +92,9 @@
     "not_cancellable": "This lesson can no longer be changed.",
     "not_confirmable": "This request cannot be accepted.",
     "not_reviewable": "Only finished lessons can be rated.",
-    "already_reviewed": "This lesson has already been rated."
+    "already_reviewed": "This lesson has already been rated.",
+    "course_published": "Unpublish the course first.",
+    "course_empty": "Add a lesson before publishing."
   },
   "teachers": {
     "subject": "Subject",
@@ -180,5 +185,39 @@
     "booking_cancelled": "Lesson on {at} cancelled.",
     "profile_approved": "Your profile has been approved.",
     "profile_rejected": "Your profile has been rejected."
+  },
+  "courses": {
+    "title": "Title",
+    "description": "Description",
+    "empty": "No course available yet.",
+    "lessons": "Lessons",
+    "enroll": "Enrol",
+    "enrolled": "Enrolled.",
+    "signInToEnroll": "Sign in to follow this course.",
+    "quiz": "Quiz",
+    "check": "Check my answers",
+    "score": "Score: {score}/{total}",
+    "right": "Correct",
+    "wrong": "Not quite",
+    "back": "Back to the course",
+    "noProgress": "No course followed yet.",
+    "done": "{completed} of {lessons} lesson(s) completed",
+    "average": "Quiz average: {average}%",
+    "create": "Create the course",
+    "draft": "Draft",
+    "published": "Published",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "delete": "Delete",
+    "addLesson": "New lesson",
+    "content": "Lesson content",
+    "question": "Question",
+    "choices": "Choices (one per line)",
+    "answer": "Number of the right choice",
+    "explanation": "Explanation",
+    "addQuestion": "Add a question",
+    "removeQuestion": "Remove this question",
+    "students": "Enrolled students",
+    "review": "Read and correct every lesson before publishing."
   }
 }

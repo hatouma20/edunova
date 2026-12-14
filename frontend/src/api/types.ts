@@ -64,3 +64,25 @@ export interface Booking {
   student_name: string
   reviewed: boolean
 }
+
+export interface Course {
+  id: string
+  title: string
+  description: string
+  subject: string
+  level: string
+  language: 'ar' | 'fr' | 'en'
+  status: 'draft' | 'published'
+  teacher_name: string
+  lessons: { id: string; title: string }[]
+}
+
+export interface Progress {
+  course_id: string
+  title: string
+  student_id: string
+  student_name: string
+  lessons: number
+  completed: number
+  average: number | null
+}
