@@ -19,5 +19,6 @@ alors les tests dans le conteneur.
 
 Frontend : `cd frontend && npm test && npm run typecheck && npm run lint && npm run build`
 
-Les tests marqués `integration` utilisent la base de développement en lecture seule (`SELECT 1`).
-Une base de test isolée arrivera avec les premières tables (lot 2). Pas encore de tests E2E ni de CI.
+Les tests du backend créent et vident une base séparée `edunova_test` ; la base de développement
+n'est pas touchée. Les parcours dans le navigateur ont été vérifiés à la demande, mais ne sont pas
+encore automatisés (ni CI).

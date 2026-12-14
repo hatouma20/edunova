@@ -1,24 +1,27 @@
 # Architecture
 
-Monolithe modulaire sur un seul VPS. Ce document distingue ce qui existe de ce qui est prévu.
+Monolithe modulaire destiné à un seul VPS.
 
 ## En place
-- `backend/` : FastAPI. `app/core` (configuration, base, erreurs), `app/modules/<domaine>`.
-- `frontend/` : Vue 3 et TypeScript. `layouts/`, `features/<domaine>`, `components/`, `i18n/`.
+- `backend/app/core` : configuration, base, erreurs, sécurité, limitation de débit.
+- `backend/app/modules/` : `users`, `catalog`, `teachers`, `booking`, `courses`, `notifications`,
+  `health`.
+- `frontend/src` : `features/<domaine>`, `components`, `stores` (Pinia), `lib`, `api`, `i18n`.
 - PostgreSQL 16, source de vérité ; schéma géré par Alembic.
-- `compose.yaml` : développement uniquement (`db`, `backend`). Le frontend tourne sur le poste.
+- `compose.yaml` : développement uniquement. Le frontend tourne sur le poste.
 
 ## Conventions
-- API sous `/api/v1` ; documentation OpenAPI sur `/api/docs`.
-- Erreurs : `{"error": {"code": "...", "message": "..."}}`.
-- Configuration par variables d'environnement, aucune adresse codée en dur.
-- Un layout par portail, déclaré comme route parente dans `frontend/src/router.ts`.
+- API sous `/api/v1`, documentée sur `/api/docs`.
+- Erreurs : `{"error": {"code": "...", "message": "...", "fields": []}}` ; le frontend traduit `code`.
+- Prix en millimes (entiers). Dates stockées en UTC, affichées à l'heure de Tunis.
+- Traductions : `frontend/src/i18n/{ar,fr,en}.json`, mêmes clés (vérifié par un test).
 
 ## Décisions
-- Pas d'organisations (écoles, centres) en V1 : enseignants indépendants (validé le 2026-12-14).
-- Pas de Redis en V1 : sessions et file de tâches iront dans PostgreSQL.
-- En production, Nginx servira le frontend compilé (pas de conteneur frontend).
+- Pas d'organisations (écoles, centres) en V1.
+- Pas de Redis : sessions dans PostgreSQL. Le compteur de tentatives est en mémoire (un processus).
+- Un seul layout avec une navigation propre à chaque rôle ; à scinder si les portails divergent.
+- Référentiel scolaire dans le code (`modules/catalog/data.py`), pas en base.
+- Correction des quiz par le code, jamais par une IA.
 
 ## Prévu, non réalisé
-Authentification et rôles, modules métier, worker, stockage de fichiers, IA locale (Ollama derrière
-une interface interne), Nginx et HTTPS.
+Worker, stockage de fichiers, IA locale (Ollama derrière une interface interne), Nginx et HTTPS.

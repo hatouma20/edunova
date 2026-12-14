@@ -1,0 +1,29 @@
+# Sécurité
+
+## En place
+- Mots de passe Argon2id (10 caractères minimum).
+- Sessions côté serveur ; cookie `HttpOnly`, `SameSite=Lax`, `Secure` sauf en développement.
+  Seule l'empreinte du jeton est stockée.
+- Jeton CSRF exigé sur toute modification authentifiée.
+- Rôle et propriété vérifiés par le serveur ; la ressource d'autrui répond 404.
+- Limitation des tentatives de connexion et des inscriptions.
+- Journal d'audit des actions sensibles. Secrets dans `.env`, hors de Git.
+- Contenus affichés en texte brut ; liens vidéo en `https` uniquement.
+
+## Mineurs
+- Un élève de moins de 18 ans est créé par son parent, sans e-mail.
+- Il ne peut pas réserver ; les avis sont publiés sans nom d'auteur.
+
+## Limites connues (à traiter avant la mise en ligne)
+- La date de naissance et le lien de parenté sont déclaratifs, et aucun e-mail n'est vérifié.
+- Aucune récupération de mot de passe pour un adulte.
+- Les cours d'un enseignant validé sont publiés sans relecture par un administrateur.
+- Compteurs de tentatives en mémoire ; derrière un proxy, activer `--proxy-headers`.
+- Pas de suppression ni d'export de compte par l'utilisateur.
+- Aucun audit de sécurité indépendant.
+
+## Droit tunisien — à vérifier avec un juriste
+La loi organique n° 2004-63 sur les données personnelles semble exiger, pour un enfant, le
+consentement du tuteur **et l'autorisation du juge de la famille** (article 28, d'après une source de
+presse : texte officiel non vérifié), et prévoit des sanctions pénales. Aucune conformité n'est
+revendiquée. Consulter un juriste et l'INPDP avant d'ouvrir la plateforme à des mineurs.

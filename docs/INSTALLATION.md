@@ -14,6 +14,18 @@ cd frontend && npm ci && npm run dev
 
 Arrêt : `docker compose stop`. Les données restent dans le volume `edunova_db_data`.
 
+## Premiers comptes
+
+```bash
+docker compose exec backend python -m app.cli create-admin <email> "<nom>"
+# Après l'inscription d'un enseignant : ajouter les cours de départ, en brouillon
+docker compose exec backend python -m app.cli load-samples <email-enseignant>
+```
+
+Les cours de départ (mathématiques et éveil scientifique en arabe, français) sont des brouillons : un
+enseignant doit les relire avant publication. Le référentiel des niveaux et matières est à vérifier
+contre les programmes officiels.
+
 ## Dépendances du backend
 Les versions sont figées dans `backend/requirements.lock`. Pour les mettre à jour : supprimer le
 fichier, reconstruire, puis le régénérer et relancer les tests.

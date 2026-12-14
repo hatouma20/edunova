@@ -1,19 +1,18 @@
 # EduNova
 
-Plateforme éducative SaaS pour les élèves, les enseignants et les parents : mise en relation et réservation de cours, apprentissage en ligne et assistance pédagogique par une IA exécutée localement.
+Plateforme éducative pour les élèves, les parents et les enseignants en Tunisie, en arabe, français et
+anglais. Elle est **en développement : ne pas l'utiliser avec de vraies données**.
 
-## État du projet
+## Disponible
+- Comptes élève, parent, enseignant, administrateur ; un mineur est inscrit par son parent.
+- Profils enseignants validés par un administrateur, recherche, créneaux, réservations, avis.
+- Cours, leçons, quiz corrigés automatiquement, suivi de la progression.
+- Notifications internes, référentiel scolaire tunisien, affichage de droite à gauche.
 
-Socle technique en place (API, base de données, interface FR/EN). **Aucune fonctionnalité métier n'est encore implémentée.**
+## Non disponible
+Envoi d'e-mails, paiements, fichiers et photos, devoirs, examens, certificats, jeux, académies,
+assistant IA, configuration de production.
 
-## Démarrer
-
-Voir [l'installation](docs/INSTALLATION.md), [l'architecture](docs/ARCHITECTURE.md) et [les tests](docs/TESTING.md).
-
-## Cible technique
-
-- Frontend : Vue 3, TypeScript, Vite, Tailwind CSS
-- Backend : Python, FastAPI, SQLAlchemy, Alembic
-- Base de données : PostgreSQL
-- Déploiement : Docker Compose et Nginx sur un seul VPS Ubuntu, sans GPU
-- IA : un seul modèle local, sans API externe
+## Documentation
+[Installation](docs/INSTALLATION.md) · [Architecture](docs/ARCHITECTURE.md) ·
+[Base de données](docs/DATABASE.md) · [Sécurité](docs/SECURITY.md) · [Tests](docs/TESTING.md)
