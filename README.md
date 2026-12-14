@@ -10,7 +10,7 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.
 - Notifications internes, référentiel scolaire tunisien, affichage de droite à gauche.
-- 13 cours de départ en brouillon, un par niveau (`load-samples`), avec quiz et devoir.
+- 26 cours de départ en brouillon, deux matières par niveau (`load-samples`), avec quiz et devoir.
 
 ## Non disponible
 Envoi d'e-mails, paiements, fichiers et photos, certificats, jeux, académies,
