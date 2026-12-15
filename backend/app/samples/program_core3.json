@@ -115742,5 +115742,1097 @@
     "جملتان وإعراب. التنقيط: كل جملة (3)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s1",
+  "g": "ar",
+  "t": "التعبير الكتابي: التلخيص والتعليق",
+  "d": "تلخيص نص والتعليق عليه.",
+  "lessons": [
+   [
+    "التلخيص",
+    "نقرأ النص ونستخرج أفكاره الرئيسة ونعيد صياغتها بإيجاز بأسلوبنا من غير تحريف ولا زيادة. يبلغ الملخص نحو ثلث النص ويحافظ على ترتيب الأفكار.",
+    [
+     [
+      "الملخص يحافظ على:",
+      [
+       "الأفكار الرئيسة وترتيبها",
+       "الأمثلة كلها",
+       "رأي الملخص فقط"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "طوله نحو:",
+      [
+       "ثلث النص",
+       "ضعفه",
+       "كلمة"
+      ],
+      0,
+      "حجم."
+     ]
+    ]
+   ],
+   [
+    "التعليق",
+    "التعليق إبداء الرأي في ما ورد في النص مع التعليل: نوافق أو نخالف ثم نقدم أدلة وأمثلة. ونفرق بين التلخيص (أمانة) والتعليق (رأي شخصي).",
+    [
+     [
+      "في التعليق نقدم:",
+      [
+       "رأيًا معللًا",
+       "نسخًا",
+       "صمتًا"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "التلخيص يقوم على:",
+      [
+       "الأمانة",
+       "الرأي",
+       "التخمين"
+      ],
+      0,
+      "فرق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نعلق بعد:",
+     [
+      "فهم النص",
+      "إغفاله",
+      "نسخه"
+     ],
+     0,
+     "ترتيب."
+    ],
+    [
+     "لا نخلط بين:",
+     [
+      "الملخص والتعليق",
+      "الكلمة والحرف",
+      "الفعل والاسم"
+     ],
+     0,
+     "تنبيه."
+    ]
+   ],
+   [
+    "لخص فقرة من ثلاثة أسطر في سطر واحد ثم علق عليها بسطرين.",
+    "ملخص وتعليق. التنقيط: الملخص (3)، التعليق (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Le récit d'aventure et le roman policier",
+  "d": "Reconnaître les codes de genre.",
+  "lessons": [
+   [
+    "Le roman d'aventure",
+    "Le roman d'aventure place le héros dans des voyages, des dangers et des découvertes, avec rebondissements. Le schéma suit : départ, obstacles, victoire. Jules Verne et Stevenson en sont des maîtres.",
+    [
+     [
+      "Le héros d'aventure affronte :",
+      [
+       "des dangers et des épreuves",
+       "uniquement la routine",
+       "aucun obstacle"
+      ],
+      0,
+      "Caractéristique."
+     ],
+     [
+      "Un auteur d'aventure :",
+      [
+       "Jules Verne",
+       "Molière",
+       "Ronsard"
+      ],
+      0,
+      "Exemple."
+     ]
+    ]
+   ],
+   [
+    "Le roman policier",
+    "Le roman policier repose sur une énigme, une enquête et la découverte du coupable. On y trouve un détective, un crime, des indices, des suspects et un suspense. La logique et la déduction guident l'enquête.",
+    [
+     [
+      "Un indice sert à :",
+      [
+       "mener l'enquête",
+       "décorer",
+       "divertir seulement"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Le suspense crée :",
+      [
+       "l'attente et la tension",
+       "l'ennui",
+       "la clarté totale"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un suspect est :",
+     [
+      "une personne soupçonnée",
+      "le détective",
+      "le lecteur"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Le dénouement policier :",
+     [
+      "révèle le coupable",
+      "cache le coupable",
+      "supprime l'intrigue"
+     ],
+     0,
+     "Fin."
+    ]
+   ],
+   [
+    "Écris le début d'une enquête policière (10 lignes) avec crime, indice et suspect.",
+    "Crime, indice, suspect, suspense. Barème : éléments (4), style (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Narrative tenses and storytelling",
+  "d": "Tell a story with a variety of tenses.",
+  "lessons": [
+   [
+    "Past simple, continuous and perfect",
+    "Use the past simple for main events (He opened the door), the past continuous for background (It was raining), and the past perfect for earlier events (She had left). These tenses make a story clear.",
+    [
+     [
+      "Background action:",
+      [
+       "It was raining.",
+       "It rained yesterday only.",
+       "It will rain."
+      ],
+      0,
+      "Past continuous."
+     ],
+     [
+      "An earlier event:",
+      [
+       "She had left.",
+       "She leaves.",
+       "She will leave."
+      ],
+      0,
+      "Past perfect."
+     ]
+    ]
+   ],
+   [
+    "Story structure",
+    "A story has an opening (who, where, when), a problem, events and a resolution. Use time linkers: suddenly, meanwhile, after that, in the end. Add direct speech to make it lively.",
+    [
+     [
+      "'Suddenly' signals:",
+      [
+       "an unexpected event",
+       "a habit",
+       "the future"
+      ],
+      0,
+      "Linker."
+     ],
+     [
+      "A story ends with:",
+      [
+       "a resolution",
+       "a new problem only",
+       "no ending"
+      ],
+      0,
+      "Structure."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "'Meanwhile' means:",
+     [
+      "at the same time",
+      "never",
+      "in the future"
+     ],
+     0,
+     "Meaning."
+    ],
+    [
+     "Direct speech uses:",
+     [
+      "quotation marks",
+      "no punctuation",
+      "brackets only"
+     ],
+     0,
+     "Punctuation."
+    ]
+   ],
+   [
+    "Write a story of ten lines starting with 'It was a stormy night...' using three narrative tenses.",
+    "Structure, tenses, linkers, speech. Marking: structure (3), grammar (3), creativity (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s1",
+  "g": "fr",
+  "t": "L'optique géométrique : réflexion et réfraction",
+  "d": "Appliquer les lois de Snell-Descartes.",
+  "lessons": [
+   [
+    "Réflexion",
+    "Un rayon lumineux qui rencontre un miroir est réfléchi : l'angle de réflexion est égal à l'angle d'incidence (i = r), mesurés par rapport à la normale. L'image dans un miroir plan est symétrique de l'objet.",
+    [
+     [
+      "Angle d'incidence 35° : angle de réflexion =",
+      [
+       "35°",
+       "55°",
+       "70°"
+      ],
+      0,
+      "i = r."
+     ],
+     [
+      "L'image dans un miroir plan est :",
+      [
+       "virtuelle et symétrique",
+       "réelle et agrandie",
+       "inversée seulement"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Réfraction",
+    "En passant d'un milieu à un autre, la lumière change de direction : n₁ sin i₁ = n₂ sin i₂. L'indice de l'air est 1, celui de l'eau 1,33. Un rayon passant de l'air à l'eau se rapproche de la normale.",
+    [
+     [
+      "n(eau) ≈",
+      [
+       "1,33",
+       "1",
+       "2,5"
+      ],
+      0,
+      "Valeur."
+     ],
+     [
+      "Air → eau : le rayon :",
+      [
+       "se rapproche de la normale",
+       "s'en éloigne",
+       "ne change pas"
+      ],
+      0,
+      "Sens."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le phénomène de la fibre optique utilise :",
+     [
+      "la réflexion totale",
+      "la diffusion",
+      "l'absorption"
+     ],
+     0,
+     "Principe."
+    ],
+    [
+     "L'indice de réfraction est toujours :",
+     [
+      "supérieur ou égal à 1",
+      "inférieur à 1",
+      "négatif"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Un rayon passe de l'air (n = 1) à un verre (n = 1,5) avec un angle d'incidence de 30°. Calcule sin r.",
+    "sin r = sin 30° ÷ 1,5 = 0,333. Barème : relation (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les statistiques descriptives : quartiles et boîte à moustaches",
+  "d": "Résumer une série par quartiles.",
+  "lessons": [
+   [
+    "Médiane et quartiles",
+    "Pour une série ordonnée, la médiane partage en deux effectifs égaux ; le premier quartile Q₁ a 25 % des valeurs en dessous, le troisième Q₃ en a 75 %. L'écart interquartile vaut Q₃ − Q₁. Pour 2, 4, 6, 8, 10, 12, 14 : médiane 8, Q₁ = 4, Q₃ = 12.",
+    [
+     [
+      "Série 2, 4, 6, 8, 10, 12, 14 : médiane =",
+      [
+       "8",
+       "6",
+       "10"
+      ],
+      0,
+      "Valeur centrale."
+     ],
+     [
+      "Écart interquartile avec Q₁ = 4, Q₃ = 12 :",
+      [
+       "8",
+       "16",
+       "4"
+      ],
+      0,
+      "⁦12 − 4⁩."
+     ]
+    ]
+   ],
+   [
+    "Boîte à moustaches",
+    "La boîte à moustaches représente minimum, Q₁, médiane, Q₃ et maximum. Elle permet de comparer deux séries et de repérer la dispersion. Une boîte large indique une grande dispersion.",
+    [
+     [
+      "Une boîte large indique :",
+      [
+       "une grande dispersion",
+       "une petite dispersion",
+       "aucune valeur"
+      ],
+      0,
+      "Lecture."
+     ],
+     [
+      "La boîte contient :",
+      [
+       "50 % des valeurs",
+       "100 % des valeurs",
+       "10 % des valeurs"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Q₁ concerne :",
+     [
+      "25 % des valeurs en dessous",
+      "75 % en dessous",
+      "la moyenne"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "L'étendue vaut :",
+     [
+      "max − min",
+      "Q₃ − Q₁",
+      "moyenne − médiane"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Pour la série 5, 7, 8, 9, 12, 14, 15, calcule médiane, quartiles et écart interquartile.",
+    "Médiane 9, Q₁ 7, Q₃ 14, écart 7. Barème : médiane (2), quartiles (2), écart (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "ar",
+  "t": "التكاثر والإنجاب: الهرمونات والدورة",
+  "d": "فهم تنظيم الدورة النسائية والتكاثر.",
+  "lessons": [
+   [
+    "الأجهزة التناسلية",
+    "يتكون الجهاز التناسلي الذكري من الخصيتين اللتين تنتجان النطاف، والأنثوي من المبيضين اللذين ينتجان البويضات والرحم. ينتج الجهازان هرمونات جنسية كالتستوستيرون والأستروجين والبروجسترون.",
+    [
+     [
+      "تنتج الخصيتان:",
+      [
+       "النطاف",
+       "البويضات",
+       "الأنسولين"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "تنتج المبايض:",
+      [
+       "البويضات",
+       "النطاف",
+       "الصفراء"
+      ],
+      0,
+      "وظيفة."
+     ]
+    ]
+   ],
+   [
+    "الدورة الجنسية",
+    "تدوم الدورة عند المرأة نحو ⁦28⁩ يومًا، وتتم فيها الإباضة في منتصفها تقريبًا، ثم يتهيأ الرحم لاستقبال بيضة ملقحة وإلا حدثت العادة الشهرية. وتتحكم هرمونات الغدة النخامية والمبيض في هذه الدورة.",
+    [
+     [
+      "تدوم الدورة نحو:",
+      [
+       "28 يومًا",
+       "7 أيام",
+       "100 يوم"
+      ],
+      0,
+      "مدة."
+     ],
+     [
+      "الإباضة تكون:",
+      [
+       "في منتصف الدورة تقريبًا",
+       "في آخرها فقط",
+       "في أولها فقط"
+      ],
+      0,
+      "توقيت."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "تتحكم في الدورة:",
+     [
+      "الهرمونات",
+      "الغذاء وحده",
+      "الصدفة"
+     ],
+     0,
+     "تنظيم."
+    ],
+    [
+     "الرحم يتهيأ لـ:",
+     [
+      "استقبال البيضة الملقحة",
+      "الهضم",
+      "التنفس"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "ارسم مخططًا مبسطًا للدورة الجنسية وبين دور الهرمونات.",
+    "مخطط ودور الهرمونات. التنقيط: المخطط (3)، الدور (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les réseaux locaux et le protocole TCP/IP",
+  "d": "Comprendre l'adressage et le routage.",
+  "lessons": [
+   [
+    "Adresses IP",
+    "Chaque appareil connecté à un réseau possède une adresse IP (ex. 192.168.1.10) formée de quatre nombres de 0 à 255. Le masque de sous-réseau distingue la partie réseau et la partie machine. Le DHCP attribue automatiquement les adresses.",
+    [
+     [
+      "Une adresse IPv4 comporte :",
+      [
+       "quatre nombres de 0 à 255",
+       "six lettres",
+       "deux nombres"
+      ],
+      0,
+      "Format."
+     ],
+     [
+      "Le DHCP :",
+      [
+       "attribue les adresses IP",
+       "chiffre les données",
+       "imprime"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Les protocoles",
+    "TCP/IP est la famille de protocoles d'Internet : IP achemine les paquets, TCP assure un transport fiable, HTTP sert le Web, SMTP envoie les messages, DNS traduit les noms. Le routeur choisit le meilleur chemin.",
+    [
+     [
+      "Le protocole du Web :",
+      [
+       "HTTP",
+       "SMTP",
+       "DNS"
+      ],
+      0,
+      "Protocole."
+     ],
+     [
+      "TCP assure :",
+      [
+       "un transport fiable",
+       "la traduction des noms",
+       "le chiffrement seul"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une adresse IP privée :",
+     [
+      "192.168.x.x",
+      "8.8.8.8",
+      "256.1.1.1"
+     ],
+     0,
+     "Plage."
+    ],
+    [
+     "Un paquet est :",
+     [
+      "un morceau de message",
+      "un virus",
+      "un câble"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Explique ce qui se passe quand tu saisis une adresse dans ton navigateur (DNS, IP, TCP, HTTP).",
+    "Quatre étapes. Barème : 1,5 par étape."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les matériaux composites et le développement durable",
+  "d": "Comparer matériaux et impact environnemental.",
+  "lessons": [
+   [
+    "Composites",
+    "Un matériau composite associe deux composants qui se complètent : la fibre de verre ou de carbone (résistance) et la résine (liant). Il est léger, résistant et résiste à la corrosion : on l'emploie pour les bateaux, avions et vélos.",
+    [
+     [
+      "Un composite associe :",
+      [
+       "plusieurs composants",
+       "un seul métal",
+       "de l'eau et de l'air"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Atout d'un composite :",
+      [
+       "léger et résistant",
+       "lourd et fragile",
+       "toujours cher"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Impact environnemental",
+    "On évalue l'impact d'un matériau sur tout son cycle de vie : extraction, fabrication, usage, recyclage. Les composites sont difficiles à recycler ; le choix doit équilibrer performance et environnement. L'écoconception vise à réduire l'impact.",
+    [
+     [
+      "Le cycle de vie comprend :",
+      [
+       "extraction à recyclage",
+       "seulement la vente",
+       "seulement l'usage"
+      ],
+      0,
+      "Étapes."
+     ],
+     [
+      "L'écoconception cherche à :",
+      [
+       "réduire l'impact",
+       "augmenter les déchets",
+       "supprimer le produit"
+      ],
+      0,
+      "Objectif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un matériau recyclable :",
+     [
+      "peut être réutilisé",
+      "est toujours jeté",
+      "est dangereux"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Le bois est :",
+     [
+      "renouvelable",
+      "fossile",
+      "synthétique"
+     ],
+     0,
+     "Nature."
+    ]
+   ],
+   [
+    "Compare l'acier et un composite carbone pour un cadre de vélo selon trois critères.",
+    "Trois critères comparés. Barème : 2 points par critère."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "g": "ar",
+  "t": "الاستعمار الفرنسي في تونس: الاقتصاد والمجتمع",
+  "d": "تحليل آثار الحماية على تونس.",
+  "lessons": [
+   [
+    "الاقتصاد الاستعماري",
+    "فرضت فرنسا الحماية على تونس سنة ⁦1881⁩ وركزت اقتصادها على خدمة مصالحها: استحواذ المعمرين على الأراضي الخصبة، واستغلال المناجم (الفسفاط)، وبناء سكك الحديد والموانئ لنقل الثروات.",
+    [
+     [
+      "فُرضت الحماية سنة:",
+      [
+       "1881",
+       "1956",
+       "1930"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "استغل الاستعمار:",
+      [
+       "الفسفاط والأراضي",
+       "الأشجار المنزلية فقط",
+       "الكتب"
+      ],
+      0,
+      "ثروات."
+     ]
+    ]
+   ],
+   [
+    "المجتمع والمقاومة",
+    "فقدت فئات واسعة من الفلاحين أراضيها وهاجرت إلى المدن، وتفاوت التعليم بين التونسيين والأوروبيين. ورد التونسيون بالمقاومة الشعبية والعمل السياسي والنقابي حتى نيل الاستقلال.",
+    [
+     [
+      "من آثار الاستعمار الاجتماعية:",
+      [
+       "فقدان الفلاحين أراضيهم",
+       "تحسن حال الجميع",
+       "غياب الفوارق"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "ردة الفعل التونسية:",
+      [
+       "مقاومة وعمل سياسي",
+       "قبول مطلق",
+       "هجرة جماعية"
+      ],
+      0,
+      "رد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المعمرون هم:",
+     [
+      "المستوطنون الأوروبيون",
+      "أبناء الأرض",
+      "التجار التونسيون"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "سكك الحديد بُنيت لـ:",
+     [
+      "نقل الثروات",
+      "لعب الأطفال",
+      "رفاهية السكان فقط"
+     ],
+     0,
+     "غاية."
+    ]
+   ],
+   [
+    "حلل آثار الحماية الفرنسية على الاقتصاد والمجتمع في تونس.",
+    "آثار اقتصادية واجتماعية. التنقيط: الاقتصادية (3)، الاجتماعية (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "La monnaie, les banques et le crédit",
+  "d": "Comprendre le rôle des banques.",
+  "lessons": [
+   [
+    "La monnaie",
+    "La monnaie est un instrument d'échange, une unité de compte et une réserve de valeur. Elle remplace le troc. Elle peut être fiduciaire (billets), scripturale (comptes bancaires) ou électronique.",
+    [
+     [
+      "Fonction de la monnaie :",
+      [
+       "instrument d'échange",
+       "produit alimentaire",
+       "machine"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "La monnaie scripturale :",
+      [
+       "écriture sur compte",
+       "billet de banque",
+       "pièce métallique"
+      ],
+      0,
+      "Forme."
+     ]
+    ]
+   ],
+   [
+    "Les banques et le crédit",
+    "Les banques collectent l'épargne et accordent des crédits aux ménages et aux entreprises en percevant des intérêts. La banque centrale émet la monnaie et fixe les taux directeurs. Un crédit finance un achat ou un investissement mais doit être remboursé.",
+    [
+     [
+      "Une banque perçoit :",
+      [
+       "des intérêts sur les crédits",
+       "des impôts",
+       "des salaires seulement"
+      ],
+      0,
+      "Revenu."
+     ],
+     [
+      "La banque centrale :",
+      [
+       "fixe les taux directeurs",
+       "vend des produits",
+       "paye les salaires privés"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un crédit de 5 000 D à 8 % sur 1 an coûte :",
+     [
+      "400 D d'intérêts",
+      "40 D",
+      "4 000 D"
+     ],
+     0,
+     "⁦5000 × 8 ÷ 100⁩."
+    ],
+    [
+     "L'épargne est :",
+     [
+      "la part du revenu non consommée",
+      "la dépense totale",
+      "la dette"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Explique par un schéma le rôle d'une banque entre épargnants et emprunteurs.",
+    "Collecte, crédit, intérêts. Barème : 2 points par maillon."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "العمل عبادة وضوابط الكسب الحلال",
+  "d": "فهم قيمة العمل في الإسلام.",
+  "lessons": [
+   [
+    "قيمة العمل",
+    "حث الإسلام على العمل والكسب الحلال وجعله عبادة. قال تعالى: ﴿فإذا قضيت الصلاة فانتشروا في الأرض وابتغوا من فضل الله﴾. وقال النبي: «ما أكل أحد طعامًا قط خيرًا من أن يأكل من عمل يده».",
+    [
+     [
+      "العمل في الإسلام:",
+      [
+       "عبادة",
+       "عيب",
+       "ترف"
+      ],
+      0,
+      "قيمة."
+     ],
+     [
+      "خير الطعام:",
+      [
+       "من عمل اليد",
+       "من التسول",
+       "من الغش"
+      ],
+      0,
+      "حديث."
+     ]
+    ]
+   ],
+   [
+    "ضوابط الكسب",
+    "يجب أن يكون الكسب حلالًا بلا غش ولا ربا ولا احتكار ولا رشوة، وأن يؤدي صاحبه الحقوق كالزكاة. والتسول بلا حاجة مذموم. وإتقان العمل واجب.",
+    [
+     [
+      "من ضوابط الكسب:",
+      [
+       "الصدق وترك الغش",
+       "الاحتيال",
+       "الرشوة"
+      ],
+      0,
+      "ضابط."
+     ],
+     [
+      "إتقان العمل:",
+      [
+       "واجب",
+       "اختياري فقط",
+       "ممنوع"
+      ],
+      0,
+      "قيمة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الكسب الحرام:",
+     [
+      "الرشوة والغش",
+      "التجارة الصادقة",
+      "الزراعة"
+     ],
+     0,
+     "مثال."
+    ],
+    [
+     "التسول بلا حاجة:",
+     [
+      "مذموم",
+      "محمود",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ]
+   ],
+   [
+    "اشرح بمثالين كيف يجمع المسلم بين العمل والأمانة والصدق.",
+    "مثالان مع شرح. التنقيط: كل مثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "المواطنة الرقمية وأخلاقيات الإنترنت",
+  "d": "استعمال الإنترنت بمسؤولية.",
+  "lessons": [
+   [
+    "حقوق وواجبات رقمية",
+    "للمواطن الرقمي حق حماية معطياته وحرية التعبير في إطار القانون وحق الخصوصية. وعليه واجب احترام الآخرين ورفض التنمر الإلكتروني وعدم نشر الإشاعات واحترام حقوق المؤلف.",
+    [
+     [
+      "من واجبات المواطن الرقمي:",
+      [
+       "احترام الآخرين",
+       "نشر الإشاعات",
+       "التنمر"
+      ],
+      0,
+      "واجب."
+     ],
+     [
+      "حماية المعطيات الشخصية:",
+      [
+       "حق",
+       "ترف",
+       "ممنوعة"
+      ],
+      0,
+      "حق."
+     ]
+    ]
+   ],
+   [
+    "الأمن والوعي",
+    "نحمي حساباتنا بكلمات سر قوية ولا نشاركها، ونتحقق من مصدر الرسائل، ونتجنب الروابط المشبوهة. ونبلغ عن المحتوى المسيء. والاستعمال المفرط للشاشات يضر الصحة والدراسة.",
+    [
+     [
+      "كلمة السر القوية:",
+      [
+       "طويلة ومتنوعة",
+       "قصيرة وبسيطة",
+       "تُشارك مع الجميع"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "التنمر الإلكتروني:",
+      [
+       "سلوك مرفوض",
+       "مباح",
+       "مزاح محمود"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نبلغ عن:",
+     [
+      "المحتوى المسيء",
+      "الأخبار الصادقة",
+      "الكتب"
+     ],
+     0,
+     "سلوك."
+    ],
+    [
+     "الإفراط في الشاشات:",
+     [
+      "يضر الصحة",
+      "يفيد دائمًا",
+      "لا أثر له"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "ضع ميثاقًا من خمسة مبادئ لاستعمال الشبكات الاجتماعية في معهدك.",
+    "خمسة مبادئ. التنقيط: كل مبدأ (1,2)."
+   ]
+  ]
  }
 ]
