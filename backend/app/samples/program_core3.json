@@ -70908,5 +70908,1752 @@
     "Hook, thesis, restated thesis, closing thought. Marking: introduction (3), conclusion (3)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Le produit scalaire dans le plan",
+  "d": "Calculer un produit scalaire et l'utiliser pour les angles.",
+  "lessons": [
+   [
+    "Définition",
+    "u·v = ‖u‖ ‖v‖ cos θ. En coordonnées, u(a ; b) et v(c ; d) : u·v = a c + b d. Deux vecteurs sont orthogonaux si et seulement si u·v = 0.",
+    [
+     [
+      "(2 ; 3)·(1 ; 4) =",
+      [
+       "14",
+       "11",
+       "10"
+      ],
+      0,
+      "⁦2 × 1 + 3 × 4⁩."
+     ],
+     [
+      "(1 ; 2)·(2 ; −1) =",
+      [
+       "0",
+       "4",
+       "−4"
+      ],
+      0,
+      "⁦2 − 2⁩."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "Le produit scalaire sert à calculer des angles (cos θ = u·v ÷ (‖u‖ ‖v‖)), à vérifier une orthogonalité et à calculer des longueurs : ‖u‖² = u·u.",
+    [
+     [
+      "u·v = 0 signifie :",
+      [
+       "u et v orthogonaux",
+       "u = v",
+       "u parallèle à v"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "‖(3 ; 4)‖ =",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√(9 + 16)⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "u·u =",
+     [
+      "‖u‖²",
+      "0",
+      "2u"
+     ],
+     0,
+     "norme."
+    ],
+    [
+     "(1 ; 1)·(−1 ; 1) =",
+     [
+      "0",
+      "2",
+      "−2"
+     ],
+     0,
+     "⁦−1 + 1⁩."
+    ]
+   ],
+   [
+    "Montre que les vecteurs (3 ; 2) et (−2 ; 3) sont orthogonaux.",
+    "(3)(−2) + (2)(3) = 0 donc orthogonaux. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les isométries du plan : translation, rotation et symétrie",
+  "d": "Reconnaître et composer des isométries.",
+  "lessons": [
+   [
+    "Les isométries",
+    "Une isométrie conserve les distances. Les principales : translation (vecteur), symétrie axiale (axe), symétrie centrale (centre), rotation (centre et angle). Elles conservent aussi les angles et les aires.",
+    [
+     [
+      "Une isométrie conserve :",
+      [
+       "les distances",
+       "la couleur seulement",
+       "le sens des vecteurs toujours"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Une symétrie centrale est une rotation d'angle :",
+      [
+       "180°",
+       "90°",
+       "45°"
+      ],
+      0,
+      "demi-tour."
+     ]
+    ]
+   ],
+   [
+    "Image d'un point",
+    "Dans un repère, la translation de vecteur (a ; b) envoie M(x ; y) sur M'(x + a ; y + b). La symétrie par rapport à l'origine envoie M(x ; y) sur M'(−x ; −y).",
+    [
+     [
+      "Translation (2 ; 1) : image de (1 ; 1) :",
+      [
+       "(3 ; 2)",
+       "(2 ; 1)",
+       "(−1 ; 0)"
+      ],
+      0,
+      "⁦1 + 2, 1 + 1⁩."
+     ],
+     [
+      "Symétrie centrale en O : image de (3 ; −2) :",
+      [
+       "(−3 ; 2)",
+       "(3 ; 2)",
+       "(−3 ; −2)"
+      ],
+      0,
+      "signes opposés."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une rotation d'angle 0° est :",
+     [
+      "l'identité",
+      "une symétrie",
+      "une translation non nulle"
+     ],
+     0,
+     "cas particulier."
+    ],
+    [
+     "La composée de deux translations est :",
+     [
+      "une translation",
+      "une rotation",
+      "une symétrie"
+     ],
+     0,
+     "propriété."
+    ]
+   ],
+   [
+    "Donne l'image du point A(2 ; 5) par la translation de vecteur (−3 ; 1), puis par la symétrie centrale de centre O.",
+    "(−1 ; 6) puis (−2 ; −5). Barème : chaque image (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Le travail et l'énergie cinétique",
+  "d": "Calculer un travail et appliquer le théorème de l'énergie cinétique.",
+  "lessons": [
+   [
+    "Le travail d'une force",
+    "Le travail d'une force constante W = F d cos α, en joules. Il est moteur si 0 ≤ α < 90°, résistant si α > 90°, nul si α = 90°. Le poids travaille W = m g h lors d'une descente de hauteur h.",
+    [
+     [
+      "F = 10 N, d = 5 m, α = 0° : W =",
+      [
+       "50 J",
+       "15 J",
+       "2 J"
+      ],
+      0,
+      "⁦10 × 5⁩."
+     ],
+     [
+      "Une force perpendiculaire au déplacement :",
+      [
+       "travail nul",
+       "travail maximal",
+       "travail résistant"
+      ],
+      0,
+      "cos 90° = 0."
+     ]
+    ]
+   ],
+   [
+    "Énergie cinétique",
+    "Ec = ½ m v². Théorème : la variation d'énergie cinétique égale la somme des travaux des forces : ΔEc = ΣW. Si ΣW > 0 la vitesse augmente.",
+    [
+     [
+      "m = 2 kg, v = 4 m/s : Ec =",
+      [
+       "16 J",
+       "8 J",
+       "32 J"
+      ],
+      0,
+      "⁦½ × 2 × 16⁩."
+     ],
+     [
+      "ΣW > 0 donne :",
+      [
+       "vitesse qui augmente",
+       "vitesse qui diminue",
+       "repos"
+      ],
+      0,
+      "théorème."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'unité du travail :",
+     [
+      "joule",
+      "watt",
+      "newton"
+     ],
+     0,
+     "SI."
+    ],
+    [
+     "Poids de 2 kg, descente de 5 m (g = 10) : W =",
+     [
+      "100 J",
+      "10 J",
+      "50 J"
+     ],
+     0,
+     "⁦2 × 10 × 5⁩."
+    ]
+   ],
+   [
+    "Un chariot de 4 kg part du repos et reçoit une force de 20 N sur 3 m dans le sens du mouvement. Calcule sa vitesse finale (sans frottement).",
+    "W = 60 J ; ½ × 4 × v² = 60 donc v² = 30 et v ≈ 5,5 m/s. Barème : travail (2), théorème (2), vitesse (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les protéines : structure et rôles",
+  "d": "Comprendre la diversité des protéines.",
+  "lessons": [
+   [
+    "Structure",
+    "Les protéines sont des chaînes d'acides aminés (20 types) repliées dans l'espace. La séquence des acides aminés, codée par un gène, détermine la forme et la fonction.",
+    [
+     [
+      "Une protéine est formée de :",
+      [
+       "acides aminés",
+       "sucres seulement",
+       "lipides"
+      ],
+      0,
+      "composition."
+     ],
+     [
+      "La séquence est codée par :",
+      [
+       "un gène",
+       "le sang",
+       "un os"
+      ],
+      0,
+      "information."
+     ]
+    ]
+   ],
+   [
+    "Rôles",
+    "Les protéines jouent des rôles très variés : enzymes (catalyse), anticorps (défense), hémoglobine (transport), actine et myosine (contraction), hormones comme l'insuline.",
+    [
+     [
+      "L'hémoglobine :",
+      [
+       "transporte le dioxygène",
+       "digère le sucre",
+       "forme les os"
+      ],
+      0,
+      "rôle."
+     ],
+     [
+      "Une enzyme :",
+      [
+       "accélère une réaction",
+       "stocke l'ADN",
+       "détruit les cellules"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un changement de séquence peut :",
+     [
+      "modifier la fonction",
+      "ne rien changer jamais",
+      "supprimer les gènes"
+     ],
+     0,
+     "mutation."
+    ],
+    [
+     "Les anticorps sont des :",
+     [
+      "protéines",
+      "lipides",
+      "sucres"
+     ],
+     0,
+     "nature."
+    ]
+   ],
+   [
+    "Explique pourquoi une mutation du gène peut rendre une protéine inactive.",
+    "Gène modifié, séquence d'acides aminés différente, forme modifiée, fonction perdue. Barème : chaîne logique (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Dérivation et applications : tangente et variations",
+  "d": "Calculer une dérivée et étudier une fonction.",
+  "lessons": [
+   [
+    "Dérivées",
+    "(xⁿ)' = n xⁿ⁻¹ ; (u + v)' = u' + v' ; (k u)' = k u'. La tangente en a a pour équation y = f'(a)(x − a) + f(a).",
+    [
+     [
+      "(x³ − 2x)' =",
+      [
+       "3x² − 2",
+       "3x² − 2x",
+       "x² − 2"
+      ],
+      0,
+      "règles."
+     ],
+     [
+      "f(x) = x² : tangente en 1 de pente :",
+      [
+       "2",
+       "1",
+       "0"
+      ],
+      0,
+      "f'(1) = 2."
+     ]
+    ]
+   ],
+   [
+    "Variations",
+    "f' > 0 : f croissante ; f' < 0 : f décroissante. Pour f(x) = x² − 4x, f'(x) = 2x − 4 s'annule en 2 : minimum f(2) = −4.",
+    [
+     [
+      "Minimum de x² − 4x :",
+      [
+       "−4",
+       "0",
+       "4"
+      ],
+      0,
+      "⁦4 − 8⁩."
+     ],
+     [
+      "f'(x) = 2x − 4 est négative pour :",
+      [
+       "x < 2",
+       "x > 2",
+       "x = 0 seulement"
+      ],
+      0,
+      "signe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "(5x)' =",
+     [
+      "5",
+      "5x",
+      "x"
+     ],
+     0,
+     "constante."
+    ],
+    [
+     "(x²)' en x = 4 :",
+     [
+      "8",
+      "16",
+      "4"
+     ],
+     0,
+     "2x."
+    ]
+   ],
+   [
+    "Étudie les variations de f(x) = x² − 6x + 5 et donne son minimum.",
+    "f'(x) = 2x − 6, minimum en 3 : f(3) = −4. Barème : dérivée (2), tableau (2), minimum (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les condensateurs : charge et énergie",
+  "d": "Capacité et association de condensateurs.",
+  "lessons": [
+   [
+    "Le condensateur",
+    "Un condensateur est formé de deux armatures séparées par un isolant. Sa capacité C (en farads) relie la charge Q et la tension U : Q = C U.",
+    [
+     [
+      "Q = C U : C = 2 µF, U = 5 V, Q =",
+      [
+       "10 µC",
+       "7 µC",
+       "2,5 µC"
+      ],
+      0,
+      "⁦2 × 5⁩."
+     ],
+     [
+      "L'unité de la capacité :",
+      [
+       "farad",
+       "henry",
+       "ohm"
+      ],
+      0,
+      "SI."
+     ]
+    ]
+   ],
+   [
+    "Énergie et association",
+    "L'énergie stockée E = ½ C U². En parallèle, les capacités s'additionnent ; en série, 1/C = 1/C₁ + 1/C₂.",
+    [
+     [
+      "Deux condensateurs de 3 µF en parallèle :",
+      [
+       "6 µF",
+       "1,5 µF",
+       "3 µF"
+      ],
+      0,
+      "somme."
+     ],
+     [
+      "E pour C = 2 F et U = 3 V :",
+      [
+       "9 J",
+       "6 J",
+       "18 J"
+      ],
+      0,
+      "⁦½ × 2 × 9⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un condensateur chargé stocke :",
+     [
+      "de l'énergie électrique",
+      "de la chaleur seulement",
+      "du son"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "Deux condensateurs de 4 µF en série :",
+     [
+      "2 µF",
+      "8 µF",
+      "4 µF"
+     ],
+     0,
+     "⁦1/C = 1/4 + 1/4⁩."
+    ]
+   ],
+   [
+    "Un condensateur de 100 µF est chargé sous 12 V. Calcule sa charge et son énergie.",
+    "Q = 1,2 mC ; E = 7,2 mJ. Barème : charge (3), énergie (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Pourcentages, indices et taux d'évolution",
+  "d": "Calculer une évolution en pourcentage.",
+  "lessons": [
+   [
+    "Taux d'évolution",
+    "Le taux d'évolution = (valeur finale − valeur initiale) ÷ valeur initiale. De 80 à 100, le taux vaut ⁦20 ÷ 80⁩ = 0,25 soit 25 %. Le coefficient multiplicateur CM = 1 + t.",
+    [
+     [
+      "De 50 à 60 : taux :",
+      [
+       "20 %",
+       "10 %",
+       "16 %"
+      ],
+      0,
+      "⁦10 ÷ 50⁩."
+     ],
+     [
+      "Augmentation de 10 % : CM :",
+      [
+       "1,1",
+       "0,1",
+       "10"
+      ],
+      0,
+      "⁦1 + 0,1⁩."
+     ]
+    ]
+   ],
+   [
+    "Évolutions successives",
+    "Pour deux évolutions successives on multiplie les coefficients : +10 % puis +10 % donne 1,1 × 1,1 = 1,21, soit +21 %, et non +20 %. Un indice base 100 compare une valeur à une référence.",
+    [
+     [
+      "+10 % puis −10 % donne :",
+      [
+       "−1 %",
+       "0 %",
+       "+1 %"
+      ],
+      0,
+      "⁦1,1 × 0,9 = 0,99⁩."
+     ],
+     [
+      "Indice base 100 : de 100 à 130 :",
+      [
+       "+30 %",
+       "+13 %",
+       "+100 %"
+      ],
+      0,
+      "indice."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Baisse de 20 % : CM :",
+     [
+      "0,8",
+      "0,2",
+      "1,2"
+     ],
+     0,
+     "⁦1 − 0,2⁩."
+    ],
+    [
+     "Prix 200 augmente de 5 % :",
+     [
+      "210",
+      "205",
+      "250"
+     ],
+     0,
+     "⁦200 × 1,05⁩."
+    ]
+   ],
+   [
+    "Un prix de 80 dinars augmente de 25 % puis baisse de 20 %. Calcule le prix final et le taux global.",
+    "80 × 1,25 × 0,8 = 80 ; taux global 0 %. Barème : coefficients (2), prix (2), taux (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Les amortissements : principe et calcul",
+  "d": "Comptabiliser la perte de valeur d'un bien.",
+  "lessons": [
+   [
+    "Le principe",
+    "Un bien durable (machine, véhicule) perd de la valeur avec le temps : c'est l'amortissement. On répartit son coût sur sa durée d'utilisation. L'amortissement linéaire = valeur ÷ durée.",
+    [
+     [
+      "Un amortissement traduit :",
+      [
+       "la perte de valeur",
+       "un gain",
+       "un impôt"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Machine de 10 000 sur 5 ans : annuité :",
+      [
+       "2 000",
+       "5 000",
+       "15 000"
+      ],
+      0,
+      "⁦10 000 ÷ 5⁩."
+     ]
+    ]
+   ],
+   [
+    "Dans les comptes",
+    "L'amortissement est une charge de l'exercice et diminue la valeur nette du bien : valeur nette = valeur d'origine − amortissements cumulés. Il réduit donc le résultat.",
+    [
+     [
+      "Après 2 ans (annuité 2 000) valeur nette de 10 000 :",
+      [
+       "6 000",
+       "8 000",
+       "4 000"
+      ],
+      0,
+      "⁦10 000 − 4 000⁩."
+     ],
+     [
+      "L'amortissement est :",
+      [
+       "une charge",
+       "un produit",
+       "un capital"
+      ],
+      0,
+      "nature."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un terrain est généralement :",
+     [
+      "non amortissable",
+      "amorti en 1 an",
+      "une charge"
+     ],
+     0,
+     "règle."
+    ],
+    [
+     "Durée plus longue :",
+     [
+      "annuité plus faible",
+      "annuité plus forte",
+      "sans effet"
+     ],
+     0,
+     "division."
+    ]
+   ],
+   [
+    "Un véhicule de 24 000 dinars est amorti linéairement sur 4 ans. Calcule l'annuité et la valeur nette après 3 ans.",
+    "Annuité 6 000 ; valeur nette 6 000. Barème : annuité (3), valeur nette (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Logique et raisonnement pour l'informatique",
+  "d": "Utiliser les connecteurs logiques et les tables de vérité.",
+  "lessons": [
+   [
+    "Les connecteurs",
+    "Non, et, ou, implication. La proposition « p et q » est vraie si p et q sont vraies. « p ou q » est vraie si l'une au moins est vraie. « non p » inverse la valeur de p.",
+    [
+     [
+      "« Vrai et faux » est :",
+      [
+       "faux",
+       "vrai",
+       "indéterminé"
+      ],
+      0,
+      "table."
+     ],
+     [
+      "« Vrai ou faux » est :",
+      [
+       "vrai",
+       "faux",
+       "indéterminé"
+      ],
+      0,
+      "table."
+     ]
+    ]
+   ],
+   [
+    "Tables de vérité",
+    "Une table de vérité donne la valeur d'une expression pour toutes les valeurs possibles de ses variables. Pour deux variables il y a 4 lignes ; pour trois, 8 lignes.",
+    [
+     [
+      "Lignes pour 3 variables :",
+      [
+       "8",
+       "6",
+       "9"
+      ],
+      0,
+      "⁦2³⁩."
+     ],
+     [
+      "« non (p et q) » est équivalent à :",
+      [
+       "non p ou non q",
+       "p et q",
+       "non p et non q"
+      ],
+      0,
+      "De Morgan."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« p implique q » est fausse quand :",
+     [
+      "p vraie et q fausse",
+      "p fausse",
+      "q vraie"
+     ],
+     0,
+     "règle."
+    ],
+    [
+     "« non (non p) » est :",
+     [
+      "p",
+      "non p",
+      "faux"
+     ],
+     0,
+     "double négation."
+    ]
+   ],
+   [
+    "Construis la table de vérité de « p ou (non q) ».",
+    "Quatre lignes avec les valeurs correctes. Barème : lignes (3), colonnes intermédiaires (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Python : lire et écrire des fichiers texte",
+  "d": "Manipuler des fichiers en Python.",
+  "lessons": [
+   [
+    "Ouvrir et lire",
+    "On ouvre un fichier avec open(nom, mode). Mode 'r' : lecture, 'w' : écriture (efface), 'a' : ajout. On lit avec read() ou en parcourant les lignes. On ferme avec close() ou avec with.",
+    [
+     [
+      "Mode pour ajouter à la fin :",
+      [
+       "'a'",
+       "'r'",
+       "'w'"
+      ],
+      0,
+      "mode."
+     ],
+     [
+      "Mode 'w' :",
+      [
+       "écrit et efface l'ancien contenu",
+       "lit seulement",
+       "ajoute"
+      ],
+      0,
+      "attention."
+     ]
+    ]
+   ],
+   [
+    "Bonnes pratiques",
+    "L'instruction with open(...) as f: ferme automatiquement le fichier. On traite les erreurs (fichier absent) avec try/except. On écrit avec f.write('texte').",
+    [
+     [
+      "with open(...) permet :",
+      [
+       "de fermer automatiquement",
+       "de supprimer le fichier",
+       "d'afficher à l'écran"
+      ],
+      0,
+      "avantage."
+     ],
+     [
+      "Une erreur de fichier absent se gère avec :",
+      [
+       "try/except",
+       "print",
+       "def"
+      ],
+      0,
+      "robustesse."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f.write('a') :",
+     [
+      "écrit dans le fichier",
+      "lit le fichier",
+      "ferme le fichier"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Un fichier texte contient :",
+     [
+      "des caractères",
+      "des pixels uniquement",
+      "des programmes compilés"
+     ],
+     0,
+     "nature."
+    ]
+   ],
+   [
+    "Écris en Python un programme qui lit un fichier notes.txt et affiche le nombre de lignes.",
+    "with open('notes.txt') as f: print(len(f.readlines())). Barème : open (2), lecture (2), affichage (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "المحسنات البديعية في النثر الأدبي",
+  "d": "الجناس والسجع والطباق في النثر.",
+  "lessons": [
+   [
+    "المحسنات",
+    "المحسنات البديعية تزين الكلام وتقوي المعنى: الجناس تشابه اللفظ واختلاف المعنى، والسجع تواطؤ الفواصل على حرف واحد، والطباق جمع الضدين. وتكثر في المقامات والرسائل.",
+    [
+     [
+      "«من جد وجد» فيها:",
+      [
+       "سجع وجناس",
+       "طباق فقط",
+       "تشبيه"
+      ],
+      0,
+      "ملاحظة."
+     ],
+     [
+      "الطباق:",
+      [
+       "الجمع بين الضدين",
+       "تكرار",
+       "حذف"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "تحليل أثرها",
+    "نحلل أثر المحسن في المعنى والإيقاع: السجع يعطي موسيقى والطباق يبرز التناقض والجناس يلفت الانتباه. ولا نكتفي بالتسمية بل نبين الأثر.",
+    [
+     [
+      "لا نكتفي في التحليل بـ:",
+      [
+       "التسمية",
+       "بيان الأثر",
+       "الاستشهاد"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "السجع يعطي النص:",
+      [
+       "إيقاعًا",
+       "غموضًا",
+       "ضعفًا"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«الصدق منجاة والكذب مهواة» فيها:",
+     [
+      "سجع",
+      "نداء",
+      "استفهام"
+     ],
+     0,
+     "فواصل."
+    ],
+    [
+     "المحسنات تكثر في:",
+     [
+      "المقامات",
+      "الأخبار العلمية",
+      "الأرقام"
+     ],
+     0,
+     "فن."
+    ]
+   ],
+   [
+    "مثل لكل من السجع والطباق والجناس بجملة من إنشائك وبين أثرها.",
+    "ثلاث جمل مع الأثر. التنقيط: كل جملة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "f": "letters",
+  "g": "fr",
+  "t": "L'essai : thèse, démonstration et style",
+  "d": "Lire un essai court.",
+  "lessons": [
+   [
+    "L'essai",
+    "L'essai est un texte argumentatif libre où l'auteur expose une réflexion personnelle sur un sujet. Il emploie le « je », des exemples et un style soigné. La thèse est en général annoncée tôt.",
+    [
+     [
+      "Dans un essai, l'auteur :",
+      [
+       "expose une réflexion personnelle",
+       "raconte seulement une action",
+       "écrit un poème"
+      ],
+      0,
+      "genre."
+     ],
+     [
+      "La thèse est :",
+      [
+       "l'idée défendue",
+       "le titre",
+       "la source"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "La démonstration",
+    "L'auteur enchaîne arguments, exemples et objections, puis les réfute ou les nuance. Il utilise les connecteurs logiques et des procédés comme l'ironie, la question rhétorique et la citation.",
+    [
+     [
+      "Une question rhétorique :",
+      [
+       "n'attend pas de réponse",
+       "exige une réponse écrite",
+       "est une erreur"
+      ],
+      0,
+      "procédé."
+     ],
+     [
+      "Réfuter c'est :",
+      [
+       "montrer qu'une objection est fausse",
+       "répéter la thèse",
+       "changer de sujet"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un exemple sert à :",
+     [
+      "illustrer un argument",
+      "remplacer la thèse",
+      "conclure"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "L'ironie consiste à :",
+     [
+      "dire le contraire de ce qu'on pense",
+      "répéter",
+      "citer"
+     ],
+     0,
+     "figure."
+    ]
+   ],
+   [
+    "Résume en quatre lignes la structure d'un essai sur l'importance de la lecture.",
+    "Thèse, arguments, exemples, conclusion. Barème : structure (4), clarté (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "f": "letters",
+  "g": "en",
+  "t": "Reading comprehension strategies",
+  "d": "Skimming, scanning and inferring.",
+  "lessons": [
+   [
+    "Skimming and scanning",
+    "Skimming means reading quickly to get the main idea. Scanning means looking for specific information such as a name, date or number. Read the questions first, then the text.",
+    [
+     [
+      "To find a date quickly we:",
+      [
+       "scan",
+       "skim only",
+       "translate"
+      ],
+      0,
+      "strategy."
+     ],
+     [
+      "Skimming gives:",
+      [
+       "the main idea",
+       "every detail",
+       "the author's address"
+      ],
+      0,
+      "purpose."
+     ]
+    ]
+   ],
+   [
+    "Inferring and vocabulary",
+    "To infer is to understand what is not stated directly, using clues in the text. For unknown words, use context, word parts (prefix, suffix) and similar words in your own language.",
+    [
+     [
+      "An inference is:",
+      [
+       "a conclusion from clues",
+       "a copied sentence",
+       "a translation"
+      ],
+      0,
+      "definition."
+     ],
+     [
+      "\"Unhappy\" has the prefix:",
+      [
+       "un-",
+       "-ppy",
+       "hap-"
+      ],
+      0,
+      "word parts."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Before reading a text we should:",
+     [
+      "read the questions",
+      "close the book",
+      "guess the answers"
+     ],
+     0,
+     "method."
+    ],
+    [
+     "The context helps us to:",
+     [
+      "guess new words",
+      "avoid reading",
+      "change the text"
+     ],
+     0,
+     "strategy."
+    ]
+   ],
+   [
+    "List three strategies that help you answer reading questions and explain one.",
+    "Skimming, scanning, context clues; one explained. Marking: strategies (3), explanation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Les fonctions de référence : affine, carré, inverse",
+  "d": "Représenter et comparer des fonctions usuelles.",
+  "lessons": [
+   [
+    "Les fonctions usuelles",
+    "f(x) = a x + b est affine (droite) ; f(x) = x² est une parabole de sommet O ; f(x) = 1/x est une hyperbole définie sur ℝ privé de 0. Le sens de variation se lit sur la courbe.",
+    [
+     [
+      "f(x) = 2x + 1 en x = 3 :",
+      [
+       "7",
+       "6",
+       "5"
+      ],
+      0,
+      "⁦2 × 3 + 1⁩."
+     ],
+     [
+      "f(x) = 1/x en x = 2 :",
+      [
+       "0,5",
+       "2",
+       "−2"
+      ],
+      0,
+      "⁦1 ÷ 2⁩."
+     ]
+    ]
+   ],
+   [
+    "Comparer",
+    "Sur [0 ; 1], x² ≤ x ; sur [1 ; +∞[, x² ≥ x. On résout graphiquement une équation f(x) = g(x) en cherchant les intersections des courbes.",
+    [
+     [
+      "x = 3 : x² et x :",
+      [
+       "9 > 3",
+       "3 > 9",
+       "égaux"
+      ],
+      0,
+      "comparaison."
+     ],
+     [
+      "Pour f(x) = g(x) on cherche :",
+      [
+       "les intersections",
+       "les asymptotes seulement",
+       "les maxima seulement"
+      ],
+      0,
+      "méthode."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La courbe de x² est :",
+     [
+      "une parabole",
+      "une droite",
+      "un cercle"
+     ],
+     0,
+     "forme."
+    ],
+    [
+     "1/x est défini pour :",
+     [
+      "x ≠ 0",
+      "x > 0 seulement",
+      "tout réel"
+     ],
+     0,
+     "domaine."
+    ]
+   ],
+   [
+    "Compare graphiquement x² et 2x + 3 : résous x² = 2x + 3.",
+    "Intersections en x = −1 et x = 3. Barème : équation (3), solutions (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "La lumière blanche et les couleurs",
+  "d": "Décomposer la lumière et comprendre les couleurs.",
+  "lessons": [
+   [
+    "Le spectre",
+    "La lumière blanche se décompose avec un prisme en un spectre continu du rouge au violet. Chaque radiation a une longueur d'onde propre (rouge environ 700 nm, violet environ 400 nm).",
+    [
+     [
+      "La lumière blanche est :",
+      [
+       "un mélange de couleurs",
+       "une seule couleur",
+       "invisible"
+      ],
+      0,
+      "composition."
+     ],
+     [
+      "Le prisme :",
+      [
+       "décompose la lumière",
+       "produit du son",
+       "chauffe l'air"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Les couleurs des objets",
+    "Un objet rouge diffuse surtout le rouge et absorbe les autres couleurs. Les couleurs primaires de la lumière sont rouge, vert et bleu ; leur mélange donne du blanc.",
+    [
+     [
+      "Un objet noir :",
+      [
+       "absorbe presque toutes les couleurs",
+       "diffuse tout",
+       "est transparent"
+      ],
+      0,
+      "absorption."
+     ],
+     [
+      "Rouge + vert + bleu :",
+      [
+       "blanc",
+       "noir",
+       "jaune"
+      ],
+      0,
+      "synthèse additive."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un arc-en-ciel est dû à :",
+     [
+      "la dispersion de la lumière",
+      "la pollution",
+      "l'écho"
+     ],
+     0,
+     "phénomène."
+    ],
+    [
+     "Le violet a une longueur d'onde :",
+     [
+      "plus courte que le rouge",
+      "plus longue que le rouge",
+      "égale au rouge"
+     ],
+     0,
+     "ordre."
+    ]
+   ],
+   [
+    "Explique pourquoi une feuille verte paraît verte en lumière blanche.",
+    "Elle diffuse le vert et absorbe les autres radiations. Barème : diffusion (3), absorption (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Statistiques : lecture de tableaux et de graphiques",
+  "d": "Calculer des fréquences et moyennes.",
+  "lessons": [
+   [
+    "Fréquences",
+    "La fréquence d'une valeur = effectif ÷ effectif total. Pour 6 élèves sur 30 : fréquence ⁦6 ÷ 30⁩ = 0,2 soit 20 %. La somme des fréquences vaut 1.",
+    [
+     [
+      "12 sur 40 : fréquence :",
+      [
+       "0,3",
+       "0,12",
+       "3"
+      ],
+      0,
+      "⁦12 ÷ 40⁩."
+     ],
+     [
+      "Somme des fréquences :",
+      [
+       "1",
+       "100",
+       "0"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ],
+   [
+    "Moyenne",
+    "La moyenne = somme des valeurs ÷ effectif total. Avec un tableau : somme de (valeur × effectif) ÷ effectif total. Par exemple 10 (2 fois) et 14 (3 fois) donnent ⁦(20 + 42) ÷ 5⁩ = 12,4.",
+    [
+     [
+      "Moyenne de 8, 10, 12 :",
+      [
+       "10",
+       "30",
+       "12"
+      ],
+      0,
+      "⁦30 ÷ 3⁩."
+     ],
+     [
+      "Moyenne pondérée : 10 (×2) et 16 (×1) :",
+      [
+       "12",
+       "13",
+       "26"
+      ],
+      0,
+      "⁦(20 + 16) ÷ 3⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un diagramme circulaire représente :",
+     [
+      "des proportions",
+      "des dates",
+      "des distances"
+     ],
+     0,
+     "usage."
+    ],
+    [
+     "L'effectif total est :",
+     [
+      "la somme des effectifs",
+      "le plus grand",
+      "la moyenne"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Dans une classe de 25 élèves, 5 ont 10, 10 ont 12 et 10 ont 14. Calcule la moyenne.",
+    "(50 + 120 + 140) ÷ 25 = 12,4. Barème : somme pondérée (3), division (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "La facture et le règlement",
+  "d": "Établir une facture simple et suivre son paiement.",
+  "lessons": [
+   [
+    "La facture",
+    "La facture est le document par lequel le vendeur réclame le paiement : numéro, date, identité des parties, désignation, quantité, prix unitaire, montant hors taxe, TVA et total TTC.",
+    [
+     [
+      "Prix HT 100, TVA 19 % : TTC :",
+      [
+       "119",
+       "190",
+       "81"
+      ],
+      0,
+      "⁦100 × 1,19⁩."
+     ],
+     [
+      "La facture sert à :",
+      [
+       "réclamer le paiement",
+       "recruter",
+       "fabriquer"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Le règlement",
+    "Le règlement peut se faire au comptant ou à crédit (échéance à 30 jours, par exemple), en espèces, par chèque, virement ou carte. On conserve les justificatifs.",
+    [
+     [
+      "Un paiement à 30 jours est :",
+      [
+       "à crédit",
+       "au comptant",
+       "gratuit"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Un justificatif se :",
+      [
+       "conserve",
+       "jette aussitôt",
+       "efface"
+      ],
+      0,
+      "bonne pratique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Montant HT 200 : TVA à 19 % :",
+     [
+      "38",
+      "19",
+      "200"
+     ],
+     0,
+     "⁦200 × 0,19⁩."
+    ],
+    [
+     "Le total TTC =",
+     [
+      "HT + TVA",
+      "HT − TVA",
+      "HT × TVA"
+     ],
+     0,
+     "formule."
+    ]
+   ],
+   [
+    "Établis le calcul d'une facture : 5 cahiers à 2 dinars HT, TVA 19 %.",
+    "HT 10 ; TVA 1,9 ; TTC 11,9. Barème : HT (2), TVA (2), TTC (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "Calcul binaire et opérations en base 2",
+  "d": "Additionner en binaire.",
+  "lessons": [
+   [
+    "Le binaire",
+    "Le système binaire utilise 0 et 1. 101₂ = 4 + 1 = 5. On additionne comme en décimal avec des retenues : 1 + 1 = 10₂.",
+    [
+     [
+      "11₂ vaut :",
+      [
+       "3",
+       "2",
+       "11"
+      ],
+      0,
+      "⁦2 + 1⁩."
+     ],
+     [
+      "1 + 1 en binaire :",
+      [
+       "10",
+       "2",
+       "11"
+      ],
+      0,
+      "retenue."
+     ]
+    ]
+   ],
+   [
+    "Opérations",
+    "Addition : 101₂ + 11₂ = 1000₂ (5 + 3 = 8). On convertit pour vérifier. La multiplication par 2 décale les chiffres d'un rang vers la gauche.",
+    [
+     [
+      "101₂ + 11₂ =",
+      [
+       "1000₂",
+       "110₂",
+       "1010₂"
+      ],
+      0,
+      "⁦5 + 3 = 8⁩."
+     ],
+     [
+      "1000₂ vaut :",
+      [
+       "8",
+       "4",
+       "10"
+      ],
+      0,
+      "puissance de 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "100₂ vaut :",
+     [
+      "4",
+      "2",
+      "8"
+     ],
+     0,
+     "⁦2²⁩."
+    ],
+    [
+     "6 en binaire :",
+     [
+      "110",
+      "101",
+      "011"
+     ],
+     0,
+     "⁦4 + 2⁩."
+    ]
+   ],
+   [
+    "Additionne 110₂ et 11₂ puis donne le résultat en décimal.",
+    "1001₂ = 9. Barème : addition (3), conversion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "f": "letters",
+  "g": "en",
+  "t": "Narrative tenses: telling a story",
+  "d": "Use past tenses to narrate.",
+  "lessons": [
+   [
+    "Past simple and past continuous",
+    "We use the past simple for the main events (He opened the door) and the past continuous for the background or an action in progress (It was raining when he left).",
+    [
+     [
+      "Background: It ... when I left.",
+      [
+       "was raining",
+       "rained",
+       "rains"
+      ],
+      0,
+      "past continuous."
+     ],
+     [
+      "Main event:",
+      [
+       "She opened the box",
+       "She was opening box always",
+       "She open the box"
+      ],
+      0,
+      "past simple."
+     ]
+    ]
+   ],
+   [
+    "Past perfect",
+    "We use the past perfect for an action before another past action: When I arrived, the film had started. Form: had + past participle.",
+    [
+     [
+      "When we arrived, the bus ... already left.",
+      [
+       "had",
+       "has",
+       "have"
+      ],
+      0,
+      "past perfect."
+     ],
+     [
+      "The action that happened first:",
+      [
+       "had started",
+       "arrived",
+       "is starting"
+      ],
+      0,
+      "order."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "While I ... , the phone rang.",
+     [
+      "was cooking",
+      "cooked",
+      "had cooking"
+     ],
+     0,
+     "in progress."
+    ],
+    [
+     "He ... his homework before he went out.",
+     [
+      "had finished",
+      "finishes",
+      "finishing"
+     ],
+     0,
+     "past perfect."
+    ]
+   ],
+   [
+    "Write a short paragraph (5 lines) using past simple, past continuous and past perfect.",
+    "Correct tenses in context. Marking: tenses (4), story (2)."
+   ]
+  ]
  }
 ]
