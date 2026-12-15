@@ -38993,5 +38993,1097 @@
     "I = 360 ; valeur acquise 2 360. Barème : intérêts (3), valeur (3)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac mathématiques : réviser les limites, dérivées et primitives",
+  "d": "Fiche de révision et questions types.",
+  "lessons": [
+   [
+    "Limites et dérivées",
+    "Formes indéterminées : on factorise ou on utilise les croissances comparées. Dérivées usuelles : (xⁿ)' = n xⁿ⁻¹, (eˣ)' = eˣ, (ln x)' = 1 ÷ x, (u v)' = u' v + u v'.",
+    [
+     [
+      "(x⁵)' =",
+      [
+       "5x⁴",
+       "x⁴",
+       "5x⁵"
+      ],
+      0,
+      "règle de puissance."
+     ],
+     [
+      "(ln x)' =",
+      [
+       "1/x",
+       "x",
+       "ln x"
+      ],
+      0,
+      "usuelle."
+     ]
+    ]
+   ],
+   [
+    "Primitives et intégrales",
+    "Une primitive de f est F avec F' = f. ∫ de a à b de f = F(b) − F(a). Exemple : ∫ de 0 à 1 de 2x dx = 1 car F(x) = x².",
+    [
+     [
+      "Une primitive de 2x :",
+      [
+       "x²",
+       "2",
+       "x"
+      ],
+      0,
+      "dérive en 2x."
+     ],
+     [
+      "∫ de 0 à 2 de x dx =",
+      [
+       "2",
+       "4",
+       "1"
+      ],
+      0,
+      "⁦2²/2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Bilan",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "lim eˣ ÷ x en +∞ :",
+     [
+      "+∞",
+      "0",
+      "1"
+     ],
+     0,
+     "croissances comparées."
+    ],
+    [
+     "(x e^x)' =",
+     [
+      "eˣ(x + 1)",
+      "eˣ",
+      "x eˣ"
+     ],
+     0,
+     "produit."
+    ]
+   ],
+   [
+    "Calcule l'aire sous la courbe de f(x) = 3x² entre 0 et 2.",
+    "∫ = [x³] de 0 à 2 = 8. Barème : primitive (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac physique : réviser les dipôles RC, RL et l'oscillateur",
+  "d": "Fiche synthèse des circuits du programme.",
+  "lessons": [
+   [
+    "RC et RL",
+    "Pour un dipôle RC, τ = R C ; pour RL, τ = L ÷ R. À t = τ, la charge d'un condensateur atteint 63 % de sa valeur finale. En régime permanent la bobine se comporte comme un fil.",
+    [
+     [
+      "τ du dipôle RC :",
+      [
+       "R C",
+       "L ÷ R",
+       "R ÷ C"
+      ],
+      0,
+      "constante de temps."
+     ],
+     [
+      "En régime permanent une bobine idéale est :",
+      [
+       "Un fil",
+       "Un interrupteur ouvert",
+       "Une résistance infinie"
+      ],
+      0,
+      "di/dt = 0."
+     ]
+    ]
+   ],
+   [
+    "Énergie et oscillations",
+    "Énergie du condensateur : ½ C u² ; de la bobine : ½ L i². Dans un circuit LC l'énergie totale se conserve, avec T₀ = 2π √(L C).",
+    [
+     [
+      "Énergie d'une bobine :",
+      [
+       "½ L i²",
+       "L i",
+       "½ C u²"
+      ],
+      0,
+      "formule."
+     ],
+     [
+      "Dans LC idéal l'énergie :",
+      [
+       "Se conserve",
+       "Disparaît",
+       "Double"
+      ],
+      0,
+      "pas de dissipation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Bilan",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "R = 1 kΩ, C = 1 μF : τ =",
+     [
+      "1 ms",
+      "1 s",
+      "1 μs"
+     ],
+     0,
+     "⁦10³ × 10⁻⁶⁩."
+    ],
+    [
+     "Un circuit RLC avec résistance donne :",
+     [
+      "Des oscillations amorties",
+      "Des oscillations entretenues",
+      "Aucune tension"
+     ],
+     0,
+     "pertes."
+    ]
+   ],
+   [
+    "Calcule la constante de temps d'un circuit RL avec L = 20 mH et R = 100 Ω.",
+    "τ = L ÷ R = 0,2 ms. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac SVT : réviser génétique, immunité et système nerveux",
+  "d": "Fiche de synthèse et pièges à éviter.",
+  "lessons": [
+   [
+    "Génétique",
+    "Mitose : conservation du nombre de chromosomes (2n → 2n). Méiose : réduction (2n → n) avec brassage. Lois de Mendel : uniformité des hybrides F1, disjonction en F2 (3 : 1 pour un gène dominant).",
+    [
+     [
+      "La méiose produit des cellules :",
+      [
+       "Haploïdes (n)",
+       "Diploïdes (2n)",
+       "Sans noyau"
+      ],
+      0,
+      "réduction."
+     ],
+     [
+      "F2 d'un monohybridisme (dominance) :",
+      [
+       "3 : 1",
+       "1 : 1",
+       "2 : 1"
+      ],
+      0,
+      "Mendel."
+     ]
+    ]
+   ],
+   [
+    "Immunité et nerveux",
+    "Les lymphocytes B produisent des anticorps, les lymphocytes T cytotoxiques détruisent les cellules infectées. Le message nerveux est électrique dans le neurone et chimique à la synapse (neurotransmetteurs).",
+    [
+     [
+      "À la synapse, le message est :",
+      [
+       "Chimique",
+       "Toujours électrique",
+       "Sonore"
+      ],
+      0,
+      "neurotransmetteurs."
+     ],
+     [
+      "Les anticorps sont produits par :",
+      [
+       "Les lymphocytes B",
+       "Les globules rouges",
+       "Les plaquettes"
+      ],
+      0,
+      "plasmocytes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Bilan",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "La mitose produit :",
+     [
+      "Deux cellules identiques",
+      "Quatre cellules différentes",
+      "Une seule cellule"
+     ],
+     0,
+     "conformité."
+    ],
+    [
+     "Un vaccin déclenche :",
+     [
+      "Une mémoire immunitaire",
+      "Une maladie",
+      "Une mutation"
+     ],
+     0,
+     "préparation."
+    ]
+   ],
+   [
+    "Explique la différence entre mitose et méiose en cinq lignes.",
+    "Mitose : division conforme (2n → 2n), croissance. Méiose : réduction (2n → n), brassage, gamètes. Barème : mitose (3), méiose (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "g": "ar",
+  "t": "الباكالوريا: تحضير مادة العربية",
+  "d": "منهجية الإجابة في الامتحان.",
+  "lessons": [
+   [
+    "منهجية فهم النص",
+    "نقرأ النص مرتين ونحدد الفكرة العامة والأفكار الجزئية والبنية. ثم نجيب عن الأسئلة بجمل كاملة مستشهدين بالنص، ونراعي سلامة اللغة والإملاء.",
+    [
+     [
+      "نبدأ الامتحان بـ:",
+      [
+       "قراءة النص قراءة متأنية",
+       "كتابة الخاتمة",
+       "تجاهل التعليمة"
+      ],
+      0,
+      "فهم."
+     ],
+     [
+      "نجيب مستشهدين بـ:",
+      [
+       "النص",
+       "الذاكرة فقط",
+       "الحظ"
+      ],
+      0,
+      "دليل."
+     ]
+    ]
+   ],
+   [
+    "المنهجية في الإنشاء",
+    "نحلل الموضوع ونحدد الإشكال ونضع خطة من مقدمة وعرض وخاتمة، ثم نكتب بلغة سليمة وروابط واضحة ونراجع قبل التسليم.",
+    [
+     [
+      "قبل الكتابة نضع:",
+      [
+       "خطة",
+       "الخاتمة فقط",
+       "العنوان فقط"
+      ],
+      0,
+      "تنظيم."
+     ],
+     [
+      "نراجع الإجابة:",
+      [
+       "قبل التسليم",
+       "بعد التسليم",
+       "لا نراجعها"
+      ],
+      0,
+      "تصحيح."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الفكرة العامة للنص:",
+     [
+      "المحور الذي تدور حوله الأفكار",
+      "عنوان الكتاب",
+      "اسم الكاتب"
+     ],
+     0,
+     "ملخص."
+    ],
+    [
+     "الروابط المنطقية تجعل النص:",
+     [
+      "متماسكًا",
+      "مفككًا",
+      "فارغًا"
+     ],
+     0,
+     "تماسك."
+    ]
+   ],
+   [
+    "ضع خطة لمقال عن دور الشعر في المجتمع من مقدمة وعرض وخاتمة.",
+    "التنقيط: المقدمة (2)، العرض (3)، الخاتمة (1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac français : réussir l'épreuve de production écrite",
+  "d": "Méthode pour l'argumentation et le commentaire.",
+  "lessons": [
+   [
+    "Analyser le sujet",
+    "On souligne les mots clés, on reformule la consigne, on repère le genre attendu (argumentation, lettre, commentaire). On dégage la thèse et on prépare un plan avec deux ou trois idées illustrées d'exemples.",
+    [
+     [
+      "Avant d'écrire on :",
+      [
+       "Analyse le sujet",
+       "Recopie la consigne",
+       "Ecrit au hasard"
+      ],
+      0,
+      "démarche."
+     ],
+     [
+      "Un plan comprend :",
+      [
+       "Idées et exemples",
+       "Seulement une conclusion",
+       "Rien"
+      ],
+      0,
+      "organisation."
+     ]
+    ]
+   ],
+   [
+    "Rédiger et relire",
+    "On rédige une introduction, un développement en paragraphes (idée + exemple + transition) et une conclusion. On garde du temps pour relire : accords, ponctuation, orthographe.",
+    [
+     [
+      "Un paragraphe contient :",
+      [
+       "Idée, exemple, transition",
+       "Un mot",
+       "Un titre seulement"
+      ],
+      0,
+      "structure."
+     ],
+     [
+      "La relecture sert à :",
+      [
+       "Corriger les erreurs",
+       "Tout recopier",
+       "Ajouter du bruit"
+      ],
+      0,
+      "qualité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un connecteur de conclusion :",
+     [
+      "En conclusion",
+      "Par exemple",
+      "Cependant"
+     ],
+     0,
+     "fin."
+    ],
+    [
+     "La thèse est :",
+     [
+      "L'opinion défendue",
+      "Un exemple",
+      "Un résumé"
+     ],
+     0,
+     "position."
+    ]
+   ],
+   [
+    "Prépare le plan détaillé d'un essai : « Les réseaux sociaux rapprochent-ils les gens ? »",
+    "Barème : thèse (2), arguments (2), exemples (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "Bac English: exam strategies for reading and writing",
+  "d": "How to approach comprehension and essay questions.",
+  "lessons": [
+   [
+    "Reading comprehension",
+    "Read the text twice, underline key words, then answer in full sentences using your own words. For true/false questions, justify with a quotation. Watch the time.",
+    [
+     [
+      "To justify a true/false answer we:",
+      [
+       "Quote the text",
+       "Guess",
+       "Write nothing"
+      ],
+      0,
+      "evidence."
+     ],
+     [
+      "First we:",
+      [
+       "Read the text carefully",
+       "Skip to questions",
+       "Write the essay"
+      ],
+      0,
+      "strategy."
+     ]
+    ]
+   ],
+   [
+    "Writing task",
+    "Plan before writing: introduction, two or three paragraphs, conclusion. Use linking words and a varied vocabulary. Check spelling, tenses and punctuation at the end.",
+    [
+     [
+      "Linking words help to:",
+      [
+       "Connect ideas",
+       "Fill space",
+       "Confuse"
+      ],
+      0,
+      "coherence."
+     ],
+     [
+      "At the end we should:",
+      [
+       "Proofread",
+       "Add random words",
+       "Stop"
+      ],
+      0,
+      "check."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exam skills",
+   "Answer using the lesson.",
+   [
+    [
+     "« Moreover » shows:",
+     [
+      "Addition",
+      "Contrast",
+      "Cause"
+     ],
+     0,
+     "add."
+    ],
+    [
+     "An essay needs:",
+     [
+      "A plan",
+      "No structure",
+      "Only a title"
+     ],
+     0,
+     "organisation."
+    ]
+   ],
+   [
+    "Write a plan (introduction, two arguments, conclusion) for an essay on the benefits of reading.",
+    "Marks: introduction (2), arguments (3), conclusion (1)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "الباكالوريا: منهجية التحليل والإنشاء الفلسفي",
+  "d": "كيف نعالج مسألة فلسفية.",
+  "lessons": [
+   [
+    "تحليل الموضوع",
+    "نحلل المصطلحات المفتاحية ونحدد الإشكال الفلسفي ونصوغه بصيغة سؤال. ثم نضع خطة جدلية: الأطروحة، ثم نقيضها، ثم التركيب.",
+    [
+     [
+      "الخطة الجدلية تضم:",
+      [
+       "أطروحة ونقيضًا وتركيبًا",
+       "حكاية فقط",
+       "تعريفًا فقط"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "نبدأ بتحليل:",
+      [
+       "المصطلحات المفتاحية",
+       "اسم الأستاذ",
+       "عدد الصفحات"
+      ],
+      0,
+      "فهم."
+     ]
+    ]
+   ],
+   [
+    "الحجاج والأمثلة",
+    "لكل فكرة حجة وأمثلة من العلوم أو التاريخ أو الأدب، مع الاستشهاد بالفلاسفة في سياقهم. وننتهي بموقف شخصي معلل.",
+    [
+     [
+      "نستشهد بالفلاسفة:",
+      [
+       "لدعم الحجة",
+       "لملء الصفحة",
+       "دون فهم"
+      ],
+      0,
+      "استدلال."
+     ],
+     [
+      "الخاتمة تتضمن:",
+      [
+       "موقفًا معللًا",
+       "فكرة جديدة تمامًا",
+       "لا شيء"
+      ],
+      0,
+      "ختام."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المنهجية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإشكال الفلسفي صيغته:",
+     [
+      "سؤال",
+      "جملة خبرية",
+      "عنوان"
+     ],
+     0,
+     "سؤال."
+    ],
+    [
+     "التركيب:",
+     [
+      "يجمع بين الموقفين",
+      "يلغيهما",
+      "يكرر الأول"
+     ],
+     0,
+     "حل."
+    ]
+   ],
+   [
+    "حلل عبارة «هل الحرية تعني فعل ما نريد؟» مبينًا المصطلحات والإشكال والخطة.",
+    "التنقيط: المصطلحات (2)، الإشكال (2)، الخطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "الباكالوريا: منهجية الجغرافيا والتاريخ",
+  "d": "تحليل الوثائق وتنظيم الإجابة.",
+  "lessons": [
+   [
+    "تحليل الوثائق",
+    "نحدد طبيعة الوثيقة (نص، خريطة، جدول) ومصدرها وتاريخها وفكرتها، ثم نستخرج المعلومات ونربطها بالدرس. ونحذر من النقل الحرفي دون تحليل.",
+    [
+     [
+      "نبدأ تحليل الوثيقة بتحديد:",
+      [
+       "طبيعتها ومصدرها",
+       "طولها",
+       "لونها"
+      ],
+      0,
+      "هوية."
+     ],
+     [
+      "نربط الوثيقة بـ:",
+      [
+       "معارف الدرس",
+       "الخيال",
+       "لا شيء"
+      ],
+      0,
+      "توظيف."
+     ]
+    ]
+   ],
+   [
+    "تنظيم الإجابة",
+    "نكتب مقدمة تحدد الإطار، وعرضًا مرتبًا في فقرات، وخاتمة تلخص. وفي الجغرافيا نستعمل الخرائط والأرقام والمصطلحات الدقيقة.",
+    [
+     [
+      "في الجغرافيا نستعمل:",
+      [
+       "الخرائط والأرقام",
+       "الحكايات فقط",
+       "الشعر"
+      ],
+      0,
+      "دقة."
+     ],
+     [
+      "الخاتمة:",
+      [
+       "تلخص الفكرة",
+       "تبدأ موضوعًا",
+       "تحذف"
+      ],
+      0,
+      "تركيب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نقرأ العنوان والتاريخ لأن:",
+     [
+      "يحددان السياق",
+      "لا فائدة",
+      "للزينة"
+     ],
+     0,
+     "سياق."
+    ],
+    [
+     "النقل الحرفي:",
+     [
+      "لا يكفي",
+      "ممتاز",
+      "واجب"
+     ],
+     0,
+     "تحليل."
+    ]
+   ],
+   [
+    "حلل وثيقة تاريخية قصيرة من اختيارك في أربع خطوات.",
+    "طبيعة الوثيقة، مصدرها، فكرتها، ربطها بالدرس. التنقيط: خطوة لكل 1.5."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac économie : réviser les notions essentielles",
+  "d": "Fiche de révision : croissance, monnaie, commerce.",
+  "lessons": [
+   [
+    "Croissance et monnaie",
+    "La croissance est l'augmentation du PIB sur longue période. L'inflation est la hausse générale des prix ; la banque centrale agit sur les taux d'intérêt pour la contrôler.",
+    [
+     [
+      "La croissance se mesure par :",
+      [
+       "Le PIB",
+       "Le chômage",
+       "Les taux"
+      ],
+      0,
+      "indicateur."
+     ],
+     [
+      "Pour freiner l'inflation on peut :",
+      [
+       "Augmenter les taux d'intérêt",
+       "Baisser tous les taux",
+       "Imprimer plus de billets"
+      ],
+      0,
+      "politique monétaire."
+     ]
+    ]
+   ],
+   [
+    "Politiques publiques",
+    "La politique budgétaire joue sur les dépenses et les impôts ; la politique monétaire sur les taux et la masse monétaire. Une politique de relance augmente la demande mais peut creuser le déficit.",
+    [
+     [
+      "Politique budgétaire :",
+      [
+       "Dépenses et impôts",
+       "Taux d'intérêt seulement",
+       "Prix"
+      ],
+      0,
+      "État."
+     ],
+     [
+      "Une relance peut :",
+      [
+       "Creuser le déficit",
+       "Supprimer le déficit toujours",
+       "Annuler le PIB"
+      ],
+      0,
+      "contrepartie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "PIB de 200 à 206 : croissance :",
+     [
+      "3 %",
+      "6 %",
+      "0,3 %"
+     ],
+     0,
+     "⁦6 ÷ 200⁩."
+    ],
+    [
+     "Un excédent budgétaire :",
+     [
+      "Recettes > dépenses",
+      "Dépenses > recettes",
+      "Aucun déficit"
+     ],
+     0,
+     "solde."
+    ]
+   ],
+   [
+    "Distingue politique monétaire et politique budgétaire avec un exemple de chacune.",
+    "Monétaire : baisse du taux directeur ; budgétaire : hausse de l'investissement public. Barème : définitions (4), exemples (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac informatique : réviser l'algorithmique et les bases de données",
+  "d": "Fiche de révision.",
+  "lessons": [
+   [
+    "Algorithmique",
+    "Rappels : boucle for (nombre d'itérations connu), while (condition), structures conditionnelles, fonctions avec paramètres et valeur de retour, récursivité avec cas de base. La complexité compare l'efficacité.",
+    [
+     [
+      "Une fonction récursive doit avoir :",
+      [
+       "Un cas de base",
+       "Aucune condition",
+       "Un fichier"
+      ],
+      0,
+      "arrêt."
+     ],
+     [
+      "La boucle for convient quand :",
+      [
+       "Le nombre de répétitions est connu",
+       "On ignore tout",
+       "On veut un fichier"
+      ],
+      0,
+      "itération."
+     ]
+    ]
+   ],
+   [
+    "Bases de données",
+    "SELECT … FROM … WHERE … ORDER BY. Une clé primaire identifie une ligne ; une clé étrangère référence une autre table. Une jointure combine deux tables : JOIN … ON ….",
+    [
+     [
+      "Une clé étrangère :",
+      [
+       "Référence une autre table",
+       "Supprime la table",
+       "Trie les lignes"
+      ],
+      0,
+      "lien."
+     ],
+     [
+      "JOIN sert à :",
+      [
+       "Combiner des tables",
+       "Supprimer",
+       "Chiffrer"
+      ],
+      0,
+      "jointure."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Factorielle récursive : cas de base :",
+     [
+      "n = 0 → 1",
+      "n = 10",
+      "n = n + 1"
+     ],
+     0,
+     "0! = 1."
+    ],
+    [
+     "COUNT(*) renvoie :",
+     [
+      "Le nombre de lignes",
+      "La somme",
+      "La moyenne"
+     ],
+     0,
+     "agrégat."
+    ]
+   ],
+   [
+    "Écris une fonction Python récursive qui calcule la somme des entiers de 1 à n.",
+    "def s(n): return 0 if n == 0 else n + s(n-1). Barème : cas de base (3), appel récursif (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac technologie : réviser le GRAFCET, la RDM et les chaînes fonctionnelles",
+  "d": "Fiche de révision.",
+  "lessons": [
+   [
+    "GRAFCET",
+    "Un GRAFCET est composé d'étapes (initiale doublée), de transitions (conditions) et d'actions associées. Une étape est active ou inactive ; le franchissement d'une transition désactive les étapes amont et active les étapes aval.",
+    [
+     [
+      "L'étape initiale est représentée :",
+      [
+       "Par un double carré",
+       "Par un cercle",
+       "Par un triangle"
+      ],
+      0,
+      "convention."
+     ],
+     [
+      "Une transition contient :",
+      [
+       "Une condition",
+       "Une action",
+       "Un moteur"
+      ],
+      0,
+      "réceptivité."
+     ]
+    ]
+   ],
+   [
+    "Chaînes et RDM",
+    "La chaîne d'information (acquérir, traiter, communiquer) pilote la chaîne d'énergie (alimenter, distribuer, convertir, transmettre). En RDM, σ = F ÷ S et la condition de résistance σ ≤ Rpe ÷ s.",
+    [
+     [
+      "« Convertir » appartient à :",
+      [
+       "La chaîne d'énergie",
+       "La chaîne d'information",
+       "Aucune"
+      ],
+      0,
+      "moteur."
+     ],
+     [
+      "σ = F ÷ S pour F = 5 000 N, S = 50 mm² :",
+      [
+       "100 MPa",
+       "10 MPa",
+       "250 MPa"
+      ],
+      0,
+      "⁦5 000 ÷ 50⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Un actionneur est un maillon de :",
+     [
+      "Énergie",
+      "Information seule",
+      "Aucune chaîne"
+     ],
+     0,
+     "agit."
+    ],
+    [
+     "Un capteur est dans :",
+     [
+      "L'information",
+      "L'énergie seule",
+      "La RDM"
+     ],
+     0,
+     "acquisition."
+    ]
+   ],
+   [
+    "Décris en quelques lignes le GRAFCET d'un portail : fermé, ouverture, ouvert, fermeture.",
+    "Quatre étapes avec transitions (bouton, fin de course, temporisation). Barème : étapes (3), transitions (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bac gestion : réviser l'analyse financière et les calculs de coûts",
+  "d": "Fiche de révision.",
+  "lessons": [
+   [
+    "Soldes et ratios",
+    "Résultat = produits − charges. Marge = prix de vente − coût d'achat. Ratios : rentabilité = résultat ÷ chiffre d'affaires ; autonomie financière = capitaux propres ÷ total du passif.",
+    [
+     [
+      "Résultat =",
+      [
+       "Produits − charges",
+       "Charges − produits",
+       "Produits + charges"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "CA = 200 000, résultat = 20 000 : rentabilité :",
+      [
+       "10 %",
+       "1 %",
+       "100 %"
+      ],
+      0,
+      "⁦20 000 ÷ 200 000⁩."
+     ]
+    ]
+   ],
+   [
+    "Coûts et seuil",
+    "Coût de revient = coût de production + frais de distribution. Seuil de rentabilité = charges fixes ÷ taux de marge sur coût variable. En dessous le résultat est négatif.",
+    [
+     [
+      "Charges fixes 30 000, taux de marge 0,5 : seuil :",
+      [
+       "60 000",
+       "15 000",
+       "30 000"
+      ],
+      0,
+      "⁦30 000 ÷ 0,5⁩."
+     ],
+     [
+      "Sous le seuil, le résultat est :",
+      [
+       "Négatif",
+       "Positif",
+       "Toujours nul"
+      ],
+      0,
+      "perte."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Capitaux propres 60, total passif 100 : autonomie :",
+     [
+      "60 %",
+      "40 %",
+      "160 %"
+     ],
+     0,
+     "⁦60 ÷ 100⁩."
+    ],
+    [
+     "Coût de revient 80, prix de vente 100 : marge :",
+     [
+      "20",
+      "180",
+      "80"
+     ],
+     0,
+     "⁦100 − 80⁩."
+    ]
+   ],
+   [
+    "Une entreprise a 40 000 de charges fixes et un taux de marge de 40 %. Calcule le seuil de rentabilité.",
+    "Seuil = 40 000 ÷ 0,4 = 100 000. Barème : formule (3), calcul (3)."
+   ]
+  ]
  }
 ]
