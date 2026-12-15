@@ -78752,5 +78752,1195 @@
     "Suivi en temps réel ; cadence, alarmes. Barème : intérêt (3), informations (3)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Sujet type de bac : analyse et probabilités",
+  "d": "Entraînement chronométré : fonction, intégrale et probabilités.",
+  "lessons": [
+   [
+    "Partie analyse",
+    "Sujet : soit f(x) = (x − 1) e^x. 1) Calculer f'(x). 2) Dresser le tableau de variations. 3) Calculer l'intégrale de f entre 0 et 1. Rappel : (u v)' = u' v + u v'. Pense à la méthode d'intégration par parties.",
+    [
+     [
+      "f'(x) pour f(x) = (x − 1) e^x :",
+      [
+       "x e^x",
+       "(x − 1) e^x",
+       "e^x"
+      ],
+      0,
+      "⁦e^x + (x − 1) e^x⁩."
+     ],
+     [
+      "f' s'annule en :",
+      [
+       "x = 0",
+       "x = 1",
+       "x = −1"
+      ],
+      0,
+      "⁦x e^x = 0⁩."
+     ]
+    ]
+   ],
+   [
+    "Partie probabilités",
+    "Sujet : une urne contient 3 boules rouges et 2 vertes. On tire deux boules sans remise. 1) Probabilité de deux rouges. 2) Loi du nombre de rouges. Rappel : P(R1 puis R2) = 3/5 × 2/4.",
+    [
+     [
+      "P(deux rouges) :",
+      [
+       "3/10",
+       "9/25",
+       "1/2"
+      ],
+      0,
+      "⁦3/5 × 2/4 = 6/20⁩."
+     ],
+     [
+      "Nombre de rouges possibles :",
+      [
+       "0, 1 ou 2",
+       "1 ou 2 seulement",
+       "3 seulement"
+      ],
+      0,
+      "deux tirages."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Auto-correction",
+   "Vérifie tes résultats en refaisant les calculs.",
+   [
+    [
+     "Après le calcul, il faut :",
+     [
+      "relire et vérifier",
+      "rendre sans relire",
+      "effacer"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Dans un problème de bac on doit :",
+     [
+      "justifier chaque étape",
+      "donner seulement la réponse",
+      "omettre les unités"
+     ],
+     0,
+     "rigueur."
+    ]
+   ],
+   [
+    "Calcule l'intégrale de x e^x entre 0 et 1 par parties.",
+    "[(x − 1) e^x] de 0 à 1 = 0 − (−1) = 1. Barème : choix de u et v (2), primitive (2), valeur (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Sujet type de bac : dipôle RC et chimie des solutions",
+  "d": "Entraînement chronométré en sciences physiques.",
+  "lessons": [
+   [
+    "Partie physique",
+    "Sujet : un condensateur de 100 µF est chargé par un générateur de 10 V à travers une résistance de 1 kΩ. 1) Calculer la constante de temps τ. 2) Donner la charge finale. Rappels : τ = R C ; Q = C U.",
+    [
+     [
+      "τ = R C pour R = 1 kΩ et C = 100 µF :",
+      [
+       "0,1 s",
+       "1 s",
+       "10 s"
+      ],
+      0,
+      "⁦1000 × 100 × 10⁻⁶⁩."
+     ],
+     [
+      "Charge finale :",
+      [
+       "1 mC",
+       "10 mC",
+       "0,1 mC"
+      ],
+      0,
+      "⁦100 µF × 10 V⁩."
+     ]
+    ]
+   ],
+   [
+    "Partie chimie",
+    "Sujet : on dose 20 mL d'une solution d'acide par une solution de soude à 0,1 mol/L ; l'équivalence est atteinte pour 10 mL. 1) Calculer la concentration de l'acide. 2) Que vaut le pH à l'équivalence pour un acide fort ? Rappel : Ca Va = Cb Vb.",
+    [
+     [
+      "Concentration de l'acide :",
+      [
+       "0,05 mol/L",
+       "0,2 mol/L",
+       "0,1 mol/L"
+      ],
+      0,
+      "⁦0,1 × 10 ÷ 20⁩."
+     ],
+     [
+      "pH à l'équivalence (acide fort, base forte) :",
+      [
+       "7",
+       "1",
+       "14"
+      ],
+      0,
+      "neutre."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Organise ta copie : formule, application numérique, résultat avec unité.",
+   [
+    [
+     "Un résultat sans unité est :",
+     [
+      "incomplet",
+      "parfait",
+      "toujours accepté"
+     ],
+     0,
+     "rigueur."
+    ],
+    [
+     "La constante de temps se mesure en :",
+     [
+      "secondes",
+      "volts",
+      "farads"
+     ],
+     0,
+     "unité."
+    ]
+   ],
+   [
+    "À t = τ, quel pourcentage de la charge finale est atteint ? Justifie.",
+    "Environ 63 % (1 − e⁻¹ ≈ 0,63). Barème : formule (3), valeur (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Sujet type de bac : génétique et immunité",
+  "d": "Entraînement chronométré en SVT.",
+  "lessons": [
+   [
+    "Génétique",
+    "Sujet : deux parents hétérozygotes Aa croisent. 1) Donner les génotypes possibles de leurs enfants. 2) Calculer la probabilité d'un enfant aa. Rappel : échiquier de croisement.",
+    [
+     [
+      "Probabilité d'un enfant aa :",
+      [
+       "1/4",
+       "1/2",
+       "3/4"
+      ],
+      0,
+      "Aa × Aa."
+     ],
+     [
+      "Génotypes possibles :",
+      [
+       "AA, Aa, aa",
+       "AA seulement",
+       "aa seulement"
+      ],
+      0,
+      "croisement."
+     ]
+    ]
+   ],
+   [
+    "Immunité",
+    "Sujet : un patient reçoit un vaccin ; on mesure ses anticorps à J0, J15 et J30. 1) Expliquer l'évolution attendue. 2) Dire pourquoi un rappel est utile. Rappel : réponse primaire et secondaire.",
+    [
+     [
+      "Après un rappel, la réponse est :",
+      [
+       "plus rapide et plus forte",
+       "plus lente",
+       "nulle"
+      ],
+      0,
+      "mémoire."
+     ],
+     [
+      "Les anticorps sont produits par :",
+      [
+       "les plasmocytes",
+       "les globules rouges",
+       "les neurones"
+      ],
+      0,
+      "cellules."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Une bonne réponse SVT : analyse du document, mise en relation, conclusion.",
+   [
+    [
+     "Analyser un document c'est :",
+     [
+      "extraire et interpréter des données",
+      "recopier le texte",
+      "ignorer les chiffres"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Une conclusion répond à :",
+     [
+      "la question posée",
+      "un autre sujet",
+      "aucune question"
+     ],
+     0,
+     "règle."
+    ]
+   ],
+   [
+    "Explique en cinq lignes pourquoi la deuxième injection d'un vaccin déclenche une réponse plus intense.",
+    "Cellules mémoire, réactivation rapide, production accrue d'anticorps. Barème : mémoire (2), mécanisme (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Sujet type de bac : mathématiques de l'économie et de la gestion",
+  "d": "Entraînement chronométré.",
+  "lessons": [
+   [
+    "Suites et intérêts",
+    "Sujet : on place 5000 dinars à 4 % par an à intérêts composés. 1) Donner le capital après n années. 2) Calculer le capital après 3 ans. Rappel : Cₙ = C₀ (1,04)ⁿ.",
+    [
+     [
+      "Capital après 1 an :",
+      [
+       "5200",
+       "5400",
+       "5040"
+      ],
+      0,
+      "⁦5000 × 1,04⁩."
+     ],
+     [
+      "Nature de la suite des capitaux :",
+      [
+       "géométrique",
+       "arithmétique",
+       "constante"
+      ],
+      0,
+      "raison 1,04."
+     ]
+    ]
+   ],
+   [
+    "Fonction de coût",
+    "Sujet : C(q) = q² − 4q + 10 est le coût en milliers de dinars pour q centaines d'unités. 1) Calculer C'(q). 2) Trouver q qui minimise le coût. Rappel : C'(q) = 0.",
+    [
+     [
+      "C'(q) :",
+      [
+       "2q − 4",
+       "q − 4",
+       "2q"
+      ],
+      0,
+      "dérivée."
+     ],
+     [
+      "Quantité qui minimise le coût :",
+      [
+       "q = 2",
+       "q = 4",
+       "q = 0"
+      ],
+      0,
+      "⁦2q − 4 = 0⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Présente ton raisonnement : formule, calcul, interprétation économique.",
+   [
+    [
+     "Interpréter un résultat c'est :",
+     [
+      "dire ce qu'il signifie pour l'entreprise",
+      "le recopier",
+      "l'oublier"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Le minimum du coût en q = 2 vaut :",
+     [
+      "6",
+      "10",
+      "2"
+     ],
+     0,
+     "⁦4 − 8 + 10⁩."
+    ]
+   ],
+   [
+    "Calcule le capital après 5 ans pour 2000 dinars placés à 5 % (valeur approchée).",
+    "2000 × 1,05⁵ ≈ 2552,56 dinars. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Sujet type de bac : étude d'un système technique",
+  "d": "Entraînement chronométré en sciences techniques.",
+  "lessons": [
+   [
+    "Analyse fonctionnelle",
+    "Sujet : un système de levage automatisé comprend un moteur, un réducteur, un variateur et des capteurs de fin de course. 1) Identifier la chaîne d'énergie. 2) Identifier la chaîne d'information. Rappel : alimenter, distribuer, convertir, transmettre.",
+    [
+     [
+      "Le réducteur appartient à la fonction :",
+      [
+       "transmettre",
+       "alimenter",
+       "acquérir"
+      ],
+      0,
+      "chaîne d'énergie."
+     ],
+     [
+      "Le capteur de fin de course appartient à :",
+      [
+       "la chaîne d'information",
+       "la chaîne d'énergie",
+       "au châssis"
+      ],
+      0,
+      "acquérir."
+     ]
+    ]
+   ],
+   [
+    "Calculs",
+    "Sujet : le moteur absorbe 2 kW et fournit 1,6 kW. 1) Calculer le rendement. 2) Calculer l'énergie consommée en 3 heures. Rappel : η = Pu ÷ Pa ; W = P t.",
+    [
+     [
+      "Rendement :",
+      [
+       "80 %",
+       "125 %",
+       "20 %"
+      ],
+      0,
+      "⁦1,6 ÷ 2⁩."
+     ],
+     [
+      "Énergie en 3 h :",
+      [
+       "6 kWh",
+       "2 kWh",
+       "0,67 kWh"
+      ],
+      0,
+      "⁦2 × 3⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Soigne la présentation : schémas propres, unités, justification.",
+   [
+    [
+     "Un schéma technique doit être :",
+     [
+      "clair et normalisé",
+      "décoratif",
+      "sans légende"
+     ],
+     0,
+     "règle."
+    ],
+    [
+     "Le rendement est toujours :",
+     [
+      "inférieur à 1",
+      "supérieur à 1",
+      "égal à 10"
+     ],
+     0,
+     "pertes."
+    ]
+   ],
+   [
+    "Calcule la puissance perdue en chaleur si le moteur absorbe 2 kW et fournit 1,6 kW.",
+    "0,4 kW. Barème : formule (2), calcul (4)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Sujet type de bac : algorithmique et bases de données",
+  "d": "Entraînement chronométré en informatique.",
+  "lessons": [
+   [
+    "Algorithmique",
+    "Sujet : écrire une fonction qui reçoit un tableau d'entiers et renvoie le nombre d'éléments pairs. 1) Écrire l'algorithme. 2) Donner sa complexité. Rappel : boucle pour, test n mod 2.",
+    [
+     [
+      "Un élément n est pair si :",
+      [
+       "n mod 2 = 0",
+       "n mod 2 = 1",
+       "n = 2"
+      ],
+      0,
+      "reste."
+     ],
+     [
+      "La complexité d'un parcours de n éléments :",
+      [
+       "O(n)",
+       "O(1)",
+       "O(n²)"
+      ],
+      0,
+      "linéaire."
+     ]
+    ]
+   ],
+   [
+    "Base de données",
+    "Sujet : la table ELEVES(id, nom, classe, moyenne). 1) Écrire la requête qui affiche les noms des élèves de la classe '4A' dont la moyenne dépasse 12. 2) La clé primaire est : ...",
+    [
+     [
+      "La clause pour filtrer :",
+      [
+       "WHERE",
+       "FROM",
+       "ORDER"
+      ],
+      0,
+      "SQL."
+     ],
+     [
+      "Clé primaire de la table :",
+      [
+       "id",
+       "moyenne",
+       "classe"
+      ],
+      0,
+      "unicité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Commente ton code et teste-le avec un exemple.",
+   [
+    [
+     "Tester avec un exemple permet de :",
+     [
+      "vérifier la logique",
+      "ralentir",
+      "supprimer les erreurs sans lire"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Une fonction peut :",
+     [
+      "renvoyer une valeur",
+      "jamais renvoyer",
+      "s'effacer"
+     ],
+     0,
+     "notion."
+    ]
+   ],
+   [
+    "Écris la requête SQL demandée dans la partie base de données.",
+    "SELECT nom FROM ELEVES WHERE classe = '4A' AND moyenne > 12. Barème : SELECT/FROM (2), conditions (4)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "g": "ar",
+  "t": "نموذج امتحان الباكالوريا: الأدب والإنشاء",
+  "d": "تدريب بأسئلة من نمط الباكالوريا.",
+  "lessons": [
+   [
+    "دراسة النص",
+    "يطرح الامتحان نصًا ثم أسئلة: تحديد الفكرة العامة، شرح مفردات، تحليل الصور البيانية، بيان موقف الكاتب، ثم إبداء الرأي. نجيب بدقة ونستشهد من النص.",
+    [
+     [
+      "أول خطوة في الامتحان:",
+      [
+       "قراءة النص قراءة متأنية",
+       "الإجابة قبل القراءة",
+       "ترك الأسئلة"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "نستشهد:",
+      [
+       "بعبارات من النص",
+       "بآراء بلا دليل",
+       "بنص آخر دائمًا"
+      ],
+      0,
+      "دليل."
+     ]
+    ]
+   ],
+   [
+    "الإنشاء",
+    "نختار الموضوع ونحدد الإشكالية ونضع خطة من مقدمة وعرض وخاتمة. نربط الأفكار بأدوات الربط ونستشهد بنصوص وأمثلة، ونراجع الإملاء.",
+    [
+     [
+      "المقدمة تتضمن:",
+      [
+       "الإشكالية",
+       "الخاتمة",
+       "اسم الكاتب فقط"
+      ],
+      0,
+      "بناء."
+     ],
+     [
+      "نراجع في النهاية:",
+      [
+       "الإملاء والنحو",
+       "عدد الصفحات",
+       "لون القلم"
+      ],
+      0,
+      "مراجعة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "استراتيجية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نوزع الوقت:",
+     [
+      "بين الأسئلة بحسب الأهمية",
+      "كله على سؤال",
+      "لا نوزعه"
+     ],
+     0,
+     "تنظيم."
+    ],
+    [
+     "الإجابة المنظمة:",
+     [
+      "مرتبة وواضحة",
+      "مختلطة",
+      "قصيرة جدًا بلا مضمون"
+     ],
+     0,
+     "جودة."
+    ]
+   ],
+   [
+    "ضع خطة لإنشاء حول «أثر التكنولوجيا في الأدب».",
+    "مقدمة، عرض بمحورين، خاتمة مع الاستشهاد. التنقيط: المقدمة (2)، المحوران (3)، الخاتمة (1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "Sujet type de bac : compréhension et production écrite",
+  "d": "Entraînement chronométré en français.",
+  "lessons": [
+   [
+    "Compréhension",
+    "Sujet : à partir d'un texte argumentatif sur l'usage des écrans, 1) dégager la thèse de l'auteur, 2) relever deux arguments, 3) expliquer un mot dans son contexte. On cite le texte entre guillemets.",
+    [
+     [
+      "La thèse est :",
+      [
+       "l'opinion défendue",
+       "un exemple",
+       "la ponctuation"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Pour justifier on :",
+      [
+       "cite le texte",
+       "invente",
+       "résume sans preuve"
+      ],
+      0,
+      "méthode."
+     ]
+    ]
+   ],
+   [
+    "Production",
+    "Sujet : « Faut-il limiter l'usage des téléphones à l'école ? » Écrire un texte argumentatif d'une quinzaine de lignes avec introduction, deux arguments illustrés et conclusion.",
+    [
+     [
+      "Un argument s'appuie sur :",
+      [
+       "une idée et un exemple",
+       "un souvenir flou",
+       "une insulte"
+      ],
+      0,
+      "structure."
+     ],
+     [
+      "La conclusion :",
+      [
+       "reprend la thèse",
+       "ouvre un nouveau sujet",
+       "est facultative"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Planifie, rédige, relis.",
+   [
+    [
+     "Relire sert à :",
+     [
+      "corriger l'orthographe et la logique",
+      "rien",
+      "ajouter du bruit"
+     ],
+     0,
+     "méthode."
+    ],
+    [
+     "Un connecteur de conclusion :",
+     [
+      "en somme",
+      "d'abord",
+      "de plus"
+     ],
+     0,
+     "organisation."
+    ]
+   ],
+   [
+    "Rédige l'introduction du sujet sur les téléphones à l'école.",
+    "Amorce, présentation du sujet, problématique et annonce du plan. Barème : amorce (2), problématique (2), plan (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "Bac English: model exam",
+  "d": "Timed practice for reading and writing.",
+  "lessons": [
+   [
+    "Reading",
+    "A model reading section: a text on teenagers and sleep, followed by questions: main idea, true/false with justification, vocabulary in context, pronoun reference. Quote the line that justifies your answer.",
+    [
+     [
+      "To justify a true/false answer we:",
+      [
+       "quote the text",
+       "guess",
+       "write nothing"
+      ],
+      0,
+      "method."
+     ],
+     [
+      "The main idea is:",
+      [
+       "what the text is mostly about",
+       "the first word",
+       "the last date"
+      ],
+      0,
+      "definition."
+     ]
+    ]
+   ],
+   [
+    "Writing",
+    "Task: write a paragraph (8–10 lines) giving your opinion on 'Should school start later?'. Use an opening sentence, two reasons with examples, a conclusion, and linking words.",
+    [
+     [
+      "A linking word to add a reason:",
+      [
+       "moreover",
+       "although",
+       "unless"
+      ],
+      0,
+      "connector."
+     ],
+     [
+      "A conclusion starts with:",
+      [
+       "to sum up",
+       "for example",
+       "but also"
+      ],
+      0,
+      "connector."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Strategy",
+   "Answer using the lesson.",
+   [
+    [
+     "Time management means:",
+     [
+      "planning time for each part",
+      "spending all time on one question",
+      "skipping writing"
+     ],
+     0,
+     "strategy."
+    ],
+    [
+     "Before handing in, we:",
+     [
+      "proofread",
+      "tear the paper",
+      "erase the answers"
+     ],
+     0,
+     "check."
+    ]
+   ],
+   [
+    "Write the opening sentence and two reasons for the topic 'Should school start later?'",
+    "Clear opening, two reasons with examples. Marking: opening (2), reasons (4)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "نموذج باكالوريا: الفلسفة",
+  "d": "تدريب على المقال الفلسفي.",
+  "lessons": [
+   [
+    "فهم الموضوع",
+    "الموضوع الفلسفي سؤال يحتاج إلى تحليل لا إلى حكم سريع. نحدد المفاهيم الأساسية ونصوغ الإشكالية ونبين الأطروحات المتقابلة ثم نناقشها ونصل إلى موقف مبرر.",
+    [
+     [
+      "الإشكالية:",
+      [
+       "سؤال فلسفي يطرح التوتر",
+       "الجواب الجاهز",
+       "الخاتمة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "نبدأ بتحليل:",
+      [
+       "المفاهيم",
+       "الخاتمة",
+       "الاسم"
+      ],
+      0,
+      "منهج."
+     ]
+    ]
+   ],
+   [
+    "البناء والحجاج",
+    "نبني المقال بمقدمة وتحليل ومناقشة وخاتمة. نستشهد بفلاسفة وأمثلة، ونقيم الحجج بدل أن نعرضها فقط. نتجنب الأحكام الجاهزة والتناقض.",
+    [
+     [
+      "نناقش:",
+      [
+       "ونقيم الحجج",
+       "ننسخ النصوص فقط",
+       "نحذف الاعتراضات"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "الخاتمة:",
+      [
+       "موقف مبرر",
+       "سؤال جديد دائمًا",
+       "اعتذار"
+      ],
+      0,
+      "بناء."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "نصائح",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاستشهاد بفيلسوف:",
+     [
+      "يدعم الحجة",
+      "يغني عن التحليل",
+      "غير مطلوب"
+     ],
+     0,
+     "دور."
+    ],
+    [
+     "تجنب:",
+     [
+      "التناقض",
+      "الوضوح",
+      "الربط"
+     ],
+     0,
+     "تحذير."
+    ]
+   ],
+   [
+    "حلل عبارة السؤال: «هل الحرية فعل ما نريد؟» وصغ الإشكالية.",
+    "تحديد مفهوم الحرية والرغبة والتقييد، ثم السؤال: هل تتعارض الحرية مع القيود؟ التنقيط: المفاهيم (3)، الإشكالية (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "نموذج باكالوريا: التاريخ والجغرافيا",
+  "d": "تدريب على الدراسة المنهجية.",
+  "lessons": [
+   [
+    "مادة التاريخ",
+    "نستغل الوثائق: نعرّف بها (المصدر، التاريخ، الكاتب) ثم نحللها ونربطها بالسياق ونستخلص النتيجة. وننظم الإجابة في فقرات واضحة بتواريخ دقيقة.",
+    [
+     [
+      "أول خطوة في تحليل الوثيقة:",
+      [
+       "التعريف بها",
+       "نسخها",
+       "إهمالها"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "نربط الوثيقة بـ:",
+      [
+       "السياق التاريخي",
+       "الألوان",
+       "الأسعار"
+      ],
+      0,
+      "منهج."
+     ]
+    ]
+   ],
+   [
+    "مادة الجغرافيا",
+    "نقرأ الخرائط والجداول والرسوم البيانية ونصف ونفسر العوامل ونحدد التحديات والحلول. نكتب بلغة واضحة ونذكر أرقامًا من الوثائق.",
+    [
+     [
+      "نذكر في الإجابة:",
+      [
+       "أرقامًا من الوثائق",
+       "آراءً بلا دليل",
+       "نصوصًا من الذاكرة فقط"
+      ],
+      0,
+      "دقة."
+     ],
+     [
+      "بعد الوصف نقوم بـ:",
+      [
+       "التفسير",
+       "الحذف",
+       "التلوين"
+      ],
+      0,
+      "منهج."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "استراتيجية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نبدأ الإجابة بـ:",
+     [
+      "مقدمة قصيرة",
+      "الخاتمة",
+      "التاريخ فقط"
+     ],
+     0,
+     "بناء."
+    ],
+    [
+     "نختم بـ:",
+     [
+      "خلاصة تجيب عن السؤال",
+      "سؤال جديد",
+      "اعتذار"
+     ],
+     0,
+     "ختام."
+    ]
+   ],
+   [
+    "كيف تحلل خريطة عن توزع السكان في العالم؟ اذكر الخطوات.",
+    "عنوان ومفتاح، وصف التوزع، تفسير العوامل، خلاصة. التنقيط: كل خطوة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Sujet type de bac : économie",
+  "d": "Entraînement chronométré en économie.",
+  "lessons": [
+   [
+    "Questions de cours",
+    "Sujet : 1) Définir l'inflation et le chômage. 2) Citer deux conséquences de l'inflation. 3) Présenter deux moyens de lutter contre le chômage. Rédiger des réponses structurées avec des exemples.",
+    [
+     [
+      "L'inflation est :",
+      [
+       "une hausse générale et durable des prix",
+       "une baisse des salaires",
+       "une hausse des impôts seulement"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Un moyen de lutter contre le chômage :",
+      [
+       "la formation",
+       "la hausse des prix",
+       "la fermeture des écoles"
+      ],
+      0,
+      "politique."
+     ]
+    ]
+   ],
+   [
+    "Exploitation de documents",
+    "Sujet : à partir d'un tableau donnant le taux de chômage de trois années (12 %, 15 %, 13 %) : 1) Calculer l'évolution entre la 1re et la 2e année. 2) Interpréter. Rappel : (VA − VD) ÷ VD.",
+    [
+     [
+      "De 12 % à 15 % : variation :",
+      [
+       "+3 points",
+       "+25 %",
+       "+12 points"
+      ],
+      0,
+      "⁦15 − 12⁩."
+     ],
+     [
+      "Variation relative :",
+      [
+       "25 %",
+       "3 %",
+       "15 %"
+      ],
+      0,
+      "⁦3 ÷ 12⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Méthode",
+   "Présente : définition, mécanisme, exemple, conclusion.",
+   [
+    [
+     "Un exemple sert à :",
+     [
+      "illustrer l'idée",
+      "remplacer la définition",
+      "rallonger sans but"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "Un tableau se lit :",
+     [
+      "ligne par ligne avec les unités",
+      "au hasard",
+      "sans titre"
+     ],
+     0,
+     "méthode."
+    ]
+   ],
+   [
+    "Rédige une réponse de cinq lignes : causes et conséquences du chômage des jeunes.",
+    "Causes (inadéquation formation-emploi), conséquences (pauvreté, migration), exemple. Barème : causes (2), conséquences (2), clarté (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "نموذج باكالوريا: التربية الإسلامية",
+  "d": "تدريب على الإجابة المنهجية.",
+  "lessons": [
+   [
+    "نوعا الأسئلة",
+    "تتضمن الأسئلة: شرح آية أو حديث، واستخراج القيم، وربط النص بقضية معاصرة، وتعليل حكم. نبدأ بتعريف مختصر ثم نستشهد بالدليل ثم نعلق.",
+    [
+     [
+      "نشرح الآية بـ:",
+      [
+       "بيان معناها وقيمها",
+       "حذف ألفاظها",
+       "تغيير معناها"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "نستشهد بـ:",
+      [
+       "الدليل من القرآن والسنة",
+       "الرأي المحض",
+       "الشعر فقط"
+      ],
+      0,
+      "دليل."
+     ]
+    ]
+   ],
+   [
+    "الربط بالواقع",
+    "نربط القيم بقضايا اليوم: البيئة والعمل والتسامح والصحة. ونقدم أمثلة واقعية ونختم بخلاصة تبرز صلاحية القيم لكل زمان.",
+    [
+     [
+      "نربط النص بـ:",
+      [
+       "الواقع المعاصر",
+       "التاريخ البعيد فقط",
+       "الخيال"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "الخلاصة:",
+      [
+       "تبرز القيمة",
+       "تنفيها",
+       "لا تهم"
+      ],
+      0,
+      "ختام."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "استراتيجية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نتجنب في الإجابة:",
+     [
+      "الحشو بلا دليل",
+      "الترتيب",
+      "الاستشهاد"
+     ],
+     0,
+     "تحذير."
+    ],
+    [
+     "نبدأ بـ:",
+     [
+      "تعريف مختصر",
+      "الخاتمة",
+      "سؤال"
+     ],
+     0,
+     "بناء."
+    ]
+   ],
+   [
+    "اشرح قيمة «التسامح» انطلاقًا من آية أو حديث واربطها بمثال معاصر.",
+    "آية أو حديث، معنى، قيمة، مثال. التنقيط: الدليل (2)، الشرح (2)، المثال (2)."
+   ]
+  ]
  }
 ]
