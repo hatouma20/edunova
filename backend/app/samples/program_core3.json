@@ -13197,5 +13197,1190 @@
     "Exemples : détecter la demande d'ouverture (récepteur radio) ; produire le mouvement (moteur électrique). Barème : 1,5 point par fonction et par solution."
    ]
   ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "La récursivité",
+  "d": "Fonctions qui s'appellent elles-mêmes : cas de base et appel récursif.",
+  "lessons": [
+   [
+    "Principe",
+    "Une fonction récursive s'appelle elle-même. Elle comporte un cas de base qui arrête la récursion et un appel récursif sur un problème plus petit. Exemple : def fact(n): if n == 0: return 1 ; else: return n * fact(n - 1).",
+    [
+     [
+      "fact(4) vaut :",
+      [
+       "24",
+       "10",
+       "16"
+      ],
+      0,
+      "4 × 3 × 2 × 1."
+     ],
+     [
+      "Le cas de base sert à :",
+      [
+       "Arrêter la récursion",
+       "Doubler la valeur",
+       "Créer une variable"
+      ],
+      0,
+      "Sans lui, la fonction ne s'arrête pas."
+     ]
+    ]
+   ],
+   [
+    "Dangers",
+    "Sans cas de base, ou si l'appel ne se rapproche pas du cas de base, la récursion est infinie et provoque une erreur de dépassement de pile (RecursionError). Une boucle est parfois plus économe en mémoire.",
+    [
+     [
+      "Une récursion sans cas de base :",
+      [
+       "Ne se termine pas",
+       "Se termine toujours",
+       "Est plus rapide"
+      ],
+      0,
+      "Elle continue indéfiniment."
+     ],
+     [
+      "L'erreur RecursionError indique :",
+      [
+       "Trop d'appels imbriqués",
+       "Une faute d'orthographe",
+       "Un fichier absent"
+      ],
+      0,
+      "La pile est saturée."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Récursivité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "def f(n): return 0 if n == 0 else n + f(n - 1). f(3) vaut :",
+     [
+      "6",
+      "3",
+      "0"
+     ],
+     0,
+     "3 + 2 + 1 + 0."
+    ],
+    [
+     "Dans la fonction factorielle, le cas de base est :",
+     [
+      "n == 0",
+      "n > 100",
+      "n == fact(n)"
+     ],
+     0,
+     "Il renvoie 1."
+    ]
+   ],
+   [
+    "Écris une fonction récursive somme(n) qui renvoie 1 + 2 + ... + n, puis calcule somme(4).",
+    "def somme(n): if n == 0: return 0 ; else: return n + somme(n - 1). somme(4) = 4 + 3 + 2 + 1 = 10. Barème : cas de base (2), appel récursif (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "Bases de données : clés étrangères et jointures",
+  "d": "Relier deux tables avec une jointure SQL.",
+  "lessons": [
+   [
+    "Clé étrangère",
+    "Une clé étrangère est un champ qui référence la clé primaire d'une autre table. Dans eleves(id, nom, id_classe), id_classe référence classes(id, nom_classe). Elle relie les deux tables sans répéter les données.",
+    [
+     [
+      "Une clé étrangère :",
+      [
+       "Référence la clé primaire d'une autre table",
+       "Supprime une table",
+       "Trie les champs"
+      ],
+      0,
+      "Elle crée le lien."
+     ],
+     [
+      "Elle permet d'éviter :",
+      [
+       "La répétition des données",
+       "L'enregistrement",
+       "Les champs"
+      ],
+      0,
+      "On stocke l'information une seule fois."
+     ]
+    ]
+   ],
+   [
+    "La jointure",
+    "SELECT eleves.nom, classes.nom_classe FROM eleves JOIN classes ON eleves.id_classe = classes.id ; associe chaque élève à sa classe. La condition ON précise le lien entre les deux tables.",
+    [
+     [
+      "Dans la jointure, ON indique :",
+      [
+       "La condition de liaison",
+       "Le tri",
+       "Le nombre de lignes"
+      ],
+      0,
+      "Elle fait correspondre les clés."
+     ],
+     [
+      "La jointure permet d'obtenir :",
+      [
+       "Des informations de deux tables dans un même résultat",
+       "Une table vide",
+       "Un fichier image"
+      ],
+      0,
+      "Elle rapproche les données."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Jointures",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Quelle clause relie les tables ?",
+     [
+      "JOIN ... ON",
+      "ORDER BY",
+      "DELETE"
+     ],
+     0,
+     "Jointure."
+    ],
+    [
+     "Dans classes(id, nom_classe), « id » est :",
+     [
+      "La clé primaire",
+      "Une clé étrangère",
+      "Un enregistrement"
+     ],
+     0,
+     "Elle identifie la classe."
+    ]
+   ],
+   [
+    "Les tables livres(id, titre, id_auteur) et auteurs(id, nom) existent. Écris la requête qui affiche le titre et le nom de l'auteur.",
+    "SELECT livres.titre, auteurs.nom FROM livres JOIN auteurs ON livres.id_auteur = auteurs.id. Barème : SELECT (2), JOIN (2), ON (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "La politique budgétaire",
+  "d": "Budget de l'État, déficit et leviers de politique budgétaire.",
+  "lessons": [
+   [
+    "Le budget de l'État",
+    "Le budget de l'État regroupe les recettes (impôts, taxes) et les dépenses (éducation, santé, infrastructures). Solde budgétaire = recettes − dépenses. Un solde négatif est un déficit, financé par l'emprunt, ce qui alimente la dette publique.",
+    [
+     [
+      "Recettes de 90 et dépenses de 100 : le solde est :",
+      [
+       "−10 (déficit)",
+       "+10 (excédent)",
+       "0"
+      ],
+      0,
+      "90 − 100."
+     ],
+     [
+      "Un déficit est financé par :",
+      [
+       "L'emprunt",
+       "La suppression de l'État",
+       "La gratuité"
+      ],
+      0,
+      "Ce qui augmente la dette."
+     ]
+    ]
+   ],
+   [
+    "Relance et rigueur",
+    "En période de ralentissement, la politique de relance augmente les dépenses ou baisse les impôts pour stimuler la demande. La politique de rigueur réduit le déficit en réduisant les dépenses ou en augmentant les impôts.",
+    [
+     [
+      "Une politique de relance :",
+      [
+       "Augmente les dépenses ou baisse les impôts",
+       "Réduit toute dépense",
+       "Supprime les recettes"
+      ],
+      0,
+      "Elle stimule la demande."
+     ],
+     [
+      "La rigueur vise surtout à :",
+      [
+       "Réduire le déficit",
+       "Augmenter la consommation",
+       "Augmenter la dette"
+      ],
+      0,
+      "Elle assainit les finances."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Budget",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si les recettes dépassent les dépenses, le budget est :",
+     [
+      "Excédentaire",
+      "Déficitaire",
+      "Supprimé"
+     ],
+     0,
+     "Solde positif."
+    ],
+    [
+     "Un impôt est une :",
+     [
+      "Recette de l'État",
+      "Dépense de l'État",
+      "Dette privée"
+     ],
+     0,
+     "Il alimente le budget."
+    ]
+   ],
+   [
+    "Recettes : 120 milliards, dépenses : 135 milliards. Calcule le solde et propose une mesure pour le réduire.",
+    "Solde = 120 − 135 = −15 milliards (déficit). Mesure : augmenter les recettes fiscales ou réduire certaines dépenses. Barème : solde (3), mesure (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "L'analyse financière : les ratios",
+  "d": "Calculer et interpréter des ratios d'autonomie, de liquidité et de rentabilité.",
+  "lessons": [
+   [
+    "Autonomie et liquidité",
+    "Ratio d'autonomie financière = capitaux propres ÷ total du passif. Avec 400 de capitaux propres et 1 000 de passif, il vaut 0,4 (40 %). Ratio de liquidité générale = actif circulant ÷ dettes à court terme : 600 ÷ 400 = 1,5.",
+    [
+     [
+      "Capitaux propres 300 et total du passif 1 000 : l'autonomie vaut :",
+      [
+       "0,3",
+       "3",
+       "30"
+      ],
+      0,
+      "300 ÷ 1 000."
+     ],
+     [
+      "Un ratio de liquidité supérieur à 1 signifie que :",
+      [
+       "L'actif circulant couvre les dettes à court terme",
+       "L'entreprise a fermé",
+       "Les stocks sont nuls"
+      ],
+      0,
+      "Elle peut payer ses dettes proches."
+     ]
+    ]
+   ],
+   [
+    "Rentabilité",
+    "Rentabilité commerciale = résultat ÷ chiffre d'affaires. Un résultat de 50 pour un chiffre d'affaires de 500 donne 10 %. Plus le ratio est élevé, plus l'entreprise gagne par dinar vendu.",
+    [
+     [
+      "Résultat 60 et chiffre d'affaires 600 : la rentabilité est :",
+      [
+       "10 %",
+       "1 %",
+       "100 %"
+      ],
+      0,
+      "60 ÷ 600."
+     ],
+     [
+      "Une rentabilité en hausse indique :",
+      [
+       "Une amélioration de la performance",
+       "Une faillite",
+       "Une absence de ventes"
+      ],
+      0,
+      "L'entreprise gagne plus par vente."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Ratios",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Actif circulant 300 et dettes à court terme 600 : la liquidité vaut :",
+     [
+      "0,5",
+      "2",
+      "1,5"
+     ],
+     0,
+     "300 ÷ 600."
+    ],
+    [
+     "Une faible autonomie financière signifie :",
+     [
+      "Une forte dépendance aux dettes",
+      "Une forte indépendance",
+      "Aucun risque"
+     ],
+     0,
+     "Les capitaux propres sont faibles."
+    ]
+   ],
+   [
+    "Capitaux propres 500, total du passif 1 250, actif circulant 800, dettes à court terme 400. Calcule l'autonomie financière et la liquidité générale puis commente.",
+    "Autonomie = 500 ÷ 1 250 = 0,4. Liquidité = 800 ÷ 400 = 2 : l'entreprise couvre largement ses dettes à court terme. Barème : autonomie (2), liquidité (2), commentaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "La synapse et la transmission du message nerveux",
+  "d": "Passage du message nerveux d'un neurone à l'autre.",
+  "lessons": [
+   [
+    "Message électrique et chimique",
+    "Le long d'un neurone, le message nerveux est électrique (potentiel d'action). À la synapse, il devient chimique : les vésicules libèrent un neurotransmetteur (ex. acétylcholine) dans la fente synaptique. Le neurotransmetteur se fixe sur des récepteurs du neurone suivant.",
+    [
+     [
+      "À la synapse, le message est transmis sous forme :",
+      [
+       "Chimique",
+       "Seulement électrique",
+       "Sonore"
+      ],
+      0,
+      "Par un neurotransmetteur."
+     ],
+     [
+      "L'acétylcholine est :",
+      [
+       "Un neurotransmetteur",
+       "Un glucide",
+       "Une enzyme digestive"
+      ],
+      0,
+      "Elle transmet le message."
+     ]
+    ]
+   ],
+   [
+    "Sens et perturbations",
+    "La transmission synaptique est unidirectionnelle : du neurone présynaptique vers le postsynaptique. Certaines substances perturbent la synapse : le curare bloque les récepteurs de l'acétylcholine et paralyse les muscles.",
+    [
+     [
+      "La transmission synaptique est :",
+      [
+       "Unidirectionnelle",
+       "Bidirectionnelle",
+       "Impossible"
+      ],
+      0,
+      "Les neurotransmetteurs sont libérés d'un seul côté."
+     ],
+     [
+      "Le curare provoque :",
+      [
+       "Une paralysie musculaire",
+       "Une digestion rapide",
+       "Une augmentation de force"
+      ],
+      0,
+      "Il bloque les récepteurs."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Synapse",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La fente synaptique est :",
+     [
+      "L'espace entre deux neurones",
+      "Une cellule musculaire",
+      "Un type de vaisseau"
+     ],
+     0,
+     "Les neurones ne se touchent pas."
+    ],
+    [
+     "Les vésicules synaptiques contiennent :",
+     [
+      "Le neurotransmetteur",
+      "L'ADN",
+      "Le sang"
+     ],
+     0,
+     "Elles le libèrent."
+    ]
+   ],
+   [
+    "Décris les étapes de la transmission d'un message nerveux à travers une synapse.",
+    "Arrivée du potentiel d'action, libération du neurotransmetteur dans la fente, fixation sur les récepteurs du neurone suivant, naissance d'un nouveau message. Barème : 1,5 point par étape."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Le mouvement d'un projectile",
+  "d": "Mouvement horizontal et chute d'un projectile lancé horizontalement.",
+  "lessons": [
+   [
+    "Deux mouvements indépendants",
+    "Un projectile lancé horizontalement avec la vitesse v₀ a un mouvement horizontal uniforme : x = v₀ × t, et un mouvement vertical uniformément accéléré par la pesanteur : y = ½ × g × t² (y mesuré vers le bas).",
+    [
+     [
+      "Le mouvement horizontal est :",
+      [
+       "Uniforme",
+       "Uniformément accéléré",
+       "Nul"
+      ],
+      0,
+      "Aucune force horizontale."
+     ],
+     [
+      "Le mouvement vertical est accéléré par :",
+      [
+       "La pesanteur",
+       "La vitesse initiale",
+       "L'air seulement"
+      ],
+      0,
+      "Accélération g."
+     ]
+    ]
+   ],
+   [
+    "Temps de chute et portée",
+    "Le temps de chute d'une hauteur h est t = √(2h ÷ g). Pour h = 20 m et g = 10 m/s², t = 2 s. La portée vaut v₀ × t : avec v₀ = 15 m/s, la portée est 30 m.",
+    [
+     [
+      "h = 20 m et g = 10 m/s² : le temps de chute vaut :",
+      [
+       "2 s",
+       "4 s",
+       "20 s"
+      ],
+      0,
+      "√(2 × 20 ÷ 10) = 2."
+     ],
+     [
+      "Avec v₀ = 15 m/s et t = 2 s, la portée vaut :",
+      [
+       "30 m",
+       "17 m",
+       "7,5 m"
+      ],
+      0,
+      "15 × 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Projectile",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si on double la vitesse horizontale, le temps de chute :",
+     [
+      "Ne change pas",
+      "Double",
+      "Est divisé par deux"
+     ],
+     0,
+     "Il dépend seulement de h et g."
+    ],
+    [
+     "Si on double la vitesse horizontale, la portée :",
+     [
+      "Double",
+      "Reste identique",
+      "Est divisée par deux"
+     ],
+     0,
+     "x = v₀ × t."
+    ]
+   ],
+   [
+    "Une balle est lancée horizontalement à 12 m/s depuis une hauteur de 45 m (g = 10 m/s²). Calcule le temps de chute et la portée.",
+    "t = √(2 × 45 ÷ 10) = √9 = 3 s ; portée = 12 × 3 = 36 m. Barème : temps (3), portée (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "g": "ar",
+  "t": "القصة القصيرة",
+  "d": "عناصر القصة القصيرة وتحليلها.",
+  "lessons": [
+   [
+    "عناصر القصة",
+    "القصة القصيرة سرد نثري موجز يتناول حدثًا واحدًا. عناصرها: الحدث، والشخصيات، والزمان والمكان، والحبكة التي تضم البداية والعقدة والحل، والراوي. ومن أعلام القصة التونسية علي الدوعاجي.",
+    [
+     [
+      "من عناصر القصة القصيرة:",
+      [
+       "الحدث والشخصيات",
+       "الأوزان والقافية",
+       "الأبيات الشعرية"
+      ],
+      0,
+      "هذه عناصر السرد."
+     ],
+     [
+      "الحبكة تضم:",
+      [
+       "البداية والعقدة والحل",
+       "المطلع والخاتمة فقط",
+       "القافية والروي"
+      ],
+      0,
+      "تنظّم الأحداث."
+     ]
+    ]
+   ],
+   [
+    "السرد والحوار",
+    "يعتمد الكاتب السرد لنقل الأحداث والوصف لتصوير المكان والشخصية، والحوار لإظهار طباع الشخصيات. والراوي قد يكون من داخل القصة أو من خارجها.",
+    [
+     [
+      "الحوار في القصة يكشف:",
+      [
+       "طباع الشخصيات",
+       "عدد الصفحات",
+       "اسم الناشر"
+      ],
+      0,
+      "بكلام الشخصيات."
+     ],
+     [
+      "الراوي هو:",
+      [
+       "من يروي الأحداث",
+       "عنوان القصة",
+       "المكان فقط"
+      ],
+      0,
+      "ينقل الأحداث للقارئ."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "القصة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العقدة هي:",
+     [
+      "نقطة التأزم في الأحداث",
+      "نهاية القصة",
+      "اسم الشخصية"
+     ],
+     0,
+     "يتصاعد عندها الصراع."
+    ],
+    [
+     "القصة القصيرة تتميز بـ:",
+     [
+      "الإيجاز ووحدة الحدث",
+      "كثرة الأحداث المتشعبة",
+      "كثرة الأبيات"
+     ],
+     0,
+     "تركّز على موقف واحد."
+    ]
+   ],
+   [
+    "اذكر عناصر القصة القصيرة الأربعة التي تراها أهم، وبيّن دور واحد منها.",
+    "الحدث، الشخصيات، الزمان والمكان، الحبكة. مثال: الحبكة تنظم الأحداث بين البداية والعقدة والحل. التنقيط: العناصر (4)، الدور (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "Lire le texte théâtral : répliques et didascalies",
+  "d": "Lire un texte de théâtre : répliques, didascalies et situation de communication.",
+  "lessons": [
+   [
+    "Éléments du texte",
+    "Un texte théâtral est composé de répliques (paroles des personnages) et de didascalies (indications de mise en scène, en italique ou entre parenthèses). Il est divisé en actes et en scènes. Le monologue est la parole d'un personnage seul ; l'aparté est dite au spectateur.",
+    [
+     [
+      "Les didascalies sont :",
+      [
+       "Des indications de mise en scène",
+       "Des répliques",
+       "Des titres de chapitre"
+      ],
+      0,
+      "Elles guident le jeu et le décor."
+     ],
+     [
+      "Une scène est :",
+      [
+       "Une division d'un acte",
+       "Un livre entier",
+       "Un personnage"
+      ],
+      0,
+      "Un acte comprend plusieurs scènes."
+     ]
+    ]
+   ],
+   [
+    "Double énonciation",
+    "Au théâtre, les personnages parlent entre eux, mais le texte s'adresse aussi au spectateur : c'est la double énonciation. Un personnage peut dire quelque chose que son interlocuteur ne sait pas, ce qui crée l'ironie dramatique ou le comique.",
+    [
+     [
+      "La double énonciation signifie que :",
+      [
+       "Les paroles s'adressent aux personnages et au public",
+       "Un seul personnage parle",
+       "Le texte est un poème"
+      ],
+      0,
+      "Le spectateur écoute aussi."
+     ],
+     [
+      "Un aparté est :",
+      [
+       "Une parole que seul le public entend",
+       "Une scène entière",
+       "Un décor"
+      ],
+      0,
+      "Le personnage parle au public."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Théâtre",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Dans un texte de théâtre, les répliques sont écrites :",
+     [
+      "Après le nom du personnage",
+      "Dans les didascalies",
+      "Dans le titre"
+     ],
+     0,
+     "On indique qui parle."
+    ],
+    [
+     "Un monologue est :",
+     [
+      "La parole d'un personnage seul sur scène",
+      "Un dialogue entre deux",
+      "Une didascalie"
+     ],
+     0,
+     "Il révèle ses pensées."
+    ]
+   ],
+   [
+    "Explique la différence entre réplique et didascalie, puis donne un exemple de chaque.",
+    "Réplique : parole d'un personnage (« Que fais-tu ? »). Didascalie : indication scénique (Il entre en courant.). Barème : définitions (4), exemples (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Intégrales et calcul d'aires",
+  "d": "Calculer une intégrale avec une primitive et interpréter l'aire.",
+  "lessons": [
+   [
+    "Calcul d'une intégrale",
+    "Si F est une primitive de f, alors l'intégrale de a à b de f(x)dx vaut F(b) − F(a). Pour f(x) = x : F(x) = x²/2, donc l'intégrale de 0 à 2 vaut 2²/2 − 0 = 2. Pour f(x) = 3x² : F(x) = x³, intégrale de 0 à 2 : 8.",
+    [
+     [
+      "L'intégrale de 0 à 2 de f(x) = x vaut :",
+      [
+       "2",
+       "4",
+       "1"
+      ],
+      0,
+      "F(2) − F(0) = 2."
+     ],
+     [
+      "Une primitive de f(x) = 3x² est :",
+      [
+       "x³",
+       "6x",
+       "x²"
+      ],
+      0,
+      "On dérive x³ pour retrouver 3x²."
+     ]
+    ]
+   ],
+   [
+    "Interprétation géométrique",
+    "Si f ≥ 0 sur [a ; b], l'intégrale de a à b de f est l'aire (en unités d'aire) du domaine délimité par la courbe, l'axe des abscisses et les droites x = a et x = b. Exemple : l'aire sous y = 2x entre 0 et 3 est 9.",
+    [
+     [
+      "L'aire sous y = 2x entre 0 et 3 vaut :",
+      [
+       "9",
+       "6",
+       "3"
+      ],
+      0,
+      "F(x) = x², donc 3² − 0 = 9."
+     ],
+     [
+      "L'intégrale d'une fonction positive représente :",
+      [
+       "Une aire",
+       "Une pente",
+       "Un périmètre"
+      ],
+      0,
+      "Aire sous la courbe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Intégrales",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'intégrale de 1 à 3 de f(x) = 2x vaut :",
+     [
+      "8",
+      "6",
+      "9"
+     ],
+     0,
+     "F(x) = x² ; 9 − 1 = 8."
+    ],
+    [
+     "L'intégrale de a à a de f vaut :",
+     [
+      "0",
+      "1",
+      "f(a)"
+     ],
+     0,
+     "Les bornes sont égales."
+    ]
+   ],
+   [
+    "Calcule l'aire du domaine délimité par la courbe de f(x) = x², l'axe des abscisses et les droites x = 0 et x = 3.",
+    "Primitive F(x) = x³/3 ; aire = 3³/3 − 0 = 9 unités d'aire. Barème : primitive (2), calcul (2), résultat avec unité (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Le moteur à courant continu",
+  "d": "Principe, caractéristiques et rendement d'un moteur à courant continu.",
+  "lessons": [
+   [
+    "Principe",
+    "Un moteur à courant continu convertit l'énergie électrique en énergie mécanique. Il comprend un stator (aimants ou bobines fixes), un rotor (bobine tournante), un collecteur et des balais qui alimentent le rotor. La vitesse augmente avec la tension d'alimentation.",
+    [
+     [
+      "Un moteur à courant continu convertit :",
+      [
+       "L'énergie électrique en énergie mécanique",
+       "L'énergie mécanique en lumière",
+       "La chaleur en son"
+      ],
+      0,
+      "C'est sa fonction."
+     ],
+     [
+      "Le rotor est :",
+      [
+       "La partie tournante",
+       "La partie fixe",
+       "Le fil d'alimentation"
+      ],
+      0,
+      "Il tourne dans le stator."
+     ]
+    ]
+   ],
+   [
+    "Sens de rotation et rendement",
+    "Pour inverser le sens de rotation, on inverse la polarité de l'alimentation. Le rendement est η = puissance utile ÷ puissance absorbée. Pour une puissance absorbée de 100 W et une puissance utile de 80 W, η = 0,8 soit 80 %.",
+    [
+     [
+      "Pour changer le sens de rotation, on :",
+      [
+       "Inverse la polarité",
+       "Double la masse",
+       "Coupe l'aimant"
+      ],
+      0,
+      "On change le sens du courant."
+     ],
+     [
+      "Puissance absorbée 200 W, puissance utile 150 W : le rendement est :",
+      [
+       "75 %",
+       "133 %",
+       "50 %"
+      ],
+      0,
+      "150 ÷ 200."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Moteur CC",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le rendement d'un moteur est toujours :",
+     [
+      "Inférieur à 100 %",
+      "Supérieur à 100 %",
+      "Égal à 200 %"
+     ],
+     0,
+     "Il y a des pertes (chaleur, frottements)."
+    ],
+    [
+     "Le rôle des balais est :",
+     [
+      "Alimenter le rotor en courant",
+      "Refroidir le moteur",
+      "Mesurer la vitesse"
+     ],
+     0,
+     "Contact avec le collecteur."
+    ]
+   ],
+   [
+    "Un moteur absorbe 120 W et fournit une puissance mécanique utile de 90 W. Calcule son rendement et indique l'origine des pertes.",
+    "η = 90 ÷ 120 = 0,75 soit 75 %. Pertes : chaleur dans les bobinages (effet Joule) et frottements mécaniques. Barème : calcul (3), origine des pertes (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "How to write an opinion essay",
+  "d": "Structure and language of an opinion essay.",
+  "lessons": [
+   [
+    "Structure",
+    "An opinion essay has an introduction (present the topic and your opinion), two or three body paragraphs (one idea each, with an example) and a conclusion (restate your opinion). Each paragraph starts with a topic sentence.",
+    [
+     [
+      "A topic sentence:",
+      [
+       "Introduces the main idea of a paragraph",
+       "Ends the essay",
+       "Gives a list of names"
+      ],
+      0,
+      "It opens the paragraph."
+     ],
+     [
+      "The conclusion should:",
+      [
+       "Restate your opinion",
+       "Introduce a new topic",
+       "Contain only questions"
+      ],
+      0,
+      "It closes the argument."
+     ]
+    ]
+   ],
+   [
+    "Useful language",
+    "To give your opinion: In my opinion, I believe that. To add ideas: Firstly, Moreover, In addition. To contrast: However, On the other hand. To conclude: In conclusion, To sum up.",
+    [
+     [
+      "Which phrase introduces a contrast?",
+      [
+       "However",
+       "Moreover",
+       "In conclusion"
+      ],
+      0,
+      "However contrasts."
+     ],
+     [
+      "Which phrase gives an opinion?",
+      [
+       "In my opinion",
+       "For example",
+       "Firstly"
+      ],
+      0,
+      "It states a view."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Opinion essay",
+   "Answer using the lesson.",
+   [
+    [
+     "Which word adds an idea?",
+     [
+      "Moreover",
+      "However",
+      "Although"
+     ],
+     0,
+     "Moreover adds information."
+    ],
+    [
+     "An example in a body paragraph:",
+     [
+      "Supports the idea",
+      "Replaces the topic sentence",
+      "Is not needed in an essay"
+     ],
+     0,
+     "It makes the argument concrete."
+    ]
+   ],
+   [
+    "Write an introduction (3 sentences) for an essay about 'Students should wear school uniforms'.",
+    "Example: School uniforms are a topic of debate. Some people think they limit freedom. In my opinion, students should wear them because they promote equality. Marking: topic (2), opinion (2), clarity (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "المعرفة العلمية والمنهج التجريبي",
+  "d": "خطوات المنهج التجريبي وحدود المعرفة العلمية.",
+  "lessons": [
+   [
+    "المنهج التجريبي",
+    "يقوم المنهج التجريبي على خطوات: الملاحظة، ثم طرح فرضية، ثم التجربة للتحقق منها، ثم صياغة القانون. وقد صاغ كلود برنار هذه الخطوات في الطب التجريبي.",
+    [
+     [
+      "أول خطوة في المنهج التجريبي:",
+      [
+       "الملاحظة",
+       "صياغة القانون",
+       "الاستنتاج النهائي"
+      ],
+      0,
+      "يبدأ البحث بالملاحظة."
+     ],
+     [
+      "الفرضية هي:",
+      [
+       "تفسير مقترح يُختبر بالتجربة",
+       "قانون ثابت",
+       "نتيجة نهائية"
+      ],
+      0,
+      "تحتاج إلى التحقق."
+     ]
+    ]
+   ],
+   [
+    "حدود العلم",
+    "المعرفة العلمية قابلة للمراجعة: إذا ناقضت التجربة فرضية فإنها تُعدّل أو تُرفض. ويرى بوبر أن النظرية العلمية هي التي يمكن اختبارها وإمكانية تكذيبها بالتجربة.",
+    [
+     [
+      "المعرفة العلمية تتميز بأنها:",
+      [
+       "قابلة للمراجعة والاختبار",
+       "ثابتة لا تتغير",
+       "لا تحتاج دليلًا"
+      ],
+      0,
+      "تتطور مع التجربة."
+     ],
+     [
+      "إذا ناقضت التجربة الفرضية:",
+      [
+       "نعدلها أو نرفضها",
+       "نتجاهل التجربة",
+       "نعدّها قانونًا"
+      ],
+      0,
+      "هذا هو الموقف العلمي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العلم",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التجربة تُستعمل من أجل:",
+     [
+      "اختبار الفرضية",
+      "تزيين البحث",
+      "إخفاء النتيجة"
+     ],
+     0,
+     "للتحقق منها."
+    ],
+    [
+     "القانون العلمي يُصاغ بعد:",
+     [
+      "التحقق المتكرر من الفرضية",
+      "أول ملاحظة فقط",
+      "غياب التجربة"
+     ],
+     0,
+     "يكون مدعومًا بنتائج."
+    ]
+   ],
+   [
+    "لماذا تُعدّ المعرفة العلمية قابلة للتطور؟ اشرح بمثال.",
+    "لأن الفرضيات تُختبر باستمرار، فإذا ناقضتها تجارب جديدة عُدّلت. مثال: تطوّر نماذج تفسير الذرة بتطور التجارب. التنقيط: الفكرة (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "الأمم المتحدة والمنظمات الدولية",
+  "d": "نشأة الأمم المتحدة وأجهزتها ودورها.",
+  "lessons": [
+   [
+    "النشأة والأهداف",
+    "تأسست منظمة الأمم المتحدة سنة 1945 بعد الحرب العالمية الثانية للحفاظ على السلم والأمن الدوليين، وحماية حقوق الإنسان، وتنمية التعاون بين الدول. وانضمت إليها تونس سنة 1956.",
+    [
+     [
+      "تأسست الأمم المتحدة سنة:",
+      [
+       "1945",
+       "1919",
+       "1956"
+      ],
+      0,
+      "بعد الحرب العالمية الثانية."
+     ],
+     [
+      "من أهدافها:",
+      [
+       "حفظ السلم والأمن الدوليين",
+       "فرض نظام واحد على كل الدول",
+       "منع التعاون"
+      ],
+      0,
+      "هذا هدفها الأول."
+     ]
+    ]
+   ],
+   [
+    "الأجهزة",
+    "من أجهزتها الجمعية العامة التي تضم كل الدول الأعضاء، ومجلس الأمن الذي له خمسة أعضاء دائمين يتمتعون بحق النقض، والأمانة العامة، ومحكمة العدل الدولية.",
+    [
+     [
+      "عدد الأعضاء الدائمين في مجلس الأمن:",
+      [
+       "5",
+       "15",
+       "10"
+      ],
+      0,
+      "لهم حق النقض."
+     ],
+     [
+      "الجمعية العامة تضم:",
+      [
+       "جميع الدول الأعضاء",
+       "خمس دول فقط",
+       "ممثلي الشركات"
+      ],
+      0,
+      "لكل دولة صوت."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأمم المتحدة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حق النقض يملكه:",
+     [
+      "الأعضاء الدائمون في مجلس الأمن",
+      "كل الدول",
+      "الأمانة العامة"
+     ],
+     0,
+     "يمكنهم إسقاط قرار."
+    ],
+    [
+     "من مهام المنظمة:",
+     [
+      "حماية حقوق الإنسان وتنمية التعاون",
+      "إعلان الحروب",
+      "جمع الضرائب من الأفراد"
+     ],
+     0,
+     "هذه من أهدافها."
+    ]
+   ],
+   [
+    "عدّد جهازين من أجهزة الأمم المتحدة مع دور كل منهما.",
+    "الجمعية العامة: تجمع كل الدول وتناقش القضايا العالمية. مجلس الأمن: يحفظ السلم والأمن ويصدر قرارات ملزمة. التنقيط: ثلاث درجات لكل جهاز مع الدور."
+   ]
+  ]
  }
 ]
