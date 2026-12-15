@@ -33,12 +33,13 @@ const inProgress = computed(() =>
 )
 const lessonsDone = computed(() => (courses.data.value ?? []).reduce((sum, item) => sum + item.completed, 0))
 const lessonsTotal = computed(() => (courses.data.value ?? []).reduce((sum, item) => sum + item.lessons, 0))
-const todo = computed(() =>
+const pending = computed(() =>
   (assessments.data.value ?? [])
     .filter((item) => item.status === 'todo' || item.status === 'in_progress')
-    .sort((a, b) => a.due_at.localeCompare(b.due_at))
-    .slice(0, 3),
+    .sort((a, b) => a.due_at.localeCompare(b.due_at)),
 )
+const todo = computed(() => pending.value.slice(0, 3))
+const dueCount = computed(() => pending.value.length)
 const nextSession = computed(() =>
   (bookings.data.value ?? [])
     .filter((item) => item.status !== 'cancelled' && new Date(item.starts_at) > new Date())
@@ -61,7 +62,7 @@ const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
     </template>
     <template #tiles>
       <HeroTile icon="star" :value="points" :label="t('dashboard.points')" />
-      <HeroTile icon="check" :value="lessonsDone" :label="t('dashboard.lessonsDone')" to="/my/courses" />
+      <HeroTile icon="exam" :value="dueCount" :label="t('dashboard.todo')" to="/my/assessments" :alert="dueCount > 0" />
       <HeroTile icon="book" :value="courses.data.value?.length ?? 0" :label="t('dashboard.coursesFollowed')" to="/my/courses" />
     </template>
   </DashHero>
