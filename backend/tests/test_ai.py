@@ -172,6 +172,24 @@ def test_only_questions_the_lesson_can_back_up_are_kept() -> None:
     assert reasons({"prompt": "?"}, {**GOOD, "correct": 3}) == ["malformed", "malformed"]  # type: ignore[list-item]
 
 
+def test_a_wrong_choice_is_kept_when_only_a_symbol_differs_but_not_when_it_adds_to_the_answer() -> (
+    None
+):
+    rule = {
+        "fact": "Pour une baisse de t %, on multiplie par 1 − t/100.",
+        "prompt": "Comment appliquer une baisse de t % ?",
+        "correct": "on multiplie par 1 − t/100",
+    }
+    lesson = orchestrator.words(rule["fact"])
+    other_sign = {**rule, "wrong": ["on multiplie par 1 + t/100", "on divise par 2"]}
+    # « … + 0 » vaut la bonne réponse : une question à deux bonnes réponses est écartée.
+    plus_zero = {**rule, "wrong": ["on multiplie par 1 − t/100 + 0", "on divise par 2"]}
+
+    assert orchestrator.judge(other_sign, lesson) is None
+    assert orchestrator.judge(plus_zero, lesson) == "wrong_choice_is_true"
+    assert orchestrator.tokens("1 \u2212 t/100.") == ["1", "-", "t", "/", "100"]
+
+
 def test_arabic_is_compared_without_short_vowels() -> None:
     lesson = orchestrator.words("الكَسْرُ يُمَثِّلُ جُزْءًا مِنَ الكُلِّ")
     fact = {

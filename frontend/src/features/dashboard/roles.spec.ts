@@ -23,6 +23,7 @@ const teacherStats = {
   ],
   grading: [{ assessment_id: 'a9', title: 'Devoir 7', course_title: 'Fractions', copies: 3 }],
   top_courses: [{ id: 'c1', title: 'Fractions', status: 'published', blocked: false, lessons: 4, students: 14 }],
+  enrollments_14d: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 3],
 }
 
 describe('teacher dashboard', () => {
@@ -35,9 +36,10 @@ describe('teacher dashboard', () => {
     expect(wrapper.text()).toContain('Amal Trabelsi')
     expect(wrapper.find('a[href="/teacher/courses/c1"]').text()).toBe('Fractions')
     expect(wrapper.text()).toContain('14 students · 4 lessons')
-    expect(wrapper.text()).toContain('Sessions given this month')
+    expect(wrapper.text()).toContain('4 session(s) this month')
+    expect(wrapper.find('svg[role="img"]').attributes('aria-label')).toContain('6') // inscriptions des 14 jours
     expect(wrapper.text()).not.toContain('awaiting approval')
-    expect(wrapper.find('section a[href="/teacher/assessments/a9"]').text()).toBe('Devoir 7')
+    expect(wrapper.findAll('section a[href="/teacher/assessments/a9"]').map((link) => link.text())).toContain('Devoir 7')
     expect(wrapper.text()).toContain('3 copy(ies)')
   })
 
@@ -80,6 +82,7 @@ describe('admin dashboard', () => {
         bookings_upcoming: 7,
         bookings_pending: 2,
         recent_users: [{ id: 'u1', full_name: 'Sami Ben Ali', role: 'teacher', created_at: future }],
+        signups_14d: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3],
       },
     })
     const { wrapper } = await visit('/dashboard')

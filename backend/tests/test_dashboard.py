@@ -53,6 +53,9 @@ def test_the_teacher_dashboard_counts_courses_students_and_copies_to_grade(
         }
     ]
     assert after["top_courses"][0]["students"] == 1
+    # Une inscription aujourd'hui : le dernier jour de la série la compte, les 13 autres non.
+    assert len(after["enrollments_14d"]) == 14
+    assert after["enrollments_14d"][-1] == 1 and sum(after["enrollments_14d"]) == 1
     student_id = room.teacher.get(f"{room.manage}/submissions").json()[0]["student_id"]
     url = f"{room.manage}/submissions/{student_id}/grade"
     assert room.teacher.post(url, json={"points": {"1": 2}}).status_code == 200
@@ -80,6 +83,7 @@ def test_the_admin_dashboard_counts_the_platform(signup: Signup, admin: TestClie
     assert data["profiles_pending"] == 1
     assert data["open_reports"] == 0 and data["users_suspended"] == 0
     assert len(data["recent_users"]) == 4
+    assert len(data["signups_14d"]) == 14 and data["signups_14d"][-1] == data["users_new_week"]
 
 
 def test_the_admin_user_list_can_be_searched(signup: Signup, admin: TestClient) -> None:

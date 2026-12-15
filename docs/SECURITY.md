@@ -46,6 +46,24 @@
   une question admettait plusieurs bonnes réponses et une autre tournait en rond ; plusieurs choix faux
   étaient trop évidents. Une première version du format donnait des réponses fausses : remesurer après
   tout changement de modèle ou de consigne.
+- Garde-fous sur la sortie : chaque question doit citer une phrase retrouvée dans la leçon (au moins
+  75 % de ses mots, voyelles brèves arabes et accents ignorés), sa bonne réponse doit venir de cette
+  phrase sans figurer dans la question, et aucun choix faux ne doit être un morceau recopié de la
+  phrase (mots et symboles dans le même ordre : « 1 + t » face à « 1 − t » reste un vrai choix faux)
+  ni contenir toute la bonne réponse (« … + 0 »). Les questions écartées sont comptées et signalées à
+  l'enseignant. Le juge ne comprend pas le sens : deux écritures équivalentes d'un même résultat lui
+  échappent, la relecture reste indispensable.
+- Devoirs : l'assistant propose aussi des questions de devoir (choix et questions ouvertes avec corrigé
+  tiré du cours), jamais enregistrées sans l'enseignant. L'état « modèle prêt » est interrogé avant
+  d'afficher le bouton (le chargement dure environ une minute).
+- Mesure : `python -m app.modules.ai.evaluation [nombre] [graine]` tire des leçons réelles, interroge le
+  modèle et indique le taux de questions gardées (`EVAL_SHOW=1` affiche les écartées, `EVAL_DUMP` /
+  `EVAL_REPLAY` rejouent un jugement sans modèle). Mesures du 2026-12-15 sur 9 leçons (graine 2),
+  aucune génération en échec, environ une minute par génération : 22 questions gardées sur 28 avec un
+  premier juge (qui écartait à tort des choix faux ne différant que par un signe), 25 sur 28 avec le
+  juge actuel sur les mêmes sorties. Une consigne plus insistante sur des choix « très différents » a
+  donné moins bien (22 sur 28 avec le juge actuel) et n'a pas été retenue. Remesurer après tout
+  changement de modèle ou de consigne.
 - Aucun élève ne dialogue avec le modèle.
 
 ## Mineurs

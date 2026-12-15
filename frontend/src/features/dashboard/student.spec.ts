@@ -28,7 +28,7 @@ describe('student dashboard', () => {
     // Le cours en cours passe avant le cours terminé.
     expect(links.indexOf('Equations')).toBeLessThan(links.indexOf('Fractions'))
     expect(wrapper.text()).toContain('Finished')
-    expect(wrapper.findAll('[role="progressbar"]')).toHaveLength(2)
+    expect(wrapper.findAll('[role="progressbar"]')).toHaveLength(3) // deux cours et l'anneau d'avancement du bandeau
   })
 
   it('lists what is due and the next session, ignoring past and cancelled ones', async () => {

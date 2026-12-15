@@ -574,7 +574,12 @@
       "grading": "Copies à corriger",
       "copies": "{count} copie(s)",
       "sessionsMonth": "Séances données ce mois",
-      "incomeMonth": "Montant des séances du mois (réglé hors plateforme)"
+      "incomeMonth": "Montant des séances du mois (réglé hors plateforme)",
+      "incomeLabel": "Montant des séances",
+      "sessionsHint": "{count} séance(s) ce mois · réglé hors plateforme",
+      "lessonsHint": "{count} leçons rédigées",
+      "trend": "Inscriptions à vos cours · 14 jours",
+      "todo": "À traiter"
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",
@@ -585,6 +590,9 @@
       "mark": "Moyenne des devoirs : {mark} / 20"
     },
     "admin": {
+      "trend": "Nouveaux comptes · 14 jours",
+      "split": "Répartition des comptes",
+      "team": "Équipe",
       "intro": "L'état de la plateforme et ce qui demande une décision.",
       "attention": "À traiter",
       "profiles": "Profils à valider",

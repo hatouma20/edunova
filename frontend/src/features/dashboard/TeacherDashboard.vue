@@ -4,14 +4,20 @@ import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 import { api } from '../../api/client'
 import type { TeacherDashboard } from '../../api/types'
-import AppIcon from '../../components/AppIcon.vue'
-import PageHeader from '../../components/PageHeader.vue'
+import AppIcon, { type IconName } from '../../components/AppIcon.vue'
+import AreaChart from '../../components/charts/AreaChart.vue'
+import BarList, { type Bar } from '../../components/charts/BarList.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import DashEmpty from './DashEmpty.vue'
+import DashHero from './DashHero.vue'
+import DateBadge from './DateBadge.vue'
+import HeroTile from './HeroTile.vue'
+import DashPanel from './DashPanel.vue'
 import StatCard from './StatCard.vue'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const auth = useAuthStore()
 const { date, price } = useFormat()
 const stats = useLoad(() => api<TeacherDashboard>('GET', '/dashboard/teacher'))
@@ -21,13 +27,46 @@ const profileNotice = computed(() => {
   const status = stats.data.value?.profile_status
   return status === 'approved' ? '' : status ?? 'missing'
 })
+
+const shortDay = (daysAgo: number) =>
+  new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short' }).format(new Date(Date.now() - daysAgo * 86_400_000))
+const series = computed(() => stats.data.value?.enrollments_14d ?? [])
+
+const bars = computed<Bar[]>(() =>
+  (stats.data.value?.top_courses ?? []).map((course) => ({
+    key: course.id,
+    label: course.title,
+    value: course.students,
+    to: `/teacher/courses/${course.id}`,
+    hint: t('dashboard.teacher.courseLine', { students: course.students, lessons: course.lessons }),
+    tag: course.blocked ? t('dashboard.teacher.blocked') : course.status === 'published' ? undefined : t('dashboard.teacher.draft'),
+    tagClass: course.blocked ? 'pill-warn' : 'pill-neutral',
+  })),
+)
+
+/** Ce qui attend une réponse, dans l'ordre où l'on agit. */
+const todo = computed<{ icon: IconName; label: string; count: number; to?: string }[]>(() => {
+  const data = stats.data.value
+  if (!data) return []
+  return [
+    { icon: 'exam', label: t('dashboard.teacher.toGrade'), count: data.copies_to_grade, to: data.grading[0] ? `/teacher/assessments/${data.grading[0].assessment_id}` : '/teacher/courses' },
+    { icon: 'calendar', label: t('dashboard.teacher.pendingBookings'), count: data.pending_bookings, to: '/bookings' },
+    { icon: 'shield', label: t('dashboard.teacher.openReports'), count: data.open_reports },
+    { icon: 'check', label: t('dashboard.teacher.assessmentsOpen'), count: data.assessments_open },
+  ]
+})
 </script>
 
 <template>
-  <PageHeader :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.teacher.intro')">
-    <RouterLink to="/teacher/courses" class="btn">{{ t('dashboard.teacher.newCourse') }}</RouterLink>
-    <RouterLink to="/teacher/slots" class="btn-light">{{ t('nav.slots') }}</RouterLink>
-  </PageHeader>
+  <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.teacher.intro')">
+    <RouterLink to="/teacher/courses" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('dashboard.teacher.newCourse') }}</RouterLink>
+    <RouterLink to="/teacher/slots" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.slots') }}</RouterLink>
+    <template v-if="stats.data.value" #tiles>
+      <HeroTile icon="exam" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" :to="todo[0]?.to" :alert="stats.data.value.copies_to_grade > 0" />
+      <HeroTile icon="calendar" :value="stats.data.value.pending_bookings" :label="t('dashboard.teacher.pendingBookings')" to="/bookings" :alert="stats.data.value.pending_bookings > 0" />
+      <HeroTile icon="family" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" />
+    </template>
+  </DashHero>
 
   <StateBlock :loading="stats.loading.value && !stats.data.value" :error="stats.error.value">
     <template v-if="stats.data.value">
@@ -36,72 +75,63 @@ const profileNotice = computed(() => {
         <RouterLink to="/teacher/profile" class="btn-light">{{ t('dashboard.teacher.profile.open') }}</RouterLink>
       </div>
 
-      <ul class="mb-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <StatCard icon="exam" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" :to="stats.data.value.grading[0] ? `/teacher/assessments/${stats.data.value.grading[0].assessment_id}` : '/teacher/courses'" :alert="stats.data.value.copies_to_grade > 0" />
-        <StatCard icon="calendar" :value="stats.data.value.pending_bookings" :label="t('dashboard.teacher.pendingBookings')" to="/bookings" :alert="stats.data.value.pending_bookings > 0" />
-        <StatCard icon="shield" :value="stats.data.value.open_reports" :label="t('dashboard.teacher.openReports')" :alert="stats.data.value.open_reports > 0" />
-        <StatCard icon="star" :value="stats.data.value.rating === null ? '–' : `${stats.data.value.rating} / 5`" :label="t('dashboard.teacher.rating', { count: stats.data.value.reviews })" />
-        <StatCard icon="book" :value="stats.data.value.courses_published" :label="t('dashboard.teacher.published')" to="/teacher/courses" />
-        <StatCard icon="pen" :value="stats.data.value.courses_draft" :label="t('dashboard.teacher.drafts')" to="/teacher/courses" />
-        <StatCard icon="family" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" />
-        <StatCard icon="check" :value="stats.data.value.assessments_open" :label="t('dashboard.teacher.assessmentsOpen')" />
-        <StatCard icon="calendar" :value="stats.data.value.sessions_month" :label="t('dashboard.teacher.sessionsMonth')" to="/bookings" />
-        <StatCard icon="coins" :value="price(stats.data.value.income_month_millimes)" :label="t('dashboard.teacher.incomeMonth')" />
+      <ul class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <StatCard icon="book" tone="brand" :value="stats.data.value.courses_published" :label="t('dashboard.teacher.published')" :hint="`${t('dashboard.teacher.drafts')} : ${stats.data.value.courses_draft}`" to="/teacher/courses" />
+        <StatCard icon="family" tone="sky" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" :hint="t('dashboard.teacher.lessonsHint', { count: stats.data.value.lessons })" />
+        <StatCard icon="star" tone="amber" :value="stats.data.value.rating === null ? '–' : `${stats.data.value.rating} / 5`" :label="t('dashboard.teacher.rating', { count: stats.data.value.reviews })" />
+        <StatCard icon="coins" tone="emerald" :value="price(stats.data.value.income_month_millimes)" :label="t('dashboard.teacher.incomeLabel')" :hint="t('dashboard.teacher.sessionsHint', { count: stats.data.value.sessions_month })" to="/bookings" />
       </ul>
 
-      <section v-if="stats.data.value.grading.length" aria-labelledby="grading-title" class="mb-8">
-        <h2 id="grading-title" class="mb-3 text-xl font-bold">{{ t('dashboard.teacher.grading') }}</h2>
-        <ul class="flex flex-col gap-3">
-          <li v-for="line in stats.data.value.grading" :key="line.assessment_id" class="card card-link flex flex-wrap items-center justify-between gap-3 border-amber-300 p-4">
+      <div class="mb-6 grid gap-6 lg:grid-cols-3">
+        <DashPanel :title="t('dashboard.teacher.trend')" class="lg:col-span-2">
+          <AreaChart :values="series" :label="t('dashboard.teacher.trend')" :from="shortDay(13)" :to="shortDay(0)" />
+        </DashPanel>
+        <DashPanel :title="t('dashboard.teacher.todo')" flush>
+          <ul class="divide-y divide-slate-100">
+            <li v-for="item in todo" :key="item.label">
+              <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="flex items-center gap-3 px-5 py-3 transition" :class="item.to ? 'hover:bg-slate-50' : ''">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg" :class="item.count ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-500'"><AppIcon :name="item.icon" class="size-4" /></span>
+                <span class="min-w-0 flex-1 text-sm font-medium">{{ item.label }}</span>
+                <span class="pill" :class="item.count ? 'pill-warn' : 'pill-neutral'" dir="ltr">{{ item.count }}</span>
+              </component>
+            </li>
+          </ul>
+        </DashPanel>
+      </div>
+
+      <DashPanel v-if="stats.data.value.grading.length" :title="t('dashboard.teacher.grading')" class="mb-6" flush>
+        <ul class="divide-y divide-slate-100">
+          <li v-for="line in stats.data.value.grading" :key="line.assessment_id" class="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
             <div class="min-w-0">
-              <RouterLink :to="`/teacher/assessments/${line.assessment_id}`" class="font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ line.title }}</RouterLink>
+              <RouterLink :to="`/teacher/assessments/${line.assessment_id}`" class="font-semibold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ line.title }}</RouterLink>
               <p class="muted" dir="auto">{{ line.course_title }}</p>
             </div>
             <span class="pill pill-warn">{{ t('dashboard.teacher.copies', { count: line.copies }) }}</span>
           </li>
         </ul>
-      </section>
+      </DashPanel>
 
-      <div class="grid gap-8 lg:grid-cols-[3fr_2fr]">
-        <section aria-labelledby="mycourses-title">
-          <div class="mb-3 flex items-center justify-between gap-2">
-            <h2 id="mycourses-title" class="text-xl font-bold">{{ t('dashboard.teacher.myCourses') }}</h2>
-            <RouterLink to="/teacher/courses" class="text-sm font-semibold text-brand-700 hover:underline">{{ t('dashboard.seeAll') }}</RouterLink>
-          </div>
-          <div v-if="!stats.data.value.top_courses.length" class="card flex flex-col items-start gap-3">
-            <p class="text-slate-600">{{ t('dashboard.teacher.noCourses') }}</p>
+      <div class="grid gap-6 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.teacher.myCourses')" to="/teacher/courses" class="lg:col-span-3">
+          <DashEmpty v-if="!bars.length" icon="book" :text="t('dashboard.teacher.noCourses')">
             <RouterLink to="/teacher/library" class="btn-light">{{ t('dashboard.teacher.library') }}</RouterLink>
-          </div>
-          <ul v-else class="flex flex-col gap-3">
-            <li v-for="course in stats.data.value.top_courses" :key="course.id" class="card card-link flex flex-wrap items-center justify-between gap-3 p-4">
-              <div class="min-w-0">
-                <RouterLink :to="`/teacher/courses/${course.id}`" class="font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ course.title }}</RouterLink>
-                <p class="muted">{{ t('dashboard.teacher.courseLine', { students: course.students, lessons: course.lessons }) }}</p>
-              </div>
-              <span class="pill" :class="course.blocked ? 'pill-warn' : course.status === 'published' ? 'pill-success' : 'pill-neutral'">
-                {{ t(course.blocked ? 'dashboard.teacher.blocked' : course.status === 'published' ? 'dashboard.teacher.live' : 'dashboard.teacher.draft') }}
-              </span>
-            </li>
-          </ul>
-        </section>
+          </DashEmpty>
+          <BarList v-else :bars="bars" />
+        </DashPanel>
 
-        <section aria-labelledby="sessions-title">
-          <div class="mb-3 flex items-center justify-between gap-2">
-            <h2 id="sessions-title" class="text-xl font-bold">{{ t('dashboard.teacher.sessions') }}</h2>
-            <RouterLink to="/bookings" class="text-sm font-semibold text-brand-700 hover:underline">{{ t('dashboard.seeAll') }}</RouterLink>
-          </div>
-          <p v-if="!stats.data.value.next_sessions.length" class="card text-slate-600">{{ t('dashboard.noSession') }}</p>
-          <ul v-else class="flex flex-col gap-3">
-            <li v-for="booking in stats.data.value.next_sessions" :key="booking.id" class="card flex items-start gap-3 p-4">
-              <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-800"><AppIcon name="calendar" class="size-5" /></span>
-              <div>
-                <p class="font-semibold" dir="auto">{{ booking.student_name }}</p>
+        <DashPanel :title="t('dashboard.teacher.sessions')" to="/bookings" class="lg:col-span-2" flush>
+          <DashEmpty v-if="!stats.data.value.next_sessions.length" icon="calendar" :text="t('dashboard.noSession')" />
+          <ul v-else class="divide-y divide-slate-100">
+            <li v-for="booking in stats.data.value.next_sessions" :key="booking.id" class="flex items-center gap-3 px-5 py-3">
+              <DateBadge :iso="booking.starts_at" />
+              <div class="min-w-0 flex-1">
+                <p class="truncate font-semibold" dir="auto">{{ booking.student_name }}</p>
                 <p class="muted">{{ date(booking.starts_at) }}</p>
-                <span class="pill mt-2" :class="booking.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${booking.status}`) }}</span>
               </div>
+              <span class="pill" :class="booking.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${booking.status}`) }}</span>
             </li>
           </ul>
-        </section>
+        </DashPanel>
       </div>
     </template>
   </StateBlock>

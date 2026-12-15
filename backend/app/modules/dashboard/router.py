@@ -5,6 +5,7 @@ Le tableau de bord de l'élève et celui du parent s'appuient sur les routes `/m
 """
 
 import uuid
+from collections.abc import Iterable
 from datetime import UTC, datetime, timedelta
 from typing import Annotated
 
@@ -62,6 +63,7 @@ class TeacherDashboard(BaseModel):
     next_sessions: list[BookingOut]
     top_courses: list[CourseLine]
     grading: list[GradingLine]
+    enrollments_14d: list[int]  # inscriptions à vos cours par jour, du plus ancien au plus récent
 
 
 class RecentUser(BaseModel):
@@ -86,6 +88,25 @@ class AdminDashboard(BaseModel):
     bookings_upcoming: int
     bookings_pending: int
     recent_users: list[RecentUser]
+    signups_14d: list[int]  # comptes créés par jour, du plus ancien au plus récent
+
+
+DAYS = 14
+
+
+def per_day(moments: Iterable[datetime], now: datetime) -> list[int]:
+    """Nombre d'événements par jour (UTC) sur les DAYS derniers jours, aujourd'hui compris."""
+    today = now.date()
+    counts = [0] * DAYS
+    for moment in moments:
+        age = (today - moment.astimezone(UTC).date()).days
+        if 0 <= age < DAYS:
+            counts[DAYS - 1 - age] += 1
+    return counts
+
+
+def since(now: datetime) -> datetime:
+    return (now - timedelta(days=DAYS - 1)).replace(hour=0, minute=0, second=0, microsecond=0)
 
 
 def count(db: Db, query) -> int:  # type: ignore[no-untyped-def]
@@ -194,6 +215,14 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
         reviews=ratings[1],
         next_sessions=upcoming[:4],
         grading=queue[:5],
+        enrollments_14d=per_day(
+            db.scalars(
+                select(Enrollment.created_at).where(
+                    Enrollment.course_id.in_(my_courses), Enrollment.created_at >= since(now)
+                )
+            ),
+            now,
+        ),
         top_courses=[
             CourseLine(
                 id=course.id,
@@ -250,4 +279,7 @@ def admin_dashboard(_: Admin, db: Db) -> AdminDashboard:
             )
             for user in recent
         ],
+        signups_14d=per_day(
+            db.scalars(select(User.created_at).where(User.created_at >= since(now))), now
+        ),
     )
