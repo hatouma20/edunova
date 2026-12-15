@@ -66,6 +66,12 @@ html.dark {
 html.dark :is(.text-brand-700, .hover\:text-brand-700:hover, .pill-brand) {
   color: #a5b4fc;
 }
+/* Un « ! » de Tailwind est dans la couche utilities : pour le battre il faut y être aussi. */
+@layer utilities {
+  html.dark .text-brand-700\! {
+    color: #c7d2fe !important;
+  }
+}
 html.dark :is(.text-brand-800, .text-brand-900) {
   color: #c7d2fe;
 }
