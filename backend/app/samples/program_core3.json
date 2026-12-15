@@ -7733,5 +7733,1370 @@
     "لا تمسّ كرامة الآخرين ولا تحرّض على الكراهية. والصحافة تنقل الأخبار وتراقب الشأن العام وتحترم المصداقية. التنقيط: الحدود (3)، الدور (3)."
    ]
   ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les besoins et les biens",
+  "d": "Classer les besoins, les biens et les services.",
+  "lessons": [
+   [
+    "Les besoins",
+    "Un besoin est le sentiment d'un manque. Les besoins primaires (manger, boire, se loger) sont vitaux ; les besoins secondaires (loisirs, voyages) améliorent la qualité de vie.",
+    [
+     [
+      "Manger est un besoin :",
+      [
+       "Primaire",
+       "Secondaire",
+       "Superflu"
+      ],
+      0,
+      "Il est vital."
+     ],
+     [
+      "Un voyage de loisir correspond à un besoin :",
+      [
+       "Primaire",
+       "Secondaire",
+       "Inexistant"
+      ],
+      1,
+      "Il n'est pas vital."
+     ]
+    ]
+   ],
+   [
+    "Biens et services",
+    "Un bien est matériel (un livre), un service est immatériel (un cours). Un bien de consommation sert à satisfaire un besoin ; un bien de production sert à produire d'autres biens (une machine).",
+    [
+     [
+      "Une machine d'usine est un bien :",
+      [
+       "De consommation",
+       "De production",
+       "Immatériel"
+      ],
+      1,
+      "Elle sert à produire."
+     ],
+     [
+      "Une consultation médicale est :",
+      [
+       "Un service",
+       "Un bien matériel",
+       "Un bien de production"
+      ],
+      0,
+      "Elle est immatérielle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Besoins et biens",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le pain acheté pour être mangé est un bien :",
+     [
+      "De consommation",
+      "De production",
+      "Public uniquement"
+     ],
+     0,
+     "Il satisfait directement un besoin."
+    ],
+    [
+     "Un transport en bus est :",
+     [
+      "Un service",
+      "Un bien durable",
+      "Un besoin"
+     ],
+     0,
+     "Il est immatériel."
+    ]
+   ],
+   [
+    "Classe : un four de boulangerie, une baguette, un cours de langue. Justifie chaque réponse.",
+    "Four : bien de production. Baguette : bien de consommation. Cours : service. Barème : 2 points par classement justifié."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Emploi et chômage",
+  "d": "Population active, taux de chômage et causes du chômage.",
+  "lessons": [
+   [
+    "Population active",
+    "La population active comprend les personnes qui ont un emploi et les chômeurs. Le taux de chômage = chômeurs ÷ population active × 100. Exemple : 600 000 chômeurs pour 4 000 000 d'actifs donne 15 %.",
+    [
+     [
+      "La population active comprend :",
+      [
+       "Les actifs occupés et les chômeurs",
+       "Seulement les salariés",
+       "Seulement les étudiants"
+      ],
+      0,
+      "Elle regroupe ceux qui travaillent ou cherchent un emploi."
+     ],
+     [
+      "600 000 chômeurs pour 4 000 000 d'actifs : le taux est de :",
+      [
+       "15 %",
+       "6 %",
+       "24 %"
+      ],
+      0,
+      "600 000 ÷ 4 000 000 × 100 = 15."
+     ]
+    ]
+   ],
+   [
+    "Causes du chômage",
+    "Le chômage conjoncturel vient d'un ralentissement de l'activité ; le chômage structurel vient d'un décalage entre formations et besoins des entreprises. On lutte contre le chômage par la formation, l'investissement et l'aide à la création d'entreprises.",
+    [
+     [
+      "Un décalage entre formations et besoins relève du chômage :",
+      [
+       "Structurel",
+       "Conjoncturel",
+       "Saisonnier uniquement"
+      ],
+      0,
+      "Il est durable."
+     ],
+     [
+      "Pour réduire le chômage, on peut :",
+      [
+       "Investir et former",
+       "Fermer les entreprises",
+       "Supprimer les écoles"
+      ],
+      0,
+      "Cela crée de l'emploi qualifié."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Chômage",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Population active de 2 000 000 et 200 000 chômeurs : taux de chômage ?",
+     [
+      "10 %",
+      "20 %",
+      "1 %"
+     ],
+     0,
+     "200 000 ÷ 2 000 000 × 100 = 10."
+    ],
+    [
+     "Un ralentissement général de l'économie provoque un chômage :",
+     [
+      "Conjoncturel",
+      "Structurel",
+      "Volontaire"
+     ],
+     0,
+     "Il dépend de la conjoncture."
+    ]
+   ],
+   [
+    "Explique deux causes du chômage et propose une mesure pour le réduire.",
+    "Causes : ralentissement de l'activité (conjoncturel), inadéquation formation-emploi (structurel). Mesure : formation, aide à l'investissement. Barème : causes (4), mesure (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Commerce international et mondialisation",
+  "d": "Échanges extérieurs, balance commerciale et mondialisation.",
+  "lessons": [
+   [
+    "Importations et exportations",
+    "Les exportations sont les ventes de biens et services à l'étranger ; les importations sont les achats. Solde de la balance commerciale = exportations − importations. Si les exportations dépassent les importations, le solde est excédentaire.",
+    [
+     [
+      "Exportations de 80 et importations de 100 : le solde est :",
+      [
+       "Déficitaire de 20",
+       "Excédentaire de 20",
+       "Nul"
+      ],
+      0,
+      "80 − 100 = −20."
+     ],
+     [
+      "Vendre des olives à l'étranger est :",
+      [
+       "Une exportation",
+       "Une importation",
+       "Un impôt"
+      ],
+      0,
+      "C'est une vente vers l'extérieur."
+     ]
+    ]
+   ],
+   [
+    "La mondialisation",
+    "La mondialisation est l'intensification des échanges de biens, de capitaux, d'informations et de personnes. Elle permet la spécialisation selon les avantages comparatifs, mais crée aussi des dépendances et de la concurrence.",
+    [
+     [
+      "Un pays se spécialise selon ses :",
+      [
+       "Avantages comparatifs",
+       "Frontières",
+       "Drapeaux"
+      ],
+      0,
+      "Il produit ce qu'il fait relativement mieux."
+     ],
+     [
+      "Un risque de la mondialisation est :",
+      [
+       "La dépendance extérieure",
+       "La fin de tout commerce",
+       "L'arrêt des transports"
+      ],
+      0,
+      "Les économies deviennent interdépendantes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Échanges extérieurs",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Exportations de 150 et importations de 120 : le solde est :",
+     [
+      "Excédentaire de 30",
+      "Déficitaire de 30",
+      "Nul"
+     ],
+     0,
+     "150 − 120 = 30."
+    ],
+    [
+     "L'ouverture des frontières commerciales favorise :",
+     [
+      "Les échanges",
+      "L'isolement total",
+      "La fermeture des marchés"
+     ],
+     0,
+     "Elle facilite les échanges."
+    ]
+   ],
+   [
+    "Définis la balance commerciale et donne un avantage et un risque de la mondialisation.",
+    "Balance commerciale : exportations moins importations. Avantage : spécialisation, accès à de grands marchés. Risque : dépendance, concurrence. Barème : définition (2), avantage (2), risque (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "TVA, remises et rabais",
+  "d": "Calculer le prix hors taxes, la TVA et les réductions.",
+  "lessons": [
+   [
+    "La TVA",
+    "La TVA est un impôt sur la consommation. Au taux de 19 %, prix TTC = prix HT × 1,19. Exemple : 200 dinars HT donnent 238 dinars TTC, soit 38 dinars de TVA.",
+    [
+     [
+      "Prix HT de 100 dinars, TVA de 19 % : le prix TTC est :",
+      [
+       "119",
+       "190",
+       "81"
+      ],
+      0,
+      "100 × 1,19 = 119."
+     ],
+     [
+      "La TVA est supportée finalement par :",
+      [
+       "Le consommateur",
+       "L'État",
+       "Le fournisseur de matières"
+      ],
+      0,
+      "Elle est incluse dans le prix payé."
+     ]
+    ]
+   ],
+   [
+    "Rabais, remise, ristourne",
+    "Le rabais compense un défaut, la remise récompense la quantité ou la fidélité, la ristourne est accordée en fin de période. Une remise de 10 % sur 200 dinars donne un net commercial de 180 dinars.",
+    [
+     [
+      "Une remise de 10 % sur 200 dinars réduit le prix de :",
+      [
+       "20 dinars",
+       "10 dinars",
+       "2 dinars"
+      ],
+      0,
+      "200 × 10 % = 20."
+     ],
+     [
+      "Un rabais est accordé pour :",
+      [
+       "Un défaut de qualité",
+       "Un achat en grande quantité",
+       "Un paiement en fin d'année"
+      ],
+      0,
+      "Il compense un défaut."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calcul commercial",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Prix HT 500, remise de 10 %, puis TVA de 19 %. Le net commercial est :",
+     [
+      "450",
+      "550",
+      "400"
+     ],
+     0,
+     "500 − 50 = 450."
+    ],
+    [
+     "Le net commercial est calculé :",
+     [
+      "Avant la TVA",
+      "Après la TVA",
+      "Sans prix"
+     ],
+     0,
+     "On applique la TVA ensuite."
+    ]
+   ],
+   [
+    "Un article coûte 400 dinars HT. Calcule le prix TTC avec une TVA de 19 %.",
+    "TVA = 400 × 19 % = 76 ; TTC = 476 dinars. Barème : TVA (3), TTC (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le financement de l'entreprise",
+  "d": "Sources de financement internes et externes.",
+  "lessons": [
+   [
+    "Sources de financement",
+    "Une entreprise se finance par ses capitaux propres (apports des associés, bénéfices mis en réserve) ou par l'endettement (emprunt bancaire, crédit fournisseur). L'autofinancement est le financement par ses propres bénéfices.",
+    [
+     [
+      "L'autofinancement est un financement :",
+      [
+       "Interne",
+       "Externe",
+       "Public uniquement"
+      ],
+      0,
+      "Il vient des bénéfices de l'entreprise."
+     ],
+     [
+      "Un emprunt bancaire fait partie :",
+      [
+       "Des dettes",
+       "Des capitaux propres",
+       "Des charges de personnel"
+      ],
+      0,
+      "Il doit être remboursé."
+     ]
+    ]
+   ],
+   [
+    "Choisir son financement",
+    "Pour choisir, on compare le coût (intérêts), la durée et le risque. Les capitaux propres ne se remboursent pas mais diluent la propriété ; la dette coûte des intérêts et doit être remboursée.",
+    [
+     [
+      "Les capitaux propres :",
+      [
+       "Ne se remboursent pas",
+       "Se remboursent chaque mois",
+       "Génèrent toujours des intérêts"
+      ],
+      0,
+      "Ils appartiennent à l'entreprise."
+     ],
+     [
+      "L'inconvénient de la dette est :",
+      [
+       "Les intérêts à payer",
+       "L'absence de remboursement",
+       "L'entrée d'associés"
+      ],
+      0,
+      "Elle a un coût."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Financer l'entreprise",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Mettre une partie du bénéfice en réserve est :",
+     [
+      "De l'autofinancement",
+      "Un emprunt",
+      "Un crédit fournisseur"
+     ],
+     0,
+     "On finance avec ses profits."
+    ],
+    [
+     "Un fournisseur qui accorde 30 jours pour payer accorde :",
+     [
+      "Un crédit fournisseur",
+      "Un apport en capital",
+      "Une subvention"
+     ],
+     0,
+     "Le paiement est différé."
+    ]
+   ],
+   [
+    "Distingue financement interne et externe avec un exemple de chaque.",
+    "Interne : autofinancement, bénéfices mis en réserve. Externe : emprunt bancaire. Barème : définition et exemple, 3 points chacun."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "La gestion des stocks",
+  "d": "Mouvements de stock, stock de sécurité et rotation.",
+  "lessons": [
+   [
+    "Mouvements de stock",
+    "Stock final = stock initial + entrées − sorties. Exemple : stock initial 100, entrées 250, sorties 280, donc stock final 70.",
+    [
+     [
+      "Stock initial 50, entrées 100, sorties 120 : le stock final est :",
+      [
+       "30",
+       "70",
+       "270"
+      ],
+      0,
+      "50 + 100 − 120 = 30."
+     ],
+     [
+      "Une sortie de stock correspond à :",
+      [
+       "Une vente ou une consommation",
+       "Un achat",
+       "Un emprunt"
+      ],
+      0,
+      "Le stock diminue."
+     ]
+    ]
+   ],
+   [
+    "Stock de sécurité et rotation",
+    "Le stock de sécurité protège contre les retards ou une hausse de la demande. La rotation mesure la vitesse de renouvellement : rotation = coût d'achat des marchandises vendues ÷ stock moyen. Une rotation élevée indique une bonne gestion.",
+    [
+     [
+      "Le stock de sécurité sert à :",
+      [
+       "Éviter la rupture",
+       "Augmenter les coûts sans raison",
+       "Remplacer les ventes"
+      ],
+      0,
+      "Il couvre les imprévus."
+     ],
+     [
+      "Ventes au coût d'achat de 600 pour un stock moyen de 200 : la rotation est :",
+      [
+       "3",
+       "0,33",
+       "400"
+      ],
+      0,
+      "600 ÷ 200 = 3."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Stocks",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Stock initial 120, entrées 80, sorties 150 : le stock final est :",
+     [
+      "50",
+      "350",
+      "70"
+     ],
+     0,
+     "120 + 80 − 150 = 50."
+    ],
+    [
+     "Un stock trop élevé provoque :",
+     [
+      "Des coûts de stockage",
+      "Aucun coût",
+      "Une rupture"
+     ],
+     0,
+     "Il immobilise de l'argent."
+    ]
+   ],
+   [
+    "Une entreprise a un stock initial de 200 articles, achète 300 articles et en vend 350. Calcule le stock final et commente.",
+    "200 + 300 − 350 = 150 articles. Le stock diminue ; il faut vérifier qu'il reste au-dessus du stock de sécurité. Barème : calcul (4), commentaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les forces de pression",
+  "d": "Définir la pression et la calculer.",
+  "lessons": [
+   [
+    "La pression",
+    "La pression exercée par une force F sur une surface S vaut P = F ÷ S. Elle s'exprime en pascals (Pa) : 1 Pa = 1 N/m². Pour une même force, plus la surface est petite, plus la pression est grande.",
+    [
+     [
+      "Force de 200 N sur 0,5 m² : la pression est :",
+      [
+       "400 Pa",
+       "100 Pa",
+       "200 Pa"
+      ],
+      0,
+      "200 ÷ 0,5 = 400."
+     ],
+     [
+      "Pour une même force, réduire la surface :",
+      [
+       "Augmente la pression",
+       "Diminue la pression",
+       "Ne change rien"
+      ],
+      0,
+      "P = F ÷ S."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "Une lame de couteau aiguisée exerce une forte pression sur une petite surface et coupe facilement. Des skis larges répartissent le poids sur une grande surface et évitent de s'enfoncer dans la neige.",
+    [
+     [
+      "Pourquoi les skis sont-ils larges ?",
+      [
+       "Pour réduire la pression sur la neige",
+       "Pour augmenter la pression",
+       "Pour être plus lourds"
+      ],
+      0,
+      "La surface est plus grande."
+     ],
+     [
+      "Un couteau aiguisé coupe mieux car :",
+      [
+       "La surface de contact est très petite",
+       "Il est plus lourd",
+       "Il est froid"
+      ],
+      0,
+      "La pression devient élevée."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Pression",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une force de 600 N s'exerce sur 3 m². La pression est :",
+     [
+      "200 Pa",
+      "1 800 Pa",
+      "20 Pa"
+     ],
+     0,
+     "600 ÷ 3 = 200."
+    ],
+    [
+     "L'unité de pression est :",
+     [
+      "Le pascal",
+      "Le newton",
+      "Le joule"
+     ],
+     0,
+     "Pa = N/m²."
+    ]
+   ],
+   [
+    "Un élève de 600 N est debout sur ses deux pieds, surface totale 0,04 m². Calcule la pression sur le sol et indique ce qui change s'il se met sur un pied.",
+    "P = 600 ÷ 0,04 = 15 000 Pa. Sur un pied la surface est divisée par deux, la pression double (30 000 Pa). Barème : calcul (4), analyse (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "La réfraction de la lumière",
+  "d": "Lois de Snell-Descartes et indice de réfraction.",
+  "lessons": [
+   [
+    "Phénomène",
+    "La réfraction est le changement de direction de la lumière quand elle passe d'un milieu transparent à un autre. L'indice de réfraction n caractérise le milieu : n(air) ≈ 1 et n(eau) ≈ 1,33.",
+    [
+     [
+      "La réfraction est :",
+      [
+       "Un changement de direction à l'interface de deux milieux",
+       "Un rebond sur un miroir",
+       "Une absorption totale"
+      ],
+      0,
+      "La lumière change de milieu."
+     ],
+     [
+      "L'indice de l'air vaut environ :",
+      [
+       "1",
+       "1,33",
+       "2"
+      ],
+      0,
+      "n(air) ≈ 1."
+     ]
+    ]
+   ],
+   [
+    "Loi de Snell-Descartes",
+    "n₁ sin i₁ = n₂ sin i₂. En passant de l'air à l'eau (milieu plus réfringent), le rayon se rapproche de la normale. Exemple : i₁ = 30°, donc sin i₂ = 0,5 ÷ 1,33 ≈ 0,38 et i₂ ≈ 22°.",
+    [
+     [
+      "Passant de l'air à l'eau, le rayon :",
+      [
+       "Se rapproche de la normale",
+       "S'en éloigne",
+       "Ne change pas"
+      ],
+      0,
+      "L'eau est plus réfringente."
+     ],
+     [
+      "Si i₁ = 0° (incidence normale), le rayon :",
+      [
+       "Traverse sans être dévié",
+       "Est dévié de 90°",
+       "Est absorbé"
+      ],
+      0,
+      "sin 0 = 0, donc i₂ = 0."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Réfraction",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La loi s'écrit :",
+     [
+      "n₁ sin i₁ = n₂ sin i₂",
+      "n₁ cos i₁ = n₂ cos i₂",
+      "i₁ = i₂ toujours"
+     ],
+     0,
+     "Loi de Snell-Descartes."
+    ],
+    [
+     "Un bâton plongé dans l'eau semble brisé à cause de :",
+     [
+      "La réfraction",
+      "La réflexion totale",
+      "La diffraction"
+     ],
+     0,
+     "La lumière dévie à la surface."
+    ]
+   ],
+   [
+    "Un rayon passe de l'air à l'eau avec un angle d'incidence de 30°. Applique la loi pour trouver l'angle réfracté (n(eau) = 1,33).",
+    "sin i₂ = (1 × sin 30°) ÷ 1,33 = 0,5 ÷ 1,33 ≈ 0,376, donc i₂ ≈ 22°. Barème : loi (2), calcul (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Le dipôle RL",
+  "d": "Bobine, inductance et constante de temps du dipôle RL.",
+  "lessons": [
+   [
+    "La bobine",
+    "Une bobine est caractérisée par son inductance L en henrys (H). Elle s'oppose aux variations du courant. La tension à ses bornes est u = L × di/dt (bobine idéale). En régime permanent, une bobine idéale se comporte comme un fil.",
+    [
+     [
+      "L'inductance se mesure en :",
+      [
+       "Henrys",
+       "Farads",
+       "Ohms"
+      ],
+      0,
+      "Unité de L."
+     ],
+     [
+      "En régime permanent, une bobine idéale se comporte comme :",
+      [
+       "Un fil (court-circuit)",
+       "Un interrupteur ouvert",
+       "Un condensateur"
+      ],
+      0,
+      "di/dt = 0, donc u = 0."
+     ]
+    ]
+   ],
+   [
+    "Établissement du courant",
+    "Dans un circuit RL alimenté par un générateur E, le courant s'établit progressivement : i = (E ÷ R)(1 − e^(−t/τ)), avec τ = L ÷ R. Exemple : L = 0,2 H, R = 100 Ω donne τ = 2 ms.",
+    [
+     [
+      "La constante de temps du dipôle RL est :",
+      [
+       "τ = L ÷ R",
+       "τ = R × L",
+       "τ = R ÷ L"
+      ],
+      0,
+      "Elle est en secondes."
+     ],
+     [
+      "L = 0,2 H et R = 100 Ω : τ vaut :",
+      [
+       "2 ms",
+       "20 ms",
+       "0,5 s"
+      ],
+      0,
+      "0,2 ÷ 100 = 0,002 s."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Dipôle RL",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "En régime permanent, le courant dans le circuit RL vaut :",
+     [
+      "E ÷ R",
+      "0",
+      "E × R"
+     ],
+     0,
+     "La bobine idéale n'a pas de résistance."
+    ],
+    [
+     "Augmenter L :",
+     [
+      "Augmente τ et ralentit l'établissement du courant",
+      "Diminue τ",
+      "N'a aucun effet"
+     ],
+     0,
+     "τ = L ÷ R."
+    ]
+   ],
+   [
+    "Un circuit RL a L = 0,5 H et R = 50 Ω, alimenté par E = 10 V. Calcule τ et l'intensité finale.",
+    "τ = L ÷ R = 0,5 ÷ 50 = 0,01 s = 10 ms. I = E ÷ R = 10 ÷ 50 = 0,2 A. Barème : τ (3), I (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "fr",
+  "t": "La digestion et l'absorption",
+  "d": "Enzymes digestives et absorption intestinale.",
+  "lessons": [
+   [
+    "Les enzymes digestives",
+    "La digestion transforme les aliments en nutriments simples. L'amylase salivaire digère l'amidon, la pepsine de l'estomac digère les protéines en milieu acide, et la bile du foie émulsionne les lipides. Chaque enzyme agit sur un substrat précis.",
+    [
+     [
+      "L'amylase salivaire digère :",
+      [
+       "L'amidon",
+       "Les protéines",
+       "Les lipides"
+      ],
+      0,
+      "Elle commence la digestion des glucides."
+     ],
+     [
+      "La pepsine agit en milieu :",
+      [
+       "Acide",
+       "Basique",
+       "Neutre uniquement"
+      ],
+      0,
+      "Elle agit dans l'estomac."
+     ]
+    ]
+   ],
+   [
+    "L'absorption",
+    "L'absorption des nutriments se fait surtout dans l'intestin grêle, dont la paroi présente des villosités qui augmentent la surface d'échange. Les nutriments passent dans le sang ou la lymphe.",
+    [
+     [
+      "L'absorption se fait surtout dans :",
+      [
+       "L'intestin grêle",
+       "L'estomac",
+       "L'œsophage"
+      ],
+      0,
+      "Sa paroi est très étendue."
+     ],
+     [
+      "Les villosités :",
+      [
+       "Augmentent la surface d'absorption",
+       "Produisent la bile",
+       "Broient les aliments"
+      ],
+      0,
+      "Elles accroissent la surface."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Digestion",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une enzyme est spécifique, c'est-à-dire qu'elle :",
+     [
+      "Agit sur un seul type de substrat",
+      "Digère tous les aliments",
+      "Est détruite après chaque réaction"
+     ],
+     0,
+     "Chaque enzyme a sa cible."
+    ],
+    [
+     "La bile aide à digérer :",
+     [
+      "Les lipides",
+      "L'amidon",
+      "L'eau"
+     ],
+     0,
+     "Elle les émulsionne."
+    ]
+   ],
+   [
+    "Explique le rôle des villosités et cite une enzyme avec son substrat.",
+    "Les villosités augmentent la surface d'absorption. Exemple : amylase, substrat amidon. Barème : villosités (3), enzyme et substrat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le système nerveux et le réflexe",
+  "d": "Arc réflexe et rôle des neurones.",
+  "lessons": [
+   [
+    "Le neurone",
+    "Le neurone est une cellule nerveuse formée d'un corps cellulaire, de dendrites qui reçoivent l'information et d'un axone qui la transmet sous forme de message nerveux électrique.",
+    [
+     [
+      "L'axone :",
+      [
+       "Transmet le message nerveux",
+       "Reçoit toute l'information",
+       "Produit de l'énergie seulement"
+      ],
+      0,
+      "Il conduit l'influx."
+     ],
+     [
+      "Les dendrites :",
+      [
+       "Reçoivent l'information",
+       "Digèrent les aliments",
+       "Stockent le sang"
+      ],
+      0,
+      "Elles captent les messages."
+     ]
+    ]
+   ],
+   [
+    "L'arc réflexe",
+    "Un réflexe est une réponse rapide, involontaire et stéréotypée. L'arc réflexe comprend : récepteur, neurone sensitif, centre nerveux (moelle épinière), neurone moteur, effecteur (muscle). Exemple : retirer la main d'une surface brûlante.",
+    [
+     [
+      "Le centre nerveux d'un réflexe de retrait est :",
+      [
+       "La moelle épinière",
+       "Le cœur",
+       "L'estomac"
+      ],
+      0,
+      "Il traite l'information sans passer par la décision consciente."
+     ],
+     [
+      "Un réflexe est :",
+      [
+       "Rapide et involontaire",
+       "Lent et réfléchi",
+       "Toujours appris"
+      ],
+      0,
+      "C'est sa caractéristique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Réflexe",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le neurone moteur conduit le message vers :",
+     [
+      "L'effecteur (muscle)",
+      "Le récepteur",
+      "La peau"
+     ],
+     0,
+     "Il commande la réponse."
+    ],
+    [
+     "Dans l'arc réflexe, le premier élément est :",
+     [
+      "Le récepteur",
+      "L'effecteur",
+      "Le muscle"
+     ],
+     0,
+     "Il capte le stimulus."
+    ]
+   ],
+   [
+    "Décris l'arc réflexe quand on retire la main d'une surface brûlante.",
+    "Récepteur de la peau, neurone sensitif, moelle épinière, neurone moteur, muscle du bras (effecteur) qui se contracte. Barème : 1 point par élément, 1 point pour l'ordre."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les mutations de l'ADN",
+  "d": "Types de mutations, causes et conséquences.",
+  "lessons": [
+   [
+    "Qu'est-ce qu'une mutation ?",
+    "Une mutation est une modification de la séquence de l'ADN. Types : substitution (un nucléotide remplacé), délétion (perdu) et insertion (ajouté). Elle peut survenir lors de la réplication ou sous l'effet d'agents mutagènes (UV, rayons X, certains produits chimiques).",
+    [
+     [
+      "Une substitution est :",
+      [
+       "Le remplacement d'un nucléotide par un autre",
+       "La perte d'un chromosome",
+       "La division de la cellule"
+      ],
+      0,
+      "Un seul nucléotide change."
+     ],
+     [
+      "Un agent mutagène est :",
+      [
+       "Un facteur qui augmente le taux de mutations",
+       "Un enzyme digestif",
+       "Un sucre"
+      ],
+      0,
+      "Ex. : rayons UV."
+     ]
+    ]
+   ],
+   [
+    "Conséquences",
+    "Une mutation peut être neutre, défavorable ou, rarement, favorable. La drépanocytose vient d'une substitution dans le gène de la β-globine : un acide aminé est remplacé et l'hémoglobine devient anormale. Une mutation des cellules sexuelles se transmet à la descendance.",
+    [
+     [
+      "Une mutation des cellules sexuelles :",
+      [
+       "Peut se transmettre aux descendants",
+       "Ne se transmet jamais",
+       "Disparaît toujours"
+      ],
+      0,
+      "Elle est présente dans les gamètes."
+     ],
+     [
+      "La drépanocytose est due à :",
+      [
+       "Une substitution dans un gène de globine",
+       "Un virus",
+       "Un manque d'eau"
+      ],
+      0,
+      "Une mutation ponctuelle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Mutations",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une délétion est :",
+     [
+      "La perte de nucléotides",
+      "L'ajout de nucléotides",
+      "Un remplacement"
+     ],
+     0,
+     "Des nucléotides disparaissent."
+    ],
+    [
+     "Une mutation peut être favorable car elle :",
+     [
+      "Peut apporter un avantage à l'individu",
+      "Est toujours dangereuse",
+      "N'existe jamais"
+     ],
+     0,
+     "Elle est source de variabilité."
+    ]
+   ],
+   [
+    "Distingue substitution, délétion et insertion, puis donne une conséquence possible d'une mutation.",
+    "Substitution : remplacement. Délétion : perte. Insertion : ajout. Conséquence : protéine modifiée (exemple drépanocytose). Barème : définitions (4), conséquence (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Statistiques : moyenne et écart type",
+  "d": "Résumer une série par sa moyenne, sa médiane et son écart type.",
+  "lessons": [
+   [
+    "Moyenne et médiane",
+    "La moyenne est la somme des valeurs divisée par leur nombre. La médiane partage la série ordonnée en deux groupes de même effectif. Pour 8, 10, 12, 14, 16 : moyenne = 12 et médiane = 12.",
+    [
+     [
+      "Moyenne de 4, 6 et 8 :",
+      [
+       "6",
+       "8",
+       "18"
+      ],
+      0,
+      "(4 + 6 + 8) ÷ 3 = 6."
+     ],
+     [
+      "Médiane de 3, 5, 9 :",
+      [
+       "5",
+       "3",
+       "9"
+      ],
+      0,
+      "Valeur centrale."
+     ]
+    ]
+   ],
+   [
+    "Écart type",
+    "La variance est la moyenne des carrés des écarts à la moyenne ; l'écart type est sa racine carrée. Pour 8, 10, 12, 14, 16 : variance = (16 + 4 + 0 + 4 + 16) ÷ 5 = 8 et écart type ≈ 2,83. Plus il est petit, plus la série est concentrée.",
+    [
+     [
+      "L'écart type est :",
+      [
+       "La racine carrée de la variance",
+       "La somme des valeurs",
+       "La valeur maximale"
+      ],
+      0,
+      "σ = √V."
+     ],
+     [
+      "Un écart type faible signifie que les valeurs sont :",
+      [
+       "Proches de la moyenne",
+       "Très dispersées",
+       "Toutes différentes"
+      ],
+      0,
+      "La dispersion est faible."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Séries statistiques",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Moyenne de 2, 4, 6, 8, 10 :",
+     [
+      "6",
+      "5",
+      "30"
+     ],
+     0,
+     "30 ÷ 5 = 6."
+    ],
+    [
+     "Si on ajoute 5 à toutes les valeurs, l'écart type :",
+     [
+      "Ne change pas",
+      "Augmente de 5",
+      "Double"
+     ],
+     0,
+     "La dispersion reste la même."
+    ]
+   ],
+   [
+    "Série : 2, 4, 6. Calcule la moyenne, la variance et l'écart type (arrondi au centième).",
+    "Moyenne 4. Variance = (4 + 0 + 4) ÷ 3 ≈ 2,67. Écart type ≈ 1,63. Barème : moyenne (2), variance (2), écart type (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le produit scalaire",
+  "d": "Calculer un produit scalaire et reconnaître l'orthogonalité.",
+  "lessons": [
+   [
+    "Définitions",
+    "Pour deux vecteurs u et v, u·v = ‖u‖ × ‖v‖ × cos θ où θ est l'angle entre eux. En coordonnées, si u(x ; y) et v(x' ; y'), alors u·v = xx' + yy'.",
+    [
+     [
+      "Pour u(2 ; 3) et v(4 ; −1), u·v vaut :",
+      [
+       "5",
+       "11",
+       "−5"
+      ],
+      0,
+      "8 − 3 = 5."
+     ],
+     [
+      "u·v dépend de :",
+      [
+       "Des normes et de l'angle",
+       "Seulement de la direction de u",
+       "Seulement de v"
+      ],
+      0,
+      "Définition par le cosinus."
+     ]
+    ]
+   ],
+   [
+    "Orthogonalité",
+    "Deux vecteurs non nuls sont orthogonaux si et seulement si leur produit scalaire est nul. Exemple : u(3 ; 2) et v(−2 ; 3) : u·v = −6 + 6 = 0.",
+    [
+     [
+      "u(1 ; 2) et v(−2 ; 1) sont :",
+      [
+       "Orthogonaux",
+       "Colinéaires",
+       "Égaux"
+      ],
+      0,
+      "−2 + 2 = 0."
+     ],
+     [
+      "Si u·v = 0 et u, v non nuls, alors l'angle vaut :",
+      [
+       "90°",
+       "0°",
+       "180°"
+      ],
+      0,
+      "cos θ = 0."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Produit scalaire",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "u(5 ; 0) et v(0 ; 7) : u·v vaut :",
+     [
+      "0",
+      "35",
+      "12"
+     ],
+     0,
+     "0 + 0 = 0."
+    ],
+    [
+     "‖u‖ = 2, ‖v‖ = 3 et θ = 60° : u·v vaut :",
+     [
+      "3",
+      "6",
+      "1,5"
+     ],
+     0,
+     "2 × 3 × 0,5 = 3."
+    ]
+   ],
+   [
+    "Montre que u(4 ; −3) et v(3 ; 4) sont orthogonaux, puis calcule ‖u‖.",
+    "u·v = 12 − 12 = 0 donc orthogonaux. ‖u‖ = √(16 + 9) = 5. Barème : orthogonalité (3), norme (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Équations différentielles y' = ay",
+  "d": "Résoudre y' = ay et y' = ay + b.",
+  "lessons": [
+   [
+    "L'équation y' = ay",
+    "Les solutions de y' = ay (a réel) sont y(x) = C e^(ax). Avec la condition y(0) = y₀, on obtient C = y₀. Exemple : y' = −2y et y(0) = 3 donne y = 3 e^(−2x).",
+    [
+     [
+      "Solutions de y' = 3y :",
+      [
+       "y = C e^(3x)",
+       "y = C e^(x/3)",
+       "y = 3x + C"
+      ],
+      0,
+      "y = C e^(ax) avec a = 3."
+     ],
+     [
+      "y' = −2y avec y(0) = 3 : la solution est :",
+      [
+       "3 e^(−2x)",
+       "−2 e^(3x)",
+       "3 e^(2x)"
+      ],
+      0,
+      "C = 3 et a = −2."
+     ]
+    ]
+   ],
+   [
+    "L'équation y' = ay + b",
+    "Si a ≠ 0, la solution constante est −b/a, donc y(x) = C e^(ax) − b/a. Exemple : y' = 2y + 4 a pour solution y = C e^(2x) − 2.",
+    [
+     [
+      "Solution constante de y' = 2y + 4 :",
+      [
+       "−2",
+       "2",
+       "4"
+      ],
+      0,
+      "2y + 4 = 0 donne y = −2."
+     ],
+     [
+      "Solutions de y' = 2y + 4 :",
+      [
+       "y = C e^(2x) − 2",
+       "y = C e^(−2x) + 2",
+       "y = 2x + 4"
+      ],
+      0,
+      "On ajoute la solution constante."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Équations différentielles",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "y' = y et y(0) = 1 : la solution est :",
+     [
+      "e^x",
+      "x",
+      "e^(−x)"
+     ],
+     0,
+     "C = 1, a = 1."
+    ],
+    [
+     "y' = −y + 3 : la solution constante est :",
+     [
+      "3",
+      "−3",
+      "0"
+     ],
+     0,
+     "−y + 3 = 0 donne y = 3."
+    ]
+   ],
+   [
+    "Résous y' = 2y avec y(0) = 5, puis calcule y(0).",
+    "y = 5 e^(2x), y(0) = 5 e⁰ = 5. Barème : solution (4), vérification (2)."
+   ]
+  ]
  }
 ]
