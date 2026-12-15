@@ -48,10 +48,10 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
 </script>
 
 <template>
-  <header class="rounded-3xl bg-linear-to-br from-brand-900 to-brand-600 p-6 text-white sm:p-10">
-    <p class="text-sm font-semibold text-brand-200">{{ t(LEVEL_CODES.indexOf(code) < 3 ? 'home.college' : 'home.lycee') }}</p>
+  <header class="rounded-3xl bg-linear-to-br from-brand-900 via-brand-700 to-violet-600 p-6 text-white sm:p-10">
+    <p class="text-sm font-semibold text-white/70">{{ t(LEVEL_CODES.indexOf(code) < 3 ? 'home.college' : 'home.lycee') }}</p>
     <h1 class="mt-2 text-3xl font-extrabold sm:text-4xl">{{ label('levels', code) }}</h1>
-    <p class="mt-3 max-w-2xl text-brand-100">{{ t('level.intro') }}</p>
+    <p class="mt-3 max-w-2xl text-white/80">{{ t('level.intro') }}</p>
   </header>
 
   <nav :aria-label="t('home.levelsTitle')" class="mt-4 flex gap-2 overflow-x-auto pb-2">
