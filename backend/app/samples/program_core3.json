@@ -57061,5 +57061,1097 @@
     "(x − 3)(x − 4) ; solutions 3 et 4. Barème : factorisation (3), solutions (3)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "الخبر والإنشاء وأغراضهما",
+  "d": "التمييز بين الخبر والإنشاء وأغراضهما.",
+  "lessons": [
+   [
+    "الخبر",
+    "الأسلوب الخبري كلام يحتمل الصدق أو الكذب، مثل: «العلم نور». وغرضه الأصلي إفادة المخاطب بالخبر، وقد يخرج إلى أغراض أخرى كالفخر والاسترحام.",
+    [
+     [
+      "«العلم نور» أسلوب:",
+      [
+       "خبري",
+       "إنشائي",
+       "ناقص"
+      ],
+      0,
+      "يحتمل الصدق والكذب."
+     ],
+     [
+      "الغرض الأصلي للخبر:",
+      [
+       "الإفادة",
+       "التمني",
+       "الأمر"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "الإنشاء",
+    "الأسلوب الإنشائي لا يحتمل الصدق ولا الكذب. منه الطلبي: الأمر والنهي والاستفهام والنداء والتمني، وغير الطلبي: التعجب والمدح والقسم.",
+    [
+     [
+      "«اجتهدْ» أسلوب:",
+      [
+       "أمر",
+       "نهي",
+       "خبر"
+      ],
+      0,
+      "طلب فعل."
+     ],
+     [
+      "«هل حفظت الدرس؟» أسلوب:",
+      [
+       "استفهام",
+       "تعجب",
+       "خبر"
+      ],
+      0,
+      "يطلب علمًا."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«لا تُهمل واجبك» أسلوب:",
+     [
+      "نهي",
+      "أمر",
+      "تعجب"
+     ],
+     0,
+     "طلب ترك."
+    ],
+    [
+     "«ليت الشباب يعود» أسلوب:",
+     [
+      "تمنٍّ",
+      "نداء",
+      "خبر"
+     ],
+     0,
+     "طلب ما يستحيل."
+    ]
+   ],
+   [
+    "اكتب جملة خبرية وجملة أمرية وجملة استفهامية عن المطالعة.",
+    "ثلاث جمل صحيحة. التنقيط: كل جملة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "Stocks : approvisionnement et valorisation",
+  "d": "Comprendre l'approvisionnement et la valorisation du stock.",
+  "lessons": [
+   [
+    "Pourquoi gérer les stocks",
+    "Le stock évite la rupture et les ventes perdues, mais coûte cher (espace, immobilisation d'argent, vol, péremption). Gérer le stock, c'est trouver un équilibre entre ces deux risques.",
+    [
+     [
+      "Une rupture de stock signifie :",
+      [
+       "Le produit manque",
+       "Le stock est trop grand",
+       "Le produit est périmé"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Un stock trop élevé coûte :",
+      [
+       "De l'espace et de l'argent immobilisé",
+       "Rien",
+       "Moins que prévu"
+      ],
+      0,
+      "coûts."
+     ]
+    ]
+   ],
+   [
+    "Valorisation",
+    "On valorise les sorties au coût moyen pondéré (CMP) ou selon la méthode PEPS (premier entré, premier sorti). Stock final = stock initial + entrées − sorties.",
+    [
+     [
+      "PEPS veut dire :",
+      [
+       "Premier entré, premier sorti",
+       "Plus élevé, plus sûr",
+       "Prix en promotion"
+      ],
+      0,
+      "méthode."
+     ],
+     [
+      "Stock initial 50, entrées 30, sorties 20 : stock final :",
+      [
+       "60",
+       "100",
+       "40"
+      ],
+      0,
+      "⁦50 + 30 − 20⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour éviter la rupture, on fixe :",
+     [
+      "Un stock de sécurité",
+      "Un prix",
+      "Un salaire"
+     ],
+     0,
+     "stock minimal."
+    ],
+    [
+     "Un inventaire sert à :",
+     [
+      "Compter le stock réel",
+      "Calculer la TVA",
+      "Recruter"
+     ],
+     0,
+     "contrôle."
+    ]
+   ],
+   [
+    "Calcule le stock final : stock initial 80 unités, entrées 45, sorties 60.",
+    "80 + 45 − 60 = 65 unités. Barème : formule (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b2",
+  "g": "ar",
+  "t": "المفرد والجمع",
+  "d": "التمييز بين المفرد والجمع.",
+  "lessons": [
+   [
+    "المفرد والجمع",
+    "المفرد يدل على واحد، مثل: كتاب وولد. والجمع يدل على أكثر من اثنين، مثل: كتب وأولاد. نجمع بعض الكلمات بإضافة ألف وتاء مثل: سيارة وسيارات.",
+    [
+     [
+      "جمع كلمة «كتاب»:",
+      [
+       "كتب",
+       "كتابان",
+       "كاتب"
+      ],
+      0,
+      "جمع."
+     ],
+     [
+      "مفرد «سيارات»:",
+      [
+       "سيارة",
+       "سيار",
+       "مسيرة"
+      ],
+      0,
+      "حذف الألف والتاء."
+     ]
+    ]
+   ],
+   [
+    "المثنى",
+    "المثنى يدل على اثنين، مثل: كتابان وولدان، ويكون بزيادة ألف ونون في آخره. نقول: ولد، ولدان، أولاد.",
+    [
+     [
+      "مثنى «قلم»:",
+      [
+       "قلمان",
+       "أقلام",
+       "قلمات"
+      ],
+      0,
+      "ألف ونون."
+     ],
+     [
+      "كلمة تدل على اثنين:",
+      [
+       "بنتان",
+       "بنات",
+       "بنت"
+      ],
+      0,
+      "مثنى."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "القواعد",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "جمع «ولد»:",
+     [
+      "أولاد",
+      "ولدان",
+      "ولدة"
+     ],
+     0,
+     "جمع."
+    ],
+    [
+     "المفرد من «طالبات»:",
+     [
+      "طالبة",
+      "طلاب",
+      "طالبان"
+     ],
+     0,
+     "حذف."
+    ]
+   ],
+   [
+    "اكتب المفرد والمثنى والجمع لكلمة «شجرة».",
+    "شجرة، شجرتان، أشجار أو شجرات. التنقيط: كل شكل (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b3",
+  "g": "fr",
+  "t": "Le féminin et le pluriel des noms",
+  "d": "Former le féminin et le pluriel.",
+  "lessons": [
+   [
+    "Le féminin",
+    "En général, on ajoute un -e : un ami → une amie. Certains noms changent : un chat → une chatte, un lion → une lionne. D'autres restent identiques : un élève → une élève.",
+    [
+     [
+      "Le féminin de « ami » :",
+      [
+       "amie",
+       "amis",
+       "amié"
+      ],
+      0,
+      "on ajoute -e."
+     ],
+     [
+      "Le féminin de « lion » :",
+      [
+       "lionne",
+       "liones",
+       "lione"
+      ],
+      0,
+      "double n."
+     ]
+    ]
+   ],
+   [
+    "Le pluriel",
+    "En général, on ajoute un -s : un livre → des livres. Les noms en -al font -aux : un cheval → des chevaux. Les noms en -eau prennent -x : un bateau → des bateaux.",
+    [
+     [
+      "Le pluriel de « cheval » :",
+      [
+       "chevaux",
+       "chevals",
+       "chevales"
+      ],
+      0,
+      "-al → -aux."
+     ],
+     [
+      "Le pluriel de « bateau » :",
+      [
+       "bateaux",
+       "bateaus",
+       "bateau"
+      ],
+      0,
+      "-eau → -eaux."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le pluriel de « fille » :",
+     [
+      "filles",
+      "fillent",
+      "fillaux"
+     ],
+     0,
+     "on ajoute -s."
+    ],
+    [
+     "Le féminin de « chat » :",
+     [
+      "chatte",
+      "chate",
+      "chats"
+     ],
+     0,
+     "double t."
+    ]
+   ],
+   [
+    "Écris au pluriel : un journal, un gâteau, une fleur.",
+    "des journaux, des gâteaux, des fleurs. Barème : chaque mot (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b4",
+  "g": "ar",
+  "t": "الأسنان والعناية بها",
+  "d": "أنواع الأسنان ودورها وكيفية حمايتها.",
+  "lessons": [
+   [
+    "أنواع الأسنان",
+    "للإنسان أسنان القواطع لقطع الطعام، والأنياب لتمزيقه، والضواحك والطواحن لطحنه. تظهر أسنان اللبن في الطفولة ثم تستبدل بالأسنان الدائمة.",
+    [
+     [
+      "الأسنان التي تطحن الطعام:",
+      [
+       "الطواحن",
+       "القواطع",
+       "الأنياب"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "تُستبدل أسنان اللبن بـ:",
+      [
+       "أسنان دائمة",
+       "أسنان لبن جديدة",
+       "لا شيء"
+      ],
+      0,
+      "نمو."
+     ]
+    ]
+   ],
+   [
+    "العناية",
+    "نفرش أسناننا بعد الأكل وقبل النوم، ونقلل من السكريات، ونزور طبيب الأسنان مرة في السنة. التسوس يحدث بسبب بقايا الطعام والجراثيم.",
+    [
+     [
+      "نفرش أسناننا:",
+      [
+       "بعد الأكل وقبل النوم",
+       "مرة في الشهر فقط",
+       "لا نفرشها"
+      ],
+      0,
+      "نظافة."
+     ],
+     [
+      "سبب التسوس:",
+      [
+       "بقايا الطعام والجراثيم",
+       "شرب الماء",
+       "الرياضة"
+      ],
+      0,
+      "جراثيم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأسنان",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "غذاء مضر بالأسنان:",
+     [
+      "الحلوى الكثيرة",
+      "الحليب",
+      "الجبن"
+     ],
+     0,
+     "سكر."
+    ],
+    [
+     "زيارة طبيب الأسنان:",
+     [
+      "مرة في السنة على الأقل",
+      "لا فائدة منها",
+      "كل يوم"
+     ],
+     0,
+     "وقاية."
+    ]
+   ],
+   [
+    "اكتب ثلاث عادات تحمي أسنانك.",
+    "الفرشاة بعد الأكل، تقليل الحلوى، زيارة الطبيب. التنقيط: عادة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "ar",
+  "t": "الضوء وانتشاره",
+  "d": "انتشار الضوء وتكوّن الظل.",
+  "lessons": [
+   [
+    "انتشار الضوء",
+    "ينتشر الضوء في الأوساط الشفافة في خطوط مستقيمة تسمى الأشعة. سرعته كبيرة جدًا، نحو 300 ألف كيلومتر في الثانية. يصلنا ضوء الشمس بعد نحو 8 دقائق.",
+    [
+     [
+      "ينتشر الضوء:",
+      [
+       "في خطوط مستقيمة",
+       "في منحنيات",
+       "في دوائر فقط"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "يصلنا ضوء الشمس بعد نحو:",
+      [
+       "8 دقائق",
+       "8 ثوانٍ",
+       "8 ساعات"
+      ],
+      0,
+      "معلومة."
+     ]
+    ]
+   ],
+   [
+    "الظل والجسم المعتم",
+    "الجسم المعتم يمنع مرور الضوء فيتكون خلفه ظل. يكبر الظل كلما اقترب الجسم من المصدر. والكسوف والخسوف مثالان على الظل في الفضاء.",
+    [
+     [
+      "يتكون الظل بسبب:",
+      [
+       "جسم معتم",
+       "جسم شفاف",
+       "الهواء فقط"
+      ],
+      0,
+      "حجب الضوء."
+     ],
+     [
+      "كلما اقترب الجسم من المصدر فإن ظله:",
+      [
+       "يكبر",
+       "يصغر",
+       "يختفي"
+      ],
+      0,
+      "هندسة الأشعة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "وسط شفاف:",
+     [
+      "الزجاج الصافي",
+      "الخشب",
+      "المعدن"
+     ],
+     0,
+     "يسمح بالمرور."
+    ],
+    [
+     "كسوف الشمس سببه:",
+     [
+      "ظل القمر على الأرض",
+      "غيوم",
+      "برودة"
+     ],
+     0,
+     "ظل."
+    ]
+   ],
+   [
+    "ارسم مصدرًا ضوئيًا وجسمًا معتمًا وحاجزًا، وفسر تكوّن الظل.",
+    "رسم الأشعة المستقيمة وحجبها. التنقيط: الرسم (3)، التفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Reporting what people said: tense changes",
+  "d": "Report statements and questions.",
+  "lessons": [
+   [
+    "Statements",
+    "To report what someone said we usually move the tense back: \"I like tea\" → She said (that) she liked tea. \"I am tired\" → He said he was tired. Pronouns and time words change too.",
+    [
+     [
+      "\"I work here\" → He said he ...",
+      [
+       "worked there",
+       "works here",
+       "work there"
+      ],
+      0,
+      "backshift."
+     ],
+     [
+      "\"We are ready\" → They said they ...",
+      [
+       "were ready",
+       "are ready",
+       "will ready"
+      ],
+      0,
+      "present → past."
+     ]
+    ]
+   ],
+   [
+    "Questions",
+    "For questions we use if or whether, or the question word, and keep normal word order: \"Do you like football?\" → She asked if I liked football. \"Where do you live?\" → He asked where I lived.",
+    [
+     [
+      "\"Are you tired?\" → She asked ...",
+      [
+       "if I was tired",
+       "was I tired",
+       "that I tired"
+      ],
+      0,
+      "if + statement order."
+     ],
+     [
+      "\"Where is the bank?\" → He asked where ...",
+      [
+       "the bank was",
+       "was the bank",
+       "is the bank"
+      ],
+      0,
+      "no inversion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "\"I will come\" → She said she ...",
+     [
+      "would come",
+      "will come",
+      "comes"
+     ],
+     0,
+     "will → would."
+    ],
+    [
+     "The word \"yesterday\" often becomes:",
+     [
+      "the day before",
+      "tomorrow",
+      "today"
+     ],
+     0,
+     "time change."
+    ]
+   ],
+   [
+    "Report these sentences: \"I am studying English\" and \"Do you have a pen?\"",
+    "She said she was studying English. He asked if I had a pen. Marking: backshift (2), if (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b1",
+  "g": "ar",
+  "t": "الحروف: الدال والذال والراء والزاي",
+  "d": "التعرف على حروف جديدة وأصواتها.",
+  "lessons": [
+   [
+    "الدال والذال",
+    "الدال بلا نقطة مثل: دب ودجاجة. والذال لها نقطة فوقها مثل: ذرة وذئب. نفرق بينهما بالنقطة.",
+    [
+     [
+      "حرف له نقطة فوقه:",
+      [
+       "ذ",
+       "د",
+       "ا"
+      ],
+      0,
+      "الذال."
+     ],
+     [
+      "كلمة تبدأ بالدال:",
+      [
+       "دب",
+       "ذرة",
+       "ذئب"
+      ],
+      0,
+      "دب."
+     ]
+    ]
+   ],
+   [
+    "الراء والزاي",
+    "الراء بلا نقطة مثل: رمان ورجل. والزاي لها نقطة فوقها مثل: زهرة وزرافة. هذان الحرفان لا يتصلان بما بعدهما.",
+    [
+     [
+      "حرف بلا نقطة:",
+      [
+       "ر",
+       "ز",
+       "ذ"
+      ],
+      0,
+      "الراء."
+     ],
+     [
+      "كلمة تبدأ بالزاي:",
+      [
+       "زهرة",
+       "رمان",
+       "دب"
+      ],
+      0,
+      "زهرة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحروف",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "كلمة تبدأ بالراء:",
+     [
+      "رمان",
+      "زرافة",
+      "ذرة"
+     ],
+     0,
+     "رمان."
+    ],
+    [
+     "حرف له نقطة فوقه غير الذال:",
+     [
+      "ز",
+      "ر",
+      "د"
+     ],
+     0,
+     "الزاي."
+    ]
+   ],
+   [
+    "اكتب كلمة تبدأ بكل حرف من: د، ذ، ر، ز.",
+    "مثال: دب، ذرة، رمان، زهرة. التنقيط: كلمة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b5",
+  "g": "fr",
+  "t": "Les pronoms et les accords du participe passé",
+  "d": "Accorder le participe passé avec être.",
+  "lessons": [
+   [
+    "Avec être",
+    "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet : Elle est partie. Ils sont arrivés. Elles sont tombées.",
+    [
+     [
+      "Elle est (parti) :",
+      [
+       "partie",
+       "parti",
+       "partis"
+      ],
+      0,
+      "féminin singulier."
+     ],
+     [
+      "Ils sont (arrivé) :",
+      [
+       "arrivés",
+       "arrivé",
+       "arrivée"
+      ],
+      0,
+      "masculin pluriel."
+     ]
+    ]
+   ],
+   [
+    "Avec avoir",
+    "Avec l'auxiliaire avoir, le participe passé ne s'accorde pas avec le sujet : Elle a mangé. Ils ont fini. Nous avons chanté.",
+    [
+     [
+      "Elles ont (chanter) :",
+      [
+       "chanté",
+       "chantées",
+       "chantés"
+      ],
+      0,
+      "pas d'accord."
+     ],
+     [
+      "Nous avons (finir) :",
+      [
+       "fini",
+       "finis",
+       "finies"
+      ],
+      0,
+      "invariable ici."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Marie est (sorti) :",
+     [
+      "sortie",
+      "sorti",
+      "sortis"
+     ],
+     0,
+     "féminin."
+    ],
+    [
+     "Les garçons ont (jouer) :",
+     [
+      "joué",
+      "joués",
+      "jouées"
+     ],
+     0,
+     "avoir."
+    ]
+   ],
+   [
+    "Écris au passé composé : elles (partir) tôt ; ils (manger) vite.",
+    "Elles sont parties tôt. Ils ont mangé vite. Barème : chaque phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Le présent de l'indicatif des verbes du 3e groupe",
+  "d": "Conjuguer aller, faire, dire, prendre.",
+  "lessons": [
+   [
+    "Quelques verbes irréguliers",
+    "Aller : je vais, tu vas, il va, nous allons, vous allez, ils vont. Faire : je fais, tu fais, il fait, nous faisons, vous faites, ils font. Dire : vous dites.",
+    [
+     [
+      "Je (aller) → ",
+      [
+       "vais",
+       "vas",
+       "va"
+      ],
+      0,
+      "aller."
+     ],
+     [
+      "Vous (faire) → ",
+      [
+       "faites",
+       "faisez",
+       "font"
+      ],
+      0,
+      "faire."
+     ]
+    ]
+   ],
+   [
+    "Prendre, venir, voir",
+    "Prendre : je prends, nous prenons, ils prennent. Venir : je viens, nous venons, ils viennent. Voir : je vois, nous voyons, ils voient.",
+    [
+     [
+      "Ils (prendre) → ",
+      [
+       "prennent",
+       "prendent",
+       "prenons"
+      ],
+      0,
+      "prendre."
+     ],
+     [
+      "Nous (venir) → ",
+      [
+       "venons",
+       "venez",
+       "viennent"
+      ],
+      0,
+      "venir."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Conjugaison",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Tu (faire) → ",
+     [
+      "fais",
+      "fait",
+      "faites"
+     ],
+     0,
+     "faire."
+    ],
+    [
+     "Ils (aller) → ",
+     [
+      "vont",
+      "allent",
+      "vais"
+     ],
+     0,
+     "aller."
+    ]
+   ],
+   [
+    "Conjugue au présent : je (dire), nous (prendre), ils (venir).",
+    "Je dis ; nous prenons ; ils viennent. Barème : chaque forme (2)."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b1",
+  "g": "ar",
+  "t": "النباتات حولنا",
+  "d": "التعرف على أجزاء النبات.",
+  "lessons": [
+   [
+    "أجزاء النبات",
+    "للنبات جذر وساق وأوراق وأزهار. الجذر يثبت النبات في التربة ويمتص الماء، والساق تحمل الأوراق، والأوراق خضراء.",
+    [
+     [
+      "الجزء الذي يمتص الماء:",
+      [
+       "الجذر",
+       "الزهرة",
+       "الورقة"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "لون الأوراق غالبًا:",
+      [
+       "أخضر",
+       "أحمر",
+       "أسود"
+      ],
+      0,
+      "ملاحظة."
+     ]
+    ]
+   ],
+   [
+    "حاجات النبات",
+    "يحتاج النبات إلى الماء والضوء والتربة والهواء لينمو. إذا لم نسقه ذبل. نضعه في مكان فيه ضوء.",
+    [
+     [
+      "يحتاج النبات إلى:",
+      [
+       "الماء والضوء",
+       "الحلوى",
+       "الظلام فقط"
+      ],
+      0,
+      "حاجات."
+     ],
+     [
+      "إذا لم نسق النبات:",
+      [
+       "يذبل",
+       "يكبر",
+       "يطير"
+      ],
+      0,
+      "نتيجة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "النباتات",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الجزء الذي يحمل الأوراق:",
+     [
+      "الساق",
+      "الجذر",
+      "التربة"
+     ],
+     0,
+     "ساق."
+    ],
+    [
+     "نضع النبتة في مكان:",
+     [
+      "مضيء",
+      "مظلم تمامًا",
+      "تحت الصنبور"
+     ],
+     0,
+     "ضوء."
+    ]
+   ],
+   [
+    "اذكر أجزاء النبات وحاجاته.",
+    "جذر وساق وأوراق وأزهار؛ ماء وضوء وتربة وهواء. التنقيط: الأجزاء (3)، الحاجات (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b1",
+  "g": "ar",
+  "t": "نحترم دور الانتظار",
+  "d": "الانتظار في الصف واحترام الآخرين.",
+  "lessons": [
+   [
+    "الانتظار في الصف",
+    "عندما نكون كثيرين نقف في صف وننتظر دورنا. لا ندفع ولا نتجاوز الآخرين. من وصل أولًا يأخذ دوره أولًا.",
+    [
+     [
+      "نقف في:",
+      [
+       "صف",
+       "الوسط بلا نظام",
+       "الأمام دائمًا"
+      ],
+      0,
+      "نظام."
+     ],
+     [
+      "من وصل أولًا:",
+      [
+       "يأخذ دوره أولًا",
+       "ينتظر آخر الصف",
+       "يعود"
+      ],
+      0,
+      "عدل."
+     ]
+    ]
+   ],
+   [
+    "الصبر والاحترام",
+    "ننتظر بهدوء ونقول: من فضلك وشكرًا. نترك المكان لمن هو أصغر أو أضعف منا عند الحاجة. الصبر خلق جميل.",
+    [
+     [
+      "نقول عند الطلب:",
+      [
+       "من فضلك",
+       "أعطني فورًا",
+       "لا شيء"
+      ],
+      0,
+      "أدب."
+     ],
+     [
+      "الصبر:",
+      [
+       "خلق جميل",
+       "خطأ",
+       "ضعف"
+      ],
+      0,
+      "قيمة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الدور",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "عند وجود طابور:",
+     [
+      "أنتظر دوري",
+      "أدفع الآخرين",
+      "أصرخ"
+     ],
+     0,
+     "نظام."
+    ],
+    [
+     "نشكر من ساعدنا بقولنا:",
+     [
+      "شكرًا",
+      "لا بأس",
+      "هيا"
+     ],
+     0,
+     "أدب."
+    ]
+   ],
+   [
+    "اكتب جملتين عن احترام دور الانتظار.",
+    "مثال: أقف في الصف. لا أدفع زميلي. التنقيط: جملة (3)."
+   ]
+  ]
  }
 ]
