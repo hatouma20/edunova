@@ -92240,5 +92240,1006 @@
     "G(2,5 ; 6), y = 2x + 1 donc y = 13. Barème : G (2), droite (2), prévision (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "b7",
+  "g": "ar",
+  "t": "المفعول به والمفعول المطلق",
+  "d": "تمييز المنصوبات في الجملة الفعلية.",
+  "lessons": [
+   [
+    "المفعول به",
+    "المفعول به اسم منصوب يقع عليه فعل الفاعل، نحو: قرأ الطالب كتابًا. ونسأل عنه بـ«ماذا» أو «من»: ماذا قرأ الطالب؟ كتابًا.",
+    [
+     [
+      "«كتابًا» في «قرأ الطالب كتابًا» هو:",
+      [
+       "مفعول به",
+       "فاعل",
+       "حال"
+      ],
+      0,
+      "وقع عليه الفعل."
+     ],
+     [
+      "نسأل عن المفعول به بـ:",
+      [
+       "ماذا أو من",
+       "متى",
+       "لماذا"
+      ],
+      0,
+      "سؤال."
+     ]
+    ]
+   ],
+   [
+    "المفعول المطلق",
+    "المفعول المطلق مصدر منصوب يؤكد الفعل أو يبين نوعه أو عدده، نحو: فرح الطفل فرحًا شديدًا. وهو من لفظ الفعل غالبًا.",
+    [
+     [
+      "المفعول المطلق مصدر:",
+      [
+       "من لفظ الفعل",
+       "من غير لفظه دائمًا",
+       "حرف"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "«جلست جلوسًا» يفيد:",
+      [
+       "التوكيد",
+       "المكان",
+       "الزمان"
+      ],
+      0,
+      "توكيد الفعل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المفعول به يكون:",
+     [
+      "منصوبًا",
+      "مرفوعًا دائمًا",
+      "مجرورًا"
+     ],
+     0,
+     "حكمه."
+    ],
+    [
+     "«ضربت ضربًا» فيها:",
+     [
+      "مفعول مطلق",
+      "مفعول به",
+      "حال"
+     ],
+     0,
+     "مصدر."
+    ]
+   ],
+   [
+    "ألّف جملتين: الأولى فيها مفعول به والثانية فيها مفعول مطلق، وبيّن كلًّا منهما.",
+    "جملتان صحيحتان. التنقيط: جملة (2) وبيان (1) لكل منهما."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Le groupe nominal et ses expansions",
+  "d": "Enrichir un nom par adjectifs et compléments.",
+  "lessons": [
+   [
+    "Le groupe nominal",
+    "Un groupe nominal contient un déterminant et un nom : le chat. On l'enrichit par un adjectif (le chat noir), un complément du nom (le chat de ma voisine) ou une proposition relative (le chat qui dort).",
+    [
+     [
+      "« le chat noir » : « noir » est :",
+      [
+       "un adjectif",
+       "un verbe",
+       "un adverbe"
+      ],
+      0,
+      "Expansion."
+     ],
+     [
+      "« la maison de Sara » : « de Sara » est :",
+      [
+       "un complément du nom",
+       "un sujet",
+       "un verbe"
+      ],
+      0,
+      "Précise le nom."
+     ]
+    ]
+   ],
+   [
+    "Accords",
+    "L'adjectif s'accorde en genre et en nombre avec le nom : des fleurs rouges, une belle maison. Le déterminant s'accorde aussi : ces enfants curieux.",
+    [
+     [
+      "« des maisons ___ » :",
+      [
+       "blanches",
+       "blanc",
+       "blancs"
+      ],
+      0,
+      "Féminin pluriel."
+     ],
+     [
+      "« un ___ garçon » :",
+      [
+       "petit",
+       "petite",
+       "petites"
+      ],
+      0,
+      "Masculin singulier."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Choisis la bonne réponse.",
+   [
+    [
+     "Un déterminant est :",
+     [
+      "le, la, un, des",
+      "rapide",
+      "courir"
+     ],
+     0,
+     "Exemples."
+    ],
+    [
+     "« le livre que je lis » : « que je lis » est :",
+     [
+      "une relative",
+      "un adjectif",
+      "un nom"
+     ],
+     0,
+     "Expansion."
+    ]
+   ],
+   [
+    "Enrichis le groupe nominal « la rue » de trois façons différentes.",
+    "Un adjectif, un complément du nom, une relative. Barème : 2 points par expansion."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "Describing people and routines",
+  "d": "Use present simple and adjectives.",
+  "lessons": [
+   [
+    "Present simple for routines",
+    "We use the present simple for habits: She wakes up at seven. He doesn't eat breakfast. With he, she, it, add -s to the verb. Adverbs of frequency come before the verb: always, usually, never.",
+    [
+     [
+      "He ___ to school by bus.",
+      [
+       "goes",
+       "go",
+       "going"
+      ],
+      0,
+      "-es after go."
+     ],
+     [
+      "Negative: She ___ like coffee.",
+      [
+       "doesn't",
+       "don't",
+       "isn't"
+      ],
+      0,
+      "Auxiliary does."
+     ]
+    ]
+   ],
+   [
+    "Describing people",
+    "To describe a person we use be and have: She is tall and has long dark hair. He is friendly and funny. Adjectives come before the noun or after be.",
+    [
+     [
+      "Which sentence is correct?",
+      [
+       "She has long hair.",
+       "She have long hair.",
+       "She is long hair."
+      ],
+      0,
+      "Third person singular."
+     ],
+     [
+      "\"Friendly\" is:",
+      [
+       "an adjective",
+       "a verb",
+       "a noun"
+      ],
+      0,
+      "Describes a person."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Frequency adverb: I ___ drink tea at night.",
+     [
+      "never",
+      "very",
+      "ever"
+     ],
+     0,
+     "Frequency."
+    ],
+    [
+     "Question: ___ she play tennis?",
+     [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     0,
+     "Third person."
+    ]
+   ],
+   [
+    "Describe your best friend in six sentences and say what he or she does every day.",
+    "Appearance, character, routine. Marking: content (3), grammar (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les nombres relatifs : addition et soustraction",
+  "d": "Calculer avec des nombres positifs et négatifs.",
+  "lessons": [
+   [
+    "Les nombres relatifs",
+    "Un nombre relatif est précédé du signe + ou −. Sur une droite graduée, les négatifs sont à gauche de zéro. Le nombre opposé de 5 est −5. Pour comparer, un négatif est toujours plus petit qu'un positif.",
+    [
+     [
+      "L'opposé de 7 est :",
+      [
+       "−7",
+       "7",
+       "0"
+      ],
+      0,
+      "Signe contraire."
+     ],
+     [
+      "Le plus petit :",
+      [
+       "−6",
+       "−2",
+       "3"
+      ],
+      0,
+      "Plus loin à gauche."
+     ]
+    ]
+   ],
+   [
+    "Addition",
+    "Pour additionner deux nombres de même signe on additionne et on garde le signe : (−3) + (−4) = −7. De signes contraires, on soustrait les distances et on garde le signe du plus grand : (−5) + 8 = 3.",
+    [
+     [
+      "(−3) + (−4) =",
+      [
+       "−7",
+       "7",
+       "−1"
+      ],
+      0,
+      "⁦−3 − 4⁩."
+     ],
+     [
+      "(−5) + 8 =",
+      [
+       "3",
+       "−3",
+       "13"
+      ],
+      0,
+      "⁦8 − 5⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "(−2) + 2 =",
+     [
+      "0",
+      "4",
+      "−4"
+     ],
+     0,
+     "Opposés."
+    ],
+    [
+     "10 − 15 =",
+     [
+      "−5",
+      "5",
+      "25"
+     ],
+     0,
+     "⁦10 − 15⁩."
+    ]
+   ],
+   [
+    "Calcule (−8) + 3, (−6) + (−2) et 4 − 9.",
+    "−5, −8, −5. Barème : 2 points par calcul."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les changements d'état de l'eau",
+  "d": "Décrire fusion, ébullition et condensation.",
+  "lessons": [
+   [
+    "Les trois états",
+    "L'eau existe à l'état solide (glace), liquide et gazeux (vapeur). La fusion passe du solide au liquide à 0 °C, l'ébullition du liquide au gaz à 100 °C. Le passage inverse du gaz au liquide est la condensation.",
+    [
+     [
+      "La glace fond à :",
+      [
+       "0 °C",
+       "100 °C",
+       "50 °C"
+      ],
+      0,
+      "Température de fusion."
+     ],
+     [
+      "Le passage gaz → liquide :",
+      [
+       "condensation",
+       "fusion",
+       "ébullition"
+      ],
+      0,
+      "Nom du phénomène."
+     ]
+    ]
+   ],
+   [
+    "La température pendant le changement",
+    "Pendant un changement d'état d'un corps pur, la température reste constante : l'eau qui bout reste à 100 °C malgré le chauffage. Le chauffage sert alors à changer d'état.",
+    [
+     [
+      "Pendant l'ébullition la température :",
+      [
+       "reste constante",
+       "augmente",
+       "baisse"
+      ],
+      0,
+      "Palier."
+     ],
+     [
+      "La glace chauffée à 0 °C :",
+      [
+       "fond",
+       "bout",
+       "se sublime toujours"
+      ],
+      0,
+      "Palier de fusion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un liquide qui se solidifie :",
+     [
+      "gèle",
+      "bout",
+      "fond"
+     ],
+     0,
+     "Solidification."
+    ],
+    [
+     "La vapeur d'eau est :",
+     [
+      "invisible",
+      "toujours bleue",
+      "un solide"
+     ],
+     0,
+     "Gaz."
+    ]
+   ],
+   [
+    "Décris les changements d'état d'un glaçon chauffé de −10 °C jusqu'à 110 °C.",
+    "Réchauffement, fusion à 0, réchauffement, ébullition à 100, vapeur. Barème : 1,5 par étape."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b7",
+  "g": "ar",
+  "t": "الهضم والتغذية",
+  "d": "فهم رحلة الغذاء في الجهاز الهضمي.",
+  "lessons": [
+   [
+    "الجهاز الهضمي",
+    "يبدأ الهضم في الفم حيث يمضغ الغذاء وتفرز الغدد اللعابية لعابًا، ثم ينتقل عبر المريء إلى المعدة التي تفرز عصارة حمضية، ثم إلى الأمعاء الدقيقة حيث يتم امتصاص المغذيات.",
+    [
+     [
+      "يتم الامتصاص في:",
+      [
+       "الأمعاء الدقيقة",
+       "المريء",
+       "الفم"
+      ],
+      0,
+      "مكان الامتصاص."
+     ],
+     [
+      "يبدأ الهضم في:",
+      [
+       "الفم",
+       "المعدة",
+       "الكبد"
+      ],
+      0,
+      "لعاب ومضغ."
+     ]
+    ]
+   ],
+   [
+    "الأغذية المتوازنة",
+    "الغذاء المتوازن يضم الكربوهيدرات للطاقة والبروتينات للبناء والدهون والفيتامينات والأملاح والماء. ونتجنب الإفراط في السكريات والدهون ونمارس الرياضة.",
+    [
+     [
+      "البروتينات تفيد في:",
+      [
+       "بناء الجسم",
+       "الطلاء",
+       "الضوء"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "نتجنب الإفراط في:",
+      [
+       "السكريات والدهون",
+       "الماء",
+       "الخضر"
+      ],
+      0,
+      "نصيحة صحية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المعدة تفرز:",
+     [
+      "عصارة حمضية",
+      "لعابًا",
+      "دمًا"
+     ],
+     0,
+     "عصارة."
+    ],
+    [
+     "الماء ضروري لـ:",
+     [
+      "الجسم كله",
+      "الأسنان فقط",
+      "الشعر فقط"
+     ],
+     0,
+     "أهمية."
+    ]
+   ],
+   [
+    "ضع قائمة ثلاث وجبات متوازنة ليوم واحد مع تعليل اختيارك.",
+    "ثلاث وجبات وتعليل. التنقيط: الوجبات (3)، التعليل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b7",
+  "g": "fr",
+  "t": "Le traitement de texte : mise en forme et mise en page",
+  "d": "Produire un document propre.",
+  "lessons": [
+   [
+    "Mise en forme",
+    "On met en forme les caractères (police, taille, gras, italique) et les paragraphes (alignement, interligne, retrait). Les styles de titre permettent de structurer le document et de créer une table des matières.",
+    [
+     [
+      "Un style de titre permet :",
+      [
+       "de structurer le document",
+       "d'effacer le texte",
+       "d'imprimer seulement"
+      ],
+      0,
+      "Organisation."
+     ],
+     [
+      "L'interligne règle :",
+      [
+       "l'espace entre les lignes",
+       "la couleur",
+       "la langue"
+      ],
+      0,
+      "Paragraphe."
+     ]
+    ]
+   ],
+   [
+    "Mise en page",
+    "La mise en page définit les marges, l'orientation (portrait ou paysage), les en-têtes et pieds de page et la numérotation. On insère des images et des tableaux en veillant à leur alignement.",
+    [
+     [
+      "Le pied de page contient souvent :",
+      [
+       "le numéro de page",
+       "le titre principal seul",
+       "la police"
+      ],
+      0,
+      "Usage."
+     ],
+     [
+      "L'orientation peut être :",
+      [
+       "portrait ou paysage",
+       "rond ou carré",
+       "rouge ou bleu"
+      ],
+      0,
+      "Format."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour mettre un mot en gras :",
+     [
+      "on le sélectionne puis on applique gras",
+      "on le supprime",
+      "on le tait"
+     ],
+     0,
+     "Procédure."
+    ],
+    [
+     "Un document structuré est :",
+     [
+      "plus lisible",
+      "plus lourd seulement",
+      "plus flou"
+     ],
+     0,
+     "Avantage."
+    ]
+   ],
+   [
+    "Décris les étapes pour mettre en page un rapport d'une page avec titre, deux paragraphes et numéro de page.",
+    "Titre, paragraphes, marges, numérotation. Barème : 1,5 par étape."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b7",
+  "g": "fr",
+  "t": "L'objet technique : besoin, fonction et analyse",
+  "d": "Analyser un objet du quotidien.",
+  "lessons": [
+   [
+    "Le besoin et la fonction",
+    "Un objet technique répond à un besoin. Sa fonction d'usage dit ce qu'il fait : un stylo permet d'écrire. On identifie ses fonctions techniques et les solutions retenues : la pointe, l'encre, le corps.",
+    [
+     [
+      "Un objet technique répond à :",
+      [
+       "un besoin",
+       "un hasard",
+       "un jeu seulement"
+      ],
+      0,
+      "Origine."
+     ],
+     [
+      "La fonction d'usage d'un cartable :",
+      [
+       "transporter des affaires",
+       "chauffer",
+       "éclairer"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ],
+   [
+    "Matériaux et schéma",
+    "On choisit les matériaux selon leurs propriétés : le métal est rigide, le plastique léger, le bois isolant. Un schéma simplifié montre les pièces et leurs liaisons.",
+    [
+     [
+      "Le plastique est souvent :",
+      [
+       "léger",
+       "magnétique",
+       "sonore"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Un schéma sert à :",
+      [
+       "montrer les pièces et leurs liaisons",
+       "décorer",
+       "chanter"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un matériau isolant thermique :",
+     [
+      "le bois",
+      "le cuivre",
+      "l'argent"
+     ],
+     0,
+     "Conductivité faible."
+    ],
+    [
+     "Analyser un objet c'est :",
+     [
+      "identifier fonctions et solutions",
+      "le casser",
+      "le vendre"
+     ],
+     0,
+     "Méthode."
+    ]
+   ],
+   [
+    "Analyse un taille-crayon : besoin, fonction d'usage et matériaux.",
+    "Besoin, fonction, matériaux justifiés. Barème : 2 points par partie."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b7",
+  "g": "ar",
+  "t": "الحضارة الإسلامية: العلوم والمدن",
+  "d": "التعرف على إسهامات الحضارة الإسلامية.",
+  "lessons": [
+   [
+    "ازدهار العلوم",
+    "ازدهرت في العصر العباسي العلوم بفضل الترجمة وبيت الحكمة، ومن أعلامها الخوارزمي في الجبر والرازي وابن سينا في الطب وابن الهيثم في البصريات.",
+    [
+     [
+      "اشتهر في الجبر:",
+      [
+       "الخوارزمي",
+       "ابن الهيثم",
+       "الرازي"
+      ],
+      0,
+      "عالم الرياضيات."
+     ],
+     [
+      "ابن الهيثم اشتهر في:",
+      [
+       "البصريات",
+       "الشعر",
+       "الملاحة فقط"
+      ],
+      0,
+      "علم الضوء."
+     ]
+    ]
+   ],
+   [
+    "المدن الكبرى",
+    "كانت بغداد وقرطبة والقيروان والقاهرة مراكز علمية وتجارية. بنى المسلمون المساجد والمكتبات والمستشفيات، وكان القيروان مركزًا دينيًا وعلميًا في بلادنا.",
+    [
+     [
+      "من مراكز الحضارة:",
+      [
+       "بغداد وقرطبة",
+       "جزر نائية",
+       "لا مركز"
+      ],
+      0,
+      "مدن كبرى."
+     ],
+     [
+      "القيروان في تونس كانت:",
+      [
+       "مركزًا علميًا ودينيًا",
+       "ميناء فقط",
+       "غابة"
+      ],
+      0,
+      "تاريخ محلي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بيت الحكمة اهتم بـ:",
+     [
+      "الترجمة والعلم",
+      "اللهو",
+      "الصيد"
+     ],
+     0,
+     "وظيفة."
+    ],
+    [
+     "من المنشآت التي بُنيت:",
+     [
+      "المكتبات والمستشفيات",
+      "السجون فقط",
+      "الملاعب فقط"
+     ],
+     0,
+     "عمران."
+    ]
+   ],
+   [
+    "اذكر ثلاثة علماء مسلمين ومجال كل واحد منهم وأثره.",
+    "ثلاثة علماء مع المجال. التنقيط: كل عالم (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b7",
+  "g": "ar",
+  "t": "أركان الإسلام وأثرها في السلوك",
+  "d": "فهم أثر العبادات على الأخلاق.",
+  "lessons": [
+   [
+    "الأركان الخمسة",
+    "أركان الإسلام خمسة: الشهادتان وإقام الصلاة وإيتاء الزكاة وصوم رمضان وحج البيت لمن استطاع. وهي أساس بناء الإسلام.",
+    [
+     [
+      "عدد أركان الإسلام:",
+      [
+       "خمسة",
+       "ستة",
+       "ثلاثة"
+      ],
+      0,
+      "الأركان."
+     ],
+     [
+      "الزكاة:",
+      [
+       "إخراج جزء من المال للمستحقين",
+       "تعطيل المال",
+       "إنفاق على اللهو"
+      ],
+      0,
+      "ركن مالي."
+     ]
+    ]
+   ],
+   [
+    "أثر العبادات",
+    "تهذب العبادات النفس: الصلاة تنهى عن الفحشاء والمنكر، والصوم يعلم الصبر، والزكاة تنمي التضامن، والحج يوحد المسلمين.",
+    [
+     [
+      "الصوم يعلم:",
+      [
+       "الصبر",
+       "الإسراف",
+       "الكسل"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "الزكاة تنمي:",
+      [
+       "التضامن",
+       "الأنانية",
+       "الحقد"
+      ],
+      0,
+      "أثر اجتماعي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحج يكون:",
+     [
+      "لمن استطاع",
+      "للجميع بلا شرط",
+      "لمن شاء ترك الصلاة"
+     ],
+     0,
+     "شرط."
+    ],
+    [
+     "الصلاة تنهى عن:",
+     [
+      "الفحشاء والمنكر",
+      "العمل",
+      "الزيارة"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اكتب فقرة قصيرة عن أثر ركنين من أركان الإسلام في سلوك الفرد.",
+    "ركنان وأثر كل منهما. التنقيط: كل ركن مع أثره (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b7",
+  "g": "ar",
+  "t": "الحقوق والواجبات داخل المؤسسة التربوية",
+  "d": "فهم قواعد الحياة المدرسية.",
+  "lessons": [
+   [
+    "الحقوق",
+    "للتلميذ حق التعلم في ظروف مناسبة، وحق التعبير عن رأيه باحترام، وحق الحماية من العنف والتمييز. والمؤسسة التربوية مطالبة بتوفير بيئة آمنة.",
+    [
+     [
+      "من حقوق التلميذ:",
+      [
+       "الحماية من العنف",
+       "غياب القانون",
+       "تعطيل الدراسة"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "التعبير عن الرأي يكون:",
+      [
+       "باحترام",
+       "بالعنف",
+       "بالسخرية"
+      ],
+      0,
+      "أدب."
+     ]
+    ]
+   ],
+   [
+    "الواجبات",
+    "من واجبات التلميذ احترام النظام الداخلي والمعلمين والزملاء والمواظبة والمحافظة على التجهيزات. والحقوق والواجبات مترابطة: لا حق بلا واجب.",
+    [
+     [
+      "من الواجبات:",
+      [
+       "احترام النظام الداخلي",
+       "إتلاف التجهيزات",
+       "التغيب بلا عذر"
+      ],
+      0,
+      "واجب."
+     ],
+     [
+      "الحقوق والواجبات:",
+      [
+       "مترابطة",
+       "منفصلة",
+       "متعارضة دائمًا"
+      ],
+      0,
+      "علاقة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التجهيزات المدرسية:",
+     [
+      "ملك عام نحافظ عليه",
+      "ملك لواحد",
+      "لا نهتم بها"
+     ],
+     0,
+     "مسؤولية."
+    ],
+    [
+     "المواظبة تعني:",
+     [
+      "الحضور المنتظم",
+      "التأخر",
+      "الغياب"
+     ],
+     0,
+     "التزام."
+    ]
+   ],
+   [
+    "اقترح ثلاث قواعد تحسن الحياة المدرسية في قسمك.",
+    "ثلاث قواعد واقعية. التنقيط: كل قاعدة (2)."
+   ]
+  ]
  }
 ]
