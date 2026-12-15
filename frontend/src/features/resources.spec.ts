@@ -133,7 +133,7 @@ describe('library', () => {
     })
     const { wrapper } = await visit('/dashboard')
 
-    expect(wrapper.text()).toContain('My publications')
+    expect(wrapper.text()).toContain('My content')
     expect(wrapper.find('a[href="/library/publish"]').exists()).toBe(true)
     const tabs = wrapper.findAll('[role="tab"]').map((tab) => tab.text().replace(/\s+/g, ' '))
     expect(tabs).toEqual(expect.arrayContaining(['All · 5', 'PDF documents · 2', 'Books · 1', 'Videos · 2']))

@@ -89,7 +89,7 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
 </script>
 
 <template>
-  <DashHero soft flip :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.parent.intro')">
+  <DashHero flip :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.parent.intro')">
     <template #art>
       <img :src="HERO" alt="" class="size-full object-cover object-top [mask-image:linear-gradient(to_right,black_70%,transparent)] rtl:[mask-image:linear-gradient(to_left,black_70%,transparent)]" />
     </template>

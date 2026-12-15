@@ -5,29 +5,33 @@ import { RouterLink } from 'vue-router'
 import { api } from '../../api/client'
 import type { ResourceKind, ResourcePage, TeacherDashboard } from '../../api/types'
 import AppIcon, { type IconName } from '../../components/AppIcon.vue'
-import AreaChart from '../../components/charts/AreaChart.vue'
 import BarList, { type Bar } from '../../components/charts/BarList.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import UserAvatar from '../../components/UserAvatar.vue'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
 import ResourceCard from '../resources/ResourceCard.vue'
+import ResourceRow from '../resources/ResourceRow.vue'
 import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
 import DateBadge from './DateBadge.vue'
-import HeroTile from './HeroTile.vue'
 import DashPanel from './DashPanel.vue'
-import GradientStat from './GradientStat.vue'
+import SoftStat from './SoftStat.vue'
 
+const HERO = '/dash/teacher-hero.jpg'
 const { t, locale } = useI18n()
 const auth = useAuthStore()
-const { date, price } = useFormat()
+const { date } = useFormat()
 const stats = useLoad(() => api<TeacherDashboard>('GET', '/dashboard/teacher'))
 /** Mes publications : les compteurs viennent de la même page que la liste de l'onglet choisi. */
 const kind = ref<'' | ResourceKind>('')
 const content = useLoad(() => api<ResourcePage>('GET', `/resources?mine=true&page_size=4${kind.value ? `&kind=${kind.value}` : ''}`))
 watch(kind, () => void content.reload())
 const tabs = ['', 'document', 'book', 'video'] as const
+/** « Ma bibliothèque » : les derniers contenus de la bibliothèque publique, en défilement horizontal. */
+const shelf = useLoad(() => api<ResourcePage>('GET', '/resources?page_size=8'))
+const rail = ref<HTMLElement>()
+const scrollRail = (direction: 1 | -1) => rail.value?.scrollBy({ left: direction * 280, behavior: 'smooth' })
 const tabCount = (tab: '' | ResourceKind) => {
   const counts = content.data.value?.counts
   return counts ? (tab ? counts[tab] : counts.document + counts.book + counts.video) : 0
@@ -52,9 +56,9 @@ const profileNotice = computed(() => {
   return status === 'approved' ? '' : status ?? 'missing'
 })
 
-const shortDay = (daysAgo: number) =>
-  new Intl.DateTimeFormat(locale.value, { day: 'numeric', month: 'short' }).format(new Date(Date.now() - daysAgo * 86_400_000))
 const series = computed(() => stats.data.value?.enrollments_14d ?? [])
+const nextSession = computed(() => stats.data.value?.next_sessions[0])
+const time = (iso: string) => new Intl.DateTimeFormat(locale.value, { weekday: 'short', hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
 
 const bars = computed<Bar[]>(() =>
   (stats.data.value?.top_courses ?? []).map((course) => ({
@@ -82,81 +86,118 @@ const todo = computed<{ icon: IconName; label: string; count: number; to?: strin
 </script>
 
 <template>
-  <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.teacher.intro')">
-    <RouterLink to="/teacher/courses" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('dashboard.teacher.newCourse') }}</RouterLink>
-    <RouterLink to="/teacher/slots" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.slots') }}</RouterLink>
-    <RouterLink to="/teacher/library" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('dashboard.teacher.library') }}</RouterLink>
-    <RouterLink to="/library/publish" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('resources.publish') }}</RouterLink>
-    <template v-if="stats.data.value" #tiles>
-      <HeroTile icon="exam" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" :to="todo[0]?.to" :alert="stats.data.value.copies_to_grade > 0" />
-      <HeroTile icon="calendar" :value="stats.data.value.pending_bookings" :label="t('dashboard.teacher.pendingBookings')" to="/bookings" :alert="stats.data.value.pending_bookings > 0" />
-      <HeroTile icon="family" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" />
+  <DashHero wide :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.teacher.intro')">
+    <template #art>
+      <img :src="HERO" alt="" class="size-full object-cover object-[20%_center] [mask-image:linear-gradient(to_right,transparent,black_30%)] rtl:[mask-image:linear-gradient(to_left,transparent,black_30%)]" />
     </template>
+    <RouterLink to="/teacher/courses" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-600 to-violet-600 px-6 text-sm font-semibold text-white shadow-md transition hover:brightness-110">{{ t('dashboard.teacher.newCourse') }}<AppIcon name="arrow" class="size-4 rtl:-scale-x-100" /></RouterLink>
   </DashHero>
 
   <StateBlock :loading="stats.loading.value && !stats.data.value" :error="stats.error.value">
     <template v-if="stats.data.value">
-      <div v-if="profileNotice" class="card mb-6 flex flex-col items-start gap-3 border-amber-300 bg-amber-50" role="status">
+      <div v-if="profileNotice" class="card mb-5 flex flex-col items-start gap-3 border-amber-300 bg-amber-50" role="status">
         <p class="font-semibold text-amber-900">{{ t(`dashboard.teacher.profile.${profileNotice}`) }}</p>
         <RouterLink to="/teacher/profile" class="btn-light">{{ t('dashboard.teacher.profile.open') }}</RouterLink>
       </div>
 
-      <ul class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <GradientStat icon="book" hue="blue" :value="stats.data.value.courses_published" :label="t('dashboard.teacher.published')" :hint="`${t('dashboard.teacher.drafts')} : ${stats.data.value.courses_draft}`" to="/teacher/courses" />
-        <GradientStat icon="family" hue="emerald" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" :hint="t('dashboard.teacher.lessonsHint', { count: stats.data.value.lessons })" :spark="series" />
-        <GradientStat icon="star" hue="amber" :value="stats.data.value.rating === null ? '–' : `${stats.data.value.rating} / 5`" :label="t('dashboard.teacher.rating', { count: stats.data.value.reviews })" />
-        <GradientStat icon="coins" hue="violet" :value="price(stats.data.value.income_month_millimes)" :label="t('dashboard.teacher.incomeLabel')" :hint="t('dashboard.teacher.sessionsHint', { count: stats.data.value.sessions_month })" to="/bookings" />
+      <ul class="mb-5 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-5">
+        <SoftStat icon="teacher" tone="bg-violet-100 text-violet-800" :value="stats.data.value.courses_published" :label="t('dashboard.teacher.published')" :hint="`${t('dashboard.teacher.drafts')} : ${stats.data.value.courses_draft}`" to="/teacher/courses" />
+        <SoftStat icon="family" tone="bg-sky-100 text-sky-800" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" :hint="t('dashboard.teacher.lessonsHint', { count: stats.data.value.lessons })" :spark="series" />
+        <SoftStat icon="exam" tone="bg-emerald-100 text-emerald-700" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" :hint="`${t('dashboard.teacher.assessmentsOpen')} : ${stats.data.value.assessments_open}`" :to="todo[0]?.to" />
+        <SoftStat icon="star" tone="bg-amber-100 text-amber-700" :value="stats.data.value.rating === null ? '–' : stats.data.value.rating" :unit="stats.data.value.rating === null ? '' : ' / 5'" :label="t('dashboard.teacher.rating', { count: stats.data.value.reviews })" />
+        <li>
+          <div class="card flex h-full flex-col justify-between gap-2 p-4">
+            <p class="flex items-center gap-2 text-sm font-semibold text-slate-600"><span class="grid size-8 place-items-center rounded-lg bg-brand-50 text-brand-700"><AppIcon name="calendar" class="size-4" /></span>{{ t('dashboard.teacher.nextSession') }}</p>
+            <p v-if="nextSession" class="truncate text-lg font-extrabold capitalize" dir="auto">{{ time(nextSession.starts_at) }}</p>
+            <p v-else class="text-sm text-slate-500">{{ t('dashboard.noSession') }}</p>
+            <p class="muted">{{ t('dashboard.teacher.monthSessions', { count: stats.data.value.sessions_month }) }}</p>
+            <RouterLink to="/bookings" class="inline-flex min-h-9 w-fit items-center gap-1.5 rounded-lg bg-[#1e2a6b] px-3 text-xs font-semibold text-white transition hover:brightness-125">{{ t('dashboard.teacher.details') }}<AppIcon name="arrow" class="size-3.5 rtl:-scale-x-100" /></RouterLink>
+          </div>
+        </li>
       </ul>
 
-      <div class="mb-6 grid gap-6 lg:grid-cols-3">
-        <DashPanel :title="t('dashboard.teacher.trend')" class="lg:col-span-2">
-          <AreaChart :values="series" :label="t('dashboard.teacher.trend')" :from="shortDay(13)" :to="shortDay(0)" />
-        </DashPanel>
-        <DashPanel :title="t('dashboard.teacher.todo')" flush>
-          <ul class="divide-y divide-slate-100">
-            <li v-for="item in todo" :key="item.label">
-              <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="flex items-center gap-3 px-5 py-3 transition" :class="item.to ? 'hover:bg-slate-50' : ''">
-                <span class="grid size-9 shrink-0 place-items-center rounded-lg" :class="item.count ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-500'"><AppIcon :name="item.icon" class="size-4" /></span>
-                <span class="min-w-0 flex-1 text-sm font-medium">{{ item.label }}</span>
-                <span class="pill" :class="item.count ? 'pill-warn' : 'pill-neutral'" dir="ltr">{{ item.count }}</span>
-              </component>
+      <div class="mb-5 grid gap-5 lg:grid-cols-3">
+        <DashPanel :title="t('dashboard.teacher.sessions')" to="/bookings" flush>
+          <DashEmpty v-if="!stats.data.value.next_sessions.length" icon="calendar" :text="t('dashboard.noSession')" />
+          <ul v-else class="divide-y divide-slate-100">
+            <li v-for="booking in stats.data.value.next_sessions" :key="booking.id" class="flex items-center gap-3 px-5 py-3">
+              <DateBadge :iso="booking.starts_at" />
+              <div class="min-w-0 flex-1">
+                <p class="truncate text-sm font-semibold" dir="auto">{{ booking.student_name }}</p>
+                <p class="muted">{{ date(booking.starts_at) }}</p>
+              </div>
+              <span class="pill" :class="booking.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${booking.status}`) }}</span>
             </li>
+          </ul>
+        </DashPanel>
+
+        <DashPanel :title="t('dashboard.teacher.pupils')">
+          <DashEmpty v-if="!pupils.length" icon="family" :text="t('dashboard.teacher.noPupils')" />
+          <ul v-else class="flex flex-wrap gap-4">
+            <li v-for="pupil in pupils" :key="pupil.id" class="flex w-20 flex-col items-center gap-1 text-center">
+              <UserAvatar :name="pupil.name" />
+              <span class="w-full truncate text-xs font-medium" dir="auto">{{ pupil.name }}</span>
+            </li>
+          </ul>
+        </DashPanel>
+
+        <DashPanel :title="t('dashboard.teacher.contents')" to="/library">
+          <div class="mb-3 flex flex-wrap items-center gap-1.5" role="tablist">
+            <button v-for="tab in tabs" :key="tab" type="button" role="tab" :aria-selected="kind === tab" class="rounded-full px-3 py-1 text-xs font-semibold transition" :class="kind === tab ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'" @click="kind = tab">
+              {{ tab ? t(`resources.tab${tab === 'video' ? 'Video' : tab === 'book' ? 'Book' : 'Document'}`) : t('dashboard.student.all') }} <span dir="ltr">· {{ tabCount(tab) }}</span>
+            </button>
+          </div>
+          <DashEmpty v-if="content.data.value && !content.data.value.items.length" icon="inbox" :text="t('dashboard.teacher.noContent')">
+            <RouterLink to="/library/publish" class="btn-light">{{ t('resources.publish') }}</RouterLink>
+          </DashEmpty>
+          <ul v-else class="divide-y divide-slate-100">
+            <li v-for="item in (content.data.value?.items ?? []).slice(0, 3)" :key="item.id"><ResourceRow :item="item" /></li>
           </ul>
         </DashPanel>
       </div>
 
-      <DashPanel :title="t('resources.mine')" to="/library" class="mb-6">
-        <div class="mb-4 flex flex-wrap items-center gap-2" role="tablist">
-          <button v-for="tab in tabs" :key="tab" type="button" role="tab" :aria-selected="kind === tab" class="rounded-full px-4 py-1.5 text-sm font-semibold transition" :class="kind === tab ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'" @click="kind = tab">
-            {{ tab ? t(`resources.tab${tab === 'video' ? 'Video' : tab === 'book' ? 'Book' : 'Document'}`) : t('dashboard.student.all') }} <span dir="ltr">· {{ tabCount(tab) }}</span>
-          </button>
-          <RouterLink to="/library/publish" class="btn ms-auto">{{ t('resources.publish') }}</RouterLink>
-        </div>
-        <DashEmpty v-if="content.data.value && !content.data.value.items.length" icon="inbox" :text="t('dashboard.teacher.noContent')" />
-        <ul v-else class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          <li v-for="item in content.data.value?.items ?? []" :key="item.id"><ResourceCard :item="item" /></li>
-        </ul>
-      </DashPanel>
+      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.teacher.shelf')" to="/library" class="lg:col-span-3">
+          <DashEmpty v-if="shelf.data.value && !shelf.data.value.items.length" icon="inbox" :text="t('resources.empty')" />
+          <div v-else class="relative">
+            <button type="button" class="absolute -start-3 top-1/2 z-10 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-surface shadow-lift ring-1 ring-slate-200 hover:bg-slate-50" :aria-label="t('common.previous')" @click="scrollRail(-1)"><AppIcon name="chevron" class="size-4 rotate-90 rtl:-rotate-90" /></button>
+            <ul ref="rail" class="flex snap-x gap-3 overflow-x-auto scroll-smooth pb-1 [scrollbar-width:none]">
+              <li v-for="item in shelf.data.value?.items ?? []" :key="item.id" class="w-56 shrink-0 snap-start"><ResourceCard :item="item" /></li>
+            </ul>
+            <button type="button" class="absolute -end-3 top-1/2 z-10 grid size-8 -translate-y-1/2 place-items-center rounded-full bg-surface shadow-lift ring-1 ring-slate-200 hover:bg-slate-50" :aria-label="t('common.next')" @click="scrollRail(1)"><AppIcon name="chevron" class="size-4 -rotate-90 rtl:rotate-90" /></button>
+          </div>
+        </DashPanel>
 
-      <div class="mb-6 grid gap-6 lg:grid-cols-5">
-        <DashPanel :title="t('dashboard.teacher.tools')" class="lg:col-span-3">
-          <ul class="grid grid-cols-2 gap-3 md:grid-cols-4">
+        <DashPanel :title="t('dashboard.teacher.tools')" class="lg:col-span-2">
+          <ul class="grid grid-cols-2 gap-3">
             <li v-for="item in tools" :key="item.key">
-              <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="relative flex h-full min-h-32 flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br p-4 text-white shadow-sm transition" :class="[item.tone, item.to ? 'hover:-translate-y-0.5 hover:shadow-lift' : 'opacity-80']" :aria-disabled="item.to ? undefined : 'true'">
-                <AppIcon :name="item.icon" class="size-7" />
-                <span class="block font-extrabold leading-tight">{{ t(`dashboard.student.${item.key}`) }}</span>
-                <span class="self-start rounded-full bg-white/25 px-3 py-1 text-xs font-bold">{{ item.to ? t('dashboard.student.open') : t('dashboard.student.soon') }}</span>
+              <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="relative flex h-full min-h-24 flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br p-3 text-white shadow-sm transition" :class="[item.tone, item.to ? 'hover:-translate-y-0.5 hover:shadow-lift' : 'opacity-80']" :aria-disabled="item.to ? undefined : 'true'">
+                <AppIcon :name="item.icon" class="size-6" />
+                <span class="block text-sm font-extrabold leading-tight">{{ t(`dashboard.student.${item.key}`) }}</span>
+                <span class="self-start rounded-full bg-white/25 px-2.5 py-0.5 text-[11px] font-bold">{{ item.to ? t('dashboard.student.open') : t('dashboard.student.soon') }}</span>
               </component>
             </li>
           </ul>
         </DashPanel>
-        <DashPanel :title="t('dashboard.teacher.assistant')" class="lg:col-span-2">
-          <p class="text-slate-600">{{ t('dashboard.teacher.assistantText') }}</p>
-          <RouterLink to="/teacher/courses" class="btn mt-4">{{ t('dashboard.teacher.assistantOpen') }}</RouterLink>
-        </DashPanel>
       </div>
 
-      <DashPanel v-if="stats.data.value.grading.length" :title="t('dashboard.teacher.grading')" class="mb-6" flush>
+      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.teacher.myCourses')" to="/teacher/courses" class="lg:col-span-3">
+          <DashEmpty v-if="!bars.length" icon="book" :text="t('dashboard.teacher.noCourses')">
+            <RouterLink to="/teacher/library" class="btn-light">{{ t('dashboard.teacher.library') }}</RouterLink>
+          </DashEmpty>
+          <BarList v-else :bars="bars" />
+        </DashPanel>
+
+        <section class="relative isolate flex flex-col justify-center gap-3 overflow-hidden rounded-3xl bg-gradient-to-br from-[#312e81] via-[#4338ca] to-[#7c3aed] p-6 text-white shadow-card lg:col-span-2">
+          <div aria-hidden="true" class="absolute -end-10 -top-10 -z-10 size-48 rounded-full bg-white/10 blur-2xl" />
+          <h2 class="flex items-center gap-2 text-xl font-extrabold">{{ t('dashboard.teacher.assistant') }} <span class="rounded-full bg-white/20 px-2 py-0.5 text-xs font-bold">Beta</span></h2>
+          <p class="text-sm text-white/85">{{ t('dashboard.teacher.assistantText') }}</p>
+          <RouterLink to="/teacher/courses" class="inline-flex min-h-10 w-fit items-center gap-2 rounded-xl bg-white px-4 text-sm font-semibold text-[#312e81] shadow-md transition hover:bg-white/90">{{ t('dashboard.teacher.assistantOpen') }}<AppIcon name="arrow" class="size-4 rtl:-scale-x-100" /></RouterLink>
+        </section>
+      </div>
+
+      <DashPanel v-if="stats.data.value.grading.length" :title="t('dashboard.teacher.grading')" flush>
         <ul class="divide-y divide-slate-100">
           <li v-for="line in stats.data.value.grading" :key="line.assessment_id" class="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
             <div class="min-w-0">
@@ -167,40 +208,6 @@ const todo = computed<{ icon: IconName; label: string; count: number; to?: strin
           </li>
         </ul>
       </DashPanel>
-
-      <div class="grid gap-6 lg:grid-cols-5">
-        <DashPanel :title="t('dashboard.teacher.myCourses')" to="/teacher/courses" class="lg:col-span-3">
-          <DashEmpty v-if="!bars.length" icon="book" :text="t('dashboard.teacher.noCourses')">
-            <RouterLink to="/teacher/library" class="btn-light">{{ t('dashboard.teacher.library') }}</RouterLink>
-          </DashEmpty>
-          <BarList v-else :bars="bars" />
-        </DashPanel>
-
-        <div class="flex flex-col gap-6 lg:col-span-2">
-        <DashPanel :title="t('dashboard.teacher.sessions')" to="/bookings" flush>
-          <DashEmpty v-if="!stats.data.value.next_sessions.length" icon="calendar" :text="t('dashboard.noSession')" />
-          <ul v-else class="divide-y divide-slate-100">
-            <li v-for="booking in stats.data.value.next_sessions" :key="booking.id" class="flex items-center gap-3 px-5 py-3">
-              <DateBadge :iso="booking.starts_at" />
-              <div class="min-w-0 flex-1">
-                <p class="truncate font-semibold" dir="auto">{{ booking.student_name }}</p>
-                <p class="muted">{{ date(booking.starts_at) }}</p>
-              </div>
-              <span class="pill" :class="booking.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${booking.status}`) }}</span>
-            </li>
-          </ul>
-        </DashPanel>
-        <DashPanel :title="t('dashboard.teacher.pupils')">
-          <DashEmpty v-if="!pupils.length" icon="family" :text="t('dashboard.teacher.noPupils')" />
-          <ul v-else class="flex flex-wrap gap-4">
-            <li v-for="pupil in pupils" :key="pupil.id" class="flex w-20 flex-col items-center gap-1 text-center">
-              <UserAvatar :name="pupil.name" />
-              <span class="w-full truncate text-xs font-medium" dir="auto">{{ pupil.name }}</span>
-            </li>
-          </ul>
-        </DashPanel>
-        </div>
-      </div>
     </template>
   </StateBlock>
 </template>

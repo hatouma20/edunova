@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router'
 import AppIcon, { type IconName } from '../../components/AppIcon.vue'
-import type { Hue } from './GradientStat.vue'
+export type Hue = 'blue' | 'emerald' | 'violet' | 'amber' | 'rose' | 'sky'
 
 /** Tuile de chiffre clé des maquettes : icône, grand nombre, libellé et une ligne d'indication. */
 defineProps<{ icon: IconName; value: string | number; label: string; hint?: string; hue: Hue; to?: string }>()

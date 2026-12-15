@@ -13,13 +13,13 @@ import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
 import { useCatalog } from '../../stores/catalog'
 import LevelPicker from '../resources/LevelPicker.vue'
-import ResourceCard from '../resources/ResourceCard.vue'
+import ResourceRow from '../resources/ResourceRow.vue'
 import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
 import DashPanel from './DashPanel.vue'
 import DateBadge from './DateBadge.vue'
-import HeroTile from './HeroTile.vue'
 
+const HERO = '/dash/student-hero.jpg'
 const { t } = useI18n()
 const auth = useAuthStore()
 const router = useRouter()
@@ -102,44 +102,69 @@ const universes: { key: string; icon: IconName; tone: string; to?: string }[] = 
 </script>
 
 <template>
-  <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.intro')">
-    <RouterLink :to="resumeTo" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('dashboard.student.continuePath') }}</RouterLink>
-    <RouterLink to="/courses" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('dashboard.chooseCourse') }}</RouterLink>
-    <template #aside>
-      <div class="w-72 max-w-full rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
-        <p class="text-sm text-white/75">{{ t('dashboard.student.currentLevel') }}</p>
-        <p v-if="auth.user?.level" class="mt-0.5 text-lg font-extrabold" dir="auto">{{ label('levels', auth.user.level) }}</p>
-        <RouterLink v-else to="/account" class="mt-0.5 block text-lg font-extrabold underline">{{ t('dashboard.student.pickLevel') }}</RouterLink>
-        <div v-if="lessonsTotal" class="mt-3 flex items-center gap-3" aria-hidden="true">
-          <span class="h-2 flex-1 overflow-hidden rounded-full bg-white/20"><span class="block h-full rounded-full bg-emerald-400" :style="{ width: `${percent}%` }" /></span>
-          <span class="text-sm font-bold" dir="ltr">{{ percent }}%</span>
+  <DashHero :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.intro')">
+    <template #art>
+      <img :src="HERO" alt="" class="size-full object-cover object-[60%_center] [mask-image:linear-gradient(to_right,transparent,black_30%)] rtl:[mask-image:linear-gradient(to_left,transparent,black_30%)]" />
+    </template>
+    <div class="flex min-w-64 items-center gap-3 rounded-2xl bg-surface/90 p-3 shadow-sm ring-1 ring-white/70">
+      <span class="grid size-11 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-600 to-violet-600 text-white"><AppIcon name="trophy" class="size-6" /></span>
+      <div class="min-w-0 flex-1">
+        <p class="text-xs font-semibold text-slate-500">{{ t('dashboard.student.currentLevel') }}</p>
+        <p v-if="auth.user?.level" class="truncate font-extrabold" dir="auto">{{ label('levels', auth.user.level) }}</p>
+        <RouterLink v-else to="/account" class="block font-extrabold underline">{{ t('dashboard.student.pickLevel') }}</RouterLink>
+        <div v-if="lessonsTotal" class="mt-1.5 flex items-center gap-2">
+          <span class="h-2 flex-1 overflow-hidden rounded-full bg-slate-200" aria-hidden="true"><span class="block h-full rounded-full bg-emerald-500" :style="{ width: `${percent}%` }" /></span>
+          <span class="text-xs font-bold" dir="ltr">{{ percent }}%</span>
         </div>
-        <p v-if="lessonsTotal" class="mt-1 text-sm text-white/75" dir="ltr">{{ lessonsDone }} / {{ lessonsTotal }} {{ t('dashboard.lessonsDone') }}</p>
       </div>
-    </template>
-    <template #tiles>
-      <HeroTile icon="star" :value="points" :label="t('dashboard.points')" />
-      <HeroTile icon="exam" :value="dueCount" :label="t('dashboard.todo')" to="/my/assessments" :alert="dueCount > 0" />
-      <HeroTile icon="book" :value="courses.data.value?.length ?? 0" :label="t('dashboard.coursesFollowed')" to="/my/courses" />
-    </template>
+    </div>
+    <RouterLink :to="resumeTo" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-600 to-violet-600 px-5 text-sm font-semibold text-white shadow-md transition hover:brightness-110">{{ t('dashboard.student.continuePath') }}<AppIcon name="arrow" class="size-4 rtl:-scale-x-100" /></RouterLink>
   </DashHero>
 
-  <div class="mb-6 grid gap-6 lg:grid-cols-5">
+  <div class="mb-5 grid gap-5 lg:grid-cols-5">
+    <DashPanel :title="t('dashboard.student.universes')" class="lg:col-span-3">
+      <ul class="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5">
+        <li v-for="item in universes" :key="item.key">
+          <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="relative flex h-full min-h-40 flex-col items-center justify-between gap-2 overflow-hidden rounded-2xl bg-gradient-to-b p-3 text-center text-white shadow-sm transition" :class="[item.tone, item.to ? 'hover:-translate-y-0.5 hover:shadow-lift' : 'opacity-80']" :aria-disabled="item.to ? undefined : 'true'">
+            <AppIcon :name="item.icon" class="mt-1 size-9" />
+            <span>
+              <span class="block text-sm font-extrabold leading-tight">{{ t(`dashboard.student.${item.key}`) }}</span>
+              <span class="block text-[11px] leading-tight text-white/85">{{ t(`dashboard.student.${item.key}Text`) }}</span>
+            </span>
+            <span class="rounded-full bg-white px-3 py-1 text-xs font-bold text-[#1e293b]">{{ item.to ? t('dashboard.student.open') : t('dashboard.student.soon') }}</span>
+          </component>
+        </li>
+      </ul>
+    </DashPanel>
+
+    <DashPanel :title="t('dashboard.student.progress')" to="/my/courses" class="lg:col-span-2">
+      <div class="flex flex-wrap items-center gap-6">
+        <RingProgress :value="lessonsDone" :max="lessonsTotal" :label="t('dashboard.lessonsDone')" :size="124" />
+        <dl class="flex flex-1 flex-col gap-3">
+          <div class="flex items-center gap-3"><AppIcon name="trophy" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ earned }}</dd><dt class="muted">{{ t('dashboard.student.badges') }}</dt></div>
+          <div class="flex items-center gap-3"><AppIcon name="star" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ points }}</dd><dt class="muted">{{ t('dashboard.points') }}</dt></div>
+          <div class="flex items-center gap-3"><AppIcon name="exam" class="size-6 text-brand-600" /><dd class="text-xl font-extrabold" dir="ltr">{{ dueCount }}</dd><dt class="muted">{{ t('dashboard.todo') }}</dt></div>
+        </dl>
+      </div>
+    </DashPanel>
+  </div>
+
+  <div class="mb-5 grid gap-5 lg:grid-cols-5">
     <DashPanel :title="t('dashboard.continue')" to="/my/courses" class="lg:col-span-3" flush>
       <StateBlock :loading="courses.loading.value" :error="courses.error.value">
         <DashEmpty v-if="!inProgress.length" icon="book" :text="t('dashboard.noCourses')">
           <RouterLink to="/courses" class="btn">{{ t('dashboard.chooseCourse') }}</RouterLink>
         </DashEmpty>
         <ul v-else class="divide-y divide-slate-100">
-          <li v-for="item in inProgress" :key="item.course_id" class="flex flex-col gap-3 px-5 py-4 sm:flex-row sm:items-center">
+          <li v-for="item in inProgress" :key="item.course_id" class="flex flex-col gap-3 px-5 py-3 sm:flex-row sm:items-center">
             <span class="grid size-11 shrink-0 place-items-center rounded-xl" :class="finished(item) ? 'bg-emerald-100 text-emerald-700' : 'bg-brand-50 text-brand-700'"><AppIcon :name="finished(item) ? 'check' : 'book'" class="size-5" /></span>
             <div class="min-w-0 flex-1">
               <div class="flex items-center justify-between gap-2">
                 <RouterLink :to="`/courses/${item.course_id}`" class="truncate font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
                 <span v-if="finished(item)" class="pill pill-success">{{ t('dashboard.finished') }}</span>
               </div>
-              <div class="mt-2"><ProgressBar :value="item.completed" :max="item.lessons" :label="item.title" /></div>
-              <p class="muted mt-1.5">{{ t('courses.done', { completed: item.completed, lessons: item.lessons }) }}</p>
+              <div class="mt-1.5"><ProgressBar :value="item.completed" :max="item.lessons" :label="item.title" /></div>
+              <p class="muted mt-1">{{ t('courses.done', { completed: item.completed, lessons: item.lessons }) }}</p>
             </div>
             <RouterLink :to="`/courses/${item.course_id}`" class="btn-light shrink-0">{{ finished(item) ? t('dashboard.review') : item.completed ? t('dashboard.resume') : t('dashboard.start') }}</RouterLink>
           </li>
@@ -147,89 +172,66 @@ const universes: { key: string; icon: IconName; tone: string; to?: string }[] = 
       </StateBlock>
     </DashPanel>
 
-    <DashPanel :title="t('dashboard.student.progress')" to="/my/courses" class="lg:col-span-2">
-      <div class="flex flex-wrap items-center gap-6">
-        <RingProgress :value="lessonsDone" :max="lessonsTotal" :label="t('dashboard.lessonsDone')" :size="112" />
-        <dl class="flex flex-1 flex-col gap-3">
-          <div class="flex items-center gap-3"><AppIcon name="trophy" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ earned }}</dd><dt class="muted">{{ t('dashboard.student.badges') }}</dt></div>
-          <div class="flex items-center gap-3"><AppIcon name="star" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ points }}</dd><dt class="muted">{{ t('dashboard.points') }}</dt></div>
-        </dl>
-      </div>
+    <DashPanel :title="t('dashboard.finder.title')" to="/teachers" class="lg:col-span-2">
+      <form class="grid gap-3 sm:grid-cols-2 lg:items-end" @submit.prevent="findTeachers">
+        <label class="field">
+          {{ t('teachers.level') }}
+          <select v-model="finder.level" class="input">
+            <option value="">{{ t('common.all') }}</option>
+            <option v-for="item in catalog.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
+          </select>
+        </label>
+        <label class="field">
+          {{ t('teachers.subject') }}
+          <select v-model="finder.subject" class="input">
+            <option value="">{{ t('common.all') }}</option>
+            <option v-for="item in catalog.data.subjects" :key="item.code" :value="item.code">{{ text(item) }}</option>
+          </select>
+        </label>
+        <label class="field">
+          {{ t('dashboard.finder.price') }}
+          <input v-model="finder.max" type="number" min="0" step="1" class="input" />
+        </label>
+        <button class="btn">{{ t('common.search') }}</button>
+      </form>
     </DashPanel>
   </div>
 
-  <DashPanel :title="t('dashboard.student.universes')" class="mb-6">
-    <p class="muted -mt-2 mb-4">{{ t('dashboard.student.universesHint') }}</p>
-    <ul class="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5">
-      <li v-for="item in universes" :key="item.key">
-        <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="relative flex h-full min-h-36 flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br p-4 text-white shadow-sm transition" :class="[item.tone, item.to ? 'hover:-translate-y-0.5 hover:shadow-lift' : 'opacity-80']" :aria-disabled="item.to ? undefined : 'true'">
-          <AppIcon :name="item.icon" class="size-8" />
-          <span>
-            <span class="block font-extrabold leading-tight">{{ t(`dashboard.student.${item.key}`) }}</span>
-            <span class="block text-xs text-white/80">{{ t(`dashboard.student.${item.key}Text`) }}</span>
-          </span>
-          <span class="mt-2 self-start rounded-full bg-white/25 px-3 py-1 text-xs font-bold">{{ item.to ? t('dashboard.student.open') : t('dashboard.student.soon') }}</span>
-        </component>
-      </li>
-    </ul>
-  </DashPanel>
+  <div class="mb-5 grid gap-5 lg:grid-cols-12">
+    <DashPanel :title="t('dashboard.student.teachers')" to="/teachers" class="lg:col-span-5">
+      <StateBlock :loading="teachers.loading.value && !teachers.data.value" :error="teachers.error.value" :empty="!teachers.data.value?.items.length" :empty-text="t('dashboard.student.teachersEmpty')">
+        <ul class="grid grid-cols-2 gap-3 xl:grid-cols-4">
+          <li v-for="teacher in teachers.data.value!.items" :key="teacher.id" class="flex flex-col items-center gap-1.5 rounded-2xl border border-slate-200 bg-surface p-3 text-center">
+            <UserAvatar :name="teacher.full_name" :src="teacher.photo_url" :alt="teacher.full_name" />
+            <p class="line-clamp-2 text-sm font-bold leading-tight" dir="auto">{{ teacher.full_name }}</p>
+            <p class="muted" dir="auto">{{ teacher.subjects[0] ? label('subjects', teacher.subjects[0]) : '' }}</p>
+            <p v-if="teacher.rating" class="text-xs"><span class="text-amber-500" aria-hidden="true">★</span> {{ teacher.rating }} <span class="muted">({{ t('dashboard.student.reviews', { count: teacher.review_count }) }})</span></p>
+            <p class="text-xs font-semibold text-brand-700">{{ t('dashboard.student.perHour', { price: price(teacher.price_millimes) }) }}</p>
+            <RouterLink :to="`/teachers/${teacher.id}`" class="mt-auto inline-flex min-h-8 items-center rounded-lg bg-brand-600 px-3 text-xs font-semibold text-white transition hover:bg-brand-700">{{ t('dashboard.student.viewProfile') }}</RouterLink>
+          </li>
+        </ul>
+      </StateBlock>
+    </DashPanel>
 
-  <DashPanel :title="t('dashboard.student.teachers')" to="/teachers" class="mb-6">
-    <form class="mb-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:items-end" @submit.prevent="findTeachers">
-      <label class="field">
-        {{ t('teachers.level') }}
-        <select v-model="finder.level" class="input">
-          <option value="">{{ t('common.all') }}</option>
-          <option v-for="item in catalog.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
-        </select>
-      </label>
-      <label class="field">
-        {{ t('teachers.subject') }}
-        <select v-model="finder.subject" class="input">
-          <option value="">{{ t('common.all') }}</option>
-          <option v-for="item in catalog.data.subjects" :key="item.code" :value="item.code">{{ text(item) }}</option>
-        </select>
-      </label>
-      <label class="field">
-        {{ t('dashboard.finder.price') }}
-        <input v-model="finder.max" type="number" min="0" step="1" class="input" />
-      </label>
-      <button class="btn">{{ t('common.search') }}</button>
-    </form>
-    <StateBlock :loading="teachers.loading.value && !teachers.data.value" :error="teachers.error.value" :empty="!teachers.data.value?.items.length" :empty-text="t('dashboard.student.teachersEmpty')">
-      <ul class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-        <li v-for="teacher in teachers.data.value!.items" :key="teacher.id" class="flex flex-col items-center gap-2 rounded-2xl border border-slate-200 p-4 text-center">
-          <UserAvatar :name="teacher.full_name" :src="teacher.photo_url" :alt="teacher.full_name" />
-          <p class="font-bold" dir="auto">{{ teacher.full_name }}</p>
-          <p class="muted" dir="auto">{{ teacher.subjects[0] ? label('subjects', teacher.subjects[0]) : '' }}</p>
-          <p v-if="teacher.rating" class="text-sm"><span class="text-amber-500" aria-hidden="true">★</span> {{ teacher.rating }} <span class="muted">({{ t('dashboard.student.reviews', { count: teacher.review_count }) }})</span></p>
-          <p class="text-sm font-semibold text-brand-700">{{ t('dashboard.student.perHour', { price: price(teacher.price_millimes) }) }}</p>
-          <RouterLink :to="`/teachers/${teacher.id}`" class="btn-light mt-auto">{{ t('dashboard.student.viewProfile') }}</RouterLink>
-        </li>
-      </ul>
-    </StateBlock>
-  </DashPanel>
-
-  <DashPanel :title="t('resources.dashTitle')" to="/library" class="mb-6">
+    <DashPanel :title="t('resources.dashTitle')" to="/library" class="lg:col-span-4">
       <LevelPicker v-if="!auth.user?.level" />
       <template v-else>
-        <div class="mb-4 flex flex-wrap gap-2" role="tablist">
-          <button v-for="tab in libraryTabs" :key="tab.value" type="button" role="tab" :aria-selected="libraryKind === tab.value" class="rounded-full px-3 py-1.5 text-sm font-semibold transition" :class="libraryKind === tab.value ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="libraryKind = tab.value">
+        <div class="mb-3 flex flex-wrap gap-1.5" role="tablist">
+          <button v-for="tab in libraryTabs" :key="tab.value" type="button" role="tab" :aria-selected="libraryKind === tab.value" class="rounded-full px-3 py-1 text-xs font-semibold transition" :class="libraryKind === tab.value ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="libraryKind = tab.value">
             {{ tab.label }} <span dir="ltr">· {{ tab.count }}</span>
           </button>
         </div>
         <StateBlock :loading="library.loading.value && !library.data.value" :error="library.error.value" :empty="!library.data.value?.items.length" :empty-text="t('resources.dashNone')">
-          <ul class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-            <li v-for="item in library.data.value!.items" :key="item.id"><ResourceCard :item="item" class="h-full" /></li>
+          <ul class="divide-y divide-slate-100">
+            <li v-for="item in library.data.value!.items.slice(0, 4)" :key="item.id"><ResourceRow :item="item" /></li>
           </ul>
         </StateBlock>
       </template>
-  </DashPanel>
+    </DashPanel>
 
-  <div class="grid gap-6 lg:grid-cols-3">
-    <DashPanel :title="t('dashboard.student.assessmentsTitle')" to="/my/assessments" flush>
+    <DashPanel :title="t('dashboard.student.assessmentsTitle')" to="/my/assessments" class="lg:col-span-3" flush>
       <div class="flex gap-2 px-5 pb-3" role="tablist">
-        <button v-for="kind in (['homework', 'exam'] as const)" :key="kind" type="button" role="tab" :aria-selected="assessmentKind === kind" class="rounded-full px-3 py-1.5 text-sm font-semibold transition" :class="assessmentKind === kind ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="assessmentKind = kind">
+        <button v-for="kind in (['homework', 'exam'] as const)" :key="kind" type="button" role="tab" :aria-selected="assessmentKind === kind" class="rounded-full px-3 py-1 text-xs font-semibold transition" :class="assessmentKind === kind ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="assessmentKind = kind">
           {{ t(kind === 'homework' ? 'dashboard.student.tabHomework' : 'dashboard.student.tabExam') }}
         </button>
       </div>
@@ -237,18 +239,20 @@ const universes: { key: string; icon: IconName; tone: string; to?: string }[] = 
         <DashEmpty v-if="!todo.length" icon="check" :text="t('dashboard.noTodo')" />
         <ul v-else class="divide-y divide-slate-100">
           <li v-for="item in todo" :key="item.id" class="flex items-center gap-3 px-5 py-3">
-            <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-amber-100 text-amber-700"><AppIcon name="exam" class="size-5" /></span>
+            <span class="grid size-9 shrink-0 place-items-center rounded-lg bg-amber-100 text-amber-700"><AppIcon name="exam" class="size-4" /></span>
             <div class="min-w-0 flex-1">
-              <RouterLink :to="`/assessments/${item.id}`" class="font-semibold hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
-              <p class="muted">{{ t('assessments.dueAt', { date: date(item.due_at) }) }}</p>
+              <RouterLink :to="`/assessments/${item.id}`" class="block truncate text-sm font-semibold hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
+              <p class="muted truncate">{{ t('assessments.dueAt', { date: date(item.due_at) }) }}</p>
             </div>
-            <RouterLink :to="`/assessments/${item.id}`" class="btn-light shrink-0">{{ t('dashboard.student.openIt') }}</RouterLink>
+            <RouterLink :to="`/assessments/${item.id}`" class="inline-flex min-h-8 shrink-0 items-center rounded-lg bg-brand-600 px-3 text-xs font-semibold text-white transition hover:bg-brand-700">{{ t('dashboard.student.openIt') }}</RouterLink>
           </li>
         </ul>
       </StateBlock>
     </DashPanel>
+  </div>
 
-    <DashPanel :title="t('dashboard.student.meetings')" to="/bookings" flush>
+  <div class="grid gap-5 lg:grid-cols-12">
+    <DashPanel :title="t('dashboard.student.meetings')" to="/bookings" class="lg:col-span-4" flush>
       <StateBlock :loading="bookings.loading.value" :error="bookings.error.value">
         <div v-if="nextSession" class="flex items-center gap-3 px-5 py-3">
           <DateBadge :iso="nextSession.starts_at" />
@@ -264,16 +268,18 @@ const universes: { key: string; icon: IconName; tone: string; to?: string }[] = 
       </StateBlock>
     </DashPanel>
 
-    <DashPanel :title="t('dashboard.student.rewards')" to="/my/courses">
-      <div v-if="nextBadge" class="flex items-center gap-4">
-        <span class="grid size-14 shrink-0 place-items-center rounded-2xl bg-amber-100 text-amber-600"><AppIcon name="trophy" class="size-8" /></span>
-        <div class="min-w-0 flex-1">
-          <p class="font-semibold">{{ t('dashboard.student.rewardsNext', { name: t(`rewards.badges.${nextBadge.code}`) }) }}</p>
-          <div class="mt-2"><ProgressBar :value="nextBadge.value" :max="nextBadge.target" :label="t(`rewards.badges.${nextBadge.code}`)" /></div>
-          <p class="muted mt-1" dir="ltr">{{ t('rewards.progress', { value: nextBadge.value, target: nextBadge.target }) }}</p>
-        </div>
+    <section class="relative isolate flex items-center gap-5 overflow-hidden rounded-3xl bg-gradient-to-r from-[#4338ca] via-[#6d28d9] to-[#9333ea] p-6 text-white shadow-card lg:col-span-8" aria-labelledby="rewards-title">
+      <span class="shrink-0 text-6xl" aria-hidden="true">🏆</span>
+      <div class="min-w-0 flex-1">
+        <h2 id="rewards-title" class="text-lg font-extrabold">{{ t('dashboard.student.rewards') }}</h2>
+        <template v-if="nextBadge">
+          <p class="mt-1 text-sm font-semibold text-white/90">{{ t('dashboard.student.rewardsNext', { name: t(`rewards.badges.${nextBadge.code}`) }) }}</p>
+          <div class="mt-3 max-w-md"><ProgressBar :value="nextBadge.value" :max="nextBadge.target" :label="t(`rewards.badges.${nextBadge.code}`)" /></div>
+          <p class="mt-1 text-xs text-white/80" dir="ltr">{{ t('rewards.progress', { value: nextBadge.value, target: nextBadge.target }) }}</p>
+        </template>
+        <p v-else class="mt-1 text-sm text-white/90">{{ earned ? t('dashboard.student.rewardsAll') : t('dashboard.student.rewardsNone') }}</p>
+        <RouterLink to="/my/courses" class="mt-3 inline-flex min-h-9 items-center gap-2 rounded-xl bg-amber-300 px-4 text-sm font-bold text-[#312e81] transition hover:bg-amber-200">{{ t('dashboard.student.rewardsAll') }}<AppIcon name="arrow" class="size-4 rtl:-scale-x-100" /></RouterLink>
       </div>
-      <DashEmpty v-else icon="star" :text="earned ? t('dashboard.student.rewardsAll') : t('dashboard.student.rewardsNone')" />
-    </DashPanel>
+    </section>
   </div>
 </template>

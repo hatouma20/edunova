@@ -66,7 +66,7 @@ const quick = computed<{ icon: IconName; label: string; to: string; tone: string
 </script>
 
 <template>
-  <DashHero soft :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.admin.intro')">
+  <DashHero :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.admin.intro')">
     <template #art><AdminArt class="absolute bottom-3 end-6 h-[85%] w-auto" /></template>
     <template v-if="stats.data.value" #tiles>
       <KpiTile icon="user" hue="blue" :value="total" :label="t('dashboard.admin.users')" :hint="`+${stats.data.value.users_new_week} · ${t('dashboard.admin.week')}`" to="/admin/users" />

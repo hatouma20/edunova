@@ -652,7 +652,7 @@
     "start": "Commencer",
     "teacher": {
       "intro": "Vos cours, vos élèves et ce qui attend votre réponse.",
-      "newCourse": "Gérer mes cours",
+      "newCourse": "Créer un nouveau cours",
       "profile": {
         "missing": "Complétez votre profil enseignant : un administrateur doit le valider avant que vos cours soient publiés.",
         "pending": "Votre profil est en attente de validation. Vos cours seront publiables dès son approbation.",
@@ -690,7 +690,12 @@
       "assistantText": "Dans l'éditeur d'un cours, l'assistant propose des questions de quiz que vous relisez et corrigez avant de les publier.",
       "assistantOpen": "Ouvrir mes cours",
       "pupils": "Mes élèves",
-      "noPupils": "Aucun élève n'a de séance prévue."
+      "noPupils": "Aucun élève n'a de séance prévue.",
+      "nextSession": "Prochaine séance",
+      "details": "Voir les séances",
+      "contents": "Mes contenus",
+      "shelf": "Ma bibliothèque",
+      "monthSessions": "{count} séance(s) ce mois"
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",
