@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated
 
 from fastapi import APIRouter, Query, Request
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.dialects.postgresql import insert
 
 from app.core.errors import ApiError
@@ -33,6 +33,7 @@ def catalogue(
     db: Db,
     subject: str | None = None,
     level: str | None = None,
+    track: str | None = None,
     language: str | None = None,
     page: Annotated[int, Query(ge=1, le=10_000)] = 1,
 ) -> list[CourseOut]:
@@ -40,6 +41,9 @@ def catalogue(
     for column, value in ((Course.subject, subject), (Course.level, level)):
         if value:
             filters.append(column == value)
+    if track:
+        # Les cours sans filière valent pour toutes les filières.
+        filters.append(or_(Course.track.is_(None), Course.track == track))
     if language:
         filters.append(Course.language == language)
     return service.courses_out(db, *filters, page=page)

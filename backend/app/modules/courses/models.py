@@ -29,6 +29,8 @@ class Course(Base):
     description: Mapped[str] = mapped_column(Text)
     subject: Mapped[str] = mapped_column(String(32))
     level: Mapped[str] = mapped_column(String(8))
+    # Filière du secondaire ; vide : toutes les filières.
+    track: Mapped[str | None] = mapped_column(String(16))
     language: Mapped[str] = mapped_column(String(2))
     status: Mapped[str] = mapped_column(String(10), default="draft")
     # Motif du retrait par l'administration ; tant qu'il est là, le cours ne se republie pas.

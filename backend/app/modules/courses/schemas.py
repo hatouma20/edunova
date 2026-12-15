@@ -11,6 +11,7 @@ from pydantic import (
     model_validator,
 )
 
+from app.modules.catalog.data import LEVEL_TRACKS
 from app.modules.teachers.router import known
 
 Title = Annotated[str, StringConstraints(strip_whitespace=True, min_length=3, max_length=160)]
@@ -23,7 +24,14 @@ class CourseIn(BaseModel):
     description: Note
     subject: Annotated[str, known("subjects")]
     level: Annotated[str, known("levels")]
+    track: Annotated[str, known("tracks")] | None = None
     language: Literal["ar", "fr", "en"]
+
+    @model_validator(mode="after")
+    def track_belongs_to_level(self) -> "CourseIn":
+        if self.track is not None and self.track not in LEVEL_TRACKS.get(self.level, []):
+            raise ValueError("this track does not exist at this level")
+        return self
 
 
 class QuestionIn(BaseModel):
@@ -91,6 +99,7 @@ class CourseOut(BaseModel):
     description: str
     subject: str
     level: str
+    track: str | None = None
     language: str
     status: str
     teacher_name: str

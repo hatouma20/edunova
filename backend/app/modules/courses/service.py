@@ -32,6 +32,7 @@ def courses_out(
             description=course.description,
             subject=course.subject,
             level=course.level,
+            track=course.track,
             language=course.language,
             status=course.status,
             teacher_name=teacher_name,
