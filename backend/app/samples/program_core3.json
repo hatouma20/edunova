@@ -96335,5 +96335,1097 @@
     "Deux causes et un remède. Barème : 2 points par élément."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "المقال الأدبي والنقدي: بناء الحجة",
+  "d": "كتابة مقال متماسك.",
+  "lessons": [
+   [
+    "بناء المقال",
+    "يتكون المقال من مقدمة تطرح الإشكال، وعرض يناقش الأفكار بحجج وأمثلة، وخاتمة تلخص وتفتح أفقًا. ويحتاج إلى وحدة الموضوع وتسلسل الأفكار وروابط واضحة.",
+    [
+     [
+      "المقدمة تطرح:",
+      [
+       "الإشكال",
+       "الخاتمة",
+       "كل الأمثلة"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "العرض يقوم على:",
+      [
+       "الحجج والأمثلة",
+       "الحشو",
+       "التكرار"
+      ],
+      0,
+      "مضمون."
+     ]
+    ]
+   ],
+   [
+    "الحجة والتفنيد",
+    "الحجة دليل يدعم الرأي كالمثل والشاهد والإحصاء. والتفنيد عرض رأي المخالف ثم الرد عليه. ونستعمل الروابط: أولًا، علاوة على ذلك، غير أن، وأخيرًا.",
+    [
+     [
+      "«غير أن» رابط يفيد:",
+      [
+       "الاستدراك",
+       "الإضافة",
+       "الترتيب"
+      ],
+      0,
+      "رابط."
+     ],
+     [
+      "التفنيد هو:",
+      [
+       "الرد على رأي المخالف",
+       "تكرار الرأي",
+       "الصمت"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الشاهد يستعمل:",
+     [
+      "دليلًا",
+      "زخرفًا فقط",
+      "عنوانًا"
+     ],
+     0,
+     "وظيفة."
+    ],
+    [
+     "الخاتمة:",
+     [
+      "تلخص وتفتح أفقًا",
+      "تبدأ الموضوع",
+      "تحذف الأفكار"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "اكتب مقالًا قصيرًا (ثماني أسطر) في أهمية القراءة مع حجتين.",
+    "مقدمة وعرض بحجتين وخاتمة. التنقيط: البناء (3)، الحجج (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'essai et la dissertation littéraire",
+  "d": "Argumenter à partir d'un sujet de réflexion.",
+  "lessons": [
+   [
+    "Analyser le sujet",
+    "La dissertation répond à une question sur la littérature. On analyse les mots-clés, on reformule, on dégage la problématique et on bâtit un plan dialectique (thèse, antithèse, synthèse) ou thématique.",
+    [
+     [
+      "La dissertation commence par :",
+      [
+       "analyser le sujet",
+       "écrire la conclusion",
+       "recopier un texte"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Un plan dialectique contient :",
+      [
+       "thèse, antithèse, synthèse",
+       "un seul argument",
+       "des citations seules"
+      ],
+      0,
+      "Structure."
+     ]
+    ]
+   ],
+   [
+    "Argumenter avec des exemples",
+    "Chaque partie développe une idée, la prouve par un exemple littéraire précis (œuvre, auteur, citation) et en tire une conclusion partielle. Les transitions assurent la progression.",
+    [
+     [
+      "Un exemple littéraire sert à :",
+      [
+       "prouver l'idée",
+       "remplir la page",
+       "changer de sujet"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Une transition :",
+      [
+       "relie deux parties",
+       "répète l'introduction",
+       "ferme le texte"
+      ],
+      0,
+      "Fonction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La problématique est :",
+     [
+      "la question centrale du devoir",
+      "la conclusion",
+      "un exemple"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "La synthèse :",
+     [
+      "dépasse l'opposition",
+      "répète la thèse",
+      "ignore le sujet"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Propose un plan en deux parties pour « Le roman peut-il changer le monde ? ».",
+    "Problématique, deux parties, exemples. Barème : problématique (2), parties (4)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Backshift, reported statements and reported questions",
+  "d": "Transform direct speech accurately.",
+  "lessons": [
+   [
+    "Reported statements",
+    "In reported speech we move the tense back and change pronouns and time words: 'I am tired' → He said (that) he was tired. 'tomorrow' → the next day, 'now' → then.",
+    [
+     [
+      "'I like tea.' → She said she ___ tea.",
+      [
+       "liked",
+       "likes",
+       "will like"
+      ],
+      0,
+      "Backshift."
+     ],
+     [
+      "'tomorrow' becomes:",
+      [
+       "the next day",
+       "yesterday",
+       "now"
+      ],
+      0,
+      "Time shift."
+     ]
+    ]
+   ],
+   [
+    "Reported questions",
+    "For questions we use statement word order without do/does: 'Where do you live?' → He asked where I lived. For yes/no questions use if or whether: 'Are you ready?' → She asked if I was ready.",
+    [
+     [
+      "'Do you smoke?' → He asked ___ I smoked.",
+      [
+       "if",
+       "that",
+       "what"
+      ],
+      0,
+      "Yes/no question."
+     ],
+     [
+      "Reported questions keep:",
+      [
+       "statement word order",
+       "question order",
+       "no verb"
+      ],
+      0,
+      "Rule."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "'I will come.' → He said he ___ come.",
+     [
+      "would",
+      "will",
+      "can"
+     ],
+     0,
+     "Will → would."
+    ],
+    [
+     "Reporting verb:",
+     [
+      "said",
+      "ate",
+      "ran"
+     ],
+     0,
+     "Example."
+    ]
+   ],
+   [
+    "Report: 'Where are you going?' she asked. 'I am visiting my aunt,' he said.",
+    "She asked where he was going; he said he was visiting his aunt. Marking: 3 + 3."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les intégrales et le calcul d'aires",
+  "d": "Calculer une intégrale par primitive.",
+  "lessons": [
+   [
+    "Primitives et intégrale",
+    "Si F est une primitive de f, l'intégrale de a à b de f vaut F(b) − F(a). Pour f(x) = 2x, F(x) = x² et l'intégrale de 0 à 3 vaut 9 − 0 = 9.",
+    [
+     [
+      "Une primitive de 2x est :",
+      [
+       "x²",
+       "2",
+       "x"
+      ],
+      0,
+      "Dérivée = 2x."
+     ],
+     [
+      "∫ de 0 à 3 de 2x dx =",
+      [
+       "9",
+       "6",
+       "3"
+      ],
+      0,
+      "⁦9 − 0⁩."
+     ]
+    ]
+   ],
+   [
+    "Aire sous une courbe",
+    "Pour f positive sur [a ; b], l'aire entre la courbe et l'axe des abscisses vaut l'intégrale de f. Pour f(x) = x sur [0 ; 4], l'aire est 8.",
+    [
+     [
+      "Aire de f(x) = x sur [0 ; 4] :",
+      [
+       "8",
+       "4",
+       "16"
+      ],
+      0,
+      "⁦16 ÷ 2⁩."
+     ],
+     [
+      "L'intégrale mesure :",
+      [
+       "une aire algébrique",
+       "une pente",
+       "un angle"
+      ],
+      0,
+      "Interprétation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une primitive de 3 est :",
+     [
+      "3x",
+      "3",
+      "x³"
+     ],
+     0,
+     "Dérivée de 3x."
+    ],
+    [
+     "∫ de 1 à 2 de 1 dx =",
+     [
+      "1",
+      "2",
+      "0"
+     ],
+     0,
+     "⁦2 − 1⁩."
+    ]
+   ],
+   [
+    "Calcule l'aire sous f(x) = x² entre 0 et 3.",
+    "F = x³/3 ; 27/3 = 9. Barème : primitive (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les ondes lumineuses et la diffraction",
+  "d": "Comprendre la nature ondulatoire de la lumière.",
+  "lessons": [
+   [
+    "Ondes et longueur d'onde",
+    "La lumière visible est une onde électromagnétique de longueur d'onde comprise entre 400 nm (violet) et 800 nm (rouge). La célérité est c = λ × f dans le vide, avec c ≈ 3 × 10⁸ m/s.",
+    [
+     [
+      "La lumière visible va de :",
+      [
+       "400 à 800 nm",
+       "1 à 10 nm",
+       "1 à 10 m"
+      ],
+      0,
+      "Spectre."
+     ],
+     [
+      "c = λ f : plus f est grand :",
+      [
+       "plus λ est petite",
+       "plus λ est grande",
+       "λ ne change pas"
+      ],
+      0,
+      "Relation."
+     ]
+    ]
+   ],
+   [
+    "Diffraction",
+    "Une onde est diffractée quand elle traverse une ouverture de taille voisine de sa longueur d'onde. Le phénomène prouve le caractère ondulatoire de la lumière : une fente fine donne une tache centrale étalée.",
+    [
+     [
+      "La diffraction prouve :",
+      [
+       "le caractère ondulatoire",
+       "le caractère corpusculaire seul",
+       "rien"
+      ],
+      0,
+      "Interprétation."
+     ],
+     [
+      "Une fente plus fine donne une tache :",
+      [
+       "plus large",
+       "plus étroite",
+       "inchangée"
+      ],
+      0,
+      "Observation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "λ = c ÷ f : f = 5 × 10¹⁴ Hz, c = 3 × 10⁸ :",
+     [
+      "6 × 10⁻⁷ m",
+      "1,5 × 10²³ m",
+      "6 × 10⁷ m"
+     ],
+     0,
+     "⁦3 ÷ 5⁩ × 10⁻⁶."
+    ],
+    [
+     "Le rouge a une longueur d'onde :",
+     [
+      "plus grande que le violet",
+      "plus petite que le violet",
+      "nulle"
+     ],
+     0,
+     "Spectre."
+    ]
+   ],
+   [
+    "Calcule la longueur d'onde d'une lumière de fréquence 6 × 10¹⁴ Hz et situe-la dans le spectre.",
+    "λ = 5 × 10⁻⁷ m = 500 nm : visible (vert). Barème : calcul (3), situation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "ar",
+  "t": "الجهاز المناعي والاستجابة المناعية",
+  "d": "فهم دفاعات الجسم.",
+  "lessons": [
+   [
+    "الدفاعات",
+    "يدافع الجسم ضد الجراثيم بحواجز طبيعية كالجلد، ثم باستجابة غير نوعية كالالتهاب والبلعمة، ثم باستجابة نوعية تقوم بها الخلايا اللمفاوية وتنتج أجسامًا مضادة.",
+    [
+     [
+      "البلعمة تقوم بها:",
+      [
+       "خلايا بلعمية",
+       "العظام",
+       "الأسنان"
+      ],
+      0,
+      "دفاع."
+     ],
+     [
+      "الأجسام المضادة تنتجها:",
+      [
+       "الخلايا اللمفاوية B",
+       "كريات حمراء",
+       "الجلد"
+      ],
+      0,
+      "استجابة نوعية."
+     ]
+    ]
+   ],
+   [
+    "اللقاح والمصل",
+    "اللقاح يحتوي مولدًا مضادًا ضعيفًا يحفز الجسم على صنع الذاكرة المناعية فيحميه مستقبلًا. أما المصل فيحمل أجسامًا مضادة جاهزة يعطي حماية فورية مؤقتة.",
+    [
+     [
+      "اللقاح يمنح:",
+      [
+       "ذاكرة مناعية",
+       "أجسامًا جاهزة فقط",
+       "شفاءً فوريًا"
+      ],
+      0,
+      "فائدة."
+     ],
+     [
+      "المصل:",
+      [
+       "حماية فورية مؤقتة",
+       "ذاكرة دائمة",
+       "ضرر دائم"
+      ],
+      0,
+      "فرق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الذاكرة المناعية تسرع:",
+     [
+      "الاستجابة عند الإصابة الثانية",
+      "المرض",
+      "النمو"
+     ],
+     0,
+     "أثر."
+    ],
+    [
+     "الجلد:",
+     [
+      "حاجز طبيعي",
+      "غدة",
+      "عظم"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "قارن بين اللقاح والمصل من حيث المبدأ والمدة.",
+    "فرقان على الأقل. التنقيط: كل فرق (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les bases de données relationnelles et SQL",
+  "d": "Interroger une base avec SQL.",
+  "lessons": [
+   [
+    "Tables et clés",
+    "Une base relationnelle organise les données en tables (lignes = enregistrements, colonnes = attributs). Une clé primaire identifie de façon unique chaque ligne. Une clé étrangère relie deux tables.",
+    [
+     [
+      "La clé primaire :",
+      [
+       "identifie une ligne de façon unique",
+       "relie deux tables",
+       "efface les données"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Une ligne de table est :",
+      [
+       "un enregistrement",
+       "un attribut",
+       "un schéma"
+      ],
+      0,
+      "Vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Requêtes SQL",
+    "SELECT nom FROM eleves WHERE moyenne >= 10 ORDER BY nom; renvoie les noms des élèves ayant au moins 10 triés alphabétiquement. INSERT ajoute, UPDATE modifie, DELETE supprime.",
+    [
+     [
+      "WHERE sert à :",
+      [
+       "filtrer les lignes",
+       "créer une table",
+       "trier"
+      ],
+      0,
+      "Clause."
+     ],
+     [
+      "ORDER BY sert à :",
+      [
+       "trier",
+       "filtrer",
+       "ajouter"
+      ],
+      0,
+      "Clause."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "SELECT * FROM t renvoie :",
+     [
+      "toutes les colonnes",
+      "aucune colonne",
+      "une seule ligne"
+     ],
+     0,
+     "Étoile."
+    ],
+    [
+     "DELETE :",
+     [
+      "supprime des lignes",
+      "ajoute",
+      "trie"
+     ],
+     0,
+     "Commande."
+    ]
+   ],
+   [
+    "Écris la requête qui affiche le nom et la moyenne des élèves de la classe « 3A » triés par moyenne décroissante.",
+    "SELECT nom, moyenne FROM eleves WHERE classe='3A' ORDER BY moyenne DESC. Barème : 2 points par clause."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les systèmes asservis : principe du retour d'information",
+  "d": "Comprendre l'asservissement.",
+  "lessons": [
+   [
+    "Boucle ouverte et fermée",
+    "En boucle ouverte, la commande n'est pas corrigée par la sortie. En boucle fermée, un capteur mesure la sortie et un comparateur la confronte à la consigne : l'écart corrige la commande.",
+    [
+     [
+      "En boucle fermée la sortie est :",
+      [
+       "mesurée et comparée à la consigne",
+       "ignorée",
+       "supprimée"
+      ],
+      0,
+      "Principe."
+     ],
+     [
+      "L'écart est :",
+      [
+       "consigne − mesure",
+       "mesure + mesure",
+       "consigne × 2"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Régulateur",
+    "Le régulateur calcule la commande à partir de l'écart. Un thermostat est un exemple : si la température est inférieure à la consigne, il active le chauffage. La stabilité et la précision sont des qualités recherchées.",
+    [
+     [
+      "Un thermostat :",
+      [
+       "régule la température",
+       "mesure la vitesse",
+       "stocke des fichiers"
+      ],
+      0,
+      "Exemple."
+     ],
+     [
+      "Qualité d'un asservissement :",
+      [
+       "la précision",
+       "le bruit",
+       "la couleur"
+      ],
+      0,
+      "Critère."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le comparateur calcule :",
+     [
+      "l'écart",
+      "la consigne",
+      "la mesure seulement"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Un système non asservi est en :",
+     [
+      "boucle ouverte",
+      "boucle fermée",
+      "boucle double"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Schématise la régulation d'un chauffe-eau et explique le rôle de chaque bloc.",
+    "Consigne, comparateur, régulateur, chauffage, capteur. Barème : 1,2 par bloc."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "الاستقلال الوطني في المغرب العربي: مقارنة",
+  "d": "مقارنة مسارات الاستقلال.",
+  "lessons": [
+   [
+    "مسارات متنوعة",
+    "نالت دول المغرب العربي استقلالها بأساليب مختلفة: تونس والمغرب بالتفاوض والمقاومة، والجزائر بثورة تحرير مسلحة دامت سنوات طويلة، وليبيا عبر الأمم المتحدة. وتأثرت بظروف كل بلد.",
+    [
+     [
+      "نالت الجزائر استقلالها بـ:",
+      [
+       "ثورة مسلحة",
+       "التفاوض فقط",
+       "الصدفة"
+      ],
+      0,
+      "مسار."
+     ],
+     [
+      "نالت تونس استقلالها بـ:",
+      [
+       "المقاومة والتفاوض",
+       "الحرب العالمية",
+       "الشراء"
+      ],
+      0,
+      "مسار."
+     ]
+    ]
+   ],
+   [
+    "بعد الاستقلال",
+    "واجهت دول المنطقة بعد الاستقلال تحديات بناء الدولة والتنمية وتوحيد المؤسسات، وسعت إلى التعاون كإنشاء اتحاد المغرب العربي. وتتشارك اللغة والتاريخ والمصير.",
+    [
+     [
+      "من التحديات بعد الاستقلال:",
+      [
+       "بناء الدولة والتنمية",
+       "اللعب",
+       "الهجرة إلى القمر"
+      ],
+      0,
+      "تحد."
+     ],
+     [
+      "اتحاد المغرب العربي:",
+      [
+       "إطار للتعاون الإقليمي",
+       "حرب",
+       "لا هدف له"
+      ],
+      0,
+      "هدف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "تتشارك دول المغرب العربي:",
+     [
+      "اللغة والتاريخ",
+      "الغابات فقط",
+      "البحر الأحمر"
+     ],
+     0,
+     "عوامل."
+    ],
+    [
+     "التعاون الإقليمي يخدم:",
+     [
+      "التنمية",
+      "الانقسام",
+      "العزلة"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "قارن بين مسار الاستقلال في تونس وفي الجزائر في فقرة قصيرة.",
+    "تشابه واختلاف. التنقيط: المسارات (3)، المقارنة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الأسرة في الإسلام: الحقوق والواجبات",
+  "d": "فهم أحكام الأسرة وآدابها.",
+  "lessons": [
+   [
+    "بناء الأسرة",
+    "الأسرة نواة المجتمع، وتقوم على المودة والرحمة، وبالزواج الشرعي. وحث الإسلام على حسن اختيار الشريك وعلى الكفاءة في الدين والخلق. ﴿ومن آياته أن خلق لكم من أنفسكم أزواجًا لتسكنوا إليها﴾.",
+    [
+     [
+      "تقوم الأسرة على:",
+      [
+       "المودة والرحمة",
+       "العنف",
+       "الإهمال"
+      ],
+      0,
+      "أساس."
+     ],
+     [
+      "اختيار الشريك يعتمد على:",
+      [
+       "الدين والخلق",
+       "المال فقط",
+       "الشكل فقط"
+      ],
+      0,
+      "معيار."
+     ]
+    ]
+   ],
+   [
+    "الحقوق",
+    "للوالدين حق البر، وللأبناء حق التربية والنفقة والتعليم، وللزوجين حقوق متبادلة كالمعاشرة بالمعروف. وعلى الجميع التشاور والتعاون.",
+    [
+     [
+      "البر حق:",
+      [
+       "الوالدين",
+       "الجيران فقط",
+       "الغرباء"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "المعاشرة بين الزوجين تكون:",
+      [
+       "بالمعروف",
+       "بالقسوة",
+       "بالإهمال"
+      ],
+      0,
+      "أدب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نفقة الأبناء على:",
+     [
+      "الأب القادر",
+      "الجيران",
+      "المدرسة فقط"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "التشاور في الأسرة:",
+     [
+      "مطلوب",
+      "ممنوع",
+      "عيب"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "اذكر ثلاثة حقوق للأبناء وثلاثة واجبات عليهم تجاه الوالدين.",
+    "ثلاثة وثلاثة. التنقيط: كل عنصر (1)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الإعلام والرأي العام",
+  "d": "تحليل دور الإعلام وأخلاقياته.",
+  "lessons": [
+   [
+    "دور الإعلام",
+    "الإعلام ينقل الخبر ويثقف ويرفه ويراقب أداء السلطة، فيسمى السلطة الرابعة. ويشكل الرأي العام الذي يؤثر في القرار السياسي.",
+    [
+     [
+      "من وظائف الإعلام:",
+      [
+       "الإخبار والتثقيف",
+       "التضليل",
+       "الإخفاء"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "الرأي العام:",
+      [
+       "موقف جماعي من قضية",
+       "رأي فرد",
+       "رقم هاتف"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "أخلاقيات الإعلام",
+    "يلتزم الإعلامي بالصدق والدقة والحياد واحترام الحياة الخاصة، والتحقق من المصدر قبل النشر. وعلى المتلقي أن يتحلى بالنقد ولا يصدق كل ما يُنشر.",
+    [
+     [
+      "قبل النشر نتحقق من:",
+      [
+       "المصدر",
+       "اللون",
+       "العنوان فقط"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "المتلقي الواعي:",
+      [
+       "يتحلى بالنقد",
+       "يصدق كل شيء",
+       "يشارك الإشاعة"
+      ],
+      0,
+      "سلوك."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإشاعة:",
+     [
+      "خبر غير موثوق",
+      "خبر موثق",
+      "قانون"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الإعلام الحر:",
+     [
+      "شرط للديمقراطية",
+      "ضدها",
+      "لا علاقة"
+     ],
+     0,
+     "علاقة."
+    ]
+   ],
+   [
+    "اذكر ثلاث قواعد للتأكد من صحة خبر قبل مشاركته على شبكات التواصل.",
+    "ثلاث قواعد. التنقيط: كل قاعدة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الوعي والمعرفة بالذات",
+  "d": "التفكير في الشعور واللاشعور.",
+  "lessons": [
+   [
+    "معنى الوعي",
+    "الوعي إدراك الإنسان لذاته ولأفعاله وللعالم من حوله. يتميز به الإنسان عن غيره، ويسمح له بالتفكير في أفعاله ومراجعتها. وقد جعله ديكارت دليل وجود الذات.",
+    [
+     [
+      "الوعي هو:",
+      [
+       "إدراك الذات والعالم",
+       "النوم",
+       "الغفلة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "بالوعي يستطيع الإنسان:",
+      [
+       "مراجعة أفعاله",
+       "إلغاء تفكيره",
+       "تجاهل ذاته"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ],
+   [
+    "اللاشعور",
+    "بيّن فرويد أن في النفس ما لا نعيه، وهو اللاشعور حيث تختزن رغبات مكبوتة وذكريات تؤثر في سلوكنا. فالإنسان لا يعرف نفسه بالكامل عبر الشعور وحده.",
+    [
+     [
+      "فرويد اهتم بـ:",
+      [
+       "اللاشعور",
+       "الفلك",
+       "الاقتصاد"
+      ],
+      0,
+      "نظرية."
+     ],
+     [
+      "تؤثر الرغبات المكبوتة في:",
+      [
+       "السلوك",
+       "الطقس",
+       "اللغة المكتوبة فقط"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "معرفة الذات تحتاج إلى:",
+     [
+      "التأمل والمراجعة",
+      "الهروب",
+      "النسيان"
+     ],
+     0,
+     "شرط."
+    ],
+    [
+     "الشعور وحده:",
+     [
+      "لا يكفي لمعرفة الذات كلها",
+      "يكفي دائمًا",
+      "مستحيل"
+     ],
+     0,
+     "نتيجة."
+    ]
+   ],
+   [
+    "ناقش: هل نعرف أنفسنا تمام المعرفة؟ مستعينًا بمفهومي الوعي واللاشعور.",
+    "موقف معلل ومفهومان. التنقيط: الموقف (2)، المفهومان (4)."
+   ]
+  ]
  }
 ]
