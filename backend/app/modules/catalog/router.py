@@ -28,7 +28,8 @@ def level_program(code: str, track: str | None = None) -> dict[str, Any]:
         raise ApiError(404, "not_found", "Track not found")
     outlines: dict[str, list[dict[str, Any]]] = {}
     for sample in SAMPLES:
-        if sample["level"] == code:
+        # Le tronc commun laisse de côté les cours d'une filière ; une filière y ajoute les siens.
+        if sample["level"] == code and sample.get("track") in (None, track):
             outlines.setdefault(sample["subject"], []).append(
                 {
                     "title": sample["title"],

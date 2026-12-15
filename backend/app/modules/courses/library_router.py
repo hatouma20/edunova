@@ -23,6 +23,7 @@ class LibraryItem(BaseModel):
     description: str
     subject: str
     level: str
+    track: str | None
     language: str
     lessons: int
     course_id: uuid.UUID | None  # déjà dans les cours de cet enseignant
@@ -51,6 +52,7 @@ def library(teacher: Teacher, db: Db) -> list[LibraryItem]:
             description=sample["description"],
             subject=sample["subject"],
             level=sample["level"],
+            track=sample.get("track"),
             language=sample["language"],
             lessons=len(sample["lessons"]),
             course_id=mine.get(sample["title"]),

@@ -1,0 +1,554 @@
+[
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les nombres complexes",
+  "d": "Forme algébrique, conjugué, module : les bases du chapitre phare de la section Mathématiques.",
+  "lessons": [
+   [
+    "La forme algébrique",
+    "Un nombre complexe s'écrit z = a + bi, où a et b sont des réels et i² = −1. Le réel a est la partie réelle, le réel b la partie imaginaire. Le conjugué de z est a − bi.",
+    [
+     [
+      "i² vaut :",
+      [
+       "−1",
+       "1",
+       "i"
+      ],
+      0,
+      "C'est la définition de i."
+     ],
+     [
+      "Le conjugué de 3 + 2i est :",
+      [
+       "3 − 2i",
+       "−3 + 2i",
+       "2 + 3i"
+      ],
+      0,
+      "On change le signe de la partie imaginaire."
+     ]
+    ]
+   ],
+   [
+    "Module d'un nombre complexe",
+    "Le module de z = a + bi est |z| = √(a² + b²) : c'est la distance de l'origine au point d'affixe z. Le module de 3 + 4i est 5.",
+    [
+     [
+      "Le module de 3 + 4i est :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "√(9 + 16) = 5."
+     ],
+     [
+      "|z| = 0 équivaut à :",
+      [
+       "z = 0",
+       "z = 1",
+       "z = i"
+      ],
+      0,
+      "Seul le nombre nul a un module nul."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculs dans ℂ",
+   "Calculez sans calculatrice.",
+   [
+    [
+     "(1 + i)(1 − i) vaut :",
+     [
+      "2",
+      "0",
+      "2i"
+     ],
+     0,
+     "1 − i² = 1 + 1 = 2."
+    ],
+    [
+     "Le conjugué de −2i est :",
+     [
+      "2i",
+      "−2i",
+      "2"
+     ],
+     0,
+     "On change le signe de la partie imaginaire."
+    ]
+   ],
+   [
+    "Écrivez 1/(1 + i) sous la forme a + bi en détaillant la méthode.",
+    "Multiplier numérateur et dénominateur par le conjugué 1 − i : on obtient (1 − i)/2, soit 1/2 − (1/2)i. Barème : conjugué (2), dénominateur (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les lois de Mendel",
+  "d": "Monohybridisme, allèles, génotype et phénotype, croisement-test.",
+  "lessons": [
+   [
+    "Le monohybridisme",
+    "En croisant deux lignées pures qui diffèrent par un caractère, on obtient une F1 homogène où le caractère dominant s'exprime. En F2, les deux caractères réapparaissent dans les proportions 3/4 et 1/4.",
+    [
+     [
+      "En F2, la proportion du caractère dominant est :",
+      [
+       "3/4",
+       "1/2",
+       "1/4"
+      ],
+      0,
+      "Le caractère récessif réapparaît pour 1/4."
+     ],
+     [
+      "La F1 issue de deux lignées pures est :",
+      [
+       "homogène",
+       "moitié-moitié",
+       "tout à fait variable"
+      ],
+      0,
+      "Première loi : uniformité de la F1."
+     ]
+    ]
+   ],
+   [
+    "Allèles et génotypes",
+    "Un gène existe sous plusieurs versions, les allèles. Un individu hétérozygote porte deux allèles différents (Aa), un homozygote deux allèles identiques (AA ou aa). Le phénotype dominant s'exprime chez AA et chez Aa.",
+    [
+     [
+      "Aa est un génotype :",
+      [
+       "hétérozygote",
+       "homozygote dominant",
+       "homozygote récessif"
+      ],
+      0,
+      "Deux allèles différents."
+     ],
+     [
+      "Quel génotype donne le phénotype récessif ?",
+      [
+       "aa",
+       "Aa",
+       "AA"
+      ],
+      0,
+      "Il faut deux allèles récessifs."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Un croisement de contrôle",
+   "Le caractère A est dominant sur a.",
+   [
+    [
+     "Aa × Aa donne le phénotype récessif chez :",
+     [
+      "1/4 des descendants",
+      "3/4 des descendants",
+      "aucun descendant"
+     ],
+     0,
+     "Seul aa est récessif : 1/4."
+    ],
+    [
+     "Aa × aa donne :",
+     [
+      "moitié Aa, moitié aa",
+      "tous Aa",
+      "tous aa"
+     ],
+     0,
+     "Croisement-test : 1/2 Aa et 1/2 aa."
+    ]
+   ],
+   [
+    "Expliquez comment un croisement-test permet de déterminer le génotype d'un individu de phénotype dominant.",
+    "On le croise avec un homozygote récessif (aa). Si tous les descendants sont dominants, il est AA ; si environ la moitié est récessive, il est Aa. Barème : principe (2), cas AA (2), cas Aa (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "La monnaie et l'inflation",
+  "d": "Fonctions de la monnaie, mesure et effets de l'inflation.",
+  "lessons": [
+   [
+    "Les fonctions de la monnaie",
+    "La monnaie sert d'intermédiaire des échanges, d'unité de compte et de réserve de valeur.",
+    [
+     [
+      "Payer un achat avec de l'argent, c'est utiliser la monnaie comme :",
+      [
+       "intermédiaire des échanges",
+       "réserve de valeur",
+       "unité de compte"
+      ],
+      0,
+      "Elle facilite l'échange."
+     ],
+     [
+      "Comparer le prix de deux biens, c'est utiliser la monnaie comme :",
+      [
+       "unité de compte",
+       "réserve de valeur",
+       "moyen de crédit"
+      ],
+      0,
+      "Elle sert d'étalon commun."
+     ]
+    ]
+   ],
+   [
+    "L'inflation",
+    "L'inflation est une hausse générale et durable des prix : le pouvoir d'achat de la monnaie diminue. Le taux d'inflation est la variation de l'indice des prix en pourcentage : (indice final − indice initial) / indice initial × 100.",
+    [
+     [
+      "Si les prix augmentent de 5 % et le salaire reste fixe, le pouvoir d'achat :",
+      [
+       "diminue",
+       "augmente",
+       "ne change pas"
+      ],
+      0,
+      "On achète moins avec la même somme."
+     ],
+     [
+      "La hausse du prix d'un seul produit est-elle de l'inflation ?",
+      [
+       "Non : l'inflation est générale et durable",
+       "Oui, toujours",
+       "Seulement en été"
+      ],
+      0,
+      "Il faut une hausse générale et durable."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Mesurer l'inflation",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "L'indice des prix passe de 100 à 106. Le taux d'inflation est :",
+     [
+      "6 %",
+      "106 %",
+      "0,6 %"
+     ],
+     0,
+     "(106 − 100) / 100 = 6 %."
+    ],
+    [
+     "Une baisse générale et durable des prix s'appelle :",
+     [
+      "la déflation",
+      "l'inflation",
+      "la croissance"
+     ],
+     0,
+     "C'est le contraire de l'inflation."
+    ]
+   ],
+   [
+    "Citez deux conséquences de l'inflation pour les ménages et expliquez-en une.",
+    "Perte de pouvoir d'achat, érosion de l'épargne, hausse du coût de la vie. Barème : deux conséquences (2 + 2), explication (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Chaîne d'énergie et chaîne d'information",
+  "d": "Les deux chaînes fonctionnelles d'un système automatisé.",
+  "lessons": [
+   [
+    "La chaîne d'information",
+    "Elle acquiert l'information avec des capteurs, la traite avec une unité de traitement (automate, microcontrôleur) et la communique avec une interface (voyant, afficheur).",
+    [
+     [
+      "Un capteur remplit la fonction :",
+      [
+       "acquérir",
+       "traiter",
+       "communiquer"
+      ],
+      0,
+      "Il recueille l'information."
+     ],
+     [
+      "Un microcontrôleur remplit la fonction :",
+      [
+       "traiter",
+       "acquérir",
+       "convertir l'énergie"
+      ],
+      0,
+      "Il traite les informations."
+     ]
+    ]
+   ],
+   [
+    "La chaîne d'énergie",
+    "Elle alimente, distribue, convertit puis transmet l'énergie vers l'effecteur. Un moteur convertit l'énergie électrique en énergie mécanique.",
+    [
+     [
+      "Un moteur électrique convertit l'énergie électrique en énergie :",
+      [
+       "mécanique",
+       "chimique",
+       "nucléaire"
+      ],
+      0,
+      "Il fournit un mouvement."
+     ],
+     [
+      "Un contacteur a pour fonction de :",
+      [
+       "distribuer l'énergie",
+       "acquérir l'information",
+       "afficher un résultat"
+      ],
+      0,
+      "Il établit ou coupe l'alimentation du moteur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Analyser un système",
+   "Un portail automatique s'ouvre quand un badge est reconnu.",
+   [
+    [
+     "Le lecteur de badge appartient à la chaîne :",
+     [
+      "d'information",
+      "d'énergie",
+      "de transmission mécanique"
+     ],
+     0,
+     "Il acquiert une information."
+    ],
+    [
+     "Un moteur absorbe 100 W et fournit 80 W. Son rendement est :",
+     [
+      "80 %",
+      "20 %",
+      "125 %"
+     ],
+     0,
+     "80 / 100."
+    ]
+   ],
+   [
+    "Décrivez la chaîne d'énergie du portail (alimenter, distribuer, convertir, transmettre).",
+    "Alimentation secteur, contacteur, moteur, réducteur ou chaîne vers le vantail. Barème : une fonction correcte = 1,5 point."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Algorithmique : recherche et tri",
+  "d": "Recherche séquentielle et dichotomique, tri par sélection.",
+  "lessons": [
+   [
+    "La recherche dans un tableau",
+    "La recherche séquentielle parcourt les cases une à une jusqu'à trouver la valeur. Dans un tableau trié, la recherche dichotomique compare avec la case du milieu et écarte la moitié des cases à chaque étape.",
+    [
+     [
+      "Au pire, la recherche séquentielle examine, sur 100 cases :",
+      [
+       "100 cases",
+       "50 cases",
+       "7 cases"
+      ],
+      0,
+      "Elle peut aller jusqu'à la dernière."
+     ],
+     [
+      "La recherche dichotomique exige un tableau :",
+      [
+       "trié",
+       "vide",
+       "de textes uniquement"
+      ],
+      0,
+      "Sans ordre, écarter une moitié n'a pas de sens."
+     ]
+    ]
+   ],
+   [
+    "Le tri par sélection",
+    "Le tri par sélection cherche le plus petit élément, le place en première position, puis recommence sur les cases restantes.",
+    [
+     [
+      "Après la première étape sur [5, 2, 9, 1], la première case contient :",
+      [
+       "1",
+       "2",
+       "5"
+      ],
+      0,
+      "1 est le plus petit."
+     ],
+     [
+      "À chaque étape, le tri par sélection place :",
+      [
+       "le plus petit des éléments restants",
+       "le dernier élément",
+       "un élément au hasard"
+      ],
+      0,
+      "C'est le principe du tri."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Rechercher et trier",
+   "Déroulez les algorithmes à la main.",
+   [
+    [
+     "Dans [2, 4, 7, 9, 12], la case du milieu vaut :",
+     [
+      "7",
+      "2",
+      "12"
+     ],
+     0,
+     "Le tableau a 5 cases : la troisième."
+    ],
+    [
+     "Sur 8 cases, la recherche dichotomique demande au plus environ :",
+     [
+      "3 à 4 comparaisons",
+      "8 comparaisons",
+      "64 comparaisons"
+     ],
+     0,
+     "On divise par 2 à chaque étape."
+    ]
+   ],
+   [
+    "Écrivez l'algorithme de recherche séquentielle d'une valeur v dans un tableau T de n cases ; il affiche la position ou « absent ».",
+    "Boucle Tant que i ≤ n et T[i] ≠ v, puis test final et affichage. Barème : boucle (2), condition d'arrêt (2), affichage correct (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "f": "letters",
+  "g": "ar",
+  "t": "الشعر الحر والتجديد في القصيدة الحديثة",
+  "d": "ظهور شعر التفعيلة وخصائص القصيدة العربية الحديثة.",
+  "lessons": [
+   [
+    "نشأة الشعر الحر",
+    "ظهر الشعر الحر، أو شعر التفعيلة، في أربعينيات القرن العشرين، ومن روّاده نازك الملائكة وبدر شاكر السيّاب. يعتمد الشاعر فيه على تفعيلة واحدة، ويتحرّر من عدد التفاعيل الثابت في كل بيت ومن القافية الموحّدة.",
+    [
+     [
+      "يعتمد الشعر الحر على:",
+      [
+       "التفعيلة",
+       "النثر المحض",
+       "الجملة الاسمية"
+      ],
+      0,
+      "هو شعر التفعيلة."
+     ],
+     [
+      "من روّاد الشعر الحر:",
+      [
+       "بدر شاكر السيّاب",
+       "أبو تمّام",
+       "المتنبّي"
+      ],
+      0,
+      "السيّاب ونازك الملائكة من أبرز روّاده."
+     ]
+    ]
+   ],
+   [
+    "خصائص القصيدة الحديثة",
+    "تتميّز القصيدة الحديثة بتوظيف الرمز والأسطورة، وبالتعبير عن هموم الإنسان المعاصر، وبتنويع القافية أو الاستغناء عنها.",
+    [
+     [
+      "من خصائص القصيدة الحديثة:",
+      [
+       "توظيف الرمز",
+       "الالتزام بقافية واحدة",
+       "الاقتصار على المديح"
+      ],
+      0,
+      "الرمز من أبرز أدواتها."
+     ],
+     [
+      "الرمز في الشعر هو:",
+      [
+       "ما يدلّ على معنى أبعد من ظاهره",
+       "كلمة مرادفة لأخرى",
+       "وزن شعري"
+      ],
+      0,
+      "يوحي بما وراء المعنى المباشر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "قراءة في الشعر الحر",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يختلف الشعر الحر عن الشعر العمودي في:",
+     [
+      "عدد التفاعيل في الأبيات",
+      "اللغة العربية",
+      "استعمال الصور"
+     ],
+     0,
+     "الشعر العمودي يلتزم عددًا ثابتًا من التفاعيل في كل بيت."
+    ],
+    [
+     "الشعر الحر يستغني غالبًا عن:",
+     [
+      "القافية الموحّدة",
+      "الوزن كله",
+      "المعنى"
+     ],
+     0,
+     "يتحرّر من القافية الموحّدة، لكنه يحتفظ بالتفعيلة."
+    ]
+   ],
+   [
+    "اشرح بأسلوبك ما يميّز الشعر الحر عن الشعر العمودي، مع مثال.",
+    "التفعيلة الواحدة، وتحرّر عدد التفاعيل والقافية الموحّدة. سلّم التنقيط: التعريف (2)، الفروق (2)، المثال (2)."
+   ]
+  ]
+ }
+]

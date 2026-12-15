@@ -1,6 +1,6 @@
 """Cours écrits en JSON, plus faciles à relire et corriger.
 
-Un cours : s (matière), l (niveau), g (langue), t (titre), d (description),
+Un cours : s (matière), l (niveau), f (filière, facultatif), g (langue), t (titre), d (description),
 lessons : [titre, contenu, [question…]],
 homework : [titre, consigne, [question…], [question rédigée, barème]].
 Une question : [énoncé, [choix…], indice de la bonne réponse, explication].
@@ -15,9 +15,11 @@ from app.samples.helpers import mcq, q, written
 
 def expand(course: dict[str, Any]) -> dict[str, Any]:
     title, instructions, choices, text = course["homework"]
+    track = {"track": course["f"]} if "f" in course else {}
     return {
         "subject": course["s"],
         "level": course["l"],
+        **track,
         "language": course["g"],
         "title": course["t"],
         "description": course["d"],

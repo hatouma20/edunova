@@ -55,7 +55,7 @@ async function add(item: LibraryItem) {
         <h2 class="text-lg font-semibold">{{ item.title }}</h2>
         <p>{{ item.description }}</p>
         <p class="text-sm text-slate-500">
-          {{ label('subjects', item.subject) }} · {{ label('levels', item.level) }} · {{ t('library.lessons', { count: item.lessons }) }}
+          {{ label('subjects', item.subject) }} · {{ label('levels', item.level) }}<template v-if="item.track"> · {{ label('tracks', item.track) }}</template> · {{ t('library.lessons', { count: item.lessons }) }}
         </p>
         <RouterLink v-if="item.course_id" :to="`/teacher/courses/${item.course_id}`" class="text-brand-700 underline">{{ t('library.open') }}</RouterLink>
         <button v-else type="button" class="btn" data-test="add" :disabled="action.busy.value" @click="add(item)">{{ t('library.add') }}</button>

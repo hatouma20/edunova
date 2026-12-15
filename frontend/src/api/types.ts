@@ -162,6 +162,7 @@ export interface LibraryItem {
   description: string
   subject: string
   level: string
+  track?: string | null
   language: 'ar' | 'fr' | 'en'
   lessons: number
   course_id: string | null
