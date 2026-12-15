@@ -101991,5 +101991,915 @@
     "η = 0,8 ; pertes = 120 W. Barème : rendement (3), pertes (3)."
    ]
   ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : la comida y el restaurante",
+  "d": "Commander au restaurant.",
+  "lessons": [
+   [
+    "Au restaurant",
+    "el camarero (serveur), la carta (menu), la cuenta (l'addition), el agua (eau), la ensalada (salade). Quisiera una ensalada, por favor (je voudrais une salade). La cuenta, por favor (l'addition, s'il vous plaît).",
+    [
+     [
+      "« la cuenta » :",
+      [
+       "l'addition",
+       "le menu",
+       "le serveur"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« quisiera » exprime :",
+      [
+       "une demande polie",
+       "un ordre",
+       "un refus"
+      ],
+      0,
+      "politesse."
+     ]
+    ]
+   ],
+   [
+    "Les goûts",
+    "Me gusta la paella (j'aime la paella). No me gusta el pescado (je n'aime pas le poisson). Tengo hambre (j'ai faim). Tengo sed (j'ai soif). Está muy rico (c'est très bon).",
+    [
+     [
+      "« tengo hambre » :",
+      [
+       "j'ai faim",
+       "j'ai soif",
+       "j'ai peur"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« está muy rico » :",
+      [
+       "c'est très bon",
+       "c'est trop cher",
+       "c'est froid"
+      ],
+      0,
+      "opinion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« el pescado » :",
+     [
+      "le poisson",
+      "la viande",
+      "le pain"
+     ],
+     0,
+     "vocabulaire."
+    ],
+    [
+     "« No me gusta » :",
+     [
+      "je n'aime pas",
+      "j'aime",
+      "je veux"
+     ],
+     0,
+     "négation."
+    ]
+   ],
+   [
+    "Écris un petit dialogue de quatre répliques en espagnol entre un client et un serveur.",
+    "Salutation, commande, remerciement, addition. Barème : 1,5 par réplique."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : el pretérito indefinido",
+  "d": "Raconter des événements passés.",
+  "lessons": [
+   [
+    "Les verbes réguliers",
+    "Pour raconter un fait terminé : hablar → hablé, hablaste, habló, hablamos, hablasteis, hablaron. comer → comí, comiste, comió, comimos, comisteis, comieron. Ayer comí paella (hier j'ai mangé de la paella).",
+    [
+     [
+      "« comí » :",
+      [
+       "j'ai mangé",
+       "je mange",
+       "je mangerai"
+      ],
+      0,
+      "passé."
+     ],
+     [
+      "« habló » :",
+      [
+       "il a parlé",
+       "je parle",
+       "nous parlons"
+      ],
+      0,
+      "3e personne."
+     ]
+    ]
+   ],
+   [
+    "Quelques irréguliers",
+    "ir et ser ont la même forme : fui, fuiste, fue, fuimos, fuisteis, fueron. El verano pasado fui a Barcelona (l'été dernier je suis allé à Barcelone). Hacer : hice, hiciste, hizo.",
+    [
+     [
+      "« fui » peut signifier :",
+      [
+       "je suis allé",
+       "je suis",
+       "j'irai seulement"
+      ],
+      0,
+      "ir/ser."
+     ],
+     [
+      "Marqueur du passé :",
+      [
+       "ayer",
+       "mañana",
+       "ahora"
+      ],
+      0,
+      "temps."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« ayer » :",
+     [
+      "hier",
+      "demain",
+      "toujours"
+     ],
+     0,
+     "temps."
+    ],
+    [
+     "« comimos » :",
+     [
+      "nous avons mangé",
+      "ils ont mangé",
+      "j'ai mangé"
+     ],
+     0,
+     "personne."
+    ]
+   ],
+   [
+    "Écris quatre phrases en espagnol pour raconter ton week-end dernier.",
+    "Quatre phrases au passé. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : Essen und Trinken",
+  "d": "Commander et exprimer ses goûts.",
+  "lessons": [
+   [
+    "Im Restaurant",
+    "die Speisekarte (la carte), der Kellner (le serveur), das Wasser (l'eau), die Rechnung (l'addition). Ich möchte ein Wasser, bitte (je voudrais une eau). Die Rechnung, bitte (l'addition, s'il vous plaît).",
+    [
+     [
+      "« die Rechnung » :",
+      [
+       "l'addition",
+       "la carte",
+       "le serveur"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« Ich möchte » :",
+      [
+       "je voudrais",
+       "je suis",
+       "j'ai"
+      ],
+      0,
+      "politesse."
+     ]
+    ]
+   ],
+   [
+    "Goûts et repas",
+    "Ich esse gern Pizza (j'aime manger de la pizza). Ich trinke nicht gern Milch (je n'aime pas boire de lait). Das Frühstück (petit-déjeuner), das Mittagessen (déjeuner), das Abendessen (dîner).",
+    [
+     [
+      "« das Frühstück » :",
+      [
+       "le petit-déjeuner",
+       "le déjeuner",
+       "le dîner"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« gern » indique :",
+      [
+       "qu'on aime faire",
+       "qu'on refuse",
+       "la quantité"
+      ],
+      0,
+      "goût."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« das Wasser » :",
+     [
+      "l'eau",
+      "le vin",
+      "le pain"
+     ],
+     0,
+     "vocabulaire."
+    ],
+    [
+     "« nicht gern » :",
+     [
+      "pas volontiers",
+      "toujours",
+      "souvent"
+     ],
+     0,
+     "négation."
+    ]
+   ],
+   [
+    "Écris quatre phrases en allemand sur ce que tu manges et bois aux trois repas.",
+    "Quatre phrases correctes. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : das Perfekt",
+  "d": "Raconter au passé composé.",
+  "lessons": [
+   [
+    "Perfekt avec haben",
+    "Le Perfekt se forme avec haben ou sein + participe passé. La plupart des verbes prennent haben : ich habe gespielt (j'ai joué), du hast gegessen (tu as mangé). Le participe passé est à la fin de la phrase.",
+    [
+     [
+      "« ich habe gespielt » :",
+      [
+       "j'ai joué",
+       "je joue",
+       "je jouerai"
+      ],
+      0,
+      "passé."
+     ],
+     [
+      "Le participe passé se place :",
+      [
+       "à la fin",
+       "au début",
+       "en deuxième place"
+      ],
+      0,
+      "ordre."
+     ]
+    ]
+   ],
+   [
+    "Perfekt avec sein",
+    "Les verbes de mouvement ou de changement d'état prennent sein : ich bin gegangen (je suis allé), er ist gekommen (il est venu), wir sind nach Hause gefahren (nous sommes rentrés).",
+    [
+     [
+      "« er ist gekommen » :",
+      [
+       "il est venu",
+       "il vient",
+       "il viendra"
+      ],
+      0,
+      "sein."
+     ],
+     [
+      "« ich bin gegangen » vient de :",
+      [
+       "gehen",
+       "sehen",
+       "essen"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Auxiliaire de « fahren » :",
+     [
+      "sein",
+      "haben",
+      "werden"
+     ],
+     0,
+     "mouvement."
+    ],
+    [
+     "« gestern » :",
+     [
+      "hier",
+      "demain",
+      "maintenant"
+     ],
+     0,
+     "temps."
+    ]
+   ],
+   [
+    "Écris quatre phrases au Perfekt pour raconter ton week-end dernier.",
+    "Quatre phrases avec auxiliaire correct. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : al ristorante",
+  "d": "Commander et demander l'addition.",
+  "lessons": [
+   [
+    "Au restaurant",
+    "il menù (la carte), il cameriere (le serveur), l'acqua (l'eau), il conto (l'addition). Vorrei una pizza, per favore (je voudrais une pizza). Il conto, per favore (l'addition, s'il vous plaît).",
+    [
+     [
+      "« il conto » :",
+      [
+       "l'addition",
+       "le menu",
+       "le serveur"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« vorrei » :",
+      [
+       "je voudrais",
+       "je suis",
+       "j'ai"
+      ],
+      0,
+      "politesse."
+     ]
+    ]
+   ],
+   [
+    "Les goûts",
+    "Mi piace la pasta (j'aime les pâtes). Non mi piace il pesce (je n'aime pas le poisson). Ho fame (j'ai faim). Ho sete (j'ai soif). È buonissimo (c'est très bon).",
+    [
+     [
+      "« ho fame » :",
+      [
+       "j'ai faim",
+       "j'ai soif",
+       "j'ai peur"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« buonissimo » :",
+      [
+       "très bon",
+       "très cher",
+       "froid"
+      ],
+      0,
+      "superlatif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« il pesce » :",
+     [
+      "le poisson",
+      "la viande",
+      "le pain"
+     ],
+     0,
+     "vocabulaire."
+    ],
+    [
+     "« Non mi piace » :",
+     [
+      "je n'aime pas",
+      "j'aime",
+      "je veux"
+     ],
+     0,
+     "négation."
+    ]
+   ],
+   [
+    "Écris un dialogue de quatre répliques en italien entre un client et un serveur.",
+    "Salutation, commande, remerciement, addition. Barème : 1,5 par réplique."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : il passato prossimo",
+  "d": "Raconter des faits passés.",
+  "lessons": [
+   [
+    "Avec avere",
+    "Le passato prossimo se forme avec avere ou essere + participe passé. Avec avere : ho mangiato (j'ai mangé), hai parlato (tu as parlé), abbiamo giocato (nous avons joué).",
+    [
+     [
+      "« ho mangiato » :",
+      [
+       "j'ai mangé",
+       "je mange",
+       "je mangerai"
+      ],
+      0,
+      "passé."
+     ],
+     [
+      "Le participe de « parlare » :",
+      [
+       "parlato",
+       "parlando",
+       "parlare"
+      ],
+      0,
+      "formation."
+     ]
+    ]
+   ],
+   [
+    "Avec essere",
+    "Les verbes de mouvement prennent essere et le participe s'accorde avec le sujet : sono andato / sono andata (je suis allé / allée), siamo arrivati (nous sommes arrivés). Ieri sono andata al mare (hier je suis allée à la mer).",
+    [
+     [
+      "« sono andata » : le sujet est :",
+      [
+       "féminin",
+       "masculin pluriel",
+       "neutre"
+      ],
+      0,
+      "accord."
+     ],
+     [
+      "« ieri » :",
+      [
+       "hier",
+       "demain",
+       "toujours"
+      ],
+      0,
+      "temps."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Auxiliaire de « andare » :",
+     [
+      "essere",
+      "avere",
+      "fare"
+     ],
+     0,
+     "mouvement."
+    ],
+    [
+     "« abbiamo giocato » :",
+     [
+      "nous avons joué",
+      "ils ont joué",
+      "j'ai joué"
+     ],
+     0,
+     "personne."
+    ]
+   ],
+   [
+    "Écris quatre phrases au passato prossimo pour raconter ton week-end dernier.",
+    "Quatre phrases avec bon auxiliaire. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les cycles économiques : expansion et récession",
+  "d": "Lire les phases de la conjoncture.",
+  "lessons": [
+   [
+    "Les phases",
+    "L'activité économique alterne expansion (croissance forte, emploi), sommet, récession (croissance faible ou négative, chômage) et creux. On parle de récession si le PIB baisse pendant deux trimestres consécutifs.",
+    [
+     [
+      "Une récession est :",
+      [
+       "une baisse du PIB",
+       "une hausse des prix seulement",
+       "une hausse des salaires"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "En expansion le chômage :",
+      [
+       "tend à baisser",
+       "tend à monter",
+       "reste infini"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ],
+   [
+    "Les politiques conjoncturelles",
+    "En récession l'État peut relancer l'activité par la dépense publique et la baisse d'impôts (relance budgétaire) ou la banque centrale baisser les taux. En surchauffe, on freine par la hausse des taux.",
+    [
+     [
+      "Relancer l'activité :",
+      [
+       "baisser les impôts ou dépenser plus",
+       "hausser tous les taux",
+       "arrêter la production"
+      ],
+      0,
+      "Politique."
+     ],
+     [
+      "Une surchauffe se traite par :",
+      [
+       "la hausse des taux",
+       "la baisse des taux",
+       "rien"
+      ],
+      0,
+      "Frein."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le PIB mesure :",
+     [
+      "la production de richesses",
+      "la dette",
+      "le taux de change"
+     ],
+     0,
+     "Indicateur."
+    ],
+    [
+     "Le creux du cycle précède :",
+     [
+      "la reprise",
+      "la récession finale",
+      "le sommet"
+     ],
+     0,
+     "Ordre."
+    ]
+   ],
+   [
+    "Décris les quatre phases d'un cycle économique et propose une mesure pour chaque phase de ralentissement.",
+    "Quatre phases et une mesure. Barème : phases (4), mesure (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "La gestion des stocks : coûts et méthodes",
+  "d": "Gérer approvisionnement et stock.",
+  "lessons": [
+   [
+    "Le stock",
+    "Le stock est l'ensemble des biens détenus par l'entreprise (matières, produits finis). Il évite les ruptures mais coûte (stockage, immobilisation, perte). Le stock de sécurité couvre les aléas des livraisons.",
+    [
+     [
+      "Le stock de sécurité sert à :",
+      [
+       "éviter les ruptures",
+       "augmenter les pertes",
+       "supprimer les livraisons"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Détenir un stock :",
+      [
+       "a un coût",
+       "est gratuit",
+       "est interdit"
+      ],
+      0,
+      "Réalité."
+     ]
+    ]
+   ],
+   [
+    "Méthodes d'évaluation",
+    "On évalue les sorties de stock selon la méthode FIFO (premier entré, premier sorti) ou le coût moyen pondéré. Avec FIFO, les premières unités achetées sortent d'abord et au prix de leur achat.",
+    [
+     [
+      "FIFO signifie :",
+      [
+       "premier entré, premier sorti",
+       "dernier entré, premier sorti",
+       "moyenne simple"
+      ],
+      0,
+      "Sigle."
+     ],
+     [
+      "FIFO sort d'abord :",
+      [
+       "les plus anciennes unités",
+       "les plus récentes",
+       "aucune unité"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une rupture de stock est :",
+     [
+      "un manque de produit",
+      "un excès",
+      "une vente"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Stock initial 100, entrées 50, sorties 30 : stock final =",
+     [
+      "120",
+      "180",
+      "80"
+     ],
+     0,
+     "⁦100 + 50 − 30⁩."
+    ]
+   ],
+   [
+    "Stock initial 200 unités à 5 dinars, entrée de 100 unités à 6 dinars, sortie de 250 unités. Valorise la sortie par FIFO.",
+    "200 × 5 + 50 × 6 = 1 300 dinars. Barème : première tranche (2), seconde (2), total (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الجمال بين الذوق الذاتي ووظائف الفن",
+  "d": "التفكير في معنى الجمال ووظيفة الفن.",
+  "lessons": [
+   [
+    "معنى الجمال",
+    "الجمال إحساس بالرضا أمام شيء متناسق ومؤثر. اختلف الفلاسفة هل هو صفة موضوعية في الشيء أم حكم ذاتي يختلف باختلاف الأذواق؟ وقال كانط إن الحكم الجمالي ذاتي لكنه يدعو إلى موافقة الجميع.",
+    [
+     [
+      "الجمال إحساس:",
+      [
+       "بالرضا أمام المتناسق",
+       "بالجوع",
+       "بالتعب"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "أثار الفلاسفة سؤال:",
+      [
+       "هل الجمال موضوعي أم ذاتي",
+       "كم عدد الألوان",
+       "كم طول اللوحة"
+      ],
+      0,
+      "إشكال."
+     ]
+    ]
+   ],
+   [
+    "وظيفة الفن",
+    "للفن وظائف متعددة: التعبير عن المشاعر، ونقل القيم، وتجميل الحياة، والنقد الاجتماعي، والتواصل بين الثقافات. وقد رأى بعضهم أن الفن للفن، ورأى آخرون أنه رسالة أخلاقية واجتماعية.",
+    [
+     [
+      "من وظائف الفن:",
+      [
+       "التعبير ونقل القيم",
+       "إتلاف الذوق",
+       "إخفاء المشاعر"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "«الفن للفن» تعني:",
+      [
+       "الفن غاية في ذاته",
+       "الفن للتجارة فقط",
+       "الفن ممنوع"
+      ],
+      0,
+      "مذهب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الذوق:",
+     [
+      "قدرة على تمييز الجميل",
+      "حاسة الشم فقط",
+      "لون"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الفن يتيح:",
+     [
+      "التواصل بين الثقافات",
+      "الانعزال",
+      "الصمت"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "ناقش: هل للفن رسالة أم هو غاية في ذاته؟ مع مثال.",
+    "موقف معلل ومثال. التنقيط: الموقف (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "السعادة ومعنى الحياة",
+  "d": "التفكير في مفهوم السعادة عند الفلاسفة.",
+  "lessons": [
+   [
+    "مفهوم السعادة",
+    "السعادة حالة رضا ينشدها الإنسان. رآها أرسطو في ممارسة الفضيلة والعقل، ورآها أبيقور في اللذة المعتدلة وسكينة النفس، ورآها الرواقيون في التحكم بالانفعالات وقبول ما لا نملك تغييره.",
+    [
+     [
+      "السعادة عند أرسطو:",
+      [
+       "ممارسة الفضيلة والعقل",
+       "الثراء فقط",
+       "الكسل"
+      ],
+      0,
+      "موقف."
+     ],
+     [
+      "الرواقيون يدعون إلى:",
+      [
+       "التحكم بالانفعالات",
+       "الغضب الدائم",
+       "الهروب"
+      ],
+      0,
+      "موقف."
+     ]
+    ]
+   ],
+   [
+    "نحو معنى للحياة",
+    "قد تتحقق السعادة بالعمل والعلاقات والقيم والمعرفة، لا بالمتعة العابرة وحدها. ويرى بعض الفلاسفة أن معنى الحياة يصنعه الإنسان بمشروعه وقراراته.",
+    [
+     [
+      "السعادة العميقة أقرب إلى:",
+      [
+       "المعنى والقيم",
+       "المتعة العابرة فقط",
+       "الهروب"
+      ],
+      0,
+      "رأي."
+     ],
+     [
+      "يصنع الإنسان معنى حياته بـ:",
+      [
+       "مشروعه وقراراته",
+       "الصدفة فقط",
+       "الآخرين فقط"
+      ],
+      0,
+      "موقف وجودي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أبيقور ربط السعادة بـ:",
+     [
+      "سكينة النفس",
+      "الغضب",
+      "الخوف"
+     ],
+     0,
+     "موقف."
+    ],
+    [
+     "المتعة العابرة:",
+     [
+      "لا تكفي للسعادة",
+      "تكفي دائمًا",
+      "ممنوعة"
+     ],
+     0,
+     "نقد."
+    ]
+   ],
+   [
+    "قارن بين موقفين فلسفيين من السعادة وبين موقفك مع التعليل.",
+    "موقفان وموقف شخصي معلل. التنقيط: كل موقف (2)، الرأي (2)."
+   ]
+  ]
  }
 ]
