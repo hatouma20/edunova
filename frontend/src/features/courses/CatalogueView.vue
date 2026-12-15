@@ -15,7 +15,7 @@ import { useCatalog } from '../../stores/catalog'
 const { t } = useI18n()
 const { store, label, text, tracksOf } = useCatalog()
 const { query: preset } = useRoute() // liens venant du tableau de bord
-const filters = reactive({ subject: String(preset.subject ?? ''), level: String(preset.level ?? ''), track: '', language: '', q: '' })
+const filters = reactive({ subject: String(preset.subject ?? ''), level: String(preset.level ?? ''), track: '', language: '', q: String(preset.q ?? '') })
 const PAGE_SIZE = 24 // identique au serveur
 const page = ref(1)
 const { data, error, loading, reload } = useLoad(() => {

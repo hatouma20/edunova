@@ -36,6 +36,7 @@ const paths = {
   flag: 'M5 21V4m0 0h11l-2 4 2 4H5',
   trend: 'm3 17 6-6 4 4 8-9M15 6h6v6',
   inbox: 'M4 13 6 5h12l2 8M4 13v6h16v-6M4 13h5l1 2h4l1-2h5',
+  home: 'm3 11 9-8 9 8M5 10v10h5v-6h4v6h5V10',
   bell: 'M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7Zm4 10a2 2 0 0 0 4 0',
 }
 export type IconName = keyof typeof paths
