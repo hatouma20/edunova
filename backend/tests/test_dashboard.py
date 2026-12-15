@@ -1,0 +1,69 @@
+"""Chiffres des tableaux de bord de l'enseignant et de l'administration."""
+
+from fastapi.testclient import TestClient
+
+from tests.conftest import Signup
+from tests.helpers import PROFILE, approved_teacher
+from tests.test_assessments import Room
+
+
+def test_each_dashboard_is_reserved_to_its_role(signup: Signup, admin: TestClient) -> None:
+    student = signup("student")
+    teacher, _ = approved_teacher(signup, admin)
+
+    assert student.get("/api/v1/dashboard/teacher").status_code == 403
+    assert student.get("/api/v1/dashboard/admin").status_code == 403
+    assert teacher.get("/api/v1/dashboard/admin").status_code == 403
+    assert admin.get("/api/v1/dashboard/teacher").status_code == 403
+
+
+def test_a_new_teacher_sees_zeros_and_the_profile_state(signup: Signup) -> None:
+    teacher = signup("teacher")
+
+    data = teacher.get("/api/v1/dashboard/teacher").json()
+
+    assert data["profile_status"] is None
+    assert (data["courses_published"], data["courses_draft"], data["students"]) == (0, 0, 0)
+    assert data["copies_to_grade"] == 0 and data["rating"] is None
+    assert data["next_sessions"] == [] and data["top_courses"] == []
+
+
+def test_the_teacher_dashboard_counts_courses_students_and_copies_to_grade(
+    signup: Signup, admin: TestClient
+) -> None:
+    room = Room(signup, admin)
+    before = room.teacher.get("/api/v1/dashboard/teacher").json()
+    room.student.post(f"{room.take}/submit", json={"answers": [0, "Deux moitiés."]})
+
+    after = room.teacher.get("/api/v1/dashboard/teacher").json()
+
+    assert (before["courses_published"], before["students"], before["lessons"]) == (1, 1, 1)
+    assert (before["assessments_open"], before["copies_to_grade"]) == (1, 0)
+    assert after["copies_to_grade"] == 1
+    assert after["top_courses"][0]["students"] == 1
+    student_id = room.teacher.get(f"{room.manage}/submissions").json()[0]["student_id"]
+    url = f"{room.manage}/submissions/{student_id}/grade"
+    assert room.teacher.post(url, json={"points": {"1": 2}}).status_code == 200
+    assert room.teacher.get("/api/v1/dashboard/teacher").json()["copies_to_grade"] == 0
+
+
+def test_a_teacher_only_sees_their_own_figures(signup: Signup, admin: TestClient) -> None:
+    Room(signup, admin)
+    other, _ = approved_teacher(signup, admin, "other@example.com")
+
+    data = other.get("/api/v1/dashboard/teacher").json()
+
+    assert (data["courses_published"], data["students"], data["lessons"]) == (0, 0, 0)
+
+
+def test_the_admin_dashboard_counts_the_platform(signup: Signup, admin: TestClient) -> None:
+    Room(signup, admin)
+    signup("teacher", "waiting@example.com").put("/api/v1/teacher/profile", json=PROFILE)
+
+    data = admin.get("/api/v1/dashboard/admin").json()
+
+    assert data["users"]["student"] == 1 and data["users"]["teacher"] == 2
+    assert data["courses_published"] == 1 and data["enrollments"] == 1
+    assert data["profiles_pending"] == 1
+    assert data["open_reports"] == 0 and data["users_suspended"] == 0
+    assert len(data["recent_users"]) == 4

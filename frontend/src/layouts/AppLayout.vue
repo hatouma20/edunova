@@ -20,15 +20,16 @@ const common = [
   ['/account', 'account'],
 ]
 const admin = [
+  ['/dashboard', 'dashboard'],
   ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
   ['/admin/reports', 'reports'],
   ...common,
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
+  teacher: [['/dashboard', 'dashboard'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
   student: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
-  parent: [['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
+  parent: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
   admin,
   super_admin: admin,
 }

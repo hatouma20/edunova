@@ -518,6 +518,59 @@
     "nextSession": "Next session",
     "noSession": "No session planned.",
     "findTeacher": "Find a teacher",
-    "start": "Start"
+    "start": "Start",
+    "teacher": {
+      "intro": "Your courses, your students and what is waiting for you.",
+      "newCourse": "Manage my courses",
+      "profile": {
+        "missing": "Complete your teacher profile: an administrator must approve it before your courses can be published.",
+        "pending": "Your profile is awaiting approval. You can publish courses once it is approved.",
+        "rejected": "Your profile was declined. Fix it and send it again for review.",
+        "open": "Open my profile"
+      },
+      "toGrade": "Copies to grade",
+      "pendingBookings": "Sessions to confirm",
+      "openReports": "Reports on your courses",
+      "rating": "Average rating ({count} reviews)",
+      "published": "Published courses",
+      "drafts": "Drafts",
+      "students": "Enrolled students",
+      "assessmentsOpen": "Open assignments",
+      "myCourses": "My courses",
+      "noCourses": "You have no course yet. Start from a ready-made course in the library.",
+      "library": "Open the library",
+      "courseLine": "{students} students · {lessons} lessons",
+      "blocked": "Taken down",
+      "live": "Published",
+      "draft": "Draft",
+      "sessions": "Upcoming sessions"
+    },
+    "parent": {
+      "intro": "Your children's progress at a glance.",
+      "noChildren": "No child is linked to your account yet.",
+      "quizAverage": "Quiz average",
+      "due": "To hand in: {count}",
+      "missed": "Missed: {count}",
+      "mark": "Homework average: {mark} / 20"
+    },
+    "admin": {
+      "intro": "The state of the platform and what needs a decision.",
+      "attention": "To handle",
+      "profiles": "Profiles to approve",
+      "reports": "Open reports",
+      "blocked": "Courses taken down",
+      "suspended": "Suspended accounts",
+      "platform": "The platform",
+      "users": "Users",
+      "published": "Published courses",
+      "drafts": "Drafts",
+      "enrollments": "Enrolments",
+      "quizzes": "Quizzes taken",
+      "bookings": "Upcoming sessions",
+      "bookingsPending": "Sessions pending",
+      "newWeek": "New accounts (7 days)",
+      "lessons": "Lessons",
+      "recent": "Latest accounts"
+    }
   }
 }

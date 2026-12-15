@@ -10,6 +10,7 @@ import ProgressBar from '../../components/ProgressBar.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import StatCard from './StatCard.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
@@ -45,11 +46,9 @@ const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
   <PageHeader :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.intro')" />
 
   <ul class="mb-8 grid grid-cols-3 gap-3">
-    <li v-for="[icon, value, label] in ([['star', points, 'dashboard.points'], ['check', lessonsDone, 'dashboard.lessonsDone'], ['book', courses.data.value?.length ?? 0, 'dashboard.coursesFollowed']] as const)" :key="label" class="card flex flex-col items-start gap-2 p-4">
-      <span class="grid size-10 place-items-center rounded-xl bg-brand-50 text-brand-700"><AppIcon :name="icon" class="size-5" /></span>
-      <span class="text-2xl font-extrabold sm:text-3xl" dir="ltr">{{ value }}</span>
-      <span class="text-xs font-medium text-slate-600 sm:text-sm">{{ t(label) }}</span>
-    </li>
+    <StatCard icon="star" :value="points" :label="t('dashboard.points')" />
+    <StatCard icon="check" :value="lessonsDone" :label="t('dashboard.lessonsDone')" to="/my/courses" />
+    <StatCard icon="book" :value="courses.data.value?.length ?? 0" :label="t('dashboard.coursesFollowed')" to="/my/courses" />
   </ul>
 
   <div class="grid gap-8 lg:grid-cols-[3fr_2fr]">

@@ -40,7 +40,7 @@ describe('home page', () => {
     const { wrapper } = await visit('/')
 
     expect(wrapper.find('main a[href="/register"]').exists()).toBe(false)
-    expect(wrapper.find('main a[href="/children"]').exists()).toBe(true)
+    expect(wrapper.find('main a[href="/dashboard"]').exists()).toBe(true)
   })
 })
 

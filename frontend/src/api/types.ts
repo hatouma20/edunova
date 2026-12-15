@@ -188,3 +188,46 @@ export interface Rewards {
   points: number
   badges: { code: string; value: number; target: number }[]
 }
+
+export interface TeacherCourseLine {
+  id: string
+  title: string
+  status: string
+  blocked: boolean
+  lessons: number
+  students: number
+}
+
+export interface TeacherDashboard {
+  profile_status: 'pending' | 'approved' | 'rejected' | null
+  courses_published: number
+  courses_draft: number
+  courses_blocked: number
+  lessons: number
+  students: number
+  copies_to_grade: number
+  assessments_open: number
+  open_reports: number
+  pending_bookings: number
+  rating: number | null
+  reviews: number
+  next_sessions: Booking[]
+  top_courses: TeacherCourseLine[]
+}
+
+export interface AdminDashboard {
+  users: Record<string, number>
+  users_suspended: number
+  users_new_week: number
+  courses_published: number
+  courses_draft: number
+  courses_blocked: number
+  lessons: number
+  enrollments: number
+  quizzes_taken: number
+  profiles_pending: number
+  open_reports: number
+  bookings_upcoming: number
+  bookings_pending: number
+  recent_users: { id: string; full_name: string; role: Role; created_at: string }[]
+}
