@@ -81125,5 +81125,1097 @@
     "Phrases correctes, verbes au présent, ponctuation. Barème : contenu (3), langue (3)."
    ]
   ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : la santé et le corps",
+  "d": "Décrire une douleur et aller chez le médecin.",
+  "lessons": [
+   [
+    "Le corps",
+    "der Kopf (tête), der Arm (bras), das Bein (jambe), der Bauch (ventre), die Hand (main). Ich habe Kopfschmerzen (j'ai mal à la tête). Mein Bauch tut weh (j'ai mal au ventre).",
+    [
+     [
+      "« der Kopf » :",
+      [
+       "la tête",
+       "la main",
+       "le ventre"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« Kopfschmerzen » :",
+      [
+       "maux de tête",
+       "maux de ventre",
+       "maux de dos"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Chez le médecin",
+    "Beim Arzt : Ich bin krank (je suis malade). Der Arzt sagt : Sie müssen im Bett bleiben (vous devez rester au lit). Nehmen Sie diese Medizin (prenez ce médicament).",
+    [
+     [
+      "« krank » :",
+      [
+       "malade",
+       "content",
+       "fatigué"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« die Medizin » :",
+      [
+       "le médicament",
+       "le médecin",
+       "la maladie"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Mein Bein tut weh » :",
+     [
+      "j'ai mal à la jambe",
+      "j'ai mal à la tête",
+      "j'ai faim"
+     ],
+     0,
+     "phrase."
+    ],
+    [
+     "« im Bett bleiben » :",
+     [
+      "rester au lit",
+      "aller au lit",
+      "quitter le lit"
+     ],
+     0,
+     "expression."
+    ]
+   ],
+   [
+    "Écris trois phrases en allemand pour décrire une douleur chez le médecin.",
+    "Ex. : Ich bin krank. Mein Kopf tut weh. Ich habe Fieber. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : la ville et les transports",
+  "d": "S'orienter et prendre les transports.",
+  "lessons": [
+   [
+    "En ville",
+    "die Stadt (ville), der Bahnhof (gare), die Straße (rue), die Apotheke (pharmacie), die Bank (banque). Wo ist der Bahnhof ? (Où est la gare ?)",
+    [
+     [
+      "« der Bahnhof » :",
+      [
+       "la gare",
+       "la banque",
+       "la rue"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« die Apotheke » :",
+      [
+       "la pharmacie",
+       "l'école",
+       "l'hôtel"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Les directions",
+    "Gehen Sie geradeaus (allez tout droit). Biegen Sie links ab (tournez à gauche). Biegen Sie rechts ab (tournez à droite). Ich fahre mit dem Bus (je prends le bus).",
+    [
+     [
+      "« links » :",
+      [
+       "à gauche",
+       "à droite",
+       "tout droit"
+      ],
+      0,
+      "direction."
+     ],
+     [
+      "« geradeaus » :",
+      [
+       "tout droit",
+       "à gauche",
+       "à droite"
+      ],
+      0,
+      "direction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« mit dem Bus » :",
+     [
+      "en bus",
+      "à pied",
+      "en train"
+     ],
+     0,
+     "expression."
+    ],
+    [
+     "« Wo ist die Bank ? » :",
+     [
+      "où est la banque ?",
+      "quelle heure est-il ?",
+      "comment vas-tu ?"
+     ],
+     0,
+     "question."
+    ]
+   ],
+   [
+    "Écris trois phrases pour indiquer à un touriste le chemin de la gare.",
+    "Ex. : Gehen Sie geradeaus. Biegen Sie rechts ab. Der Bahnhof ist dort. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : la salute e il corpo",
+  "d": "Décrire une douleur et aller chez le médecin.",
+  "lessons": [
+   [
+    "Le corps",
+    "la testa (tête), il braccio (bras), la gamba (jambe), la pancia (ventre), la mano (main). Ho mal di testa (j'ai mal à la tête). Mi fa male la pancia (j'ai mal au ventre).",
+    [
+     [
+      "« la testa » :",
+      [
+       "la tête",
+       "la main",
+       "le ventre"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« ho mal di testa » :",
+      [
+       "j'ai mal à la tête",
+       "j'ai faim",
+       "j'ai froid"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ],
+   [
+    "Chez le médecin",
+    "Dal medico : Sono malato (je suis malade). Il medico dice : deve restare a letto (vous devez rester au lit). Prenda questa medicina (prenez ce médicament).",
+    [
+     [
+      "« malato » :",
+      [
+       "malade",
+       "content",
+       "fatigué"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« la medicina » :",
+      [
+       "le médicament",
+       "le médecin",
+       "la maladie"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« mi fa male la gamba » :",
+     [
+      "j'ai mal à la jambe",
+      "j'ai mal à la tête",
+      "j'ai faim"
+     ],
+     0,
+     "phrase."
+    ],
+    [
+     "« a letto » :",
+     [
+      "au lit",
+      "à l'école",
+      "en ville"
+     ],
+     0,
+     "expression."
+    ]
+   ],
+   [
+    "Écris trois phrases en italien pour décrire une douleur chez le médecin.",
+    "Ex. : Sono malato. Mi fa male la testa. Ho la febbre. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : i trasporti e i viaggi",
+  "d": "Prendre les transports et voyager.",
+  "lessons": [
+   [
+    "Les transports",
+    "il treno (train), l'autobus (bus), l'aereo (avion), la stazione (gare), il biglietto (billet). Vorrei un biglietto per Roma (je voudrais un billet pour Rome).",
+    [
+     [
+      "« il biglietto » :",
+      [
+       "le billet",
+       "le train",
+       "la gare"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« la stazione » :",
+      [
+       "la gare",
+       "l'avion",
+       "le bus"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Demander son chemin",
+    "Dov'è la stazione ? (Où est la gare ?) Vada dritto (allez tout droit). Giri a sinistra (tournez à gauche). Giri a destra (tournez à droite).",
+    [
+     [
+      "« a destra » :",
+      [
+       "à droite",
+       "à gauche",
+       "tout droit"
+      ],
+      0,
+      "direction."
+     ],
+     [
+      "« dritto » :",
+      [
+       "tout droit",
+       "en arrière",
+       "à gauche"
+      ],
+      0,
+      "direction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Dov'è » :",
+     [
+      "où est",
+      "quand est",
+      "qui est"
+     ],
+     0,
+     "question."
+    ],
+    [
+     "« l'aereo » :",
+     [
+      "l'avion",
+      "le bateau",
+      "le vélo"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris trois phrases en italien pour demander et donner un chemin.",
+    "Ex. : Dov'è la stazione ? Vada dritto. Giri a destra. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : la salud y el cuerpo",
+  "d": "Décrire une douleur et aller chez le médecin.",
+  "lessons": [
+   [
+    "Le corps",
+    "la cabeza (tête), el brazo (bras), la pierna (jambe), el estómago (ventre), la mano (main). Me duele la cabeza (j'ai mal à la tête). Me duele el estómago (j'ai mal au ventre).",
+    [
+     [
+      "« la cabeza » :",
+      [
+       "la tête",
+       "la main",
+       "le ventre"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« me duele » :",
+      [
+       "j'ai mal",
+       "j'aime",
+       "je veux"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ],
+   [
+    "Chez le médecin",
+    "En el médico : Estoy enfermo (je suis malade). El médico dice : tiene que descansar (vous devez vous reposer). Tome esta medicina (prenez ce médicament).",
+    [
+     [
+      "« enfermo » :",
+      [
+       "malade",
+       "content",
+       "fatigué"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« descansar » :",
+      [
+       "se reposer",
+       "courir",
+       "manger"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« me duele la pierna » :",
+     [
+      "j'ai mal à la jambe",
+      "j'ai mal à la tête",
+      "j'ai faim"
+     ],
+     0,
+     "phrase."
+    ],
+    [
+     "« la medicina » :",
+     [
+      "le médicament",
+      "le médecin",
+      "la maladie"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris trois phrases en espagnol pour décrire une douleur chez le médecin.",
+    "Ex. : Estoy enfermo. Me duele la cabeza. Tengo fiebre. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : el transporte y los viajes",
+  "d": "Prendre les transports et voyager.",
+  "lessons": [
+   [
+    "Les transports",
+    "el tren (train), el autobús (bus), el avión (avion), la estación (gare), el billete (billet). Quiero un billete para Madrid (je veux un billet pour Madrid).",
+    [
+     [
+      "« el billete » :",
+      [
+       "le billet",
+       "le train",
+       "la gare"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« la estación » :",
+      [
+       "la gare",
+       "l'avion",
+       "le bus"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Demander son chemin",
+    "¿Dónde está la estación ? (Où est la gare ?) Siga todo recto (allez tout droit). Gire a la izquierda (tournez à gauche). Gire a la derecha (tournez à droite).",
+    [
+     [
+      "« a la derecha » :",
+      [
+       "à droite",
+       "à gauche",
+       "tout droit"
+      ],
+      0,
+      "direction."
+     ],
+     [
+      "« todo recto » :",
+      [
+       "tout droit",
+       "en arrière",
+       "à gauche"
+      ],
+      0,
+      "direction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« ¿Dónde está ? » :",
+     [
+      "où est ?",
+      "quand est ?",
+      "qui est ?"
+     ],
+     0,
+     "question."
+    ],
+    [
+     "« el avión » :",
+     [
+      "l'avion",
+      "le bateau",
+      "le vélo"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris trois phrases en espagnol pour demander et donner un chemin.",
+    "Ex. : ¿Dónde está la estación ? Siga todo recto. Gire a la derecha. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : les voyages et la culture",
+  "d": "Parler de voyages et découvrir un pays.",
+  "lessons": [
+   [
+    "Voyager",
+    "reisen (voyager), das Flugzeug (avion), das Hotel (hôtel), der Urlaub (vacances), das Ticket (billet). Letztes Jahr bin ich nach Deutschland gereist (l'an dernier je suis allé en Allemagne).",
+    [
+     [
+      "« der Urlaub » :",
+      [
+       "les vacances",
+       "le travail",
+       "l'école"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« reisen » :",
+      [
+       "voyager",
+       "dormir",
+       "manger"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Découvrir la culture",
+    "Berlin ist die Hauptstadt (capitale). Man isst gern Brot und Wurst. Das Oktoberfest ist ein berühmtes Fest. Ich möchte die deutsche Kultur kennenlernen (je voudrais connaître la culture allemande).",
+    [
+     [
+      "« die Hauptstadt » :",
+      [
+       "la capitale",
+       "la région",
+       "le pays"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« berühmt » :",
+      [
+       "célèbre",
+       "petit",
+       "ancien"
+      ],
+      0,
+      "adjectif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« letztes Jahr » :",
+     [
+      "l'an dernier",
+      "l'an prochain",
+      "chaque jour"
+     ],
+     0,
+     "expression."
+    ],
+    [
+     "« gern » :",
+     [
+      "volontiers",
+      "jamais",
+      "souvent"
+     ],
+     0,
+     "adverbe."
+    ]
+   ],
+   [
+    "Écris deux phrases en allemand sur un voyage que tu voudrais faire.",
+    "Ex. : Ich möchte nach Berlin reisen. Ich will die Kultur kennenlernen. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : viaggiare e scoprire la cultura",
+  "d": "Parler de voyages et découvrir un pays.",
+  "lessons": [
+   [
+    "Voyager",
+    "viaggiare (voyager), l'aereo (avion), l'albergo (hôtel), le vacanze (vacances), il biglietto (billet). L'anno scorso sono andato in Italia (l'an dernier je suis allé en Italie).",
+    [
+     [
+      "« le vacanze » :",
+      [
+       "les vacances",
+       "le travail",
+       "l'école"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« viaggiare » :",
+      [
+       "voyager",
+       "dormir",
+       "manger"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Découvrir la culture",
+    "Roma è la capitale. In Italia si mangia la pizza e la pasta. Il Colosseo è un monumento famoso. Vorrei conoscere la cultura italiana (je voudrais connaître la culture italienne).",
+    [
+     [
+      "« la capitale » :",
+      [
+       "la capitale",
+       "la région",
+       "le pays"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« famoso » :",
+      [
+       "célèbre",
+       "petit",
+       "ancien"
+      ],
+      0,
+      "adjectif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« l'anno scorso » :",
+     [
+      "l'an dernier",
+      "l'an prochain",
+      "chaque jour"
+     ],
+     0,
+     "expression."
+    ],
+    [
+     "« vorrei » :",
+     [
+      "je voudrais",
+      "je dois",
+      "je fais"
+     ],
+     0,
+     "verbe."
+    ]
+   ],
+   [
+    "Écris deux phrases en italien sur un voyage que tu voudrais faire.",
+    "Ex. : Vorrei viaggiare a Roma. Voglio vedere il Colosseo. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : viajar y descubrir la cultura",
+  "d": "Parler de voyages et découvrir un pays.",
+  "lessons": [
+   [
+    "Voyager",
+    "viajar (voyager), el avión (avion), el hotel (hôtel), las vacaciones (vacances), el billete (billet). El año pasado fui a España (l'an dernier je suis allé en Espagne).",
+    [
+     [
+      "« las vacaciones » :",
+      [
+       "les vacances",
+       "le travail",
+       "l'école"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« viajar » :",
+      [
+       "voyager",
+       "dormir",
+       "manger"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Découvrir la culture",
+    "Madrid es la capital. En España se come paella y tortilla. La Alhambra es un monumento famoso. Me gustaría conocer la cultura española (je voudrais connaître la culture espagnole).",
+    [
+     [
+      "« la capital » :",
+      [
+       "la capitale",
+       "la région",
+       "le pays"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« famoso » :",
+      [
+       "célèbre",
+       "petit",
+       "ancien"
+      ],
+      0,
+      "adjectif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« el año pasado » :",
+     [
+      "l'an dernier",
+      "l'an prochain",
+      "chaque jour"
+     ],
+     0,
+     "expression."
+    ],
+    [
+     "« me gustaría » :",
+     [
+      "je voudrais bien",
+      "je dois",
+      "je fais"
+     ],
+     0,
+     "conditionnel."
+    ]
+   ],
+   [
+    "Écris deux phrases en espagnol sur un voyage que tu voudrais faire.",
+    "Ex. : Me gustaría viajar a Madrid. Quiero visitar la Alhambra. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : la technologie et le travail du futur",
+  "d": "Parler de technologie et de métiers.",
+  "lessons": [
+   [
+    "La technologie",
+    "die Technik (technique), der Computer (ordinateur), das Internet, der Roboter (robot), die Arbeit (travail). Roboter helfen bei der Arbeit (les robots aident au travail).",
+    [
+     [
+      "« der Roboter » :",
+      [
+       "le robot",
+       "l'ordinateur",
+       "le travail"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« die Arbeit » :",
+      [
+       "le travail",
+       "l'école",
+       "le jeu"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Opinion",
+    "Ich finde Technik nützlich, weil sie das Leben leichter macht. Aber sie kann auch Arbeitsplätze ersetzen. Meiner Meinung nach brauchen wir ein Gleichgewicht.",
+    [
+     [
+      "« nützlich » :",
+      [
+       "utile",
+       "dangereux",
+       "lent"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« meiner Meinung nach » :",
+      [
+       "à mon avis",
+       "à ton avis",
+       "en fin de compte"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« weil » :",
+     [
+      "parce que",
+      "mais",
+      "ou"
+     ],
+     0,
+     "connecteur."
+    ],
+    [
+     "« das Leben » :",
+     [
+      "la vie",
+      "la mort",
+      "la ville"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en allemand sur les avantages et un risque de la technologie.",
+    "Ex. : Technik ist nützlich. Sie kann Arbeitsplätze ersetzen. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : la tecnologia e il lavoro del futuro",
+  "d": "Parler de technologie et de métiers.",
+  "lessons": [
+   [
+    "La technologie",
+    "la tecnologia (technologie), il computer (ordinateur), internet, il robot (robot), il lavoro (travail). I robot aiutano nel lavoro (les robots aident au travail).",
+    [
+     [
+      "« il robot » :",
+      [
+       "le robot",
+       "l'ordinateur",
+       "le travail"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« il lavoro » :",
+      [
+       "le travail",
+       "l'école",
+       "le jeu"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Opinion",
+    "Penso che la tecnologia sia utile perché rende la vita più facile. Ma può sostituire alcuni posti di lavoro. Secondo me ci vuole un equilibrio.",
+    [
+     [
+      "« utile » :",
+      [
+       "utile",
+       "dangereux",
+       "lent"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« secondo me » :",
+      [
+       "à mon avis",
+       "à ton avis",
+       "en fin de compte"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« perché » :",
+     [
+      "parce que",
+      "mais",
+      "ou"
+     ],
+     0,
+     "connecteur."
+    ],
+    [
+     "« la vita » :",
+     [
+      "la vie",
+      "la mort",
+      "la ville"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en italien sur les avantages et un risque de la technologie.",
+    "Ex. : La tecnologia è utile. Può sostituire il lavoro. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : la tecnología y el trabajo del futuro",
+  "d": "Parler de technologie et de métiers.",
+  "lessons": [
+   [
+    "La technologie",
+    "la tecnología (technologie), el ordenador (ordinateur), internet, el robot (robot), el trabajo (travail). Los robots ayudan en el trabajo (les robots aident au travail).",
+    [
+     [
+      "« el robot » :",
+      [
+       "le robot",
+       "l'ordinateur",
+       "le travail"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« el trabajo » :",
+      [
+       "le travail",
+       "l'école",
+       "le jeu"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Opinion",
+    "Creo que la tecnología es útil porque hace la vida más fácil. Pero puede reemplazar algunos empleos. En mi opinión necesitamos un equilibrio.",
+    [
+     [
+      "« útil » :",
+      [
+       "utile",
+       "dangereux",
+       "lent"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« en mi opinión » :",
+      [
+       "à mon avis",
+       "à ton avis",
+       "en fin de compte"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« porque » :",
+     [
+      "parce que",
+      "mais",
+      "ou"
+     ],
+     0,
+     "connecteur."
+    ],
+    [
+     "« la vida » :",
+     [
+      "la vie",
+      "la mort",
+      "la ville"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en espagnol sur les avantages et un risque de la technologie.",
+    "Ex. : La tecnología es útil. Puede reemplazar empleos. Barème : phrase (3)."
+   ]
+  ]
  }
 ]
