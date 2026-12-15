@@ -108543,5 +108543,1097 @@
     "الخصم ⁦20⁩ والثمن ⁦60⁩ دينارًا. التنقيط: الخصم (2)، الثمن (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les angles et les triangles : propriétés",
+  "d": "Calculer des angles dans un triangle.",
+  "lessons": [
+   [
+    "La somme des angles",
+    "Dans un triangle, la somme des mesures des angles est égale à 180°. Si deux angles mesurent 50° et 60°, le troisième mesure 180° − 110° = 70°. Un triangle isocèle a deux angles égaux.",
+    [
+     [
+      "Angles 50° et 60° : le troisième =",
+      [
+       "70°",
+       "110°",
+       "130°"
+      ],
+      0,
+      "⁦180 − 110⁩."
+     ],
+     [
+      "Un triangle équilatéral a des angles de :",
+      [
+       "60°",
+       "90°",
+       "45°"
+      ],
+      0,
+      "⁦180 ÷ 3⁩."
+     ]
+    ]
+   ],
+   [
+    "Triangles particuliers",
+    "Un triangle rectangle a un angle de 90°, donc les deux autres sont complémentaires (somme 90°). Un triangle isocèle de sommet principal 40° a deux angles de base de 70°.",
+    [
+     [
+      "Triangle rectangle, un angle de 35° : l'autre =",
+      [
+       "55°",
+       "145°",
+       "65°"
+      ],
+      0,
+      "⁦90 − 35⁩."
+     ],
+     [
+      "Isocèle de sommet 40° : angle de base =",
+      [
+       "70°",
+       "140°",
+       "40°"
+      ],
+      0,
+      "⁦(180 − 40) ÷ 2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Deux angles complémentaires :",
+     [
+      "somme 90°",
+      "somme 180°",
+      "somme 360°"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Deux angles supplémentaires :",
+     [
+      "somme 180°",
+      "somme 90°",
+      "somme 100°"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Dans un triangle ABC isocèle en A, l'angle A mesure 80°. Calcule les angles B et C.",
+    "B = C = 50°. Barème : calcul (3), justification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Le conte et le récit merveilleux",
+  "d": "Reconnaître et écrire un conte.",
+  "lessons": [
+   [
+    "Les caractéristiques",
+    "Un conte commence souvent par « Il était une fois », met en scène des personnages types (le roi, la fée, le loup), des lieux imaginaires, des épreuves et une morale. Le schéma narratif est simple : manque, quête, réussite.",
+    [
+     [
+      "Un conte commence souvent par :",
+      [
+       "Il était une fois",
+       "Aujourd'hui",
+       "Dans le journal"
+      ],
+      0,
+      "Formule."
+     ],
+     [
+      "Un conte se termine souvent par :",
+      [
+       "une morale ou un retour à l'ordre",
+       "une publicité",
+       "un tableau"
+      ],
+      0,
+      "Fin."
+     ]
+    ]
+   ],
+   [
+    "Écrire un conte",
+    "Pour écrire un conte : choisir un héros, lui donner un manque, imaginer des aides et des opposants, des épreuves, un dénouement heureux. On emploie le passé simple pour les actions et l'imparfait pour la description.",
+    [
+     [
+      "Un opposant :",
+      [
+       "gêne le héros",
+       "aide le héros",
+       "est un décor"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Les actions sont au :",
+      [
+       "passé simple",
+       "futur",
+       "conditionnel"
+      ],
+      0,
+      "Temps."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un personnage type :",
+     [
+      "le roi",
+      "un inconnu réaliste",
+      "le narrateur seul"
+     ],
+     0,
+     "Exemple."
+    ],
+    [
+     "Le merveilleux :",
+     [
+      "fait intervenir la magie",
+      "refuse l'imaginaire",
+      "est un journal"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Écris le début d'un conte de huit lignes avec formule d'ouverture et un héros.",
+    "Formule, héros, manque. Barème : formule (1), héros (2), narration (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "Prepositions of place and describing a place",
+  "d": "Say where things are.",
+  "lessons": [
+   [
+    "Prepositions",
+    "In, on, under, next to, between, in front of, behind: The book is on the table. The cat is under the chair. The school is next to the library. The bank is between the shop and the café.",
+    [
+     [
+      "The lamp is ___ the table. (above the surface)",
+      [
+       "on",
+       "under",
+       "behind"
+      ],
+      0,
+      "Preposition."
+     ],
+     [
+      "The cat is ___ the chair. (below)",
+      [
+       "under",
+       "on",
+       "between"
+      ],
+      0,
+      "Preposition."
+     ]
+    ]
+   ],
+   [
+    "Describing a place",
+    "To describe a place: There is a park near my house. There are two shops opposite the school. It is a quiet neighbourhood. Use there is for one thing, there are for many.",
+    [
+     [
+      "___ three chairs in the room.",
+      [
+       "There are",
+       "There is",
+       "It is"
+      ],
+      0,
+      "Plural."
+     ],
+     [
+      "'Opposite' means:",
+      [
+       "on the other side",
+       "inside",
+       "under"
+      ],
+      0,
+      "Meaning."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "There ___ a bakery near here.",
+     [
+      "is",
+      "are",
+      "be"
+     ],
+     0,
+     "Singular."
+    ],
+    [
+     "The bank is ___ the shop and the café.",
+     [
+      "between",
+      "on",
+      "under"
+     ],
+     0,
+     "Two things."
+    ]
+   ],
+   [
+    "Describe your neighbourhood in six sentences using there is/are and prepositions.",
+    "Prepositions and there is/are. Marking: content (3), grammar (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "fr",
+  "t": "La masse volumique et la densité",
+  "d": "Calculer la masse volumique.",
+  "lessons": [
+   [
+    "Masse volumique",
+    "La masse volumique ρ = m ÷ V. Elle se mesure en g/cm³ ou kg/m³. L'eau a une masse volumique de 1 g/cm³. Un corps flotte sur l'eau si sa masse volumique est inférieure à celle de l'eau.",
+    [
+     [
+      "m = 80 g, V = 20 cm³ : ρ =",
+      [
+       "4 g/cm³",
+       "0,25 g/cm³",
+       "100 g/cm³"
+      ],
+      0,
+      "⁦80 ÷ 20⁩."
+     ],
+     [
+      "L'huile (0,9 g/cm³) :",
+      [
+       "flotte sur l'eau",
+       "coule dans l'eau",
+       "se dissout"
+      ],
+      0,
+      "0,9 < 1."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "On identifie un matériau par sa masse volumique. Le fer a ρ ≈ 7,8 g/cm³ : un bloc de 10 cm³ pèse 78 g. La densité d'un corps est le rapport de sa masse volumique à celle de l'eau.",
+    [
+     [
+      "ρ = 7,8 g/cm³ et V = 10 cm³ : m =",
+      [
+       "78 g",
+       "0,78 g",
+       "17,8 g"
+      ],
+      0,
+      "⁦7,8 × 10⁩."
+     ],
+     [
+      "La densité n'a pas :",
+      [
+       "d'unité",
+       "de valeur",
+       "de sens"
+      ],
+      0,
+      "Rapport."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "m = ρ × V : ρ = 2, V = 5 :",
+     [
+      "10",
+      "2,5",
+      "7"
+     ],
+     0,
+     "⁦2 × 5⁩."
+    ],
+    [
+     "Un corps de ρ > 1 g/cm³ dans l'eau :",
+     [
+      "coule",
+      "flotte",
+      "s'évapore"
+     ],
+     0,
+     "Comparaison."
+    ]
+   ],
+   [
+    "Un objet de 120 g occupe 40 cm³. Calcule sa masse volumique et dis s'il flotte sur l'eau.",
+    "ρ = 3 g/cm³ ; il coule. Barème : calcul (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b8",
+  "g": "ar",
+  "t": "تلوث الوسط الطبيعي وحمايته",
+  "d": "فهم مصادر التلوث وآثاره.",
+  "lessons": [
+   [
+    "أنواع التلوث",
+    "التلوث إدخال مواد ضارة في الهواء أو الماء أو التربة. مصادره: دخان المصانع والسيارات، ورمي النفايات، والأسمدة والمبيدات الزائدة. وله آثار على الصحة والكائنات الحية.",
+    [
+     [
+      "من مصادر تلوث الهواء:",
+      [
+       "دخان المصانع",
+       "الأشجار",
+       "الأمطار النظيفة"
+      ],
+      0,
+      "مصدر."
+     ],
+     [
+      "المبيدات الزائدة تلوث:",
+      [
+       "التربة والماء",
+       "الضوء فقط",
+       "الصوت فقط"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ],
+   [
+    "حماية الوسط",
+    "نحمي الوسط بتقليل النفايات وفرزها وإعادة تدويرها، واستعمال وسائل النقل العمومي، وغرس الأشجار، وترشيد الماء والطاقة. وتسن الدولة قوانين تعاقب المخالفين.",
+    [
+     [
+      "من وسائل الحماية:",
+      [
+       "إعادة التدوير",
+       "رمي الفضلات",
+       "حرق البلاستيك"
+      ],
+      0,
+      "حل."
+     ],
+     [
+      "غرس الأشجار:",
+      [
+       "ينقي الهواء",
+       "يلوثه",
+       "لا أثر له"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "النفايات البلاستيكية:",
+     [
+      "تبقى سنين طويلة",
+      "تتحلل في يوم",
+      "غذاء"
+     ],
+     0,
+     "خطر."
+    ],
+    [
+     "المسؤولية عن البيئة:",
+     [
+      "مشتركة بين الجميع",
+      "للدولة فقط",
+      "لا أحد"
+     ],
+     0,
+     "مبدأ."
+    ]
+   ],
+   [
+    "اقترح خطة من أربع مبادرات لتقليل التلوث في حيك المدرسي.",
+    "أربع مبادرات واقعية. التنقيط: كل مبادرة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les bases de la programmation visuelle (Scratch)",
+  "d": "Écrire un petit programme à base de blocs.",
+  "lessons": [
+   [
+    "Les blocs",
+    "Dans Scratch on assemble des blocs : mouvement, apparence, son, événements, contrôle. Le bloc « quand drapeau cliqué » démarre le programme ; « répéter 10 fois » exécute une boucle ; « si… alors » teste une condition.",
+    [
+     [
+      "« répéter 10 fois » est :",
+      [
+       "une boucle",
+       "une condition",
+       "une variable"
+      ],
+      0,
+      "Contrôle."
+     ],
+     [
+      "Un bloc « si… alors » :",
+      [
+       "teste une condition",
+       "joue un son",
+       "efface le projet"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Variables et projet",
+    "Une variable mémorise une valeur (score, vie). On l'augmente avec « ajouter à score 1 ». Un projet comprend lutins, arrière-plans et scripts. On teste le programme et on le corrige.",
+    [
+     [
+      "Une variable sert à :",
+      [
+       "mémoriser une valeur",
+       "dessiner un lutin",
+       "arrêter l'ordinateur"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "On corrige un programme en :",
+      [
+       "testant et déboguant",
+       "le supprimant",
+       "l'ignorant"
+      ],
+      0,
+      "Méthode."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un lutin est :",
+     [
+      "un personnage du projet",
+      "un câble",
+      "une souris"
+     ],
+     0,
+     "Vocabulaire."
+    ],
+    [
+     "Un événement déclenche :",
+     [
+      "un script",
+      "un câble",
+      "un écran"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Décris un jeu simple où un lutin attrape des pommes avec un score (événement, boucle, variable).",
+    "Événement, boucle, variable. Barème : 2 points par notion."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b8",
+  "g": "fr",
+  "t": "Vues orthogonales, arêtes cachées et cotes d'un dessin d'objet",
+  "d": "Lire et réaliser un dessin simple.",
+  "lessons": [
+   [
+    "Les vues",
+    "Un objet est représenté par ses vues : vue de face, de dessus et de gauche, alignées selon des règles. Les arêtes visibles sont en trait continu, les arêtes cachées en pointillés.",
+    [
+     [
+      "Les arêtes cachées sont en :",
+      [
+       "pointillés",
+       "trait continu",
+       "couleur"
+      ],
+      0,
+      "Convention."
+     ],
+     [
+      "Une vue de dessus montre :",
+      [
+       "l'objet vu d'en haut",
+       "l'objet vu de côté",
+       "le prix"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "La cotation",
+    "On inscrit les dimensions en millimètres avec des lignes de cote, des flèches et des lignes d'attache. Chaque cote apparaît une seule fois et on évite de coter les arêtes cachées.",
+    [
+     [
+      "L'unité courante d'une cote :",
+      [
+       "le millimètre",
+       "le kilomètre",
+       "le litre"
+      ],
+      0,
+      "Convention."
+     ],
+     [
+      "Chaque cote est inscrite :",
+      [
+       "une seule fois",
+       "plusieurs fois",
+       "jamais"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le dessin technique doit être :",
+     [
+      "clair et normalisé",
+      "artistique",
+      "coloré"
+     ],
+     0,
+     "Qualité."
+    ],
+    [
+     "Une échelle 1:2 signifie :",
+     [
+      "l'objet est dessiné deux fois plus petit",
+      "deux fois plus grand",
+      "à taille réelle"
+     ],
+     0,
+     "Notion."
+    ]
+   ],
+   [
+    "Dessine les trois vues d'un bloc rectangulaire de 40 × 20 × 10 mm et coter chaque vue.",
+    "Trois vues alignées et cotées. Barème : vues (3), cotation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b8",
+  "g": "ar",
+  "t": "الجغرافيا: الموارد المائية والطاقة في تونس",
+  "d": "تحليل الموارد الطبيعية في تونس.",
+  "lessons": [
+   [
+    "الماء",
+    "تعاني تونس من محدودية الموارد المائية وتفاوتها بين الشمال الغني بالأمطار والجنوب الجاف. وتُخزن المياه في السدود وتُستغل الجوفية، ويستعمل أغلبها في الفلاحة. ويجب ترشيد الاستهلاك.",
+    [
+     [
+      "الشمال التونسي:",
+      [
+       "أكثر مطرًا",
+       "أقل مطرًا من الجنوب",
+       "بلا مطر"
+      ],
+      0,
+      "تفاوت."
+     ],
+     [
+      "تخزن المياه في:",
+      [
+       "السدود",
+       "الصحراء",
+       "الغابات"
+      ],
+      0,
+      "تخزين."
+     ]
+    ]
+   ],
+   [
+    "الطاقة",
+    "تعتمد تونس على الغاز والنفط لإنتاج الطاقة، وتطور الطاقات المتجددة كالشمسية والريحية. وتتجه نحو ترشيد الطاقة وتنويع المصادر لتقليل التبعية.",
+    [
+     [
+      "من الطاقات المتجددة:",
+      [
+       "الشمسية",
+       "الفحم",
+       "النفط"
+      ],
+      0,
+      "مثال."
+     ],
+     [
+      "تنويع المصادر يقلل:",
+      [
+       "التبعية",
+       "الإنتاج",
+       "الاستقلال"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الجنوب التونسي:",
+     [
+      "جاف",
+      "غني بالأنهار",
+      "غابي"
+     ],
+     0,
+     "مناخ."
+    ],
+    [
+     "ترشيد الماء:",
+     [
+      "ضرورة",
+      "ترف",
+      "ممنوع"
+     ],
+     0,
+     "أهمية."
+    ]
+   ],
+   [
+    "اقترح حلولًا لمواجهة نقص الماء في تونس مع تعليل.",
+    "ثلاثة حلول معللة. التنقيط: كل حل (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b8",
+  "g": "ar",
+  "t": "قيم الأخوة والتعاون في الإسلام",
+  "d": "تعميق الأخوة والتضامن.",
+  "lessons": [
+   [
+    "الأخوة",
+    "المؤمنون إخوة، قال تعالى: ﴿إنما المؤمنون إخوة﴾. وتظهر الأخوة في حب الخير للغير ومساعدة المحتاج والإصلاح بين المتخاصمين وستر العيوب.",
+    [
+     [
+      "المؤمنون:",
+      [
+       "إخوة",
+       "أعداء",
+       "غرباء"
+      ],
+      0,
+      "آية."
+     ],
+     [
+      "من مظاهر الأخوة:",
+      [
+       "الإصلاح بين الناس",
+       "الغيبة",
+       "الحسد"
+      ],
+      0,
+      "مظهر."
+     ]
+    ]
+   ],
+   [
+    "التعاون",
+    "أمر الله بالتعاون على الخير: ﴿وتعاونوا على البر والتقوى﴾، ونهى عن التعاون على الإثم والعدوان. والتعاون يحقق المصلحة العامة ويقوي المجتمع.",
+    [
+     [
+      "نتعاون على:",
+      [
+       "البر والتقوى",
+       "الإثم",
+       "العدوان"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "التعاون يقوي:",
+      [
+       "المجتمع",
+       "العداوة",
+       "الأنانية"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الغيبة:",
+     [
+      "محرمة",
+      "مباحة",
+      "واجبة"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "ستر العيوب:",
+     [
+      "من الأخوة",
+      "من الشر",
+      "عادة سيئة"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "اكتب ثلاثة أعمال تعاونية تقوم بها مع زملائك في المعهد.",
+    "ثلاثة أعمال. التنقيط: كل عمل (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b8",
+  "g": "ar",
+  "t": "حقوق المستهلك وحمايته",
+  "d": "معرفة حقوق المستهلك وواجباته.",
+  "lessons": [
+   [
+    "حقوق المستهلك",
+    "للمستهلك حق في المعلومة الصحيحة عن السلعة، وحق في الأمان والجودة، وحق في الاختيار، وحق في الشكوى والتعويض. وتحميه قوانين وجمعيات حماية المستهلك.",
+    [
+     [
+      "من حقوق المستهلك:",
+      [
+       "المعلومة الصحيحة",
+       "الغش",
+       "الاحتكار"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "يحمي المستهلك:",
+      [
+       "القانون والجمعيات",
+       "الصدفة",
+       "التاجر المخالف"
+      ],
+      0,
+      "حماية."
+     ]
+    ]
+   ],
+   [
+    "واجبات المستهلك",
+    "على المستهلك أن يقرأ بيانات المنتج وتاريخ صلاحيته، ويطلب الفاتورة، ويرشد استهلاكه، ويبلغ عن المخالفات. فالوعي سلاح ضد الغش.",
+    [
+     [
+      "نتأكد قبل الشراء من:",
+      [
+       "تاريخ الصلاحية",
+       "اللون فقط",
+       "الشكل فقط"
+      ],
+      0,
+      "وقاية."
+     ],
+     [
+      "نطلب الفاتورة لأنها:",
+      [
+       "دليل الشراء",
+       "ورقة بلا فائدة",
+       "ممنوعة"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الغش التجاري:",
+     [
+      "مخالفة",
+      "حق",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "ترشيد الاستهلاك:",
+     [
+      "سلوك مسؤول",
+      "بخل مذموم",
+      "ممنوع"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "اكتب شكوى موجزة من مستهلك اشترى سلعة فاسدة.",
+    "بيانات، وصف، مطلب. التنقيط: كل عنصر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b9",
+  "g": "ar",
+  "t": "الحجاج: الإقناع بالحجة والمثال",
+  "d": "تقديم حجج مقنعة.",
+  "lessons": [
+   [
+    "الأطروحة والحجة",
+    "الأطروحة رأي نسعى إلى إقناع الغير به، ونسندها بحجج: حجة المنطق، وحجة المثال، وحجة السلطة (قول عالم)، وحجة الإحصاء. ونرتب الحجج من الأقوى إلى الأضعف أو العكس.",
+    [
+     [
+      "الأطروحة هي:",
+      [
+       "الرأي المراد إثباته",
+       "الخاتمة",
+       "المثال"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "حجة السلطة تستند إلى:",
+      [
+       "قول مختص",
+       "قول مجهول",
+       "الحدس"
+      ],
+      0,
+      "نوع."
+     ]
+    ]
+   ],
+   [
+    "الروابط الحجاجية",
+    "نستعمل روابط التعليل (لأن، إذ)، والنتيجة (لذلك، إذن)، والتعارض (لكن، غير أن)، والإضافة (علاوة على ذلك). وتنظم هذه الروابط الحجاج وتجعله مقنعًا.",
+    [
+     [
+      "«لذلك» رابط:",
+      [
+       "نتيجة",
+       "تعارض",
+       "تعليل"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "«لكن» رابط:",
+      [
+       "تعارض",
+       "نتيجة",
+       "إضافة"
+      ],
+      0,
+      "نوع."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نقنع بـ:",
+     [
+      "الحجة المنظمة",
+      "الصراخ",
+      "التكرار"
+     ],
+     0,
+     "منهج."
+    ],
+    [
+     "المثال يخدم:",
+     [
+      "الحجة",
+      "الخاتمة فقط",
+      "العنوان"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "اكتب فقرة حجاجية تدافع فيها عن «فائدة القراءة الحرة» بثلاث حجج وروابط.",
+    "أطروحة وثلاث حجج وروابط. التنقيط: الأطروحة (2)، الحجج (3)، الروابط (1)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b9",
+  "g": "ar",
+  "t": "التنوع الحيوي وحمايته",
+  "d": "فهم أهمية تنوع الأنواع.",
+  "lessons": [
+   [
+    "التنوع الحيوي",
+    "التنوع الحيوي هو تعدد الأنواع الحية والمواطن البيئية والجينات. تنفرد تونس بتنوع في الغابات والسباخ والواحات والبحر، ويخدم التنوع الغذاء والدواء والتوازن.",
+    [
+     [
+      "التنوع الحيوي يعني:",
+      [
+       "تعدد الأنواع الحية",
+       "نوعًا واحدًا",
+       "غياب الحياة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "فائدته:",
+      [
+       "توازن البيئة",
+       "اختلاله",
+       "لا شيء"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ],
+   [
+    "التهديدات والحماية",
+    "تهدد التنوع الحيوي إزالة الغابات والصيد الجائر والتلوث وتغير المناخ. ونحميه بإنشاء المحميات والحدائق الوطنية وسن القوانين ونشر الوعي. وتشارك تونس في اتفاقيات دولية للحماية.",
+    [
+     [
+      "المحميات تحمي:",
+      [
+       "الأنواع المهددة",
+       "الأنواع الغازية",
+       "الأسواق"
+      ],
+      0,
+      "دور."
+     ],
+     [
+      "من التهديدات:",
+      [
+       "الصيد الجائر",
+       "غرس الأشجار",
+       "الوعي"
+      ],
+      0,
+      "خطر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "النوع المهدد بالانقراض:",
+     [
+      "قد يختفي من الأرض",
+      "كثير العدد",
+      "غير مهم"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الحماية مسؤولية:",
+     [
+      "الجميع",
+      "الحيوانات",
+      "لا أحد"
+     ],
+     0,
+     "مبدأ."
+    ]
+   ],
+   [
+    "اذكر ثلاثة أخطار تهدد التنوع الحيوي في تونس وحلًّا لكل خطر.",
+    "ثلاثة أخطار وحلول. التنقيط: كل خطر مع حل (2)."
+   ]
+  ]
  }
 ]
