@@ -114741,5 +114741,1006 @@
     "الأسباب وثلاثة حلول. التنقيط: الأسباب (3)، الحلول (3)."
    ]
   ]
+ },
+ {
+  "s": "physics",
+  "l": "b7",
+  "g": "fr",
+  "t": "La mesure des grandeurs : longueur, masse, volume",
+  "d": "Mesurer avec précision.",
+  "lessons": [
+   [
+    "Les unités",
+    "On mesure une longueur en mètres (m), une masse en kilogrammes (kg), un volume en litres (L) ou en mètres cubes (m³). 1 m = 100 cm ; 1 kg = 1 000 g ; 1 L = 1 000 mL.",
+    [
+     [
+      "1 kg =",
+      [
+       "1 000 g",
+       "100 g",
+       "10 g"
+      ],
+      0,
+      "Conversion."
+     ],
+     [
+      "1 m =",
+      [
+       "100 cm",
+       "10 cm",
+       "1 000 cm"
+      ],
+      0,
+      "Conversion."
+     ]
+    ]
+   ],
+   [
+    "Les instruments",
+    "On mesure une longueur avec une règle, une masse avec une balance, un volume de liquide avec une éprouvette graduée. On lit en plaçant l'œil à la hauteur du niveau et en estimant la précision de l'instrument.",
+    [
+     [
+      "Une éprouvette graduée mesure :",
+      [
+       "un volume de liquide",
+       "une masse",
+       "une durée"
+      ],
+      0,
+      "Instrument."
+     ],
+     [
+      "La balance mesure :",
+      [
+       "une masse",
+       "un volume",
+       "une température"
+      ],
+      0,
+      "Instrument."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "250 mL =",
+     [
+      "0,25 L",
+      "2,5 L",
+      "25 L"
+     ],
+     0,
+     "⁦250 ÷ 1000⁩."
+    ],
+    [
+     "2,5 kg =",
+     [
+      "2 500 g",
+      "250 g",
+      "25 g"
+     ],
+     0,
+     "⁦2,5 × 1000⁩."
+    ]
+   ],
+   [
+    "Convertis 3,2 m en cm, 450 g en kg et 0,6 L en mL, puis explique comment lire une éprouvette.",
+    "320 cm, 0,45 kg, 600 mL. Barème : conversions (4), lecture (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b7",
+  "g": "ar",
+  "t": "الصبر والشكر في حياة المسلم",
+  "d": "فهم قيمتي الصبر والشكر.",
+  "lessons": [
+   [
+    "الصبر",
+    "الصبر حبس النفس على الطاعة وعن المعصية وعلى المصائب. قال تعالى: ﴿إن الله مع الصابرين﴾. وهو يعين المسلم في الدراسة والعمل والمرض.",
+    [
+     [
+      "الله مع:",
+      [
+       "الصابرين",
+       "المتعجلين",
+       "الغافلين"
+      ],
+      0,
+      "آية."
+     ],
+     [
+      "الصبر يعين على:",
+      [
+       "الدراسة والعمل",
+       "الكسل",
+       "اليأس"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ],
+   [
+    "الشكر",
+    "الشكر الاعتراف بنعم الله باللسان والقلب والعمل. نشكر الله بالحمد وباستعمال النعم في الخير، ونشكر الناس على معروفهم. وقد قال تعالى: ﴿لئن شكرتم لأزيدنكم﴾.",
+    [
+     [
+      "الشكر يكون بـ:",
+      [
+       "الحمد واستعمال النعمة في الخير",
+       "الجحود",
+       "التبذير"
+      ],
+      0,
+      "صور."
+     ],
+     [
+      "﴿لئن شكرتم لأزيدنكم﴾ تعد بـ:",
+      [
+       "زيادة النعمة",
+       "نقصانها",
+       "زوالها"
+      ],
+      0,
+      "وعد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نشكر الناس لأن ذلك:",
+     [
+      "من الأخلاق الحسنة",
+      "عيب",
+      "ضعف"
+     ],
+     0,
+     "قيمة."
+    ],
+    [
+     "الصابر على الشدائد:",
+     [
+      "يؤجر",
+      "يخسر",
+      "لا شيء"
+     ],
+     0,
+     "ثواب."
+    ]
+   ],
+   [
+    "اكتب موقفًا احتجت فيه إلى الصبر وآخر شكرت فيه نعمة.",
+    "موقفان معلقان بالقيمتين. التنقيط: كل موقف (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b7",
+  "g": "ar",
+  "t": "التعاون والعمل الجماعي",
+  "d": "ممارسة العمل في فريق.",
+  "lessons": [
+   [
+    "فوائد التعاون",
+    "التعاون يختصر الوقت والجهد ويحقق نتائج أفضل من العمل الفردي. وهو يقوي الصداقة ويعلم تحمل المسؤولية واحترام الأدوار.",
+    [
+     [
+      "التعاون يحقق:",
+      [
+       "نتائج أفضل",
+       "فوضى",
+       "خلافات"
+      ],
+      0,
+      "فائدة."
+     ],
+     [
+      "في الفريق لكل واحد:",
+      [
+       "دور",
+       "لا شيء",
+       "كل الأدوار"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ],
+   [
+    "قواعد العمل الجماعي",
+    "نوزع المهام بعدل، ونستمع إلى الآراء، ونحترم الوقت، ونحل الخلاف بالحوار، ونتحمل نتيجة العمل جميعًا. ولا نتهرب من مهامنا.",
+    [
+     [
+      "نوزع المهام:",
+      [
+       "بعدل",
+       "بالقوة",
+       "عشوائيًا دائمًا"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "عند الخلاف:",
+      [
+       "نحاور",
+       "نتشاجر",
+       "ننسحب"
+      ],
+      0,
+      "سلوك."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مشروع القسم يحتاج إلى:",
+     [
+      "تعاون الجميع",
+      "جهد واحد فقط",
+      "الفوضى"
+     ],
+     0,
+     "مبدأ."
+    ],
+    [
+     "التهرب من المهام:",
+     [
+      "سلوك سلبي",
+      "إيجابي",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ]
+   ],
+   [
+    "صمم مشروعًا جماعيًا في قسمك (حملة نظافة) ووزع المهام.",
+    "هدف وتوزيع مهام. التنقيط: الهدف (2)، المهام (4)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b7",
+  "g": "ar",
+  "t": "الحضارات القديمة: وادي النيل وبلاد الرافدين",
+  "d": "التعرف على أولى الحضارات.",
+  "lessons": [
+   [
+    "الحضارة المصرية",
+    "ازدهرت الحضارة المصرية القديمة على ضفاف النيل بفضل الفيضان والزراعة. بنى المصريون الأهرامات والمعابد، واخترعوا الكتابة الهيروغليفية والتقويم، وبرعوا في الطب والهندسة.",
+    [
+     [
+      "قامت الحضارة المصرية على:",
+      [
+       "النيل",
+       "الصحراء فقط",
+       "الجبال"
+      ],
+      0,
+      "موقع."
+     ],
+     [
+      "كتبوا بـ:",
+      [
+       "الهيروغليفية",
+       "الحرف العربي",
+       "اللاتينية"
+      ],
+      0,
+      "كتابة."
+     ]
+    ]
+   ],
+   [
+    "بلاد الرافدين",
+    "قامت الحضارة السومرية والبابلية بين نهري دجلة والفرات. اخترع السومريون الكتابة المسمارية، وسن حمورابي قانونًا شهيرًا ينظم الحياة والعدل.",
+    [
+     [
+      "اشتهر حمورابي بـ:",
+      [
+       "قانونه",
+       "الأهرامات",
+       "الجزيرة"
+      ],
+      0,
+      "إنجاز."
+     ],
+     [
+      "الكتابة المسمارية من اختراع:",
+      [
+       "السومريين",
+       "اليونان",
+       "الرومان"
+      ],
+      0,
+      "حضارة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "النهران في بلاد الرافدين:",
+     [
+      "دجلة والفرات",
+      "النيل والنيجر",
+      "التايمز والسين"
+     ],
+     0,
+     "جغرافيا."
+    ],
+    [
+     "الفيضان ساعد المصريين على:",
+     [
+      "الزراعة",
+      "الصيد البحري فقط",
+      "التنقل في الجبال"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "قارن بين الحضارة المصرية وحضارة بلاد الرافدين في ثلاث نقاط.",
+    "ثلاث نقاط مقارنة. التنقيط: كل نقطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b9",
+  "g": "en",
+  "t": "Past perfect and narrating events in order",
+  "d": "Sequence past events accurately.",
+  "lessons": [
+   [
+    "Form and use",
+    "The past perfect is formed with had + past participle. We use it for an action completed before another past action: When I arrived, the film had started. She had studied before the exam.",
+    [
+     [
+      "The film ___ when I arrived.",
+      [
+       "had started",
+       "starts",
+       "will start"
+      ],
+      0,
+      "Earlier action."
+     ],
+     [
+      "The past perfect uses:",
+      [
+       "had + past participle",
+       "have + -ing",
+       "will + base"
+      ],
+      0,
+      "Form."
+     ]
+    ]
+   ],
+   [
+    "Linkers",
+    "We use before, after, when, by the time, as soon as to order events: After he had finished his homework, he went out. By the time we got there, the bus had left.",
+    [
+     [
+      "'By the time we got there, the bus ___.'",
+      [
+       "had left",
+       "leaves",
+       "will leave"
+      ],
+      0,
+      "Sequence."
+     ],
+     [
+      "'After' is followed by:",
+      [
+       "the earlier action",
+       "the later action only",
+       "a question"
+      ],
+      0,
+      "Rule."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "She was tired because she ___ all night.",
+     [
+      "had worked",
+      "works",
+      "will work"
+     ],
+     0,
+     "Cause."
+    ],
+    [
+     "Which happened first? 'He had eaten before he left.'",
+     [
+      "eating",
+      "leaving",
+      "neither"
+     ],
+     0,
+     "Order."
+    ]
+   ],
+   [
+    "Write a story of eight lines about a trip using past simple and past perfect with linkers.",
+    "Sequence, tenses, linkers. Marking: story (3), grammar (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b9",
+  "g": "fr",
+  "t": "La trigonométrie dans le triangle rectangle",
+  "d": "Utiliser sinus, cosinus et tangente.",
+  "lessons": [
+   [
+    "Définitions",
+    "Dans un triangle rectangle : sin = côté opposé ÷ hypoténuse, cos = côté adjacent ÷ hypoténuse, tan = côté opposé ÷ côté adjacent. Pour un angle de 30° avec hypoténuse 10, le côté opposé vaut 10 × sin 30° = 5.",
+    [
+     [
+      "sin 30° =",
+      [
+       "0,5",
+       "1",
+       "0,87"
+      ],
+      0,
+      "Valeur."
+     ],
+     [
+      "tan = ?",
+      [
+       "opposé ÷ adjacent",
+       "adjacent ÷ opposé",
+       "opposé × adjacent"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "Pour calculer une longueur on choisit le rapport adapté. Pour un angle de 60°, l'hypoténuse mesure 8 : le côté adjacent vaut 8 × cos 60° = 4. Pour calculer un angle on utilise les fonctions réciproques de la calculatrice.",
+    [
+     [
+      "cos 60° =",
+      [
+       "0,5",
+       "0,87",
+       "1"
+      ],
+      0,
+      "Valeur."
+     ],
+     [
+      "Hypoténuse 8, angle 60° : côté adjacent =",
+      [
+       "4",
+       "8",
+       "16"
+      ],
+      0,
+      "⁦8 × 0,5⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "sin² + cos² =",
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     0,
+     "Relation."
+    ],
+    [
+     "tan 45° =",
+     [
+      "1",
+      "0",
+      "2"
+     ],
+     0,
+     "opposé = adjacent."
+    ]
+   ],
+   [
+    "Dans un triangle ABC rectangle en A, AB = 6 et angle B = 30°. Calcule BC et AC.",
+    "BC = 6 ÷ cos 30° ≈ 6,93 ; AC = 6 tan 30° ≈ 3,46. Barème : BC (3), AC (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b9",
+  "g": "fr",
+  "t": "Le mouvement et la vitesse : cinématique simple",
+  "d": "Calculer vitesses et distances.",
+  "lessons": [
+   [
+    "La vitesse moyenne",
+    "La vitesse moyenne v = d ÷ t. Une voiture qui parcourt 150 km en 2 h roule à 75 km/h en moyenne. On convertit : 36 km/h = 10 m/s (car 36 ÷ 3,6 = 10).",
+    [
+     [
+      "d = 150 km, t = 2 h : v =",
+      [
+       "75 km/h",
+       "300 km/h",
+       "152 km/h"
+      ],
+      0,
+      "⁦150 ÷ 2⁩."
+     ],
+     [
+      "36 km/h =",
+      [
+       "10 m/s",
+       "36 m/s",
+       "3,6 m/s"
+      ],
+      0,
+      "⁦36 ÷ 3,6⁩."
+     ]
+    ]
+   ],
+   [
+    "Mouvement uniforme",
+    "Un mouvement est uniforme si la vitesse est constante : la distance est proportionnelle au temps, d = v × t. À 20 m/s pendant 5 s, d = 100 m. Le graphique distance-temps est une droite.",
+    [
+     [
+      "v = 20 m/s, t = 5 s : d =",
+      [
+       "100 m",
+       "25 m",
+       "4 m"
+      ],
+      0,
+      "⁦20 × 5⁩."
+     ],
+     [
+      "Le graphique d(t) d'un mouvement uniforme est :",
+      [
+       "une droite",
+       "une parabole",
+       "un cercle"
+      ],
+      0,
+      "Forme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "v = 90 km/h = ? m/s",
+     [
+      "25",
+      "90",
+      "324"
+     ],
+     0,
+     "⁦90 ÷ 3,6⁩."
+    ],
+    [
+     "t = d ÷ v : d = 100 m, v = 5 m/s :",
+     [
+      "20 s",
+      "500 s",
+      "0,05 s"
+     ],
+     0,
+     "⁦100 ÷ 5⁩."
+    ]
+   ],
+   [
+    "Un cycliste parcourt 45 km en 3 h. Calcule sa vitesse en km/h et en m/s.",
+    "15 km/h ≈ 4,17 m/s. Barème : vitesse (3), conversion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b9",
+  "g": "ar",
+  "t": "المناعة واللقاحات والصحة العمومية",
+  "d": "الوقاية من الأمراض المعدية.",
+  "lessons": [
+   [
+    "الأمراض المعدية",
+    "تنتقل الأمراض المعدية بالجراثيم عبر الهواء والماء والغذاء والاحتكاك. ومن الوقاية غسل اليدين والنظافة والتلقيح والبعد عن المريض عند العدوى وتعقيم الأدوات.",
+    [
+     [
+      "من الوقاية:",
+      [
+       "غسل اليدين",
+       "إهمال النظافة",
+       "تبادل الأدوات الملوثة"
+      ],
+      0,
+      "سلوك."
+     ],
+     [
+      "تنتقل العدوى عبر:",
+      [
+       "الهواء والماء والغذاء",
+       "الضوء فقط",
+       "الصوت فقط"
+      ],
+      0,
+      "طرق."
+     ]
+    ]
+   ],
+   [
+    "التلقيح",
+    "اللقاح يهيئ الجهاز المناعي لمواجهة جرثومة معينة دون إصابة بالمرض. وبرنامج التلقيح الوطني يحمي الأطفال من أمراض خطيرة ويحد من انتشارها في المجتمع.",
+    [
+     [
+      "اللقاح يحمي من:",
+      [
+       "مرض معين",
+       "كل الأمراض",
+       "الإصابات الجسدية"
+      ],
+      0,
+      "نطاق."
+     ],
+     [
+      "التلقيح الجماعي:",
+      [
+       "يحد من انتشار المرض",
+       "ينشر المرض",
+       "لا أثر له"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التعقيم يقتل:",
+     [
+      "الجراثيم",
+      "الأدوية",
+      "الأقلام"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "الصحة العمومية مسؤولية:",
+     [
+      "الجميع",
+      "الأطباء فقط",
+      "لا أحد"
+     ],
+     0,
+     "مبدأ."
+    ]
+   ],
+   [
+    "ضع حملة توعوية من أربع نقاط للوقاية من الإنفلونزا الموسمية.",
+    "أربع نقاط واقعية. التنقيط: كل نقطة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les outils et la sécurité à l'atelier",
+  "d": "Utiliser les outils en sécurité.",
+  "lessons": [
+   [
+    "Les outils",
+    "À l'atelier on utilise des outils manuels (marteau, scie, lime, tournevis, pince) et des machines (perceuse, ponceuse). Chaque outil a un usage précis : la scie coupe, la lime enlève de la matière, le tournevis visse.",
+    [
+     [
+      "La scie sert à :",
+      [
+       "couper",
+       "visser",
+       "peser"
+      ],
+      0,
+      "Usage."
+     ],
+     [
+      "La lime sert à :",
+      [
+       "enlever de la matière",
+       "chauffer",
+       "mesurer"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ],
+   [
+    "Règles de sécurité",
+    "On porte des lunettes et des gants adaptés, on attache les cheveux, on range le poste, on n'utilise un outil qu'avec l'autorisation, on signale tout accident. On ne court pas et on garde les outils en bon état.",
+    [
+     [
+      "On porte à l'atelier :",
+      [
+       "des lunettes de protection",
+       "des écouteurs",
+       "des sandales ouvertes"
+      ],
+      0,
+      "Équipement."
+     ],
+     [
+      "En cas d'accident :",
+      [
+       "on prévient le professeur",
+       "on cache",
+       "on s'enfuit"
+      ],
+      0,
+      "Réflexe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un outil abîmé :",
+     [
+      "se signale ou se remplace",
+      "s'utilise quand même",
+      "se cache"
+     ],
+     0,
+     "Règle."
+    ],
+    [
+     "Le poste de travail doit être :",
+     [
+      "rangé",
+      "encombré",
+      "désordonné"
+     ],
+     0,
+     "Règle."
+    ]
+   ],
+   [
+    "Rédige cinq règles de sécurité pour un atelier de menuiserie en collège.",
+    "Cinq règles pertinentes. Barème : 1,2 par règle."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b7",
+  "g": "fr",
+  "t": "Découvrir l'ordinateur : matériel et logiciel",
+  "d": "Distinguer matériel et logiciels.",
+  "lessons": [
+   [
+    "Le matériel",
+    "Le matériel (hardware) comprend l'unité centrale (processeur, mémoire, disque), les périphériques d'entrée (clavier, souris), de sortie (écran, imprimante) et de stockage (clé USB). Le processeur exécute les instructions.",
+    [
+     [
+      "La souris est un périphérique :",
+      [
+       "d'entrée",
+       "de sortie",
+       "de stockage"
+      ],
+      0,
+      "Type."
+     ],
+     [
+      "L'imprimante est :",
+      [
+       "de sortie",
+       "d'entrée",
+       "un logiciel"
+      ],
+      0,
+      "Type."
+     ]
+    ]
+   ],
+   [
+    "Le logiciel",
+    "Le logiciel (software) est un ensemble de programmes : le système d'exploitation (Windows, Linux, Android) gère le matériel, les applications (traitement de texte, navigateur) répondent à des besoins précis. On installe les mises à jour et un antivirus.",
+    [
+     [
+      "Le système d'exploitation :",
+      [
+       "gère le matériel",
+       "imprime les documents seulement",
+       "est un câble"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Windows est :",
+      [
+       "un système d'exploitation",
+       "un périphérique",
+       "un virus"
+      ],
+      0,
+      "Type."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La mémoire vive (RAM) :",
+     [
+      "stocke temporairement",
+      "stocke définitivement",
+      "affiche l'image"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Un antivirus protège contre :",
+     [
+      "les logiciels malveillants",
+      "la poussière",
+      "l'eau"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Classe dix éléments (clavier, écran, Word, Linux, disque dur…) en matériel ou logiciel.",
+    "Dix éléments correctement classés. Barème : 0,6 par élément."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b8",
+  "g": "ar",
+  "t": "المنادى والاستثناء",
+  "d": "إعراب المنادى والمستثنى.",
+  "lessons": [
+   [
+    "المنادى",
+    "المنادى اسم يلي أداة نداء كـ«يا». إن كان مفردًا معرفة بُني على الضم: يا طالبُ. وإن كان مضافًا نُصب: يا طالبَ العلم. وإن كان نكرة غير مقصودة نُصب: يا غافلًا انتبه.",
+    [
+     [
+      "«يا طالبَ العلم» المنادى:",
+      [
+       "مضاف منصوب",
+       "مبني على الضم",
+       "مجرور"
+      ],
+      0,
+      "إعراب."
+     ],
+     [
+      "«يا محمدُ» المنادى:",
+      [
+       "مبني على الضم",
+       "منصوب",
+       "مرفوع بالابتداء"
+      ],
+      0,
+      "إعراب."
+     ]
+    ]
+   ],
+   [
+    "الاستثناء",
+    "الاستثناء إخراج ما بعد «إلا» من حكم ما قبلها: حضر الطلاب إلا زيدًا. المستثنى منصوب في الكلام التام الموجب. ونقول: ما حضر إلا زيدٌ إذا كان الكلام ناقصًا منفيًا.",
+    [
+     [
+      "«حضر الطلاب إلا زيدًا» زيدًا:",
+      [
+       "مستثنى منصوب",
+       "فاعل",
+       "مبتدأ"
+      ],
+      0,
+      "إعراب."
+     ],
+     [
+      "أداة الاستثناء:",
+      [
+       "إلا",
+       "في",
+       "على"
+      ],
+      0,
+      "أداة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المنادى المضاف يكون:",
+     [
+      "منصوبًا",
+      "مبنيًا على الضم",
+      "مجرورًا"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "المستثنى في الكلام التام الموجب:",
+     [
+      "منصوب",
+      "مرفوع",
+      "مجرور"
+     ],
+     0,
+     "حكم."
+    ]
+   ],
+   [
+    "ألّف جملتين فيهما منادى ومستثنى وأعربهما.",
+    "جملتان وإعراب. التنقيط: كل جملة (3)."
+   ]
+  ]
  }
 ]
