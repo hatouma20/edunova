@@ -61,7 +61,7 @@ async function logout() {
 <template>
   <div class="flex min-h-screen flex-col bg-slate-50 text-slate-900" @keydown.esc="closeWithEscape">
     <a href="#content" class="sr-only focus:not-sr-only focus:p-2">{{ t('nav.skip') }}</a>
-    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur print:hidden">
+    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white lg:bg-white/95 lg:backdrop-blur print:hidden">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5">
         <RouterLink to="/" class="flex items-center gap-2 text-xl font-extrabold text-brand-700 lg:order-1">
           <span aria-hidden="true" class="grid size-9 place-items-center rounded-xl bg-brand-600 text-white">E</span>
@@ -80,7 +80,7 @@ async function logout() {
           <AppIcon :name="open ? 'close' : 'menu'" />
         </button>
 
-        <div id="site-menu" class="basis-full flex-col gap-3 pb-3 pt-2 lg:contents" :class="open ? 'flex' : 'hidden'">
+        <div id="site-menu" class="max-h-[calc(100dvh-5rem)] basis-full flex-col gap-3 overflow-y-auto pb-3 pt-2 lg:contents lg:max-h-none lg:overflow-visible" :class="open ? 'flex' : 'hidden'">
           <div class="order-2 flex flex-wrap items-center gap-3 lg:order-2 lg:ms-auto">
             <div v-if="auth.user" class="flex min-w-0 items-center gap-2 text-sm text-slate-600 lg:me-2">
               <UserAvatar :name="auth.user.full_name" size="sm" />

@@ -73,7 +73,7 @@ const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
               <div class="mt-2"><ProgressBar :value="item.completed" :max="item.lessons" :label="item.title" /></div>
               <p class="muted mt-1.5">{{ t('courses.done', { completed: item.completed, lessons: item.lessons }) }}</p>
             </div>
-            <RouterLink :to="`/courses/${item.course_id}`" class="btn-light shrink-0">{{ finished(item) ? t('dashboard.review') : t('dashboard.resume') }}</RouterLink>
+            <RouterLink :to="`/courses/${item.course_id}`" class="btn-light shrink-0">{{ finished(item) ? t('dashboard.review') : item.completed ? t('dashboard.resume') : t('dashboard.start') }}</RouterLink>
           </li>
         </ul>
       </StateBlock>

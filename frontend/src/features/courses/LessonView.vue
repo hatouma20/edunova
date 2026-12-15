@@ -124,7 +124,7 @@ function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idl
         <button class="btn self-start px-8" :disabled="action.busy.value">{{ t('courses.check') }}</button>
       </form>
 
-      <nav v-if="previous || next" class="mt-10 flex flex-wrap justify-between gap-3 border-t border-slate-200 pt-6">
+      <nav v-if="previous || next" class="mt-8 flex flex-wrap justify-between gap-3">
         <RouterLink v-if="previous" :to="`/lessons/${previous.id}`" class="btn-light">
           <span class="rotate-180 rtl:rotate-0"><AppIcon name="arrow" class="size-4" /></span>{{ t('courses.previousLesson') }}
         </RouterLink>

@@ -517,6 +517,7 @@
     "noTodo": "Nothing due right now.",
     "nextSession": "Next session",
     "noSession": "No session planned.",
-    "findTeacher": "Find a teacher"
+    "findTeacher": "Find a teacher",
+    "start": "Start"
   }
 }

@@ -517,6 +517,7 @@
     "noTodo": "Rien à rendre pour le moment.",
     "nextSession": "Prochaine séance",
     "noSession": "Aucune séance prévue.",
-    "findTeacher": "Trouver un enseignant"
+    "findTeacher": "Trouver un enseignant",
+    "start": "Commencer"
   }
 }
