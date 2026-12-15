@@ -41,6 +41,7 @@ const admin = [
   ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
   ['/admin/reports', 'reports'],
+  ['/admin/audit', 'audit'],
   ...common,
 ]
 const menus: Record<Role, string[][]> = {

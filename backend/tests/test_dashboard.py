@@ -91,3 +91,22 @@ def test_the_admin_user_list_can_be_searched(signup: Signup, admin: TestClient) 
     assert [user["full_name"] for user in by_mail["items"]] == ["Amal Trabelsi"]
     assert narrowed["total"] == 1
     assert wildcard["total"] == 0  # « % » est cherché tel quel, ce n'est pas un joker
+
+
+def test_the_activity_log_names_who_did_what_and_hides_the_address(
+    signup: Signup, admin: TestClient
+) -> None:
+    teacher, teacher_id = approved_teacher(signup, admin)
+    student = signup("student", "kid@example.com", full_name="Amal Trabelsi")
+
+    log = admin.get("/api/v1/admin/audit").json()
+
+    assert student.get("/api/v1/dashboard/admin").status_code == 403
+    assert teacher.get("/api/v1/admin/audit").status_code == 403
+    approved = [item for item in log["items"] if item["action"] == "admin.profile_approved"]
+    assert approved[0]["actor_name"] == "Admin"
+    assert approved[0]["target_name"] == "Test teacher"
+    assert teacher_id
+    assert all("ip" not in item for item in log["items"])
+    assert log["total"] >= 3
+    assert len(admin.get("/api/v1/admin/audit", params={"page_size": 2}).json()["items"]) == 2

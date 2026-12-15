@@ -26,6 +26,7 @@ from app.modules.rewards.router import router as rewards_router
 from app.modules.teachers.photos import router as photos_router
 from app.modules.teachers.router import router as teachers_router
 from app.modules.users.admin_router import router as admin_users_router
+from app.modules.users.audit_router import router as audit_router
 from app.modules.users.auth_router import router as auth_router
 from app.modules.users.email_router import router as email_router
 from app.modules.users.family_router import router as family_router
@@ -38,6 +39,7 @@ ROUTERS = (
     email_router,
     family_router,
     admin_users_router,
+    audit_router,
     catalog_router,
     teachers_router,
     photos_router,
