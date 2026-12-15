@@ -15474,5 +15474,1188 @@
     "مثال: ذهبتُ إلى مكتبةِ المدرسةِ (مكتبة: مضاف). قرأتُ كتابًا مفيدًا (مفيدًا: نعت). التنقيط: ثلاث درجات لكل جملة."
    ]
   ]
+ },
+ {
+  "s": "french",
+  "l": "b3",
+  "g": "fr",
+  "t": "Les homophones a/à et est/et",
+  "d": "Distinguer a/à et est/et en les remplaçant.",
+  "lessons": [
+   [
+    "a ou à ?",
+    "« a » est le verbe avoir (il a faim) : on peut le remplacer par « avait ». « à » est une préposition (il va à l'école) : on ne peut pas le remplacer par « avait ».",
+    [
+     [
+      "Dans « Sami a un chat », a s'écrit sans accent car :",
+      [
+       "On peut dire « avait »",
+       "C'est une préposition",
+       "Il indique un lieu"
+      ],
+      0,
+      "Sami avait un chat."
+     ],
+     [
+      "Complète : Nous allons ___ la plage.",
+      [
+       "à",
+       "a",
+       "as"
+      ],
+      0,
+      "Préposition de lieu."
+     ]
+    ]
+   ],
+   [
+    "est ou et ?",
+    "« est » est le verbe être (le ciel est bleu) : on peut le remplacer par « était ». « et » relie deux mots (du pain et du lait) : on peut le remplacer par « et puis ».",
+    [
+     [
+      "Complète : Le livre ___ sur la table.",
+      [
+       "est",
+       "et",
+       "es"
+      ],
+      0,
+      "On peut dire « était »."
+     ],
+     [
+      "Complète : Je mange du pain ___ du fromage.",
+      [
+       "et",
+       "est",
+       "ai"
+      ],
+      0,
+      "Il relie deux groupes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "a/à, est/et",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Complète : Elle ___ une poupée.",
+     [
+      "a",
+      "à",
+      "as"
+     ],
+     0,
+     "Elle avait une poupée."
+    ],
+    [
+     "Complète : Ali ___ Karim sont amis.",
+     [
+      "et",
+      "est",
+      "es"
+     ],
+     0,
+     "Il relie deux prénoms."
+    ]
+   ],
+   [
+    "Recopie en choisissant le bon mot : Mon frère (a / à) dix ans. Il (est / et) content (a / à) l'école.",
+    "Mon frère a dix ans. Il est content à l'école. Barème : 2 points par mot correct."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b4",
+  "g": "fr",
+  "t": "Le passé composé avec avoir",
+  "d": "Former le passé composé avec l'auxiliaire avoir.",
+  "lessons": [
+   [
+    "Formation",
+    "Le passé composé se forme avec l'auxiliaire avoir au présent + le participe passé : j'ai mangé, tu as fini, il a chanté, nous avons joué. Pour les verbes en -er, le participe passé finit par -é.",
+    [
+     [
+      "Passé composé de « manger » (je) :",
+      [
+       "J'ai mangé",
+       "Je mange",
+       "Je mangerai"
+      ],
+      0,
+      "avoir + participe passé."
+     ],
+     [
+      "Le participe passé de « jouer » est :",
+      [
+       "joué",
+       "jouer",
+       "jouant"
+      ],
+      0,
+      "Verbe en -er : -é."
+     ]
+    ]
+   ],
+   [
+    "Emploi",
+    "Le passé composé exprime une action terminée : Hier, j'ai fait mes devoirs. Les marqueurs de temps comme hier, ce matin, la semaine dernière l'accompagnent.",
+    [
+     [
+      "Quelle phrase est au passé composé ?",
+      [
+       "Hier, elle a chanté.",
+       "Demain, elle chantera.",
+       "Elle chante."
+      ],
+      0,
+      "a chanté."
+     ],
+     [
+      "Complète : Nous ___ regardé un film.",
+      [
+       "avons",
+       "sommes",
+       "avez"
+      ],
+      0,
+      "Auxiliaire avoir avec nous."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Passé composé",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Tu (finir) au passé composé :",
+     [
+      "as fini",
+      "finis",
+      "finiras"
+     ],
+     0,
+     "as + participe passé."
+    ],
+    [
+     "Ils (chanter) au passé composé :",
+     [
+      "ont chanté",
+      "chantent",
+      "chanteront"
+     ],
+     0,
+     "ont + participe passé."
+    ]
+   ],
+   [
+    "Mets les verbes au passé composé : Je (manger) une pomme. Nous (regarder) un film.",
+    "J'ai mangé une pomme. Nous avons regardé un film. Barème : 3 points par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b5",
+  "g": "fr",
+  "t": "Les pronoms personnels",
+  "d": "Sujets et compléments : je, tu, il, le, la, lui, leur.",
+  "lessons": [
+   [
+    "Pronoms sujets",
+    "Les pronoms personnels sujets sont : je, tu, il, elle, nous, vous, ils, elles. Ils remplacent un nom sujet : Sami joue → Il joue. Les filles chantent → Elles chantent.",
+    [
+     [
+      "Remplace « Les enfants » :",
+      [
+       "Ils",
+       "Elle",
+       "Je"
+      ],
+      0,
+      "Pluriel masculin."
+     ],
+     [
+      "Remplace « Leïla » :",
+      [
+       "Elle",
+       "Il",
+       "Nous"
+      ],
+      0,
+      "Féminin singulier."
+     ]
+    ]
+   ],
+   [
+    "Pronoms compléments",
+    "Le, la, les remplacent un complément direct : Je vois Sami → Je le vois. Lui, leur remplacent un complément indirect : Je parle à Sami → Je lui parle ; Je parle aux élèves → Je leur parle.",
+    [
+     [
+      "« Je mange la pomme » devient :",
+      [
+       "Je la mange.",
+       "Je lui mange.",
+       "Je le mange."
+      ],
+      0,
+      "pomme est féminin."
+     ],
+     [
+      "« Je parle aux voisins » devient :",
+      [
+       "Je leur parle.",
+       "Je les parle.",
+       "Je lui parle."
+      ],
+      0,
+      "Complément indirect pluriel."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Pronoms",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Nous lisons le livre » devient :",
+     [
+      "Nous le lisons.",
+      "Nous la lisons.",
+      "Nous lui lisons."
+     ],
+     0,
+     "livre est masculin."
+    ],
+    [
+     "« Elle téléphone à sa mère » devient :",
+     [
+      "Elle lui téléphone.",
+      "Elle la téléphone.",
+      "Elle leur téléphone."
+     ],
+     0,
+     "Complément indirect singulier."
+    ]
+   ],
+   [
+    "Remplace les mots soulignés par un pronom : (1) Karim regarde le match. (2) Nous écrivons à nos cousins.",
+    "(1) Il le regarde. (2) Nous leur écrivons. Barème : 3 points par réponse."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b6",
+  "g": "fr",
+  "t": "L'accord du participe passé avec être",
+  "d": "Accorder le participe passé avec le sujet.",
+  "lessons": [
+   [
+    "Règle",
+    "Avec l'auxiliaire être, le participe passé s'accorde en genre et en nombre avec le sujet : Il est parti. Elle est partie. Ils sont partis. Elles sont parties.",
+    [
+     [
+      "Complète : Elle est ___.",
+      [
+       "partie",
+       "parti",
+       "partis"
+      ],
+      0,
+      "Féminin singulier."
+     ],
+     [
+      "Complète : Ils sont ___.",
+      [
+       "arrivés",
+       "arrivé",
+       "arrivée"
+      ],
+      0,
+      "Masculin pluriel."
+     ]
+    ]
+   ],
+   [
+    "Verbes concernés",
+    "Beaucoup de verbes de mouvement et de changement se conjuguent avec être : aller, venir, arriver, partir, entrer, sortir, naître, mourir, tomber. Exemple : Les filles sont tombées.",
+    [
+     [
+      "Quel verbe se conjugue avec être ?",
+      [
+       "arriver",
+       "manger",
+       "chanter"
+      ],
+      0,
+      "Verbe de mouvement."
+     ],
+     [
+      "Complète : Mes sœurs sont ___ hier.",
+      [
+       "venues",
+       "venu",
+       "venue"
+      ],
+      0,
+      "Féminin pluriel."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Accord",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Complète : Nous (garçons) sommes ___.",
+     [
+      "sortis",
+      "sorti",
+      "sortie"
+     ],
+     0,
+     "Masculin pluriel."
+    ],
+    [
+     "Complète : Marie est ___ tôt.",
+     [
+      "arrivée",
+      "arrivé",
+      "arrivés"
+     ],
+     0,
+     "Féminin singulier."
+    ]
+   ],
+   [
+    "Accorde le participe passé : Les élèves sont (arrivé) à l'heure. Ma mère est (parti) ce matin.",
+    "arrivés ; partie. Barème : 3 points par accord."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b4",
+  "g": "en",
+  "t": "Numbers and colours",
+  "d": "Count to twenty and name colours.",
+  "lessons": [
+   [
+    "Numbers",
+    "one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+    [
+     [
+      "Which word means 7?",
+      [
+       "seven",
+       "eleven",
+       "seventeen"
+      ],
+      0,
+      "Seven is 7."
+     ],
+     [
+      "Which word means 12?",
+      [
+       "twelve",
+       "two",
+       "twenty"
+      ],
+      0,
+      "Twelve is 12."
+     ]
+    ]
+   ],
+   [
+    "Colours",
+    "red, blue, green, yellow, black, white, orange, pink, brown. We say: The sky is blue. I have a red pen.",
+    [
+     [
+      "The sky is usually:",
+      [
+       "blue",
+       "black at noon",
+       "pink always"
+      ],
+      0,
+      "On a clear day the sky is blue."
+     ],
+     [
+      "Choose the correct sentence.",
+      [
+       "I have a green bag.",
+       "I has a green bag.",
+       "I have an green bag."
+      ],
+      0,
+      "Use 'have' with I."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Numbers and colours",
+   "Answer using the lesson.",
+   [
+    [
+     "Which word means 20?",
+     [
+      "twenty",
+      "two",
+      "twelve"
+     ],
+     0,
+     "Twenty is 20."
+    ],
+    [
+     "Red and yellow make:",
+     [
+      "orange",
+      "green",
+      "purple"
+     ],
+     0,
+     "Mixing red and yellow gives orange."
+    ]
+   ],
+   [
+    "Write three sentences using a number and a colour.",
+    "Example: I have five blue pens. There are three red apples. My bag is green. Marking: 2 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b5",
+  "g": "en",
+  "t": "Family members and possessives",
+  "d": "Talk about family members and use possessive adjectives.",
+  "lessons": [
+   [
+    "Family words",
+    "mother, father, brother, sister, grandmother, grandfather, uncle, aunt, cousin. We say: This is my mother. She is a teacher.",
+    [
+     [
+      "Your father's brother is your:",
+      [
+       "uncle",
+       "cousin",
+       "grandfather"
+      ],
+      0,
+      "Uncle."
+     ],
+     [
+      "Your mother's mother is your:",
+      [
+       "grandmother",
+       "aunt",
+       "sister"
+      ],
+      0,
+      "Grandmother."
+     ]
+    ]
+   ],
+   [
+    "my, your, his, her",
+    "my = of me, your = of you, his = of him, her = of her. Example: Sami is my brother. His name is Sami. Leila is my sister. Her name is Leila.",
+    [
+     [
+      "Complete: Sami is a boy. ___ name is Sami.",
+      [
+       "His",
+       "Her",
+       "My"
+      ],
+      0,
+      "His for a boy."
+     ],
+     [
+      "Complete: Leila is a girl. ___ bag is blue.",
+      [
+       "Her",
+       "His",
+       "Your"
+      ],
+      0,
+      "Her for a girl."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Family",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: This is ___ sister. (I)",
+     [
+      "my",
+      "your",
+      "her"
+     ],
+     0,
+     "For I: my."
+    ],
+    [
+     "Complete: Karim and ___ (he) father are here.",
+     [
+      "his",
+      "her",
+      "my"
+     ],
+     0,
+     "His father."
+    ]
+   ],
+   [
+    "Write three sentences about your family.",
+    "Example: This is my mother. She is a nurse. I have one brother. Marking: 2 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b6",
+  "g": "en",
+  "t": "Comparing things: taller, bigger, better",
+  "d": "Form simple comparatives.",
+  "lessons": [
+   [
+    "Short adjectives",
+    "To compare two things, add -er to short adjectives and use than: tall → taller, small → smaller, fast → faster. Example: Sami is taller than Ali.",
+    [
+     [
+      "Comparative of 'fast':",
+      [
+       "faster",
+       "fastest",
+       "more fast"
+      ],
+      0,
+      "Add -er."
+     ],
+     [
+      "Complete: A mouse is ___ than an elephant.",
+      [
+       "smaller",
+       "small",
+       "smallest"
+      ],
+      0,
+      "Comparative with than."
+     ]
+    ]
+   ],
+   [
+    "Irregular forms",
+    "Some comparatives are irregular: good → better, bad → worse. Double the last letter after short vowel + consonant: big → bigger, hot → hotter.",
+    [
+     [
+      "Comparative of 'good':",
+      [
+       "better",
+       "gooder",
+       "best"
+      ],
+      0,
+      "Irregular."
+     ],
+     [
+      "Comparative of 'big':",
+      [
+       "bigger",
+       "biger",
+       "more big"
+      ],
+      0,
+      "Double g."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Comparatives",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: Summer is ___ than winter.",
+     [
+      "hotter",
+      "hot",
+      "hottest"
+     ],
+     0,
+     "Double t."
+    ],
+    [
+     "Complete: This book is ___ than that one. (good)",
+     [
+      "better",
+      "gooder",
+      "more good"
+     ],
+     0,
+     "Irregular comparative."
+    ]
+   ],
+   [
+    "Compare two objects or people using three sentences with -er and than.",
+    "Example: My bag is bigger than your bag. Sami is taller than Ali. This book is better than that one. Marking: 2 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b1",
+  "g": "ar",
+  "t": "الحيوانات وغذاؤها",
+  "d": "ماذا تأكل الحيوانات؟",
+  "lessons": [
+   [
+    "آكلات الأعشاب واللحوم",
+    "بعض الحيوانات تأكل الأعشاب مثل الخروف والبقرة، وبعضها يأكل اللحم مثل الأسد، وبعضها يأكل النباتات واللحوم معًا مثل الدب.",
+    [
+     [
+      "الخروف يأكل:",
+      [
+       "الأعشاب",
+       "اللحم فقط",
+       "الحجارة"
+      ],
+      0,
+      "هو حيوان عاشب."
+     ],
+     [
+      "الأسد يأكل:",
+      [
+       "اللحم",
+       "العشب",
+       "الحبوب فقط"
+      ],
+      0,
+      "هو لاحم."
+     ]
+    ]
+   ],
+   [
+    "غذاء الطيور",
+    "الدجاجة تأكل الحبوب والديدان، والنسر يأكل اللحم، والعصفور يأكل الحبوب والحشرات.",
+    [
+     [
+      "الدجاجة تأكل:",
+      [
+       "الحبوب",
+       "الأخشاب",
+       "الحجارة"
+      ],
+      0,
+      "الحبوب غذاء الطيور."
+     ],
+     [
+      "النسر يأكل:",
+      [
+       "اللحم",
+       "العشب",
+       "الحليب"
+      ],
+      0,
+      "هو طائر لاحم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الغذاء",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحيوان الذي يأكل العشب هو:",
+     [
+      "البقرة",
+      "الأسد",
+      "الذئب"
+     ],
+     0,
+     "البقرة عاشبة."
+    ],
+    [
+     "حيوان يأكل اللحم:",
+     [
+      "الذئب",
+      "الخروف",
+      "الأرنب"
+     ],
+     0,
+     "الذئب لاحم."
+    ]
+   ],
+   [
+    "اذكر حيوانًا يأكل العشب وحيوانًا يأكل اللحم.",
+    "عاشب: الخروف أو البقرة. لاحم: الأسد أو الذئب. التنقيط: ثلاث درجات لكل حيوان."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b2",
+  "g": "ar",
+  "t": "الهواء حولنا",
+  "d": "الهواء موجود حولنا ونحتاجه للتنفس.",
+  "lessons": [
+   [
+    "وجود الهواء",
+    "الهواء حولنا في كل مكان، لكننا لا نراه. نشعر به حين تهب الريح، وننفخ به البالون فيمتلئ. الهواء يشغل مكانًا.",
+    [
+     [
+      "الهواء:",
+      [
+       "موجود حولنا وإن لم نره",
+       "غير موجود",
+       "لا يشغل مكانًا"
+      ],
+      0,
+      "نحسه في الريح."
+     ],
+     [
+      "البالون المنفوخ ممتلئ بـ:",
+      [
+       "الهواء",
+       "الماء",
+       "الرمل"
+      ],
+      0,
+      "نفخنا فيه."
+     ]
+    ]
+   ],
+   [
+    "فوائد الهواء",
+    "نحتاج إلى الهواء لنتنفس. وتحتاجه النباتات والحيوانات أيضًا. لذلك نحافظ على نقائه ولا نحرق القمامة.",
+    [
+     [
+      "نحتاج الهواء من أجل:",
+      [
+       "التنفس",
+       "الأكل",
+       "الكتابة"
+      ],
+      0,
+      "ضروري للحياة."
+     ],
+     [
+      "نحافظ على نقاء الهواء بـ:",
+      [
+       "عدم حرق القمامة",
+       "رمي الدخان",
+       "حرق الغابات"
+      ],
+      0,
+      "الدخان يلوّثه."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الهواء",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نشعر بالهواء حين:",
+     [
+      "تهب الريح",
+      "ندفع الماء",
+      "نأكل الخبز"
+     ],
+     0,
+     "نحس بحركته."
+    ],
+    [
+     "إذا لم نتنفس الهواء:",
+     [
+      "لا نستطيع العيش",
+      "نعيش أطول",
+      "نصبح أقوى"
+     ],
+     0,
+     "هو ضروري."
+    ]
+   ],
+   [
+    "اذكر تجربة بسيطة تبيّن أن الهواء موجود.",
+    "ننفخ بالونًا فيمتلئ بالهواء، أو نحرّك مروحة ورقية فنشعر بالهواء. التنقيط: التجربة (4)، الاستنتاج (2)."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b3",
+  "g": "ar",
+  "t": "الهيكل العظمي والعضلات",
+  "d": "وظيفة العظام والعضلات في الحركة.",
+  "lessons": [
+   [
+    "الهيكل العظمي",
+    "الهيكل العظمي مجموع العظام: الجمجمة والعمود الفقري والأضلاع وعظام الأطراف. يحمي الأعضاء ويسند الجسم، ومنه القفص الصدري الذي يحمي القلب والرئتين.",
+    [
+     [
+      "الجمجمة تحمي:",
+      [
+       "الدماغ",
+       "المعدة",
+       "الرجل"
+      ],
+      0,
+      "عظام الرأس."
+     ],
+     [
+      "القفص الصدري يحمي:",
+      [
+       "القلب والرئتين",
+       "الكبد فقط",
+       "اليد"
+      ],
+      0,
+      "الأضلاع تحيط بهما."
+     ]
+    ]
+   ],
+   [
+    "العضلات والحركة",
+    "تتحرك العظام بفضل العضلات التي تنقبض وتنبسط. وعند ثني الذراع تنقبض عضلة وتنبسط أخرى. وممارسة الرياضة تقوّي العضلات.",
+    [
+     [
+      "تتحرك العظام بفضل:",
+      [
+       "العضلات",
+       "الشعر",
+       "الأسنان"
+      ],
+      0,
+      "العضلات تشدها."
+     ],
+     [
+      "ممارسة الرياضة:",
+      [
+       "تقوّي العضلات",
+       "تضعفها",
+       "لا تؤثر"
+      ],
+      0,
+      "تنمّي القوة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحركة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العمود الفقري:",
+     [
+      "يسند الجسم",
+      "يحرّك العين فقط",
+      "يهضم الطعام"
+     ],
+     0,
+     "هو محور الجسم."
+    ],
+    [
+     "عند ثني الذراع:",
+     [
+      "تنقبض عضلة وتنبسط أخرى",
+      "لا يتحرك شيء",
+      "تتوقف كل العضلات"
+     ],
+     0,
+     "تعمل العضلات معًا."
+    ]
+   ],
+   [
+    "اذكر وظيفتين للهيكل العظمي ووظيفة للعضلات.",
+    "الهيكل: يسند الجسم ويحمي الأعضاء. العضلات: تحرّك العظام. التنقيط: درجتان لكل وظيفة."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b4",
+  "g": "ar",
+  "t": "المواد الناقلة والعازلة للحرارة",
+  "d": "الفرق بين المواد الناقلة والعازلة.",
+  "lessons": [
+   [
+    "الحرارة تنتقل",
+    "الحرارة تنتقل من الجسم الساخن إلى الجسم البارد. نضع ملعقة معدنية في كأس ساخن فتسخن بسرعة. المعادن ناقلة جيدة للحرارة.",
+    [
+     [
+      "الحرارة تنتقل من الجسم:",
+      [
+       "الساخن إلى البارد",
+       "البارد إلى الساخن",
+       "لا تنتقل"
+      ],
+      0,
+      "تبحث عن التوازن."
+     ],
+     [
+      "المعادن:",
+      [
+       "ناقلة جيدة للحرارة",
+       "عازلة",
+       "لا تتأثر"
+      ],
+      0,
+      "تسخن بسرعة."
+     ]
+    ]
+   ],
+   [
+    "المواد العازلة",
+    "الخشب والبلاستيك والصوف عازلة للحرارة. لذلك نصنع مقابض الأواني من الخشب أو البلاستيك ونلبس الصوف في الشتاء.",
+    [
+     [
+      "نصنع مقبض الإناء من الخشب لأنه:",
+      [
+       "عازل للحرارة",
+       "ناقل للحرارة",
+       "ثقيل جدًّا"
+      ],
+      0,
+      "لا نحترق به."
+     ],
+     [
+      "الصوف يحفظ حرارة الجسم لأنه:",
+      [
+       "عازل",
+       "ناقل جيد",
+       "معدن"
+      ],
+      0,
+      "يمنع خروجها."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحرارة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مادة عازلة للحرارة:",
+     [
+      "الخشب",
+      "النحاس",
+      "الحديد"
+     ],
+     0,
+     "لا تنقل الحرارة بسرعة."
+    ],
+    [
+     "نستعمل المعدن في قاع الأواني لأنه:",
+     [
+      "ينقل الحرارة جيدًا",
+      "يعزل الحرارة",
+      "خفيف"
+     ],
+     0,
+     "الطبخ يحتاج انتقال الحرارة."
+    ]
+   ],
+   [
+    "لماذا نغطي أيدينا بقفاز من القماش عند حمل إناء ساخن؟",
+    "لأن القماش مادة عازلة للحرارة فلا تنتقل الحرارة إلى اليد. التنقيط: السبب (3)، ذكر العازل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b5",
+  "g": "ar",
+  "t": "القمر وأطواره",
+  "d": "حركة القمر وأطواره خلال الشهر.",
+  "lessons": [
+   [
+    "القمر",
+    "القمر يدور حول الأرض دورة كاملة في نحو شهر. ولا يصدر ضوءًا من ذاته، بل يعكس ضوء الشمس. وفي كل ليلة نرى منه جزءًا مختلفًا.",
+    [
+     [
+      "القمر يدور حول:",
+      [
+       "الأرض",
+       "الشمس مباشرة فقط",
+       "نفسه فقط"
+      ],
+      0,
+      "هو تابع للأرض."
+     ],
+     [
+      "ضوء القمر مصدره:",
+      [
+       "الشمس",
+       "ذاته",
+       "النجوم القريبة"
+      ],
+      0,
+      "يعكس ضوء الشمس."
+     ]
+    ]
+   ],
+   [
+    "الأطوار",
+    "تتغير صورة القمر في السماء خلال الشهر: هلال، ثم تربيع أول، ثم بدر (قمر كامل)، ثم يعود فيصغر حتى يختفي. هذه تسمى أطوار القمر.",
+    [
+     [
+      "القمر الكامل يسمى:",
+      [
+       "البدر",
+       "الهلال",
+       "المحاق"
+      ],
+      0,
+      "الطور المضيء كله."
+     ],
+     [
+      "تتكرر أطوار القمر كل:",
+      [
+       "نحو شهر",
+       "يوم واحد",
+       "سنة"
+      ],
+      0,
+      "دورة القمر حول الأرض."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "القمر",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "لماذا يبدو القمر مضيئًا؟",
+     [
+      "لأنه يعكس ضوء الشمس",
+      "لأنه يشتعل",
+      "لأنه نجم"
+     ],
+     0,
+     "ليس مصدر ضوء."
+    ],
+    [
+     "طور الهلال هو:",
+     [
+      "جزء صغير مضيء من القمر",
+      "قمر مكتمل",
+      "قمر غير مرئي"
+     ],
+     0,
+     "شكل منحنٍ."
+    ]
+   ],
+   [
+    "فسّر لماذا تتغير صورة القمر خلال الشهر.",
+    "لأن القمر يدور حول الأرض فنرى كل ليلة جزءًا مختلفًا من نصفه المضاء بالشمس. التنقيط: الدوران (3)، الجزء المضاء (3)."
+   ]
+  ]
+ },
+ {
+  "s": "science_awakening",
+  "l": "b6",
+  "g": "ar",
+  "t": "السلسلة الغذائية",
+  "d": "العلاقات الغذائية بين الكائنات الحية.",
+  "lessons": [
+   [
+    "المنتجات والمستهلكات",
+    "النباتات الخضراء تصنع غذاءها فتسمى منتجات. والحيوانات تأكل النباتات أو حيوانات أخرى فتسمى مستهلكات. مثال: عشب ← جرادة ← ضفدع ← ثعبان.",
+    [
+     [
+      "النبات الأخضر:",
+      [
+       "يصنع غذاءه",
+       "يأكل اللحم",
+       "لا يحتاج الضوء"
+      ],
+      0,
+      "ينتج غذاءه بالضوء."
+     ],
+     [
+      "الجرادة في السلسلة أعلاه:",
+      [
+       "مستهلك",
+       "منتج",
+       "ماء"
+      ],
+      0,
+      "تأكل العشب."
+     ]
+    ]
+   ],
+   [
+    "توازن السلسلة",
+    "كل كائن في السلسلة مهم. إذا اختفت الضفادع كثرت الحشرات ونقص غذاء الثعابين. لذلك نحافظ على الكائنات الحية.",
+    [
+     [
+      "إذا اختفى كائن من السلسلة:",
+      [
+       "يختل التوازن",
+       "لا شيء يتغير",
+       "تكثر الشمس"
+      ],
+      0,
+      "السلسلة مترابطة."
+     ],
+     [
+      "السهم في السلسلة الغذائية يدل على:",
+      [
+       "من يأكل من",
+       "اتجاه الريح",
+       "المسافة"
+      ],
+      0,
+      "ننتقل من المأكول إلى الآكل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "السلسلة الغذائية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أول حلقة في السلسلة الغذائية غالبًا:",
+     [
+      "نبات",
+      "ثعبان",
+      "نسر"
+     ],
+     0,
+     "تبدأ بالمنتج."
+    ],
+    [
+     "حيوان يأكل النباتات يسمى:",
+     [
+      "عاشبًا",
+      "لاحمًا",
+      "منتجًا"
+     ],
+     0,
+     "يتغذى بالعشب."
+    ]
+   ],
+   [
+    "اكتب سلسلة غذائية من أربع حلقات واذكر المنتج فيها.",
+    "مثال: عشب ← أرنب ← ثعلب ← نسر. المنتج: العشب. التنقيط: السلسلة (4)، المنتج (2)."
+   ]
+  ]
  }
 ]
