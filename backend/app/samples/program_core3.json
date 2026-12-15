@@ -100703,5 +100703,1293 @@
     "ثلاثة سلوكات. التنقيط: كل سلوك (2)."
    ]
   ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "f": "letters",
+  "g": "ar",
+  "t": "قراءة الوثائق التاريخية والخرائط",
+  "d": "تعلم منهج تحليل الوثيقة والخريطة.",
+  "lessons": [
+   [
+    "تحليل وثيقة",
+    "لتحليل وثيقة تاريخية نحدد نوعها ومؤلفها وتاريخها والغرض منها، ثم نستخرج أفكارها الرئيسة ونقارنها بوثائق أخرى. ونتحقق من موضوعيتها ونميز الرأي من الواقعة.",
+    [
+     [
+      "نبدأ تحليل الوثيقة بتحديد:",
+      [
+       "نوعها ومؤلفها وتاريخها",
+       "لونها",
+       "حجمها"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "نميز بين:",
+      [
+       "الرأي والواقعة",
+       "الورق والحبر",
+       "الصفحة والغلاف"
+      ],
+      0,
+      "نقد."
+     ]
+    ]
+   ],
+   [
+    "قراءة الخريطة",
+    "نقرأ الخريطة بالعنوان والمفتاح والمقياس والاتجاهات. وتفيد الخرائط في معرفة التوزيع السكاني والموارد والحدود وتحولاتها عبر الزمن.",
+    [
+     [
+      "مفتاح الخريطة يشرح:",
+      [
+       "الرموز",
+       "اللون فقط",
+       "الورق"
+      ],
+      0,
+      "أداة."
+     ],
+     [
+      "المقياس يبين:",
+      [
+       "النسبة بين الخريطة والواقع",
+       "عدد الصفحات",
+       "العنوان"
+      ],
+      0,
+      "أداة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نقارن الوثائق لـ:",
+     [
+      "التحقق وتنويع المصادر",
+      "الحذف",
+      "التجاهل"
+     ],
+     0,
+     "سبب."
+    ],
+    [
+     "الخريطة التاريخية تبين:",
+     [
+      "تحول الحدود عبر الزمن",
+      "الطقس اليوم",
+      "الأسعار"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اشرح بخطوات كيف تحلل وثيقة تاريخية قصيرة.",
+    "خمس خطوات منهجية. التنقيط: كل خطوة (1,2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "f": "letters",
+  "g": "ar",
+  "t": "الشعر الجاهلي: المعلقات وخصائصها",
+  "d": "التعرف على الشعر العربي القديم.",
+  "lessons": [
+   [
+    "المعلقات",
+    "المعلقات قصائد طويلة من أجود الشعر الجاهلي، سُميت بذلك لأنها عُلّقت كما قيل على الكعبة. من أصحابها امرؤ القيس وطرفة وزهير وعنترة. تبدأ بالوقوف على الأطلال والنسيب.",
+    [
+     [
+      "من أصحاب المعلقات:",
+      [
+       "امرؤ القيس",
+       "المتنبي",
+       "شوقي"
+      ],
+      0,
+      "شاعر جاهلي."
+     ],
+     [
+      "تبدأ المعلقة غالبًا بـ:",
+      [
+       "الوقوف على الأطلال",
+       "الخاتمة",
+       "الحكمة فقط"
+      ],
+      0,
+      "مطلع."
+     ]
+    ]
+   ],
+   [
+    "الخصائص الفنية",
+    "تتميز لغة الجاهليين بالقوة والجزالة واستمداد الصور من الصحراء. ومن أغراضهم الفخر والحماسة والوصف والغزل والحكمة. والقصيدة موحدة الوزن والقافية.",
+    [
+     [
+      "تتميز لغتهم بـ:",
+      [
+       "الجزالة",
+       "الركاكة",
+       "العامية"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "من أغراضهم:",
+      [
+       "الفخر والحماسة",
+       "الإعلان",
+       "الأخبار"
+      ],
+      0,
+      "غرض."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "القصيدة الجاهلية موحدة:",
+     [
+      "الوزن والقافية",
+      "اللون",
+      "العنوان"
+     ],
+     0,
+     "بناء."
+    ],
+    [
+     "الصور مستمدة من:",
+     [
+      "البيئة الصحراوية",
+      "المصانع",
+      "الفضاء"
+     ],
+     0,
+     "مصدر."
+    ]
+   ],
+   [
+    "اذكر غرضين من أغراض الشعر الجاهلي وبيت شعر أو معنى يمثل كل غرض.",
+    "غرضان وتمثيل. التنقيط: كل غرض (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "f": "letters",
+  "g": "fr",
+  "t": "La poésie lyrique et le romantisme",
+  "d": "Analyser un poème romantique.",
+  "lessons": [
+   [
+    "Le lyrisme",
+    "La poésie lyrique exprime les sentiments personnels du poète : amour, mélancolie, nostalgie. Le romantisme (Lamartine, Hugo, Musset) célèbre la nature et le « moi ».",
+    [
+     [
+      "La poésie lyrique exprime :",
+      [
+       "les sentiments du poète",
+       "des lois",
+       "des recettes"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Un poète romantique :",
+      [
+       "Lamartine",
+       "Molière",
+       "Voltaire"
+      ],
+      0,
+      "Auteur."
+     ]
+    ]
+   ],
+   [
+    "Procédés",
+    "On étudie les rimes, les vers (alexandrin à 12 syllabes), les images (métaphores, comparaisons) et le champ lexical des sentiments. La nature est souvent un miroir de l'âme.",
+    [
+     [
+      "L'alexandrin compte :",
+      [
+       "12 syllabes",
+       "8 syllabes",
+       "6 syllabes"
+      ],
+      0,
+      "Mesure."
+     ],
+     [
+      "La nature est souvent :",
+      [
+       "le miroir de l'âme",
+       "un ennemi",
+       "un décor sans rôle"
+      ],
+      0,
+      "Romantisme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une métaphore :",
+     [
+      "compare sans outil",
+      "utilise toujours comme",
+      "décrit un calcul"
+     ],
+     0,
+     "Figure."
+    ],
+    [
+     "Le « moi » est :",
+     [
+      "l'expression de la subjectivité",
+      "un objet",
+      "une loi"
+     ],
+     0,
+     "Notion."
+    ]
+   ],
+   [
+    "Relève trois procédés lyriques dans un poème de ton choix et commente leur effet.",
+    "Trois procédés commentés. Barème : 2 points chacun."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "f": "letters",
+  "g": "en",
+  "t": "Reading and analysing a short story",
+  "d": "Understand plot, character and theme.",
+  "lessons": [
+   [
+    "Story elements",
+    "A short story has characters, setting, plot and theme. The plot follows exposition, rising action, climax, falling action and resolution. The theme is the central idea, such as friendship or courage.",
+    [
+     [
+      "The climax is:",
+      [
+       "the turning point",
+       "the title",
+       "the last word"
+      ],
+      0,
+      "Plot element."
+     ],
+     [
+      "The theme is:",
+      [
+       "the central idea",
+       "the author's name",
+       "a character"
+      ],
+      0,
+      "Definition."
+     ]
+    ]
+   ],
+   [
+    "Analysing characters",
+    "We analyse characters through what they say, do and think, and what others say about them. A round character develops; a flat character does not. We support our views with quotations.",
+    [
+     [
+      "A round character:",
+      [
+       "develops",
+       "never changes",
+       "has no name"
+      ],
+      0,
+      "Definition."
+     ],
+     [
+      "We support our opinion with:",
+      [
+       "quotations",
+       "guesses only",
+       "nothing"
+      ],
+      0,
+      "Evidence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "The setting is:",
+     [
+      "time and place",
+      "the ending",
+      "a theme"
+     ],
+     0,
+     "Element."
+    ],
+    [
+     "The resolution:",
+     [
+      "ends the conflict",
+      "starts the story",
+      "introduces characters"
+     ],
+     0,
+     "Plot."
+    ]
+   ],
+   [
+    "Summarise a short story you have read in 8 lines and state its theme.",
+    "Plot, characters, theme. Marking: plot (3), characters (2), theme (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Les vecteurs et la colinéarité",
+  "d": "Utiliser les vecteurs dans le plan.",
+  "lessons": [
+   [
+    "Les vecteurs",
+    "Un vecteur est défini par une direction, un sens et une norme. Avec A(1 ; 2) et B(4 ; 6), AB a pour coordonnées (3 ; 4) et sa norme est 5. Deux vecteurs égaux ont mêmes coordonnées.",
+    [
+     [
+      "A(1 ; 2), B(4 ; 6) : AB =",
+      [
+       "(3 ; 4)",
+       "(5 ; 8)",
+       "(−3 ; −4)"
+      ],
+      0,
+      "⁦4 − 1 ; 6 − 2⁩."
+     ],
+     [
+      "La norme de (3 ; 4) est :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√(9 + 16)⁩."
+     ]
+    ]
+   ],
+   [
+    "Colinéarité",
+    "Deux vecteurs (a ; b) et (c ; d) sont colinéaires si a × d = b × c. Les points A, B, C sont alignés si AB et AC sont colinéaires. (2 ; 4) et (1 ; 2) sont colinéaires.",
+    [
+     [
+      "(2 ; 4) et (1 ; 2) sont :",
+      [
+       "colinéaires",
+       "orthogonaux",
+       "égaux"
+      ],
+      0,
+      "⁦2 × 2 = 4 × 1⁩."
+     ],
+     [
+      "A, B, C alignés signifie :",
+      [
+       "AB et AC colinéaires",
+       "AB = AC",
+       "AB ⟂ AC"
+      ],
+      0,
+      "Caractérisation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "(3 ; 6) et (1 ; k) colinéaires : k =",
+     [
+      "2",
+      "3",
+      "6"
+     ],
+     0,
+     "⁦3 k = 6⁩."
+    ],
+    [
+     "Le vecteur nul a pour norme :",
+     [
+      "0",
+      "1",
+      "−1"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Montre que A(0 ; 1), B(2 ; 5), C(3 ; 7) sont alignés.",
+    "AB(2 ; 4), AC(3 ; 6) : 2 × 6 = 4 × 3. Barème : vecteurs (3), colinéarité (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Les lentilles minces et la formation des images",
+  "d": "Comprendre convergence et image réelle.",
+  "lessons": [
+   [
+    "Les lentilles",
+    "Une lentille convergente rassemble la lumière en un foyer ; une lentille divergente l'écarte. La vergence C = 1 ÷ f (en dioptries) avec f en mètres : f = 0,25 m donne C = 4 δ.",
+    [
+     [
+      "f = 0,5 m : C =",
+      [
+       "2 δ",
+       "0,5 δ",
+       "5 δ"
+      ],
+      0,
+      "⁦1 ÷ 0,5⁩."
+     ],
+     [
+      "Une lentille convergente :",
+      [
+       "rassemble la lumière",
+       "l'écarte toujours",
+       "l'arrête"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Formation d'une image",
+    "Un objet placé au-delà de 2f d'une lentille convergente donne une image réelle, renversée et plus petite. Entre f et 2f l'image est réelle et agrandie. En deçà de f elle est virtuelle et droite (loupe).",
+    [
+     [
+      "La loupe donne une image :",
+      [
+       "virtuelle et droite",
+       "réelle et renversée",
+       "invisible"
+      ],
+      0,
+      "Objet en deçà de f."
+     ],
+     [
+      "Objet au-delà de 2f :",
+      [
+       "image plus petite",
+       "image plus grande",
+       "pas d'image"
+      ],
+      0,
+      "Cas."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'appareil photo utilise :",
+     [
+      "une lentille convergente",
+      "un miroir plan seulement",
+      "une lampe"
+     ],
+     0,
+     "Application."
+    ],
+    [
+     "C = 5 δ : f =",
+     [
+      "0,2 m",
+      "5 m",
+      "2 m"
+     ],
+     0,
+     "⁦1 ÷ 5⁩."
+    ]
+   ],
+   [
+    "Une lentille a une distance focale de 20 cm. Calcule sa vergence et décris l'image d'un objet placé à 50 cm.",
+    "C = 5 δ ; image réelle, renversée, plus petite. Barème : vergence (3), image (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Variations en pourcentage et intérêt simple d'un placement",
+  "d": "Calculer variations et intérêts.",
+  "lessons": [
+   [
+    "Pourcentages",
+    "Calculer p % d'un nombre N : N × p ÷ 100. Une hausse de 20 % multiplie par 1,2 ; une baisse de 20 % multiplie par 0,8. 20 % de 150 = 30.",
+    [
+     [
+      "10 % de 250 =",
+      [
+       "25",
+       "10",
+       "2,5"
+      ],
+      0,
+      "⁦250 ÷ 10⁩."
+     ],
+     [
+      "Hausse de 50 % de 40 :",
+      [
+       "60",
+       "20",
+       "45"
+      ],
+      0,
+      "⁦40 × 1,5⁩."
+     ]
+    ]
+   ],
+   [
+    "Intérêts simples",
+    "L'intérêt simple I = C × t × n ÷ 100, avec C le capital, t le taux et n le nombre d'années. Un capital de 1 000 dinars à 5 % pendant 2 ans rapporte 100 dinars.",
+    [
+     [
+      "C = 2 000, t = 4 %, n = 1 : I =",
+      [
+       "80",
+       "800",
+       "40"
+      ],
+      0,
+      "⁦2000 × 4 ÷ 100⁩."
+     ],
+     [
+      "Le capital final est :",
+      [
+       "capital + intérêts",
+       "capital − intérêts",
+       "intérêts seulement"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Baisse de 25 % de 80 :",
+     [
+      "60",
+      "20",
+      "100"
+     ],
+     0,
+     "⁦80 × 0,75⁩."
+    ],
+    [
+     "Un taux de 5 % signifie :",
+     [
+      "5 pour 100",
+      "5 pour 5",
+      "100 pour 5"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Un commerçant place 3 000 dinars à 6 % pendant 3 ans à intérêts simples. Calcule l'intérêt et le capital final.",
+    "I = 540 ; capital final 3 540. Barème : intérêt (3), capital (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "L'organisation d'une entreprise de services",
+  "d": "Comprendre fonctions et circulation de l'information.",
+  "lessons": [
+   [
+    "Les fonctions",
+    "Une entreprise de services (agence, restaurant, transport) organise ses fonctions : commerciale (vente, accueil), administrative (comptabilité, gestion), humaine (personnel) et logistique. Chaque service a un responsable.",
+    [
+     [
+      "La fonction commerciale s'occupe de :",
+      [
+       "la vente et l'accueil",
+       "la fabrication",
+       "le recrutement seulement"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "La comptabilité relève de la fonction :",
+      [
+       "administrative",
+       "commerciale",
+       "sportive"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "La qualité de service",
+    "La satisfaction du client dépend de l'accueil, du délai, du prix et de la fiabilité. L'entreprise mesure la qualité par des enquêtes et traite les réclamations rapidement.",
+    [
+     [
+      "Pour mesurer la qualité :",
+      [
+       "une enquête de satisfaction",
+       "le hasard",
+       "le silence"
+      ],
+      0,
+      "Outil."
+     ],
+     [
+      "Une réclamation doit être :",
+      [
+       "traitée rapidement",
+       "ignorée",
+       "cachée"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un organigramme montre :",
+     [
+      "la structure hiérarchique",
+      "le bénéfice",
+      "le stock"
+     ],
+     0,
+     "Outil."
+    ],
+    [
+     "Le client est :",
+     [
+      "au centre de l'activité",
+      "secondaire",
+      "inutile"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Dessine l'organigramme d'une agence de voyage de 6 employés et décris deux fonctions.",
+    "Organigramme cohérent et deux fonctions. Barème : organigramme (3), fonctions (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "La statique : équilibre d'un solide sous trois forces",
+  "d": "Appliquer les conditions d'équilibre.",
+  "lessons": [
+   [
+    "Équilibre sous deux forces",
+    "Un solide soumis à deux forces est en équilibre si elles ont la même droite d'action, des sens contraires et des valeurs égales. Un objet suspendu à un fil : poids et tension s'équilibrent.",
+    [
+     [
+      "Deux forces en équilibre ont :",
+      [
+       "des valeurs égales et des sens contraires",
+       "le même sens",
+       "des valeurs différentes"
+      ],
+      0,
+      "Condition."
+     ],
+     [
+      "Objet suspendu à un fil : tension =",
+      [
+       "poids",
+       "zéro",
+       "double du poids"
+      ],
+      0,
+      "Équilibre."
+     ]
+    ]
+   ],
+   [
+    "Équilibre sous trois forces",
+    "Trois forces non parallèles s'équilibrent si leurs droites d'action sont concourantes et si la somme vectorielle est nulle (dynamique fermé). On les représente par un triangle de forces.",
+    [
+     [
+      "Pour trois forces on trace :",
+      [
+       "un triangle fermé",
+       "un cercle",
+       "un rectangle"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Leurs droites d'action sont :",
+      [
+       "concourantes",
+       "parallèles seulement",
+       "sans lien"
+      ],
+      0,
+      "Condition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un solide à l'équilibre :",
+     [
+      "ΣF = 0",
+      "ΣF > 0",
+      "ΣF < 0"
+     ],
+     0,
+     "Condition."
+    ],
+    [
+     "Poids de 5 kg (g = 10) :",
+     [
+      "50 N",
+      "5 N",
+      "15 N"
+     ],
+     0,
+     "⁦5 × 10⁩."
+    ]
+   ],
+   [
+    "Un lustre de 6 kg est suspendu par deux câbles symétriques. Écris les conditions d'équilibre et calcule le poids.",
+    "P = 60 N ; somme des tensions verticales = 60 N. Barème : conditions (3), poids (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "La cotation fonctionnelle et les tolérances",
+  "d": "Lire et appliquer les tolérances sur un dessin.",
+  "lessons": [
+   [
+    "La cotation",
+    "Un dessin technique porte des cotes (dimensions) pour définir une pièce. La cotation fonctionnelle ne garde que les cotes qui assurent la fonction (un ajustement par exemple). Une pièce de 20 mm peut tolérer ± 0,1 mm.",
+    [
+     [
+      "Une cote indique :",
+      [
+       "une dimension",
+       "une couleur",
+       "un prix"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "20 ± 0,1 signifie :",
+      [
+       "entre 19,9 et 20,1",
+       "exactement 20,1",
+       "entre 0 et 20"
+      ],
+      0,
+      "Intervalle."
+     ]
+    ]
+   ],
+   [
+    "Ajustements",
+    "Un ajustement relie un arbre et un alésage : avec jeu (glissant), incertain, ou serré (monté à la presse). Le jeu = diamètre alésage − diamètre arbre. Alésage 20,02 et arbre 19,98 donnent un jeu de 0,04 mm.",
+    [
+     [
+      "Alésage 20,02, arbre 19,98 : jeu =",
+      [
+       "0,04 mm",
+       "0,4 mm",
+       "0 mm"
+      ],
+      0,
+      "⁦20,02 − 19,98⁩."
+     ],
+     [
+      "Un ajustement serré :",
+      [
+       "nécessite un effort au montage",
+       "glisse librement",
+       "n'existe pas"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une tolérance est :",
+     [
+      "un écart admissible",
+      "une erreur interdite",
+      "un prix"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Un arbre entre dans :",
+     [
+      "un alésage",
+      "une cote",
+      "un plan"
+     ],
+     0,
+     "Vocabulaire."
+    ]
+   ],
+   [
+    "Une pièce de cote 50 ± 0,05 est mesurée à 50,08. Est-elle acceptable ? Justifie.",
+    "Non : max 50,05. Barème : intervalle (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les suites et le raisonnement par récurrence",
+  "d": "Démontrer une propriété par récurrence.",
+  "lessons": [
+   [
+    "Le principe",
+    "Pour montrer P(n) pour tout n ≥ n₀ : initialisation (P(n₀) vraie), hérédité (si P(n) alors P(n + 1)), conclusion. Exemple : 1 + 2 + … + n = n(n + 1) ÷ 2.",
+    [
+     [
+      "Les étapes d'une récurrence :",
+      [
+       "initialisation, hérédité, conclusion",
+       "intuition seule",
+       "hasard"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Pour n = 3, 1 + 2 + 3 =",
+      [
+       "6",
+       "5",
+       "9"
+      ],
+      0,
+      "⁦3 × 4 ÷ 2⁩."
+     ]
+    ]
+   ],
+   [
+    "Application aux suites",
+    "Pour uₙ₊₁ = 2uₙ + 1 avec u₀ = 1, on démontre par récurrence que uₙ = 2ⁿ⁺¹ − 1. Initialisation : u₀ = 1 = 2¹ − 1. Hérédité : uₙ₊₁ = 2(2ⁿ⁺¹ − 1) + 1 = 2ⁿ⁺² − 1.",
+    [
+     [
+      "u₁ = 2 × 1 + 1 =",
+      [
+       "3",
+       "2",
+       "4"
+      ],
+      0,
+      "⁦2 + 1⁩."
+     ],
+     [
+      "2² − 1 vaut :",
+      [
+       "3",
+       "4",
+       "5"
+      ],
+      0,
+      "Cohérent avec u₁."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'hérédité suppose :",
+     [
+      "P(n) vraie pour montrer P(n + 1)",
+      "P(n + 1) vraie",
+      "rien"
+     ],
+     0,
+     "Principe."
+    ],
+    [
+     "L'initialisation vérifie :",
+     [
+      "le premier rang",
+      "le dernier rang",
+      "le rang infini"
+     ],
+     0,
+     "Étape."
+    ]
+   ],
+   [
+    "Démontre par récurrence que 2ⁿ ≥ n + 1 pour tout entier n ≥ 0.",
+    "Initialisation n = 0 ; hérédité 2ⁿ⁺¹ ≥ 2n + 2 ≥ n + 2. Barème : init (2), hérédité (3), conclusion (1)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les équations différentielles y′ = ay",
+  "d": "Résoudre une équation différentielle simple.",
+  "lessons": [
+   [
+    "La solution générale",
+    "L'équation y′ = a y a pour solutions y(x) = C × e^(a x), où C est une constante. Pour y′ = 2y avec y(0) = 3, on trouve y = 3e^(2x). Ces équations modélisent la croissance ou la décroissance exponentielle.",
+    [
+     [
+      "y′ = 3y : y =",
+      [
+       "C e^(3x)",
+       "C + 3x",
+       "C x³"
+      ],
+      0,
+      "Formule."
+     ],
+     [
+      "y′ = 2y, y(0) = 3 : C =",
+      [
+       "3",
+       "2",
+       "0"
+      ],
+      0,
+      "⁦y(0) = C⁩."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "La désintégration radioactive et la décharge d'un condensateur suivent y′ = −k y (k > 0), donc y = y₀ e^(−k t). La quantité décroît de façon exponentielle vers 0.",
+    [
+     [
+      "y′ = −k y avec k > 0 : y est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "Signe de a."
+     ],
+     [
+      "La limite quand t tend vers l'infini est :",
+      [
+       "0",
+       "y₀",
+       "l'infini"
+      ],
+      0,
+      "Décroissance."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "y(x) = 5 e^(−x) vérifie :",
+     [
+      "y′ = −y",
+      "y′ = y",
+      "y′ = 5"
+     ],
+     0,
+     "Dérivée."
+    ],
+    [
+     "Une condition initiale sert à :",
+     [
+      "déterminer C",
+      "changer a",
+      "supprimer y"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Résous y′ = −0,5 y avec y(0) = 8 puis calcule y(2) à 0,01 près.",
+    "y = 8 e^(−0,5 x) ; y(2) = 8 e^(−1) ≈ 2,94. Barème : solution (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "La cryptographie et la sécurité des données",
+  "d": "Comprendre chiffrement et signature.",
+  "lessons": [
+   [
+    "Chiffrement",
+    "Chiffrer c'est transformer un message en un texte illisible grâce à une clé. Le chiffrement symétrique utilise la même clé pour chiffrer et déchiffrer ; le chiffrement asymétrique utilise une clé publique et une clé privée (RSA).",
+    [
+     [
+      "Chiffrement symétrique :",
+      [
+       "une seule clé",
+       "deux clés différentes",
+       "aucune clé"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Dans RSA on chiffre avec :",
+      [
+       "la clé publique",
+       "la clé privée du destinataire",
+       "aucune clé"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ],
+   [
+    "Intégrité et bonnes pratiques",
+    "Une fonction de hachage produit une empreinte unique ; si le message change, l'empreinte change. La signature numérique prouve l'auteur. Bonnes pratiques : mots de passe forts, mises à jour, double authentification.",
+    [
+     [
+      "Une empreinte de hachage sert à :",
+      [
+       "vérifier l'intégrité",
+       "chiffrer",
+       "compresser"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Un bon mot de passe est :",
+      [
+       "long et varié",
+       "123456",
+       "le prénom"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La clé privée doit rester :",
+     [
+      "secrète",
+      "publique",
+      "imprimée"
+     ],
+     0,
+     "Règle."
+    ],
+    [
+     "L'hameçonnage est :",
+     [
+      "une fraude par faux message",
+      "un langage",
+      "un câble"
+     ],
+     0,
+     "Risque."
+    ]
+   ],
+   [
+    "Chiffre « CAB » par un décalage de 2 lettres (A→C…) et propose trois règles de sécurité numérique.",
+    "ECD ; trois règles. Barème : chiffrement (2), règles (4)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les machines à courant continu",
+  "d": "Comprendre moteur et génératrice.",
+  "lessons": [
+   [
+    "Le moteur à courant continu",
+    "Un moteur à courant continu transforme l'énergie électrique en énergie mécanique grâce à la force de Laplace sur le rotor placé dans le champ de l'inducteur. Le sens de rotation dépend du sens du courant.",
+    [
+     [
+      "Un moteur transforme :",
+      [
+       "énergie électrique en mécanique",
+       "mécanique en lumière",
+       "chaleur en son"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Inverser le courant :",
+      [
+       "inverse le sens de rotation",
+       "arrête la Terre",
+       "ne change rien"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ],
+   [
+    "Puissance et rendement",
+    "La puissance absorbée est P = U × I ; la puissance utile P_u = C × ω ; le rendement η = P_u ÷ P. Avec U = 100 V, I = 5 A et P_u = 400 W : P = 500 W, η = 0,8.",
+    [
+     [
+      "U = 100 V, I = 5 A : P =",
+      [
+       "500 W",
+       "20 W",
+       "105 W"
+      ],
+      0,
+      "⁦100 × 5⁩."
+     ],
+     [
+      "P_u = 400 W, P = 500 W : η =",
+      [
+       "0,8",
+       "1,25",
+       "0,2"
+      ],
+      0,
+      "⁦400 ÷ 500⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le rendement est toujours :",
+     [
+      "inférieur à 1",
+      "supérieur à 1",
+      "égal à 2"
+     ],
+     0,
+     "Pertes."
+    ],
+    [
+     "Les pertes sont surtout :",
+     [
+      "thermiques",
+      "lumineuses",
+      "sonores seulement"
+     ],
+     0,
+     "Origine."
+    ]
+   ],
+   [
+    "Un moteur absorbe 600 W et fournit 480 W utiles. Calcule son rendement et les pertes.",
+    "η = 0,8 ; pertes = 120 W. Barème : rendement (3), pertes (3)."
+   ]
+  ]
  }
 ]
