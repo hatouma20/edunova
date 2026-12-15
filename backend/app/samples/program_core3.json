@@ -103993,5 +103993,1097 @@
     "Symboles corrects, circuit fermé, branches. Barème : symboles (2), circuit (2), dérivation (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "Trinôme du second degré : racines, factorisation et signe",
+  "d": "Résoudre des équations et dresser un tableau de signes.",
+  "lessons": [
+   [
+    "Résolution",
+    "Pour x² − 3x + 2 = 0, Δ = 9 − 8 = 1, donc x = 1 ou x = 2. Le trinôme x² − 3x + 2 = (x − 1)(x − 2). Il est négatif entre les racines et positif à l'extérieur.",
+    [
+     [
+      "x² − 3x + 2 = 0 a pour racines :",
+      [
+       "1 et 2",
+       "−1 et −2",
+       "0 et 3"
+      ],
+      0,
+      "⁦(x − 1)(x − 2)⁩."
+     ],
+     [
+      "Entre les racines le trinôme est :",
+      [
+       "négatif",
+       "positif",
+       "nul"
+      ],
+      0,
+      "a > 0."
+     ]
+    ]
+   ],
+   [
+    "Inéquations",
+    "Pour résoudre x² − 3x + 2 < 0, on cherche les racines puis le signe : la solution est ]1 ; 2[. Pour x² − 4 ≥ 0 la solution est ]−∞ ; −2] ∪ [2 ; +∞[.",
+    [
+     [
+      "x² − 3x + 2 < 0 :",
+      [
+       "]1 ; 2[",
+       "]−∞ ; 1[",
+       "]2 ; +∞["
+      ],
+      0,
+      "Entre les racines."
+     ],
+     [
+      "x² − 4 ≥ 0 pour :",
+      [
+       "|x| ≥ 2",
+       "|x| ≤ 2",
+       "x = 0"
+      ],
+      0,
+      "Extérieur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "x² + 1 = 0 :",
+     [
+      "n'a pas de solution réelle",
+      "a deux solutions",
+      "a une solution"
+     ],
+     0,
+     "Δ < 0."
+    ],
+    [
+     "(x − 3)² = 0 :",
+     [
+      "x = 3",
+      "x = −3",
+      "x = 0"
+     ],
+     0,
+     "Racine double."
+    ]
+   ],
+   [
+    "Résous x² − 5x + 6 ≤ 0 et x² − x − 6 = 0.",
+    "[2 ; 3] et x = 3 ou −2. Barème : 3 + 3."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s1",
+  "g": "fr",
+  "t": "La mole et la concentration molaire",
+  "d": "Calculer quantité de matière et concentration.",
+  "lessons": [
+   [
+    "La mole",
+    "La quantité de matière n se mesure en moles. n = m ÷ M avec M la masse molaire (g/mol). Pour l'eau, M = 18 g/mol : 36 g d'eau représentent 2 mol. Une mole contient environ 6 × 10²³ entités.",
+    [
+     [
+      "n = m ÷ M : m = 36 g, M = 18 g/mol :",
+      [
+       "2 mol",
+       "0,5 mol",
+       "54 mol"
+      ],
+      0,
+      "⁦36 ÷ 18⁩."
+     ],
+     [
+      "L'unité de n est :",
+      [
+       "la mole",
+       "le gramme",
+       "le litre"
+      ],
+      0,
+      "Unité."
+     ]
+    ]
+   ],
+   [
+    "La concentration",
+    "La concentration molaire C = n ÷ V (mol/L). Une solution contenant 0,2 mol dans 0,5 L a C = 0,4 mol/L. Pour diluer on ajoute du solvant : C₁V₁ = C₂V₂.",
+    [
+     [
+      "C = n ÷ V : n = 0,2 mol, V = 0,5 L :",
+      [
+       "0,4 mol/L",
+       "0,1 mol/L",
+       "2,5 mol/L"
+      ],
+      0,
+      "⁦0,2 ÷ 0,5⁩."
+     ],
+     [
+      "En diluant la concentration :",
+      [
+       "diminue",
+       "augmente",
+       "ne change pas"
+      ],
+      0,
+      "Plus de solvant."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "M(NaCl) = 58,5 g/mol : 117 g =",
+     [
+      "2 mol",
+      "1 mol",
+      "0,5 mol"
+     ],
+     0,
+     "⁦117 ÷ 58,5⁩."
+    ],
+    [
+     "1 mol/L =",
+     [
+      "1 mol par litre",
+      "1 g par litre",
+      "1 mol par gramme"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "On dissout 11,7 g de NaCl (M = 58,5 g/mol) dans 500 mL. Calcule n et C.",
+    "n = 0,2 mol ; C = 0,4 mol/L. Barème : n (3), C (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Le théâtre : texte et représentation",
+  "d": "Lire un texte dramatique.",
+  "lessons": [
+   [
+    "Le texte théâtral",
+    "Le texte de théâtre comprend les répliques et les didascalies (indications de jeu et de décor). Une pièce se divise en actes et en scènes. Les monologues et les apartés révèlent les pensées d'un personnage.",
+    [
+     [
+      "Les didascalies indiquent :",
+      [
+       "jeu et décor",
+       "les rimes",
+       "le résumé"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Un aparté est :",
+      [
+       "une réplique que seuls les spectateurs entendent",
+       "un cri",
+       "un décor"
+      ],
+      0,
+      "Procédé."
+     ]
+    ]
+   ],
+   [
+    "Genres",
+    "La comédie fait rire, la tragédie inspire crainte et pitié, le drame mêle les tons. Molière écrit des comédies ; Racine des tragédies. Le comique peut être de mots, de gestes, de situation ou de caractère.",
+    [
+     [
+      "Molière écrit surtout :",
+      [
+       "des comédies",
+       "des tragédies",
+       "des romans"
+      ],
+      0,
+      "Auteur."
+     ],
+     [
+      "Un comique de geste repose sur :",
+      [
+       "les actions du corps",
+       "les mots seulement",
+       "les décors"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un monologue :",
+     [
+      "un personnage seul parle",
+      "deux parlent",
+      "tous parlent"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Un acte est divisé en :",
+     [
+      "scènes",
+      "chapitres",
+      "strophes"
+     ],
+     0,
+     "Structure."
+    ]
+   ],
+   [
+    "Relève et classe trois types de comique dans une scène de Molière que tu connais.",
+    "Trois exemples classés. Barème : 2 points chacun."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Describing graphs and trends",
+  "d": "Describe data accurately.",
+  "lessons": [
+   [
+    "Trend verbs",
+    "To describe a graph: increase, rise, grow; decrease, fall, drop; remain stable. Adverbs: sharply, steadily, slightly. Example: The number of users rose sharply between 2015 and 2020.",
+    [
+     [
+      "A synonym of 'rise':",
+      [
+       "increase",
+       "drop",
+       "stay"
+      ],
+      0,
+      "Verb."
+     ],
+     [
+      "'Slightly' means:",
+      [
+       "a little",
+       "a lot",
+       "never"
+      ],
+      0,
+      "Adverb."
+     ]
+    ]
+   ],
+   [
+    "Structure",
+    "Start with the overall trend, then give key figures and compare. Use linkers: while, whereas, in contrast. Example: Sales increased steadily, while costs remained stable.",
+    [
+     [
+      "To contrast we use:",
+      [
+       "whereas",
+       "so",
+       "because"
+      ],
+      0,
+      "Linker."
+     ],
+     [
+      "First we describe:",
+      [
+       "the overall trend",
+       "a tiny detail",
+       "the author"
+      ],
+      0,
+      "Method."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "The price ___ sharply last year.",
+     [
+      "fell",
+      "falls",
+      "fall"
+     ],
+     0,
+     "Past."
+    ],
+    [
+     "'Remained stable' means:",
+     [
+      "did not change",
+      "doubled",
+      "disappeared"
+     ],
+     0,
+     "Meaning."
+    ]
+   ],
+   [
+    "Describe a graph showing monthly sales rising from 100 to 400 units over a year.",
+    "Overall trend, figures, comparison. Marking: structure (3), vocabulary (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s1",
+  "g": "ar",
+  "t": "علم البيئة: السلاسل الغذائية والتوازن",
+  "d": "فهم تدفق الطاقة في النظام البيئي.",
+  "lessons": [
+   [
+    "السلاسل والشبكات",
+    "النظام البيئي مجموعة كائنات حية تتفاعل مع بيئتها. تبدأ السلسلة الغذائية بالمنتجات (النباتات)، ثم المستهلكات الأولية (آكلات الأعشاب) فالثانوية (آكلات اللحوم)، وتنتهي بالمحللات كالفطريات.",
+    [
+     [
+      "المنتجات هي:",
+      [
+       "النباتات الخضراء",
+       "آكلات اللحوم",
+       "الفطريات فقط"
+      ],
+      0,
+      "أصل السلسلة."
+     ],
+     [
+      "المحللات:",
+      [
+       "تفكك المادة العضوية الميتة",
+       "تصنع الضوء",
+       "تفترس الحيوانات"
+      ],
+      0,
+      "دور."
+     ]
+    ]
+   ],
+   [
+    "تدفق الطاقة",
+    "تنتقل الطاقة من مستوى إلى آخر مع فقدان كبير (نحو عشرة بالمئة فقط تنتقل). لذلك تقل الأعداد كلما صعدنا. والتلوث وإزالة الغابات يخلان بالتوازن.",
+    [
+     [
+      "تنتقل من الطاقة إلى المستوى التالي نحو:",
+      [
+       "⁦10%⁩",
+       "⁦90%⁩",
+       "⁦100%⁩"
+      ],
+      0,
+      "قاعدة العشرة."
+     ],
+     [
+      "يخل بالتوازن:",
+      [
+       "التلوث وإزالة الغابات",
+       "غرس الأشجار",
+       "حماية الأنواع"
+      ],
+      0,
+      "عامل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الأرنب مستهلك:",
+     [
+      "أولي",
+      "ثانوي",
+      "منتج"
+     ],
+     0,
+     "آكل أعشاب."
+    ],
+    [
+     "حماية التنوع الحيوي:",
+     [
+      "تحفظ التوازن",
+      "تدمره",
+      "لا أثر لها"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "ارسم سلسلة غذائية من أربعة مستويات وفسر لماذا تقل الأعداد في المستويات العليا.",
+    "سلسلة صحيحة وتفسير فقد الطاقة. التنقيط: السلسلة (3)، التفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les images numériques et leur codage",
+  "d": "Comprendre pixels, couleurs et poids d'une image.",
+  "lessons": [
+   [
+    "Pixels et couleurs",
+    "Une image numérique est une grille de pixels. Chaque pixel a une couleur codée en RVB (rouge, vert, bleu), chaque composante sur 8 bits (0 à 255). Une image en noir et blanc code un pixel sur 1 bit.",
+    [
+     [
+      "Un pixel RVB comporte :",
+      [
+       "trois composantes",
+       "une seule",
+       "dix"
+      ],
+      0,
+      "Codage."
+     ],
+     [
+      "Une composante sur 8 bits va de 0 à :",
+      [
+       "255",
+       "100",
+       "8"
+      ],
+      0,
+      "⁦2⁸ − 1⁩."
+     ]
+    ]
+   ],
+   [
+    "Poids d'une image",
+    "Le poids brut = nombre de pixels × bits par pixel. Une image de 100 × 100 pixels en couleurs sur 24 bits pèse 10 000 × 24 = 240 000 bits, soit 30 000 octets. La compression réduit ce poids.",
+    [
+     [
+      "Image de 10 × 10 pixels en noir et blanc (1 bit) :",
+      [
+       "100 bits",
+       "10 bits",
+       "1 000 bits"
+      ],
+      0,
+      "⁦10 × 10 × 1⁩."
+     ],
+     [
+      "La compression :",
+      [
+       "réduit le poids",
+       "augmente toujours le poids",
+       "supprime l'image"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "1 octet =",
+     [
+      "8 bits",
+      "1 bit",
+      "10 bits"
+     ],
+     0,
+     "Unité."
+    ],
+    [
+     "Plus la résolution est grande :",
+     [
+      "plus l'image est fine et lourde",
+      "plus elle est légère",
+      "plus elle est noire"
+     ],
+     0,
+     "Effet."
+    ]
+   ],
+   [
+    "Calcule le poids brut en octets d'une image 200 × 100 en 24 bits par pixel.",
+    "20 000 × 24 ÷ 8 = 60 000 octets. Barème : pixels (2), bits (2), octets (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s1",
+  "g": "ar",
+  "t": "الجغرافيا: السكان والتحضر في العالم",
+  "d": "تحليل النمو السكاني والتمدن.",
+  "lessons": [
+   [
+    "النمو السكاني",
+    "ازداد سكان العالم بسرعة في القرنين الأخيرين بفضل تقدم الطب وتحسن التغذية وانخفاض الوفيات. وتختلف المعدلات: ترتفع في بلدان الجنوب وتتباطأ في بلدان الشمال التي تشيخ.",
+    [
+     [
+      "من أسباب النمو:",
+      [
+       "تقدم الطب والتغذية",
+       "الحروب فقط",
+       "الأوبئة"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "بعض بلدان الشمال:",
+      [
+       "تشيخ سكانيًا",
+       "يزداد شبابها بسرعة",
+       "بلا سكان"
+      ],
+      0,
+      "ظاهرة."
+     ]
+    ]
+   ],
+   [
+    "التحضر",
+    "يعيش اليوم أكثر من نصف سكان العالم في المدن. ينتج التحضر عن الهجرة الريفية والنمو الطبيعي، ويثير مشكلات: السكن العشوائي والمواصلات والتلوث وضغط الخدمات. ومن الحلول التخطيط العمراني والمدن المستدامة.",
+    [
+     [
+      "من مشكلات التحضر:",
+      [
+       "السكن العشوائي",
+       "قلة السكان",
+       "انتشار الصحة"
+      ],
+      0,
+      "مشكلة."
+     ],
+     [
+      "من الحلول:",
+      [
+       "التخطيط العمراني",
+       "الإهمال",
+       "التوسع العشوائي"
+      ],
+      0,
+      "حل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الهجرة الريفية تعني:",
+     [
+      "الانتقال من الريف إلى المدينة",
+      "السفر للسياحة",
+      "الانتقال بين الدول فقط"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "المدينة المستدامة:",
+     [
+      "تراعي البيئة والأجيال القادمة",
+      "تهمل البيئة",
+      "تمنع السكان"
+     ],
+     0,
+     "مفهوم."
+    ]
+   ],
+   [
+    "حلل أسباب التحضر في بلد نام واقترح حلين للمشكلات الناتجة عنه.",
+    "الأسباب وحلان. التنقيط: الأسباب (3)، الحلان (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "La dérivation : tangente et sens de variation",
+  "d": "Calculer des dérivées simples et en déduire des variations.",
+  "lessons": [
+   [
+    "Dérivées usuelles",
+    "Les dérivées : (xⁿ)′ = n xⁿ⁻¹, (constante)′ = 0, (u + v)′ = u′ + v′. Pour f(x) = x³ − 3x : f ′(x) = 3x² − 3. Le nombre dérivé f ′(a) est la pente de la tangente en a.",
+    [
+     [
+      "(x⁴)′ =",
+      [
+       "4x³",
+       "x³",
+       "4x⁴"
+      ],
+      0,
+      "Règle."
+     ],
+     [
+      "f(x) = x³ − 3x : f ′(2) =",
+      [
+       "9",
+       "6",
+       "12"
+      ],
+      0,
+      "⁦3 × 4 − 3⁩."
+     ]
+    ]
+   ],
+   [
+    "Variations",
+    "Si f ′ > 0 sur un intervalle, f est croissante ; si f ′ < 0, décroissante. Pour f(x) = x³ − 3x : f ′(x) = 3(x − 1)(x + 1), donc f croît sur ]−∞ ; −1], décroît sur [−1 ; 1], croît sur [1 ; +∞[.",
+    [
+     [
+      "f ′ > 0 signifie f :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "Lien."
+     ],
+     [
+      "f ′(x) = 3x² − 3 s'annule en :",
+      [
+       "−1 et 1",
+       "0",
+       "3"
+      ],
+      0,
+      "⁦x² = 1⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "(5x² + 3x)′ =",
+     [
+      "10x + 3",
+      "5x + 3",
+      "10x² + 3"
+     ],
+     0,
+     "Dérivée terme à terme."
+    ],
+    [
+     "La tangente en a a pour pente :",
+     [
+      "f ′(a)",
+      "f(a)",
+      "a"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Étudie les variations de f(x) = x² − 4x + 1 et donne l'équation de la tangente en x = 1.",
+    "f ′ = 2x − 4 ; minimum en 2 ; tangente en 1 : y = −2x. Barème : variations (3), tangente (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les alcanes et la chimie organique de base",
+  "d": "Découvrir les hydrocarbures.",
+  "lessons": [
+   [
+    "Les alcanes",
+    "Les alcanes sont des hydrocarbures saturés de formule CₙH₂ₙ₊₂ : méthane CH₄, éthane C₂H₆, propane C₃H₈, butane C₄H₁₀. Ils sont des combustibles.",
+    [
+     [
+      "Formule de l'éthane :",
+      [
+       "C₂H₆",
+       "C₂H₄",
+       "C₃H₈"
+      ],
+      0,
+      "⁦2 × 2 + 2⁩."
+     ],
+     [
+      "Le méthane compte :",
+      [
+       "1 carbone et 4 hydrogènes",
+       "4 carbones",
+       "2 oxygènes"
+      ],
+      0,
+      "CH₄."
+     ]
+    ]
+   ],
+   [
+    "Combustion",
+    "La combustion complète d'un alcane avec le dioxygène produit du dioxyde de carbone et de l'eau : CH₄ + 2 O₂ → CO₂ + 2 H₂O. Une combustion incomplète produit du monoxyde de carbone, gaz toxique.",
+    [
+     [
+      "La combustion complète produit :",
+      [
+       "CO₂ et H₂O",
+       "CO seulement",
+       "O₂"
+      ],
+      0,
+      "Produits."
+     ],
+     [
+      "Le monoxyde de carbone est :",
+      [
+       "toxique",
+       "inoffensif",
+       "nutritif"
+      ],
+      0,
+      "Danger."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "CₙH₂ₙ₊₂ avec n = 3 :",
+     [
+      "C₃H₈",
+      "C₃H₆",
+      "C₃H₁₀"
+     ],
+     0,
+     "⁦2 × 3 + 2⁩."
+    ],
+    [
+     "Un chauffage mal ventilé risque de produire :",
+     [
+      "du CO",
+      "de l'oxygène",
+      "de l'eau pure"
+     ],
+     0,
+     "Prévention."
+    ]
+   ],
+   [
+    "Donne la formule du butane (n = 4) et équilibre la combustion du propane : C₃H₈ + ? O₂ → 3 CO₂ + 4 H₂O.",
+    "C₄H₁₀ ; 5 O₂. Barème : butane (2), équilibrage (4)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le texte théâtral : analyser une scène",
+  "d": "Étudier une scène de comédie.",
+  "lessons": [
+   [
+    "Le dialogue",
+    "Dans une scène, le dialogue fait avancer l'action et révèle les caractères. On étudie l'enchaînement des répliques, le rythme (stichomythie), les ruptures de ton et les silences.",
+    [
+     [
+      "La stichomythie est :",
+      [
+       "un échange de répliques courtes",
+       "un long monologue",
+       "une didascalie"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Le dialogue permet de :",
+      [
+       "faire avancer l'action",
+       "supprimer l'intrigue",
+       "arrêter la scène"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Comique et critique",
+    "Le comique de Molière se double d'une critique des défauts humains : avarice, hypocrisie, pédantisme. Le rire corrige les mœurs : « Castigat ridendo mores ».",
+    [
+     [
+      "« Castigat ridendo mores » :",
+      [
+       "corriger les mœurs par le rire",
+       "punir par la force",
+       "ignorer les défauts"
+      ],
+      0,
+      "Devise."
+     ],
+     [
+      "Molière critique :",
+      [
+       "les défauts humains",
+       "la musique",
+       "les couleurs"
+      ],
+      0,
+      "Objet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une scène d'exposition :",
+     [
+      "présente les personnages et la situation",
+      "conclut la pièce",
+      "annonce le dénouement"
+     ],
+     0,
+     "Fonction."
+    ],
+    [
+     "Un double sens produit :",
+     [
+      "un effet comique",
+      "un silence",
+      "un décor"
+     ],
+     0,
+     "Procédé."
+    ]
+   ],
+   [
+    "Analyse en dix lignes un dialogue comique de ton choix : procédés et critique.",
+    "Procédés et critique. Barème : procédés (3), critique (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les structures de données : listes, piles et files",
+  "d": "Utiliser les structures de base.",
+  "lessons": [
+   [
+    "Listes",
+    "Une liste est une suite ordonnée de valeurs accessibles par leur indice (à partir de 0) : notes = [12, 15, 9]. notes[0] vaut 12 ; len(notes) vaut 3 ; notes.append(14) ajoute un élément.",
+    [
+     [
+      "notes[1] =",
+      [
+       "15",
+       "12",
+       "9"
+      ],
+      0,
+      "Indice 1."
+     ],
+     [
+      "len([4, 5, 6]) =",
+      [
+       "3",
+       "4",
+       "6"
+      ],
+      0,
+      "Longueur."
+     ]
+    ]
+   ],
+   [
+    "Piles et files",
+    "Une pile suit le principe LIFO (dernier entré, premier sorti) : on empile et dépile par le sommet. Une file suit FIFO (premier entré, premier sorti) : on enfile à l'arrière et on défile par l'avant.",
+    [
+     [
+      "Une pile est :",
+      [
+       "LIFO",
+       "FIFO",
+       "aléatoire"
+      ],
+      0,
+      "Principe."
+     ],
+     [
+      "La file d'attente d'un guichet est :",
+      [
+       "FIFO",
+       "LIFO",
+       "circulaire"
+      ],
+      0,
+      "Analogie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Après empiler 1, 2, 3 puis dépiler, on obtient :",
+     [
+      "3",
+      "1",
+      "2"
+     ],
+     0,
+     "Dernier entré."
+    ],
+    [
+     "Après enfiler 1, 2, 3 puis défiler, on obtient :",
+     [
+      "1",
+      "3",
+      "2"
+     ],
+     0,
+     "Premier entré."
+    ]
+   ],
+   [
+    "Simule une pile : empiler 5, 8, 2, dépiler, empiler 7. Donne la pile finale (bas → haut).",
+    "[5, 8, 7]. Barème : étapes (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "g": "ar",
+  "t": "الدولة الحديثة والمواطنة بعد الاستقلال في تونس",
+  "d": "فهم مسار الدستور والمؤسسات.",
+  "lessons": [
+   [
+    "الدستور",
+    "أقرت تونس دستورها الأول سنة ⁦1959⁩ وهو يضبط السلط والحقوق. ومنذ ذلك الحين عرف الدستور مراجعات، ثم صدر دستور ⁦2014⁩ الذي ركز على الحقوق والحريات واللامركزية والمحكمة الدستورية.",
+    [
+     [
+      "صدر أول دستور للجمهورية سنة:",
+      [
+       "1959",
+       "1881",
+       "2020"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "دستور 2014 ركز على:",
+      [
+       "الحقوق والحريات",
+       "إلغاء الانتخابات",
+       "إلغاء القضاء"
+      ],
+      0,
+      "مضمون."
+     ]
+    ]
+   ],
+   [
+    "مؤسسات الدولة",
+    "تتوزع السلط بين تشريعية وتنفيذية وقضائية، وتعتمد الدولة على الإدارة المحلية والبلديات. وللمواطنين حق الانتخاب والمشاركة في الشأن العام.",
+    [
+     [
+      "البلديات تمثل:",
+      [
+       "الحكم المحلي",
+       "السلطة القضائية",
+       "الجيش"
+      ],
+      0,
+      "مستوى."
+     ],
+     [
+      "للمواطن حق:",
+      [
+       "الانتخاب والمشاركة",
+       "تعطيل المؤسسات",
+       "الاحتكار"
+      ],
+      0,
+      "حق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الدستور هو:",
+     [
+      "أسمى القوانين",
+      "قانون محلي صغير",
+      "عادة"
+     ],
+     0,
+     "مرتبة."
+    ],
+    [
+     "اللامركزية تعني:",
+     [
+      "توزيع السلطة على الجهات",
+      "تركيزها في العاصمة",
+      "إلغاؤها"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "قارن بين دستور 1959 ودستور 2014 في ثلاث نقاط.",
+    "ثلاث نقاط مقارنة. التنقيط: كل نقطة (2)."
+   ]
+  ]
  }
 ]
