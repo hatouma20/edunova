@@ -102901,5 +102901,1097 @@
     "موقفان وموقف شخصي معلل. التنقيط: كل موقف (2)، الرأي (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les fractions : opérations et problèmes",
+  "d": "Additionner, soustraire et multiplier des fractions.",
+  "lessons": [
+   [
+    "Additionner",
+    "Pour additionner deux fractions on les met au même dénominateur : 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Avec le même dénominateur on additionne les numérateurs : 2/7 + 3/7 = 5/7.",
+    [
+     [
+      "2/7 + 3/7 =",
+      [
+       "5/7",
+       "5/14",
+       "6/7"
+      ],
+      0,
+      "Même dénominateur."
+     ],
+     [
+      "1/2 + 1/4 =",
+      [
+       "3/4",
+       "2/6",
+       "1/6"
+      ],
+      0,
+      "⁦2/4 + 1/4⁩."
+     ]
+    ]
+   ],
+   [
+    "Multiplier",
+    "Pour multiplier deux fractions on multiplie les numérateurs et les dénominateurs : 2/3 × 3/4 = 6/12 = 1/2. Prendre une fraction d'un nombre c'est le multiplier : 3/4 de 20 = 15.",
+    [
+     [
+      "2/3 × 3/4 =",
+      [
+       "1/2",
+       "5/7",
+       "6/7"
+      ],
+      0,
+      "⁦6/12⁩."
+     ],
+     [
+      "3/4 de 20 =",
+      [
+       "15",
+       "12",
+       "5"
+      ],
+      0,
+      "⁦20 × 3 ÷ 4⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "5/6 − 1/6 =",
+     [
+      "4/6",
+      "6/6",
+      "4/12"
+     ],
+     0,
+     "Même dénominateur."
+    ],
+    [
+     "1/3 de 9 =",
+     [
+      "3",
+      "27",
+      "6"
+     ],
+     0,
+     "⁦9 ÷ 3⁩."
+    ]
+   ],
+   [
+    "Une recette demande 3/4 de litre de lait. Combien faut-il pour 2 recettes ?",
+    "3/4 × 2 = 3/2 = 1,5 litre. Barème : opération (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les temps du récit : passé composé et imparfait",
+  "d": "Employer correctement les temps du passé.",
+  "lessons": [
+   [
+    "L'imparfait",
+    "L'imparfait décrit le décor, exprime une habitude ou une action qui dure : Il pleuvait, les enfants jouaient. Terminaisons : -ais, -ais, -ait, -ions, -iez, -aient.",
+    [
+     [
+      "« Nous jouions » est à :",
+      [
+       "l'imparfait",
+       "le futur",
+       "le présent"
+      ],
+      0,
+      "Terminaison -ions."
+     ],
+     [
+      "L'imparfait sert à :",
+      [
+       "décrire",
+       "ordonner",
+       "conclure"
+      ],
+      0,
+      "Valeur."
+     ]
+    ]
+   ],
+   [
+    "Le passé composé",
+    "Le passé composé exprime une action terminée au premier plan : Soudain, il a ouvert la porte. Il se forme avec l'auxiliaire avoir ou être + participe passé.",
+    [
+     [
+      "« Il a ouvert » est au :",
+      [
+       "passé composé",
+       "futur",
+       "imparfait"
+      ],
+      0,
+      "Auxiliaire + participe."
+     ],
+     [
+      "Le passé composé exprime :",
+      [
+       "une action terminée",
+       "un décor",
+       "une habitude longue"
+      ],
+      0,
+      "Valeur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Choisis la bonne réponse.",
+   [
+    [
+     "« Il ___ (pleuvoir) quand je suis sorti » :",
+     [
+      "pleuvait",
+      "a plu",
+      "pleuvra"
+     ],
+     0,
+     "Décor."
+    ],
+    [
+     "« Elle ___ (tomber) » :",
+     [
+      "est tombée",
+      "a tombée",
+      "est tombé"
+     ],
+     0,
+     "Auxiliaire être."
+    ]
+   ],
+   [
+    "Raconte en dix lignes un petit accident de vélo en mêlant imparfait et passé composé.",
+    "Décor à l'imparfait, actions au passé composé. Barème : imparfait (2), passé composé (2), cohérence (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les mélanges et les solutions",
+  "d": "Distinguer corps purs, mélanges et solutions.",
+  "lessons": [
+   [
+    "Corps purs et mélanges",
+    "Un corps pur est constitué d'une seule espèce chimique ; un mélange en contient plusieurs. Un mélange homogène a un aspect uniforme (eau sucrée), un mélange hétérogène non (eau et huile).",
+    [
+     [
+      "Eau et huile forment un mélange :",
+      [
+       "hétérogène",
+       "homogène",
+       "pur"
+      ],
+      0,
+      "Deux phases."
+     ],
+     [
+      "L'eau sucrée est :",
+      [
+       "un mélange homogène",
+       "un corps pur",
+       "un solide"
+      ],
+      0,
+      "Une seule phase."
+     ]
+    ]
+   ],
+   [
+    "Solutions et séparation",
+    "Une solution est un mélange homogène : le solvant (eau) dissout le soluté (sucre). On sépare un mélange hétérogène par décantation ou filtration, et une solution par évaporation ou distillation.",
+    [
+     [
+      "Pour séparer sable et eau :",
+      [
+       "la filtration",
+       "l'évaporation seule",
+       "rien"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Le sucre est :",
+      [
+       "le soluté",
+       "le solvant",
+       "le filtre"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La distillation sépare :",
+     [
+      "les liquides selon leur ébullition",
+      "les solides",
+      "les gaz seulement"
+     ],
+     0,
+     "Principe."
+    ],
+    [
+     "Le solvant est :",
+     [
+      "ce qui dissout",
+      "ce qui est dissous",
+      "le filtre"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Propose un protocole pour récupérer le sel d'une eau salée et un autre pour séparer de l'huile et de l'eau.",
+    "Évaporation et décantation. Barème : 3 points par protocole."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b8",
+  "g": "ar",
+  "t": "المبتدأ والخبر: أنواعهما",
+  "d": "التعرف على الجملة الاسمية وأركانها.",
+  "lessons": [
+   [
+    "المبتدأ والخبر",
+    "الجملة الاسمية تتكون من مبتدأ مرفوع وخبر مرفوع، نحو: العلم نور. المبتدأ ما يُبتدأ به الكلام، والخبر ما يتم به المعنى.",
+    [
+     [
+      "في «العلم نور» الخبر هو:",
+      [
+       "نور",
+       "العلم",
+       "لا خبر"
+      ],
+      0,
+      "يتم المعنى."
+     ],
+     [
+      "المبتدأ يكون:",
+      [
+       "مرفوعًا",
+       "منصوبًا",
+       "مجرورًا"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ],
+   [
+    "أنواع الخبر",
+    "قد يكون الخبر مفردًا: الطقس جميل، أو جملة: الولد يلعب في الحديقة، أو شبه جملة: الكتاب على الطاولة. ونراعي المطابقة بين المبتدأ والخبر في العدد والجنس.",
+    [
+     [
+      "«الكتاب على الطاولة» الخبر:",
+      [
+       "شبه جملة",
+       "جملة فعلية",
+       "مفرد"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "المطابقة تكون في:",
+      [
+       "العدد والجنس",
+       "اللون",
+       "الطول"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«البنات مجتهدات» الخبر مطابق في:",
+     [
+      "الجمع والتأنيث",
+      "المفرد المذكر",
+      "المثنى"
+     ],
+     0,
+     "مطابقة."
+    ],
+    [
+     "«الأستاذ يشرح الدرس» الخبر:",
+     [
+      "جملة فعلية",
+      "مفرد",
+      "شبه جملة"
+     ],
+     0,
+     "نوع."
+    ]
+   ],
+   [
+    "ألّف ثلاث جمل اسمية بخبر مفرد وخبر جملة وخبر شبه جملة وأعربها.",
+    "ثلاث جمل وإعراب. التنقيط: كل جملة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b8",
+  "g": "en",
+  "t": "Talking about health and giving advice",
+  "d": "Use should, must and had better.",
+  "lessons": [
+   [
+    "Giving advice",
+    "We use should to give advice: You should drink more water. 'Shouldn't' advises against: You shouldn't eat too much sugar. 'Must' shows strong obligation: You must see a doctor.",
+    [
+     [
+      "Advice: You ___ sleep more.",
+      [
+       "should",
+       "did",
+       "were"
+      ],
+      0,
+      "Modal."
+     ],
+     [
+      "Strong obligation:",
+      [
+       "must",
+       "may",
+       "might"
+      ],
+      0,
+      "Necessity."
+     ]
+    ]
+   ],
+   [
+    "Health vocabulary",
+    "A headache, a cold, a cough, a fever, a sore throat. At the doctor's: 'What's the matter?' 'I have a fever.' 'You should take this medicine and rest.'",
+    [
+     [
+      "\"What's the matter?\" asks about:",
+      [
+       "a problem",
+       "the weather",
+       "the time"
+      ],
+      0,
+      "Function."
+     ],
+     [
+      "A fever is:",
+      [
+       "a high temperature",
+       "a pain in the foot",
+       "a food"
+      ],
+      0,
+      "Vocabulary."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "You ___ smoke. It's bad for you.",
+     [
+      "shouldn't",
+      "should",
+      "will"
+     ],
+     0,
+     "Negative advice."
+    ],
+    [
+     "At the doctor's you say:",
+     [
+      "I have a cough",
+      "I have a lesson",
+      "I have a pen"
+     ],
+     0,
+     "Symptom."
+    ]
+   ],
+   [
+    "Write a dialogue between a patient and a doctor (8 lines) with advice.",
+    "Symptoms, questions, advice. Marking: content (3), grammar (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les statistiques : moyenne, médiane et diagrammes",
+  "d": "Résumer une série statistique.",
+  "lessons": [
+   [
+    "Moyenne et médiane",
+    "La moyenne est la somme des valeurs divisée par leur nombre : pour 4, 6, 8 la moyenne est 6. La médiane partage la série ordonnée en deux groupes égaux : pour 2, 5, 9, la médiane est 5.",
+    [
+     [
+      "Moyenne de 4, 6, 8 :",
+      [
+       "6",
+       "18",
+       "8"
+      ],
+      0,
+      "⁦18 ÷ 3⁩."
+     ],
+     [
+      "Médiane de 2, 5, 9 :",
+      [
+       "5",
+       "9",
+       "2"
+      ],
+      0,
+      "Valeur centrale."
+     ]
+    ]
+   ],
+   [
+    "Représenter",
+    "On représente une série par un diagramme en bâtons, un histogramme ou un diagramme circulaire. L'étendue est la différence entre la plus grande et la plus petite valeur : pour 3, 7, 12, l'étendue est 9.",
+    [
+     [
+      "Étendue de 3, 7, 12 :",
+      [
+       "9",
+       "22",
+       "4"
+      ],
+      0,
+      "⁦12 − 3⁩."
+     ],
+     [
+      "Un diagramme circulaire montre :",
+      [
+       "des proportions",
+       "une évolution seulement",
+       "des équations"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Moyenne de 10, 12, 14, 16 :",
+     [
+      "13",
+      "52",
+      "14"
+     ],
+     0,
+     "⁦52 ÷ 4⁩."
+    ],
+    [
+     "Médiane de 1, 3, 4, 8 :",
+     [
+      "3,5",
+      "4",
+      "3"
+     ],
+     0,
+     "⁦(3 + 4) ÷ 2⁩."
+    ]
+   ],
+   [
+    "Notes : 8, 12, 15, 10, 15. Calcule la moyenne, la médiane et l'étendue.",
+    "Moyenne 12, médiane 12, étendue 7. Barème : 2 points par valeur."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les réactions chimiques et la conservation de la masse",
+  "d": "Comprendre une transformation chimique.",
+  "lessons": [
+   [
+    "Transformation chimique",
+    "Une transformation chimique change les espèces : les réactifs disparaissent, les produits apparaissent. Signes : dégagement gazeux, changement de couleur, production de chaleur. Ex. : le fer rouille avec le dioxygène.",
+    [
+     [
+      "Les produits :",
+      [
+       "apparaissent",
+       "disparaissent seulement",
+       "ne changent pas"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "La rouille est :",
+      [
+       "une transformation chimique",
+       "un changement d'état",
+       "un mélange"
+      ],
+      0,
+      "Nature."
+     ]
+    ]
+   ],
+   [
+    "Conservation de la masse",
+    "Au cours d'une réaction, la masse totale se conserve (loi de Lavoisier) : « Rien ne se perd, rien ne se crée, tout se transforme ». La somme des masses des réactifs égale la somme des masses des produits.",
+    [
+     [
+      "Si 10 g de réactifs réagissent complètement, les produits pèsent :",
+      [
+       "10 g",
+       "5 g",
+       "20 g"
+      ],
+      0,
+      "Conservation."
+     ],
+     [
+      "Cette loi est due à :",
+      [
+       "Lavoisier",
+       "Newton",
+       "Pythagore"
+      ],
+      0,
+      "Historique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un dégagement gazeux indique :",
+     [
+      "une transformation chimique",
+      "un mélange",
+      "un changement d'état"
+     ],
+     0,
+     "Signe."
+    ],
+    [
+     "Les atomes se :",
+     [
+      "conservent",
+      "détruisent",
+      "multiplient"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "On brûle 12 g de carbone avec 32 g de dioxygène. Quelle masse de dioxyde de carbone se forme ?",
+    "44 g. Barème : loi (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b8",
+  "g": "ar",
+  "t": "الإصلاح والأزمة في تونس قبل الحماية",
+  "d": "فهم الإصلاحات في تونس قبل الحماية.",
+  "lessons": [
+   [
+    "الإصلاحات",
+    "شهدت تونس في القرن التاسع عشر إصلاحات هدفها التحديث، منها عهد الأمان سنة ⁦1857⁩ ودستور ⁦1861⁩ الذي يعد أول دستور في العالم العربي، وإنشاء المدرسة الصادقية سنة ⁦1875⁩ على يد خير الدين.",
+    [
+     [
+      "أول دستور عربي صدر في تونس سنة:",
+      [
+       "1861",
+       "1956",
+       "1914"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "المدرسة الصادقية أسسها:",
+      [
+       "خير الدين",
+       "نابليون",
+       "هنيبال"
+      ],
+      0,
+      "مصلح."
+     ]
+    ]
+   ],
+   [
+    "أزمة وتدخل أجنبي",
+    "أدت الديون وارتفاع الضرائب وضعف الإدارة إلى أزمة مالية وثورة علي بن غذاهم سنة ⁦1864⁩. ثم فرضت فرنسا الحماية على تونس بمعاهدة باردو سنة ⁦1881⁩.",
+    [
+     [
+      "فُرضت الحماية بمعاهدة:",
+      [
+       "باردو",
+       "فرساي",
+       "لوزان"
+      ],
+      0,
+      "حدث."
+     ],
+     [
+      "من أسباب الأزمة:",
+      [
+       "الديون والضرائب",
+       "الأمطار فقط",
+       "الازدهار"
+      ],
+      0,
+      "سبب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "هدف الإصلاحات:",
+     [
+      "التحديث",
+      "العزلة",
+      "الاستسلام"
+     ],
+     0,
+     "غاية."
+    ],
+    [
+     "الدين الخارجي أدى إلى:",
+     [
+      "الأزمة المالية",
+      "الرخاء",
+      "الاستقلال"
+     ],
+     0,
+     "نتيجة."
+    ]
+   ],
+   [
+    "لخص إصلاحات القرن التاسع عشر في تونس وأسباب فرض الحماية.",
+    "إصلاحان على الأقل وسببان. التنقيط: الإصلاحات (3)، الأسباب (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b9",
+  "g": "fr",
+  "t": "Les systèmes de deux équations à deux inconnues",
+  "d": "Résoudre par substitution et par combinaison.",
+  "lessons": [
+   [
+    "Substitution",
+    "Pour résoudre x + y = 7 et x − y = 1, on exprime x = y + 1 dans la première : (y + 1) + y = 7 donc y = 3 et x = 4. On vérifie dans les deux équations.",
+    [
+     [
+      "x + y = 7 et x − y = 1 : x =",
+      [
+       "4",
+       "3",
+       "6"
+      ],
+      0,
+      "⁦4 + 3 = 7⁩."
+     ],
+     [
+      "Alors y =",
+      [
+       "3",
+       "4",
+       "1"
+      ],
+      0,
+      "⁦7 − 4⁩."
+     ]
+    ]
+   ],
+   [
+    "Combinaison",
+    "On additionne ou soustrait les équations pour éliminer une inconnue : 2x + y = 11 et x + y = 7. En soustrayant : x = 4 puis y = 3.",
+    [
+     [
+      "2x + y = 11 et x + y = 7 : x =",
+      [
+       "4",
+       "7",
+       "11"
+      ],
+      0,
+      "⁦11 − 7⁩."
+     ],
+     [
+      "Un système a :",
+      [
+       "une solution unique en général",
+       "toujours dix solutions",
+       "aucune équation"
+      ],
+      0,
+      "Cas général."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "x = 2, y = 5 : x + y =",
+     [
+      "7",
+      "10",
+      "3"
+     ],
+     0,
+     "⁦2 + 5⁩."
+    ],
+    [
+     "Il faut toujours :",
+     [
+      "vérifier la solution",
+      "ignorer",
+      "deviner"
+     ],
+     0,
+     "Contrôle."
+    ]
+   ],
+   [
+    "Un stylo et un cahier coûtent 5 D ; deux stylos et un cahier coûtent 7 D. Trouve les prix.",
+    "Stylo 2 D, cahier 3 D. Barème : système (2), résolution (2), vérification (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b9",
+  "g": "ar",
+  "t": "التلخيص وإعادة صياغة النص",
+  "d": "تلخيص نص دون تحريف.",
+  "lessons": [
+   [
+    "قواعد التلخيص",
+    "التلخيص اختصار النص بأسلوبنا مع الاحتفاظ بالأفكار الأساسية. نقرأ النص جيدًا، ونحدد الأفكار الرئيسة، ونحذف الأمثلة والتكرار، ونكتب بجمل قصيرة مترابطة، ولا نضيف رأيًا شخصيًا.",
+    [
+     [
+      "نحذف في التلخيص:",
+      [
+       "الأمثلة والتكرار",
+       "الأفكار الرئيسة",
+       "العنوان فقط"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "لا نضيف:",
+      [
+       "رأيًا شخصيًا",
+       "رابطًا",
+       "نقطة"
+      ],
+      0,
+      "أمانة."
+     ]
+    ]
+   ],
+   [
+    "إعادة الصياغة",
+    "إعادة الصياغة التعبير عن الفكرة نفسها بألفاظ مختلفة، فنستعمل المرادفات ونغير ترتيب الجملة. وطول الملخص نحو ثلث النص.",
+    [
+     [
+      "طول الملخص نحو:",
+      [
+       "ثلث النص",
+       "ضعف النص",
+       "كلمة"
+      ],
+      0,
+      "حجم."
+     ],
+     [
+      "إعادة الصياغة تستعمل:",
+      [
+       "المرادفات",
+       "الحذف الكامل",
+       "النسخ الحرفي"
+      ],
+      0,
+      "أسلوب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أول خطوة:",
+     [
+      "قراءة النص جيدًا",
+      "الكتابة مباشرة",
+      "النسخ"
+     ],
+     0,
+     "منهج."
+    ],
+    [
+     "الأفكار الرئيسة:",
+     [
+      "نحتفظ بها",
+      "نحذفها",
+      "نخفيها"
+     ],
+     0,
+     "قاعدة."
+    ]
+   ],
+   [
+    "لخص في ثلاثة أسطر نصًّا من اختيارك عن أهمية الرياضة.",
+    "أفكار رئيسة وإيجاز وأمانة. التنقيط: الأفكار (3)، الأسلوب (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b9",
+  "g": "ar",
+  "t": "الرسالة العصبية والمنعكس والحواس",
+  "d": "فهم انتقال الرسالة العصبية.",
+  "lessons": [
+   [
+    "الجهاز العصبي",
+    "يتكون الجهاز العصبي من الدماغ والنخاع الشوكي والأعصاب. تستقبل الحواس المنبهات (ضوء، صوت، لمس) فتنقلها الأعصاب الحسية إلى الدماغ، ثم تصدر الأعصاب الحركية الأوامر إلى العضلات.",
+    [
+     [
+      "تنقل الأعصاب الحسية:",
+      [
+       "المعلومات إلى الدماغ",
+       "الأوامر إلى العضلات",
+       "الغذاء"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "يتكون الجهاز العصبي من:",
+      [
+       "الدماغ والنخاع والأعصاب",
+       "القلب والرئتين",
+       "العظام فقط"
+      ],
+      0,
+      "مكونات."
+     ]
+    ]
+   ],
+   [
+    "المنعكس",
+    "المنعكس استجابة سريعة لا إرادية يمر عبر النخاع الشوكي دون انتظار الدماغ، كسحب اليد عند لمس جسم ساخن. وهو يحمي الجسم من الأذى.",
+    [
+     [
+      "سحب اليد من النار هو:",
+      [
+       "منعكس",
+       "حركة إرادية",
+       "تفكير"
+      ],
+      0,
+      "مثال."
+     ],
+     [
+      "المنعكس يمر عبر:",
+      [
+       "النخاع الشوكي",
+       "الأمعاء",
+       "الرئتين"
+      ],
+      0,
+      "مسار."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحاسة المسؤولة عن الرؤية:",
+     [
+      "العين",
+      "الأذن",
+      "الأنف"
+     ],
+     0,
+     "عضو."
+    ],
+    [
+     "التعب والنوم يؤثران في:",
+     [
+      "الانتباه",
+      "الشكل الخارجي فقط",
+      "لون العينين"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "اشرح مسار الرسالة العصبية في منعكس سحب اليد من جسم ساخن.",
+    "مستقبل، عصب حسي، نخاع، عصب حركي، عضلة. التنقيط: كل مرحلة (1,2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b9",
+  "g": "fr",
+  "t": "Les schémas électriques et les montages simples",
+  "d": "Lire et réaliser un schéma de circuit.",
+  "lessons": [
+   [
+    "Symboles",
+    "Un schéma électrique utilise des symboles normalisés : pile, lampe, interrupteur, fil, résistance. Un circuit doit être fermé pour que le courant circule : le courant va de la borne + vers la borne −.",
+    [
+     [
+      "Un circuit ouvert :",
+      [
+       "ne laisse pas passer le courant",
+       "laisse passer le courant",
+       "est une pile"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "L'interrupteur sert à :",
+      [
+       "ouvrir ou fermer le circuit",
+       "produire l'énergie",
+       "mesurer"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Montages en série et en dérivation",
+    "En série les lampes sont à la suite : si l'une grille, toutes s'éteignent. En dérivation elles sont sur des branches parallèles : chacune fonctionne indépendamment. Les maisons sont câblées en dérivation.",
+    [
+     [
+      "En dérivation, si une lampe grille :",
+      [
+       "les autres restent allumées",
+       "toutes s'éteignent",
+       "elles explosent"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Les prises d'une maison sont en :",
+      [
+       "dérivation",
+       "série",
+       "boucle ouverte"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un fusible protège contre :",
+     [
+      "les surintensités",
+      "le froid",
+      "le bruit"
+     ],
+     0,
+     "Sécurité."
+    ],
+    [
+     "Le courant circule dans un circuit :",
+     [
+      "fermé",
+      "ouvert",
+      "sans source"
+     ],
+     0,
+     "Condition."
+    ]
+   ],
+   [
+    "Dessine le schéma d'un circuit avec une pile, un interrupteur et deux lampes en dérivation.",
+    "Symboles corrects, circuit fermé, branches. Barème : symboles (2), circuit (2), dérivation (2)."
+   ]
+  ]
  }
 ]
