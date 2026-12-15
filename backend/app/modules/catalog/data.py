@@ -81,7 +81,7 @@ TRACKS = [
     item("experimental", "العلوم التجريبية", "Sciences expérimentales", "Experimental sciences"),
     item("economy", "الاقتصاد والتصرف", "Économie et gestion", "Economics and management"),
     item("technical", "العلوم التقنية", "Sciences techniques", "Technical sciences"),
-    item("computing", "علوم الإعلامية", "Sciences informatiques", "Computer science track"),
+    item("computing", "علوم الإعلامية", "Sciences informatiques", "Computer science"),
 ]
 _UPPER_TRACKS = ["letters", "mathematics", "experimental", "economy", "technical", "computing"]
 LEVEL_TRACKS = {
