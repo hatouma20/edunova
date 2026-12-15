@@ -69528,5 +69528,1385 @@
     "Prophase, métaphase, anaphase, télophase correctement décrites. Barème : phase (1,5)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les suites numériques et le raisonnement par récurrence",
+  "d": "Étudier une suite et démontrer par récurrence.",
+  "lessons": [
+   [
+    "Suites arithmétiques et géométriques",
+    "Suite arithmétique : uₙ₊₁ = uₙ + r, uₙ = u₀ + n r. Suite géométrique : uₙ₊₁ = q uₙ, uₙ = u₀ qⁿ. Une suite géométrique de raison |q| < 1 converge vers 0.",
+    [
+     [
+      "u₀ = 2, r = 3 : u₄ =",
+      [
+       "14",
+       "11",
+       "20"
+      ],
+      0,
+      "⁦2 + 4 × 3⁩."
+     ],
+     [
+      "u₀ = 3, q = 2 : u₃ =",
+      [
+       "24",
+       "18",
+       "9"
+      ],
+      0,
+      "⁦3 × 2³⁩."
+     ]
+    ]
+   ],
+   [
+    "La récurrence",
+    "Pour démontrer P(n) pour tout n ≥ n₀ : initialisation (P(n₀) est vraie), hérédité (si P(n) est vraie alors P(n+1) est vraie), conclusion.",
+    [
+     [
+      "Première étape :",
+      [
+       "l'initialisation",
+       "la conclusion",
+       "l'hérédité"
+      ],
+      0,
+      "ordre."
+     ],
+     [
+      "L'hérédité suppose :",
+      [
+       "P(n) vraie",
+       "P(n) fausse",
+       "rien"
+      ],
+      0,
+      "hypothèse."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Raison de 3, 6, 12, 24 :",
+     [
+      "2",
+      "3",
+      "4"
+     ],
+     0,
+     "quotient."
+    ],
+    [
+     "Limite de (1/2)ⁿ :",
+     [
+      "0",
+      "1",
+      "+∞"
+     ],
+     0,
+     "|q| < 1."
+    ]
+   ],
+   [
+    "Démontre par récurrence que 1 + 2 + … + n = n(n + 1)/2.",
+    "Initialisation n = 1 : 1 = 1. Hérédité : ajouter n+1 aux deux membres. Barème : initialisation (2), hérédité (3), conclusion (1)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Étude complète des fonctions exponentielle et logarithme",
+  "d": "Dresser le tableau de variations de fonctions usuelles.",
+  "lessons": [
+   [
+    "Propriétés",
+    "exp est strictement croissante sur ℝ, exp(a + b) = exp(a) exp(b), (exp x)' = exp x. ln est définie sur ]0 ; +∞[, ln(ab) = ln a + ln b, (ln x)' = 1/x. ln et exp sont réciproques.",
+    [
+     [
+      "(ln x)' =",
+      [
+       "1/x",
+       "x",
+       "ln x"
+      ],
+      0,
+      "dérivée."
+     ],
+     [
+      "ln(1) =",
+      [
+       "0",
+       "1",
+       "e"
+      ],
+      0,
+      "valeur."
+     ]
+    ]
+   ],
+   [
+    "Étude de fonction",
+    "Pour f(x) = x e^(−x) : f'(x) = (1 − x) e^(−x), positive avant 1 et négative après : maximum f(1) = 1/e. Limite en +∞ : 0 (croissances comparées).",
+    [
+     [
+      "f(x) = x e^(−x) a son maximum en :",
+      [
+       "x = 1",
+       "x = 0",
+       "x = 2"
+      ],
+      0,
+      "f' s'annule."
+     ],
+     [
+      "Limite de x e^(−x) en +∞ :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "croissances comparées."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "e^(ln 5) =",
+     [
+      "5",
+      "e",
+      "ln 5"
+     ],
+     0,
+     "réciproque."
+    ],
+    [
+     "ln(e²) =",
+     [
+      "2",
+      "e",
+      "1"
+     ],
+     0,
+     "propriété."
+    ]
+   ],
+   [
+    "Étudie les variations de f(x) = ln(x) − x sur ]0 ; +∞[ et donne son maximum.",
+    "f'(x) = 1/x − 1 s'annule en 1 ; maximum f(1) = −1. Barème : dérivée (2), signe (2), maximum (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Nombres complexes : module, argument et forme trigonométrique",
+  "d": "Passer de la forme algébrique à la forme trigonométrique.",
+  "lessons": [
+   [
+    "Module et argument",
+    "Pour z = a + ib, le module |z| = √(a² + b²) et l'argument θ vérifie cos θ = a/|z|, sin θ = b/|z|. Alors z = |z|(cos θ + i sin θ).",
+    [
+     [
+      "Module de 3 + 4i :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√(9 + 16)⁩."
+     ],
+     [
+      "Argument de 1 (réel positif) :",
+      [
+       "0",
+       "π/2",
+       "π"
+      ],
+      0,
+      "sur l'axe réel."
+     ]
+    ]
+   ],
+   [
+    "Opérations",
+    "Le module d'un produit est le produit des modules ; l'argument d'un produit est la somme des arguments. Pour z̄ = a − ib on a z z̄ = |z|².",
+    [
+     [
+      "i² =",
+      [
+       "−1",
+       "1",
+       "i"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "(1 + i)(1 − i) =",
+      [
+       "2",
+       "0",
+       "1 + i"
+      ],
+      0,
+      "⁦1 − i²⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Module de −2i :",
+     [
+      "2",
+      "−2",
+      "4"
+     ],
+     0,
+     "valeur absolue."
+    ],
+    [
+     "Conjugué de 3 + 2i :",
+     [
+      "3 − 2i",
+      "−3 + 2i",
+      "2 + 3i"
+     ],
+     0,
+     "signe de la partie imaginaire."
+    ]
+   ],
+   [
+    "Écris z = 1 + i sous forme trigonométrique.",
+    "|z| = √2, θ = π/4 ; z = √2 (cos π/4 + i sin π/4). Barème : module (2), argument (2), forme (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Primitives et intégrales : calculs usuels",
+  "d": "Calculer des intégrales avec des primitives.",
+  "lessons": [
+   [
+    "Primitives usuelles",
+    "Primitive de xⁿ : xⁿ⁺¹/(n+1) ; de 1/x : ln|x| ; de eˣ : eˣ ; de cos x : sin x. L'intégrale ∫ₐᵇ f(x) dx = F(b) − F(a).",
+    [
+     [
+      "Une primitive de 2x :",
+      [
+       "x²",
+       "2",
+       "x"
+      ],
+      0,
+      "dérivée."
+     ],
+     [
+      "∫₀¹ 2x dx =",
+      [
+       "1",
+       "2",
+       "0"
+      ],
+      0,
+      "⁦1² − 0²⁩."
+     ]
+    ]
+   ],
+   [
+    "Aire et valeur moyenne",
+    "Pour f positive, l'aire sous la courbe entre a et b vaut ∫ₐᵇ f. La valeur moyenne est (1/(b − a)) ∫ₐᵇ f(x) dx.",
+    [
+     [
+      "Aire sous y = x entre 0 et 2 :",
+      [
+       "2",
+       "4",
+       "1"
+      ],
+      0,
+      "⁦2²/2⁩."
+     ],
+     [
+      "Valeur moyenne de f(x) = 2 sur [0 ; 3] :",
+      [
+       "2",
+       "6",
+       "3"
+      ],
+      0,
+      "constante."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "∫₀² 3 dx =",
+     [
+      "6",
+      "3",
+      "5"
+     ],
+     0,
+     "⁦3 × 2⁩."
+    ],
+    [
+     "Primitive de eˣ :",
+     [
+      "eˣ",
+      "x eˣ",
+      "ln x"
+     ],
+     0,
+     "usuelle."
+    ]
+   ],
+   [
+    "Calcule l'aire sous y = x² entre 0 et 3.",
+    "∫₀³ x² dx = 27/3 = 9. Barème : primitive (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Les suites géométriques et les intérêts composés",
+  "d": "Appliquer les suites à l'épargne et aux emprunts.",
+  "lessons": [
+   [
+    "Intérêts composés",
+    "Un capital C placé à t % par an devient C(1 + t/100)ⁿ après n années. Les capitaux successifs forment une suite géométrique de raison 1 + t/100.",
+    [
+     [
+      "Raison pour un taux de 5 % :",
+      [
+       "1,05",
+       "0,05",
+       "5"
+      ],
+      0,
+      "⁦1 + 5/100⁩."
+     ],
+     [
+      "1000 à 10 % après 1 an :",
+      [
+       "1100",
+       "1010",
+       "1001"
+      ],
+      0,
+      "⁦1000 × 1,1⁩."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "Pour trouver le nombre d'années pour doubler un capital, on résout (1 + t/100)ⁿ = 2. Pour un emprunt, les annuités constantes remboursent capital et intérêts.",
+    [
+     [
+      "1000 à 10 % après 2 ans :",
+      [
+       "1210",
+       "1200",
+       "1100"
+      ],
+      0,
+      "⁦1000 × 1,1²⁩."
+     ],
+     [
+      "Les intérêts composés produisent :",
+      [
+       "des intérêts sur les intérêts",
+       "toujours le même gain",
+       "une perte"
+      ],
+      0,
+      "principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Taux de 3 % : raison :",
+     [
+      "1,03",
+      "0,97",
+      "3"
+     ],
+     0,
+     "formule."
+    ],
+    [
+     "Un capital qui double :",
+     [
+      "a une valeur finale = 2 × initiale",
+      "reste identique",
+      "diminue"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Un capital de 2000 dinars est placé à 5 % pendant 3 ans à intérêts composés. Calcule la valeur finale.",
+    "2000 × 1,05³ ≈ 2315,25 dinars. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Fonctions de coût, de recette et de bénéfice",
+  "d": "Étudier une fonction économique.",
+  "lessons": [
+   [
+    "Coût, recette, bénéfice",
+    "Le coût total C(q), la recette R(q) = p q et le bénéfice B(q) = R(q) − C(q). Le seuil de rentabilité est la quantité q pour laquelle B(q) = 0.",
+    [
+     [
+      "B(q) =",
+      [
+       "R(q) − C(q)",
+       "R(q) + C(q)",
+       "C(q) − R(q)"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "R(q) pour p = 5 et q = 10 :",
+      [
+       "50",
+       "15",
+       "5"
+      ],
+      0,
+      "⁦5 × 10⁩."
+     ]
+    ]
+   ],
+   [
+    "Maximiser le bénéfice",
+    "On dérive B(q), on cherche où B'(q) = 0 et on vérifie que c'est un maximum. Exemple : B(q) = −q² + 8q − 7, B'(q) = −2q + 8 s'annule en q = 4, B(4) = 9.",
+    [
+     [
+      "B(q) = −q² + 8q − 7 : B'(q) =",
+      [
+       "−2q + 8",
+       "−q + 8",
+       "2q + 8"
+      ],
+      0,
+      "dérivée."
+     ],
+     [
+      "Maximum atteint en :",
+      [
+       "q = 4",
+       "q = 8",
+       "q = 0"
+      ],
+      0,
+      "B' = 0."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si B(q) < 0 l'entreprise :",
+     [
+      "perd de l'argent",
+      "gagne",
+      "ferme"
+     ],
+     0,
+     "interprétation."
+    ],
+    [
+     "Le seuil de rentabilité :",
+     [
+      "B(q) = 0",
+      "B(q) maximal",
+      "C(q) = 0"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Pour B(q) = −q² + 6q − 5, trouve le seuil de rentabilité et la quantité qui maximise le bénéfice.",
+    "B = 0 pour q = 1 et q = 5 ; maximum en q = 3 (B = 4). Barème : seuils (3), maximum (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Arithmétique : bases de numération et divisibilité",
+  "d": "Convertir les nombres entre bases et utiliser la divisibilité.",
+  "lessons": [
+   [
+    "Bases de numération",
+    "En base 2 les chiffres sont 0 et 1 : 1011₂ = 8 + 2 + 1 = 11. Pour passer de la base 10 à la base 2 on divise successivement par 2 et on lit les restes de bas en haut.",
+    [
+     [
+      "1010₂ vaut :",
+      [
+       "10",
+       "12",
+       "8"
+      ],
+      0,
+      "⁦8 + 2⁩."
+     ],
+     [
+      "13 en base 2 :",
+      [
+       "1101",
+       "1011",
+       "1110"
+      ],
+      0,
+      "⁦8 + 4 + 1⁩."
+     ]
+    ]
+   ],
+   [
+    "Divisibilité",
+    "a divise b s'il existe k tel que b = a k. Critères : 2 (dernier chiffre pair), 3 (somme des chiffres divisible par 3), 5 (finit par 0 ou 5), 9 (somme des chiffres divisible par 9).",
+    [
+     [
+      "Un multiple de 3 :",
+      [
+       "123",
+       "124",
+       "125"
+      ],
+      0,
+      "somme 6."
+     ],
+     [
+      "Un multiple de 9 :",
+      [
+       "729",
+       "730",
+       "731"
+      ],
+      0,
+      "somme 18."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les chiffres de la base 2 :",
+     [
+      "0 et 1",
+      "0 à 9",
+      "0 à 7"
+     ],
+     0,
+     "base 2."
+    ],
+    [
+     "Un nombre pair finit par :",
+     [
+      "0, 2, 4, 6, 8",
+      "1, 3, 5",
+      "5 seulement"
+     ],
+     0,
+     "critère."
+    ]
+   ],
+   [
+    "Convertis 25 en base 2 et vérifie en reconvertissant.",
+    "25 = 11001₂ ; 16 + 8 + 1 = 25. Barème : conversion (3), vérification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Optique géométrique : lentilles minces",
+  "d": "Construire l'image donnée par une lentille.",
+  "lessons": [
+   [
+    "Lentille convergente",
+    "Une lentille convergente a une distance focale f > 0. La relation de conjugaison : 1/OA' − 1/OA = 1/f. Le grandissement γ = OA'/OA = A'B'/AB.",
+    [
+     [
+      "Une lentille convergente :",
+      [
+       "fait converger la lumière",
+       "la disperse seulement",
+       "est opaque"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "Le grandissement relie :",
+      [
+       "taille de l'image et de l'objet",
+       "poids et masse",
+       "vitesse et temps"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Application",
+    "Si l'objet est à 30 cm et f = 10 cm (OA = −30), alors 1/OA' = 1/10 − 1/30 = 1/15, donc OA' = 15 cm : image réelle, renversée, plus petite.",
+    [
+     [
+      "OA' dans l'exemple :",
+      [
+       "15 cm",
+       "30 cm",
+       "10 cm"
+      ],
+      0,
+      "⁦1/10 − 1/30⁩."
+     ],
+     [
+      "L'image est :",
+      [
+       "réelle et renversée",
+       "virtuelle et droite",
+       "invisible"
+      ],
+      0,
+      "résultat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f = 20 cm : vergence :",
+     [
+      "5 dioptries",
+      "20 dioptries",
+      "0,5 dioptrie"
+     ],
+     0,
+     "⁦1 ÷ 0,2⁩."
+    ],
+    [
+     "L'œil se comporte comme :",
+     [
+      "une lentille convergente",
+      "un miroir",
+      "un prisme"
+     ],
+     0,
+     "analogie."
+    ]
+   ],
+   [
+    "Un objet est à 40 cm d'une lentille de focale 20 cm. Calcule la position de l'image et le grandissement.",
+    "OA' = 40 cm ; γ = −1. Barème : relation (3), position (2), grandissement (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les lois de Newton et le mouvement d'un satellite",
+  "d": "Appliquer la deuxième loi de Newton à un mouvement circulaire.",
+  "lessons": [
+   [
+    "Deuxième loi",
+    "Dans un référentiel galiléen, ΣF = m a. Pour un satellite en orbite circulaire autour de la Terre, la seule force est la gravitation F = G M m / r², dirigée vers le centre.",
+    [
+     [
+      "Force sur un satellite :",
+      [
+       "la gravitation",
+       "les frottements",
+       "la poussée d'Archimède"
+      ],
+      0,
+      "seule force."
+     ],
+     [
+      "ΣF = m a donne a =",
+      [
+       "ΣF ÷ m",
+       "ΣF × m",
+       "m ÷ ΣF"
+      ],
+      0,
+      "loi."
+     ]
+    ]
+   ],
+   [
+    "Vitesse et période",
+    "L'accélération est centripète : a = v²/r. On obtient v = √(G M / r) et la période T = 2π r / v. Plus l'orbite est haute, plus la vitesse est faible.",
+    [
+     [
+      "Si r augmente, v :",
+      [
+       "diminue",
+       "augmente",
+       "reste constante"
+      ],
+      0,
+      "v = √(GM/r)."
+     ],
+     [
+      "La période T :",
+      [
+       "2π r / v",
+       "v / r",
+       "r × v"
+      ],
+      0,
+      "tour complet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un satellite géostationnaire a une période de :",
+     [
+      "24 h",
+      "1 h",
+      "1 an"
+     ],
+     0,
+     "synchrone."
+    ],
+    [
+     "L'accélération est dirigée vers :",
+     [
+      "le centre de la Terre",
+      "l'extérieur",
+      "la vitesse"
+     ],
+     0,
+     "centripète."
+    ]
+   ],
+   [
+    "Explique pourquoi la vitesse d'un satellite dépend de son altitude, sans la masse du satellite.",
+    "v = √(GM/r) : m disparaît dans m a = G M m / r². Barème : loi (2), calcul (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les circuits RLC en régime sinusoïdal forcé",
+  "d": "Impédance et résonance.",
+  "lessons": [
+   [
+    "Impédance",
+    "Un circuit RLC série alimenté par une tension sinusoïdale a pour impédance Z = √(R² + (Lω − 1/(Cω))²). L'intensité efficace vaut I = U/Z.",
+    [
+     [
+      "L'unité de l'impédance :",
+      [
+       "ohm",
+       "henry",
+       "farad"
+      ],
+      0,
+      "SI."
+     ],
+     [
+      "I = U / Z pour U = 10 V et Z = 5 Ω :",
+      [
+       "2 A",
+       "50 A",
+       "0,5 A"
+      ],
+      0,
+      "⁦10 ÷ 5⁩."
+     ]
+    ]
+   ],
+   [
+    "Résonance",
+    "À la résonance Lω = 1/(Cω) : Z est minimale et égale à R, l'intensité est maximale, et la fréquence propre est f₀ = 1/(2π√(LC)).",
+    [
+     [
+      "À la résonance Z vaut :",
+      [
+       "R",
+       "0",
+       "L"
+      ],
+      0,
+      "minimale."
+     ],
+     [
+      "À la résonance l'intensité est :",
+      [
+       "maximale",
+       "nulle",
+       "constante"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f₀ augmente si C :",
+     [
+      "diminue",
+      "augmente",
+      "reste"
+     ],
+     0,
+     "1/√(LC)."
+    ],
+    [
+     "Un circuit radio utilise la résonance pour :",
+     [
+      "choisir une station",
+      "chauffer",
+      "stocker"
+     ],
+     0,
+     "application."
+    ]
+   ],
+   [
+    "Calcule la fréquence propre d'un circuit avec L = 0,1 H et C = 10 µF.",
+    "f₀ ≈ 159 Hz (⁦1 ÷ (2π√(10⁻⁶))⁩). Barème : formule (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les acides, les bases et le pH",
+  "d": "Mesurer le pH et décrire une réaction acide-base.",
+  "lessons": [
+   [
+    "Le pH",
+    "Le pH mesure l'acidité : pH = −log[H₃O⁺]. À 25 °C, pH < 7 : solution acide ; pH = 7 : neutre ; pH > 7 : basique. Une unité de pH correspond à un facteur 10 sur [H₃O⁺].",
+    [
+     [
+      "pH = 3 : la solution est :",
+      [
+       "acide",
+       "basique",
+       "neutre"
+      ],
+      0,
+      "inférieur à 7."
+     ],
+     [
+      "[H₃O⁺] = 10⁻⁴ mol/L : pH =",
+      [
+       "4",
+       "10",
+       "−4"
+      ],
+      0,
+      "⁦−log 10⁻⁴⁩."
+     ]
+    ]
+   ],
+   [
+    "Dosage acide-base",
+    "Au dosage, l'équivalence est atteinte quand n(acide) = n(base) pour une réaction 1 pour 1 : Ca Va = Cb Vb. Un indicateur coloré (ou un pH-mètre) repère l'équivalence.",
+    [
+     [
+      "Ca Va = Cb Vb à :",
+      [
+       "l'équivalence",
+       "l'ébullition",
+       "la dilution"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Ca = 0,1 mol/L, Va = 20 mL, Cb = 0,2 mol/L : Vb =",
+      [
+       "10 mL",
+       "40 mL",
+       "5 mL"
+      ],
+      0,
+      "⁦0,1 × 20 ÷ 0,2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un pH-mètre mesure :",
+     [
+      "le pH",
+      "la masse",
+      "la vitesse"
+     ],
+     0,
+     "appareil."
+    ],
+    [
+     "L'eau pure à 25 °C a un pH :",
+     [
+      "7",
+      "0",
+      "14"
+     ],
+     0,
+     "neutre."
+    ]
+   ],
+   [
+    "On dose 25 mL d'acide chlorhydrique par de la soude à 0,1 mol/L ; l'équivalence est à 20 mL. Calcule la concentration de l'acide.",
+    "Ca = 0,1 × 20 ÷ 25 = 0,08 mol/L. Barème : relation (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "La respiration cellulaire et la fermentation",
+  "d": "Comparer les voies de production d'énergie.",
+  "lessons": [
+   [
+    "La respiration",
+    "En présence d'oxygène, la cellule oxyde le glucose en CO₂ et en eau, produisant beaucoup d'ATP (environ 36 à 38 par glucose). Elle a lieu dans la mitochondrie.",
+    [
+     [
+      "La respiration cellulaire se fait dans :",
+      [
+       "la mitochondrie",
+       "le noyau",
+       "la membrane seulement"
+      ],
+      0,
+      "localisation."
+     ],
+     [
+      "Elle utilise :",
+      [
+       "le dioxygène",
+       "l'azote",
+       "l'hélium"
+      ],
+      0,
+      "réactif."
+     ]
+    ]
+   ],
+   [
+    "La fermentation",
+    "Sans oxygène, la fermentation produit peu d'ATP (environ 2 par glucose) : fermentation alcoolique chez la levure (éthanol + CO₂) ou lactique dans le muscle (acide lactique).",
+    [
+     [
+      "Fermentation lactique dans :",
+      [
+       "le muscle",
+       "le cerveau",
+       "l'os"
+      ],
+      0,
+      "exemple."
+     ],
+     [
+      "La levure produit :",
+      [
+       "de l'éthanol",
+       "du lait",
+       "de l'oxygène"
+      ],
+      0,
+      "fermentation alcoolique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Rendement le plus élevé :",
+     [
+      "respiration",
+      "fermentation",
+      "les deux sont égaux"
+     ],
+     0,
+     "ATP."
+    ],
+    [
+     "Le pain lève grâce à :",
+     [
+      "la levure",
+      "le sel",
+      "la farine seulement"
+     ],
+     0,
+     "CO₂."
+    ]
+   ],
+   [
+    "Compare la respiration et la fermentation (condition, produits, rendement).",
+    "Respiration : O₂, CO₂ + H₂O, beaucoup d'ATP ; fermentation : sans O₂, éthanol ou lactate, peu d'ATP. Barème : conditions (2), produits (2), rendement (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le commerce extérieur et la balance des paiements",
+  "d": "Lire les échanges d'un pays avec le reste du monde.",
+  "lessons": [
+   [
+    "La balance commerciale",
+    "La balance commerciale = exportations − importations de biens. Elle est excédentaire si X > M et déficitaire si X < M. Le taux de couverture = X ÷ M × 100.",
+    [
+     [
+      "X = 80, M = 100 : la balance est :",
+      [
+       "déficitaire",
+       "excédentaire",
+       "équilibrée"
+      ],
+      0,
+      "⁦80 − 100⁩."
+     ],
+     [
+      "Taux de couverture pour X = 80 et M = 100 :",
+      [
+       "80 %",
+       "125 %",
+       "20 %"
+      ],
+      0,
+      "⁦80 ÷ 100⁩."
+     ]
+    ]
+   ],
+   [
+    "La balance des paiements",
+    "La balance des paiements enregistre toutes les opérations avec l'étranger : compte courant (biens, services, revenus, transferts) et compte de capital et financier.",
+    [
+     [
+      "Le compte courant contient :",
+      [
+       "biens et services",
+       "seulement l'or",
+       "seulement les impôts"
+      ],
+      0,
+      "contenu."
+     ],
+     [
+      "La balance des paiements enregistre :",
+      [
+       "les opérations avec l'étranger",
+       "les prix",
+       "les salaires internes"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un pays qui exporte plus qu'il n'importe :",
+     [
+      "a un excédent",
+      "a un déficit",
+      "est fermé"
+     ],
+     0,
+     "balance."
+    ],
+    [
+     "Une dévaluation rend les exportations :",
+     [
+      "moins chères",
+      "plus chères",
+      "impossibles"
+     ],
+     0,
+     "effet."
+    ]
+   ],
+   [
+    "La Tunisie exporte 20 et importe 30 (milliards). Calcule le solde, le taux de couverture et interprète.",
+    "Solde −10 ; taux 66,7 % ; déficit commercial. Barème : solde (2), taux (2), interprétation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le plan de financement et les sources de capitaux",
+  "d": "Choisir comment financer un projet.",
+  "lessons": [
+   [
+    "Les sources",
+    "Une entreprise se finance par ses capitaux propres (apports, bénéfices mis en réserve) et par l'endettement (emprunts bancaires, crédit fournisseur). On compare coût, durée et risque.",
+    [
+     [
+      "Un emprunt bancaire est :",
+      [
+       "une dette",
+       "un apport en capital",
+       "un bénéfice"
+      ],
+      0,
+      "nature."
+     ],
+     [
+      "Les bénéfices mis en réserve sont :",
+      [
+       "des capitaux propres",
+       "une dette",
+       "une charge"
+      ],
+      0,
+      "autofinancement."
+     ]
+    ]
+   ],
+   [
+    "Le plan de financement",
+    "Il met en regard les besoins (investissements, besoin en fonds de roulement) et les ressources (capitaux propres, emprunts, subventions). Il doit être équilibré : ressources ≥ besoins.",
+    [
+     [
+      "Un plan équilibré :",
+      [
+       "ressources ≥ besoins",
+       "besoins > ressources",
+       "sans emprunt"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "Un investissement est :",
+      [
+       "un besoin durable",
+       "une ressource",
+       "une dette"
+      ],
+      0,
+      "nature."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Besoins 100, capitaux propres 60 : emprunt nécessaire :",
+     [
+      "40",
+      "60",
+      "160"
+     ],
+     0,
+     "⁦100 − 60⁩."
+    ],
+    [
+     "L'autofinancement évite :",
+     [
+      "certains intérêts",
+      "tous les impôts",
+      "le travail"
+     ],
+     0,
+     "avantage."
+    ]
+   ],
+   [
+    "Une PME doit financer un investissement de 200 000 dinars avec 80 000 de capitaux propres et un emprunt. Calcule l'emprunt et le taux d'endettement sur ce projet.",
+    "Emprunt 120 000 ; 60 % du projet. Barème : emprunt (3), taux (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "f": "letters",
+  "g": "en",
+  "t": "The argumentative essay: introduction, body and conclusion",
+  "d": "Plan and write a structured essay.",
+  "lessons": [
+   [
+    "Structure",
+    "An argumentative essay has an introduction (hook, background, thesis), body paragraphs (topic sentence, evidence, explanation) and a conclusion (restate the thesis, final thought). Each paragraph develops one idea.",
+    [
+     [
+      "The thesis is:",
+      [
+       "your main position",
+       "the title",
+       "the conclusion"
+      ],
+      0,
+      "definition."
+     ],
+     [
+      "A body paragraph starts with:",
+      [
+       "a topic sentence",
+       "a question mark",
+       "the conclusion"
+      ],
+      0,
+      "structure."
+     ]
+    ]
+   ],
+   [
+    "Linking and style",
+    "Use linking words: firstly, moreover, however, on the other hand, in conclusion. Support claims with facts and examples. Avoid personal slang and keep a formal tone.",
+    [
+     [
+      "A word to add an idea:",
+      [
+       "moreover",
+       "however",
+       "although"
+      ],
+      0,
+      "addition."
+     ],
+     [
+      "A word to contrast:",
+      [
+       "on the other hand",
+       "firstly",
+       "in addition"
+      ],
+      0,
+      "contrast."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "In conclusion we:",
+     [
+      "restate the thesis",
+      "start a new idea",
+      "ask permission"
+     ],
+     0,
+     "function."
+    ],
+    [
+     "Evidence can be:",
+     [
+      "facts and examples",
+      "rumours",
+      "jokes"
+     ],
+     0,
+     "support."
+    ]
+   ],
+   [
+    "Write an introduction and a conclusion for an essay on 'Social media: more good than harm?'",
+    "Hook, thesis, restated thesis, closing thought. Marking: introduction (3), conclusion (3)."
+   ]
+  ]
  }
 ]
