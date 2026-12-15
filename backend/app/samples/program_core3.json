@@ -109635,5 +109635,1097 @@
     "ثلاثة أخطار وحلول. التنقيط: كل خطر مع حل (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s1",
+  "g": "ar",
+  "t": "الشعر الأموي والأغراض الجديدة",
+  "d": "التعرف على النقائض والغزل والشعر السياسي.",
+  "lessons": [
+   [
+    "عصر بني أمية",
+    "ازدهر الشعر في العصر الأموي بتأثير الصراع السياسي والقبلي. ظهرت النقائض بين جرير والفرزدق والأخطل، والغزل العذري عند جميل بثينة وقيس بن الملوح، والشعر السياسي الذي يدافع عن الأحزاب.",
+    [
+     [
+      "اشتهرت في العصر الأموي:",
+      [
+       "النقائض",
+       "الشعر الحر",
+       "المسرح الحديث"
+      ],
+      0,
+      "ظاهرة."
+     ],
+     [
+      "من شعراء النقائض:",
+      [
+       "جرير والفرزدق",
+       "المتنبي والبحتري",
+       "شوقي وحافظ"
+      ],
+      0,
+      "أعلام."
+     ]
+    ]
+   ],
+   [
+    "الغزل العذري",
+    "الغزل العذري عفيف يتغنى بحب واحد صادق وبحزن الفراق، كما في شعر جميل بثينة. وهو يختلف عن الغزل الصريح الذي اشتهر به عمر بن أبي ربيعة.",
+    [
+     [
+      "الغزل العذري:",
+      [
+       "عفيف وفيه وفاء",
+       "صريح ومبتذل",
+       "هجائي"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "اشتهر بالغزل الصريح:",
+      [
+       "عمر بن أبي ربيعة",
+       "جميل بثينة",
+       "قيس بن الملوح"
+      ],
+      0,
+      "علم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "النقائض شعر:",
+     [
+      "مناظرة بين شاعرين",
+      "رثاء فقط",
+      "وصف الطبيعة"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الشعر السياسي ارتبط بـ:",
+     [
+      "الأحزاب",
+      "الأعراس",
+      "الأسواق"
+     ],
+     0,
+     "سياق."
+    ]
+   ],
+   [
+    "قارن بين الغزل العذري والغزل الصريح في ثلاث نقاط.",
+    "ثلاث نقاط مقارنة. التنقيط: كل نقطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "La géométrie dans le plan : repères et droites",
+  "d": "Utiliser coordonnées, distance et équation de droite.",
+  "lessons": [
+   [
+    "Distance et milieu",
+    "Dans un repère orthonormé, la distance AB = √((x_B − x_A)² + (y_B − y_A)²) et le milieu I a pour coordonnées ((x_A + x_B)/2 ; (y_A + y_B)/2). Pour A(0 ; 0) et B(6 ; 8), AB = 10 et I(3 ; 4).",
+    [
+     [
+      "A(0 ; 0), B(3 ; 4) : AB =",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√(9 + 16)⁩."
+     ],
+     [
+      "Milieu de [(2 ; 4), (6 ; 8)] :",
+      [
+       "(4 ; 6)",
+       "(8 ; 12)",
+       "(2 ; 2)"
+      ],
+      0,
+      "Moyennes."
+     ]
+    ]
+   ],
+   [
+    "Équation de droite",
+    "Une droite non verticale a pour équation y = m x + p, où m est le coefficient directeur. Pour deux points A et B : m = (y_B − y_A) ÷ (x_B − x_A). Droites parallèles : même m.",
+    [
+     [
+      "Droite par (0 ; 1) et (2 ; 5) : m =",
+      [
+       "2",
+       "4",
+       "0,5"
+      ],
+      0,
+      "⁦(5 − 1) ÷ 2⁩."
+     ],
+     [
+      "Deux droites parallèles ont :",
+      [
+       "le même coefficient directeur",
+       "des coefficients opposés",
+       "aucun point"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "y = 3x − 2 : p =",
+     [
+      "−2",
+      "3",
+      "2"
+     ],
+     0,
+     "Ordonnée à l'origine."
+    ],
+    [
+     "La droite y = 2x passe par :",
+     [
+      "l'origine",
+      "(0 ; 5)",
+      "aucun point"
+     ],
+     0,
+     "p = 0."
+    ]
+   ],
+   [
+    "Détermine l'équation de la droite (AB) avec A(1 ; 2) et B(3 ; 8) et le milieu de [AB].",
+    "m = 3, y = 3x − 1 ; I(2 ; 5). Barème : droite (4), milieu (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s1",
+  "g": "fr",
+  "t": "La pression et la loi des gaz",
+  "d": "Étudier pression et volume.",
+  "lessons": [
+   [
+    "La pression",
+    "La pression p = F ÷ S (en pascals, 1 Pa = 1 N/m²). La pression atmosphérique est environ 1 013 hPa. Dans un liquide, p augmente avec la profondeur : Δp = ρ × g × h.",
+    [
+     [
+      "p = F ÷ S : F = 100 N, S = 2 m² :",
+      [
+       "50 Pa",
+       "200 Pa",
+       "102 Pa"
+      ],
+      0,
+      "⁦100 ÷ 2⁩."
+     ],
+     [
+      "Dans l'eau, la pression :",
+      [
+       "augmente avec la profondeur",
+       "diminue avec la profondeur",
+       "reste nulle"
+      ],
+      0,
+      "Hydrostatique."
+     ]
+    ]
+   ],
+   [
+    "Loi de Boyle-Mariotte",
+    "À température constante, le produit p × V d'un gaz est constant : p₁V₁ = p₂V₂. Si on divise le volume par 2, la pression double. Exemple : 2 bar sur 4 L → 4 bar sur 2 L.",
+    [
+     [
+      "p₁V₁ = p₂V₂ : 2 bar, 4 L, V₂ = 2 L : p₂ =",
+      [
+       "4 bar",
+       "1 bar",
+       "8 bar"
+      ],
+      0,
+      "⁦2 × 4 ÷ 2⁩."
+     ],
+     [
+      "Comprimer un gaz :",
+      [
+       "augmente sa pression",
+       "diminue sa pression",
+       "la supprime"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une pression de 2 000 Pa =",
+     [
+      "20 hPa",
+      "2 hPa",
+      "200 hPa"
+     ],
+     0,
+     "⁦2000 ÷ 100⁩."
+    ],
+    [
+     "Le manomètre mesure :",
+     [
+      "la pression",
+      "la tension",
+      "la masse"
+     ],
+     0,
+     "Instrument."
+    ]
+   ],
+   [
+    "Un gaz occupe 6 L à 1 bar. Quelle est sa pression quand le volume passe à 2 L (T constante) ?",
+    "p₂ = 3 bar. Barème : relation (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Expressing opinions on social issues",
+  "d": "Discuss social topics in writing.",
+  "lessons": [
+   [
+    "Useful structures",
+    "Express opinions: I strongly believe that..., In my view..., As far as I'm concerned... Give reasons: because, since, due to. Concede: Although..., Even though...",
+    [
+     [
+      "'As far as I'm concerned' introduces:",
+      [
+       "an opinion",
+       "a question",
+       "a date"
+      ],
+      0,
+      "Function."
+     ],
+     [
+      "'Although' shows:",
+      [
+       "concession",
+       "addition",
+       "time"
+      ],
+      0,
+      "Function."
+     ]
+    ]
+   ],
+   [
+    "Writing a paragraph",
+    "A paragraph starts with a topic sentence, gives two supporting ideas with examples and ends with a concluding sentence. Example: Public transport should be free because it reduces traffic. For instance, in some cities...",
+    [
+     [
+      "The topic sentence:",
+      [
+       "states the main idea",
+       "closes the text",
+       "adds a quotation only"
+      ],
+      0,
+      "Role."
+     ],
+     [
+      "A paragraph needs:",
+      [
+       "supporting examples",
+       "no ideas",
+       "only dates"
+      ],
+      0,
+      "Content."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "'For instance' introduces:",
+     [
+      "an example",
+      "a conclusion",
+      "an opinion only"
+     ],
+     0,
+     "Linker."
+    ],
+    [
+     "A concluding sentence:",
+     [
+      "wraps up the idea",
+      "starts a new topic",
+      "repeats the quotation"
+     ],
+     0,
+     "Role."
+    ]
+   ],
+   [
+    "Write a paragraph defending 'School uniforms should be compulsory' or the opposite view.",
+    "Topic sentence, arguments, examples, conclusion. Marking: structure (3), arguments (3), language (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s1",
+  "g": "ar",
+  "t": "علم الأجنة والتكاثر عند النبات",
+  "d": "فهم التكاثر الجنسي واللاجنسي عند النباتات.",
+  "lessons": [
+   [
+    "التكاثر اللاجنسي",
+    "تتكاثر بعض النباتات لاجنسيًا بالعقل والسوق الزاحفة والدرنات (البطاطا)، فتنتج أفرادًا مطابقة للأصل وراثيًا. وهو سريع ولا يحتاج إلى لقاح.",
+    [
+     [
+      "التكاثر اللاجنسي ينتج أفرادًا:",
+      [
+       "مطابقة للأصل",
+       "مختلفة تمامًا",
+       "ميتة"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "البطاطا تتكاثر بـ:",
+      [
+       "الدرنات",
+       "الأجنحة",
+       "الريش"
+      ],
+      0,
+      "مثال."
+     ]
+    ]
+   ],
+   [
+    "التكاثر الجنسي",
+    "في التكاثر الجنسي يصل اللقاح من المئبر إلى الميسم (التلقيح)، ثم يحدث الإخصاب في المبيض فتتحول البويضة إلى بذرة والمبيض إلى ثمرة. يضمن ذلك تنوعًا وراثيًا.",
+    [
+     [
+      "تتحول البويضة بعد الإخصاب إلى:",
+      [
+       "بذرة",
+       "زهرة",
+       "جذر"
+      ],
+      0,
+      "تحول."
+     ],
+     [
+      "التلقيح هو انتقال:",
+      [
+       "اللقاح إلى الميسم",
+       "الماء إلى الجذر",
+       "الثمرة إلى الأرض"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحشرات تساعد على:",
+     [
+      "التلقيح",
+      "الإخصاب في الجذر",
+      "التبخر"
+     ],
+     0,
+     "دور."
+    ],
+    [
+     "التكاثر الجنسي يعطي:",
+     [
+      "تنوعًا وراثيًا",
+      "نسخًا متطابقة",
+      "لا شيء"
+     ],
+     0,
+     "ميزة."
+    ]
+   ],
+   [
+    "قارن بين التكاثر الجنسي واللاجنسي عند النبات في ثلاث نقاط.",
+    "ثلاث نقاط. التنقيط: كل نقطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Le HTML et la création d'une page web",
+  "d": "Structurer une page web simple.",
+  "lessons": [
+   [
+    "Les balises",
+    "Le HTML décrit la structure d'une page avec des balises : <h1> titre, <p> paragraphe, <a> lien, <img> image, <ul> liste. Une page commence par <html> et contient <head> et <body>.",
+    [
+     [
+      "<p> sert à :",
+      [
+       "un paragraphe",
+       "un titre principal",
+       "une image"
+      ],
+      0,
+      "Balise."
+     ],
+     [
+      "Le contenu visible est dans :",
+      [
+       "<body>",
+       "<head>",
+       "<title> seul"
+      ],
+      0,
+      "Structure."
+     ]
+    ]
+   ],
+   [
+    "Liens et images",
+    "Un lien s'écrit <a href=\"page.html\">Texte</a>. Une image : <img src=\"photo.jpg\" alt=\"description\">. L'attribut alt aide l'accessibilité. Le CSS ajoute la mise en forme.",
+    [
+     [
+      "L'attribut alt sert à :",
+      [
+       "décrire l'image",
+       "changer sa taille",
+       "la supprimer"
+      ],
+      0,
+      "Accessibilité."
+     ],
+     [
+      "Le CSS gère :",
+      [
+       "la mise en forme",
+       "la base de données",
+       "le réseau"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "<h1> est :",
+     [
+      "le titre principal",
+      "un lien",
+      "un tableau"
+     ],
+     0,
+     "Balise."
+    ],
+    [
+     "Une balise fermante commence par :",
+     [
+      "</",
+      "<!",
+      "<?"
+     ],
+     0,
+     "Syntaxe."
+    ]
+   ],
+   [
+    "Écris le code d'une page avec un titre, un paragraphe et un lien vers une autre page.",
+    "Structure, titre, paragraphe, lien. Barème : 1,5 par élément."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s1",
+  "g": "fr",
+  "t": "Le circuit électronique de base : résistance, diode et transistor",
+  "d": "Reconnaître les composants électroniques.",
+  "lessons": [
+   [
+    "Résistance et diode",
+    "La résistance limite le courant (U = R × I). La diode laisse passer le courant dans un sens seulement (sens passant) ; la LED est une diode qui émet de la lumière. On les place en série avec une résistance de protection.",
+    [
+     [
+      "Une diode laisse passer le courant :",
+      [
+       "dans un seul sens",
+       "dans les deux sens",
+       "jamais"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Une LED sans résistance :",
+      [
+       "risque de griller",
+       "s'améliore",
+       "devient plus douce"
+      ],
+      0,
+      "Protection."
+     ]
+    ]
+   ],
+   [
+    "Le transistor",
+    "Le transistor fonctionne comme un interrupteur commandé : un petit courant sur la base permet de commander un courant plus grand. Il est à la base des circuits intégrés et de l'amplification.",
+    [
+     [
+      "Un transistor peut être :",
+      [
+       "un interrupteur commandé",
+       "un fil",
+       "une pile"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Il permet l'amplification :",
+      [
+       "d'un signal",
+       "d'une masse",
+       "d'un volume d'eau"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La résistance s'exprime en :",
+     [
+      "ohms",
+      "watts",
+      "volts"
+     ],
+     0,
+     "Unité."
+    ],
+    [
+     "Un circuit intégré contient :",
+     [
+      "de nombreux transistors",
+      "un seul fil",
+      "une pile"
+     ],
+     0,
+     "Composition."
+    ]
+   ],
+   [
+    "Calcule la résistance de protection d'une LED (2 V, 20 mA) alimentée en 5 V.",
+    "R = (5 − 2) ÷ 0,02 = 150 Ω. Barème : formule (2), calcul (2), unité (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s1",
+  "g": "ar",
+  "t": "الجغرافيا: الموارد الطبيعية والطاقة في العالم",
+  "d": "فهم توزيع الموارد والصراع عليها.",
+  "lessons": [
+   [
+    "توزيع الموارد",
+    "تتوزع الموارد الطبيعية توزيعًا غير متكافئ: النفط في الخليج العربي وروسيا والولايات المتحدة، والفحم في الصين، والغاز في روسيا وقطر. وتتحكم الدول المنتجة في الأسعار عبر منظمات كأوبك.",
+    [
+     [
+      "النفط يتركز في:",
+      [
+       "الخليج العربي",
+       "القطب فقط",
+       "الصحراء الأوروبية"
+      ],
+      0,
+      "توزيع."
+     ],
+     [
+      "أوبك منظمة:",
+      [
+       "للدول المصدرة للنفط",
+       "للمستهلكين",
+       "للتجار فقط"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "الطاقات البديلة",
+    "مع نضوب الموارد الأحفورية وأضرارها المناخية تتجه الدول إلى الطاقات البديلة كالشمسية والريحية والنووية، وتعتمد سياسات ترشيد الاستهلاك.",
+    [
+     [
+      "من الطاقات البديلة:",
+      [
+       "الشمسية",
+       "الفحم",
+       "النفط"
+      ],
+      0,
+      "مثال."
+     ],
+     [
+      "الطاقة الأحفورية:",
+      [
+       "تنضب وتلوث",
+       "لا تنضب",
+       "نظيفة تمامًا"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التغير المناخي ناتج جزئيًا عن:",
+     [
+      "الانبعاثات",
+      "البرد",
+      "الأمطار"
+     ],
+     0,
+     "سبب."
+    ],
+    [
+     "ترشيد الطاقة:",
+     [
+      "ضرورة",
+      "ترف",
+      "ضرر"
+     ],
+     0,
+     "أهمية."
+    ]
+   ],
+   [
+    "حلل لماذا تثير الموارد الطبيعية نزاعات بين الدول واقترح حلولًا.",
+    "أسباب النزاع وحلان. التنقيط: الأسباب (3)، الحلان (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "القرآن الكريم: جمعه وعلومه",
+  "d": "التعرف على جمع القرآن وعلومه.",
+  "lessons": [
+   [
+    "جمع القرآن",
+    "نزل القرآن منجمًا على النبي صلى الله عليه وسلم، وكُتب في عهده. وجُمع في مصحف واحد في عهد أبي بكر الصديق بمشورة عمر، ثم نُسخت المصاحف في عهد عثمان بن عفان وأُرسلت إلى الأمصار.",
+    [
+     [
+      "جُمع القرآن في مصحف في عهد:",
+      [
+       "أبي بكر",
+       "معاوية",
+       "الأمويين"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "نسخ عثمان المصاحف لـ:",
+      [
+       "توحيد القراءة",
+       "الإتلاف",
+       "الإخفاء"
+      ],
+      0,
+      "غاية."
+     ]
+    ]
+   ],
+   [
+    "علوم القرآن",
+    "من علوم القرآن: أسباب النزول، المكي والمدني، الناسخ والمنسوخ، والتجويد والتفسير. وتساعد على فهم الآيات وتطبيقها في سياقها.",
+    [
+     [
+      "أسباب النزول تبين:",
+      [
+       "ظروف نزول الآيات",
+       "عدد الحروف",
+       "ترتيب الصفحات"
+      ],
+      0,
+      "علم."
+     ],
+     [
+      "التجويد يحسن:",
+      [
+       "قراءة القرآن",
+       "حفظ المال",
+       "الكتابة اليدوية فقط"
+      ],
+      0,
+      "علم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نزل القرآن:",
+     [
+      "منجمًا",
+      "دفعة واحدة على الناس",
+      "بعد وفاة النبي"
+     ],
+     0,
+     "نزول."
+    ],
+    [
+     "القرآن محفوظ:",
+     [
+      "بحفظ الله",
+      "بالصدفة",
+      "بجهد فرد"
+     ],
+     0,
+     "عقيدة."
+    ]
+   ],
+   [
+    "لخص مراحل جمع القرآن وبين فائدة علمين من علومه.",
+    "مراحل وعلمان. التنقيط: المراحل (3)، العلمان (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "المؤسسات الدولية والسلم العالمي",
+  "d": "فهم دور الأمم المتحدة والمنظمات.",
+  "lessons": [
+   [
+    "الأمم المتحدة",
+    "تأسست الأمم المتحدة سنة ⁦1945⁩ للحفاظ على السلم والأمن الدوليين وتعزيز حقوق الإنسان والتنمية. من أجهزتها الجمعية العامة ومجلس الأمن ومحكمة العدل الدولية والأمانة العامة.",
+    [
+     [
+      "تأسست الأمم المتحدة سنة:",
+      [
+       "1945",
+       "1919",
+       "1990"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "مجلس الأمن مسؤول عن:",
+      [
+       "السلم والأمن",
+       "الرياضة",
+       "السياحة"
+      ],
+      0,
+      "مهمة."
+     ]
+    ]
+   ],
+   [
+    "منظمات أخرى",
+    "تعمل وكالات أممية كاليونسكو للتربية والثقافة، ومنظمة الصحة العالمية للصحة، واليونيسف لحماية الطفولة. وتقوم منظمات إقليمية كالجامعة العربية والاتحاد الأفريقي بالتعاون الجهوي.",
+    [
+     [
+      "منظمة الصحة العالمية تهتم بـ:",
+      [
+       "الصحة",
+       "الرياضة",
+       "السياحة"
+      ],
+      0,
+      "اختصاص."
+     ],
+     [
+      "اليونيسف تحمي:",
+      [
+       "الطفولة",
+       "الأسواق",
+       "البحار فقط"
+      ],
+      0,
+      "اختصاص."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حل النزاعات بالطرق:",
+     [
+      "السلمية",
+      "الحربية فقط",
+      "الصامتة"
+     ],
+     0,
+     "مبدأ."
+    ],
+    [
+     "التعاون الدولي يخدم:",
+     [
+      "السلم والتنمية",
+      "الحرب",
+      "العزلة"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اشرح دور الأمم المتحدة في حفظ السلم مع مثال عن إحدى وكالاتها.",
+    "دور ومثال. التنقيط: الدور (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les marchés financiers : actions et obligations",
+  "d": "Distinguer les principaux titres.",
+  "lessons": [
+   [
+    "Actions et obligations",
+    "Une action est une part de propriété d'une entreprise ; son détenteur reçoit des dividendes et vote en assemblée. Une obligation est un titre de dette : l'émetteur emprunte et verse un intérêt (coupon) puis rembourse à l'échéance.",
+    [
+     [
+      "Une action donne droit à :",
+      [
+       "des dividendes",
+       "un remboursement garanti",
+       "un loyer"
+      ],
+      0,
+      "Droit."
+     ],
+     [
+      "Une obligation est :",
+      [
+       "un titre de dette",
+       "une part de propriété",
+       "une taxe"
+      ],
+      0,
+      "Nature."
+     ]
+    ]
+   ],
+   [
+    "Risque et rendement",
+    "Une action offre un rendement potentiellement élevé mais un risque important (le cours peut baisser). Une obligation d'État est plus sûre avec un rendement plus faible. Diversifier réduit le risque.",
+    [
+     [
+      "Le plus risqué :",
+      [
+       "l'action",
+       "l'obligation d'État",
+       "le compte courant"
+      ],
+      0,
+      "Risque."
+     ],
+     [
+      "Diversifier c'est :",
+      [
+       "répartir ses placements",
+       "tout investir sur un titre",
+       "ne rien investir"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La Bourse est :",
+     [
+      "un marché de titres",
+      "un magasin de vêtements",
+      "une banque centrale"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Un dividende est :",
+     [
+      "une part de bénéfice",
+      "un impôt",
+      "un prêt"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Compare action et obligation selon trois critères (propriété, revenu, risque).",
+    "Trois critères comparés. Barème : 2 points par critère."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "الدولة والسلطة والحرية",
+  "d": "التفكير في العلاقة بين الدولة والفرد.",
+  "lessons": [
+   [
+    "أصل الدولة",
+    "تعددت نظريات نشأة الدولة: العقد الاجتماعي عند هوبز ولوك وروسو، حيث يتنازل الأفراد عن جزء من حريتهم لقاء الأمن والعدالة، وفلسفة ابن خلدون التي ربطت الدولة بالعصبية والعمران.",
+    [
+     [
+      "العقد الاجتماعي يقوم على:",
+      [
+       "تنازل الأفراد عن جزء من حريتهم",
+       "الاستبداد المطلق",
+       "الفوضى"
+      ],
+      0,
+      "فكرة."
+     ],
+     [
+      "ابن خلدون ربط الدولة بـ:",
+      [
+       "العصبية والعمران",
+       "اللون",
+       "اللغة فقط"
+      ],
+      0,
+      "نظرية."
+     ]
+    ]
+   ],
+   [
+    "حدود السلطة",
+    "السلطة المشروعة تقوم على القانون والرضا لا على القوة وحدها، وتحترم الحقوق والحريات. ومن ضمانات ذلك الفصل بين السلطات والرقابة والانتخاب. أما الاستبداد فيلغي الحرية.",
+    [
+     [
+      "السلطة المشروعة تقوم على:",
+      [
+       "القانون والرضا",
+       "القوة فقط",
+       "الخوف"
+      ],
+      0,
+      "مشروعية."
+     ],
+     [
+      "الفصل بين السلطات يحمي من:",
+      [
+       "الاستبداد",
+       "القانون",
+       "الانتخاب"
+      ],
+      0,
+      "ضمانة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "روسو اشتهر بـ:",
+     [
+      "العقد الاجتماعي",
+      "الجبر",
+      "الفلك"
+     ],
+     0,
+     "علم."
+    ],
+    [
+     "الحرية والسلطة:",
+     [
+      "تحتاجان إلى توازن",
+      "لا علاقة بينهما",
+      "متطابقتان"
+     ],
+     0,
+     "رأي."
+    ]
+   ],
+   [
+    "ناقش: هل تحد الدولة من حرية الفرد أم تضمنها؟",
+    "موقف معلل ومثال. التنقيط: الموقف (3)، المثال (3)."
+   ]
+  ]
  }
 ]
