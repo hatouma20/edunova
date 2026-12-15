@@ -215,7 +215,8 @@
     "capacity": "Nombre de places",
     "add": "Ajouter le créneau",
     "remove": "Annuler le créneau",
-    "empty": "Vous n’avez aucun créneau à venir."
+    "empty": "Vous n’avez aucun créneau à venir.",
+    "intro": "Publiez les créneaux où vous êtes disponible ; les familles réservent parmi eux."
   },
   "bookings": {
     "empty": "Aucune séance pour le moment.",
@@ -230,7 +231,13 @@
     "rate": "Noter la séance",
     "rating": "Note sur 5",
     "comment": "Commentaire",
-    "rated": "Séance notée"
+    "rated": "Séance notée",
+    "tab": {
+      "upcoming": "À venir",
+      "past": "Passées",
+      "cancelled": "Annulées"
+    },
+    "emptyTab": "Aucune séance dans cette liste."
   },
   "children": {
     "add": "Ajouter un enfant",
