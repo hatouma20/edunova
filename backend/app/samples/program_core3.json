@@ -37889,5 +37889,1109 @@
     "Barème : repérage (3), interprétation (3)."
    ]
   ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "Les réseaux locaux et l'adressage IP",
+  "d": "Adresses IP, masque et passerelle.",
+  "lessons": [
+   [
+    "Adresse IP",
+    "Chaque appareil d'un réseau possède une adresse IP unique, par exemple 192.168.1.10 (IPv4, 4 octets). Le masque 255.255.255.0 sépare la partie réseau de la partie machine. La passerelle relie le réseau local à Internet.",
+    [
+     [
+      "Une adresse IPv4 compte :",
+      [
+       "4 octets",
+       "2 octets",
+       "8 octets"
+      ],
+      0,
+      "32 bits."
+     ],
+     [
+      "La passerelle permet :",
+      [
+       "D'accéder à Internet",
+       "D'imprimer",
+       "De stocker"
+      ],
+      0,
+      "routage."
+     ]
+    ]
+   ],
+   [
+    "Équipements",
+    "Le commutateur (switch) relie les machines d'un réseau local. Le routeur relie des réseaux différents. Le DNS traduit un nom de site en adresse IP.",
+    [
+     [
+      "Le DNS traduit :",
+      [
+       "Un nom en adresse IP",
+       "Une image en son",
+       "Un mot de passe"
+      ],
+      0,
+      "annuaire."
+     ],
+     [
+      "Le routeur relie :",
+      [
+       "Des réseaux différents",
+       "Deux claviers",
+       "Deux écrans"
+      ],
+      0,
+      "interconnexion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Réseaux",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "192.168.1.10 et 192.168.1.20 sont dans :",
+     [
+      "Le même réseau (/24)",
+      "Deux pays",
+      "Aucun réseau"
+     ],
+     0,
+     "préfixe commun."
+    ],
+    [
+     "Une adresse IP doit être :",
+     [
+      "Unique dans le réseau",
+      "Identique pour tous",
+      "Secrète toujours"
+     ],
+     0,
+     "identifiant."
+    ]
+   ],
+   [
+    "Explique ce qui se passe quand tu tapes l'adresse d'un site dans le navigateur (DNS, IP, routeur).",
+    "Le DNS donne l'IP, le routeur achemine la requête. Barème : DNS (3), acheminement (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "Les portes logiques et les circuits",
+  "d": "ET, OU, NON et tables de vérité.",
+  "lessons": [
+   [
+    "Les portes",
+    "ET : sortie 1 seulement si les deux entrées valent 1. OU : sortie 1 si au moins une entrée vaut 1. NON : inverse l'entrée. Les portes se combinent en circuits.",
+    [
+     [
+      "ET(1, 0) =",
+      [
+       "0",
+       "1",
+       "2"
+      ],
+      0,
+      "une entrée à 0."
+     ],
+     [
+      "OU(1, 0) =",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "au moins une à 1."
+     ]
+    ]
+   ],
+   [
+    "Table de vérité",
+    "Une table de vérité donne la sortie pour toutes les combinaisons d'entrées. Pour 2 entrées on a 4 lignes. Exemple : NON(A) ET B vaut 1 uniquement si A = 0 et B = 1.",
+    [
+     [
+      "Nombre de lignes avec 3 entrées :",
+      [
+       "8",
+       "6",
+       "3"
+      ],
+      0,
+      "⁦2 × 2 × 2⁩."
+     ],
+     [
+      "NON(A) ET B avec A = 0, B = 1 :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "NON(0) = 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Logique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "NON(1) =",
+     [
+      "0",
+      "1",
+      "10"
+     ],
+     0,
+     "inversion."
+    ],
+    [
+     "Une porte NAND est :",
+     [
+      "ET suivie de NON",
+      "OU suivie de NON",
+      "Un NON seul"
+     ],
+     0,
+     "combinaison."
+    ]
+   ],
+   [
+    "Dresse la table de vérité de la fonction S = A ET (NON B).",
+    "S = 1 seulement pour A = 1 et B = 0. Barème : lignes (3), résultats (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "La sécurité informatique et les mots de passe",
+  "d": "Protéger ses données et ses comptes.",
+  "lessons": [
+   [
+    "Menaces",
+    "Les principales menaces sont les virus, les logiciels espions, l'hameçonnage (phishing) et le vol de mots de passe. Un antivirus et des mises à jour régulières réduisent les risques.",
+    [
+     [
+      "L'hameçonnage cherche à :",
+      [
+       "Voler des informations",
+       "Améliorer le réseau",
+       "Réparer un virus"
+      ],
+      0,
+      "tromperie."
+     ],
+     [
+      "Pour se protéger :",
+      [
+       "Mettre à jour le système",
+       "Désactiver l'antivirus",
+       "Cliquer partout"
+      ],
+      0,
+      "prévention."
+     ]
+    ]
+   ],
+   [
+    "Bonnes pratiques",
+    "Un bon mot de passe est long, varié et unique pour chaque compte. On active la double authentification et on ne communique jamais ses codes. On sauvegarde ses données.",
+    [
+     [
+      "Un bon mot de passe est :",
+      [
+       "Long et unique",
+       "Le prénom",
+       "123456"
+      ],
+      0,
+      "robuste."
+     ],
+     [
+      "La double authentification :",
+      [
+       "Ajoute une seconde vérification",
+       "Supprime le mot de passe",
+       "Ralentit tout"
+      ],
+      0,
+      "sécurité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Sécurité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un courriel inconnu avec un lien suspect :",
+     [
+      "Je ne clique pas",
+      "Je clique",
+      "Je transmets à tous"
+     ],
+     0,
+     "phishing."
+    ],
+    [
+     "La sauvegarde protège contre :",
+     [
+      "La perte de données",
+      "Le soleil",
+      "Le bruit"
+     ],
+     0,
+     "copie."
+    ]
+   ],
+   [
+    "Écris cinq règles pour protéger son compte de messagerie.",
+    "Mot de passe long, unique, 2FA, méfiance, déconnexion. Barème : 1,2 par règle."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "f": "letters",
+  "g": "ar",
+  "t": "المقال الأدبي: مقدمة وعرض وخاتمة",
+  "d": "كتابة مقال أدبي منظم.",
+  "lessons": [
+   [
+    "بنية المقال",
+    "المقال يتكون من مقدمة تعرض الموضوع وتطرح الإشكال، وعرض يتضمن أفكارًا مرتبة مدعمة بأمثلة وشواهد، وخاتمة تلخص النتائج وتفتح الأفق.",
+    [
+     [
+      "المقدمة تتضمن:",
+      [
+       "عرض الموضوع وطرح الإشكال",
+       "الخلاصة فقط",
+       "الأمثلة فقط"
+      ],
+      0,
+      "تمهيد."
+     ],
+     [
+      "الخاتمة:",
+      [
+       "تلخص وتفتح أفقًا",
+       "تبدأ موضوعًا جديدًا",
+       "لا حاجة لها"
+      ],
+      0,
+      "ختام."
+     ]
+    ]
+   ],
+   [
+    "الأسلوب والروابط",
+    "نستعمل روابط منطقية: أولًا، ثم، غير أن، لذلك، وأخيرًا. ونحرص على وضوح الفكرة ودقة اللغة وسلامة الإملاء.",
+    [
+     [
+      "رابط الاستدراك:",
+      [
+       "غير أن",
+       "لذلك",
+       "أولًا"
+      ],
+      0,
+      "استدراك."
+     ],
+     [
+      "رابط النتيجة:",
+      [
+       "لذلك",
+       "ثم",
+       "لكن"
+      ],
+      0,
+      "نتيجة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المقال",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "من صفات المقال الجيد:",
+     [
+      "الوضوح والتماسك",
+      "الغموض",
+      "التكرار"
+     ],
+     0,
+     "أسلوب."
+    ],
+    [
+     "الشاهد يستعمل لـ:",
+     [
+      "تدعيم الفكرة",
+      "ملء الصفحة",
+      "الإلهاء"
+     ],
+     0,
+     "برهان."
+    ]
+   ],
+   [
+    "اكتب مقدمة مقال عن أهمية القراءة تطرح فيها إشكالًا.",
+    "التنقيط: التمهيد (2)، الإشكال (2)، الأسلوب (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "f": "letters",
+  "g": "fr",
+  "t": "Le récit autobiographique",
+  "d": "Reconnaître et écrire un récit de vie.",
+  "lessons": [
+   [
+    "L'autobiographie",
+    "Dans une autobiographie, l'auteur raconte sa propre vie : l'auteur, le narrateur et le personnage sont la même personne. On utilise la première personne, le passé et des souvenirs précis, avec un regard sur soi.",
+    [
+     [
+      "Dans une autobiographie, narrateur et auteur sont :",
+      [
+       "La même personne",
+       "Deux inconnus",
+       "Deux personnages"
+      ],
+      0,
+      "pacte autobiographique."
+     ],
+     [
+      "On utilise surtout :",
+      [
+       "La première personne",
+       "La troisième personne seulement",
+       "L'impératif"
+      ],
+      0,
+      "je."
+     ]
+    ]
+   ],
+   [
+    "Écrire un souvenir",
+    "On précise le lieu, l'époque, les sensations et les sentiments. On combine passé composé ou passé simple pour les actions et imparfait pour les descriptions, et on exprime le recul actuel.",
+    [
+     [
+      "Pour décrire le décor d'un souvenir :",
+      [
+       "L'imparfait",
+       "Le futur",
+       "L'impératif"
+      ],
+      0,
+      "arrière-plan."
+     ],
+     [
+      "On enrichit le récit avec :",
+      [
+       "Des sensations et émotions",
+       "Des chiffres seulement",
+       "Des citations de loi"
+      ],
+      0,
+      "vécu."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Autobiographie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un exemple d'autobiographie :",
+     [
+      "Les Mots de Sartre",
+      "Candide",
+      "Phèdre"
+     ],
+     0,
+     "genre."
+    ],
+    [
+     "Le pacte autobiographique est :",
+     [
+      "L'engagement de dire sa vérité",
+      "Un contrat d'édition",
+      "Une préface"
+     ],
+     0,
+     "Lejeune."
+    ]
+   ],
+   [
+    "Écris un souvenir d'enfance en dix lignes en mêlant imparfait et passé composé.",
+    "Barème : cadre (2), actions (2), émotions (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "f": "letters",
+  "g": "en",
+  "t": "Describing a process and giving instructions",
+  "d": "Imperatives and sequence words.",
+  "lessons": [
+   [
+    "Imperatives",
+    "To give instructions we use the imperative: Open the file. Don't press the button. Please wait. It is the base form of the verb without subject.",
+    [
+     [
+      "« Close the door » is:",
+      [
+       "An imperative",
+       "A question",
+       "A past tense"
+      ],
+      0,
+      "base form."
+     ],
+     [
+      "Negative imperative:",
+      [
+       "Don't run",
+       "Not run",
+       "Doesn't run"
+      ],
+      0,
+      "don't + verb."
+     ]
+    ]
+   ],
+   [
+    "Sequence words",
+    "First, then, next, after that, finally. Example : First, wash your hands. Then dry them. Finally, use the towel.",
+    [
+     [
+      "The last step starts with:",
+      [
+       "Finally",
+       "First",
+       "Then"
+      ],
+      0,
+      "end."
+     ],
+     [
+      "Order words show:",
+      [
+       "The sequence of steps",
+       "The weather",
+       "The author"
+      ],
+      0,
+      "process."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Instructions",
+   "Answer using the lesson.",
+   [
+    [
+     "« First, … then, … » describes:",
+     [
+      "A process",
+      "A person",
+      "A place"
+     ],
+     0,
+     "steps."
+    ],
+    [
+     "A recipe uses mostly:",
+     [
+      "Imperatives",
+      "Past perfect",
+      "Passive only"
+     ],
+     0,
+     "instructions."
+    ]
+   ],
+   [
+    "Write a four-step set of instructions to make tea using sequence words.",
+    "Example : First, boil water. Then add tea. Next, wait. Finally, drink. 1,5 point per step."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "L'ADN et les chromosomes : introduction à la génétique",
+  "d": "Support de l'information génétique.",
+  "lessons": [
+   [
+    "Chromosomes et gènes",
+    "L'ADN est organisé en chromosomes dans le noyau. Un gène est une portion d'ADN qui code un caractère. L'espèce humaine possède 46 chromosomes (23 paires).",
+    [
+     [
+      "L'être humain a :",
+      [
+       "46 chromosomes",
+       "23 chromosomes seulement",
+       "92 chromosomes"
+      ],
+      0,
+      "23 paires."
+     ],
+     [
+      "Un gène est :",
+      [
+       "Une portion d'ADN codant un caractère",
+       "Un organe",
+       "Une cellule"
+      ],
+      0,
+      "information."
+     ]
+    ]
+   ],
+   [
+    "Caryotype",
+    "Le caryotype est la photographie ordonnée des chromosomes d'une cellule. Il permet de repérer des anomalies, par exemple la trisomie 21 (trois chromosomes 21).",
+    [
+     [
+      "Le caryotype permet de :",
+      [
+       "Repérer des anomalies chromosomiques",
+       "Mesurer la taille",
+       "Compter les cellules"
+      ],
+      0,
+      "diagnostic."
+     ],
+     [
+      "La trisomie 21 correspond à :",
+      [
+       "Trois chromosomes 21",
+       "Deux chromosomes 21",
+       "Aucun chromosome 21"
+      ],
+      0,
+      "anomalie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Génétique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les chromosomes sont dans :",
+     [
+      "Le noyau",
+      "La membrane seule",
+      "Le cytoplasme seulement"
+     ],
+     0,
+     "ADN."
+    ],
+    [
+     "Chaque parent donne :",
+     [
+      "23 chromosomes",
+      "46 chromosomes",
+      "1 chromosome"
+     ],
+     0,
+     "gamètes."
+    ]
+   ],
+   [
+    "Explique pourquoi deux frères se ressemblent mais ne sont pas identiques.",
+    "Ils reçoivent chacun une combinaison différente de chromosomes de leurs parents. Barème : hérédité (3), variation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Le mouvement rectiligne uniforme et uniformément varié",
+  "d": "Équations horaires du mouvement.",
+  "lessons": [
+   [
+    "MRU",
+    "Un mouvement rectiligne uniforme a une vitesse constante : x = v t + x₀. Exemple : v = 5 m/s, après 10 s : x = ⁦5 × 10 = 50⁩ m.",
+    [
+     [
+      "v = 5 m/s, t = 10 s : x =",
+      [
+       "50 m",
+       "15 m",
+       "2 m"
+      ],
+      0,
+      "⁦5 × 10⁩."
+     ],
+     [
+      "En MRU la vitesse est :",
+      [
+       "Constante",
+       "Croissante",
+       "Nulle"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "MRUV",
+    "Si l'accélération a est constante : v = v₀ + a t et x = ½ a t² + v₀ t + x₀. Exemple : départ arrêté, a = 2 m/s², t = 5 s : v = ⁦2 × 5 = 10⁩ m/s et x = ⁦½ × 2 × 25 = 25⁩ m.",
+    [
+     [
+      "Départ arrêté, a = 2, t = 5 : v =",
+      [
+       "10 m/s",
+       "7 m/s",
+       "25 m/s"
+      ],
+      0,
+      "⁦a t⁩."
+     ],
+     [
+      "Départ arrêté, a = 2, t = 5 : x =",
+      [
+       "25 m",
+       "10 m",
+       "50 m"
+      ],
+      0,
+      "⁦½ × 2 × 25⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Cinématique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "MRUV signifie :",
+     [
+      "Accélération constante",
+      "Vitesse constante",
+      "Repos"
+     ],
+     0,
+     "uniformément varié."
+    ],
+    [
+     "Unité de l'accélération :",
+     [
+      "m/s²",
+      "m/s",
+      "N"
+     ],
+     0,
+     "SI."
+    ]
+   ],
+   [
+    "Une voiture part du repos avec a = 3 m/s². Calcule sa vitesse et la distance parcourue après 4 s.",
+    "v = 12 m/s ; x = ½ × 3 × 16 = 24 m. Barème : v (3), x (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Les équations de droites et le parallélisme",
+  "d": "Équation réduite, pente et parallélisme.",
+  "lessons": [
+   [
+    "Équation réduite",
+    "Une droite non verticale a pour équation y = m x + p où m est la pente et p l'ordonnée à l'origine. La droite passant par (0, 1) de pente 2 est y = 2x + 1.",
+    [
+     [
+      "y = 3x + 1 : pente :",
+      [
+       "3",
+       "1",
+       "4"
+      ],
+      0,
+      "coefficient de x."
+     ],
+     [
+      "Ordonnée à l'origine de y = 2x − 5 :",
+      [
+       "−5",
+       "2",
+       "5"
+      ],
+      0,
+      "p."
+     ]
+    ]
+   ],
+   [
+    "Parallèles et perpendiculaires",
+    "Deux droites sont parallèles si elles ont la même pente. Elles sont perpendiculaires si le produit des pentes vaut −1. Exemple : y = 2x + 1 et y = 2x − 3 sont parallèles.",
+    [
+     [
+      "Pentes 2 et 2 :",
+      [
+       "Parallèles",
+       "Perpendiculaires",
+       "Confondues forcément"
+      ],
+      0,
+      "même pente."
+     ],
+     [
+      "Pentes 2 et −1/2 :",
+      [
+       "Perpendiculaires",
+       "Parallèles",
+       "Sécantes sans angle"
+      ],
+      0,
+      "⁦2 × (−1/2) = −1⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Droites",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pente de la droite par (0, 0) et (2, 6) :",
+     [
+      "3",
+      "2",
+      "6"
+     ],
+     0,
+     "⁦6 ÷ 2⁩."
+    ],
+    [
+     "Droite parallèle à y = 4x :",
+     [
+      "y = 4x + 7",
+      "y = −4x",
+      "y = x ÷ 4"
+     ],
+     0,
+     "même pente."
+    ]
+   ],
+   [
+    "Écris l'équation de la droite parallèle à y = 3x − 1 passant par le point A(1, 5).",
+    "m = 3 ; 5 = 3 + p donc p = 2 ; y = 3x + 2. Barème : pente (2), calcul de p (2), équation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Les entreprises et la production de services",
+  "d": "Production, valeur ajoutée et secteur tertiaire.",
+  "lessons": [
+   [
+    "La production",
+    "L'entreprise combine des facteurs (travail, capital) pour produire des biens et des services. Dans le secteur tertiaire, elle produit des services : commerce, transport, banque, santé.",
+    [
+     [
+      "Le secteur tertiaire produit :",
+      [
+       "Des services",
+       "Des matières premières",
+       "Des biens agricoles"
+      ],
+      0,
+      "services."
+     ],
+     [
+      "Un facteur de production :",
+      [
+       "Le travail",
+       "Le prix",
+       "La publicité seule"
+      ],
+      0,
+      "ressource."
+     ]
+    ]
+   ],
+   [
+    "La valeur ajoutée",
+    "La valeur ajoutée = production − consommations intermédiaires. Exemple : un boulanger vend 1 000 de pain et achète 400 de farine : VA = ⁦1 000 − 400 = 600⁩.",
+    [
+     [
+      "Production 1 000, consommations 400 : VA =",
+      [
+       "600",
+       "1 400",
+       "400"
+      ],
+      0,
+      "⁦1 000 − 400⁩."
+     ],
+     [
+      "La VA mesure :",
+      [
+       "La richesse créée",
+       "Le chômage",
+       "L'inflation"
+      ],
+      0,
+      "création."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Production",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une banque appartient au secteur :",
+     [
+      "Tertiaire",
+      "Primaire",
+      "Secondaire"
+     ],
+     0,
+     "service."
+    ],
+    [
+     "VA = production − :",
+     [
+      "Consommations intermédiaires",
+      "Salaires",
+      "Impôts"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Une agence de voyages réalise 80 000 de chiffre d'affaires et achète 30 000 de services. Calcule sa valeur ajoutée.",
+    "VA = 50 000. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "La relation client et la qualité de service",
+  "d": "Accueillir, écouter et fidéliser.",
+  "lessons": [
+   [
+    "La relation client",
+    "La relation client regroupe l'accueil, le conseil et le suivi après-vente. Une entreprise de services dépend de la satisfaction de ses clients. L'écoute active permet de comprendre leurs besoins.",
+    [
+     [
+      "L'écoute active permet de :",
+      [
+       "Comprendre les besoins du client",
+       "Couper la parole",
+       "Vendre à tout prix"
+      ],
+      0,
+      "relation."
+     ],
+     [
+      "Le suivi après-vente :",
+      [
+       "Renforce la confiance",
+       "Éloigne le client",
+       "Est inutile"
+      ],
+      0,
+      "fidélisation."
+     ]
+    ]
+   ],
+   [
+    "Traiter une réclamation",
+    "On écoute sans interrompre, on reformule, on s'excuse si nécessaire, on propose une solution et on assure le suivi. Une réclamation bien traitée peut fidéliser un client.",
+    [
+     [
+      "Face à une réclamation on :",
+      [
+       "Écoute et propose une solution",
+       "Se justifie violemment",
+       "Ignore"
+      ],
+      0,
+      "démarche."
+     ],
+     [
+      "Fidéliser, c'est :",
+      [
+       "Conserver le client durablement",
+       "L'oublier",
+       "Le perdre"
+      ],
+      0,
+      "objectif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Clientèle",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le ton de l'employé doit être :",
+     [
+      "Courtois",
+      "Agressif",
+      "Indifférent"
+     ],
+     0,
+     "accueil."
+    ],
+    [
+     "Un client satisfait :",
+     [
+      "Revient et recommande",
+      "Ne revient jamais",
+      "Se plaint toujours"
+     ],
+     0,
+     "bouche-à-oreille."
+    ]
+   ],
+   [
+    "Rédige un court dialogue de gestion d'une réclamation dans une agence de services.",
+    "Barème : écoute (2), solution (2), politesse (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Les pourcentages et les intérêts simples",
+  "d": "Calcul de hausses, baisses et intérêts.",
+  "lessons": [
+   [
+    "Pourcentage et variation",
+    "Pour appliquer une hausse de t % on multiplie par 1 + t/100 ; pour une baisse de t %, par 1 − t/100. Exemple : 200 augmenté de 10 % vaut ⁦200 × 1,10 = 220⁩.",
+    [
+     [
+      "200 augmenté de 10 % :",
+      [
+       "220",
+       "210",
+       "202"
+      ],
+      0,
+      "⁦200 × 1,10⁩."
+     ],
+     [
+      "Une baisse de 20 % correspond au coefficient :",
+      [
+       "0,8",
+       "1,2",
+       "0,2"
+      ],
+      0,
+      "⁦1 − 0,2⁩."
+     ]
+    ]
+   ],
+   [
+    "Intérêts simples",
+    "Un capital C placé au taux t pendant n années rapporte I = C × t × n. Exemple : 1 000 à 5 % pendant 2 ans : I = ⁦1 000 × 0,05 × 2 = 100⁩. Valeur acquise : 1 100.",
+    [
+     [
+      "1 000 à 5 % pendant 2 ans : intérêts :",
+      [
+       "100",
+       "50",
+       "1 100"
+      ],
+      0,
+      "⁦1 000 × 0,05 × 2⁩."
+     ],
+     [
+      "Valeur acquise =",
+      [
+       "Capital + intérêts",
+       "Capital − intérêts",
+       "Intérêts seuls"
+      ],
+      0,
+      "somme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculs",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un prix passe de 50 à 45 : variation :",
+     [
+      "−10 %",
+      "−5 %",
+      "+10 %"
+     ],
+     0,
+     "⁦−5 ÷ 50⁩."
+    ],
+    [
+     "500 à 4 % pendant 1 an : intérêts :",
+     [
+      "20",
+      "200",
+      "4"
+     ],
+     0,
+     "⁦500 × 0,04⁩."
+    ]
+   ],
+   [
+    "On place 2 000 dinars à 6 % pendant 3 ans (intérêts simples). Calcule les intérêts et la valeur acquise.",
+    "I = 360 ; valeur acquise 2 360. Barème : intérêts (3), valeur (3)."
+   ]
+  ]
  }
 ]
