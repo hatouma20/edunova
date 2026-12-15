@@ -36693,5 +36693,1201 @@
     "خير الدين التونسي (إصلاح الدولة والتعليم)، الطهطاوي (الترجمة). التنقيط: المصلحان (2)، الإسهامان (4)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Étude de fonctions : domaine, parité et asymptotes",
+  "d": "Méthode d'étude complète d'une fonction rationnelle.",
+  "lessons": [
+   [
+    "Domaine et parité",
+    "Le domaine est l'ensemble des x où f est définie : pour f(x) = 1 ÷ (x − 2), x ≠ 2. f est paire si f(−x) = f(x) (courbe symétrique par rapport à l'axe des ordonnées) et impaire si f(−x) = −f(x).",
+    [
+     [
+      "Domaine de 1 ÷ (x − 2) :",
+      [
+       "ℝ privé de 2",
+       "ℝ",
+       "ℝ privé de 0"
+      ],
+      0,
+      "dénominateur ≠ 0."
+     ],
+     [
+      "f(x) = x² est :",
+      [
+       "Paire",
+       "Impaire",
+       "Ni l'une ni l'autre"
+      ],
+      0,
+      "f(−x) = f(x)."
+     ]
+    ]
+   ],
+   [
+    "Asymptotes",
+    "Si lim f(x) = ∞ quand x → a, la droite x = a est asymptote verticale. Si lim f(x) = b quand x → ∞, la droite y = b est asymptote horizontale. Pour f(x) = 1 ÷ (x − 2) : x = 2 et y = 0.",
+    [
+     [
+      "Asymptote horizontale de 1 ÷ x :",
+      [
+       "y = 0",
+       "x = 0",
+       "y = 1"
+      ],
+      0,
+      "limite 0."
+     ],
+     [
+      "Asymptote verticale de 1 ÷ (x − 2) :",
+      [
+       "x = 2",
+       "y = 2",
+       "x = 0"
+      ],
+      0,
+      "dénominateur nul."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Étude de fonction",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f(x) = x³ est :",
+     [
+      "Impaire",
+      "Paire",
+      "Constante"
+     ],
+     0,
+     "(−x)³ = −x³."
+    ],
+    [
+     "lim 1 ÷ x quand x → +∞ :",
+     [
+      "0",
+      "+∞",
+      "1"
+     ],
+     0,
+     "tend vers 0."
+    ]
+   ],
+   [
+    "Donne le domaine et les asymptotes de f(x) = (2x + 1) ÷ (x − 1).",
+    "Domaine ℝ\\{1}, asymptotes x = 1 et y = 2. Barème : domaine (2), verticale (2), horizontale (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les nombres complexes : forme algébrique",
+  "d": "Calcul avec i et conjugué.",
+  "lessons": [
+   [
+    "Le nombre i",
+    "i est défini par i² = −1. Un complexe s'écrit z = a + b i (a partie réelle, b partie imaginaire). Addition : (1 + 2i) + (3 − i) = 4 + i.",
+    [
+     [
+      "i² =",
+      [
+       "−1",
+       "1",
+       "0"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "(1 + 2i) + (3 − i) =",
+      [
+       "4 + i",
+       "4 + 3i",
+       "2 + i"
+      ],
+      0,
+      "partie réelle et imaginaire."
+     ]
+    ]
+   ],
+   [
+    "Produit et conjugué",
+    "(a + bi)(c + di) = (ac − bd) + (ad + bc)i. Le conjugué de z = a + bi est z̄ = a − bi et z × z̄ = a² + b². Exemple : (1 + i)(1 − i) = 2.",
+    [
+     [
+      "(1 + i)(1 − i) =",
+      [
+       "2",
+       "0",
+       "1"
+      ],
+      0,
+      "1² + 1²."
+     ],
+     [
+      "Conjugué de 3 + 4i :",
+      [
+       "3 − 4i",
+       "−3 + 4i",
+       "4 + 3i"
+      ],
+      0,
+      "change le signe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Complexes",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Module de 3 + 4i :",
+     [
+      "5",
+      "7",
+      "25"
+     ],
+     0,
+     "√(9 + 16)."
+    ],
+    [
+     "(2 + i)² =",
+     [
+      "3 + 4i",
+      "5",
+      "4 + i"
+     ],
+     0,
+     "⁦4 + 4i − 1⁩."
+    ]
+   ],
+   [
+    "Calcule (2 + 3i)(1 − 2i) et le module du résultat.",
+    "= 2 − 4i + 3i + 6 = 8 − i ; module √65. Barème : produit (3), module (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les lois de Newton et la dynamique",
+  "d": "Deuxième loi et applications.",
+  "lessons": [
+   [
+    "Deuxième loi de Newton",
+    "Dans un référentiel galiléen, la somme des forces appliquées à un solide de masse m est égale à m a : ΣF = m a. Si ΣF = 0, le mouvement est rectiligne uniforme ou le solide est au repos.",
+    [
+     [
+      "ΣF = m a est la loi de :",
+      [
+       "Newton",
+       "Ohm",
+       "Kirchhoff"
+      ],
+      0,
+      "dynamique."
+     ],
+     [
+      "Si ΣF = 0 le solide est :",
+      [
+       "Au repos ou en MRU",
+       "Accéléré",
+       "Détruit"
+      ],
+      0,
+      "inertie."
+     ]
+    ]
+   ],
+   [
+    "Application",
+    "Un solide de masse 2 kg soumis à une force résultante de 10 N a une accélération a = ⁦10 ÷ 2 = 5⁩ m/s². Le poids P = m g avec g ≈ 10 N/kg.",
+    [
+     [
+      "m = 2 kg, F = 10 N : a =",
+      [
+       "5 m/s²",
+       "20 m/s²",
+       "0,2 m/s²"
+      ],
+      0,
+      "⁦10 ÷ 2⁩."
+     ],
+     [
+      "Poids d'un solide de 3 kg (g = 10) :",
+      [
+       "30 N",
+       "3 N",
+       "13 N"
+      ],
+      0,
+      "⁦3 × 10⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Dynamique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si m double à F constante, a :",
+     [
+      "Est divisée par 2",
+      "Double",
+      "Ne change pas"
+     ],
+     0,
+     "a = F/m."
+    ],
+    [
+     "Unité de force :",
+     [
+      "Newton",
+      "Kilogramme",
+      "Joule"
+     ],
+     0,
+     "N."
+    ]
+   ],
+   [
+    "Une voiture de 1 000 kg accélère à 2 m/s². Calcule la force résultante.",
+    "F = m a = 2 000 N. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les acides nucléiques : structure de l'ADN et de l'ARN",
+  "d": "Nucléotides, double hélice et différences ADN/ARN.",
+  "lessons": [
+   [
+    "Structure de l'ADN",
+    "L'ADN est une double hélice formée de nucléotides (sucre désoxyribose, phosphate, base : A, T, C, G). Les bases sont complémentaires : A−T et C−G.",
+    [
+     [
+      "Base complémentaire de A dans l'ADN :",
+      [
+       "T",
+       "C",
+       "G"
+      ],
+      0,
+      "A−T."
+     ],
+     [
+      "L'ADN a une forme de :",
+      [
+       "Double hélice",
+       "Cube",
+       "Boule"
+      ],
+      0,
+      "Watson et Crick."
+     ]
+    ]
+   ],
+   [
+    "L'ARN",
+    "L'ARN est monocaténaire, contient le sucre ribose et la base uracile (U) à la place de T. Il existe plusieurs types : ARNm, ARNt, ARNr. L'ARNm transporte l'information du noyau vers le cytoplasme.",
+    [
+     [
+      "L'ARN contient la base :",
+      [
+       "Uracile",
+       "Thymine",
+       "Aucune"
+      ],
+      0,
+      "U."
+     ],
+     [
+      "L'ARNm :",
+      [
+       "Transporte l'information génétique",
+       "Digère les protéines",
+       "Fabrique le sucre"
+      ],
+      0,
+      "messager."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Acides nucléiques",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Brin ADN : ATGC. Brin complémentaire :",
+     [
+      "TACG",
+      "ATGC",
+      "CGTA"
+     ],
+     0,
+     "A-T, T-A, G-C, C-G."
+    ],
+    [
+     "L'ADN se trouve surtout dans :",
+     [
+      "Le noyau",
+      "L'estomac",
+      "L'os seulement"
+     ],
+     0,
+     "chromosomes."
+    ]
+   ],
+   [
+    "Donne le brin complémentaire de ATTGCC et l'ARNm correspondant à ce brin.",
+    "Complémentaire : TAACGG ; ARNm : AUUGCC. Barème : complémentaire (3), ARNm (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les acides et les bases : pH",
+  "d": "Définition du pH et de l'acidité.",
+  "lessons": [
+   [
+    "Le pH",
+    "Le pH mesure l'acidité d'une solution : pH < 7 acide, pH = 7 neutre, pH > 7 basique. pH = − log [H₃O⁺]. Si [H₃O⁺] = 10⁻³ mol/L alors pH = 3.",
+    [
+     [
+      "pH = 3 est :",
+      [
+       "Acide",
+       "Basique",
+       "Neutre"
+      ],
+      0,
+      "< 7."
+     ],
+     [
+      "[H₃O⁺] = 10⁻⁵ mol/L : pH =",
+      [
+       "5",
+       "−5",
+       "10"
+      ],
+      0,
+      "−log."
+     ]
+    ]
+   ],
+   [
+    "Acides et bases",
+    "Un acide libère H⁺ (ex. HCl), une base capte H⁺ ou libère OH⁻ (ex. NaOH). Un acide fort réagit totalement avec l'eau. Mélanger un acide et une base les neutralise partiellement.",
+    [
+     [
+      "HCl est :",
+      [
+       "Un acide",
+       "Une base",
+       "Un sel"
+      ],
+      0,
+      "libère H⁺."
+     ],
+     [
+      "NaOH est :",
+      [
+       "Une base",
+       "Un acide",
+       "Un gaz"
+      ],
+      0,
+      "hydroxyde."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Le pH",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Quand [H₃O⁺] augmente, le pH :",
+     [
+      "Diminue",
+      "Augmente",
+      "Reste fixe"
+     ],
+     0,
+     "log inverse."
+    ],
+    [
+     "L'eau pure à 25 °C a un pH de :",
+     [
+      "7",
+      "0",
+      "14"
+     ],
+     0,
+     "neutre."
+    ]
+   ],
+   [
+    "Calcule le pH d'une solution où [H₃O⁺] = 2 × 10⁻³ mol/L (log 2 ≈ 0,3).",
+    "pH = 3 − 0,3 = 2,7. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "La transmission de puissance : engrenages et courroies",
+  "d": "Rapport de transmission et vitesses.",
+  "lessons": [
+   [
+    "Les engrenages",
+    "Deux roues dentées engrènent : le rapport de transmission r = Z₂ ÷ Z₁ (nombre de dents). La vitesse de sortie N₂ = N₁ × Z₁ ÷ Z₂. Si la roue menée a plus de dents, elle tourne plus lentement.",
+    [
+     [
+      "Z₁ = 20, Z₂ = 40, N₁ = 1 000 tr/min : N₂ =",
+      [
+       "500 tr/min",
+       "2 000 tr/min",
+       "1 000 tr/min"
+      ],
+      0,
+      "⁦1 000 × 20 ÷ 40⁩."
+     ],
+     [
+      "La roue menée a plus de dents donc :",
+      [
+       "Elle tourne plus lentement",
+       "Elle tourne plus vite",
+       "Elle s'arrête"
+      ],
+      0,
+      "réduction."
+     ]
+    ]
+   ],
+   [
+    "Poulies-courroie",
+    "Pour poulie-courroie : N₁ × D₁ = N₂ × D₂ (D = diamètre). La courroie amortit les chocs mais peut glisser. La chaîne ne glisse pas.",
+    [
+     [
+      "D₁ = 50 mm, D₂ = 100 mm, N₁ = 1 200 : N₂ =",
+      [
+       "600 tr/min",
+       "2 400 tr/min",
+       "1 200 tr/min"
+      ],
+      0,
+      "⁦1 200 × 50 ÷ 100⁩."
+     ],
+     [
+      "Un avantage de la chaîne :",
+      [
+       "Pas de glissement",
+       "Silencieuse toujours",
+       "Pas de maintenance"
+      ],
+      0,
+      "synchronisation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Transmission",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un réducteur sert à :",
+     [
+      "Diminuer la vitesse et augmenter le couple",
+      "Augmenter la vitesse",
+      "Couper le courant"
+     ],
+     0,
+     "principe."
+    ],
+    [
+     "Le rapport r d'un réducteur est :",
+     [
+      "Supérieur à 1 (Z₂ > Z₁)",
+      "Négatif",
+      "Nul"
+     ],
+     0,
+     "réduction."
+    ]
+   ],
+   [
+    "Un pignon de 15 dents entraîne une roue de 60 dents à 1 200 tr/min. Calcule la vitesse de sortie et le rapport.",
+    "r = 4 ; N₂ = 300 tr/min. Barème : rapport (3), vitesse (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "L'énergie électrique : puissance et rendement des machines",
+  "d": "Rendement d'une chaîne d'énergie.",
+  "lessons": [
+   [
+    "Puissance et rendement",
+    "La puissance utile Pu, la puissance absorbée Pa et le rendement η = Pu ÷ Pa. Exemple : Pa = 1 000 W, Pu = 800 W donne η = ⁦800 ÷ 1 000 = 0,8⁩ soit 80 %. Les pertes sont Pa − Pu = 200 W.",
+    [
+     [
+      "Pa = 500 W, Pu = 400 W : η =",
+      [
+       "80 %",
+       "125 %",
+       "20 %"
+      ],
+      0,
+      "⁦400 ÷ 500⁩."
+     ],
+     [
+      "Les pertes valent :",
+      [
+       "Pa − Pu",
+       "Pa + Pu",
+       "Pu ÷ Pa"
+      ],
+      0,
+      "différence."
+     ]
+    ]
+   ],
+   [
+    "Chaîne de conversion",
+    "Dans une chaîne, le rendement global est le produit des rendements : η = η₁ × η₂. Exemple : moteur 90 % et réducteur 80 % donnent 72 %.",
+    [
+     [
+      "Rendements 0,9 et 0,8 : global :",
+      [
+       "0,72",
+       "1,7",
+       "0,85"
+      ],
+      0,
+      "produit."
+     ],
+     [
+      "Le rendement est toujours :",
+      [
+       "Inférieur ou égal à 1",
+       "Supérieur à 1",
+       "Négatif"
+      ],
+      0,
+      "pertes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Énergie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pu = 60 W, η = 0,6 : Pa =",
+     [
+      "100 W",
+      "36 W",
+      "0,01 W"
+     ],
+     0,
+     "⁦60 ÷ 0,6⁩."
+    ],
+    [
+     "Une partie des pertes devient :",
+     [
+      "De la chaleur",
+      "De la masse",
+      "Du volume"
+     ],
+     0,
+     "dissipation."
+    ]
+   ],
+   [
+    "Un moteur de rendement 0,85 absorbe 2 kW. Calcule la puissance utile puis les pertes.",
+    "Pu = 1,7 kW ; pertes = 0,3 kW. Barème : Pu (3), pertes (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le commerce et les échanges économiques",
+  "d": "Importations, exportations et balance commerciale.",
+  "lessons": [
+   [
+    "Importer et exporter",
+    "Les exportations sont les biens et services vendus à l'étranger, les importations ceux achetés à l'étranger. La balance commerciale est la différence : exportations − importations. Elle est excédentaire si positive.",
+    [
+     [
+      "Balance commerciale =",
+      [
+       "Exportations − importations",
+       "Importations − exportations",
+       "Exportations + importations"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Exportations 80, importations 100 : solde :",
+      [
+       "−20",
+       "+20",
+       "180"
+      ],
+      0,
+      "déficit."
+     ]
+    ]
+   ],
+   [
+    "Avantages de l'échange",
+    "Selon Ricardo, chaque pays gagne en se spécialisant dans ce qu'il produit à moindre coût relatif : c'est l'avantage comparatif. Les échanges élargissent les marchés mais peuvent fragiliser des industries locales.",
+    [
+     [
+      "L'avantage comparatif repose sur :",
+      [
+       "Le coût relatif de production",
+       "Le hasard",
+       "La taille du pays"
+      ],
+      0,
+      "Ricardo."
+     ],
+     [
+      "Un risque du libre-échange :",
+      [
+       "Fragiliser des industries locales",
+       "Supprimer tout échange",
+       "Augmenter l'inflation seule"
+      ],
+      0,
+      "concurrence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Échanges",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un excédent commercial signifie :",
+     [
+      "Exportations > importations",
+      "Importations > exportations",
+      "Pas d'échange"
+     ],
+     0,
+     "solde positif."
+    ],
+    [
+     "Un droit de douane est :",
+     [
+      "Une taxe sur les importations",
+      "Un salaire",
+      "Une aide"
+     ],
+     0,
+     "protection."
+    ]
+   ],
+   [
+    "Un pays exporte 120 milliards et importe 150 milliards. Calcule le solde, indique sa nature et propose une mesure.",
+    "Solde −30 (déficit). Mesure : soutien aux exportations. Barème : solde (2), nature (2), mesure (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "La comptabilité : le journal et le grand livre",
+  "d": "Enregistrement des opérations comptables.",
+  "lessons": [
+   [
+    "Le journal",
+    "Le journal enregistre chronologiquement les opérations sous forme d'écritures : un compte débité et un compte crédité pour un même montant (partie double). Le total des débits égale celui des crédits.",
+    [
+     [
+      "En partie double, le total des débits :",
+      [
+       "Égale le total des crédits",
+       "Est supérieur",
+       "Est inférieur"
+      ],
+      0,
+      "équilibre."
+     ],
+     [
+      "Le journal enregistre :",
+      [
+       "Chronologiquement",
+       "Par taille",
+       "Au hasard"
+      ],
+      0,
+      "ordre du temps."
+     ]
+    ]
+   ],
+   [
+    "Le grand livre et la balance",
+    "Le grand livre regroupe les écritures par compte. La balance liste les soldes de tous les comptes pour vérifier l'égalité débit-crédit. Un solde débiteur ou créditeur indique la position du compte.",
+    [
+     [
+      "La balance vérifie :",
+      [
+       "L'égalité débit-crédit",
+       "Les prix",
+       "Les salaires"
+      ],
+      0,
+      "contrôle."
+     ],
+     [
+      "Le grand livre classe les écritures :",
+      [
+       "Par compte",
+       "Par date uniquement",
+       "Par couleur"
+      ],
+      0,
+      "comptes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Comptabilité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Achat de marchandises à crédit : on débite :",
+     [
+      "Achats",
+      "Fournisseurs",
+      "Caisse"
+     ],
+     0,
+     "charge."
+    ],
+    [
+     "Une écriture est équilibrée si :",
+     [
+      "Débit = crédit",
+      "Débit > crédit",
+      "Crédit = 0"
+     ],
+     0,
+     "règle."
+    ]
+   ],
+   [
+    "Enregistre : achat de marchandises 500 payé en espèces (comptes achats et caisse).",
+    "Débit Achats 500 ; crédit Caisse 500. Barème : comptes (3), montants (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les listes et les dictionnaires en Python",
+  "d": "Manipuler des collections de données.",
+  "lessons": [
+   [
+    "Les dictionnaires",
+    "Un dictionnaire associe des clés à des valeurs : notes = {'Ali': 15, 'Sana': 17}. On accède avec notes['Ali']. On ajoute avec notes['Omar'] = 12.",
+    [
+     [
+      "notes['Sana'] vaut :",
+      [
+       "17",
+       "15",
+       "12"
+      ],
+      0,
+      "valeur associée."
+     ],
+     [
+      "Un dictionnaire associe :",
+      [
+       "Des clés et des valeurs",
+       "Des indices seulement",
+       "Des fichiers"
+      ],
+      0,
+      "structure."
+     ]
+    ]
+   ],
+   [
+    "Parcours et opérations",
+    "for nom in notes: parcourt les clés. notes.items() donne les couples. Pour calculer une moyenne : sum(notes.values()) ÷ len(notes).",
+    [
+     [
+      "Moyenne de {a:10, b:20} :",
+      [
+       "15",
+       "30",
+       "10"
+      ],
+      0,
+      "⁦(10 + 20) ÷ 2⁩."
+     ],
+     [
+      "notes.values() donne :",
+      [
+       "Les valeurs",
+       "Les clés",
+       "Les indices"
+      ],
+      0,
+      "méthode."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Collections",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "len({'a':1,'b':2}) vaut :",
+     [
+      "2",
+      "1",
+      "3"
+     ],
+     0,
+     "nombre de clés."
+    ],
+    [
+     "Pour tester une clé :",
+     [
+      "'a' in d",
+      "d.a",
+      "d(a)"
+     ],
+     0,
+     "opérateur in."
+    ]
+   ],
+   [
+    "Écris un programme qui stocke trois notes dans un dictionnaire et affiche la meilleure.",
+    "Utiliser max(d.values()) ou un parcours. Barème : dictionnaire (2), parcours (2), affichage (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Introduction au langage SQL",
+  "d": "Requêtes SELECT, WHERE et ORDER BY.",
+  "lessons": [
+   [
+    "SELECT et FROM",
+    "SQL interroge une base : SELECT nom, moyenne FROM eleves; affiche deux colonnes. SELECT * FROM eleves; affiche toutes les colonnes. WHERE filtre : SELECT * FROM eleves WHERE moyenne > 12;",
+    [
+     [
+      "SELECT * FROM t :",
+      [
+       "Affiche toutes les colonnes de t",
+       "Supprime t",
+       "Crée t"
+      ],
+      0,
+      "étoile."
+     ],
+     [
+      "WHERE sert à :",
+      [
+       "Filtrer les lignes",
+       "Trier",
+       "Compter"
+      ],
+      0,
+      "condition."
+     ]
+    ]
+   ],
+   [
+    "ORDER BY et agrégats",
+    "ORDER BY trie : ORDER BY moyenne DESC (décroissant). Les fonctions COUNT, AVG, MAX, MIN calculent : SELECT AVG(moyenne) FROM eleves;",
+    [
+     [
+      "ORDER BY m DESC trie :",
+      [
+       "Du plus grand au plus petit",
+       "Du plus petit au plus grand",
+       "Au hasard"
+      ],
+      0,
+      "décroissant."
+     ],
+     [
+      "AVG calcule :",
+      [
+       "La moyenne",
+       "Le maximum",
+       "Le nombre de lignes"
+      ],
+      0,
+      "agrégat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "SQL",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "COUNT(*) renvoie :",
+     [
+      "Le nombre de lignes",
+      "La somme",
+      "La moyenne"
+     ],
+     0,
+     "comptage."
+    ],
+    [
+     "Pour les élèves de plus de 15 :",
+     [
+      "WHERE moyenne > 15",
+      "ORDER moyenne",
+      "SELECT 15"
+     ],
+     0,
+     "filtre."
+    ]
+   ],
+   [
+    "Écris une requête SQL qui affiche les noms des élèves ayant une moyenne supérieure à 14, triés par moyenne décroissante.",
+    "SELECT nom FROM eleves WHERE moyenne > 14 ORDER BY moyenne DESC; Barème : SELECT (2), WHERE (2), ORDER BY (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "f": "letters",
+  "g": "ar",
+  "t": "فن المقامة والنثر الأدبي",
+  "d": "المقامة نص سردي أدبي: نشأتها وخصائصها.",
+  "lessons": [
+   [
+    "المقامة",
+    "المقامة فن نثري قصير ابتكره بديع الزمان الهمذاني، يقوم على راوٍ وبطل محتال فصيح، ويعتمد السجع والصنعة اللغوية. وتعرض قضايا اجتماعية بأسلوب فكاهي.",
+    [
+     [
+      "ابتكر المقامة:",
+      [
+       "بديع الزمان الهمذاني",
+       "امرؤ القيس",
+       "المتنبي"
+      ],
+      0,
+      "القرن 4 هـ."
+     ],
+     [
+      "من خصائص المقامة:",
+      [
+       "السجع والصنعة",
+       "العامية فقط",
+       "الشعر الحر"
+      ],
+      0,
+      "أسلوب."
+     ]
+    ]
+   ],
+   [
+    "بنية المقامة",
+    "تتكون المقامة من راوٍ (عيسى بن هشام) وبطل (أبو الفتح الإسكندري) وحكاية قصيرة وحيلة وفكاهة وعبرة. وتعدّ تمهيدًا لفن القصة في الأدب العربي.",
+    [
+     [
+      "راوي مقامات الهمذاني:",
+      [
+       "عيسى بن هشام",
+       "أبو الفتح",
+       "سيف الدولة"
+      ],
+      0,
+      "الراوي."
+     ],
+     [
+      "للمقامة غاية:",
+      [
+       "فنية وتعليمية",
+       "ملل",
+       "حرب"
+      ],
+      0,
+      "لغة وعبرة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المقامة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "البطل في المقامة:",
+     [
+      "محتال فصيح",
+      "قاضٍ",
+      "ملك"
+     ],
+     0,
+     "أبو الفتح."
+    ],
+    [
+     "المقامة قريبة من:",
+     [
+      "القصة القصيرة",
+      "المعادلة",
+      "الخريطة"
+     ],
+     0,
+     "سرد."
+    ]
+   ],
+   [
+    "لخّص مقامة قرأتها مبينًا الراوي والبطل والحيلة والعبرة.",
+    "التنقيط: الراوي والبطل (2)، الحيلة (2)، العبرة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "f": "letters",
+  "g": "fr",
+  "t": "La poésie : vers, strophes et rimes",
+  "d": "Analyser la versification et les sonorités.",
+  "lessons": [
+   [
+    "Versification",
+    "Un poème se compose de vers regroupés en strophes. On compte les syllabes (alexandrin : 12, octosyllabe : 8). Les rimes sont plates (AABB), croisées (ABAB) ou embrassées (ABBA).",
+    [
+     [
+      "L'alexandrin a :",
+      [
+       "12 syllabes",
+       "8 syllabes",
+       "10 syllabes"
+      ],
+      0,
+      "mesure."
+     ],
+     [
+      "Rimes ABAB :",
+      [
+       "Croisées",
+       "Plates",
+       "Embrassées"
+      ],
+      0,
+      "schéma."
+     ]
+    ]
+   ],
+   [
+    "Sonorités et figures",
+    "L'allitération répète une consonne, l'assonance une voyelle. Les figures de style (métaphore, anaphore, antithèse) créent des images. Le commentaire relie la forme au sens.",
+    [
+     [
+      "L'assonance répète :",
+      [
+       "Un son voyelle",
+       "Un son consonne",
+       "Un mot"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "L'anaphore est :",
+      [
+       "Répétition en début de vers",
+       "Répétition en fin",
+       "Opposition"
+      ],
+      0,
+      "figure."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Poésie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un quatrain compte :",
+     [
+      "4 vers",
+      "3 vers",
+      "2 vers"
+     ],
+     0,
+     "strophe."
+    ],
+    [
+     "Comparer sans outil est :",
+     [
+      "Une métaphore",
+      "Une comparaison",
+      "Une anaphore"
+     ],
+     0,
+     "image directe."
+    ]
+   ],
+   [
+    "Relève deux procédés (versification ou figure) d'un poème de ton choix et interprète-les.",
+    "Barème : repérage (3), interprétation (3)."
+   ]
+  ]
  }
 ]
