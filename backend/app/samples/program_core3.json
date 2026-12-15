@@ -119746,5 +119746,1006 @@
     "وعد وخطة. التنقيط: الوعد (2)، الخطة (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "الأسلوب والبلاغة: الاستعارة والكناية والمجاز",
+  "d": "تحليل الصور البيانية.",
+  "lessons": [
+   [
+    "التشبيه والاستعارة",
+    "التشبيه يقارن بين شيئين بأداة: العلم كالنور. والاستعارة تشبيه حُذف أحد طرفيه: رأيت أسدًا يخطب (استعارة مكنية أو تصريحية حسب الحذف). وهي أبلغ لأنها توحي بالمبالغة.",
+    [
+     [
+      "التشبيه يحتاج إلى:",
+      [
+       "أداة ووجه شبه",
+       "حذف المشبه فقط",
+       "فعل فقط"
+      ],
+      0,
+      "أركان."
+     ],
+     [
+      "الاستعارة تشبيه:",
+      [
+       "حُذف أحد طرفيه",
+       "كامل الأركان",
+       "بلا معنى"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "الكناية والمجاز",
+    "الكناية لفظ أريد به لازم معناه مع جواز المعنى الأصلي: فلان كثير الرماد أي كريم. والمجاز المرسل استعمال اللفظ في غير معناه لعلاقة غير المشابهة، نحو: رعت الماشية الغيث أي النبات.",
+    [
+     [
+      "«كثير الرماد» كناية عن:",
+      [
+       "الكرم",
+       "البخل",
+       "الفقر"
+      ],
+      0,
+      "دلالة."
+     ],
+     [
+      "الكناية تجيز:",
+      [
+       "المعنى الأصلي والمقصود",
+       "المعنى المقصود فقط",
+       "لا معنى"
+      ],
+      0,
+      "فرق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«رأيت أسدًا يخطب» استعارة لأن:",
+     [
+      "شُبه الخطيب بالأسد",
+      "الأسد خطيب",
+      "لا علاقة"
+     ],
+     0,
+     "تفسير."
+    ],
+    [
+     "الصور البيانية تفيد:",
+     [
+      "التأثير والإيحاء",
+      "الغموض فقط",
+      "الحشو"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "استخرج من نص شعري ثلاث صور بيانية وبين نوع كل صورة وأثرها.",
+    "ثلاث صور مبينة. التنقيط: كل صورة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les limites de fonctions et la continuité",
+  "d": "Calculer des limites et étudier la continuité.",
+  "lessons": [
+   [
+    "Calcul de limites",
+    "On calcule des limites par opérations : lim (x² + 1) en +∞ vaut +∞ ; lim 1/x en +∞ vaut 0 ; lim (3x + 2) quand x tend vers 1 vaut 5. Les formes indéterminées demandent de factoriser ou de simplifier.",
+    [
+     [
+      "lim (3x + 2), x → 1 :",
+      [
+       "5",
+       "3",
+       "2"
+      ],
+      0,
+      "⁦3 + 2⁩."
+     ],
+     [
+      "lim 1/x, x → +∞ :",
+      [
+       "0",
+       "1",
+       "+∞"
+      ],
+      0,
+      "Limite usuelle."
+     ]
+    ]
+   ],
+   [
+    "Continuité",
+    "Une fonction est continue en a si lim f(x) = f(a) quand x tend vers a. Les polynômes, exp et sin sont continues sur ℝ. Théorème des valeurs intermédiaires : si f est continue sur [a ; b] et k est entre f(a) et f(b), l'équation f(x) = k a au moins une solution.",
+    [
+     [
+      "Un polynôme est :",
+      [
+       "continu sur ℝ",
+       "discontinu en 0",
+       "non défini"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Le TVI assure :",
+      [
+       "l'existence d'une solution",
+       "l'unicité toujours",
+       "aucune solution"
+      ],
+      0,
+      "Théorème."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "lim (x² − 1) ÷ (x − 1), x → 1 :",
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     0,
+     "⁦x + 1⁩."
+    ],
+    [
+     "f(x) = 1/x est continue sur :",
+     [
+      "]0 ; +∞[",
+      "ℝ entier",
+      "{0}"
+     ],
+     0,
+     "Domaine."
+    ]
+   ],
+   [
+    "Calcule lim (x² − 4) ÷ (x − 2) quand x → 2 et justifie.",
+    "Factorisation (x + 2) donc 4. Barème : factorisation (3), limite (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le champ électrique et le condensateur plan",
+  "d": "Étudier un champ uniforme.",
+  "lessons": [
+   [
+    "Champ électrique",
+    "Une charge q placée dans un champ E subit une force F = q × E. Le champ entre les armatures d'un condensateur plan est uniforme : E = U ÷ d. Pour U = 100 V et d = 0,02 m, E = 5 000 V/m.",
+    [
+     [
+      "U = 100 V, d = 0,02 m : E =",
+      [
+       "5 000 V/m",
+       "2 V/m",
+       "100 V/m"
+      ],
+      0,
+      "⁦100 ÷ 0,02⁩."
+     ],
+     [
+      "F = q E : q = 2 C, E = 5 N/C :",
+      [
+       "10 N",
+       "7 N",
+       "2,5 N"
+      ],
+      0,
+      "⁦2 × 5⁩."
+     ]
+    ]
+   ],
+   [
+    "Mouvement d'une charge",
+    "Dans un champ uniforme, une charge positive est accélérée dans le sens du champ. L'énergie cinétique gagnée vaut q × U. Un électron accéléré sous 100 V gagne 100 eV.",
+    [
+     [
+      "Une charge positive est accélérée :",
+      [
+       "dans le sens du champ",
+       "contre le champ",
+       "perpendiculairement seulement"
+      ],
+      0,
+      "Sens."
+     ],
+     [
+      "L'énergie gagnée vaut :",
+      [
+       "q U",
+       "q + U",
+       "U ÷ q"
+      ],
+      0,
+      "Formule."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le champ entre deux plaques est :",
+     [
+      "uniforme",
+      "nul",
+      "variable partout"
+     ],
+     0,
+     "Propriété."
+    ],
+    [
+     "L'unité du champ :",
+     [
+      "V/m",
+      "A/m²",
+      "kg/m"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Une particule de charge 1,6 × 10⁻¹⁹ C traverse une tension de 200 V. Calcule l'énergie gagnée.",
+    "3,2 × 10⁻¹⁷ J. Barème : formule (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "ar",
+  "t": "الجينوم وتقنيات الوراثة البشرية",
+  "d": "فهم الوراثة البشرية والأمراض الوراثية.",
+  "lessons": [
+   [
+    "الأمراض الوراثية",
+    "تنتقل بعض الأمراض بالوراثة كفقر الدم المنجلي والتليف الكيسي والهيموفيليا. وقد تكون سائدة أو متنحية أو مرتبطة بالصبغي X. ويدرس الأطباء شجرة النسب لتقدير احتمال انتقال المرض.",
+    [
+     [
+      "شجرة النسب تُستعمل لـ:",
+      [
+       "دراسة انتقال صفة في العائلة",
+       "قياس الطقس",
+       "حساب المسافات"
+      ],
+      0,
+      "أداة."
+     ],
+     [
+      "من الأمراض الوراثية:",
+      [
+       "الهيموفيليا",
+       "الزكام",
+       "الإنفلونزا"
+      ],
+      0,
+      "مثال."
+     ]
+    ]
+   ],
+   [
+    "الاستشارة الوراثية",
+    "تسمح الاستشارة الوراثية للأزواج بمعرفة احتمال إصابة الأبناء، وتتيح الفحص قبل الولادة. وتطرح مسائل أخلاقية حول خصوصية المعطيات الجينية. ويعالج بعضها بالعلاج الجيني تجريبيًا.",
+    [
+     [
+      "الاستشارة الوراثية تفيد في:",
+      [
+       "تقدير احتمال المرض",
+       "إلغاء الجينات",
+       "تغيير الصبغيات"
+      ],
+      0,
+      "فائدة."
+     ],
+     [
+      "معطيات الجينوم:",
+      [
+       "خاصة تُحمى",
+       "عامة للجميع",
+       "لا قيمة لها"
+      ],
+      0,
+      "أخلاق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المرض المتنحي يظهر عند:",
+     [
+      "نسختين من الأليل",
+      "نسخة سائدة",
+      "غياب الأليل"
+     ],
+     0,
+     "قاعدة."
+    ],
+    [
+     "العلاج الجيني:",
+     [
+      "تقنية واعدة تجريبية",
+      "عادية جدًا",
+      "ممنوعة دائمًا"
+     ],
+     0,
+     "وصف."
+    ]
+   ],
+   [
+    "حلل شجرة نسب افتراضية لمرض متنحٍّ وقدر احتمال إصابة طفل من أبوين حاملين.",
+    "احتمال الربع للإصابة. التنقيط: التحليل (3)، الاحتمال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le web dynamique : requêtes, serveurs et bases de données",
+  "d": "Comprendre une application web.",
+  "lessons": [
+   [
+    "Client et serveur",
+    "Une application web repose sur un client (navigateur) qui envoie des requêtes HTTP à un serveur. Le serveur exécute un programme (Python, PHP), interroge une base de données puis renvoie une réponse HTML ou JSON.",
+    [
+     [
+      "Le navigateur envoie :",
+      [
+       "une requête HTTP",
+       "un virus",
+       "une image seule"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Le serveur renvoie :",
+      [
+       "une réponse",
+       "un câble",
+       "un écran"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Sécurité",
+    "Il faut valider les saisies (contre les injections SQL), chiffrer les mots de passe (hachage), utiliser HTTPS et limiter les droits. Une injection SQL insère du code dans une requête pour accéder aux données.",
+    [
+     [
+      "HTTPS assure :",
+      [
+       "le chiffrement des échanges",
+       "la vitesse seule",
+       "la couleur de la page"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Une injection SQL est :",
+      [
+       "une attaque par la saisie",
+       "un câble réseau",
+       "une fonction"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "On stocke les mots de passe :",
+     [
+      "hachés",
+      "en clair",
+      "dans l'URL"
+     ],
+     0,
+     "Bonne pratique."
+    ],
+    [
+     "Le format JSON sert à :",
+     [
+      "échanger des données",
+      "dessiner",
+      "imprimer"
+     ],
+     0,
+     "Usage."
+    ]
+   ],
+   [
+    "Décris le trajet d'une requête de connexion à un site (formulaire, serveur, base de données) et deux protections.",
+    "Trajet et protections. Barème : trajet (3), protections (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'électronique numérique : bascules et compteurs",
+  "d": "Comprendre les circuits séquentiels.",
+  "lessons": [
+   [
+    "La bascule",
+    "Une bascule (flip-flop) mémorise un bit : elle garde son état jusqu'à une nouvelle commande. La bascule D recopie son entrée D à chaque front d'horloge. Les bascules sont la base des mémoires et des registres.",
+    [
+     [
+      "Une bascule mémorise :",
+      [
+       "un bit",
+       "un octet seulement",
+       "une image"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "L'horloge cadence :",
+      [
+       "les changements d'état",
+       "la tension",
+       "la lumière"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Compteurs",
+    "Un compteur compose plusieurs bascules pour compter les impulsions d'horloge. Un compteur sur 3 bits compte de 0 à 7 (soit 8 états). Il sert dans les horloges, les chronomètres et les automatismes.",
+    [
+     [
+      "Un compteur 3 bits compte jusqu'à :",
+      [
+       "7",
+       "3",
+       "8"
+      ],
+      0,
+      "⁦2³ − 1⁩."
+     ],
+     [
+      "Nombre d'états sur 4 bits :",
+      [
+       "16",
+       "8",
+       "4"
+      ],
+      0,
+      "⁦2⁴⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un registre est un ensemble de :",
+     [
+      "bascules",
+      "résistances seulement",
+      "câbles seulement"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Un circuit séquentiel dépend de :",
+     [
+      "l'état précédent",
+      "la couleur",
+      "la température seule"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Décris le fonctionnement d'un compteur 2 bits et dresse sa table d'états.",
+    "États 00, 01, 10, 11 puis retour. Barème : table (4), explication (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "الجغرافيا: المجال المغاربي والبحر المتوسط",
+  "d": "فهم أهمية المتوسط للمغرب العربي.",
+  "lessons": [
+   [
+    "الموقع والموارد",
+    "يطل المغرب العربي على البحر الأبيض المتوسط والمحيط الأطلسي ويتصل بأفريقيا جنوبًا وبأوروبا شمالًا. فيه مناخ متوسطي في الشمال وصحراوي في الجنوب، ومن موارده النفط والغاز والفسفاط والفلاحة والسياحة.",
+    [
+     [
+      "يطل المغرب العربي على:",
+      [
+       "المتوسط والأطلسي",
+       "المحيط الهندي",
+       "المحيط المتجمد"
+      ],
+      0,
+      "موقع."
+     ],
+     [
+      "من موارده:",
+      [
+       "الفسفاط والغاز",
+       "الجليد",
+       "الألماس فقط"
+      ],
+      0,
+      "ثروة."
+     ]
+    ]
+   ],
+   [
+    "المتوسط والعلاقات",
+    "يمثل المتوسط جسرًا تجاريًا وثقافيًا مع أوروبا، ويشهد حركة الهجرة والتجارة والسياحة. وتثير قضايا الهجرة غير النظامية والتلوث والأمن البحري تعاونًا بين ضفتيه، كما في الشراكة الأورومتوسطية.",
+    [
+     [
+      "المتوسط يمثل:",
+      [
+       "جسرًا بين ضفتيه",
+       "حاجزًا مطلقًا",
+       "فراغًا"
+      ],
+      0,
+      "دور."
+     ],
+     [
+      "من قضاياه:",
+      [
+       "الهجرة والتلوث",
+       "غياب السفن",
+       "غياب التجارة"
+      ],
+      0,
+      "قضية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الشراكة الأورومتوسطية تهدف إلى:",
+     [
+      "التعاون بين الضفتين",
+      "القطيعة",
+      "الحرب"
+     ],
+     0,
+     "غاية."
+    ],
+    [
+     "الهجرة غير النظامية:",
+     [
+      "قضية إنسانية وأمنية",
+      "رياضة",
+      "تجارة قانونية"
+     ],
+     0,
+     "توصيف."
+    ]
+   ],
+   [
+    "حلل أهمية البحر الأبيض المتوسط لتونس اقتصاديًا وثقافيًا.",
+    "جانبان مفصلان. التنقيط: الاقتصادي (3)، الثقافي (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "حقوق الإنسان في الإسلام",
+  "d": "التعرف على الحقوق في المنظور الإسلامي.",
+  "lessons": [
+   [
+    "الكرامة والحقوق",
+    "كرم الله الإنسان فقال: ﴿ولقد كرمنا بني آدم﴾. ومن حقوقه الحياة والحرية والتعليم والعمل والتملك والأمان. وحرم الإسلام الاعتداء على النفس والمال والعرض.",
+    [
+     [
+      "كرم الله:",
+      [
+       "بني آدم",
+       "الأغنياء فقط",
+       "الحكام فقط"
+      ],
+      0,
+      "آية."
+     ],
+     [
+      "من الحقوق:",
+      [
+       "الحياة والتعليم",
+       "الظلم",
+       "الإقصاء"
+      ],
+      0,
+      "حق."
+     ]
+    ]
+   ],
+   [
+    "المساواة والعدل",
+    "الناس سواسية كأسنان المشط، لا فضل لعربي على أعجمي إلا بالتقوى. وللمرأة والطفل واليتيم حقوق خاصة. وأقر الإسلام حرية الاعتقاد: ﴿لا إكراه في الدين﴾.",
+    [
+     [
+      "﴿لا إكراه في الدين﴾ تقر:",
+      [
+       "حرية الاعتقاد",
+       "الإجبار",
+       "الإقصاء"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "المفاضلة بين الناس بـ:",
+      [
+       "التقوى",
+       "اللون",
+       "الثروة"
+      ],
+      0,
+      "معيار."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاعتداء على النفس:",
+     [
+      "محرم",
+      "مباح",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "لليتيم:",
+     [
+      "حقوق خاصة",
+      "لا حقوق",
+      "حقوق أقل"
+     ],
+     0,
+     "رعاية."
+    ]
+   ],
+   [
+    "قارن بين حقوق الإنسان في الإسلام والإعلان العالمي لحقوق الإنسان في ثلاث نقاط.",
+    "ثلاث نقاط مقارنة. التنقيط: كل نقطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الديمقراطية المحلية والمشاركة في الشأن المحلي",
+  "d": "فهم البلديات والمجتمع المدني.",
+  "lessons": [
+   [
+    "الجماعات المحلية",
+    "تتكون الجماعات المحلية من البلديات والجهات والأقاليم، ولها مجالس منتخبة تسير الشأن المحلي: النظافة والتهيئة والطرقات والخدمات. وتقوم على اللامركزية وقرب الإدارة من المواطن.",
+    [
+     [
+      "البلدية تسير:",
+      [
+       "الشأن المحلي",
+       "السياسة الخارجية",
+       "الجيش"
+      ],
+      0,
+      "اختصاص."
+     ],
+     [
+      "اللامركزية تعني:",
+      [
+       "توزيع الصلاحيات على المستوى المحلي",
+       "جمعها في العاصمة",
+       "إلغاء المجالس"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "مشاركة المواطن",
+    "يشارك المواطن في الشأن المحلي بالانتخاب وحضور الجلسات وتقديم المقترحات والمشاركة في الميزانية التشاركية والانخراط في الجمعيات. وتتيح الشفافية متابعة القرارات.",
+    [
+     [
+      "الميزانية التشاركية تتيح للمواطن:",
+      [
+       "المساهمة في اختيار المشاريع",
+       "تحديد الأجور",
+       "إلغاء البلدية"
+      ],
+      0,
+      "آلية."
+     ],
+     [
+      "الشفافية تعني:",
+      [
+       "الإفصاح عن القرارات",
+       "إخفاءها",
+       "تأجيلها"
+      ],
+      0,
+      "مبدأ."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المجلس البلدي:",
+     [
+      "منتخب",
+      "معين دائمًا",
+      "لا وجود له"
+     ],
+     0,
+     "طبيعة."
+    ],
+    [
+     "المجتمع المدني يدعم:",
+     [
+      "المشاركة والرقابة",
+      "الإقصاء",
+      "الصمت"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "اقترح مشروعًا محليًا في حيك وبيّن كيف تشارك في تنفيذه عبر القنوات المتاحة.",
+    "مشروع وخطوات مشاركة. التنقيط: المشروع (2)، الخطوات (4)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'État providence et la protection sociale",
+  "d": "Comprendre sécurité sociale et solidarité.",
+  "lessons": [
+   [
+    "La protection sociale",
+    "La protection sociale couvre les risques de la vie : maladie, vieillesse, chômage, accidents du travail, famille. Elle est financée par des cotisations sociales et des impôts. Elle repose sur la solidarité entre générations et entre actifs et inactifs.",
+    [
+     [
+      "Elle couvre les risques :",
+      [
+       "maladie, vieillesse, chômage",
+       "météo seulement",
+       "mode"
+      ],
+      0,
+      "Contenu."
+     ],
+     [
+      "Elle est financée par :",
+      [
+       "cotisations et impôts",
+       "la loterie",
+       "les dons seuls"
+      ],
+      0,
+      "Financement."
+     ]
+    ]
+   ],
+   [
+    "Enjeux",
+    "Le vieillissement de la population, le chômage et le coût des soins fragilisent le financement. Les réformes cherchent à équilibrer les comptes : âge de départ à la retraite, lutte contre la fraude, prévention en santé.",
+    [
+     [
+      "Le vieillissement :",
+      [
+       "augmente les dépenses de retraite",
+       "réduit toutes les dépenses",
+       "n'a aucun effet"
+      ],
+      0,
+      "Effet."
+     ],
+     [
+      "La prévention en santé :",
+      [
+       "réduit les coûts à terme",
+       "augmente les maladies",
+       "supprime les soins"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une cotisation est :",
+     [
+      "un prélèvement sur les salaires",
+      "un cadeau",
+      "un prêt bancaire"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "La solidarité signifie :",
+     [
+      "partage entre citoyens",
+      "chacun pour soi",
+      "fin de l'impôt"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Explique deux difficultés de financement de la retraite et propose deux solutions.",
+    "Deux difficultés et deux solutions. Barème : 1,5 par élément."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الحقيقة والمعرفة العلمية",
+  "d": "التفكير في طبيعة الحقيقة.",
+  "lessons": [
+   [
+    "مفهوم الحقيقة",
+    "الحقيقة مطابقة الفكر للواقع عند أرسطو، وانسجام الأفكار فيما بينها عند آخرين، ونفعها العملي عند البراغماتيين. ويبقى السؤال: هل الحقيقة مطلقة أم نسبية؟",
+    [
+     [
+      "الحقيقة عند أرسطو:",
+      [
+       "مطابقة الفكر للواقع",
+       "الحدس وحده",
+       "الرأي المتغير"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "البراغماتيون يربطون الحقيقة بـ:",
+      [
+       "نفعها العملي",
+       "القوة",
+       "الصدفة"
+      ],
+      0,
+      "موقف."
+     ]
+    ]
+   ],
+   [
+    "معايير الحقيقة",
+    "من معايير الحقيقة البداهة العقلية والتجربة والبرهان والإجماع. لكن لكل معيار حدود: الحواس قد تخدع والإجماع قد يخطئ. والعلم يقترب من الحقيقة بالتدرج ويعدل نظرياته.",
+    [
+     [
+      "من معايير الحقيقة:",
+      [
+       "البرهان والتجربة",
+       "الهوى",
+       "الحظ"
+      ],
+      0,
+      "معيار."
+     ],
+     [
+      "العلم يقترب من الحقيقة:",
+      [
+       "بالتدرج",
+       "دفعة واحدة",
+       "بلا منهج"
+      ],
+      0,
+      "طبيعة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإجماع قد:",
+     [
+      "يخطئ",
+      "لا يخطئ أبدًا",
+      "يلغي العقل"
+     ],
+     0,
+     "نقد."
+    ],
+    [
+     "الشك المنهجي:",
+     [
+      "وسيلة للوصول إلى اليقين",
+      "غاية بذاتها",
+      "إنكار كل شيء"
+     ],
+     0,
+     "فكرة."
+    ]
+   ],
+   [
+    "ناقش: هل توجد حقيقة مطلقة؟ مستعينًا بمعيارين للحقيقة.",
+    "موقف معلل ومعياران. التنقيط: الموقف (3)، المعياران (3)."
+   ]
+  ]
  }
 ]
