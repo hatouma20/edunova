@@ -310,7 +310,14 @@
     "questionN": "السؤال {n}",
     "correctChoice": "الإجابة الصحيحة",
     "yourChoice": "إجابتك",
-    "resetFilters": "مسح التصفية"
+    "resetFilters": "مسح التصفية",
+    "courseCount": "{n} درس | {n} دروس",
+    "searchMine": "ابحث في دروسي",
+    "noMatch": "لا يوجد درس مطابق لبحثك.",
+    "showMore": "عرض المزيد",
+    "newCourse": "درس جديد",
+    "myCourses": "دروسي",
+    "information": "معلومات الدرس"
   },
   "assessments": {
     "answerPreview": "معاينة إجابتك",

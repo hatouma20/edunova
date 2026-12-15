@@ -310,7 +310,14 @@
     "questionN": "Question {n}",
     "correctChoice": "Bonne réponse",
     "yourChoice": "Votre réponse",
-    "resetFilters": "Effacer les filtres"
+    "resetFilters": "Effacer les filtres",
+    "courseCount": "{n} cours | {n} cours",
+    "searchMine": "Rechercher dans mes cours",
+    "noMatch": "Aucun cours ne correspond à votre recherche.",
+    "showMore": "Afficher plus",
+    "newCourse": "Nouveau cours",
+    "myCourses": "Mes cours",
+    "information": "Informations du cours"
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",

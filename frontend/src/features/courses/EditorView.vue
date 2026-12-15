@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
 import { api } from '../../api/client'
 import type { Assessment, Attachment, Course, Progress } from '../../api/types'
+import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
@@ -65,45 +66,51 @@ async function remove() {
 <template>
   <StateBlock :loading="loading && !data" :error="error">
     <template v-if="data?.course">
-      <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <h1 class="text-2xl font-bold" dir="auto">{{ data.course.title }}</h1>
-        <span class="text-sm">{{ t(`courses.${data.course.status}`) }}</span>
+      <RouterLink to="/teacher/courses" class="mb-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-700 hover:underline">
+        <span class="rotate-180 rtl:rotate-0"><AppIcon name="arrow" class="size-4" /></span>{{ t('courses.myCourses') }}
+      </RouterLink>
+      <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex min-w-0 flex-wrap items-center gap-3">
+          <h1 class="text-2xl font-extrabold sm:text-3xl" dir="auto">{{ data.course.title }}</h1>
+          <span class="pill" :class="data.course.status === 'published' ? 'pill-success' : 'pill-warn'">{{ t(`courses.${data.course.status}`) }}</span>
+        </div>
         <div class="flex gap-2">
           <button v-if="!data.course.blocked_note" class="btn" data-test="publish" @click="act('POST', `${base}/publish`, { published: data.course.status === 'draft' })">
             {{ t(data.course.status === 'draft' ? 'courses.publish' : 'courses.unpublish') }}
           </button>
-          <button v-if="data.course.status === 'draft' && !data.course.blocked_note" class="btn-light" @click="remove">{{ t('courses.delete') }}</button>
+          <button v-if="data.course.status === 'draft' && !data.course.blocked_note" class="btn-light min-h-11" @click="remove">{{ t('courses.delete') }}</button>
         </div>
       </div>
-      <p v-if="data.course.blocked_note" role="alert" class="mb-4 rounded-lg bg-amber-50 p-3" dir="auto">
+      <p v-if="data.course.blocked_note" role="alert" class="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-4" dir="auto">
         {{ t('reports.blockedNotice') }} <strong>{{ isolateMath(data.course.blocked_note) }}</strong>
       </p>
-      <p v-else-if="data.course.status === 'draft'" class="mb-4 rounded-lg bg-brand-50 p-3">{{ t('courses.review') }}</p>
+      <p v-else-if="data.course.status === 'draft'" class="mb-4 flex items-center gap-2 rounded-xl border border-brand-200 bg-brand-50 p-4 text-brand-900">{{ t('courses.review') }}</p>
       <ErrorMessage :code="action.error.value" class="mb-4" />
       <CourseForm :course="data.course" :submit-label="t('common.save')" @save="(body) => act('PUT', base, body)" />
 
-      <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('courses.lessons') }}</h2>
+      <h2 class="mb-3 mt-10 text-xl font-bold">{{ t('courses.lessons') }}</h2>
       <ol class="flex flex-col gap-2">
-        <li v-for="lesson in data.course.lessons" :key="lesson.id" class="card flex justify-between gap-2">
-          <button type="button" data-test="edit-lesson" class="cursor-pointer text-start text-brand-700 underline" dir="auto" @click="edit(lesson.id)">{{ lesson.title }}</button>
+        <li v-for="(lesson, index) in data.course.lessons" :key="lesson.id" class="card flex items-center justify-between gap-3 p-3">
+          <span class="grid size-9 shrink-0 place-items-center rounded-full bg-brand-50 font-bold text-brand-700" dir="ltr">{{ index + 1 }}</span>
+          <button type="button" data-test="edit-lesson" class="min-h-9 flex-1 cursor-pointer text-start font-semibold text-slate-900 hover:text-brand-700 hover:underline" dir="auto" @click="edit(lesson.id)">{{ lesson.title }}</button>
           <button type="button" class="btn-light" @click="act('DELETE', `/teacher/lessons/${lesson.id}`)">{{ t('courses.delete') }}</button>
         </li>
       </ol>
-      <h3 class="mt-4 mb-2 font-semibold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
+      <h3 class="mb-2 mt-6 text-lg font-bold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
       <LessonForm :key="formKey" :lesson="editing?.data" :draft-for="assistant.data.value?.enabled ? id : undefined" @save="saveLesson" />
       <LessonFiles v-if="editing" :key="editing.id" :files="editing.data.attachments" :upload-to="editing.id" />
       <p v-else class="mt-2 text-sm text-slate-500">{{ t('courses.saveFirst') }}</p>
 
-      <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('nav.assessments') }}</h2>
+      <h2 class="mb-3 mt-10 text-xl font-bold">{{ t('nav.assessments') }}</h2>
       <ul class="mb-3 flex flex-col gap-2">
-        <li v-for="item in data.assessments" :key="item.id" class="card flex flex-wrap justify-between gap-2">
-          <RouterLink :to="`/teacher/assessments/${item.id}`" class="font-semibold text-brand-700" dir="auto">{{ item.title }}</RouterLink>
-          <span class="text-sm text-slate-500">{{ t(`assessments.${item.kind}`) }} · {{ t(`courses.${item.status}`) }}</span>
+        <li v-for="item in data.assessments" :key="item.id" class="card flex flex-wrap items-center justify-between gap-2 p-4">
+          <RouterLink :to="`/teacher/assessments/${item.id}`" class="font-semibold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
+          <span class="flex gap-2"><span class="pill pill-neutral">{{ t(`assessments.${item.kind}`) }}</span><span class="pill" :class="item.status === 'published' ? 'pill-success' : 'pill-warn'">{{ t(`courses.${item.status}`) }}</span></span>
         </li>
       </ul>
-      <RouterLink :to="`/teacher/courses/${id}/assessments/new`" class="btn-light inline-block">{{ t('assessments.create') }}</RouterLink>
+      <RouterLink :to="`/teacher/courses/${id}/assessments/new`" class="btn-light">{{ t('assessments.create') }}</RouterLink>
 
-      <h2 v-if="data.students.length" class="mt-8 mb-2 text-xl font-semibold">{{ t('courses.students') }}</h2>
+      <h2 v-if="data.students.length" class="mb-3 mt-10 text-xl font-bold">{{ t('courses.students') }}</h2>
       <ProgressList :items="data.students" />
     </template>
   </StateBlock>
