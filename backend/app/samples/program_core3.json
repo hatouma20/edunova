@@ -120747,5 +120747,915 @@
     "موقف معلل ومعياران. التنقيط: الموقف (3)، المعياران (3)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les intégrales : intégration par parties et aire entre deux courbes",
+  "d": "Calculer des intégrales et des aires.",
+  "lessons": [
+   [
+    "Primitives usuelles",
+    "Primitives : x ↦ xⁿ donne xⁿ⁺¹/(n + 1) ; eˣ donne eˣ ; 1/x donne ln x. L'intégrale de 1 à 2 de 3x² dx = 2³ − 1³ = 7. La linéarité permet de découper les sommes.",
+    [
+     [
+      "∫ de 0 à 2 de x dx =",
+      [
+       "2",
+       "4",
+       "1"
+      ],
+      0,
+      "⁦2² ÷ 2⁩."
+     ],
+     [
+      "Une primitive de eˣ est :",
+      [
+       "eˣ",
+       "x eˣ",
+       "1"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Aire entre deux courbes",
+    "L'aire entre deux courbes f ≥ g sur [a ; b] vaut l'intégrale de (f − g). Pour f(x) = x et g(x) = x² sur [0 ; 1] : ∫ (x − x²) dx = 1/2 − 1/3 = 1/6.",
+    [
+     [
+      "∫ de 0 à 1 de (x − x²) dx =",
+      [
+       "1/6",
+       "1/2",
+       "1/3"
+      ],
+      0,
+      "⁦1/2 − 1/3⁩."
+     ],
+     [
+      "Pour l'aire entre deux courbes on intègre :",
+      [
+       "la différence",
+       "la somme",
+       "le produit"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "∫ de 1 à 3 de 2 dx =",
+     [
+      "4",
+      "6",
+      "2"
+     ],
+     0,
+     "⁦2 × 2⁩."
+    ],
+    [
+     "L'intégrale d'une fonction positive est :",
+     [
+      "positive",
+      "négative",
+      "nulle toujours"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Calcule l'aire du domaine entre y = x et y = x² sur [0 ; 1].",
+    "1/6. Barème : choix des bornes (2), primitive (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les ondes électromagnétiques et les télécommunications",
+  "d": "Comprendre émission et réception.",
+  "lessons": [
+   [
+    "Spectre",
+    "Les ondes électromagnétiques se propagent à la célérité c ≈ 3 × 10⁸ m/s dans le vide. Le spectre comprend ondes radio, micro-ondes, infrarouge, visible, ultraviolet, rayons X et γ. La fréquence est liée à la longueur d'onde par c = λ f.",
+    [
+     [
+      "c = λ f : f = 100 MHz = 10⁸ Hz : λ =",
+      [
+       "3 m",
+       "30 m",
+       "0,3 m"
+      ],
+      0,
+      "⁦3 × 10⁸ ÷ 10⁸⁩."
+     ],
+     [
+      "Les ondes radio ont une fréquence :",
+      [
+       "plus faible que la lumière",
+       "plus forte que les rayons X",
+       "nulle"
+      ],
+      0,
+      "Ordre."
+     ]
+    ]
+   ],
+   [
+    "Modulation",
+    "Pour transmettre une information on la fait porter par une onde porteuse : modulation d'amplitude (AM) ou de fréquence (FM). Le récepteur démodule pour retrouver le signal. Les antennes émettent et captent les ondes.",
+    [
+     [
+      "La modulation sert à :",
+      [
+       "porter l'information sur une onde",
+       "chauffer",
+       "stocker"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "La FM module :",
+      [
+       "la fréquence",
+       "l'amplitude seulement",
+       "la masse"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le récepteur doit :",
+     [
+      "démoduler",
+      "moduler seulement",
+      "arrêter l'onde"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Les micro-ondes servent à :",
+     [
+      "le radar et le four",
+      "la lumière visible seulement",
+      "le son"
+     ],
+     0,
+     "Usage."
+    ]
+   ],
+   [
+    "Calcule la longueur d'onde d'un signal Wi-Fi à 2,4 GHz et situe-la dans le spectre.",
+    "λ = 3 × 10⁸ ÷ 2,4 × 10⁹ = 0,125 m : micro-ondes. Barème : calcul (3), situation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "ar",
+  "t": "علم الوراثة: الطفرات وتطور الأنواع",
+  "d": "ربط الطفرات بالتطور.",
+  "lessons": [
+   [
+    "الطفرات والانتخاب",
+    "الطفرة تغير في ADN ينتج أليلات جديدة. بعضها مفيد وبعضها ضار وكثير منها محايد. يحافظ الانتخاب الطبيعي على الأفراد الأكثر ملاءمة للبيئة فيزداد تواتر أليلاتهم عبر الأجيال.",
+    [
+     [
+      "الانتخاب الطبيعي يحفظ:",
+      [
+       "الأفراد الأكثر ملاءمة",
+       "كل الأفراد",
+       "أضعفهم فقط"
+      ],
+      0,
+      "آلية."
+     ],
+     [
+      "الطفرة مصدر:",
+      [
+       "التنوع الوراثي",
+       "الغذاء",
+       "الماء"
+      ],
+      0,
+      "دور."
+     ]
+    ]
+   ],
+   [
+    "أدلة التطور",
+    "تدعم التطور أدلة الأحافير والتشريح المقارن والتشابه الوراثي بين الأنواع وتطور البكتيريا المقاومة للمضادات. وهذا ما بينه داروين في كتاب «أصل الأنواع».",
+    [
+     [
+      "من أدلة التطور:",
+      [
+       "الأحافير",
+       "الأحلام",
+       "الصدفة"
+      ],
+      0,
+      "دليل."
+     ],
+     [
+      "كتاب داروين:",
+      [
+       "أصل الأنواع",
+       "الأدوية",
+       "الجينوم"
+      ],
+      0,
+      "مرجع."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مقاومة البكتيريا للمضادات مثال على:",
+     [
+      "الانتخاب الطبيعي",
+      "التغذية",
+      "الهضم"
+     ],
+     0,
+     "مثال."
+    ],
+    [
+     "التنوع الوراثي ضروري لـ:",
+     [
+      "التكيف",
+      "الموت",
+      "الجمود"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "فسر بآلية الانتخاب الطبيعي ظهور بكتيريا مقاومة للمضادات الحيوية.",
+    "طفرة، ضغط انتخابي، تكاثر المقاومة. التنقيط: كل عنصر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "La théorie de l'information et la compression",
+  "d": "Comprendre entropie et compression.",
+  "lessons": [
+   [
+    "L'information",
+    "Une information se mesure en bits : un bit distingue deux possibilités. Avec n bits, on représente 2ⁿ valeurs. Avec 8 bits, 256 valeurs. Plus un message est prévisible, moins il contient d'information.",
+    [
+     [
+      "Avec 3 bits on code :",
+      [
+       "8 valeurs",
+       "6 valeurs",
+       "3 valeurs"
+      ],
+      0,
+      "⁦2³⁩."
+     ],
+     [
+      "Un message prévisible contient :",
+      [
+       "peu d'information",
+       "beaucoup d'information",
+       "aucune donnée"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ],
+   [
+    "Compression",
+    "La compression réduit la taille des données. Sans perte (ZIP, PNG), on retrouve exactement l'original ; avec perte (JPEG, MP3), on supprime des détails peu perceptibles. Le codage de Huffman attribue des codes courts aux symboles fréquents.",
+    [
+     [
+      "ZIP est une compression :",
+      [
+       "sans perte",
+       "avec perte toujours",
+       "inexistante"
+      ],
+      0,
+      "Type."
+     ],
+     [
+      "Huffman donne des codes courts aux symboles :",
+      [
+       "fréquents",
+       "rares",
+       "inutiles"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "JPEG est :",
+     [
+      "avec perte",
+      "sans perte",
+      "un texte"
+     ],
+     0,
+     "Type."
+    ],
+    [
+     "1 octet =",
+     [
+      "8 bits",
+      "16 bits",
+      "4 bits"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Un fichier de 40 Mo est compressé en 10 Mo. Calcule le taux de compression et explique la différence entre compression avec et sans perte.",
+    "Taux 75 % (ou rapport 4). Barème : calcul (3), explication (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "g": "fr",
+  "t": "La conception et la fabrication assistées : CAO, FAO et prototypage",
+  "d": "Relier numérique et fabrication.",
+  "lessons": [
+   [
+    "De la CAO à la FAO",
+    "La CAO crée le modèle 3D d'une pièce ; la FAO génère le programme d'usinage à partir de ce modèle ; la machine à commande numérique (CNC) exécute les trajectoires. Cette chaîne numérique réduit les erreurs et accélère la production.",
+    [
+     [
+      "La FAO génère :",
+      [
+       "le programme d'usinage",
+       "le dessin à la main",
+       "le prix"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Une machine CNC est pilotée par :",
+      [
+       "un programme",
+       "un levier seulement",
+       "le hasard"
+      ],
+      0,
+      "Pilotage."
+     ]
+    ]
+   ],
+   [
+    "Prototypage rapide",
+    "Le prototypage rapide (impression 3D) permet de tester une forme avant la production en série. On compare les procédés : usinage (enlève de la matière), impression 3D (ajoute de la matière), moulage (série importante).",
+    [
+     [
+      "L'impression 3D :",
+      [
+       "ajoute de la matière",
+       "enlève toujours la matière",
+       "fond le métal en série"
+      ],
+      0,
+      "Principe."
+     ],
+     [
+      "Le moulage convient aux :",
+      [
+       "grandes séries",
+       "pièces uniques seulement",
+       "objets virtuels"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un prototype sert à :",
+     [
+      "tester avant de produire en série",
+      "vendre directement",
+      "remplacer le client"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "L'usinage est :",
+     [
+      "soustractif",
+      "additif",
+      "liquide"
+     ],
+     0,
+     "Procédé."
+    ]
+   ],
+   [
+    "Propose la chaîne numérique de fabrication d'un support de téléphone (CAO, FAO, procédé) et justifie le procédé.",
+    "Chaîne complète et choix justifié. Barème : chaîne (3), justification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "الجغرافيا: الهجرة والتنقل البشري في العالم",
+  "d": "فهم أسباب الهجرة وآثارها.",
+  "lessons": [
+   [
+    "أسباب الهجرة",
+    "ينتقل الناس لأسباب اقتصادية (البحث عن عمل) وسياسية (الحروب والاضطهاد) وبيئية (الجفاف والفيضانات) واجتماعية (لم الشمل العائلي). تتجه الهجرة غالبًا من الجنوب نحو الشمال ومن الريف إلى المدن.",
+    [
+     [
+      "من أسباب الهجرة:",
+      [
+       "البحث عن العمل",
+       "الازدهار التام",
+       "العزلة"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "الهجرة الداخلية هي:",
+      [
+       "داخل البلد نفسه",
+       "بين القارات فقط",
+       "بلا حركة"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "آثارها",
+    "تفيد الهجرة بلدان الاستقبال بسد النقص في اليد العاملة، وبلدان الأصل بتحويلات المهاجرين. لكنها تسبب نزيف الكفاءات وتحديات الاندماج والعنصرية والهجرة غير النظامية. وتحتاج إلى سياسات إنسانية ومتوازنة.",
+    [
+     [
+      "تحويلات المهاجرين تفيد:",
+      [
+       "بلد الأصل",
+       "الأرض فقط",
+       "لا أحد"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "نزيف الكفاءات يعني:",
+      [
+       "رحيل أصحاب الشهادات",
+       "ازدياد المواليد",
+       "قلة الأمطار"
+      ],
+      0,
+      "معنى."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاندماج يعني:",
+     [
+      "قبول المهاجر في المجتمع",
+      "إبعاده",
+      "إجباره على الرحيل"
+     ],
+     0,
+     "مفهوم."
+    ],
+    [
+     "اللاجئ هو:",
+     [
+      "من فر من الحرب أو الاضطهاد",
+      "سائح",
+      "تاجر"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "حلل أسباب الهجرة من الجنوب إلى الشمال واقترح سياسة متوازنة.",
+    "الأسباب والسياسة. التنقيط: الأسباب (3)، السياسة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "المقاصد والسياسة الشرعية: الشورى والعدل في الحكم",
+  "d": "فهم الحكم الرشيد في الإسلام.",
+  "lessons": [
+   [
+    "أسس الحكم",
+    "يقوم الحكم في الإسلام على العدل والشورى والمساءلة وحفظ حقوق الناس. والحاكم أمين لا مالك، ومسؤول أمام الله والأمة. ومن أقوال عمر: متى استعبدتم الناس وقد ولدتهم أمهاتهم أحرارًا؟",
+    [
+     [
+      "الحاكم في الإسلام:",
+      [
+       "أمين مسؤول",
+       "مالك مطلق",
+       "فوق المساءلة"
+      ],
+      0,
+      "صفة."
+     ],
+     [
+      "أسس الحكم:",
+      [
+       "العدل والشورى",
+       "القهر",
+       "الوراثة المطلقة فقط"
+      ],
+      0,
+      "أساس."
+     ]
+    ]
+   ],
+   [
+    "الحرية والمساءلة",
+    "حمى الإسلام حرية الناس وكرامتهم وأقر حق النصيحة والأمر بالمعروف والنهي عن المنكر في إطار سلمي. وتتحقق المساءلة بالقضاء المستقل والرقابة والشفافية.",
+    [
+     [
+      "المساءلة تتحقق بـ:",
+      [
+       "القضاء المستقل والرقابة",
+       "الصمت",
+       "الاستبداد"
+      ],
+      0,
+      "آلية."
+     ],
+     [
+      "النصيحة للحاكم:",
+      [
+       "حق وواجب",
+       "ممنوعة",
+       "عيب"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الشفافية تحمي من:",
+     [
+      "الفساد",
+      "العدل",
+      "الشورى"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "القضاء المستقل:",
+     [
+      "يحمي الحقوق",
+      "يضيعها",
+      "لا دور له"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "حلل مبدأي الشورى والمساءلة في الحكم مع مثال من التاريخ الإسلامي.",
+    "تحليل ومثال. التنقيط: التحليل (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Le commerce équitable et l'économie sociale et solidaire",
+  "d": "Découvrir d'autres modèles économiques.",
+  "lessons": [
+   [
+    "L'économie sociale et solidaire",
+    "L'économie sociale et solidaire (ESS) regroupe coopératives, mutuelles, associations et fondations. Elle met l'utilité sociale avant le profit : gouvernance démocratique (un homme, une voix), profits réinvestis, solidarité.",
+    [
+     [
+      "Dans une coopérative, chaque membre a :",
+      [
+       "une voix",
+       "un nombre de voix proportionnel au capital",
+       "aucune voix"
+      ],
+      0,
+      "Principe."
+     ],
+     [
+      "L'ESS place :",
+      [
+       "l'utilité sociale avant le profit",
+       "le profit seul",
+       "rien"
+      ],
+      0,
+      "Objectif."
+     ]
+    ]
+   ],
+   [
+    "Le commerce équitable",
+    "Le commerce équitable garantit aux producteurs un prix juste, des conditions de travail dignes et des relations durables. Il vise la réduction de la pauvreté et la protection de l'environnement. Des labels certifient les produits.",
+    [
+     [
+      "Le commerce équitable garantit :",
+      [
+       "un prix juste aux producteurs",
+       "des prix très bas",
+       "aucune règle"
+      ],
+      0,
+      "Principe."
+     ],
+     [
+      "Un label sert à :",
+      [
+       "certifier un produit",
+       "supprimer la qualité",
+       "augmenter les taxes"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une mutuelle assure :",
+     [
+      "la solidarité entre adhérents",
+      "le profit d'un actionnaire",
+      "le commerce de détail"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Réinvestir les profits signifie :",
+     [
+      "les affecter au projet commun",
+      "les distribuer tous",
+      "les cacher"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Explique les différences entre une société commerciale classique et une coopérative (3 critères).",
+    "Trois critères comparés. Barème : 2 points chacun."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "La responsabilité sociétale de l'entreprise et l'éthique des affaires",
+  "d": "Concilier performance et responsabilité.",
+  "lessons": [
+   [
+    "La RSE",
+    "La responsabilité sociétale (RSE) engage l'entreprise à tenir compte de son impact sur les salariés, les clients, l'environnement et la société. Elle se manifeste par de bonnes conditions de travail, la réduction des émissions et le respect de l'éthique.",
+    [
+     [
+      "La RSE concerne :",
+      [
+       "l'impact de l'entreprise sur la société",
+       "seulement le profit",
+       "la mode"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Une action RSE :",
+      [
+       "réduire les émissions",
+       "polluer librement",
+       "cacher les risques"
+      ],
+      0,
+      "Exemple."
+     ]
+    ]
+   ],
+   [
+    "Éthique et parties prenantes",
+    "Les parties prenantes (salariés, clients, fournisseurs, actionnaires, État, riverains) ont des attentes. L'éthique impose honnêteté, transparence et lutte contre la corruption. Une entreprise responsable améliore sa réputation et sa performance durable.",
+    [
+     [
+      "Les parties prenantes sont :",
+      [
+       "les acteurs concernés par l'entreprise",
+       "uniquement les actionnaires",
+       "les concurrents seuls"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "L'éthique impose :",
+      [
+       "la transparence",
+       "la corruption",
+       "le secret total"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La réputation :",
+     [
+      "influence la confiance des clients",
+      "n'a pas d'effet",
+      "se vend"
+     ],
+     0,
+     "Importance."
+    ],
+    [
+     "Lutter contre la corruption :",
+     [
+      "fait partie de l'éthique",
+      "est facultatif toujours",
+      "est interdit"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Propose trois actions RSE pour une usine textile et identifie les parties prenantes concernées.",
+    "Trois actions et parties prenantes. Barème : 2 points par action."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "الدين والعقل: الإيمان والمعرفة",
+  "d": "التفكير في علاقة الإيمان بالعقل.",
+  "lessons": [
+   [
+    "الإيمان والعقل",
+    "ناقش الفلاسفة علاقة الدين بالعقل: رأى ابن رشد في «فصل المقال» أن الشريعة والحكمة متوافقتان وأن النظر العقلي مأمور به، ورأى آخرون أن الإيمان يتجاوز العقل. وقال القديس أنسلم: أؤمن لكي أفهم.",
+    [
+     [
+      "ابن رشد رأى أن الشريعة والحكمة:",
+      [
+       "متوافقتان",
+       "متعارضتان",
+       "لا صلة بينهما"
+      ],
+      0,
+      "موقف."
+     ],
+     [
+      "كتاب ابن رشد:",
+      [
+       "فصل المقال",
+       "الأيام",
+       "المقدمة"
+      ],
+      0,
+      "مرجع."
+     ]
+    ]
+   ],
+   [
+    "التأويل والتسامح",
+    "التأويل قراءة النص بما يتفق مع العقل دون إنكار المعنى. والتسامح الديني احترام اختلاف المعتقدات وحوار الأديان. ويحذر الفلاسفة من التعصب الذي يغلق باب النظر ومن الإلحاد الجدلي الذي يهمل الحوار.",
+    [
+     [
+      "التأويل هو:",
+      [
+       "قراءة النص بما يتفق مع العقل",
+       "حذف النص",
+       "إنكاره"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "التعصب:",
+      [
+       "يغلق باب النظر",
+       "يفتحه",
+       "يدعم الحوار"
+      ],
+      0,
+      "نقد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحوار بين الأديان يخدم:",
+     [
+      "التفاهم",
+      "العداوة",
+      "الجهل"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "العقل في الإسلام:",
+     [
+      "مناط التكليف",
+      "مهمل",
+      "ممنوع"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "ناقش: هل يتعارض الإيمان مع العقل؟ مستعينًا بموقف ابن رشد.",
+    "موقف معلل وموقف ابن رشد. التنقيط: الموقف (3)، ابن رشد (3)."
+   ]
+  ]
  }
 ]
