@@ -562,7 +562,9 @@
       "blocked": "Taken down",
       "live": "Published",
       "draft": "Draft",
-      "sessions": "Upcoming sessions"
+      "sessions": "Upcoming sessions",
+      "grading": "Copies to grade",
+      "copies": "{count} copy(ies)"
     },
     "parent": {
       "intro": "Your children's progress at a glance.",

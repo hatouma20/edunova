@@ -562,7 +562,9 @@
       "blocked": "Retiré",
       "live": "Publié",
       "draft": "Brouillon",
-      "sessions": "Prochaines séances"
+      "sessions": "Prochaines séances",
+      "grading": "Copies à corriger",
+      "copies": "{count} copie(s)"
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",

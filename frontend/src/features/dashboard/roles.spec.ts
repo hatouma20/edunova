@@ -19,6 +19,7 @@ const teacherStats = {
   next_sessions: [
     { id: 'b1', status: 'pending', starts_at: future, ends_at: future, mode: 'online', price_millimes: 0, teacher_id: 't1', teacher_name: 'Moi', student_id: 's1', student_name: 'Amal Trabelsi', reviewed: false },
   ],
+  grading: [{ assessment_id: 'a9', title: 'Devoir 7', course_title: 'Fractions', copies: 3 }],
   top_courses: [{ id: 'c1', title: 'Fractions', status: 'published', blocked: false, lessons: 4, students: 14 }],
 }
 
@@ -33,12 +34,14 @@ describe('teacher dashboard', () => {
     expect(wrapper.find('a[href="/teacher/courses/c1"]').text()).toBe('Fractions')
     expect(wrapper.text()).toContain('14 students · 4 lessons')
     expect(wrapper.text()).not.toContain('awaiting approval')
+    expect(wrapper.find('section a[href="/teacher/assessments/a9"]').text()).toBe('Devoir 7')
+    expect(wrapper.text()).toContain('3 copy(ies)')
   })
 
   it('warns when the profile is not approved yet', async () => {
     fakeApi({
       'GET /auth/me': session('teacher'),
-      'GET /dashboard/teacher': { ...teacherStats, profile_status: 'pending', top_courses: [], next_sessions: [], rating: null },
+      'GET /dashboard/teacher': { ...teacherStats, profile_status: 'pending', top_courses: [], grading: [], next_sessions: [], rating: null },
     })
     const { wrapper } = await visit('/dashboard')
 

@@ -37,7 +37,7 @@ const profileNotice = computed(() => {
       </div>
 
       <ul class="mb-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <StatCard icon="exam" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" to="/teacher/courses" :alert="stats.data.value.copies_to_grade > 0" />
+        <StatCard icon="exam" :value="stats.data.value.copies_to_grade" :label="t('dashboard.teacher.toGrade')" :to="stats.data.value.grading[0] ? `/teacher/assessments/${stats.data.value.grading[0].assessment_id}` : '/teacher/courses'" :alert="stats.data.value.copies_to_grade > 0" />
         <StatCard icon="calendar" :value="stats.data.value.pending_bookings" :label="t('dashboard.teacher.pendingBookings')" to="/bookings" :alert="stats.data.value.pending_bookings > 0" />
         <StatCard icon="shield" :value="stats.data.value.open_reports" :label="t('dashboard.teacher.openReports')" :alert="stats.data.value.open_reports > 0" />
         <StatCard icon="star" :value="stats.data.value.rating === null ? '–' : `${stats.data.value.rating} / 5`" :label="t('dashboard.teacher.rating', { count: stats.data.value.reviews })" />
@@ -46,6 +46,19 @@ const profileNotice = computed(() => {
         <StatCard icon="family" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" />
         <StatCard icon="check" :value="stats.data.value.assessments_open" :label="t('dashboard.teacher.assessmentsOpen')" />
       </ul>
+
+      <section v-if="stats.data.value.grading.length" aria-labelledby="grading-title" class="mb-8">
+        <h2 id="grading-title" class="mb-3 text-xl font-bold">{{ t('dashboard.teacher.grading') }}</h2>
+        <ul class="flex flex-col gap-3">
+          <li v-for="line in stats.data.value.grading" :key="line.assessment_id" class="card card-link flex flex-wrap items-center justify-between gap-3 border-amber-300 p-4">
+            <div class="min-w-0">
+              <RouterLink :to="`/teacher/assessments/${line.assessment_id}`" class="font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ line.title }}</RouterLink>
+              <p class="muted" dir="auto">{{ line.course_title }}</p>
+            </div>
+            <span class="pill pill-warn">{{ t('dashboard.teacher.copies', { count: line.copies }) }}</span>
+          </li>
+        </ul>
+      </section>
 
       <div class="grid gap-8 lg:grid-cols-[3fr_2fr]">
         <section aria-labelledby="mycourses-title">
