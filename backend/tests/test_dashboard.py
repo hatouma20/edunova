@@ -1,9 +1,13 @@
 """Chiffres des tableaux de bord de l'enseignant et de l'administration."""
 
+from datetime import UTC, datetime, timedelta
+
+from fastapi import FastAPI
 from fastapi.testclient import TestClient
+from sqlalchemy import text
 
 from tests.conftest import Signup
-from tests.helpers import PROFILE, approved_teacher
+from tests.helpers import PROFILE, approved_teacher, slot_payload
 from tests.test_assessments import Room
 
 
@@ -110,3 +114,29 @@ def test_the_activity_log_names_who_did_what_and_hides_the_address(
     assert all("ip" not in item for item in log["items"])
     assert log["total"] >= 3
     assert len(admin.get("/api/v1/admin/audit", params={"page_size": 2}).json()["items"]) == 2
+
+
+def test_the_teacher_dashboard_counts_the_sessions_given_this_month(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    student = signup("student")
+    slot = teacher.post("/api/v1/teacher/slots", json=slot_payload()).json()["id"]
+    booking = student.post("/api/v1/bookings", json={"slot_id": slot}).json()["id"]
+    pending = teacher.get("/api/v1/dashboard/teacher").json()
+    teacher.post(f"/api/v1/bookings/{booking}/confirm")
+    upcoming = teacher.get("/api/v1/dashboard/teacher").json()
+    start = datetime.now(UTC).replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    with app.state.engine.begin() as connection:
+        connection.execute(
+            text("UPDATE teacher_slots SET starts_at = :s, ends_at = :e"),
+            {"s": start, "e": start + timedelta(minutes=1)},
+        )
+
+    given = teacher.get("/api/v1/dashboard/teacher").json()
+
+    assert pending["pending_bookings"] == 1 and pending["sessions_month"] == 0
+    assert upcoming["pending_bookings"] == 0 and len(upcoming["next_sessions"]) == 1
+    assert upcoming["sessions_month"] == 0
+    assert (given["sessions_month"], given["income_month_millimes"]) == (1, 30_000)
+    assert given["next_sessions"] == []

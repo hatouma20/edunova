@@ -568,7 +568,9 @@
       "draft": "Brouillon",
       "sessions": "Prochaines séances",
       "grading": "Copies à corriger",
-      "copies": "{count} copie(s)"
+      "copies": "{count} copie(s)",
+      "sessionsMonth": "Séances données ce mois",
+      "incomeMonth": "Montant des séances du mois (réglé hors plateforme)"
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",

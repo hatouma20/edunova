@@ -216,6 +216,8 @@ export interface TeacherDashboard {
   assessments_open: number
   open_reports: number
   pending_bookings: number
+  sessions_month: number
+  income_month_millimes: number
   rating: number | null
   reviews: number
   next_sessions: Booking[]
