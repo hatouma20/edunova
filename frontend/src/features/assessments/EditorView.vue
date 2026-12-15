@@ -17,6 +17,8 @@ const id = route.params.id ? String(route.params.id) : ''
 const courseId = String(route.params.courseId ?? '')
 const saved = ref(false)
 const action = useAction()
+// Sans assistant (ou s'il ne répond pas), le formulaire reste entièrement utilisable.
+const assistant = useLoad(() => api<{ enabled: boolean; ready: boolean }>('GET', '/teacher/ai'))
 
 const { data, error, loading, reload } = useLoad(async () => {
   if (!id) return { assessment: undefined, copies: [] as Copy[] }
@@ -74,7 +76,8 @@ async function remove() {
         </ul>
       </template>
       <template v-else>
-        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" @save="save" />
+        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? (data.assessment?.course_id ?? courseId) : undefined" @save="save" />
+        <p v-if="assistant.data.value?.enabled && !assistant.data.value.ready" role="status" class="muted mt-2">{{ t('assistant.starting') }}</p>
         <button v-if="data.assessment" type="button" class="btn-light mt-4" @click="remove">{{ t('courses.delete') }}</button>
       </template>
     </template>

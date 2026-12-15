@@ -1,11 +1,15 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import type { Assessment } from '../../api/types'
+import { api } from '../../api/client'
+import type { Assessment, Item } from '../../api/types'
+import ErrorMessage from '../../components/ErrorMessage.vue'
 import MathPreview from '../../components/MathPreview.vue'
 import { fromIso, toTunisIso } from '../../lib/format'
+import { useAction } from '../../lib/use'
 
-const props = defineProps<{ assessment?: Assessment }>()
+/** `draftFor` : cours dont l'assistant local peut proposer des questions de devoir. */
+const props = defineProps<{ assessment?: Assessment; draftFor?: string }>()
 const emit = defineEmits<{ save: [body: object, publish: boolean] }>()
 const { t } = useI18n()
 const form = reactive({
@@ -18,10 +22,23 @@ const form = reactive({
   questions: (props.assessment?.questions ?? []).map((q) => ({ ...q, choices: q.choices.join('\n'), answer: (q.answer ?? 0) + 1 })),
 })
 const element = ref<HTMLFormElement>()
+const drafting = useAction()
+const drafted = ref(false)
 
 const add = (type: 'choice' | 'text') =>
   form.questions.push({ type, prompt: '', choices: '', answer: 1, explanation: '', points: 2 })
 if (!props.assessment) add('choice')
+
+/** Les propositions rejoignent le formulaire : rien n'est enregistré sans l'enseignant. */
+async function draft() {
+  await drafting.run(async () => {
+    const { questions } = await api<{ questions: Item[] }>('POST', `/teacher/courses/${props.draftFor}/homework-draft`)
+    // Une question vierge (celle d'un nouveau devoir) laisse la place aux propositions.
+    form.questions = form.questions.filter((q) => q.prompt.trim() || q.choices.trim())
+    form.questions.push(...questions.map((q) => ({ ...q, choices: q.choices.join('\n'), answer: (q.answer ?? 0) + 1 })))
+    drafted.value = true
+  })
+}
 
 function send(publish: boolean) {
   if (element.value && !element.value.reportValidity()) return
@@ -71,7 +88,11 @@ function send(publish: boolean) {
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
 
+    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">{{ t('assistant.reviewHomework') }}</p>
+    <p v-if="drafting.busy.value" role="status" class="text-sm text-slate-600">{{ t('assistant.wait') }}</p>
+    <ErrorMessage :code="drafting.error.value" />
     <div class="flex flex-wrap gap-2">
+      <button v-if="draftFor" type="button" class="btn-light" data-test="draft-homework" :disabled="drafting.busy.value" @click="draft">{{ t('assistant.draftHomework') }}</button>
       <button type="button" class="btn-light" @click="add('choice')">+ {{ t('assessments.type_choice') }}</button>
       <button type="button" class="btn-light" @click="add('text')">+ {{ t('assessments.type_text') }}</button>
     </div>

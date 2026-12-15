@@ -21,7 +21,7 @@ GOOD = {
     "correct": "Un",
     "wrong": ["Deux", "Un quart"],
 }
-LESSON_TEXT = "Une fraction représente une partie d'un tout."
+LESSON_TEXT = "Une fraction représente une partie d'un tout. Deux moitiés font un entier."
 
 
 class FakeModel:
@@ -33,6 +33,12 @@ class FakeModel:
         model = self
 
         class Handler(BaseHTTPRequestHandler):
+            def do_GET(self) -> None:
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.end_headers()
+                self.wfile.write(b'{"status":"ok"}')
+
             def do_POST(self) -> None:
                 length = int(self.headers["Content-Length"])
                 model.requests.append(json.loads(self.rfile.read(length)))
@@ -111,10 +117,11 @@ def test_without_a_model_the_rest_keeps_working(
     teacher, _ = approved_teacher(signup, admin)
     course_id = draft_course(teacher)
 
-    assert teacher.get("/api/v1/teacher/ai").json() == {"enabled": False}
+    assert teacher.get("/api/v1/teacher/ai").json() == {"enabled": False, "ready": False}
     assert ask(teacher, course_id).json()["error"]["code"] == "ai_unavailable"
 
     app.state.settings.ai_url = "http://127.0.0.1:1"  # rien n'écoute
+    assert teacher.get("/api/v1/teacher/ai").json() == {"enabled": True, "ready": False}
     response = ask(teacher, course_id)
     assert (response.status_code, response.json()["error"]["code"]) == (503, "ai_unavailable")
 
@@ -142,3 +149,139 @@ def test_only_the_approved_author_may_ask(
     assert ask(signup("student"), course_id).status_code == 403
     assert ask(newcomer, draft_course(newcomer)).json()["error"]["code"] == "profile_not_approved"
     assert model.requests == []
+
+
+def reasons(*items: dict[str, Any]) -> list[str | None]:
+    lesson = orchestrator.words(LESSON_TEXT)
+    return [orchestrator.judge(item, lesson) for item in items]
+
+
+def test_only_questions_the_lesson_can_back_up_are_kept() -> None:
+    invented = {**GOOD, "fact": "Le soleil est une étoile très chaude."}
+    far_answer = {**GOOD, "correct": "Quarante-deux"}
+    leaking = {**GOOD, "prompt": "Un, c'est la réponse : combien font 1/2 + 1/2 ?"}
+    true_wrong = {**GOOD, "wrong": ["Deux moitiés font un entier", "Zéro"]}
+    accents = {**GOOD, "fact": "DEUX MOITIES FONT UN ENTIER"}
+
+    assert reasons(GOOD, accents) == [None, None]
+    assert reasons(invented) == ["fact_not_in_lesson"]
+    assert reasons(far_answer) == ["answer_not_in_fact"]
+    assert reasons(leaking) == ["answer_in_question"]
+    assert reasons(true_wrong) == ["wrong_choice_is_true"]
+    assert reasons({**GOOD, "wrong": ["Un", "Deux"]}) == ["duplicate_choice"]
+    assert reasons({"prompt": "?"}, {**GOOD, "correct": 3}) == ["malformed", "malformed"]  # type: ignore[list-item]
+
+
+def test_arabic_is_compared_without_short_vowels() -> None:
+    lesson = orchestrator.words("الكَسْرُ يُمَثِّلُ جُزْءًا مِنَ الكُلِّ")
+    fact = {
+        "fact": "الكسر يمثل جزءا من الكل",
+        "prompt": "ماذا يمثل الكسر؟",
+        "correct": "جزءا من الكل",
+        "wrong": ["الكل كله", "لا شيء"],
+    }
+
+    assert orchestrator.judge(fact, lesson) is None
+
+
+def test_a_draft_is_filtered_against_the_lesson(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = draft_course(teacher)
+    invented = {**GOOD, "fact": "Le soleil est une étoile très chaude."}
+
+    model.reply = json.dumps({"questions": [invented, GOOD]})
+    assert len(ask(teacher, course_id).json()["questions"]) == 1
+
+    model.reply = json.dumps({"questions": [invented]})
+    assert ask(teacher, course_id).json()["error"]["code"] == "ai_unusable"
+
+
+HOMEWORK = {
+    "choice": [GOOD],
+    "open": [
+        {
+            "fact": "Deux moitiés font un entier.",
+            "prompt": "Expliquez pourquoi deux moitiés font un entier.",
+            "answer": "Deux moitiés font un entier",
+        }
+    ],
+}
+
+
+def course_with_lesson(teacher: TestClient) -> str:
+    course_id = draft_course(teacher)
+    lesson = {"title": "Les fractions", "content": LESSON_TEXT, "questions": []}
+    assert (
+        teacher.post(f"/api/v1/teacher/courses/{course_id}/lessons", json=lesson).status_code == 201
+    )
+    return course_id
+
+
+def ask_homework(teacher: TestClient, course_id: str) -> Any:
+    return teacher.post(f"/api/v1/teacher/courses/{course_id}/homework-draft")
+
+
+def test_a_homework_draft_mixes_choice_and_open_questions(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = course_with_lesson(teacher)
+    model.reply = json.dumps(HOMEWORK)
+
+    response = ask_homework(teacher, course_id)
+
+    assert response.status_code == 200, response.text
+    choice, opened = response.json()["questions"]
+    assert (choice["type"], choice["points"], choice["choices"][choice["answer"]]) == (
+        "choice",
+        2,
+        "Un",
+    )
+    assert (opened["type"], opened["points"], opened["choices"]) == ("text", 4, [])
+    assert (
+        opened["explanation"] == "Deux moitiés font un entier"
+    )  # corrigé à relire par l'enseignant
+    assert LESSON_TEXT in json.dumps(model.requests[0], ensure_ascii=False)
+    assert teacher.get(f"/api/v1/teacher/courses/{course_id}/assessments").json() == []
+
+
+def test_homework_questions_not_backed_by_the_lesson_are_dropped(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = course_with_lesson(teacher)
+    invented = {
+        "fact": "Le soleil est une étoile très chaude.",
+        "prompt": "Q ?",
+        "answer": "Une étoile",
+    }
+
+    model.reply = json.dumps({"choice": [GOOD], "open": [invented]})
+    assert len(ask_homework(teacher, course_id).json()["questions"]) == 1
+
+    model.reply = json.dumps({"choice": [], "open": [invented]})
+    assert ask_homework(teacher, course_id).json()["error"]["code"] == "ai_unusable"
+
+
+def test_homework_needs_a_lesson_and_an_approved_owner(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    empty = draft_course(teacher)
+    intruder, _ = approved_teacher(signup, admin, "other@example.com")
+    course_id = course_with_lesson(teacher)
+
+    assert ask_homework(teacher, empty).json()["error"]["code"] == "course_empty"
+    assert ask_homework(intruder, course_id).status_code == 404
+    assert ask_homework(signup("student"), course_id).status_code == 403
+    assert model.requests == []
+
+
+def test_the_teacher_can_tell_when_the_model_is_ready(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+
+    assert teacher.get("/api/v1/teacher/ai").json() == {"enabled": True, "ready": True}

@@ -15,14 +15,14 @@ const draft = {
   questions: [{ prompt: 'What is half of 8?', choices: ['2', '4', '8'], answer: 1, explanation: '8 / 2.' }],
 }
 
-async function openEditor(enabled: boolean, reply: unknown = draft) {
+async function openEditor(enabled: boolean, reply: unknown = draft, ready?: boolean) {
   const calls = fakeApi({
     'GET /auth/me': session('teacher'),
     'GET /catalog': catalog,
     'GET /teacher/courses': [course],
     'GET /teacher/courses/c1/students': [],
     'GET /teacher/courses/c1/assessments': [],
-    'GET /teacher/ai': { enabled },
+    'GET /teacher/ai': { enabled, ready: ready ?? enabled },
     'POST /teacher/courses/c1/quiz-draft': reply,
   })
   const { wrapper } = await visit('/teacher/courses/c1')
@@ -63,6 +63,13 @@ describe('quiz drafts from the local assistant', () => {
     expect(wrapper.text()).toContain('check every question')
   })
 
+  it('waits for the model to be loaded instead of failing after minutes', async () => {
+    const { wrapper } = await openEditor(true, draft, false)
+
+    expect(wrapper.find('[data-test="draft-quiz"]').exists()).toBe(false)
+    expect(wrapper.text()).toContain('AI assistant is starting')
+  })
+
   it('says when the assistant is busy', async () => {
     const { wrapper } = await openEditor(true, failure(429, 'ai_busy'))
     await writeLesson(wrapper)
@@ -71,5 +78,45 @@ describe('quiz drafts from the local assistant', () => {
     await settle()
 
     expect(wrapper.text()).toContain('already working')
+  })
+})
+
+describe('homework drafts from the local assistant', () => {
+  const homework = {
+    questions: [
+      { type: 'choice', prompt: 'What is half of 8?', choices: ['2', '4', '8'], answer: 1, explanation: '8 / 2.', points: 2 },
+      { type: 'text', prompt: 'Explain what a half is.', choices: [], answer: null, explanation: 'One of two equal parts.', points: 4 },
+    ],
+  }
+
+  async function openNewHomework(ready = true) {
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /teacher/ai': { enabled: true, ready },
+      'POST /teacher/courses/c1/homework-draft': homework,
+    })
+    const { wrapper } = await visit('/teacher/courses/c1/assessments/new')
+    return { wrapper, calls }
+  }
+
+  it('replaces the blank question with the proposals and saves nothing', async () => {
+    const { wrapper, calls } = await openNewHomework()
+
+    await wrapper.get('[data-test="draft-homework"]').trigger('click')
+    await settle()
+
+    expect(calls.filter((call) => call.key.startsWith('POST')).map((call) => call.key)).toEqual(['POST /teacher/courses/c1/homework-draft'])
+    const values = wrapper.findAll('main input, main textarea').map((field) => (field.element as HTMLInputElement).value)
+    expect(values).toContain('What is half of 8?')
+    expect(values).toContain('2\n4\n8')
+    expect(values).toContain('One of two equal parts.')
+    expect(wrapper.findAll('fieldset')).toHaveLength(2)
+    expect(wrapper.text()).toContain('check each question')
+  })
+
+  it('is not offered while the model is still loading', async () => {
+    const { wrapper } = await openNewHomework(false)
+
+    expect(wrapper.find('[data-test="draft-homework"]').exists()).toBe(false)
   })
 })

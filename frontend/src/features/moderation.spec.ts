@@ -80,7 +80,7 @@ describe('moderation', () => {
       ],
       'GET /teacher/courses/c1/students': [],
       'GET /teacher/courses/c1/assessments': [],
-      'GET /teacher/ai': { enabled: false },
+      'GET /teacher/ai': { enabled: false, ready: false },
     })
     const { wrapper } = await visit('/teacher/courses/c1')
 

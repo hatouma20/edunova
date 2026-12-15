@@ -426,7 +426,10 @@
   "assistant": {
     "draft": "Suggest questions (AI assistant)",
     "wait": "The assistant is writing… this can take a few minutes.",
-    "review": "Questions suggested by an AI: check every question and its answer before saving."
+    "review": "Questions suggested by an AI: check every question and its answer before saving.",
+    "draftHomework": "Suggest questions (AI assistant)",
+    "reviewHomework": "Questions suggested by an AI from the course lessons: check each question, its answer and its model answer, and adjust the points before saving.",
+    "starting": "The AI assistant is starting (about a minute). Reload the page to use it."
   },
   "reports": {
     "report": "Report a problem in this lesson",
