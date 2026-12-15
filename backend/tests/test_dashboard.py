@@ -84,6 +84,7 @@ def test_the_admin_dashboard_counts_the_platform(signup: Signup, admin: TestClie
     assert data["open_reports"] == 0 and data["users_suspended"] == 0
     assert len(data["recent_users"]) == 4
     assert len(data["signups_14d"]) == 14 and data["signups_14d"][-1] == data["users_new_week"]
+    assert [(c["lessons"], c["students"]) for c in data["top_courses"]] == [(1, 1)]
 
 
 def test_the_admin_user_list_can_be_searched(signup: Signup, admin: TestClient) -> None:

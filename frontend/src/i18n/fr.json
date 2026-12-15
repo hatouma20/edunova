@@ -31,6 +31,12 @@
     "tutors": "Enseignants",
     "gamesAi": "Jeux & IA"
   },
+  "shell": {
+    "adminSpace": "Admin Panel",
+    "parentSpace": "Espace parent",
+    "search": "Rechercher un cours, un enseignant, une ressource…",
+    "searchAdmin": "Rechercher un utilisateur, un cours…"
+  },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
     "kicker": "Collège et lycée en Tunisie",
@@ -693,7 +699,16 @@
       "due": "À rendre : {count}",
       "missed": "Non rendus : {count}",
       "mark": "Moyenne des devoirs : {mark} / 20",
-      "recommended": "Bibliothèque recommandée"
+      "recommended": "Bibliothèque recommandée",
+      "handed": "Devoirs rendus",
+      "markLabel": "Moyenne des devoirs",
+      "progressOf": "Progression de {name}",
+      "favourites": "Les cours de {name}",
+      "calendar": "Calendrier",
+      "encourage": "Encouragez {name} !",
+      "encourageText": "Chaque effort compte : {n} points gagnés jusqu'ici.",
+      "seeProgress": "Voir ses enfants",
+      "noResource": "Aucune ressource pour son niveau."
     },
     "admin": {
       "trend": "Nouveaux comptes · 14 jours",
@@ -716,7 +731,13 @@
       "newWeek": "Nouveaux comptes (7 jours)",
       "lessons": "Leçons",
       "recent": "Derniers comptes",
-      "quick": "Gestion rapide"
+      "quick": "Gestion rapide",
+      "activity": "Activité récente",
+      "topCourses": "Cours les plus suivis",
+      "week": "cette semaine",
+      "toValidate": "à valider",
+      "pupils": "{n} élève | {n} élèves",
+      "lessonsCount": "{n} leçon | {n} leçons"
     }
   },
   "audit": {

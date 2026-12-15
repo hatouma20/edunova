@@ -8,18 +8,23 @@ import AppIcon, { type IconName } from '../../components/AppIcon.vue'
 import AreaChart from '../../components/charts/AreaChart.vue'
 import DonutChart, { type Slice } from '../../components/charts/DonutChart.vue'
 import StateBlock from '../../components/StateBlock.vue'
-import UserAvatar from '../../components/UserAvatar.vue'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import AdminArt from './AdminArt.vue'
+import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
-import HeroTile from './HeroTile.vue'
 import DashPanel from './DashPanel.vue'
-import GradientStat from './GradientStat.vue'
+import KpiTile from './KpiTile.vue'
 
-const { t, locale } = useI18n()
+const { t, te, locale } = useI18n()
 const auth = useAuthStore()
 const { date } = useFormat()
 const stats = useLoad(() => api<AdminDashboard>('GET', '/dashboard/admin'))
+/** Les cinq dernières actions du journal d'activité ; sans lui, le tableau de bord reste utilisable. */
+interface Entry { id: number; action: string; actor_name: string | null; target_name: string | null; created_at: string }
+const audit = useLoad(() => api<{ items: Entry[] }>('GET', '/admin/audit?page=1'))
+const activity = computed(() => (audit.data.value?.items ?? []).slice(0, 5))
+const actionLabel = (action: string) => (te(`audit.actions.${action.replace(/\./g, '_')}`) ? t(`audit.actions.${action.replace(/\./g, '_')}`) : action)
 const firstName = computed(() => auth.user?.full_name.split(/\s+/)[0] ?? '')
 const total = computed(() => Object.values(stats.data.value?.users ?? {}).reduce((sum, n) => sum + n, 0))
 
@@ -61,70 +66,82 @@ const quick = computed<{ icon: IconName; label: string; to: string; tone: string
 </script>
 
 <template>
-  <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.admin.intro')">
-    <RouterLink to="/admin/users" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('nav.users') }}</RouterLink>
-    <RouterLink to="/admin/audit" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.audit') }}</RouterLink>
-    <RouterLink to="/library" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.library') }}</RouterLink>
+  <DashHero soft :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.admin.intro')">
+    <template #art><AdminArt class="absolute bottom-3 end-6 h-[85%] w-auto" /></template>
     <template v-if="stats.data.value" #tiles>
-      <HeroTile icon="teacher" :value="stats.data.value.profiles_pending" :label="t('dashboard.admin.profiles')" to="/admin/profiles" :alert="stats.data.value.profiles_pending > 0" />
-      <HeroTile icon="shield" :value="stats.data.value.open_reports" :label="t('dashboard.admin.reports')" to="/admin/reports" :alert="stats.data.value.open_reports > 0" />
-      <HeroTile icon="trend" :value="stats.data.value.users_new_week" :label="t('dashboard.admin.newWeek')" />
+      <KpiTile icon="user" hue="blue" :value="total" :label="t('dashboard.admin.users')" :hint="`+${stats.data.value.users_new_week} · ${t('dashboard.admin.week')}`" to="/admin/users" />
+      <KpiTile icon="teacher" hue="violet" :value="stats.data.value.users.teacher ?? 0" :label="t('roles.teacher')" :hint="`${stats.data.value.profiles_pending} ${t('dashboard.admin.toValidate')}`" to="/admin/profiles" />
+      <KpiTile icon="book" hue="sky" :value="stats.data.value.courses_published" :label="t('dashboard.admin.published')" :hint="`${stats.data.value.courses_draft} ${t('dashboard.admin.drafts').toLowerCase()}`" />
+      <KpiTile icon="check" hue="violet" :value="stats.data.value.enrollments" :label="t('dashboard.admin.enrollments')" :hint="`${stats.data.value.quizzes_taken} ${t('dashboard.admin.quizzes').toLowerCase()}`" />
     </template>
   </DashHero>
 
   <StateBlock :loading="stats.loading.value && !stats.data.value" :error="stats.error.value">
     <template v-if="stats.data.value">
-      <ul class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <GradientStat icon="user" hue="blue" :value="total" :label="t('dashboard.admin.users')" :hint="`${t('dashboard.admin.newWeek')} : ${stats.data.value.users_new_week}`" to="/admin/users" :spark="stats.data.value.signups_14d" />
-        <GradientStat icon="teacher" hue="emerald" :value="stats.data.value.users.teacher ?? 0" :label="t('roles.teacher')" :hint="`${t('dashboard.admin.profiles')} : ${stats.data.value.profiles_pending}`" to="/admin/profiles" :alert="stats.data.value.profiles_pending > 0" />
-        <GradientStat icon="book" hue="violet" :value="stats.data.value.courses_published" :label="t('dashboard.admin.published')" :hint="`${t('dashboard.admin.drafts')} : ${stats.data.value.courses_draft} · ${t('dashboard.admin.lessons')} : ${stats.data.value.lessons}`" />
-        <GradientStat icon="check" hue="amber" :value="stats.data.value.enrollments" :label="t('dashboard.admin.enrollments')" :hint="`${t('dashboard.admin.quizzes')} : ${stats.data.value.quizzes_taken} · ${t('dashboard.admin.bookings')} : ${stats.data.value.bookings_upcoming}`" />
-      </ul>
-
-      <div class="mb-6 grid gap-6 lg:grid-cols-3">
-        <DashPanel :title="t('dashboard.admin.trend')" class="lg:col-span-2">
+      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.admin.trend')" class="lg:col-span-3">
           <AreaChart :values="stats.data.value.signups_14d ?? []" :label="t('dashboard.admin.trend')" :from="shortDay(13)" :to="shortDay(0)" />
         </DashPanel>
-        <DashPanel :title="t('dashboard.admin.split')">
+        <DashPanel :title="t('dashboard.admin.split')" to="/admin/users" class="lg:col-span-2">
           <DonutChart :slices="slices" :total="total" :caption="t('dashboard.admin.users')" />
         </DashPanel>
       </div>
 
-      <div class="grid gap-6 lg:grid-cols-5">
+      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.admin.activity')" to="/admin/audit" class="lg:col-span-3" flush>
+          <ul v-if="activity.length" class="divide-y divide-slate-100">
+            <li v-for="entry in activity" :key="entry.id" class="flex items-center gap-3 px-5 py-3">
+              <span class="grid size-9 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700"><AppIcon name="clock" class="size-4" /></span>
+              <span class="min-w-0 flex-1">
+                <span class="block truncate text-sm font-semibold">{{ actionLabel(entry.action) }}</span>
+                <span class="muted block truncate" dir="auto">{{ entry.actor_name ?? t('audit.system') }}<template v-if="entry.target_name"> · {{ entry.target_name }}</template></span>
+              </span>
+              <span class="muted shrink-0">{{ date(entry.created_at) }}</span>
+            </li>
+          </ul>
+          <DashEmpty v-else icon="clock" :text="t('audit.empty')" />
+        </DashPanel>
+
+        <DashPanel :title="t('dashboard.admin.quick')" class="lg:col-span-2">
+          <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <li v-for="item in quick" :key="item.to">
+              <RouterLink :to="item.to" class="flex h-full flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-surface p-3 text-center text-xs font-semibold leading-tight transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
+                <span class="grid size-10 place-items-center rounded-xl" :class="item.tone"><AppIcon :name="item.icon" class="size-5" /></span>
+                {{ item.label }}
+              </RouterLink>
+            </li>
+          </ul>
+        </DashPanel>
+      </div>
+
+      <div class="grid gap-5 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.admin.topCourses')" to="/courses" class="lg:col-span-3">
+          <ul v-if="stats.data.value.top_courses.length" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <li v-for="(course, index) in stats.data.value.top_courses" :key="course.id">
+              <RouterLink :to="`/courses/${course.id}`" class="flex h-full items-center gap-3 rounded-2xl border border-slate-200 bg-surface p-3 transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
+                <span class="grid size-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-700 to-violet-500 text-lg font-extrabold text-white" aria-hidden="true">{{ index + 1 }}</span>
+                <span class="min-w-0">
+                  <span class="block truncate text-sm font-bold" dir="auto">{{ course.title }}</span>
+                  <span class="muted block">{{ t('dashboard.admin.pupils', course.students) }} · {{ t('dashboard.admin.lessonsCount', course.lessons) }}</span>
+                </span>
+              </RouterLink>
+            </li>
+          </ul>
+          <DashEmpty v-else icon="book" :text="t('dashboard.noCourses')" />
+        </DashPanel>
+
         <DashPanel :title="t('dashboard.admin.attention')" class="lg:col-span-2" flush>
           <ul class="divide-y divide-slate-100">
             <li v-for="item in todo" :key="item.label">
-              <RouterLink :to="item.to" class="flex items-center gap-3 px-5 py-3 transition hover:bg-slate-50">
-                <span class="grid size-9 shrink-0 place-items-center rounded-lg" :class="item.count ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-500'"><AppIcon :name="item.icon" class="size-4" /></span>
+              <RouterLink :to="item.to" class="flex items-center gap-3 px-5 py-2.5 transition hover:bg-slate-50">
+                <span class="grid size-8 shrink-0 place-items-center rounded-lg" :class="item.count ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-500'"><AppIcon :name="item.icon" class="size-4" /></span>
                 <span class="min-w-0 flex-1 text-sm font-medium">{{ item.label }}</span>
                 <span class="pill" :class="item.count ? 'pill-warn' : 'pill-neutral'" dir="ltr">{{ item.count }}</span>
               </RouterLink>
             </li>
           </ul>
         </DashPanel>
-
-        <DashPanel :title="t('dashboard.admin.recent')" to="/admin/users" class="lg:col-span-3" flush>
-          <ul class="divide-y divide-slate-100">
-            <li v-for="user in stats.data.value.recent_users" :key="user.id" class="flex items-center gap-3 px-5 py-3">
-              <UserAvatar :name="user.full_name" size="sm" />
-              <span class="min-w-0 flex-1 truncate font-semibold" dir="auto">{{ user.full_name }}</span>
-              <span class="pill pill-neutral">{{ t(`roles.${user.role}`) }}</span>
-              <span class="muted hidden sm:inline">{{ date(user.created_at) }}</span>
-            </li>
-          </ul>
-        </DashPanel>
       </div>
-
-      <DashPanel :title="t('dashboard.admin.quick')" class="mt-6">
-        <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6">
-          <li v-for="item in quick" :key="item.to">
-            <RouterLink :to="item.to" class="flex h-full flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-surface p-4 text-center text-sm font-semibold transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
-              <span class="grid size-11 place-items-center rounded-xl" :class="item.tone"><AppIcon :name="item.icon" class="size-5" /></span>
-              {{ item.label }}
-            </RouterLink>
-          </li>
-        </ul>
-      </DashPanel>
     </template>
   </StateBlock>
 </template>

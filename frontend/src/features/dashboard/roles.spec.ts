@@ -83,14 +83,18 @@ describe('admin dashboard', () => {
         bookings_pending: 2,
         recent_users: [{ id: 'u1', full_name: 'Sami Ben Ali', role: 'teacher', created_at: future }],
         signups_14d: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3],
+        top_courses: [{ id: 'c9', title: 'Fractions et décimaux', status: 'published', blocked: false, lessons: 4, students: 12 }],
       },
+      'GET /admin/audit': { items: [{ id: 1, action: 'admin.profile_approved', actor_name: 'Karim Admin', target_name: 'Sami Ben Ali', created_at: future }], total: 1, page: 1, page_size: 30 },
     })
     const { wrapper } = await visit('/dashboard')
 
     expect(wrapper.find('main a[href="/admin/profiles"]').text()).toContain('2')
-    expect(wrapper.find('main a[href="/admin/reports"]').text()).toContain('3')
+    expect(wrapper.findAll('main a[href="/admin/reports"]').some((link) => link.text().includes('3'))).toBe(true)
     expect(wrapper.text()).toContain('59')
-    expect(wrapper.text()).toContain('Sami Ben Ali')
+    expect(wrapper.text()).toContain('Teacher profile approved')
+    expect(wrapper.text()).toContain('Fractions et décimaux')
+    expect(wrapper.text()).toContain('12 students')
   })
 })
 
@@ -112,7 +116,7 @@ describe('parent dashboard', () => {
     const { wrapper } = await visit('/dashboard')
 
     expect(wrapper.text()).toContain('Amal Trabelsi')
-    expect(wrapper.text()).toContain('60 Points')
+    expect(wrapper.text()).toContain('60 points')
     expect(wrapper.text()).toContain('80 %')
     expect(wrapper.text()).toContain('To hand in: 1')
     expect(wrapper.text()).toContain('Homework average: 14 / 20')
@@ -132,12 +136,12 @@ describe('parent dashboard', () => {
       'GET /resources': { items: [{ id: 'r1', kind: 'book', title: 'Livre de maths', description: '', subject: 'math', level: '8e', url: null, filename: 'm.pdf', size: 1000, author_name: 'Admin', by_admin: true, hidden: false, created_at: future }], total: 1, page: 1, page_size: 4, counts: { document: 0, book: 1, video: 0 } },
     })
     const { wrapper } = await visit('/dashboard')
-    expect(wrapper.text()).not.toContain('25 Points')
+    expect(wrapper.text()).not.toContain('25 points')
 
-    await wrapper.findAll('[role="tab"]')[1].trigger('click')
+    await wrapper.get('main select').setValue('s2')
     await settle()
 
-    expect(wrapper.text()).toContain('25 Points')
+    expect(wrapper.text()).toContain('25 points')
     expect(wrapper.text()).toContain('Livre de maths')
     expect(calls.some((call) => call.url.includes('level=8e'))).toBe(true)
   })

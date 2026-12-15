@@ -269,4 +269,5 @@ export interface AdminDashboard {
   bookings_pending: number
   recent_users: { id: string; full_name: string; role: Role; created_at: string }[]
   signups_14d: number[]
+  top_courses: TeacherCourseLine[]
 }

@@ -89,6 +89,7 @@ class AdminDashboard(BaseModel):
     bookings_pending: int
     recent_users: list[RecentUser]
     signups_14d: list[int]  # comptes créés par jour, du plus ancien au plus récent
+    top_courses: list[CourseLine]  # cours publiés les plus suivis
 
 
 DAYS = 14
@@ -254,6 +255,14 @@ def admin_dashboard(_: Admin, db: Db) -> AdminDashboard:
         .join(TeacherSlot, TeacherSlot.id == Booking.slot_id)
         .where(TeacherSlot.starts_at > now, Booking.status.in_(("pending", "confirmed")))
     )
+    followed = (
+        select(Course, func.count(Enrollment.student_id).label("students"))
+        .join(Enrollment, Enrollment.course_id == Course.id, isouter=True)
+        .where(Course.status == "published", Course.blocked_note.is_(None))
+        .group_by(Course.id)
+        .order_by(func.count(Enrollment.student_id).desc(), Course.title, Course.id)
+        .limit(4)
+    )
     return AdminDashboard(
         users={
             role: per_role.get(role, 0)
@@ -282,4 +291,15 @@ def admin_dashboard(_: Admin, db: Db) -> AdminDashboard:
         signups_14d=per_day(
             db.scalars(select(User.created_at).where(User.created_at >= since(now))), now
         ),
+        top_courses=[
+            CourseLine(
+                id=course.id,
+                title=course.title,
+                status=course.status,
+                blocked=False,
+                lessons=count(db, select(Lesson.id).where(Lesson.course_id == course.id)),
+                students=students,
+            )
+            for course, students in db.execute(followed).all()
+        ],
     )

@@ -31,6 +31,12 @@
     "tutors": "Teachers",
     "gamesAi": "Games & AI"
   },
+  "shell": {
+    "adminSpace": "Admin panel",
+    "parentSpace": "Parent space",
+    "search": "Search a course, a teacher, a resource…",
+    "searchAdmin": "Search a user, a course…"
+  },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
     "kicker": "Middle and high school in Tunisia",
@@ -693,7 +699,16 @@
       "due": "To hand in: {count}",
       "missed": "Missed: {count}",
       "mark": "Homework average: {mark} / 20",
-      "recommended": "Recommended library"
+      "recommended": "Recommended library",
+      "handed": "Homework handed in",
+      "markLabel": "Homework average",
+      "progressOf": "{name}'s progress",
+      "favourites": "{name}'s courses",
+      "calendar": "Calendar",
+      "encourage": "Encourage {name}!",
+      "encourageText": "Every effort counts: {n} points earned so far.",
+      "seeProgress": "See your children",
+      "noResource": "No resource for their level yet."
     },
     "admin": {
       "trend": "New accounts · 14 days",
@@ -716,7 +731,13 @@
       "newWeek": "New accounts (7 days)",
       "lessons": "Lessons",
       "recent": "Latest accounts",
-      "quick": "Quick management"
+      "quick": "Quick management",
+      "activity": "Recent activity",
+      "topCourses": "Most followed courses",
+      "week": "this week",
+      "toValidate": "to review",
+      "pupils": "{n} student | {n} students",
+      "lessonsCount": "{n} lesson | {n} lessons"
     }
   },
   "audit": {
