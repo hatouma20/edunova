@@ -91044,5 +91044,1201 @@
     "⁦(12 × 7) ÷ 2 = 42⁩ سم². التنقيط: القانون (2)، الحساب (2)، الوحدة (1)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Étude d'une fonction : limites, asymptotes et variations",
+  "d": "Mener l'étude complète d'une fonction.",
+  "lessons": [
+   [
+    "Limites et asymptotes",
+    "Si lim f(x) = L quand x tend vers l'infini, la droite y = L est asymptote horizontale. Si lim f(x) = ±∞ en a, la droite x = a est asymptote verticale. Pour f(x) = 1/(x − 2), x = 2 est asymptote verticale et y = 0 horizontale.",
+    [
+     [
+      "f(x) = 1/(x − 2) a pour asymptote verticale :",
+      [
+       "x = 2",
+       "x = 0",
+       "y = 2"
+      ],
+      0,
+      "Dénominateur nul en 2."
+     ],
+     [
+      "Asymptote horizontale de 1/(x − 2) :",
+      [
+       "y = 0",
+       "y = 2",
+       "x = 0"
+      ],
+      0,
+      "Limite 0 à l'infini."
+     ]
+    ]
+   ],
+   [
+    "Variations et tableau",
+    "On calcule f ′(x), on étudie son signe, on dresse le tableau de variations puis on trace la courbe. Pour f(x) = x² − 4x : f ′(x) = 2x − 4 s'annule en 2, f décroît avant et croît après, minimum f(2) = −4.",
+    [
+     [
+      "f(x) = x² − 4x : f ′(x) =",
+      [
+       "2x − 4",
+       "x − 4",
+       "2x"
+      ],
+      0,
+      "Dérivée."
+     ],
+     [
+      "f(2) =",
+      [
+       "−4",
+       "0",
+       "4"
+      ],
+      0,
+      "⁦4 − 8⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si f ′ > 0, f est :",
+     [
+      "croissante",
+      "décroissante",
+      "constante"
+     ],
+     0,
+     "Lien dérivée/variation."
+    ],
+    [
+     "Un minimum local correspond à :",
+     [
+      "f ′ qui s'annule en passant de − à +",
+      "f ′ toujours positive",
+      "f nulle"
+     ],
+     0,
+     "Changement de signe."
+    ]
+   ],
+   [
+    "Étudie f(x) = x² − 6x + 5 : dérivée, variations, minimum.",
+    "f ′ = 2x − 6, minimum en 3 valant −4. Barème : dérivée (2), tableau (2), minimum (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "f": "letters",
+  "g": "ar",
+  "t": "النقد الأدبي: مفاهيمه ومناهجه",
+  "d": "التعرف على مناهج قراءة النص الأدبي.",
+  "lessons": [
+   [
+    "ما النقد الأدبي؟",
+    "النقد دراسة النص الأدبي وتقويمه وبيان قيمته الجمالية والفكرية. وللناقد أدوات منها اللغة والصورة والإيقاع والبناء. ويقوم على الذوق المصحوب بالدليل.",
+    [
+     [
+      "النقد الأدبي هو:",
+      [
+       "دراسة النص وتقويمه",
+       "نسخ النص",
+       "إتلاف النص"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "الناقد يستند إلى:",
+      [
+       "الأدلة من النص",
+       "الهوى وحده",
+       "الصدفة"
+      ],
+      0,
+      "موضوعية."
+     ]
+    ]
+   ],
+   [
+    "المناهج النقدية",
+    "من المناهج: التاريخي الذي يربط النص بعصره، والاجتماعي الذي يدرس أثر المجتمع، والنفسي الذي يبحث في نفس الكاتب، والبنيوي الذي يحلل بنية النص نفسها.",
+    [
+     [
+      "المنهج التاريخي يربط النص بـ:",
+      [
+       "عصره",
+       "لونه",
+       "حجمه"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "المنهج البنيوي يحلل:",
+      [
+       "بنية النص",
+       "حياة الجيران",
+       "ثمن الكتاب"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المنهج النفسي يبحث في:",
+     [
+      "نفس الكاتب",
+      "لغة الإعلان",
+      "الجغرافيا"
+     ],
+     0,
+     "مجال."
+    ],
+    [
+     "القراءة النقدية تحتاج:",
+     [
+      "دليلًا وحجة",
+      "حكمًا بلا سند",
+      "نسخًا"
+     ],
+     0,
+     "منهج."
+    ]
+   ],
+   [
+    "قارن بإيجاز بين المنهجين التاريخي والاجتماعي في قراءة نص أدبي.",
+    "تعريف كل منهج وفرق واضح. التنقيط: التعريفان (3)، المقارنة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "f": "letters",
+  "g": "ar",
+  "t": "نظرية المعرفة: العقل والتجربة",
+  "d": "فهم الجدل حول مصدر المعرفة.",
+  "lessons": [
+   [
+    "العقلانية والتجريبية",
+    "ترى العقلانية أن العقل مصدر المعرفة اليقينية كما عند ديكارت، وترى التجريبية أن التجربة والحواس أصل المعرفة كما عند لوك وهيوم. وحاول كانط التوفيق بين الاتجاهين.",
+    [
+     [
+      "التجريبية ترى أن مصدر المعرفة:",
+      [
+       "التجربة والحواس",
+       "العقل وحده",
+       "الحظ"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "حاول التوفيق بين الاتجاهين:",
+      [
+       "كانط",
+       "ديكارت",
+       "هيوم"
+      ],
+      0,
+      "فيلسوف."
+     ]
+    ]
+   ],
+   [
+    "الحقيقة والشك",
+    "يعتمد ديكارت الشك المنهجي ليبلغ اليقين: أشك في كل شيء حتى أصل إلى ما لا يقبل الشك، وهو أنني أفكر. والشك هنا وسيلة لا غاية.",
+    [
+     [
+      "الشك المنهجي:",
+      [
+       "وسيلة للوصول إلى اليقين",
+       "غاية في ذاته",
+       "إنكار لكل شيء"
+      ],
+      0,
+      "عند ديكارت."
+     ],
+     [
+      "اليقين الأول عند ديكارت:",
+      [
+       "أنا أفكر",
+       "الحواس تخدع دائمًا",
+       "العالم وهم"
+      ],
+      0,
+      "الكوجيتو."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العقلانية تثق في:",
+     [
+      "العقل",
+      "الصدفة",
+      "الخيال"
+     ],
+     0,
+     "اتجاه."
+    ],
+    [
+     "الحواس قد:",
+     [
+      "تخدعنا أحيانًا",
+      "لا تخطئ أبدًا",
+      "لا قيمة لها"
+     ],
+     0,
+     "حجة الشك."
+    ]
+   ],
+   [
+    "اعرض في فقرة موقف العقلانية والتجريبية من مصدر المعرفة، ثم أبد رأيك.",
+    "الموقفان والرأي المعلل. التنقيط: الموقفان (4)، الرأي (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "f": "letters",
+  "g": "ar",
+  "t": "الأخلاق: الواجب والمصلحة",
+  "d": "التفكير في أساس الفعل الأخلاقي.",
+  "lessons": [
+   [
+    "أخلاق الواجب",
+    "يرى كانط أن الفعل أخلاقي إذا صدر عن احترام الواجب لا عن المنفعة أو الخوف. فالصدق واجب حتى لو لم يكن في صالحي. وقاعدة الفعل يمكن أن تصبح قانونًا كونيًا.",
+    [
+     [
+      "عند كانط الفعل الأخلاقي يصدر عن:",
+      [
+       "احترام الواجب",
+       "طلب المنفعة",
+       "الخوف"
+      ],
+      0,
+      "أخلاق واجب."
+     ],
+     [
+      "القاعدة الأخلاقية تصلح أن تكون:",
+      [
+       "قانونًا كونيًا",
+       "سرًّا شخصيًا",
+       "عادة محلية"
+      ],
+      0,
+      "الكلية."
+     ]
+    ]
+   ],
+   [
+    "أخلاق المنفعة",
+    "ترى النفعية أن الفعل جيد إذا حقق أكبر قدر من السعادة لأكبر عدد من الناس، كما عند بنتام وميل. وتُنتقد لأنها قد تضحي بحق الفرد من أجل الأغلبية.",
+    [
+     [
+      "النفعية تقيس الفعل بـ:",
+      [
+       "نتائجه",
+       "نيته فقط",
+       "اسمه"
+      ],
+      0,
+      "أخلاق النتائج."
+     ],
+     [
+      "من نقد النفعية:",
+      [
+       "قد تضحي بحق الفرد",
+       "ترفض السعادة",
+       "تلغي القانون"
+      ],
+      0,
+      "اعتراض."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإشكال الأخلاقي يطرح:",
+     [
+      "معيار الخير والشر",
+      "سعر السلع",
+      "عدد السكان"
+     ],
+     0,
+     "سؤال."
+    ],
+    [
+     "المقارنة بين أخلاق الواجب والمنفعة تفيد في:",
+     [
+      "فهم معايير الحكم",
+      "إلغاء الأخلاق",
+      "حفظ التواريخ"
+     ],
+     0,
+     "غاية."
+    ]
+   ],
+   [
+    "قارن بين أخلاق الواجب وأخلاق المنفعة بمثال عن موقف يتعارض فيه الصدق مع المصلحة.",
+    "عرض الموقفين ومثال ورأي. التنقيط: الموقفان (3)، المثال (2)، الرأي (1)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "f": "letters",
+  "g": "ar",
+  "t": "العالم بين الحربين: الأزمات والتحولات",
+  "d": "فهم الأزمة الاقتصادية وصعود الأنظمة الشمولية.",
+  "lessons": [
+   [
+    "الأزمة الاقتصادية",
+    "اندلعت الأزمة الكبرى سنة ⁦1929⁩ من بورصة نيويورك وانتشرت في العالم فأفلست مصانع وبنوك وتفشت البطالة. تدخلت الدول في الاقتصاد وانتهجت سياسات حمائية.",
+    [
+     [
+      "اندلعت الأزمة الكبرى سنة:",
+      [
+       "1929",
+       "1945",
+       "1789"
+      ],
+      0,
+      "الكساد الكبير."
+     ],
+     [
+      "من آثارها:",
+      [
+       "البطالة وإفلاس المؤسسات",
+       "الرخاء",
+       "نهاية التجارة"
+      ],
+      0,
+      "أثر اقتصادي."
+     ]
+    ]
+   ],
+   [
+    "صعود الأنظمة الشمولية",
+    "استغلت أنظمة في إيطاليا وألمانيا الأزمة لتفرض حكم الحزب الواحد وتمجد القومية والتوسع، وقيدت الحريات. مهد ذلك لاندلاع حرب جديدة.",
+    [
+     [
+      "من ملامح النظام الشمولي:",
+      [
+       "حكم الحزب الواحد",
+       "تعدد الأحزاب",
+       "حرية الصحافة"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "أدى صعودها إلى:",
+      [
+       "اندلاع الحرب",
+       "السلم الدائم",
+       "إلغاء الجيوش"
+      ],
+      0,
+      "نتيجة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بدأت الأزمة من:",
+     [
+      "بورصة نيويورك",
+      "باريس",
+      "القاهرة"
+     ],
+     0,
+     "مصدر."
+    ],
+    [
+     "الأنظمة الشمولية:",
+     [
+      "تقيد الحريات",
+      "تحميها",
+      "تلغي الجيش"
+     ],
+     0,
+     "سلوك."
+    ]
+   ],
+   [
+    "فسر كيف مهدت الأزمة الاقتصادية لصعود الأنظمة الشمولية.",
+    "الأزمة، البطالة والغضب، استغلال الأنظمة. التنقيط: كل حلقة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "f": "letters",
+  "g": "ar",
+  "t": "تونس في العالم المعاصر: الاقتصاد والانفتاح",
+  "d": "قراءة موقع تونس الاقتصادي والجغرافي.",
+  "lessons": [
+   [
+    "موقع تونس وثرواتها",
+    "تقع تونس في شمال أفريقيا على ضفة المتوسط، وتتميز بموقع استراتيجي قريب من أوروبا. وتعتمد على الفلاحة والصناعات التحويلية والسياحة والخدمات، ولها موارد من الفسفاط والنفط.",
+    [
+     [
+      "تقع تونس:",
+      [
+       "على ضفة المتوسط",
+       "في أمريكا",
+       "في آسيا"
+      ],
+      0,
+      "موقع."
+     ],
+     [
+      "من مواردها:",
+      [
+       "الفسفاط",
+       "الألماس",
+       "اليورانيوم المنجمي"
+      ],
+      0,
+      "ثروة معروفة."
+     ]
+    ]
+   ],
+   [
+    "الانفتاح والتحديات",
+    "انفتح الاقتصاد التونسي على الشراكة الأوروبية وجذب الاستثمارات، لكنه يواجه البطالة وفوارق الجهات وضغط المنافسة. وتسعى الدولة إلى التنمية الجهوية ودعم الصادرات.",
+    [
+     [
+      "من تحديات تونس:",
+      [
+       "البطالة وفوارق الجهات",
+       "فائض المياه",
+       "قلة الشمس"
+      ],
+      0,
+      "تحد."
+     ],
+     [
+      "الشريك التجاري الأول:",
+      [
+       "الاتحاد الأوروبي",
+       "أستراليا",
+       "اليابان"
+      ],
+      0,
+      "معطى معروف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التنمية الجهوية تهدف إلى:",
+     [
+      "تقليص الفوارق",
+      "تعميق الفوارق",
+      "إغلاق الجهات"
+     ],
+     0,
+     "هدف."
+    ],
+    [
+     "السياحة تنتمي إلى قطاع:",
+     [
+      "الخدمات",
+      "الفلاحة",
+      "المناجم"
+     ],
+     0,
+     "تصنيف."
+    ]
+   ],
+   [
+    "اذكر أهم موارد تونس وتحديين تواجههما وحلًّا لكل تحدٍّ.",
+    "الموارد وتحديان وحلان. التنقيط: الموارد (2)، كل تحدٍّ مع حل (2)"
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les oscillateurs mécaniques libres",
+  "d": "Étudier le pendule élastique et ses oscillations.",
+  "lessons": [
+   [
+    "Le pendule élastique",
+    "Un solide attaché à un ressort oscille autour de sa position d'équilibre. La période propre T₀ = 2π√(m/k) augmente avec la masse m et diminue avec la raideur k. L'amplitude ne change pas la période.",
+    [
+     [
+      "T₀ augmente quand :",
+      [
+       "m augmente",
+       "k augmente",
+       "l'amplitude augmente"
+      ],
+      0,
+      "T₀ = 2π√(m/k)."
+     ],
+     [
+      "Un ressort plus raide donne :",
+      [
+       "une période plus courte",
+       "une période plus longue",
+       "aucune oscillation"
+      ],
+      0,
+      "k au dénominateur."
+     ]
+    ]
+   ],
+   [
+    "Énergie de l'oscillateur",
+    "L'énergie mécanique se conserve en l'absence de frottements : l'énergie cinétique et l'énergie potentielle élastique s'échangent. Elle vaut E = ½ k A², maximale aux extrémités en énergie potentielle.",
+    [
+     [
+      "Sans frottement l'énergie mécanique :",
+      [
+       "se conserve",
+       "disparaît",
+       "double"
+      ],
+      0,
+      "Conservation."
+     ],
+     [
+      "À l'équilibre, l'énergie cinétique est :",
+      [
+       "maximale",
+       "nulle",
+       "négative"
+      ],
+      0,
+      "Vitesse maximale."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'unité de la période est :",
+     [
+      "la seconde",
+      "le hertz",
+      "le joule"
+     ],
+     0,
+     "Durée d'un cycle."
+    ],
+    [
+     "f = 1/T : T = 0,5 s donne f =",
+     [
+      "2 Hz",
+      "0,5 Hz",
+      "5 Hz"
+     ],
+     0,
+     "⁦1 ÷ 0,5⁩."
+    ]
+   ],
+   [
+    "Un oscillateur de période 0,4 s a une amplitude de 5 cm. Calcule sa fréquence et explique l'effet d'un doublement de masse sur la période.",
+    "f = 2,5 Hz ; T augmente (×√2). Barème : fréquence (3), effet (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "L'arithmétique modulaire et le codage",
+  "d": "Utiliser les congruences en informatique.",
+  "lessons": [
+   [
+    "Les congruences",
+    "Deux entiers a et b sont congrus modulo n s'ils ont le même reste dans la division par n : 17 ≡ 2 (mod 5) car 17 = 3 × 5 + 2. Les congruences se somment et se multiplient.",
+    [
+     [
+      "17 modulo 5 =",
+      [
+       "2",
+       "3",
+       "12"
+      ],
+      0,
+      "⁦17 − 15⁩."
+     ],
+     [
+      "26 ≡ ? (mod 7)",
+      [
+       "5",
+       "3",
+       "4"
+      ],
+      0,
+      "⁦26 − 21⁩."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "Le dernier chiffre d'un code ISBN ou d'un numéro de carte se calcule par modulo pour détecter les erreurs. Le chiffrement de César décale les lettres de k rangs modulo 26.",
+    [
+     [
+      "Le chiffrement de César travaille modulo :",
+      [
+       "26",
+       "10",
+       "100"
+      ],
+      0,
+      "26 lettres."
+     ],
+     [
+      "Le contrôle d'erreur utilise :",
+      [
+       "un reste de division",
+       "une couleur",
+       "un son"
+      ],
+      0,
+      "Clé de contrôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si a ≡ b (mod n) alors a − b est :",
+     [
+      "un multiple de n",
+      "toujours 1",
+      "toujours 0"
+     ],
+     0,
+     "Définition équivalente."
+    ],
+    [
+     "100 modulo 7 =",
+     [
+      "2",
+      "1",
+      "4"
+     ],
+     0,
+     "⁦100 − 98⁩."
+    ]
+   ],
+   [
+    "Chiffre « BAC » avec un décalage de 3 (A=0, B=1, C=2…) et donne le calcul de chaque lettre.",
+    "B→E, A→D, C→F : EDF. Barème : méthode (2), trois lettres (3), résultat (1)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Le dipôle RC : charge et décharge",
+  "d": "Étudier la charge d'un condensateur.",
+  "lessons": [
+   [
+    "Le condensateur",
+    "Un condensateur stocke des charges entre deux armatures. Sa capacité C se mesure en farads. La charge est q = C × u. Il se charge à travers une résistance R ; la constante de temps τ = R × C caractérise la durée.",
+    [
+     [
+      "q = C u : C = 2 F, u = 3 V :",
+      [
+       "6 C",
+       "5 C",
+       "1,5 C"
+      ],
+      0,
+      "⁦2 × 3⁩."
+     ],
+     [
+      "La constante de temps vaut :",
+      [
+       "R × C",
+       "R + C",
+       "R ÷ C"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Régime transitoire",
+    "À la charge, la tension u croît vers E selon u = E(1 − e^(−t/τ)). Après 5 τ le condensateur est pratiquement chargé. À la décharge, u décroît exponentiellement.",
+    [
+     [
+      "Après 5τ, le condensateur est :",
+      [
+       "chargé à 99 %",
+       "vide",
+       "à moitié chargé"
+      ],
+      0,
+      "Régime permanent."
+     ],
+     [
+      "R = 1 000 Ω, C = 2 μF : τ =",
+      [
+       "2 ms",
+       "2 s",
+       "0,2 ms"
+      ],
+      0,
+      "⁦1000 × 0,000002⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Plus τ est grand :",
+     [
+      "plus la charge est lente",
+      "plus elle est rapide",
+      "aucun effet"
+     ],
+     0,
+     "Durée du transitoire."
+    ],
+    [
+     "La capacité s'exprime en :",
+     [
+      "farads",
+      "ohms",
+      "henrys"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "R = 5 kΩ, C = 10 μF. Calcule τ et le temps de charge quasi complète.",
+    "τ = 0,05 s ; 5τ = 0,25 s. Barème : τ (3), 5τ (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les nombres complexes en électricité",
+  "d": "Appliquer les complexes à l'étude des circuits.",
+  "lessons": [
+   [
+    "Forme algébrique et module",
+    "Un complexe z = a + ib a pour module |z| = √(a² + b²). En électricité, l'impédance d'un circuit est un nombre complexe Z = R + jX. Avec R = 3 et X = 4, |Z| = 5.",
+    [
+     [
+      "|3 + 4i| =",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√(9 + 16)⁩."
+     ],
+     [
+      "En électricité on note l'unité imaginaire :",
+      [
+       "j",
+       "k",
+       "m"
+      ],
+      0,
+      "Convention pour éviter i."
+     ]
+    ]
+   ],
+   [
+    "Opérations",
+    "On additionne les parties réelles et imaginaires : (2 + 3i) + (1 − i) = 3 + 2i. Pour multiplier, on développe en utilisant i² = −1. Le produit (1 + i)(1 − i) = 2.",
+    [
+     [
+      "(2 + 3i) + (1 − i) =",
+      [
+       "3 + 2i",
+       "3 + 4i",
+       "1 + 2i"
+      ],
+      0,
+      "Parties à parties."
+     ],
+     [
+      "i² =",
+      [
+       "−1",
+       "1",
+       "0"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le conjugué de 2 + 5i est :",
+     [
+      "2 − 5i",
+      "−2 + 5i",
+      "5 + 2i"
+     ],
+     0,
+     "Signe de la partie imaginaire."
+    ],
+    [
+     "(1 + i)(1 − i) =",
+     [
+      "2",
+      "0",
+      "1"
+     ],
+     0,
+     "⁦1 + 1⁩."
+    ]
+   ],
+   [
+    "Calcule le module de l'impédance Z = 6 + 8j puis le produit (2 + i)(2 − i).",
+    "|Z| = 10 ; produit = 5. Barème : module (3), produit (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "L'algèbre de Boole et les portes logiques",
+  "d": "Relier mathématiques et circuits numériques.",
+  "lessons": [
+   [
+    "Variables booléennes",
+    "Une variable booléenne vaut 0 ou 1. Les opérations de base sont ET (a·b), OU (a+b) et NON (ā). a·b vaut 1 seulement si a et b valent 1. a+b vaut 0 seulement si a et b valent 0.",
+    [
+     [
+      "1 ET 0 =",
+      [
+       "0",
+       "1",
+       "2"
+      ],
+      0,
+      "ET exige les deux."
+     ],
+     [
+      "1 OU 0 =",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "OU exige un seul."
+     ]
+    ]
+   ],
+   [
+    "Portes logiques",
+    "Une porte logique réalise une opération booléenne : porte ET, OU, NON, NAND, NOR. Les tables de vérité listent la sortie pour chaque combinaison d'entrées. La porte NON inverse l'entrée.",
+    [
+     [
+      "NON 1 =",
+      [
+       "0",
+       "1",
+       "2"
+      ],
+      0,
+      "Inversion."
+     ],
+     [
+      "Une table de vérité à 2 entrées a :",
+      [
+       "4 lignes",
+       "2 lignes",
+       "8 lignes"
+      ],
+      0,
+      "⁦2 × 2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "a + ā =",
+     [
+      "1",
+      "0",
+      "a"
+     ],
+     0,
+     "Toujours vrai."
+    ],
+    [
+     "a · ā =",
+     [
+      "0",
+      "1",
+      "a"
+     ],
+     0,
+     "Jamais vrai."
+    ]
+   ],
+   [
+    "Dresse la table de vérité de F = a·b + ā.",
+    "Quatre lignes : (0,0)→1, (0,1)→1, (1,0)→0, (1,1)→1. Barème : 1,5 par ligne."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "L'électricité à la base des systèmes numériques",
+  "d": "Comprendre tension, courant et signaux logiques.",
+  "lessons": [
+   [
+    "Signaux analogiques et numériques",
+    "Un signal analogique varie de façon continue, un signal numérique prend des niveaux discrets, souvent 0 V et 5 V pour 0 et 1. Les circuits numériques sont moins sensibles au bruit.",
+    [
+     [
+      "Un signal numérique prend :",
+      [
+       "des niveaux discrets",
+       "toutes les valeurs",
+       "aucune valeur"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Le niveau 1 correspond souvent à :",
+      [
+       "5 V",
+       "0 V",
+       "−5 V"
+      ],
+      0,
+      "Convention TTL."
+     ]
+    ]
+   ],
+   [
+    "Loi d'Ohm et puissance",
+    "U = R × I et P = U × I. Une LED de 20 mA sous 5 V avec une résistance en série : R = (5 − 2) ÷ 0,02 = 150 Ω si la LED consomme 2 V.",
+    [
+     [
+      "U = 10 V, I = 2 A : P =",
+      [
+       "20 W",
+       "5 W",
+       "12 W"
+      ],
+      0,
+      "⁦10 × 2⁩."
+     ],
+     [
+      "R = U ÷ I avec U = 6 V, I = 0,03 A :",
+      [
+       "200 Ω",
+       "0,18 Ω",
+       "20 Ω"
+      ],
+      0,
+      "⁦6 ÷ 0,03⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une résistance en série avec une LED sert à :",
+     [
+      "limiter le courant",
+      "augmenter la tension",
+      "éteindre"
+     ],
+     0,
+     "Protection."
+    ],
+    [
+     "La puissance s'exprime en :",
+     [
+      "watts",
+      "ohms",
+      "volts"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Calcule la résistance à placer en série avec une LED (2 V, 10 mA) alimentée en 5 V.",
+    "R = (5 − 2) ÷ 0,01 = 300 Ω. Barème : tension (2), formule (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Statistiques à deux variables et ajustement affine",
+  "d": "Étudier la liaison entre deux caractères.",
+  "lessons": [
+   [
+    "Nuage de points et point moyen",
+    "Pour deux variables x et y, on trace le nuage de points et on calcule le point moyen G(x̄ ; ȳ). Si x = 1, 2, 3 et y = 2, 4, 6, alors G(2 ; 4). Les points sont alignés.",
+    [
+     [
+      "x = 1, 2, 3 : x̄ =",
+      [
+       "2",
+       "3",
+       "6"
+      ],
+      0,
+      "⁦(1 + 2 + 3) ÷ 3⁩."
+     ],
+     [
+      "Le point moyen G a pour coordonnées :",
+      [
+       "(x̄ ; ȳ)",
+       "(x ; y)",
+       "(0 ; 0)"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Droite d'ajustement",
+    "La droite des moindres carrés y = ax + b passe par G. Elle permet de prévoir une valeur : si y = 2x, pour x = 5 on estime y = 10. Le coefficient de corrélation proche de 1 indique une bonne liaison.",
+    [
+     [
+      "Pour y = 2x, x = 5 :",
+      [
+       "10",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦2 × 5⁩."
+     ],
+     [
+      "Une corrélation proche de 1 signifie :",
+      [
+       "une forte liaison",
+       "aucune liaison",
+       "une erreur"
+      ],
+      0,
+      "Qualité de l'ajustement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une prévision hors de la zone observée est :",
+     [
+      "risquée",
+      "toujours exacte",
+      "inutile"
+     ],
+     0,
+     "Extrapolation."
+    ],
+    [
+     "La droite des moindres carrés passe par :",
+     [
+      "G",
+      "l'origine toujours",
+      "aucun point"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Pour x = 1, 2, 3, 4 et y = 3, 5, 7, 9, donne le point moyen et prévois y pour x = 6.",
+    "G(2,5 ; 6), y = 2x + 1 donc y = 13. Barème : G (2), droite (2), prévision (2)."
+   ]
+  ]
  }
 ]
