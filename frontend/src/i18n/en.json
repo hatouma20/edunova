@@ -574,7 +574,12 @@
       "grading": "Copies to grade",
       "copies": "{count} copy(ies)",
       "sessionsMonth": "Sessions given this month",
-      "incomeMonth": "Value of this month's sessions (paid outside the platform)"
+      "incomeMonth": "Value of this month's sessions (paid outside the platform)",
+      "incomeLabel": "Session income",
+      "sessionsHint": "{count} session(s) this month · paid outside the platform",
+      "lessonsHint": "{count} lessons written",
+      "trend": "Enrolments in your courses · 14 days",
+      "todo": "To do"
     },
     "parent": {
       "intro": "Your children's progress at a glance.",
@@ -585,6 +590,9 @@
       "mark": "Homework average: {mark} / 20"
     },
     "admin": {
+      "trend": "New accounts · 14 days",
+      "split": "Accounts by role",
+      "team": "Team",
       "intro": "The state of the platform and what needs a decision.",
       "attention": "To handle",
       "profiles": "Profiles to approve",

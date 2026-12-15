@@ -223,6 +223,7 @@ export interface TeacherDashboard {
   next_sessions: Booking[]
   top_courses: TeacherCourseLine[]
   grading: GradingLine[]
+  enrollments_14d: number[]
 }
 
 export interface AdminDashboard {
@@ -240,4 +241,5 @@ export interface AdminDashboard {
   bookings_upcoming: number
   bookings_pending: number
   recent_users: { id: string; full_name: string; role: Role; created_at: string }[]
+  signups_14d: number[]
 }
