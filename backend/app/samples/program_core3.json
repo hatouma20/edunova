@@ -75931,5 +75931,1461 @@
     "رموز صحيحة وتفرع. التنقيط: الرموز (3)، التفرع (3)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s1",
+  "g": "ar",
+  "t": "الشعر العربي القديم: الغرض والبناء",
+  "d": "قراءة قصيدة قديمة وتحليل أغراضها.",
+  "lessons": [
+   [
+    "أغراض الشعر",
+    "من أغراض الشعر العربي القديم: الفخر والمدح والرثاء والهجاء والغزل والوصف والحكمة. وتبدأ القصيدة غالبًا بمقدمة ثم الغرض الرئيس ثم الخاتمة.",
+    [
+     [
+      "رثاء الميت غرض:",
+      [
+       "الرثاء",
+       "الهجاء",
+       "الغزل"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "تبدأ القصيدة غالبًا بـ:",
+      [
+       "مقدمة",
+       "خاتمة",
+       "عنوان فقط"
+      ],
+      0,
+      "بناء."
+     ]
+    ]
+   ],
+   [
+    "العناصر الفنية",
+    "نحلل القصيدة من حيث الوزن والقافية والصور البيانية والألفاظ. الشاعر يعبر عن عاطفته بأسلوب مؤثر ويستعمل المحسنات.",
+    [
+     [
+      "نحلل القصيدة من حيث:",
+      [
+       "الوزن والقافية والصور",
+       "عدد الصفحات",
+       "اسم الناشر"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "الصور البيانية تشمل:",
+      [
+       "التشبيه والاستعارة",
+       "الأرقام",
+       "الحروف"
+      ],
+      0,
+      "عناصر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "غرض الفخر:",
+     [
+      "التباهي بالمآثر",
+      "البكاء",
+      "الوصف"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "القافية:",
+     [
+      "الحرف الأخير المشترك",
+      "عدد الأبيات",
+      "اسم الشاعر"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "اذكر أربعة أغراض للشعر القديم وعرّف غرضين منها.",
+    "أربعة أغراض وتعريفان. التنقيط: الأغراض (2)، التعريفان (4)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "المواطنة والهوية الوطنية",
+  "d": "مكونات الهوية والانتماء.",
+  "lessons": [
+   [
+    "الهوية",
+    "الهوية الوطنية مجموع ما يميز شعبًا: اللغة والدين والتاريخ والثقافة والقيم المشتركة. وتتعايش في الهوية التونسية مكونات عربية وأمازيغية ومتوسطية وإفريقية.",
+    [
+     [
+      "من مكونات الهوية:",
+      [
+       "اللغة والتاريخ",
+       "الموضة فقط",
+       "الأسعار"
+      ],
+      0,
+      "مفهوم."
+     ],
+     [
+      "الهوية التونسية:",
+      [
+       "متعددة الروافد",
+       "من رافد واحد",
+       "بلا تاريخ"
+      ],
+      0,
+      "تنوع."
+     ]
+    ]
+   ],
+   [
+    "المواطنة",
+    "المواطنة انتماء إلى وطن وحقوق وواجبات. يعززها التعليم والمشاركة وحماية المرافق واحترام القانون. وتنفتح الهوية على العالم دون ذوبان.",
+    [
+     [
+      "المواطنة تجمع بين:",
+      [
+       "حقوق وواجبات",
+       "حقوق فقط",
+       "واجبات فقط"
+      ],
+      0,
+      "مفهوم."
+     ],
+     [
+      "تنفتح الهوية على العالم:",
+      [
+       "دون ذوبان",
+       "بالذوبان",
+       "بالانغلاق"
+      ],
+      0,
+      "توازن."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يعزز المواطنة:",
+     [
+      "التعليم والمشاركة",
+      "العزلة",
+      "الإهمال"
+     ],
+     0,
+     "وسيلة."
+    ],
+    [
+     "من واجبات المواطن:",
+     [
+      "احترام القانون",
+      "التهرب",
+      "التخريب"
+     ],
+     0,
+     "واجب."
+    ]
+   ],
+   [
+    "اشرح بمثال كيف تظهر مواطنتك في حياتك اليومية.",
+    "مثال: احترام قواعد المرور أو المشاركة في حملة تنظيف. التنقيط: المثال (3)، الربط بالمفهوم (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les algorithmes : variables, conditions et boucles",
+  "d": "Écrire un algorithme simple.",
+  "lessons": [
+   [
+    "Les structures",
+    "Un algorithme est une suite d'instructions. On utilise des variables, des conditions (si… alors… sinon) et des boucles (pour, tant que). Il doit être précis, fini et non ambigu.",
+    [
+     [
+      "Une boucle sert à :",
+      [
+       "répéter des instructions",
+       "stocker un nom",
+       "afficher une image"
+      ],
+      0,
+      "rôle."
+     ],
+     [
+      "Une condition permet de :",
+      [
+       "choisir une branche",
+       "arrêter l'ordinateur",
+       "effacer"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Exemple",
+    "Algorithme de la moyenne : lire a, b ; m ← (a + b) ÷ 2 ; afficher m. On teste avec des valeurs : a = 10 et b = 14 donnent m = 12.",
+    [
+     [
+      "a = 10, b = 14 : m =",
+      [
+       "12",
+       "24",
+       "14"
+      ],
+      0,
+      "⁦(10 + 14) ÷ 2⁩."
+     ],
+     [
+      "Un algorithme est :",
+      [
+       "fini et précis",
+       "infini",
+       "flou"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« ← » signifie :",
+     [
+      "affectation",
+      "égalité mathématique",
+      "addition"
+     ],
+     0,
+     "notation."
+    ],
+    [
+     "Tester un algorithme :",
+     [
+      "avec des exemples",
+      "jamais",
+      "après l'avoir effacé"
+     ],
+     0,
+     "méthode."
+    ]
+   ],
+   [
+    "Écris un algorithme qui lit un nombre et affiche s'il est pair ou impair.",
+    "Lire n ; si n mod 2 = 0 alors afficher pair sinon impair. Barème : lecture (1), condition (3), affichage (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s1",
+  "g": "ar",
+  "t": "الجغرافيا: السكان والتنمية في العالم",
+  "d": "توزع السكان والتفاوت بين الدول.",
+  "lessons": [
+   [
+    "السكان",
+    "يتوزع سكان العالم بشكل غير متساوٍ: كثافة عالية في آسيا وأوروبا الغربية وقلة في الصحاري والقطبين. يتجاوز عدد السكان ثمانية مليارات.",
+    [
+     [
+      "كثافة السكان عالية في:",
+      [
+       "آسيا",
+       "القطبين",
+       "الصحراء الكبرى"
+      ],
+      0,
+      "توزع."
+     ],
+     [
+      "عدد سكان العالم يتجاوز:",
+      [
+       "ثمانية مليارات",
+       "مليارًا واحدًا",
+       "مليون"
+      ],
+      0,
+      "رقم."
+     ]
+    ]
+   ],
+   [
+    "التنمية",
+    "تقاس التنمية بمؤشرات: الدخل والصحة والتعليم. تتفاوت الدول المتقدمة والنامية، ويسعى العالم إلى التنمية المستدامة لتقليص الفقر.",
+    [
+     [
+      "تقاس التنمية بـ:",
+      [
+       "الدخل والصحة والتعليم",
+       "الطول",
+       "اللون"
+      ],
+      0,
+      "مؤشرات."
+     ],
+     [
+      "هدف التنمية المستدامة:",
+      [
+       "تقليص الفقر",
+       "زيادة الفقر",
+       "إيقاف التعليم"
+      ],
+      0,
+      "غاية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "دولة نامية:",
+     [
+      "دخلها محدود",
+      "دخلها مرتفع جدًا",
+      "بلا سكان"
+     ],
+     0,
+     "تصنيف."
+    ],
+    [
+     "من أسباب الهجرة:",
+     [
+      "البحث عن العمل",
+      "الفراغ",
+      "الصحراء"
+     ],
+     0,
+     "سبب."
+    ]
+   ],
+   [
+    "اشرح سببين لعدم تساوي توزع السكان في العالم.",
+    "المناخ والموارد، والتنمية والخدمات. التنقيط: كل سبب (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "مكانة العقل في الإسلام",
+  "d": "التفكير والتدبر في القرآن.",
+  "lessons": [
+   [
+    "العقل",
+    "كرّم الله الإنسان بالعقل وأمره بالتفكر والتدبر: «أفلا يتفكرون». والعقل أداة للفهم والتمييز ولا يتعارض مع الوحي.",
+    [
+     [
+      "كرّم الله الإنسان بـ:",
+      [
+       "العقل",
+       "الكسل",
+       "الغفلة"
+      ],
+      0,
+      "نعمة."
+     ],
+     [
+      "القرآن يدعو إلى:",
+      [
+       "التفكر والتدبر",
+       "التقليد الأعمى",
+       "ترك العلم"
+      ],
+      0,
+      "دعوة."
+     ]
+    ]
+   ],
+   [
+    "حدود وآداب",
+    "يستعمل المسلم عقله في العلم والعمل ويتجنب الخرافة والتقليد الأعمى. ويحمي عقله مما يضره كالمسكرات والمخدرات.",
+    [
+     [
+      "نحمي عقولنا من:",
+      [
+       "المسكرات والمخدرات",
+       "القراءة",
+       "الرياضة"
+      ],
+      0,
+      "حماية."
+     ],
+     [
+      "نتجنب:",
+      [
+       "الخرافة",
+       "العلم",
+       "السؤال"
+      ],
+      0,
+      "نهي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العقل والوحي:",
+     [
+      "لا يتعارضان",
+      "يتصارعان دائمًا",
+      "لا علاقة"
+     ],
+     0,
+     "مبدأ."
+    ],
+    [
+     "«أفلا تعقلون» تدعو إلى:",
+     [
+      "إعمال العقل",
+      "إهماله",
+      "النسيان"
+     ],
+     0,
+     "معنى."
+    ]
+   ],
+   [
+    "اذكر ثلاثة أمور تحمي بها عقلك وتنميه.",
+    "العلم، تجنب المسكرات، التفكر. التنقيط: أمر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les systèmes automatisés : capteurs et actionneurs",
+  "d": "Identifier les éléments d'un système automatisé.",
+  "lessons": [
+   [
+    "Chaîne d'information",
+    "Un système automatisé comprend une partie commande (qui traite) et une partie opérative (qui agit). Les capteurs acquièrent l'information (position, température), l'automate la traite, les préactionneurs et actionneurs agissent.",
+    [
+     [
+      "Un capteur :",
+      [
+       "acquiert une information",
+       "produit un mouvement",
+       "stocke de l'énergie"
+      ],
+      0,
+      "rôle."
+     ],
+     [
+      "Un actionneur :",
+      [
+       "produit une action",
+       "mesure",
+       "affiche seulement"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Exemple : portail",
+    "Un portail automatique : capteur de fin de course, cellule photoélectrique, automate, contacteur, moteur. Le moteur est l'actionneur ; la cellule détecte un obstacle pour la sécurité.",
+    [
+     [
+      "Dans un portail, l'actionneur est :",
+      [
+       "le moteur",
+       "la cellule",
+       "la télécommande"
+      ],
+      0,
+      "identification."
+     ],
+     [
+      "La cellule assure :",
+      [
+       "la sécurité",
+       "le moteur",
+       "le courant"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La partie qui traite l'information :",
+     [
+      "la partie commande",
+      "la partie opérative",
+      "le capteur seul"
+     ],
+     0,
+     "organisation."
+    ],
+    [
+     "Un détecteur de température est :",
+     [
+      "un capteur",
+      "un moteur",
+      "un vérin"
+     ],
+     0,
+     "type."
+    ]
+   ],
+   [
+    "Pour un lave-linge, cite deux capteurs, un actionneur et la partie commande.",
+    "Capteurs : niveau d'eau, température ; actionneur : moteur ; commande : programmateur. Barème : chaque élément (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "قراءة النص الحجاجي ونقده",
+  "d": "تحليل نص حجاجي وتقويم حججه.",
+  "lessons": [
+   [
+    "بنية الحجاج",
+    "النص الحجاجي يقدم أطروحة ويدعمها بحجج وأمثلة ويرد على الاعتراضات. نحدد الأطروحة ثم الحجج ثم الأدوات اللغوية (الروابط والتوكيد والاستفهام).",
+    [
+     [
+      "الأطروحة هي:",
+      [
+       "الرأي المدافع عنه",
+       "المثال",
+       "الخاتمة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "الروابط الحجاجية:",
+      [
+       "لأن وإذن ولكن",
+       "الألوان",
+       "الأرقام"
+      ],
+      0,
+      "أدوات."
+     ]
+    ]
+   ],
+   [
+    "تقويم الحجج",
+    "نقيّم الحجة بقوتها وصحة أدلتها وصلتها بالأطروحة. تضعف الحجة إذا اعتمدت التعميم أو الإساءة إلى الشخص أو المغالطة.",
+    [
+     [
+      "حجة قوية:",
+      [
+       "مدعومة بدليل",
+       "بلا مثال",
+       "تعتمد الإساءة"
+      ],
+      0,
+      "معيار."
+     ],
+     [
+      "تضعف الحجة بـ:",
+      [
+       "التعميم والمغالطة",
+       "الدليل",
+       "الاستشهاد"
+      ],
+      0,
+      "خلل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نبدأ بتحليل النص بتحديد:",
+     [
+      "الأطروحة",
+      "عدد الكلمات",
+      "اسم الجريدة"
+     ],
+     0,
+     "منهج."
+    ],
+    [
+     "الرد على الاعتراض:",
+     [
+      "يقوي الحجاج",
+      "يضعفه",
+      "لا أثر له"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "حدد الأطروحة والحجة في جملة: «المطالعة ضرورية لأنها توسع الخيال».",
+    "الأطروحة: المطالعة ضرورية؛ الحجة: توسع الخيال. التنقيط: كل عنصر (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "الأمن والسلامة في الفضاء الرقمي",
+  "d": "المواطنة الرقمية.",
+  "lessons": [
+   [
+    "المواطنة الرقمية",
+    "المواطن الرقمي يستعمل الإنترنت بمسؤولية: يحترم الآخرين ويحمي بياناته ويتحقق من الأخبار ولا ينشر الإساءة. وتحمي القوانين البيانات الشخصية.",
+    [
+     [
+      "المواطن الرقمي:",
+      [
+       "يحترم الآخرين",
+       "ينشر الإشاعات",
+       "يسرق الحسابات"
+      ],
+      0,
+      "سلوك."
+     ],
+     [
+      "نتحقق من:",
+      [
+       "مصدر الخبر",
+       "لونه",
+       "حجمه"
+      ],
+      0,
+      "منهج."
+     ]
+    ]
+   ],
+   [
+    "المخاطر والحماية",
+    "من المخاطر: التنمر الإلكتروني والاحتيال وسرقة الهوية والإدمان. نحمي أنفسنا بكلمات سر قوية وإعدادات خصوصية ونبلغ عن الإساءة.",
+    [
+     [
+      "من المخاطر:",
+      [
+       "التنمر الإلكتروني",
+       "المراجعة",
+       "الحوار"
+      ],
+      0,
+      "خطر."
+     ],
+     [
+      "نبلغ عن:",
+      [
+       "الإساءة والاحتيال",
+       "الدروس",
+       "الألعاب"
+      ],
+      0,
+      "واجب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "إعدادات الخصوصية:",
+     [
+      "تحمي بياناتنا",
+      "تضر",
+      "لا فائدة"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "الإدمان على الشاشة:",
+     [
+      "يضر بالصحة",
+      "يفيد دائمًا",
+      "لا أثر"
+     ],
+     0,
+     "خطر."
+    ]
+   ],
+   [
+    "اذكر أربع قواعد للمواطن الرقمي المسؤول.",
+    "احترام، حماية البيانات، تحقق، إبلاغ. التنقيط: قاعدة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "L'épargne et l'investissement",
+  "d": "Distinguer épargne, investissement et financement.",
+  "lessons": [
+   [
+    "L'épargne",
+    "L'épargne est la part du revenu non consommée : S = R − C. Les ménages la placent (livret, assurance, actions) ou la conservent. Le taux d'épargne = S ÷ R.",
+    [
+     [
+      "R = 1000, C = 800 : épargne :",
+      [
+       "200",
+       "1800",
+       "800"
+      ],
+      0,
+      "⁦1000 − 800⁩."
+     ],
+     [
+      "Taux d'épargne pour S = 200 et R = 1000 :",
+      [
+       "20 %",
+       "5 %",
+       "80 %"
+      ],
+      0,
+      "⁦200 ÷ 1000⁩."
+     ]
+    ]
+   ],
+   [
+    "L'investissement",
+    "L'investissement est l'achat de biens durables par les entreprises (machines, locaux) pour produire plus. Il se finance par l'épargne, les emprunts ou les bénéfices.",
+    [
+     [
+      "Un investissement est :",
+      [
+       "un achat de bien durable de production",
+       "une consommation immédiate",
+       "un impôt"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Il se finance par :",
+      [
+       "l'épargne et le crédit",
+       "le hasard",
+       "le vol"
+      ],
+      0,
+      "financement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Épargne + consommation =",
+     [
+      "revenu",
+      "investissement",
+      "impôt"
+     ],
+     0,
+     "⁦S + C = R⁩."
+    ],
+    [
+     "Les banques servent à :",
+     [
+      "relier épargnants et emprunteurs",
+      "fabriquer",
+      "enseigner"
+     ],
+     0,
+     "rôle."
+    ]
+   ],
+   [
+    "Un ménage gagne 1500 dinars et consomme 1200. Calcule l'épargne et le taux d'épargne.",
+    "S = 300 ; taux 20 %. Barème : épargne (3), taux (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "g": "en",
+  "t": "Expressing future plans and predictions",
+  "d": "Will, going to and present continuous for the future.",
+  "lessons": [
+   [
+    "Will and going to",
+    "Will is used for predictions and sudden decisions: It will rain tomorrow. I'll help you. Going to is used for plans and evidence: I'm going to study medicine. Look at the clouds, it's going to rain.",
+    [
+     [
+      "A plan: I ... study medicine.",
+      [
+       "am going to",
+       "will be",
+       "have"
+      ],
+      0,
+      "going to."
+     ],
+     [
+      "A sudden decision: \"I ... carry that bag.\"",
+      [
+       "'ll",
+       "am going to",
+       "have"
+      ],
+      0,
+      "will."
+     ]
+    ]
+   ],
+   [
+    "Other forms",
+    "We also use the present continuous for fixed arrangements (We are meeting at 5) and the future simple with maybe, probably, I think. Example: I think robots will do many jobs.",
+    [
+     [
+      "A prediction with opinion:",
+      [
+       "I think it will rain",
+       "I thought it rains",
+       "I thinks"
+      ],
+      0,
+      "I think + will."
+     ],
+     [
+      "A fixed arrangement:",
+      [
+       "We are meeting at five",
+       "We will meets",
+       "We met tomorrow"
+      ],
+      0,
+      "present continuous."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Look! The car ... crash.",
+     [
+      "is going to",
+      "will to",
+      "goes to"
+     ],
+     0,
+     "evidence."
+    ],
+    [
+     "\"Probably\" goes with:",
+     [
+      "will",
+      "was",
+      "did"
+     ],
+     0,
+     "prediction."
+    ]
+   ],
+   [
+    "Write four sentences about your future: a plan, a prediction, an arrangement and a decision.",
+    "Correct forms. Marking: each sentence (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le récit : temps du passé et discours rapporté",
+  "d": "Employer les temps dans un récit.",
+  "lessons": [
+   [
+    "Les temps du récit",
+    "Dans un récit au passé, on emploie l'imparfait pour le décor et les actions longues, le passé simple ou le passé composé pour les événements, et le plus-que-parfait pour une action antérieure.",
+    [
+     [
+      "Le plus-que-parfait exprime :",
+      [
+       "une action antérieure",
+       "le futur",
+       "une habitude seulement"
+      ],
+      0,
+      "valeur."
+     ],
+     [
+      "Le décor est à :",
+      [
+       "l'imparfait",
+       "le futur",
+       "l'impératif"
+      ],
+      0,
+      "valeur."
+     ]
+    ]
+   ],
+   [
+    "Le discours rapporté",
+    "On rapporte des paroles en discours direct (guillemets, tirets) ou indirect (subordonnée, changement de temps et de pronoms) : Il dit : « Je viens » → Il dit qu'il vient.",
+    [
+     [
+      "« Je suis fatigué », dit-il → Il dit qu'il ... fatigué.",
+      [
+       "est",
+       "serai",
+       "étions"
+      ],
+      0,
+      "discours indirect."
+     ],
+     [
+      "Le discours direct utilise :",
+      [
+       "des guillemets",
+       "des points de suspension seulement",
+       "aucune marque"
+      ],
+      0,
+      "marque."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Il disait : « J'ai faim » → Il disait qu'il ...",
+     [
+      "avait faim",
+      "a faim",
+      "aura faim"
+     ],
+     0,
+     "concordance."
+    ],
+    [
+     "Un verbe de parole :",
+     [
+      "dire",
+      "pleuvoir",
+      "bleu"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Mets au discours indirect : Il a dit : « Je partirai demain. »",
+    "Il a dit qu'il partirait le lendemain. Barème : temps (3), mot de temps (2), pronom (1)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "g": "ar",
+  "t": "قيام الدولة الوطنية في تونس والبناء المؤسساتي",
+  "d": "الاستقلال وبناء الدولة.",
+  "lessons": [
+   [
+    "الاستقلال",
+    "نالت تونس استقلالها في 20 مارس 1956 وأُعلن النظام الجمهوري في 25 جويلية 1957. أصدرت مجلة الأحوال الشخصية في 1956 وكرست حقوق المرأة وفرضت التعليم.",
+    [
+     [
+      "استقلال تونس كان في:",
+      [
+       "20 مارس 1956",
+       "14 جانفي 2011",
+       "9 أفريل 1938"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "من الإنجازات الأولى:",
+      [
+       "مجلة الأحوال الشخصية",
+       "الحرب",
+       "التجنيد الإجباري للنساء"
+      ],
+      0,
+      "إنجاز."
+     ]
+    ]
+   ],
+   [
+    "بناء الدولة",
+    "اهتمت الدولة بالتعليم والصحة وتنظيم الإدارة والقضاء، ووضعت دستور 1959. وتعززت المؤسسات الاقتصادية بإنشاء الشركات الوطنية.",
+    [
+     [
+      "الدستور الأول للجمهورية:",
+      [
+       "دستور 1959",
+       "دستور 2014",
+       "دستور 1861"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "اهتمت الدولة بـ:",
+      [
+       "التعليم والصحة",
+       "إغلاق المدارس",
+       "إلغاء الإدارة"
+      ],
+      0,
+      "سياسة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "إعلان الجمهورية:",
+     [
+      "1957",
+      "1881",
+      "1920"
+     ],
+     0,
+     "تاريخ."
+    ],
+    [
+     "التعليم بعد الاستقلال:",
+     [
+      "عُمم",
+      "أُلغي",
+      "اقتصر على الأغنياء"
+     ],
+     0,
+     "سياسة."
+    ]
+   ],
+   [
+    "اذكر ثلاثة إنجازات لدولة الاستقلال في تونس.",
+    "مجلة الأحوال الشخصية، تعميم التعليم، الجمهورية والدستور. التنقيط: إنجاز (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "الأسرة المسلمة: الزواج والمسؤولية",
+  "d": "بناء الأسرة على المودة والرحمة.",
+  "lessons": [
+   [
+    "الزواج",
+    "الزواج ميثاق غليظ يقوم على المودة والرحمة: «وجعل بينكم مودة ورحمة». يختار كل من الزوجين الآخر بحرية ورضا، وتقوم الأسرة على التعاون والاحترام.",
+    [
+     [
+      "الزواج يقوم على:",
+      [
+       "المودة والرحمة",
+       "الإكراه",
+       "المال فقط"
+      ],
+      0,
+      "أساس."
+     ],
+     [
+      "اختيار الزوج:",
+      [
+       "بالرضا",
+       "بالإكراه",
+       "بالعنف"
+      ],
+      0,
+      "شرط."
+     ]
+    ]
+   ],
+   [
+    "حقوق وواجبات",
+    "للزوجين حقوق وواجبات متبادلة: النفقة والمعاشرة بالمعروف وحسن تربية الأبناء. وتتحمل الأسرة مسؤولية رعاية الأبناء ووالديهما المسنين.",
+    [
+     [
+      "التعامل بين الزوجين:",
+      [
+       "بالمعروف",
+       "بالقسوة",
+       "بالإهمال"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "تربية الأبناء:",
+      [
+       "مسؤولية الوالدين",
+       "مسؤولية الجيران فقط",
+       "لا مسؤول"
+      ],
+      0,
+      "واجب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«مودة ورحمة» من:",
+     [
+      "القرآن الكريم",
+      "المثل الشعبي",
+      "الشعر"
+     ],
+     0,
+     "مصدر."
+    ],
+    [
+     "الأسرة المتماسكة:",
+     [
+      "أساس المجتمع",
+      "عبء",
+      "غير مهمة"
+     ],
+     0,
+     "أهمية."
+    ]
+   ],
+   [
+    "اذكر ثلاثة أسس لأسرة مستقرة.",
+    "المودة، التعاون، الاحترام وحسن التربية. التنقيط: أساس (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "La paie et les charges sociales",
+  "d": "Comprendre le bulletin de paie.",
+  "lessons": [
+   [
+    "Du brut au net",
+    "Le salaire brut est le salaire avant retenues. On retire les cotisations sociales salariales (retraite, maladie) pour obtenir le salaire net, que le salarié perçoit. Net = brut − retenues.",
+    [
+     [
+      "Brut 1000, retenues 90 : net :",
+      [
+       "910",
+       "1090",
+       "90"
+      ],
+      0,
+      "⁦1000 − 90⁩."
+     ],
+     [
+      "Le salaire net est :",
+      [
+       "ce que reçoit le salarié",
+       "le brut",
+       "le coût total"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Le coût pour l'entreprise",
+    "L'employeur paie aussi des cotisations patronales : le coût total du salarié est supérieur au brut. Ces cotisations financent la protection sociale.",
+    [
+     [
+      "Le coût pour l'employeur est :",
+      [
+       "supérieur au brut",
+       "égal au net",
+       "inférieur au net"
+      ],
+      0,
+      "charges patronales."
+     ],
+     [
+      "Les cotisations financent :",
+      [
+       "la protection sociale",
+       "les loisirs",
+       "les dettes privées"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Brut 800, cotisations salariales 10 % : net :",
+     [
+      "720",
+      "880",
+      "790"
+     ],
+     0,
+     "⁦800 × 0,9⁩."
+    ],
+    [
+     "Un bulletin de paie est :",
+     [
+      "un justificatif de salaire",
+      "une facture",
+      "un contrat de vente"
+     ],
+     0,
+     "document."
+    ]
+   ],
+   [
+    "Calcule le net d'un salarié dont le brut est 1200 dinars avec 9 % de cotisations salariales.",
+    "Retenues 108 ; net 1092. Barème : retenues (3), net (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les équations et inéquations du second degré",
+  "d": "Résoudre une équation et une inéquation du second degré.",
+  "lessons": [
+   [
+    "Discriminant",
+    "Pour a x² + b x + c = 0, le discriminant Δ = b² − 4ac. Si Δ > 0 il y a deux racines x = (−b ± √Δ) ÷ (2a) ; si Δ = 0 une racine double ; si Δ < 0 aucune racine réelle.",
+    [
+     [
+      "Δ pour x² − 5x + 6 :",
+      [
+       "1",
+       "25",
+       "−1"
+      ],
+      0,
+      "⁦25 − 24⁩."
+     ],
+     [
+      "Δ < 0 signifie :",
+      [
+       "pas de racine réelle",
+       "deux racines",
+       "une racine"
+      ],
+      0,
+      "cas."
+     ]
+    ]
+   ],
+   [
+    "Signe d'un trinôme",
+    "Si Δ > 0, a x² + b x + c a le signe de a à l'extérieur des racines et le signe contraire entre les racines. Pour x² − 5x + 6 > 0 : x < 2 ou x > 3.",
+    [
+     [
+      "Racines de x² − 5x + 6 :",
+      [
+       "2 et 3",
+       "1 et 6",
+       "−2 et −3"
+      ],
+      0,
+      "somme 5."
+     ],
+     [
+      "x² − 5x + 6 < 0 pour :",
+      [
+       "2 < x < 3",
+       "x < 2",
+       "x > 3"
+      ],
+      0,
+      "entre les racines."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Racines de x² − 4 :",
+     [
+      "−2 et 2",
+      "4",
+      "0"
+     ],
+     0,
+     "identité."
+    ],
+    [
+     "Δ pour x² + 2x + 1 :",
+     [
+      "0",
+      "4",
+      "−4"
+     ],
+     0,
+     "⁦4 − 4⁩."
+    ]
+   ],
+   [
+    "Résous x² − 3x − 4 = 0 puis x² − 3x − 4 ≤ 0.",
+    "Racines −1 et 4 ; solution −1 ≤ x ≤ 4. Barème : Δ (2), racines (2), inéquation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le dessin technique : coupes et sections",
+  "d": "Lire une coupe.",
+  "lessons": [
+   [
+    "La coupe",
+    "Une coupe représente l'intérieur d'une pièce en imaginant un plan qui la coupe. Les surfaces coupées sont hachurées. Un trait mixte fin indique le plan de coupe.",
+    [
+     [
+      "Les surfaces coupées sont :",
+      [
+       "hachurées",
+       "coloriées en noir",
+       "effacées"
+      ],
+      0,
+      "convention."
+     ],
+     [
+      "Le plan de coupe est indiqué par :",
+      [
+       "un trait mixte fin",
+       "un cercle",
+       "une flèche seule"
+      ],
+      0,
+      "convention."
+     ]
+    ]
+   ],
+   [
+    "Lire une coupe",
+    "On repère les alésages, les nervures et les épaisseurs. Dans un assemblage, les hachures de deux pièces voisines sont inclinées en sens contraire.",
+    [
+     [
+      "Deux pièces voisines ont des hachures :",
+      [
+       "de sens contraire",
+       "identiques",
+       "absentes"
+      ],
+      0,
+      "convention."
+     ],
+     [
+      "Une coupe permet de voir :",
+      [
+       "les formes intérieures",
+       "le prix",
+       "la couleur"
+      ],
+      0,
+      "intérêt."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les hachures sont à :",
+     [
+      "45°",
+      "90° obligatoirement",
+      "0° obligatoirement"
+     ],
+     0,
+     "usage."
+    ],
+    [
+     "Un alésage est :",
+     [
+      "un trou cylindrique",
+      "une nervure",
+      "une vis"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Explique à quoi sert une coupe et comment la reconnaître.",
+    "Montre l'intérieur ; hachures et plan de coupe en trait mixte fin. Barème : usage (3), reconnaissance (3)."
+   ]
+  ]
  }
 ]
