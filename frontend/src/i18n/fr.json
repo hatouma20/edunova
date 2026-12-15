@@ -299,7 +299,18 @@
     "review": "Relisez et corrigez chaque leçon avant de publier.",
     "files": "Fichiers PDF",
     "addFile": "Ajouter un PDF (5 Mo maximum, 3 par leçon)",
-    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre."
+    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre.",
+    "subtitle": "Choisissez un cours, lisez les leçons et testez-vous avec les quiz.",
+    "lessonCount": "{n} leçon | {n} leçons",
+    "startCourse": "Commencer le cours",
+    "locked": "Inscrivez-vous au cours pour lire ses leçons.",
+    "lessonOf": "Leçon {n} sur {total}",
+    "previousLesson": "Leçon précédente",
+    "nextLesson": "Leçon suivante",
+    "questionN": "Question {n}",
+    "correctChoice": "Bonne réponse",
+    "yourChoice": "Votre réponse",
+    "resetFilters": "Effacer les filtres"
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",

@@ -299,7 +299,18 @@
     "review": "راجعوا كل حصة وأصلحوها قبل النشر.",
     "files": "ملفات PDF",
     "addFile": "أضف ملف PDF (5 ميغابايت كحد أقصى، 3 لكل درس)",
-    "saveFirst": "لإرفاق ملف PDF، احفظ الدرس ثم انقر على عنوانه."
+    "saveFirst": "لإرفاق ملف PDF، احفظ الدرس ثم انقر على عنوانه.",
+    "subtitle": "اختر درسًا، اقرأ الحصص واختبر نفسك بالاختبارات القصيرة.",
+    "lessonCount": "{n} حصة | {n} حصص",
+    "startCourse": "ابدأ الدرس",
+    "locked": "سجّل في الدرس لقراءة حصصه.",
+    "lessonOf": "الحصة {n} من {total}",
+    "previousLesson": "الحصة السابقة",
+    "nextLesson": "الحصة التالية",
+    "questionN": "السؤال {n}",
+    "correctChoice": "الإجابة الصحيحة",
+    "yourChoice": "إجابتك",
+    "resetFilters": "مسح التصفية"
   },
   "assessments": {
     "answerPreview": "معاينة إجابتك",

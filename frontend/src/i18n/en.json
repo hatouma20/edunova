@@ -299,7 +299,18 @@
     "review": "Read and correct every lesson before publishing.",
     "files": "PDF files",
     "addFile": "Add a PDF (5 MB maximum, 3 per lesson)",
-    "saveFirst": "To attach a PDF, save the lesson, then click its title."
+    "saveFirst": "To attach a PDF, save the lesson, then click its title.",
+    "subtitle": "Pick a course, read the lessons and test yourself with quizzes.",
+    "lessonCount": "{n} lesson | {n} lessons",
+    "startCourse": "Start the course",
+    "locked": "Enrol in the course to read its lessons.",
+    "lessonOf": "Lesson {n} of {total}",
+    "previousLesson": "Previous lesson",
+    "nextLesson": "Next lesson",
+    "questionN": "Question {n}",
+    "correctChoice": "Correct answer",
+    "yourChoice": "Your answer",
+    "resetFilters": "Clear filters"
   },
   "assessments": {
     "answerPreview": "Preview of your answer",

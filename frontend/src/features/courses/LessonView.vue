@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref, shallowRef, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
-import type { Attachment } from '../../api/types'
+import type { Attachment, Course } from '../../api/types'
+import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import ProgressBar from '../../components/ProgressBar.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
@@ -37,6 +39,15 @@ const reason = ref('')
 const sent = ref(false)
 const report = useAction()
 
+// Les autres leçons du cours : position, précédente et suivante. Facultatif, sans effet sur la leçon.
+const course = shallowRef<Pick<Course, 'title' | 'lessons'>>()
+watch(data, async (lesson) => {
+  if (lesson) course.value = await api<Course>('GET', `/courses/${lesson.course_id}`).catch(() => undefined)
+})
+const position = computed(() => course.value?.lessons.findIndex((lesson) => lesson.id === id) ?? -1)
+const previous = computed(() => (position.value > 0 ? course.value!.lessons[position.value - 1] : undefined))
+const next = computed(() => (position.value >= 0 ? course.value!.lessons[position.value + 1] : undefined))
+
 async function sendReport() {
   sent.value = await report.run(() => api('POST', `/lessons/${id}/report`, { reason: reason.value }))
 }
@@ -46,40 +57,86 @@ async function submit() {
     result.value = await api<Result>('POST', `/lessons/${id}/submit`, { answers: answers.value })
   })
 }
+
+/** Après la correction : la bonne réponse en vert, une mauvaise réponse choisie en rouge. */
+function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idle' {
+  const correction = result.value?.corrections[question]
+  if (!correction) return 'idle'
+  if (choice === correction.answer) return 'right'
+  return answers.value[question] === choice ? 'wrong' : 'idle'
+}
 </script>
 
 <template>
   <StateBlock :loading="loading" :error="error">
-    <article v-if="data" class="max-w-2xl">
-      <RouterLink :to="`/courses/${data.course_id}`" class="text-sm text-brand-700 underline">{{ t('courses.back') }}</RouterLink>
-      <h1 class="title mt-2" dir="auto">{{ data.title }}</h1>
+    <article v-if="data" class="mx-auto max-w-3xl">
+      <RouterLink :to="`/courses/${data.course_id}`" class="inline-flex items-center gap-1 text-sm font-semibold text-brand-700 hover:underline">
+        <span class="rotate-180 rtl:rotate-0"><AppIcon name="arrow" class="size-4" /></span>
+        {{ t('courses.back') }}<template v-if="course"> · <bdi>{{ course.title }}</bdi></template>
+      </RouterLink>
+
+      <div v-if="position >= 0 && course" class="mt-4">
+        <p class="mb-1.5 text-sm font-semibold text-slate-600">{{ t('courses.lessonOf', { n: position + 1, total: course.lessons.length }) }}</p>
+        <ProgressBar :value="position + 1" :max="course.lessons.length" :label="t('courses.lessonOf', { n: position + 1, total: course.lessons.length })" />
+      </div>
+
+      <h1 class="mb-6 mt-5 text-3xl font-extrabold text-slate-900" dir="auto">{{ data.title }}</h1>
       <!-- Texte brut uniquement : aucun HTML saisi n'est interprété. -->
-      <p class="whitespace-pre-line leading-relaxed" dir="auto">{{ isolateMath(data.content) }}</p>
-      <a v-if="data.video_url" :href="data.video_url" rel="noopener noreferrer" target="_blank" class="mt-3 inline-block text-brand-700 underline">
-        {{ t('teachers.video') }}
+      <div class="card p-5 sm:p-8">
+        <p class="whitespace-pre-line text-lg leading-8 text-slate-800" dir="auto">{{ isolateMath(data.content) }}</p>
+      </div>
+      <a v-if="data.video_url" :href="data.video_url" rel="noopener noreferrer" target="_blank" class="btn-light mt-4">
+        <AppIcon name="play" class="size-4" />{{ t('teachers.video') }}
       </a>
       <LessonFiles :files="data.attachments" />
 
-      <form v-if="data.questions.length" class="mt-8 flex flex-col gap-4" @submit.prevent="submit">
-        <h2 class="text-xl font-semibold">{{ t('courses.quiz') }}</h2>
-        <fieldset v-for="(question, index) in data.questions" :key="index" class="card" dir="auto">
-          <legend class="px-1 font-medium">{{ isolateMath(question.prompt) }}</legend>
-          <label v-for="(choice, value) in question.choices" :key="value" class="flex items-center gap-2 py-1">
-            <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" required /> {{ isolateMath(choice) }}
+      <form v-if="data.questions.length" class="mt-10 flex flex-col gap-5" @submit.prevent="submit">
+        <h2 class="text-2xl font-extrabold">{{ t('courses.quiz') }}</h2>
+        <fieldset v-for="(question, index) in data.questions" :key="index" class="card flex flex-col gap-3" dir="auto">
+          <legend class="sr-only">{{ isolateMath(question.prompt) }}</legend>
+          <p class="text-sm font-semibold text-brand-700" aria-hidden="true">{{ t('courses.questionN', { n: index + 1 }) }}</p>
+          <p class="text-lg font-bold" aria-hidden="true">{{ isolateMath(question.prompt) }}</p>
+          <label
+            v-for="(choice, value) in question.choices"
+            :key="value"
+            class="flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 px-4 py-2.5 transition has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-brand-600"
+            :class="{
+              'border-slate-200 bg-white hover:border-brand-300 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50': choiceState(index, value) === 'idle',
+              'border-emerald-500 bg-emerald-50': choiceState(index, value) === 'right',
+              'border-rose-400 bg-rose-50': choiceState(index, value) === 'wrong',
+            }"
+          >
+            <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" required class="size-5 shrink-0 accent-brand-600" />
+            <span class="flex-1">{{ isolateMath(choice) }}</span>
+            <span v-if="choiceState(index, value) === 'right'" class="pill pill-success"><AppIcon name="check" class="size-3.5" />{{ t('courses.correctChoice') }}</span>
+            <span v-else-if="choiceState(index, value) === 'wrong'" class="pill pill-danger">{{ t('courses.yourChoice') }}</span>
           </label>
-          <p v-if="result" class="mt-2 rounded-lg p-2" :class="result.corrections[index]?.correct ? 'bg-emerald-50' : 'bg-amber-50'">
+          <p v-if="result" class="rounded-xl p-3" :class="result.corrections[index]?.correct ? 'bg-emerald-50 text-emerald-950' : 'bg-amber-50 text-amber-950'">
             <strong>{{ t(result.corrections[index]?.correct ? 'courses.right' : 'courses.wrong') }}</strong>
             — {{ isolateMath(result.corrections[index]?.explanation ?? '') }}
           </p>
         </fieldset>
         <ErrorMessage :code="action.error.value" />
-        <p v-if="result" role="status" class="text-lg font-semibold">{{ t('courses.score', { score: result.score, total: result.total }) }}</p>
-        <button class="btn self-start" :disabled="action.busy.value">{{ t('courses.check') }}</button>
+        <div v-if="result" role="status" class="card flex flex-col gap-3 border-brand-200 bg-brand-50">
+          <p class="text-xl font-extrabold text-brand-900" dir="ltr">{{ t('courses.score', { score: result.score, total: result.total }) }}</p>
+          <ProgressBar :value="result.score" :max="result.total" :label="t('courses.score', { score: result.score, total: result.total })" />
+        </div>
+        <button class="btn self-start px-8" :disabled="action.busy.value">{{ t('courses.check') }}</button>
       </form>
 
+      <nav v-if="previous || next" class="mt-10 flex flex-wrap justify-between gap-3 border-t border-slate-200 pt-6">
+        <RouterLink v-if="previous" :to="`/lessons/${previous.id}`" class="btn-light">
+          <span class="rotate-180 rtl:rotate-0"><AppIcon name="arrow" class="size-4" /></span>{{ t('courses.previousLesson') }}
+        </RouterLink>
+        <span v-else />
+        <RouterLink v-if="next" :to="`/lessons/${next.id}`" class="btn">
+          {{ t('courses.nextLesson') }}<span class="rtl:rotate-180"><AppIcon name="arrow" class="size-4" /></span>
+        </RouterLink>
+      </nav>
+
       <section v-if="auth.user?.role === 'student' || auth.user?.role === 'parent'" class="mt-10 border-t border-slate-200 pt-4">
-        <p v-if="sent" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('reports.sent') }}</p>
-        <button v-else-if="!reporting" type="button" class="text-sm text-slate-600 underline" data-test="report" @click="reporting = true">
+        <p v-if="sent" role="status" class="rounded-xl bg-emerald-50 p-3">{{ t('reports.sent') }}</p>
+        <button v-else-if="!reporting" type="button" class="min-h-11 text-sm text-slate-600 underline" data-test="report" @click="reporting = true">
           {{ t('reports.report') }}
         </button>
         <form v-else class="flex flex-col gap-2" data-test="report-form" @submit.prevent="sendReport">
