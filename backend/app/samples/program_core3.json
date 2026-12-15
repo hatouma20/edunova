@@ -85220,5 +85220,1188 @@
     "def aire_rectangle(l, h): return l * h ; aire_rectangle(5, 3) = 15. Barème : définition (3), appel (3)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "السرد: الراوي والشخصيات والفضاء",
+  "d": "تحليل نص قصصي.",
+  "lessons": [
+   [
+    "عناصر السرد",
+    "النص السردي يقوم على راوٍ يروي أحداثًا تقع لشخصيات في زمان ومكان. نميز بين الراوي (من يحكي) والمؤلف (من يكتب). وللأحداث بداية وعقدة ونهاية.",
+    [
+     [
+      "الراوي هو:",
+      [
+       "من يحكي الأحداث",
+       "من يطبع الكتاب",
+       "من يقرأ"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "للقصة:",
+      [
+       "بداية وعقدة ونهاية",
+       "عنوان فقط",
+       "صورة فقط"
+      ],
+      0,
+      "بناء."
+     ]
+    ]
+   ],
+   [
+    "الشخصيات والفضاء",
+    "الشخصية الرئيسة تدور حولها الأحداث، والثانوية تسندها. الفضاء مكان الأحداث وزمانها. نتتبع كيف يؤثر الفضاء في الشخصيات ونستدل على طبائعها من أفعالها وأقوالها.",
+    [
+     [
+      "الشخصية الرئيسة:",
+      [
+       "تدور حولها الأحداث",
+       "لا دور لها",
+       "الراوي دائمًا"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "نعرف طبع الشخصية من:",
+      [
+       "أفعالها وأقوالها",
+       "اسمها فقط",
+       "لون ثيابها فقط"
+      ],
+      0,
+      "منهج."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العقدة:",
+     [
+      "ذروة المشكلة",
+      "الخاتمة",
+      "المقدمة"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الفضاء الروائي:",
+     [
+      "المكان والزمان",
+      "الشخصيات",
+      "الكاتب"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "لخص قصة قصيرة قرأتها محددًا الراوي والشخصيات والعقدة.",
+    "ثلاثة عناصر واضحة. التنقيط: كل عنصر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le texte argumentatif : réfutation et concession",
+  "d": "Nuancer son argumentation.",
+  "lessons": [
+   [
+    "La réfutation",
+    "Réfuter c'est montrer qu'un argument adverse est faux ou insuffisant. On le présente puis on le conteste avec un contre-argument et un exemple : On dit que le sport est dangereux, pourtant il améliore la santé.",
+    [
+     [
+      "Réfuter c'est :",
+      [
+       "contester un argument adverse",
+       "répéter la thèse",
+       "conclure"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Un connecteur de réfutation :",
+      [
+       "pourtant",
+       "ainsi",
+       "car"
+      ],
+      0,
+      "opposition."
+     ]
+    ]
+   ],
+   [
+    "La concession",
+    "Concéder c'est reconnaître une part de vérité dans l'argument adverse avant de maintenir sa thèse : Certes, le téléphone distrait, mais il aide aussi à apprendre. Connecteurs : certes… mais, bien que, même si.",
+    [
+     [
+      "« Certes… mais » exprime :",
+      [
+       "la concession",
+       "la cause",
+       "le temps"
+      ],
+      0,
+      "valeur."
+     ],
+     [
+      "La concession rend l'argumentation :",
+      [
+       "plus nuancée",
+       "plus agressive",
+       "inutile"
+      ],
+      0,
+      "effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Bien que » est suivi de :",
+     [
+      "subjonctif",
+      "futur",
+      "impératif"
+     ],
+     0,
+     "grammaire."
+    ],
+    [
+     "Un contre-argument :",
+     [
+      "répond à l'adversaire",
+      "répète la thèse",
+      "n'existe pas"
+     ],
+     0,
+     "rôle."
+    ]
+   ],
+   [
+    "Rédige un paragraphe sur « Les réseaux sociaux » avec une concession et une réfutation.",
+    "Concession, réfutation, thèse maintenue. Barème : concession (2), réfutation (2), thèse (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "g": "en",
+  "t": "Giving and defending an opinion",
+  "d": "Argue clearly with reasons.",
+  "lessons": [
+   [
+    "Opinion phrases",
+    "To give an opinion: In my opinion..., I believe that..., I think that... To agree: I agree with you. To disagree: I'm afraid I don't agree because... To add: Moreover..., Besides...",
+    [
+     [
+      "To give an opinion:",
+      [
+       "In my opinion",
+       "By the way",
+       "Never mind"
+      ],
+      0,
+      "function."
+     ],
+     [
+      "To disagree politely:",
+      [
+       "I'm afraid I don't agree",
+       "That's silly",
+       "No way"
+      ],
+      0,
+      "register."
+     ]
+    ]
+   ],
+   [
+    "Supporting arguments",
+    "Give a reason (because), an example (for instance) and a result (so, therefore). Example: I believe that sport is important because it keeps us healthy. For instance, running improves the heart.",
+    [
+     [
+      "To give an example:",
+      [
+       "for instance",
+       "however",
+       "unless"
+      ],
+      0,
+      "connector."
+     ],
+     [
+      "A reason is introduced by:",
+      [
+       "because",
+       "although",
+       "unless"
+      ],
+      0,
+      "connector."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "\"Moreover\" is used to:",
+     [
+      "add an idea",
+      "contrast",
+      "conclude"
+     ],
+     0,
+     "function."
+    ],
+    [
+     "A balanced argument includes:",
+     [
+      "a reason and an example",
+      "only an insult",
+      "nothing"
+     ],
+     0,
+     "structure."
+    ]
+   ],
+   [
+    "Write a paragraph defending your opinion on 'Students should wear a uniform'.",
+    "Opinion, reason, example, conclusion. Marking: structure (3), language (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les suites numériques : généralités",
+  "d": "Définir une suite et étudier son sens de variation.",
+  "lessons": [
+   [
+    "Définitions",
+    "Une suite (uₙ) associe à chaque entier n un réel uₙ. Elle peut être définie par une formule explicite uₙ = f(n), par exemple uₙ = 2n + 1, ou par récurrence uₙ₊₁ = uₙ + 3 avec u₀ donné.",
+    [
+     [
+      "uₙ = 2n + 1 : u₃ =",
+      [
+       "7",
+       "6",
+       "5"
+      ],
+      0,
+      "⁦2 × 3 + 1⁩."
+     ],
+     [
+      "u₀ = 1, uₙ₊₁ = uₙ + 3 : u₂ =",
+      [
+       "7",
+       "4",
+       "5"
+      ],
+      0,
+      "⁦1 + 3 + 3⁩."
+     ]
+    ]
+   ],
+   [
+    "Sens de variation",
+    "Une suite est croissante si uₙ₊₁ − uₙ ≥ 0 pour tout n, décroissante si ≤ 0. Pour uₙ = 3n − 2 : uₙ₊₁ − uₙ = 3 > 0, donc la suite est croissante.",
+    [
+     [
+      "uₙ = 3n − 2 est :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "différence 3."
+     ],
+     [
+      "uₙ = 5 − 2n est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "différence −2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "u₀ = 2, uₙ₊₁ = 2uₙ : u₃ =",
+     [
+      "16",
+      "8",
+      "12"
+     ],
+     0,
+     "⁦2 × 2 × 2 × 2⁩."
+    ],
+    [
+     "Une suite constante :",
+     [
+      "uₙ₊₁ = uₙ",
+      "uₙ₊₁ > uₙ",
+      "uₙ₊₁ < uₙ"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Étudie le sens de variation de uₙ = n² − 4n pour n ≥ 2.",
+    "uₙ₊₁ − uₙ = 2n − 3 > 0 pour n ≥ 2 : croissante. Barème : différence (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le travail et la puissance mécanique",
+  "d": "Calculer travail, puissance et rendement simple.",
+  "lessons": [
+   [
+    "Travail et puissance",
+    "Le travail d'une force constante W = F × d (en joules) quand la force est dans le sens du déplacement. La puissance P = W ÷ t (en watts). Soulever 10 kg de 2 m (g = 10) demande W = 200 J.",
+    [
+     [
+      "W = F d : F = 50 N, d = 4 m :",
+      [
+       "200 J",
+       "54 J",
+       "12 J"
+      ],
+      0,
+      "⁦50 × 4⁩."
+     ],
+     [
+      "P = W ÷ t : W = 600 J, t = 30 s :",
+      [
+       "20 W",
+       "180 W",
+       "630 W"
+      ],
+      0,
+      "⁦600 ÷ 30⁩."
+     ]
+    ]
+   ],
+   [
+    "Machines simples",
+    "Le levier, la poulie et le plan incliné réduisent la force à exercer mais ne réduisent pas le travail (conservation de l'énergie). On gagne en force ce qu'on perd en distance.",
+    [
+     [
+      "Un levier permet de :",
+      [
+       "réduire la force à exercer",
+       "supprimer le travail",
+       "créer de l'énergie"
+      ],
+      0,
+      "avantage."
+     ],
+     [
+      "Le travail avec une machine simple :",
+      [
+       "reste le même (sans frottements)",
+       "devient nul",
+       "double toujours"
+      ],
+      0,
+      "conservation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'unité de la puissance :",
+     [
+      "watt",
+      "joule",
+      "newton"
+     ],
+     0,
+     "SI."
+    ],
+    [
+     "1 kW =",
+     [
+      "1000 W",
+      "100 W",
+      "10 W"
+     ],
+     0,
+     "préfixe."
+    ]
+   ],
+   [
+    "Une grue soulève une charge de 500 kg à 6 m en 20 s (g = 10). Calcule le travail et la puissance.",
+    "W = 30 000 J ; P = 1 500 W. Barème : travail (3), puissance (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "fr",
+  "t": "La respiration cellulaire et les échanges gazeux",
+  "d": "Lier respiration pulmonaire et énergie cellulaire.",
+  "lessons": [
+   [
+    "Les échanges gazeux",
+    "Dans les alvéoles pulmonaires, le dioxygène passe de l'air vers le sang et le dioxyde de carbone du sang vers l'air. La surface d'échange est très grande et très mince, ce qui facilite la diffusion.",
+    [
+     [
+      "Les échanges ont lieu dans :",
+      [
+       "les alvéoles",
+       "la trachée",
+       "le larynx"
+      ],
+      0,
+      "lieu."
+     ],
+     [
+      "Le O₂ passe :",
+      [
+       "de l'air vers le sang",
+       "du sang vers l'air",
+       "aucun passage"
+      ],
+      0,
+      "sens."
+     ]
+    ]
+   ],
+   [
+    "La respiration cellulaire",
+    "Dans les cellules, le glucose et le dioxygène produisent de l'énergie (ATP), du CO₂ et de l'eau. Le sang apporte le O₂ et le glucose ; il évacue le CO₂.",
+    [
+     [
+      "La cellule produit :",
+      [
+       "de l'énergie (ATP)",
+       "du verre",
+       "de l'azote seul"
+      ],
+      0,
+      "résultat."
+     ],
+     [
+      "Le sang évacue :",
+      [
+       "le CO₂",
+       "le glucose",
+       "le O₂"
+      ],
+      0,
+      "transport."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une alvéole est :",
+     [
+      "un sac à paroi mince",
+      "un os",
+      "un nerf"
+     ],
+     0,
+     "structure."
+    ],
+    [
+     "À l'effort la fréquence respiratoire :",
+     [
+      "augmente",
+      "diminue",
+      "ne change pas"
+     ],
+     0,
+     "adaptation."
+    ]
+   ],
+   [
+    "Explique pourquoi la respiration pulmonaire et la respiration cellulaire sont liées.",
+    "Les poumons apportent O₂ ; les cellules l'utilisent et produisent CO₂ évacué. Barème : lien (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "g": "ar",
+  "t": "الجغرافيا: التحضر والمدن الكبرى",
+  "d": "نمو المدن ومشكلاتها.",
+  "lessons": [
+   [
+    "التحضر",
+    "التحضر ازدياد نسبة سكان المدن. يعيش اليوم أكثر من نصف سكان العالم في المدن. تنمو المدن بالهجرة من الريف وبالزيادة الطبيعية، ويظهر فيها العمران العشوائي والازدحام.",
+    [
+     [
+      "التحضر هو:",
+      [
+       "ازدياد نسبة سكان المدن",
+       "ازدياد الريف",
+       "هجرة المدن فقط"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "سبب نمو المدن:",
+      [
+       "الهجرة من الريف",
+       "الجفاف فقط",
+       "انعدام السكان"
+      ],
+      0,
+      "سبب."
+     ]
+    ]
+   ],
+   [
+    "المشكلات والحلول",
+    "من المشكلات: ازدحام المرور والتلوث والسكن غير اللائق. من الحلول: التخطيط العمراني والنقل العمومي والمساحات الخضراء وتنمية الأرياف للحد من الهجرة.",
+    [
+     [
+      "حل لازدحام المرور:",
+      [
+       "النقل العمومي",
+       "زيادة السيارات",
+       "ترك الطرق"
+      ],
+      0,
+      "حل."
+     ],
+     [
+      "للحد من الهجرة:",
+      [
+       "تنمية الأرياف",
+       "إغلاق المدارس",
+       "رفع الأسعار"
+      ],
+      0,
+      "حل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "من المدن الكبرى في تونس:",
+     [
+      "تونس وصفاقس وسوسة",
+      "الكاف فقط",
+      "لا مدن"
+     ],
+     0,
+     "أمثلة."
+    ],
+    [
+     "المساحات الخضراء:",
+     [
+      "تحسن جودة الحياة",
+      "تلوث",
+      "تعطل المرور"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اذكر مشكلتين تواجههما المدن الكبرى وحلًّا لكل منهما.",
+    "ازدحام ← نقل عمومي؛ سكن عشوائي ← تخطيط. التنقيط: مشكلة وحل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "التدين الصحيح: التوازن بين العبادة والعمل",
+  "d": "الوسطية في السلوك.",
+  "lessons": [
+   [
+    "التوازن",
+    "الإسلام دين التوازن: عبادة وعمل وراحة. قال النبي ﷺ: «إن لربك عليك حقًا ولنفسك عليك حقًا ولأهلك عليك حقًا فأعط كل ذي حق حقه». فلا غلو ولا تقصير.",
+    [
+     [
+      "الإسلام يدعو إلى:",
+      [
+       "التوازن",
+       "الإفراط",
+       "التفريط"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "الغلو:",
+      [
+       "مجاوزة الحد",
+       "الاعتدال",
+       "الصدق"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "أمثلة",
+    "يجمع المسلم بين الصلاة والدراسة وبين الواجب والراحة ويحسن إلى أسرته. ويتجنب التشدد في الدين كما يتجنب التهاون.",
+    [
+     [
+      "يجمع المسلم بين:",
+      [
+       "الدين والدنيا",
+       "الدنيا فقط",
+       "الدين فقط"
+      ],
+      0,
+      "توازن."
+     ],
+     [
+      "يتجنب:",
+      [
+       "التشدد والتهاون",
+       "الصلاة",
+       "العمل"
+      ],
+      0,
+      "وسطية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«أعط كل ذي حق حقه» تعني:",
+     [
+      "العدل بين الواجبات",
+      "ترك الواجبات",
+      "الاكتفاء بحق واحد"
+     ],
+     0,
+     "معنى."
+    ],
+    [
+     "الوسطية:",
+     [
+      "خير الأمور أوسطها",
+      "التطرف",
+      "الكسل"
+     ],
+     0,
+     "قاعدة."
+    ]
+   ],
+   [
+    "اشرح بمثال كيف توازن بين الدراسة والعبادة والراحة.",
+    "جدول يومي متوازن. التنقيط: المثال (3)، التفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "العدالة الاجتماعية وتكافؤ الفرص",
+  "d": "مفهوم العدالة وشروطها.",
+  "lessons": [
+   [
+    "العدالة الاجتماعية",
+    "العدالة الاجتماعية توزيع عادل للفرص والثروات بين أفراد المجتمع. تقوم على تكافؤ الفرص والمساواة أمام القانون وحماية الفئات الضعيفة.",
+    [
+     [
+      "العدالة الاجتماعية تعني:",
+      [
+       "توزيعًا عادلًا للفرص",
+       "الامتياز للأغنياء",
+       "الإقصاء"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "تكافؤ الفرص:",
+      [
+       "نفس الحظوظ للجميع",
+       "حظوظ للأقوياء",
+       "حظوظ بالوراثة فقط"
+      ],
+      0,
+      "مبدأ."
+     ]
+    ]
+   ],
+   [
+    "أدوات تحقيقها",
+    "تتحقق بالتعليم المجاني والتغطية الصحية والتشغيل والضرائب العادلة والتنمية الجهوية. وتحاسب الدولة على التمييز والفساد.",
+    [
+     [
+      "من أدوات العدالة:",
+      [
+       "التعليم والصحة للجميع",
+       "الفساد",
+       "التمييز"
+      ],
+      0,
+      "أداة."
+     ],
+     [
+      "الفساد:",
+      [
+       "يضرب العدالة",
+       "يدعمها",
+       "لا علاقة"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التنمية الجهوية تقلل:",
+     [
+      "الفوارق بين الجهات",
+      "السكان",
+      "الفرص"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "الضرائب العادلة:",
+     [
+      "تمول الخدمات العامة",
+      "تلغي التعليم",
+      "تنهي العمل"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اقترح ثلاث إجراءات لتحقيق تكافؤ الفرص بين تلاميذ المدينة والريف.",
+    "نقل مدرسي، تجهيز مدارس، منح. التنقيط: إجراء (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les revenus et le pouvoir d'achat",
+  "d": "Comprendre revenus, prix et pouvoir d'achat.",
+  "lessons": [
+   [
+    "Les revenus",
+    "Le revenu des ménages vient du travail (salaires), du capital (loyers, intérêts) et des prestations sociales (allocations). Le revenu disponible = revenu − impôts + prestations.",
+    [
+     [
+      "Un salaire est un revenu :",
+      [
+       "du travail",
+       "du capital",
+       "social uniquement"
+      ],
+      0,
+      "origine."
+     ],
+     [
+      "Un loyer perçu est un revenu :",
+      [
+       "du capital",
+       "du travail",
+       "social"
+      ],
+      0,
+      "origine."
+     ]
+    ]
+   ],
+   [
+    "Le pouvoir d'achat",
+    "Le pouvoir d'achat est la quantité de biens que l'on peut acheter avec son revenu. Il augmente si le revenu augmente plus vite que les prix. Si les prix augmentent de 5 % et le revenu de 3 %, le pouvoir d'achat baisse.",
+    [
+     [
+      "Prix +5 % et revenu +3 % :",
+      [
+       "le pouvoir d'achat baisse",
+       "il monte",
+       "il est stable"
+      ],
+      0,
+      "comparaison."
+     ],
+     [
+      "Le pouvoir d'achat dépend :",
+      [
+       "du revenu et des prix",
+       "de la couleur",
+       "de la météo"
+      ],
+      0,
+      "déterminants."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Revenu 1000, impôts 100, prestations 50 : disponible :",
+     [
+      "950",
+      "1150",
+      "850"
+     ],
+     0,
+     "⁦1000 − 100 + 50⁩."
+    ],
+    [
+     "L'inflation fait :",
+     [
+      "baisser le pouvoir d'achat",
+      "monter l'épargne seulement",
+      "baisser les prix"
+     ],
+     0,
+     "effet."
+    ]
+   ],
+   [
+    "Un ménage gagne 1200 dinars, paie 100 d'impôts et reçoit 40 d'allocations. Calcule son revenu disponible.",
+    "1200 − 100 + 40 = 1140. Barème : formule (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les capteurs et la mesure physique",
+  "d": "Choisir un capteur et lire ses caractéristiques.",
+  "lessons": [
+   [
+    "Types de capteurs",
+    "Un capteur convertit une grandeur physique (température, lumière, position) en signal électrique. Capteurs : thermistance (température), photorésistance (lumière), capteur inductif (présence de métal), codeur (position).",
+    [
+     [
+      "Une photorésistance mesure :",
+      [
+       "la lumière",
+       "la température",
+       "la masse"
+      ],
+      0,
+      "grandeur."
+     ],
+     [
+      "Un capteur délivre :",
+      [
+       "un signal électrique",
+       "du son seulement",
+       "de l'eau"
+      ],
+      0,
+      "sortie."
+     ]
+    ]
+   ],
+   [
+    "Caractéristiques",
+    "On choisit un capteur selon l'étendue de mesure, la précision, la sensibilité et la sortie (tout-ou-rien, analogique, numérique). Un détecteur de présence est tout-ou-rien ; un thermomètre électronique est analogique.",
+    [
+     [
+      "Un détecteur tout-ou-rien donne :",
+      [
+       "deux états",
+       "mille valeurs",
+       "aucune sortie"
+      ],
+      0,
+      "type."
+     ],
+     [
+      "Un thermomètre électronique est :",
+      [
+       "analogique",
+       "tout-ou-rien",
+       "un actionneur"
+      ],
+      0,
+      "type."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La précision indique :",
+     [
+      "l'erreur de mesure",
+      "le prix",
+      "la taille"
+     ],
+     0,
+     "définition."
+    ],
+    [
+     "Un capteur de fin de course est :",
+     [
+      "tout-ou-rien",
+      "analogique",
+      "numérique 16 bits"
+     ],
+     0,
+     "type."
+    ]
+   ],
+   [
+    "Propose le capteur adapté pour : (1) allumer une lampe à la tombée de la nuit ; (2) détecter une porte fermée.",
+    "Photorésistance ; capteur de position (contact). Barème : chaque choix (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les structures de données : tableaux et dictionnaires",
+  "d": "Stocker et chercher des données en Python.",
+  "lessons": [
+   [
+    "Les tableaux",
+    "Une liste Python contient des éléments ordonnés : notes = [12, 15, 9]. On parcourt avec for, on ajoute avec append, on trie avec sort. Elle est modifiable.",
+    [
+     [
+      "notes.append(10) :",
+      [
+       "ajoute à la fin",
+       "supprime",
+       "trie"
+      ],
+      0,
+      "méthode."
+     ],
+     [
+      "notes[0] vaut :",
+      [
+       "12",
+       "15",
+       "9"
+      ],
+      0,
+      "indice."
+     ]
+    ]
+   ],
+   [
+    "Les dictionnaires",
+    "Un dictionnaire associe une clé à une valeur : eleve = {'nom': 'Sami', 'age': 16}. On lit eleve['nom'] et on ajoute eleve['classe'] = '2A'. Les clés sont uniques.",
+    [
+     [
+      "eleve['nom'] :",
+      [
+       "'Sami'",
+       "16",
+       "'age'"
+      ],
+      0,
+      "lecture."
+     ],
+     [
+      "Les clés d'un dictionnaire sont :",
+      [
+       "uniques",
+       "toutes identiques",
+       "ordonnées par taille"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "len(notes) :",
+     [
+      "nombre d'éléments",
+      "somme",
+      "maximum"
+     ],
+     0,
+     "fonction."
+    ],
+    [
+     "Pour associer un nom à une note :",
+     [
+      "un dictionnaire",
+      "un entier",
+      "un booléen"
+     ],
+     0,
+     "choix."
+    ]
+   ],
+   [
+    "Écris en Python un dictionnaire de trois élèves et leurs notes, puis affiche la note de l'un d'eux.",
+    "Dictionnaire correct et accès par clé. Barème : dictionnaire (3), accès (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "La comptabilité de base : l'achat et la vente",
+  "d": "Enregistrer des opérations simples.",
+  "lessons": [
+   [
+    "Les achats",
+    "À chaque achat on enregistre une charge (compte d'achats) et la dette envers le fournisseur ou la sortie d'argent. Exemple : achat de marchandises 500 payé en espèces : on débite achats 500 et on crédite caisse 500.",
+    [
+     [
+      "Un achat est :",
+      [
+       "une charge",
+       "un produit",
+       "un capital"
+      ],
+      0,
+      "nature."
+     ],
+     [
+      "On crédite la caisse quand :",
+      [
+       "on paie en espèces",
+       "on encaisse",
+       "on vend"
+      ],
+      0,
+      "règle."
+     ]
+    ]
+   ],
+   [
+    "Les ventes",
+    "Une vente est un produit : on débite le client (ou la caisse) et on crédite les ventes. Résultat = produits − charges. Si ventes 800 et achats 500 alors résultat brut 300.",
+    [
+     [
+      "Ventes 800, achats 500 : résultat :",
+      [
+       "300",
+       "1300",
+       "400"
+      ],
+      0,
+      "⁦800 − 500⁩."
+     ],
+     [
+      "Une vente est :",
+      [
+       "un produit",
+       "une charge",
+       "une dette"
+      ],
+      0,
+      "nature."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Résultat = produits :",
+     [
+      "moins charges",
+      "plus charges",
+      "fois charges"
+     ],
+     0,
+     "formule."
+    ],
+    [
+     "Un client qui doit de l'argent :",
+     [
+      "est un débiteur",
+      "est un fournisseur",
+      "est un salarié"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Enregistre : (1) achat de 300 payé en espèces ; (2) vente de 450 encaissée en espèces. Calcule le résultat.",
+    "Achats 300 ; ventes 450 ; résultat 150. Barème : (1) 2 ; (2) 2 ; résultat 2."
+   ]
+  ]
  }
 ]
