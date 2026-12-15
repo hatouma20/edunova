@@ -22,7 +22,8 @@
     "games": "الألعاب",
     "reports": "البلاغات",
     "menu": "القائمة",
-    "dashboard": "لوحة المتابعة"
+    "dashboard": "لوحة المتابعة",
+    "unread": "{count} غير مقروءة"
   },
   "home": {
     "title": "EduNova: النجاح من السابعة أساسي إلى الباكالوريا",
@@ -334,7 +335,8 @@
     "showMore": "عرض المزيد",
     "newCourse": "درس جديد",
     "myCourses": "دروسي",
-    "information": "معلومات الدرس"
+    "information": "معلومات الدرس",
+    "search": "ابحث عن درس"
   },
   "assessments": {
     "answerPreview": "معاينة إجابتك",

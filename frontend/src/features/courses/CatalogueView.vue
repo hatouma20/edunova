@@ -14,7 +14,7 @@ import { useCatalog } from '../../stores/catalog'
 
 const { t } = useI18n()
 const { store, label, text, tracksOf } = useCatalog()
-const filters = reactive({ subject: '', level: '', track: '', language: '' })
+const filters = reactive({ subject: '', level: '', track: '', language: '', q: '' })
 const PAGE_SIZE = 24 // identique au serveur
 const page = ref(1)
 const { data, error, loading, reload } = useLoad(() => {
@@ -35,13 +35,21 @@ function go(next: number) {
 }
 
 function reset() {
-  Object.assign(filters, { subject: '', level: '', track: '', language: '' })
+  Object.assign(filters, { subject: '', level: '', track: '', language: '', q: '' })
   go(1)
 }
 </script>
 
 <template>
   <PageHeader :title="t('nav.courses')" :subtitle="t('courses.subtitle')" />
+  <form class="mb-4 flex gap-2" role="search" @submit.prevent="go(1)">
+    <label class="relative min-w-0 flex-1 sm:max-w-md">
+      <span class="sr-only">{{ t('courses.search') }}</span>
+      <span class="pointer-events-none absolute inset-y-0 start-3 grid place-items-center text-slate-400"><AppIcon name="search" class="size-4" /></span>
+      <input v-model="filters.q" type="search" maxlength="80" class="input w-full ps-9" :placeholder="t('courses.search')" />
+    </label>
+    <button class="btn-light">{{ t('admin.searchButton') }}</button>
+  </form>
   <div class="card mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
     <label v-for="[key, group] in ([['subject', 'subjects'], ['level', 'levels']] as const)" :key="key" class="field">
       {{ t(`teachers.${key}`) }}

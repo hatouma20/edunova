@@ -2,6 +2,7 @@
 import { computed, nextTick, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router'
+import { api } from '../api/client'
 import type { Role } from '../api/types'
 import AppIcon from '../components/AppIcon.vue'
 import LanguageSwitcher from '../components/LanguageSwitcher.vue'
@@ -14,6 +15,21 @@ const { t } = useI18n()
 const auth = useAuthStore()
 const router = useRouter()
 const route = useRoute()
+
+/** Pastille des notifications non lues, relue à chaque changement de page (rien en direct). */
+const unread = ref(0)
+async function refreshUnread() {
+  if (!auth.user || route.path === '/notifications') {
+    unread.value = 0
+    return
+  }
+  try {
+    unread.value = (await api<{ unread: number }>('GET', '/notifications')).unread
+  } catch {
+    unread.value = 0 // la pastille est un confort : une erreur ne doit rien bloquer
+  }
+}
+watch(() => [auth.user?.id, route.path], refreshUnread, { immediate: true })
 
 const common = [
   ['/notifications', 'notifications'],
@@ -106,6 +122,7 @@ async function logout() {
               active-class="bg-brand-50! text-brand-700!"
             >
               {{ t(`nav.${key}`) }}
+              <span v-if="key === 'notifications' && unread" class="ms-1 rounded-full bg-rose-600 px-1.5 py-0.5 text-xs font-bold text-white" dir="ltr" :aria-label="t('nav.unread', { count: unread })">{{ unread }}</span>
             </RouterLink>
           </nav>
         </div>

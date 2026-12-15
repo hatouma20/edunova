@@ -6,6 +6,7 @@ from sqlalchemy import or_, select
 from sqlalchemy.dialects.postgresql import insert
 
 from app.core.errors import ApiError
+from app.core.search import ESCAPE, contains
 from app.modules.booking.service import resolve_student
 from app.modules.courses import service
 from app.modules.courses.certificates import issue_certificate
@@ -35,6 +36,7 @@ def catalogue(
     level: str | None = None,
     track: str | None = None,
     language: str | None = None,
+    q: Annotated[str | None, Query(max_length=80)] = None,
     page: Annotated[int, Query(ge=1, le=10_000)] = 1,
 ) -> list[CourseOut]:
     filters = service.publicly_visible()
@@ -46,6 +48,14 @@ def catalogue(
         filters.append(or_(Course.track.is_(None), Course.track == track))
     if language:
         filters.append(Course.language == language)
+    if q and q.strip():
+        like = contains(q)
+        filters.append(
+            or_(
+                Course.title.ilike(like, escape=ESCAPE),
+                Course.description.ilike(like, escape=ESCAPE),
+            )
+        )
     return service.courses_out(db, *filters, page=page)
 
 

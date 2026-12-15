@@ -5,6 +5,7 @@ from fastapi import APIRouter, Depends, Query, Request
 from sqlalchemy import func, or_, select
 
 from app.core.errors import ApiError
+from app.core.search import ESCAPE, contains
 from app.modules.users import deletion, service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ADMIN_ROLES, User
@@ -34,13 +35,12 @@ def list_users(
     if role:
         query = query.where(User.role == role)
     if q and q.strip():
-        escaped = q.strip().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
-        like = f"%{escaped}%"
+        like = contains(q)
         query = query.where(
             or_(
-                User.full_name.ilike(like, escape="\\"),
-                User.email.ilike(like, escape="\\"),
-                User.username.ilike(like, escape="\\"),
+                User.full_name.ilike(like, escape=ESCAPE),
+                User.email.ilike(like, escape=ESCAPE),
+                User.username.ilike(like, escape=ESCAPE),
             )
         )
     total = db.scalar(select(func.count()).select_from(query.subquery())) or 0
