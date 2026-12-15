@@ -11,8 +11,9 @@ TRACK_SAMPLES = [sample for sample in SAMPLES if sample.get("track")]
 API = "/api/v1"
 
 
-def test_every_track_of_the_baccalaureate_has_a_starter_course() -> None:
-    assert {sample["track"] for sample in TRACK_SAMPLES} == set(LEVEL_TRACKS["s4"])
+def test_every_track_of_every_level_has_a_starter_course() -> None:
+    offered = {(sample["level"], sample["track"]) for sample in TRACK_SAMPLES}
+    assert offered == {(level, track) for level, tracks in LEVEL_TRACKS.items() for track in tracks}
     for sample in TRACK_SAMPLES:
         assert sample["subject"] in TRACK_PROGRAM[sample["track"]], sample["title"]
 

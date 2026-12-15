@@ -550,5 +550,925 @@
     "التفعيلة الواحدة، وتحرّر عدد التفاعيل والقافية الموحّدة. سلّم التنقيط: التعريف (2)، الفروق (2)، المثال (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les suites arithmétiques et géométriques",
+  "d": "Raison, terme général et croissance des deux grandes familles de suites.",
+  "lessons": [
+   [
+    "Les suites arithmétiques",
+    "Une suite est arithmétique de raison r si chaque terme s'obtient en ajoutant r au précédent : u(n+1) = u(n) + r. Le terme général est u(n) = u(0) + n × r.",
+    [
+     [
+      "Suite arithmétique avec u(0) = 3 et r = 2 : u(5) vaut",
+      [
+       "13",
+       "11",
+       "15"
+      ],
+      0,
+      "3 + 5 × 2 = 13."
+     ],
+     [
+      "Si la différence u(n+1) − u(n) est constante, la suite est :",
+      [
+       "arithmétique",
+       "géométrique",
+       "impossible à classer"
+      ],
+      0,
+      "Cette différence est la raison."
+     ]
+    ]
+   ],
+   [
+    "Les suites géométriques",
+    "Une suite est géométrique de raison q si chaque terme s'obtient en multipliant le précédent par q : u(n+1) = q × u(n). Le terme général est u(n) = u(0) × q^n.",
+    [
+     [
+      "Suite géométrique avec u(0) = 2 et q = 3 : u(3) vaut",
+      [
+       "54",
+       "18",
+       "8"
+      ],
+      0,
+      "2 × 3 × 3 × 3 = 54."
+     ],
+     [
+      "Avec u(0) > 0 et une raison q = 1/2, les termes :",
+      [
+       "décroissent",
+       "croissent",
+       "restent égaux"
+      ],
+      0,
+      "On multiplie par un nombre plus petit que 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Reconnaître une suite",
+   "Calculez sans calculatrice.",
+   [
+    [
+     "Suite arithmétique de premier terme 5 et de raison −2 : u(3) vaut",
+     [
+      "−1",
+      "1",
+      "11"
+     ],
+     0,
+     "5 − 2 − 2 − 2 = −1."
+    ],
+    [
+     "Suite géométrique avec u(0) = 1 et q = 2 : u(4) vaut",
+     [
+      "16",
+      "8",
+      "32"
+     ],
+     0,
+     "2 puissance 4."
+    ]
+   ],
+   [
+    "Un capital de 1 000 DT augmente de 10 % par an. Montrez que les capitaux annuels forment une suite géométrique et calculez le capital après 2 ans.",
+    "u(n+1) = 1,1 × u(n) : raison 1,1 ; u(2) = 1 000 × 1,21 = 1 210 DT. Barème : raison (2), formule (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les solutions aqueuses : concentration molaire",
+  "d": "Quantité de matière, concentration et dilution.",
+  "lessons": [
+   [
+    "La concentration molaire",
+    "La concentration molaire d'un soluté est C = n / V, avec n en moles et V en litres ; elle s'exprime en mol/L. La quantité de matière se calcule par n = m / M, où M est la masse molaire.",
+    [
+     [
+      "0,2 mol de soluté dans 0,5 L de solution : C vaut",
+      [
+       "0,4 mol/L",
+       "0,1 mol/L",
+       "2 mol/L"
+      ],
+      0,
+      "0,2 / 0,5 = 0,4."
+     ],
+     [
+      "18 g d'eau (M = 18 g/mol) correspondent à :",
+      [
+       "1 mol",
+       "18 mol",
+       "0,1 mol"
+      ],
+      0,
+      "n = 18 / 18."
+     ]
+    ]
+   ],
+   [
+    "La dilution",
+    "Diluer, c'est ajouter du solvant : la quantité de soluté ne change pas, donc C1 × V1 = C2 × V2.",
+    [
+     [
+      "On dilue dix fois une solution. Sa concentration est :",
+      [
+       "divisée par 10",
+       "multipliée par 10",
+       "inchangée"
+      ],
+      0,
+      "Le volume est multiplié par 10."
+     ],
+     [
+      "Pendant une dilution, ce qui se conserve est :",
+      [
+       "la quantité de soluté",
+       "le volume",
+       "la concentration"
+      ],
+      0,
+      "On n'ajoute que du solvant."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Préparer des solutions",
+   "Masses molaires : Na = 23 g/mol, Cl = 35,5 g/mol.",
+   [
+    [
+     "On dissout 5,85 g de NaCl (M = 58,5 g/mol) pour obtenir 0,5 L. C vaut",
+     [
+      "0,2 mol/L",
+      "0,1 mol/L",
+      "2 mol/L"
+     ],
+     0,
+     "n = 0,1 mol, puis C = 0,1 / 0,5."
+    ],
+    [
+     "On prélève 20 mL d'une solution à 1 mol/L et on complète à 100 mL. La nouvelle concentration est :",
+     [
+      "0,2 mol/L",
+      "5 mol/L",
+      "0,5 mol/L"
+     ],
+     0,
+     "1 × 20 / 100."
+    ]
+   ],
+   [
+    "Décrivez la préparation de 100 mL d'une solution à 0,1 mol/L à partir d'une solution à 1 mol/L.",
+    "Prélever 10 mL de solution mère à la pipette jaugée, les verser dans une fiole jaugée de 100 mL, compléter à l'eau distillée jusqu'au trait de jauge et agiter. Barème : volume calculé (2), matériel (2), protocole (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le bilan comptable",
+  "d": "Actif, passif et équilibre du bilan d'une entreprise.",
+  "lessons": [
+   [
+    "L'actif et le passif",
+    "Le bilan est une photographie du patrimoine de l'entreprise à une date donnée. L'actif regroupe ce qu'elle possède (immobilisations, stocks, créances, trésorerie) ; le passif regroupe ses ressources (capitaux propres et dettes).",
+    [
+     [
+      "Un stock de marchandises figure :",
+      [
+       "à l'actif",
+       "au passif",
+       "hors bilan"
+      ],
+      0,
+      "C'est un bien possédé."
+     ],
+     [
+      "Un emprunt bancaire figure :",
+      [
+       "au passif",
+       "à l'actif",
+       "dans les stocks"
+      ],
+      0,
+      "C'est une dette."
+     ]
+    ]
+   ],
+   [
+    "L'équilibre du bilan",
+    "Le total de l'actif est toujours égal au total du passif. Les capitaux propres sont égaux à l'actif moins les dettes.",
+    [
+     [
+      "Actif de 50 000 DT et dettes de 20 000 DT : les capitaux propres valent",
+      [
+       "30 000 DT",
+       "70 000 DT",
+       "20 000 DT"
+      ],
+      0,
+      "50 000 − 20 000."
+     ],
+     [
+      "Le total de l'actif est :",
+      [
+       "égal au total du passif",
+       "supérieur au passif",
+       "inférieur au passif"
+      ],
+      0,
+      "C'est le principe d'équilibre du bilan."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Lire un bilan",
+   "Tous les montants sont en dinars.",
+   [
+    [
+     "Matériel 12 000, stocks 8 000, banque 5 000 : le total de l'actif est",
+     [
+      "25 000",
+      "20 000",
+      "13 000"
+     ],
+     0,
+     "12 000 + 8 000 + 5 000."
+    ],
+    [
+     "Capital 18 000 et dettes 7 000 : le total du passif est",
+     [
+      "25 000",
+      "11 000",
+      "18 000"
+     ],
+     0,
+     "18 000 + 7 000."
+    ]
+   ],
+   [
+    "Dressez le bilan d'une entreprise : local 40 000, stocks 10 000 et banque 5 000 à l'actif ; capital 35 000 et emprunt 20 000 au passif. Vérifiez l'équilibre.",
+    "Actif 55 000 = passif 55 000. Barème : classement des éléments (2), totaux (2), vérification de l'équilibre (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les liaisons mécaniques",
+  "d": "Degrés de liberté, pivot, glissière et encastrement.",
+  "lessons": [
+   [
+    "Les degrés de liberté",
+    "Un solide libre dans l'espace peut effectuer six mouvements indépendants : trois translations et trois rotations. Une liaison mécanique supprime certains de ces mouvements.",
+    [
+     [
+      "Un solide libre possède :",
+      [
+       "6 degrés de liberté",
+       "3 degrés de liberté",
+       "1 degré de liberté"
+      ],
+      0,
+      "Trois translations et trois rotations."
+     ],
+     [
+      "Une liaison mécanique a pour effet de :",
+      [
+       "supprimer des mouvements",
+       "produire de l'énergie",
+       "augmenter la masse"
+      ],
+      0,
+      "Elle limite les mouvements possibles."
+     ]
+    ]
+   ],
+   [
+    "Pivot et glissière",
+    "La liaison pivot n'autorise qu'une rotation autour d'un axe ; la liaison glissière n'autorise qu'une translation dans une direction. Chacune laisse un seul degré de liberté.",
+    [
+     [
+      "Une liaison pivot autorise :",
+      [
+       "une rotation",
+       "une translation",
+       "aucun mouvement"
+      ],
+      0,
+      "Autour d'un axe."
+     ],
+     [
+      "Un tiroir qui coulisse dans ses rails est une liaison :",
+      [
+       "glissière",
+       "pivot",
+       "encastrement"
+      ],
+      0,
+      "Translation dans une direction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Identifier des liaisons",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une porte qui tourne sur ses gonds réalise une liaison :",
+     [
+      "pivot",
+      "glissière",
+      "encastrement"
+     ],
+     0,
+     "Une seule rotation."
+    ],
+    [
+     "Une liaison encastrement laisse :",
+     [
+      "0 degré de liberté",
+      "1 degré de liberté",
+      "6 degrés de liberté"
+     ],
+     0,
+     "Les deux pièces sont solidaires."
+    ]
+   ],
+   [
+    "Citez un objet qui contient une liaison pivot et un objet qui contient une liaison glissière, et justifiez chaque choix.",
+    "Exemples : roue de vélo (pivot), tiroir (glissière). Barème : un exemple correct (2 + 2), justifications (1 + 1)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les tableaux à une dimension",
+  "d": "Cases, indices, parcours, somme et maximum.",
+  "lessons": [
+   [
+    "Déclarer et parcourir un tableau",
+    "Un tableau regroupe n valeurs du même type, repérées par un indice. T[i] désigne la case d'indice i. On parcourt un tableau avec une boucle Pour.",
+    [
+     [
+      "Dans un tableau T de 5 cases indexées de 1 à 5, T[3] est :",
+      [
+       "la troisième case",
+       "la quatrième case",
+       "la dernière case"
+      ],
+      0,
+      "L'indice donne la position."
+     ],
+     [
+      "Pour parcourir toutes les cases, on utilise :",
+      [
+       "une boucle Pour",
+       "une seule affectation",
+       "une condition seule"
+      ],
+      0,
+      "L'indice varie de 1 à n."
+     ]
+    ]
+   ],
+   [
+    "Calculs sur un tableau",
+    "Pour la somme, on ajoute chaque case à un total initialisé à 0. Pour le maximum, on garde la plus grande valeur rencontrée.",
+    [
+     [
+      "Avant de calculer une somme, le total est initialisé à :",
+      [
+       "0",
+       "1",
+       "la dernière case"
+      ],
+      0,
+      "Élément neutre de l'addition."
+     ],
+     [
+      "Le maximum de [4, 9, 2] est :",
+      [
+       "9",
+       "4",
+       "2"
+      ],
+      0,
+      "La plus grande valeur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Manipuler un tableau",
+   "Les indices commencent à 1.",
+   [
+    [
+     "T = [3, 5, 8] : la somme des cases vaut",
+     [
+      "16",
+      "15",
+      "8"
+     ],
+     0,
+     "3 + 5 + 8."
+    ],
+    [
+     "T = [2, 4, 6] puis T[2] ← 10. Le tableau devient :",
+     [
+      "[2, 10, 6]",
+      "[10, 4, 6]",
+      "[2, 4, 10]"
+     ],
+     0,
+     "On remplace la deuxième case."
+    ]
+   ],
+   [
+    "Écrivez l'algorithme qui calcule la moyenne des n valeurs d'un tableau T.",
+    "Boucle Pour i de 1 à n avec cumul dans S, puis division S / n et affichage. Barème : cumul (2), division (2), affichage (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "f": "letters",
+  "g": "fr",
+  "t": "Le narrateur et le point de vue",
+  "d": "Qui raconte, et d'où voit-on l'histoire ?",
+  "lessons": [
+   [
+    "Qui raconte ?",
+    "Le narrateur est la voix qui raconte l'histoire ; il ne faut pas le confondre avec l'auteur. Il peut être un personnage (récit à la première personne) ou rester extérieur à l'histoire (récit à la troisième personne).",
+    [
+     [
+      "Un récit à la première personne est raconté par :",
+      [
+       "un personnage-narrateur",
+       "toujours l'auteur",
+       "un narrateur absent"
+      ],
+      0,
+      "Le narrateur dit « je »."
+     ],
+     [
+      "L'auteur et le narrateur sont :",
+      [
+       "deux instances à distinguer",
+       "toujours identiques",
+       "sans importance"
+      ],
+      0,
+      "L'un écrit, l'autre raconte."
+     ]
+    ]
+   ],
+   [
+    "Le point de vue",
+    "Le point de vue (ou focalisation) est la perspective d'où l'on perçoit l'histoire : zéro quand le narrateur sait tout, interne quand on voit à travers un personnage, externe quand on ne perçoit que les gestes et les paroles.",
+    [
+     [
+      "Quand le narrateur sait tout des personnages, la focalisation est :",
+      [
+       "zéro",
+       "interne",
+       "externe"
+      ],
+      0,
+      "Narrateur omniscient."
+     ],
+     [
+      "Quand on ne perçoit que les gestes et les paroles, elle est :",
+      [
+       "externe",
+       "interne",
+       "zéro"
+      ],
+      0,
+      "Le lecteur observe de l'extérieur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Analyser un récit",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« Je pris la lettre d'une main tremblante. » Ce récit est à la :",
+     [
+      "première personne",
+      "troisième personne",
+      "deuxième personne"
+     ],
+     0,
+     "Le narrateur dit « je »."
+    ],
+    [
+     "Une focalisation interne nous fait voir les faits :",
+     [
+      "à travers un personnage",
+      "de façon omnisciente",
+      "sans aucun regard"
+     ],
+     0,
+     "On partage sa perception."
+    ]
+   ],
+   [
+    "Racontez en trois phrases un petit événement de votre choix, d'abord en focalisation interne, puis en focalisation externe.",
+    "Interne : pensées et sensations du personnage ; externe : seulement gestes et paroles observables. Barème : version interne (3), version externe (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "f": "letters",
+  "g": "ar",
+  "t": "الجملة الاسمية: المبتدأ والخبر",
+  "d": "تعريف الجملة الاسمية وأنواع الخبر.",
+  "lessons": [
+   [
+    "الجملة الاسمية",
+    "تبدأ الجملة الاسمية باسم، وتتكوّن من مبتدأ وخبر، وكلاهما مرفوع. مثال: العلمُ نورٌ.",
+    [
+     [
+      "المبتدأ في «العلمُ نورٌ» هو:",
+      [
+       "العلمُ",
+       "نورٌ",
+       "لا يوجد مبتدأ"
+      ],
+      0,
+      "المبتدأ هو الاسم الذي بدأت به الجملة."
+     ],
+     [
+      "حكم المبتدأ والخبر من حيث الإعراب:",
+      [
+       "الرفع",
+       "النصب",
+       "الجر"
+      ],
+      0,
+      "كلاهما مرفوع."
+     ]
+    ]
+   ],
+   [
+    "أنواع الخبر",
+    "يكون الخبر مفردًا مثل: نورٌ، أو جملة مثل: العلمُ ينفعُ صاحبَه، أو شبه جملة مثل: العلمُ في الصدورِ.",
+    [
+     [
+      "الخبر في «الطالبُ يجتهدُ» جملة:",
+      [
+       "فعلية",
+       "اسمية",
+       "شرطية"
+      ],
+      0,
+      "«يجتهدُ» فعل مضارع مع فاعله المستتر."
+     ],
+     [
+      "«الكتابُ على المكتبِ»، الخبر فيها:",
+      [
+       "شبه جملة",
+       "مفرد",
+       "جملة فعلية"
+      ],
+      0,
+      "جارّ ومجرور."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "تطبيقات على الجملة الاسمية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "في «الصدقُ منجاةٌ»، كلمة «الصدقُ» هي:",
+     [
+      "مبتدأ",
+      "خبر",
+      "فاعل"
+     ],
+     0,
+     "بدأت بها الجملة الاسمية."
+    ],
+    [
+     "في «الحديقةُ واسعةٌ»، الخبر هو:",
+     [
+      "واسعةٌ",
+      "الحديقةُ",
+      "لا يوجد خبر"
+     ],
+     0,
+     "هي التي تُتمّ المعنى."
+    ]
+   ],
+   [
+    "كوّن ثلاث جمل اسمية: خبر الأولى مفرد، وخبر الثانية جملة، وخبر الثالثة شبه جملة، ثم بيّن المبتدأ والخبر في كل جملة.",
+    "تُقبل كل جملة صحيحة تحقّق الشرط. سلّم التنقيط: كل جملة مع تحديد المبتدأ والخبر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "Mouvement et référentiel",
+  "d": "Référentiel, trajectoire et vitesse moyenne.",
+  "lessons": [
+   [
+    "Le référentiel",
+    "Le mouvement d'un objet dépend du référentiel choisi : un passager est immobile par rapport au train, mais en mouvement par rapport au quai.",
+    [
+     [
+      "Un passager assis dans un train en marche est immobile par rapport :",
+      [
+       "au train",
+       "au quai",
+       "à aucun référentiel"
+      ],
+      0,
+      "Il ne change pas de place dans le train."
+     ],
+     [
+      "Pour décrire un mouvement, il faut d'abord choisir :",
+      [
+       "un référentiel",
+       "une couleur",
+       "une masse"
+      ],
+      0,
+      "Le mouvement est relatif."
+     ]
+    ]
+   ],
+   [
+    "Trajectoire et vitesse",
+    "La trajectoire est l'ensemble des positions successives d'un objet. Elle est rectiligne si c'est une droite et circulaire si c'est un cercle. La vitesse moyenne est v = d / t.",
+    [
+     [
+      "Un mobile parcourt 120 km en 2 h. Sa vitesse moyenne est :",
+      [
+       "60 km/h",
+       "240 km/h",
+       "122 km/h"
+      ],
+      0,
+      "120 / 2."
+     ],
+     [
+      "Une trajectoire en ligne droite correspond à un mouvement :",
+      [
+       "rectiligne",
+       "circulaire",
+       "immobile"
+      ],
+      0,
+      "C'est la définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Décrire un mouvement",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Dans le référentiel terrestre, la trajectoire de la Lune est à peu près :",
+     [
+      "circulaire",
+      "rectiligne",
+      "immobile"
+     ],
+     0,
+     "Elle tourne autour de la Terre."
+    ],
+    [
+     "36 km/h valent :",
+     [
+      "10 m/s",
+      "36 m/s",
+      "3,6 m/s"
+     ],
+     0,
+     "On divise par 3,6."
+    ]
+   ],
+   [
+    "Un cycliste roule à vitesse constante et parcourt 15 km en 45 minutes. Calculez sa vitesse en km/h en détaillant.",
+    "45 min = 0,75 h ; v = 15 / 0,75 = 20 km/h. Barème : conversion (2), formule (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Les documents commerciaux",
+  "d": "Bon de commande, bon de livraison et facture.",
+  "lessons": [
+   [
+    "De la commande à la facture",
+    "Le bon de commande est établi par l'acheteur. Le bon de livraison accompagne les marchandises. La facture est établie par le vendeur et réclame le paiement.",
+    [
+     [
+      "Qui établit la facture ?",
+      [
+       "le vendeur",
+       "l'acheteur",
+       "la banque"
+      ],
+      0,
+      "Elle demande le paiement."
+     ],
+     [
+      "Le document qui accompagne la marchandise est :",
+      [
+       "le bon de livraison",
+       "le bon de commande",
+       "le chèque"
+      ],
+      0,
+      "Il prouve la livraison."
+     ]
+    ]
+   ],
+   [
+    "Calculer une facture",
+    "Montant hors taxe (HT) = quantité × prix unitaire. TVA = HT × taux. Net à payer (TTC) = HT + TVA.",
+    [
+     [
+      "10 articles à 5 DT : le montant HT est",
+      [
+       "50 DT",
+       "15 DT",
+       "5 DT"
+      ],
+      0,
+      "10 × 5."
+     ],
+     [
+      "HT de 100 DT et TVA à 19 % : la TVA vaut",
+      [
+       "19 DT",
+       "119 DT",
+       "1,9 DT"
+      ],
+      0,
+      "100 × 0,19."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Établir des documents",
+   "Taux de TVA : 19 %.",
+   [
+    [
+     "HT de 200 DT, TVA à 19 % : le TTC est",
+     [
+      "238 DT",
+      "219 DT",
+      "200 DT"
+     ],
+     0,
+     "200 + 38."
+    ],
+    [
+     "Le bon de commande est établi par :",
+     [
+      "l'acheteur",
+      "le vendeur",
+      "l'État"
+     ],
+     0,
+     "Il exprime la demande de l'acheteur."
+    ]
+   ],
+   [
+    "Établissez la facture de 4 articles à 25 DT l'unité avec une TVA de 19 %.",
+    "HT = 100 DT ; TVA = 19 DT ; TTC = 119 DT. Barème : HT (2), TVA (2), TTC (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "Le codage binaire",
+  "d": "Bits, octets et conversions entre binaire et décimal.",
+  "lessons": [
+   [
+    "Le système binaire",
+    "Un ordinateur ne manipule que des 0 et des 1, les bits. Huit bits forment un octet. En binaire, chaque position vaut une puissance de 2 : 1, 2, 4, 8, 16…",
+    [
+     [
+      "Un octet contient :",
+      [
+       "8 bits",
+       "4 bits",
+       "16 bits"
+      ],
+      0,
+      "Huit bits."
+     ],
+     [
+      "Le chiffre binaire le plus à droite a pour poids :",
+      [
+       "1",
+       "2",
+       "8"
+      ],
+      0,
+      "C'est 2 puissance 0."
+     ]
+    ]
+   ],
+   [
+    "Conversions",
+    "Pour convertir 1011 en décimal : 1×8 + 0×4 + 1×2 + 1×1 = 11. Pour convertir un décimal en binaire, on divise successivement par 2 et on lit les restes de bas en haut.",
+    [
+     [
+      "Le nombre binaire 1011 vaut en décimal :",
+      [
+       "11",
+       "13",
+       "9"
+      ],
+      0,
+      "8 + 2 + 1."
+     ],
+     [
+      "Le nombre 5 s'écrit en binaire :",
+      [
+       "101",
+       "110",
+       "11"
+      ],
+      0,
+      "4 + 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Convertir",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Le nombre binaire 110 vaut :",
+     [
+      "6",
+      "5",
+      "7"
+     ],
+     0,
+     "4 + 2."
+    ],
+    [
+     "Sur 3 bits, on peut coder :",
+     [
+      "8 valeurs",
+      "6 valeurs",
+      "3 valeurs"
+     ],
+     0,
+     "2 puissance 3."
+    ]
+   ],
+   [
+    "Convertissez 13 en binaire en détaillant les divisions successives par 2.",
+    "13 = 2×6 + 1 ; 6 = 2×3 + 0 ; 3 = 2×1 + 1 ; 1 = 2×0 + 1 ; lecture de bas en haut : 1101. Barème : divisions (3), restes (1), résultat (2)."
+   ]
+  ]
  }
 ]
