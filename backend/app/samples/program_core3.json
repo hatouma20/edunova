@@ -93241,5 +93241,1006 @@
     "ثلاث قواعد واقعية. التنقيط: كل قاعدة (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "b8",
+  "g": "ar",
+  "t": "الحال والتمييز: هيئة الفاعل وإزالة الغموض",
+  "d": "التعرف على الحال والتمييز وإعرابهما.",
+  "lessons": [
+   [
+    "الحال",
+    "الحال وصف منصوب يبين هيئة الفاعل أو المفعول وقت وقوع الفعل، نحو: جاء الطالب مسرعًا. ونسأل عنه بـ«كيف».",
+    [
+     [
+      "«مسرعًا» في «جاء الطالب مسرعًا» هو:",
+      [
+       "حال",
+       "تمييز",
+       "فاعل"
+      ],
+      0,
+      "يبين الهيئة."
+     ],
+     [
+      "نسأل عن الحال بـ:",
+      [
+       "كيف",
+       "من",
+       "أين"
+      ],
+      0,
+      "سؤال."
+     ]
+    ]
+   ],
+   [
+    "التمييز",
+    "التمييز اسم نكرة منصوب يزيل الغموض عن اسم أو جملة، نحو: اشتريت عشرين كتابًا. وهو يأتي بعد الأعداد والمقادير.",
+    [
+     [
+      "التمييز اسم:",
+      [
+       "نكرة منصوب",
+       "معرفة مرفوع",
+       "حرف"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "«كتابًا» في «اشتريت عشرين كتابًا» هي:",
+      [
+       "تمييز",
+       "حال",
+       "مفعول مطلق"
+      ],
+      0,
+      "بعد العدد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحال يكون:",
+     [
+      "وصفًا منصوبًا",
+      "حرفًا",
+      "فعلًا"
+     ],
+     0,
+     "حكمه."
+    ],
+    [
+     "التمييز يزيل:",
+     [
+      "الغموض",
+      "الفعل",
+      "المبتدأ"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "ألّف جملة فيها حال وأخرى فيها تمييز وأعربهما.",
+    "جملتان صحيحتان وإعراب. التنقيط: جملة (1,5) وإعراب (1,5) لكل منهما."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b8",
+  "g": "fr",
+  "t": "Le discours rapporté direct et indirect",
+  "d": "Transformer un dialogue en récit.",
+  "lessons": [
+   [
+    "Discours direct",
+    "Le discours direct reproduit les paroles exactes entre guillemets avec un verbe introducteur : Il a dit : « Je viens demain ». On utilise les deux points et les guillemets.",
+    [
+     [
+      "Le discours direct emploie :",
+      [
+       "des guillemets",
+       "aucun signe",
+       "des parenthèses"
+      ],
+      0,
+      "Ponctuation."
+     ],
+     [
+      "Verbe introducteur :",
+      [
+       "dire",
+       "manger",
+       "courir"
+      ],
+      0,
+      "Exemple."
+     ]
+    ]
+   ],
+   [
+    "Discours indirect",
+    "Le discours indirect intègre les paroles dans la phrase avec « que » : Il a dit qu'il venait le lendemain. Les pronoms, les temps et les indicateurs de temps changent : demain devient le lendemain.",
+    [
+     [
+      "« Je viens » devient :",
+      [
+       "il vient",
+       "je venais",
+       "tu viens"
+      ],
+      0,
+      "Pronom."
+     ],
+     [
+      "« demain » devient :",
+      [
+       "le lendemain",
+       "hier",
+       "aujourd'hui"
+      ],
+      0,
+      "Indicateur de temps."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Choisis la bonne réponse.",
+   [
+    [
+     "Elle dit : « J'ai faim ». Indirect :",
+     [
+      "Elle dit qu'elle a faim",
+      "Elle dit que j'ai faim",
+      "Elle dit : qu'a faim"
+     ],
+     0,
+     "Pronom elle."
+    ],
+    [
+     "Le discours indirect utilise :",
+     [
+      "que",
+      "des guillemets",
+      "des tirets seulement"
+     ],
+     0,
+     "Conjonction."
+    ]
+   ],
+   [
+    "Transforme en discours indirect : Ali demande : « Où est ma sœur ? ».",
+    "Ali demande où est sa sœur. Barème : transformation (3), pronoms (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b8",
+  "g": "en",
+  "t": "Narrating past events",
+  "d": "Use past simple and past continuous.",
+  "lessons": [
+   [
+    "Past simple",
+    "We use the past simple for finished actions: I visited Sousse last summer. Regular verbs add -ed; irregular verbs change: go → went, see → saw. Negative: didn't + base verb.",
+    [
+     [
+      "Past of go:",
+      [
+       "went",
+       "goed",
+       "gone"
+      ],
+      0,
+      "Irregular."
+     ],
+     [
+      "Negative: I ___ see him.",
+      [
+       "didn't",
+       "don't",
+       "wasn't"
+      ],
+      0,
+      "Auxiliary did."
+     ]
+    ]
+   ],
+   [
+    "Past continuous",
+    "The past continuous describes an action in progress at a past moment: I was reading when the phone rang. Use was/were + verb-ing. 'When' introduces the short action.",
+    [
+     [
+      "\"She was cooking\" is:",
+      [
+       "past continuous",
+       "past simple",
+       "present"
+      ],
+      0,
+      "Was + -ing."
+     ],
+     [
+      "The short action uses:",
+      [
+       "past simple",
+       "past continuous",
+       "future"
+      ],
+      0,
+      "Interrupting action."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "I ___ TV when you called.",
+     [
+      "was watching",
+      "watch",
+      "watches"
+     ],
+     0,
+     "Action in progress."
+    ],
+    [
+     "Yesterday we ___ football.",
+     [
+      "played",
+      "play",
+      "plays"
+     ],
+     0,
+     "Regular past."
+    ]
+   ],
+   [
+    "Write a short story (8 lines) about a day you remember using past simple and past continuous.",
+    "Narrative, tenses, linkers. Marking: story (3), grammar (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les équations du premier degré à une inconnue",
+  "d": "Mettre un problème en équation.",
+  "lessons": [
+   [
+    "Résoudre",
+    "Résoudre 5x − 3 = 2x + 9 : on regroupe, 3x = 12, donc x = 4. On développe avant de résoudre : 2(x + 3) = 14 donne 2x + 6 = 14 puis x = 4.",
+    [
+     [
+      "3x = 12 : x =",
+      [
+       "4",
+       "9",
+       "36"
+      ],
+      0,
+      "⁦12 ÷ 3⁩."
+     ],
+     [
+      "x + 7 = 15 : x =",
+      [
+       "8",
+       "22",
+       "7"
+      ],
+      0,
+      "⁦15 − 7⁩."
+     ]
+    ]
+   ],
+   [
+    "Mettre en équation",
+    "Pour un problème : choisir l'inconnue, écrire une équation, résoudre, vérifier, conclure. Ex : un nombre augmenté de 5 vaut 12 → x + 5 = 12 donc x = 7.",
+    [
+     [
+      "« le double d'un nombre vaut 18 » :",
+      [
+       "2x = 18",
+       "x + 2 = 18",
+       "x ÷ 2 = 18"
+      ],
+      0,
+      "Double = 2x."
+     ],
+     [
+      "Le nombre est :",
+      [
+       "9",
+       "36",
+       "16"
+      ],
+      0,
+      "⁦18 ÷ 2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "4x + 1 = 13 : x =",
+     [
+      "3",
+      "14",
+      "12"
+     ],
+     0,
+     "⁦12 ÷ 4⁩."
+    ],
+    [
+     "On vérifie en :",
+     [
+      "remplaçant la solution",
+      "multipliant par 0",
+      "effaçant"
+     ],
+     0,
+     "Contrôle."
+    ]
+   ],
+   [
+    "La somme de trois entiers consécutifs est 48. Trouve-les par une équation.",
+    "x + (x+1) + (x+2) = 48 → 15, 16, 17. Barème : équation (2), résolution (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "fr",
+  "t": "La lumière : propagation et ombres",
+  "d": "Comprendre la propagation rectiligne et les ombres.",
+  "lessons": [
+   [
+    "Propagation",
+    "Dans un milieu transparent et homogène, la lumière se propage en ligne droite. On représente sa trajectoire par un rayon lumineux. La vitesse de la lumière dans le vide est d'environ 300 000 km/s.",
+    [
+     [
+      "La lumière se propage :",
+      [
+       "en ligne droite",
+       "en cercle",
+       "en zigzag"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Un rayon lumineux est :",
+      [
+       "une représentation de la trajectoire",
+       "un objet",
+       "un son"
+      ],
+      0,
+      "Modèle."
+     ]
+    ]
+   ],
+   [
+    "Ombres et éclipses",
+    "Un objet opaque arrête la lumière et forme une ombre derrière lui. Une éclipse de Soleil a lieu quand la Lune passe entre la Terre et le Soleil, et une éclipse de Lune quand la Terre se place entre le Soleil et la Lune.",
+    [
+     [
+      "Éclipse de Soleil :",
+      [
+       "Lune entre Terre et Soleil",
+       "Terre entre Lune et Soleil",
+       "Soleil entre Terre et Lune"
+      ],
+      0,
+      "Alignement."
+     ],
+     [
+      "Une ombre se forme derrière :",
+      [
+       "un objet opaque",
+       "une vitre transparente",
+       "l'air"
+      ],
+      0,
+      "Opacité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un milieu transparent :",
+     [
+      "laisse passer la lumière",
+      "l'arrête",
+      "l'absorbe toujours"
+     ],
+     0,
+     "Définition."
+    ],
+    [
+     "Plus l'objet est proche de la source :",
+     [
+      "plus l'ombre est grande",
+      "plus elle est petite",
+      "elle disparaît"
+     ],
+     0,
+     "Observation."
+    ]
+   ],
+   [
+    "Explique à l'aide d'un schéma comment se forme l'ombre d'une balle éclairée par une lampe.",
+    "Source, objet opaque, écran, rayons. Barème : schéma (3), explication (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b8",
+  "g": "ar",
+  "t": "التنفس والتبادلات الغازية",
+  "d": "فهم آلية التنفس عند الإنسان.",
+  "lessons": [
+   [
+    "آلية التنفس",
+    "عند الشهيق ينقبض الحجاب الحاجز وتتحرك الأضلاع فيتسع القفص الصدري ويدخل الهواء إلى الرئتين. وعند الزفير يرتخي الحجاب فيخرج الهواء الغني بثاني أكسيد الكربون.",
+    [
+     [
+      "عند الشهيق ينقبض:",
+      [
+       "الحجاب الحاجز",
+       "المعدة",
+       "القلب"
+      ],
+      0,
+      "عضلة التنفس."
+     ],
+     [
+      "عند الزفير يخرج:",
+      [
+       "ثاني أكسيد الكربون",
+       "الأكسجين فقط",
+       "الغذاء"
+      ],
+      0,
+      "غاز فضلة."
+     ]
+    ]
+   ],
+   [
+    "التبادل الغازي",
+    "في الحويصلات الرئوية ينتقل الأكسجين من الهواء إلى الدم وينتقل ثاني أكسيد الكربون من الدم إلى الهواء. جدران الحويصلات رقيقة وغنية بالأوعية الدموية.",
+    [
+     [
+      "التبادل يتم في:",
+      [
+       "الحويصلات الرئوية",
+       "القصبة الهوائية",
+       "الأنف"
+      ],
+      0,
+      "مكان التبادل."
+     ],
+     [
+      "جدران الحويصلات:",
+      [
+       "رقيقة وغنية بالأوعية",
+       "سميكة جدًا",
+       "بلا أوعية"
+      ],
+      0,
+      "تلاؤم مع الوظيفة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الدخان يضر:",
+     [
+      "الرئتين",
+      "العظام فقط",
+      "الشعر فقط"
+     ],
+     0,
+     "صحة."
+    ],
+    [
+     "أثناء الجهد البدني يزداد:",
+     [
+      "معدل التنفس",
+      "النوم",
+      "الصمت"
+     ],
+     0,
+     "حاجة أكبر."
+    ]
+   ],
+   [
+    "اشرح بخطوات ما يحدث لهواء الشهيق من دخوله الأنف إلى وصول الأكسجين إلى الدم.",
+    "الأنف، القصبة، الرئتان، الحويصلات، الدم. التنقيط: كل خطوة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b8",
+  "g": "fr",
+  "t": "Le tableur : formules et graphiques",
+  "d": "Calculer et représenter des données.",
+  "lessons": [
+   [
+    "Formules",
+    "Un tableur organise les données en cellules. Une formule commence par = : =A1+B1, =SOMME(A1:A5), =MOYENNE(B1:B4). Recopier une formule adapte les références.",
+    [
+     [
+      "Une formule commence par :",
+      [
+       "=",
+       "+",
+       "#"
+      ],
+      0,
+      "Syntaxe."
+     ],
+     [
+      "=SOMME(A1:A5) calcule :",
+      [
+       "la somme des cinq cellules",
+       "une moyenne",
+       "un maximum"
+      ],
+      0,
+      "Fonction."
+     ]
+    ]
+   ],
+   [
+    "Graphiques",
+    "À partir d'un tableau on crée un graphique : histogramme pour comparer, courbe pour une évolution, secteurs pour des parts. On vérifie les titres et les légendes.",
+    [
+     [
+      "Une évolution dans le temps :",
+      [
+       "une courbe",
+       "un secteur",
+       "un point"
+      ],
+      0,
+      "Choix du type."
+     ],
+     [
+      "Des parts d'un tout :",
+      [
+       "un diagramme en secteurs",
+       "une courbe",
+       "un tableau vide"
+      ],
+      0,
+      "Type adapté."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une cellule est repérée par :",
+     [
+      "colonne et ligne",
+      "couleur",
+      "taille"
+     ],
+     0,
+     "Adresse."
+    ],
+    [
+     "=MOYENNE(2;4;6) donne :",
+     [
+      "4",
+      "6",
+      "12"
+     ],
+     0,
+     "⁦(2 + 4 + 6) ÷ 3⁩."
+    ]
+   ],
+   [
+    "Décris comment calculer la moyenne de cinq notes dans un tableur puis tracer un histogramme.",
+    "Saisie, formule, graphique, titre. Barème : 1,5 par étape."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les mécanismes de transmission du mouvement",
+  "d": "Identifier engrenages, poulies et courroies.",
+  "lessons": [
+   [
+    "Transmettre un mouvement",
+    "Pour transmettre une rotation on utilise des engrenages (roues dentées), des poulies-courroies ou des chaînes. Deux engrenages en contact tournent en sens contraires.",
+    [
+     [
+      "Deux engrenages en contact tournent :",
+      [
+       "en sens contraires",
+       "dans le même sens",
+       "pas du tout"
+      ],
+      0,
+      "Règle."
+     ],
+     [
+      "Une poulie-courroie transmet :",
+      [
+       "une rotation",
+       "un son",
+       "de la lumière"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ],
+   [
+    "Rapport de transmission",
+    "Le rapport de vitesse est le nombre de dents de la roue menante divisé par celui de la roue menée. Une roue de 20 dents menant une roue de 40 dents tourne deux fois moins vite : rapport 20/40.",
+    [
+     [
+      "Menante 20 dents, menée 40 dents : la menée tourne :",
+      [
+       "deux fois moins vite",
+       "deux fois plus vite",
+       "à la même vitesse"
+      ],
+      0,
+      "⁦40 ÷ 20⁩."
+     ],
+     [
+      "Plus la roue menée est grande :",
+      [
+       "plus elle tourne lentement",
+       "plus elle tourne vite",
+       "elle s'arrête"
+      ],
+      0,
+      "Réduction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un réducteur sert à :",
+     [
+      "diminuer la vitesse",
+      "augmenter la lumière",
+      "chauffer"
+     ],
+     0,
+     "Fonction."
+    ],
+    [
+     "Une chaîne de vélo relie :",
+     [
+      "pédalier et roue",
+      "guidon et selle",
+      "frein et sonnette"
+     ],
+     0,
+     "Transmission."
+    ]
+   ],
+   [
+    "Une roue de 15 dents mène une roue de 45 dents. Calcule le rapport et conclus sur la vitesse.",
+    "15/45 = 1/3 : la menée tourne trois fois moins vite. Barème : rapport (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b8",
+  "g": "ar",
+  "t": "الاستعمار الأوروبي في أفريقيا والمغرب العربي",
+  "d": "فهم أسباب الاستعمار ونتائجه.",
+  "lessons": [
+   [
+    "أسباب التوسع",
+    "سعت الدول الأوروبية في القرن التاسع عشر إلى المواد الأولية والأسواق ومراكز النفوذ، وساعدها التقدم الصناعي والعسكري. وقسمت أفريقيا في مؤتمر برلين بين الدول الكبرى.",
+    [
+     [
+      "سعى الاستعمار إلى:",
+      [
+       "المواد الأولية والأسواق",
+       "نشر الحرية",
+       "مساعدة الشعوب مجانًا"
+      ],
+      0,
+      "دوافع."
+     ],
+     [
+      "قُسمت أفريقيا في:",
+      [
+       "مؤتمر برلين",
+       "مؤتمر تونس",
+       "مؤتمر الجزائر"
+      ],
+      0,
+      "حدث تاريخي."
+     ]
+    ]
+   ],
+   [
+    "المقاومة والآثار",
+    "قاوم الأفارقة والمغاربة الاستعمار بالسلاح والسياسة. ترك الاستعمار آثارًا اقتصادية واجتماعية ثقيلة كاستنزاف الثروات وتغيير ملكية الأراضي وتهميش اللغة والثقافة المحلية.",
+    [
+     [
+      "من آثار الاستعمار:",
+      [
+       "استنزاف الثروات",
+       "ازدهار الأهالي",
+       "حرية كاملة"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "قاوم الأهالي:",
+      [
+       "بالسلاح والسياسة",
+       "بالصمت فقط",
+       "لم يقاوموا"
+      ],
+      0,
+      "رد فعل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاستعمار المباشر يعني:",
+     [
+      "حكم الأرض مباشرة",
+      "تحالف بين متساوين",
+      "تجارة حرة"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "تهميش اللغة المحلية:",
+     [
+      "أثر ثقافي سلبي",
+      "فائدة",
+      "لا شيء"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "لخص دوافع الاستعمار الأوروبي لأفريقيا وثلاثًا من نتائجه على الشعوب.",
+    "الدوافع وثلاث نتائج. التنقيط: الدوافع (2)، النتائج (4)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b8",
+  "g": "ar",
+  "t": "السيرة النبوية: الهجرة وبناء المجتمع",
+  "d": "استخلاص العبر من الهجرة.",
+  "lessons": [
+   [
+    "الهجرة إلى المدينة",
+    "هاجر النبي صلى الله عليه وسلم من مكة إلى المدينة بعد اشتداد أذى قريش، ومعه أبو بكر الصديق. وكانت الهجرة بتخطيط محكم وتوكل على الله.",
+    [
+     [
+      "هاجر النبي إلى:",
+      [
+       "المدينة",
+       "الشام",
+       "اليمن"
+      ],
+      0,
+      "المدينة المنورة."
+     ],
+     [
+      "رافقه في الهجرة:",
+      [
+       "أبو بكر",
+       "عمر",
+       "علي فقط"
+      ],
+      0,
+      "صاحب الغار."
+     ]
+    ]
+   ],
+   [
+    "بناء المجتمع",
+    "بنى النبي في المدينة المسجد، وآخى بين المهاجرين والأنصار، وكتب وثيقة تنظم العيش بين أهل المدينة. وأرسى قيم التعاون والعدل.",
+    [
+     [
+      "المؤاخاة كانت بين:",
+      [
+       "المهاجرين والأنصار",
+       "الأعداء",
+       "التجار فقط"
+      ],
+      0,
+      "تضامن."
+     ],
+     [
+      "أول ما بناه النبي:",
+      [
+       "المسجد",
+       "السوق فقط",
+       "السور"
+      ],
+      0,
+      "رمز."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "من دروس الهجرة:",
+     [
+      "التخطيط والتوكل",
+      "الإهمال",
+      "اليأس"
+     ],
+     0,
+     "عبرة."
+    ],
+    [
+     "الوثيقة نظمت:",
+     [
+      "العيش المشترك",
+      "الحرب فقط",
+      "الأسعار"
+     ],
+     0,
+     "مضمون."
+    ]
+   ],
+   [
+    "استخلص ثلاثة دروس من الهجرة النبوية وبيّن كيف نطبقها اليوم.",
+    "ثلاثة دروس مع تطبيق. التنقيط: كل درس (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b8",
+  "g": "ar",
+  "t": "احترام القانون ودولة المؤسسات",
+  "d": "فهم دور القانون والمؤسسات.",
+  "lessons": [
+   [
+    "القانون",
+    "القانون مجموعة قواعد ملزمة تنظم حياة الناس وتحمي الحقوق. وهو يسري على الجميع حكامًا ومحكومين. ومخالفته تترتب عنها عقوبات.",
+    [
+     [
+      "القانون:",
+      [
+       "قواعد ملزمة",
+       "نصيحة اختيارية",
+       "عادة عائلية"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "يسري القانون على:",
+      [
+       "الجميع",
+       "الفقراء فقط",
+       "الأغنياء فقط"
+      ],
+      0,
+      "مساواة."
+     ]
+    ]
+   ],
+   [
+    "مؤسسات الدولة",
+    "من مؤسسات الدولة التشريعية والتنفيذية والقضائية، ولكل سلطة مجال، وتفصل بينها لتحقق التوازن وتمنع الاستبداد. والقضاء حامٍ للحقوق.",
+    [
+     [
+      "السلطة التي تسن القوانين:",
+      [
+       "التشريعية",
+       "القضائية",
+       "المحلية فقط"
+      ],
+      0,
+      "دورها."
+     ],
+     [
+      "الفصل بين السلطات يمنع:",
+      [
+       "الاستبداد",
+       "التعاون",
+       "الديمقراطية"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "القضاء يحمي:",
+     [
+      "الحقوق",
+      "المخالفين فقط",
+      "الأغنياء فقط"
+     ],
+     0,
+     "دوره."
+    ],
+    [
+     "المواطن يلتزم بـ:",
+     [
+      "القانون",
+      "الفوضى",
+      "التجاهل"
+     ],
+     0,
+     "واجب."
+    ]
+   ],
+   [
+    "اشرح بأمثلة لماذا يحتاج المجتمع إلى القانون ولماذا يجب أن يسري على الجميع.",
+    "علتان مع مثال. التنقيط: كل علة (3)."
+   ]
+  ]
  }
 ]
