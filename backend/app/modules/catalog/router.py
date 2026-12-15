@@ -10,8 +10,9 @@ router = APIRouter(prefix="/catalog", tags=["catalog"])
 
 
 @router.get("")
-def catalog() -> dict[str, list[dict[str, str]]]:
-    return CATALOG
+def catalog() -> dict[str, Any]:
+    # `level_tracks` : les filières de chaque niveau, pour les listes déroulantes.
+    return {**CATALOG, "level_tracks": LEVEL_TRACKS}
 
 
 @router.get("/levels/{code}")

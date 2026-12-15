@@ -19,6 +19,7 @@ def test_the_catalog_lists_tracks_in_three_languages(client: TestClient) -> None
 
     assert {t["code"] for t in tracks} == CODES["tracks"]
     assert all(t["ar"] and t["fr"] and t["en"] for t in tracks)
+    assert client.get(API).json()["level_tracks"] == LEVEL_TRACKS
 
 
 def test_a_level_page_says_which_tracks_it_has(client: TestClient) -> None:

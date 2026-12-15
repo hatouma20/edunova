@@ -75,6 +75,7 @@ export interface Course {
   description: string
   subject: string
   level: string
+  track?: string | null
   language: 'ar' | 'fr' | 'en'
   status: 'draft' | 'published'
   teacher_name: string

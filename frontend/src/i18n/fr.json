@@ -158,6 +158,8 @@
     "ask_parent": "Demandez à votre parent."
   },
   "teachers": {
+    "track": "Filière",
+    "allTracks": "Toutes les filières",
     "subject": "Matière",
     "level": "Niveau",
     "language": "Langue",
@@ -466,6 +468,8 @@
     "text3": "Leçons, quiz et devoirs : la progression se voit au fil du travail."
   },
   "level": {
+    "common": "Tronc commun",
+    "tracksTitle": "Filières",
     "intro": "Les matières de l’année, les cours disponibles et les enseignants qui peuvent vous accompagner.",
     "planned": "En préparation : relecture par un enseignant",
     "soon": "Cours à venir.",

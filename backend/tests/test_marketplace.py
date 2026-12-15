@@ -9,7 +9,9 @@ def test_catalog_describes_the_tunisian_school_system(client: TestClient) -> Non
 
     assert len(catalog["governorates"]) == 24
     assert {"b1", "b9", "s4"} <= {level["code"] for level in catalog["levels"]}
-    for group in catalog.values():
+    for name, group in catalog.items():
+        if name == "level_tracks":  # correspondance niveau -> filières, pas une liste de libellés
+            continue
         assert all({"code", "ar", "fr", "en"} <= item.keys() for item in group)
 
 

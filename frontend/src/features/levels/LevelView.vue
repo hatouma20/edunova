@@ -18,12 +18,19 @@ interface Outline {
 
 const { t } = useI18n()
 const { label } = useCatalog()
-const code = String(useRoute().params.code)
+const route = useRoute()
+const code = String(route.params.code)
+// Filière choisie dans l'adresse ; vide : tronc commun.
+const track = typeof route.query.track === 'string' ? route.query.track : ''
+const suffix = track ? `?track=${encodeURIComponent(track)}` : ''
 
 const { data, error, loading } = useLoad(async () => {
   const [program, published] = await Promise.all([
-    api<{ subjects: { code: string; outline: Outline[] }[] }>('GET', `/catalog/levels/${code}`),
-    api<Course[]>('GET', `/courses?level=${code}`),
+    api<{ tracks: string[]; subjects: { code: string; outline: Outline[] }[] }>(
+      'GET',
+      `/catalog/levels/${code}${suffix}`,
+    ),
+    api<Course[]>('GET', `/courses?level=${code}${track ? `&track=${encodeURIComponent(track)}` : ''}`),
   ])
   return { program, published }
 })
@@ -55,6 +62,19 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
       exact-active-class="border-brand-600 bg-brand-600 text-white"
     >
       {{ t(`badge.${item}`) }}
+    </RouterLink>
+  </nav>
+
+  <nav v-if="data?.program.tracks.length" :aria-label="t('level.tracksTitle')" class="mt-2 flex gap-2 overflow-x-auto pb-2">
+    <RouterLink
+      v-for="item in ['', ...data.program.tracks]"
+      :key="item"
+      :to="item ? { query: { track: item } } : { query: {} }"
+      class="whitespace-nowrap rounded-full border border-slate-200 px-4 py-1.5 text-sm font-semibold text-slate-600 hover:border-brand-600"
+      :class="{ 'border-brand-600 bg-brand-600 text-white': item === track }"
+      :aria-current="item === track ? 'true' : undefined"
+    >
+      {{ item ? label('tracks', item) : t('level.common') }}
     </RouterLink>
   </nav>
 

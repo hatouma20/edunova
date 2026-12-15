@@ -4,15 +4,22 @@ import { useI18n } from 'vue-i18n'
 import { api } from '../api/client'
 import type { CatalogItem } from '../api/types'
 
-type Group = 'levels' | 'subjects' | 'governorates'
+type Group = 'levels' | 'subjects' | 'tracks' | 'governorates'
+type Catalog = Record<Group, CatalogItem[]> & { level_tracks: Record<string, string[]> }
 
 const useStore = defineStore('catalog', () => {
-  const data = ref<Record<Group, CatalogItem[]>>({ levels: [], subjects: [], governorates: [] })
+  const data = ref<Catalog>({
+    levels: [],
+    subjects: [],
+    tracks: [],
+    governorates: [],
+    level_tracks: {},
+  })
   let loading: Promise<void> | undefined
 
   function ensureLoaded() {
-    loading ??= api<Record<Group, CatalogItem[]>>('GET', '/catalog').then(
-      (catalog) => void (data.value = catalog),
+    loading ??= api<Partial<Catalog>>('GET', '/catalog').then(
+      (catalog) => void (data.value = { ...data.value, ...catalog }),
       () => void (loading = undefined),
     )
     return loading
@@ -31,5 +38,7 @@ export function useCatalog() {
     const item = store.data[group].find((entry) => entry.code === code)
     return item ? text(item) : code
   }
-  return { store, label, text }
+  /** Filières d'un niveau (vide hors du secondaire). */
+  const tracksOf = (level: string) => store.data.level_tracks[level] ?? []
+  return { store, label, text, tracksOf }
 }

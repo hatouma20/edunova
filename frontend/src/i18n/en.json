@@ -158,6 +158,8 @@
     "ask_parent": "Ask your parent."
   },
   "teachers": {
+    "track": "Track",
+    "allTracks": "All tracks",
     "subject": "Subject",
     "level": "Level",
     "language": "Language",
@@ -466,6 +468,8 @@
     "text3": "Lessons, quizzes and homework: progress shows as you work."
   },
   "level": {
+    "common": "Common core",
+    "tracksTitle": "Tracks",
     "intro": "This year’s subjects, the courses available and teachers who can help.",
     "planned": "Being prepared: awaiting a teacher’s review",
     "soon": "Courses coming.",

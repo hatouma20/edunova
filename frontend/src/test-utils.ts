@@ -57,6 +57,8 @@ export const catalog = {
   levels: [{ code: 'b9', ar: 'التاسعة', fr: '9ème', en: '9th year' }],
   subjects: [{ code: 'math', ar: 'الرياضيات', fr: 'Mathématiques', en: 'Mathematics' }],
   governorates: [{ code: 'sfax', ar: 'صفاقس', fr: 'Sfax', en: 'Sfax' }],
+  tracks: [],
+  level_tracks: {},
 }
 
 export const teacher = {

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { catalog, fakeApi, session, visit } from '../test-utils'
 
 const program = {
+  tracks: [],
   subjects: [
     {
       code: 'math',
