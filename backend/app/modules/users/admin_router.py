@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, Query, Request
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 
 from app.core.errors import ApiError
 from app.modules.users import deletion, service
@@ -26,12 +26,23 @@ def list_users(
     request: Request,
     db: Db,
     role: Literal["super_admin", "admin", "teacher", "student", "parent"] | None = None,
+    q: Annotated[str | None, Query(max_length=80)] = None,
     page: Annotated[int, Query(ge=1)] = 1,
     page_size: Annotated[int, Query(ge=1, le=100)] = 20,
 ) -> UserPage:
     query = select(User)
     if role:
         query = query.where(User.role == role)
+    if q and q.strip():
+        escaped = q.strip().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+        like = f"%{escaped}%"
+        query = query.where(
+            or_(
+                User.full_name.ilike(like, escape="\\"),
+                User.email.ilike(like, escape="\\"),
+                User.username.ilike(like, escape="\\"),
+            )
+        )
     total = db.scalar(select(func.count()).select_from(query.subquery())) or 0
     users = db.scalars(
         query.order_by(User.created_at.desc(), User.id)

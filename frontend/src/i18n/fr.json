@@ -247,7 +247,16 @@
     "suspended": "Suspendu",
     "resetPassword": "Mot de passe temporaire",
     "confirmReset": "Confirmer : remplacer son mot de passe",
-    "temporaryPassword": "Mot de passe temporaire, affiché une seule fois. Transmettez-le à la personne, qui le changera dans « Mon compte » :"
+    "temporaryPassword": "Mot de passe temporaire, affiché une seule fois. Transmettez-le à la personne, qui le changera dans « Mon compte » :",
+    "results": "{count} compte(s)",
+    "search": "Rechercher un nom ou une adresse",
+    "searchButton": "Rechercher",
+    "filterRole": "Filtrer par rôle",
+    "allRoles": "Tous",
+    "noUsers": "Aucun compte ne correspond.",
+    "profilesIntro": "Vérifiez chaque profil avant qu'il apparaisse dans la recherche d'enseignants.",
+    "experience": "{years} ans d'expérience",
+    "diplomas": "Diplômes"
   },
   "notifications": {
     "empty": "Aucune notification.",

@@ -247,7 +247,16 @@
     "suspended": "Suspended",
     "resetPassword": "Temporary password",
     "confirmReset": "Confirm: replace their password",
-    "temporaryPassword": "Temporary password, shown only once. Give it to the person, who should change it in “My account”:"
+    "temporaryPassword": "Temporary password, shown only once. Give it to the person, who should change it in “My account”:",
+    "results": "{count} account(s)",
+    "search": "Search a name or an address",
+    "searchButton": "Search",
+    "filterRole": "Filter by role",
+    "allRoles": "All",
+    "noUsers": "No account matches.",
+    "profilesIntro": "Check each profile before it appears in the teacher search.",
+    "experience": "{years} years of experience",
+    "diplomas": "Diplomas"
   },
   "notifications": {
     "empty": "No notification.",

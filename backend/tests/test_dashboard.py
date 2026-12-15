@@ -67,3 +67,18 @@ def test_the_admin_dashboard_counts_the_platform(signup: Signup, admin: TestClie
     assert data["profiles_pending"] == 1
     assert data["open_reports"] == 0 and data["users_suspended"] == 0
     assert len(data["recent_users"]) == 4
+
+
+def test_the_admin_user_list_can_be_searched(signup: Signup, admin: TestClient) -> None:
+    signup("teacher", "sami.benali@example.com", full_name="Sami Ben Ali")
+    signup("student", "amal@example.com", full_name="Amal Trabelsi")
+
+    by_name = admin.get("/api/v1/admin/users", params={"q": "ben ali"}).json()
+    by_mail = admin.get("/api/v1/admin/users", params={"q": "AMAL@"}).json()
+    narrowed = admin.get("/api/v1/admin/users", params={"q": "a", "role": "student"}).json()
+    wildcard = admin.get("/api/v1/admin/users", params={"q": "%"}).json()
+
+    assert [user["full_name"] for user in by_name["items"]] == ["Sami Ben Ali"]
+    assert [user["full_name"] for user in by_mail["items"]] == ["Amal Trabelsi"]
+    assert narrowed["total"] == 1
+    assert wildcard["total"] == 0  # « % » est cherché tel quel, ce n'est pas un joker
