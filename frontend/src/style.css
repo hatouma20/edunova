@@ -165,3 +165,38 @@ html.dark img {
     @apply text-sm text-slate-600;
   }
 }
+
+/* Fond de l'espace connecté : lavande très claire avec deux halos, comme sur les maquettes. */
+@layer components {
+  .app-bg {
+    background-color: #eef1ff;
+    background-image:
+      radial-gradient(900px 480px at 85% -8%, rgb(196 181 253 / 0.45), transparent 70%),
+      radial-gradient(700px 420px at 10% 30%, rgb(147 197 253 / 0.3), transparent 70%);
+  }
+  .glass {
+    @apply bg-surface/80 shadow-card ring-1 ring-white/70 backdrop-blur;
+  }
+}
+html.dark .app-bg {
+  background-color: var(--color-slate-50);
+  background-image: radial-gradient(900px 480px at 85% -8%, rgb(79 70 229 / 0.18), transparent 70%);
+}
+
+/* Bandeau clair des tableaux de bord (maquettes) */
+@layer components {
+  .hero-soft {
+    background-color: #dde5ff;
+    background-image:
+      radial-gradient(520px 260px at 8% 0%, rgb(255 255 255 / 0.75), transparent 70%),
+      radial-gradient(520px 300px at 100% 100%, rgb(196 181 253 / 0.55), transparent 70%),
+      linear-gradient(115deg, #d6e0ff, #e6e7ff 55%, #efe7ff);
+    color: #0f172a;
+    @apply shadow-card ring-1 ring-white/70;
+  }
+}
+html.dark .hero-soft {
+  background-color: #1b2147;
+  background-image: radial-gradient(520px 300px at 100% 100%, rgb(79 70 229 / 0.35), transparent 70%), linear-gradient(115deg, #1a2147, #242a63);
+  color: #f1f5ff;
+}

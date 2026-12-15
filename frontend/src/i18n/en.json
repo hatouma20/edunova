@@ -31,6 +31,12 @@
     "tutors": "Teachers",
     "gamesAi": "Games & AI"
   },
+  "shell": {
+    "adminSpace": "Admin panel",
+    "parentSpace": "Parent space",
+    "search": "Search a course, a teacher, a resource…",
+    "searchAdmin": "Search a user, a course…"
+  },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
     "kicker": "Middle and high school in Tunisia",
@@ -646,7 +652,7 @@
     "start": "Start",
     "teacher": {
       "intro": "Your courses, your students and what is waiting for you.",
-      "newCourse": "Manage my courses",
+      "newCourse": "Create a new course",
       "profile": {
         "missing": "Complete your teacher profile: an administrator must approve it before your courses can be published.",
         "pending": "Your profile is awaiting approval. You can publish courses once it is approved.",
@@ -684,7 +690,12 @@
       "assistantText": "In a course editor, the assistant suggests quiz questions that you review and correct before publishing.",
       "assistantOpen": "Open my courses",
       "pupils": "My students",
-      "noPupils": "No student has a session planned."
+      "noPupils": "No student has a session planned.",
+      "nextSession": "Next session",
+      "details": "See sessions",
+      "contents": "My content",
+      "shelf": "My library",
+      "monthSessions": "{count} session(s) this month"
     },
     "parent": {
       "intro": "Your children's progress at a glance.",
@@ -693,7 +704,16 @@
       "due": "To hand in: {count}",
       "missed": "Missed: {count}",
       "mark": "Homework average: {mark} / 20",
-      "recommended": "Recommended library"
+      "recommended": "Recommended library",
+      "handed": "Homework handed in",
+      "markLabel": "Homework average",
+      "progressOf": "{name}'s progress",
+      "favourites": "{name}'s courses",
+      "calendar": "Calendar",
+      "encourage": "Encourage {name}!",
+      "encourageText": "Every effort counts: {n} points earned so far.",
+      "seeProgress": "See your children",
+      "noResource": "No resource for their level yet."
     },
     "admin": {
       "trend": "New accounts · 14 days",
@@ -716,7 +736,13 @@
       "newWeek": "New accounts (7 days)",
       "lessons": "Lessons",
       "recent": "Latest accounts",
-      "quick": "Quick management"
+      "quick": "Quick management",
+      "activity": "Recent activity",
+      "topCourses": "Most followed courses",
+      "week": "this week",
+      "toValidate": "to review",
+      "pupils": "{n} student | {n} students",
+      "lessonsCount": "{n} lesson | {n} lessons"
     }
   },
   "audit": {
