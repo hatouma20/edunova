@@ -111728,5 +111728,1006 @@
     "موقف معلل ومثال. التنقيط: الموقف (3)، المثال (3)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "b7",
+  "g": "fr",
+  "t": "La proportionnalité et les pourcentages",
+  "d": "Reconnaître et utiliser la proportionnalité.",
+  "lessons": [
+   [
+    "Tableaux de proportionnalité",
+    "Deux grandeurs sont proportionnelles si l'on passe de l'une à l'autre en multipliant par un même nombre (coefficient). Si 3 stylos coûtent 6 D, 5 stylos coûtent 10 D car 6 ÷ 3 = 2 D par stylo.",
+    [
+     [
+      "3 stylos coûtent 6 D : prix de 5 stylos =",
+      [
+       "10 D",
+       "8 D",
+       "15 D"
+      ],
+      0,
+      "⁦2 × 5⁩."
+     ],
+     [
+      "Le coefficient de proportionnalité est :",
+      [
+       "constant",
+       "variable",
+       "nul"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Pourcentages",
+    "p % d'une quantité = quantité × p ÷ 100. Une remise de 20 % sur 50 D donne une réduction de 10 D et un prix de 40 D. Pour trouver un pourcentage : part ÷ total × 100.",
+    [
+     [
+      "20 % de 50 =",
+      [
+       "10",
+       "20",
+       "5"
+      ],
+      0,
+      "⁦50 × 20 ÷ 100⁩."
+     ],
+     [
+      "15 élèves sur 60 : pourcentage =",
+      [
+       "25 %",
+       "15 %",
+       "40 %"
+      ],
+      0,
+      "⁦15 ÷ 60 × 100⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "50 % équivaut à :",
+     [
+      "la moitié",
+      "le quart",
+      "le tiers"
+     ],
+     0,
+     "Fraction."
+    ],
+    [
+     "Un prix de 80 D après remise de 10 % :",
+     [
+      "72 D",
+      "70 D",
+      "90 D"
+     ],
+     0,
+     "⁦80 − 8⁩."
+    ]
+   ],
+   [
+    "Un article coûte 120 D. Il est soldé à −25 %. Calcule la réduction et le nouveau prix.",
+    "Réduction 30 D, prix 90 D. Barème : réduction (3), prix (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "b7",
+  "g": "ar",
+  "t": "الجملة الفعلية: الفاعل ونائب الفاعل",
+  "d": "إعراب الفاعل والتمييز بينه وبين نائبه.",
+  "lessons": [
+   [
+    "الفاعل",
+    "الفاعل اسم مرفوع يدل على من قام بالفعل، نحو: كتب الطالب الدرس. ونسأل: من كتب؟ الطالب. وقد يكون ضميرًا متصلًا: كتبتُ.",
+    [
+     [
+      "«الطالب» في «كتب الطالب الدرس» هو:",
+      [
+       "فاعل",
+       "مفعول به",
+       "مبتدأ"
+      ],
+      0,
+      "قام بالفعل."
+     ],
+     [
+      "الفاعل يكون:",
+      [
+       "مرفوعًا",
+       "منصوبًا",
+       "مجرورًا"
+      ],
+      0,
+      "حكمه."
+     ]
+    ]
+   ],
+   [
+    "نائب الفاعل",
+    "إذا بُني الفعل للمجهول حُذف الفاعل وناب عنه المفعول به في الرفع، نحو: كُتب الدرس. ويضم أول الفعل الماضي ويفتح ما قبل آخره.",
+    [
+     [
+      "«كُتب الدرس» : «الدرس» هو:",
+      [
+       "نائب فاعل",
+       "فاعل",
+       "حال"
+      ],
+      0,
+      "مجهول."
+     ],
+     [
+      "الفعل المبني للمجهول يضم:",
+      [
+       "أوله",
+       "آخره فقط",
+       "وسطه فقط"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«فُتح الباب» نائب الفاعل:",
+     [
+      "الباب",
+      "فُتح",
+      "لا شيء"
+     ],
+     0,
+     "إعراب."
+    ],
+    [
+     "حذف الفاعل يكون لـ:",
+     [
+      "الجهل به أو الإيجاز",
+      "الغموض دائمًا",
+      "لا سبب"
+     ],
+     0,
+     "غرض."
+    ]
+   ],
+   [
+    "حوّل ثلاث جمل من المبني للمعلوم إلى المبني للمجهول وأعرب نائب الفاعل.",
+    "ثلاث جمل وإعراب. التنقيط: كل جملة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b8",
+  "g": "en",
+  "t": "Expressing preferences and making comparisons",
+  "d": "Say what you like and compare.",
+  "lessons": [
+   [
+    "Likes and dislikes",
+    "I like/love/enjoy + -ing: I enjoy swimming. I prefer tea to coffee. I'd rather stay home than go out. I don't mind helping.",
+    [
+     [
+      "I ___ swimming. (like)",
+      [
+       "enjoy",
+       "enjoys",
+       "enjoying"
+      ],
+      0,
+      "Verb + -ing."
+     ],
+     [
+      "I prefer tea ___ coffee.",
+      [
+       "to",
+       "than",
+       "from"
+      ],
+      0,
+      "Prefer to."
+     ]
+    ]
+   ],
+   [
+    "Comparing",
+    "Short adjectives take -er: taller. Long adjectives take more: more expensive. As ... as shows equality: She is as tall as her brother. Superlatives: the tallest, the most interesting.",
+    [
+     [
+      "She is ___ than me.",
+      [
+       "taller",
+       "tallest",
+       "more tall"
+      ],
+      0,
+      "Comparative."
+     ],
+     [
+      "'as ... as' means:",
+      [
+       "equality",
+       "difference",
+       "future"
+      ],
+      0,
+      "Meaning."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "This book is ___ interesting than that one.",
+     [
+      "more",
+      "most",
+      "much"
+     ],
+     0,
+     "Long adjective."
+    ],
+    [
+     "He's ___ boy in the class. (tall)",
+     [
+      "the tallest",
+      "taller",
+      "tallest"
+     ],
+     0,
+     "Superlative."
+    ]
+   ],
+   [
+    "Write six sentences comparing two hobbies using prefer, would rather and comparatives.",
+    "Six correct sentences. Marking: one point each."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b8",
+  "g": "fr",
+  "t": "La phrase complexe : coordination, juxtaposition, subordination",
+  "d": "Construire des phrases complexes.",
+  "lessons": [
+   [
+    "Juxtaposition et coordination",
+    "Les propositions juxtaposées sont séparées par une virgule ou un point-virgule : Il pleut, nous restons. Les propositions coordonnées sont reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car.",
+    [
+     [
+      "« mais » est une conjonction de :",
+      [
+       "coordination",
+       "subordination",
+       "temps"
+      ],
+      0,
+      "Nature."
+     ],
+     [
+      "« Il vient, il parle » est :",
+      [
+       "juxtaposé",
+       "subordonné",
+       "relatif"
+      ],
+      0,
+      "Relation."
+     ]
+    ]
+   ],
+   [
+    "Subordination",
+    "Une proposition subordonnée dépend d'une principale : subordonnée conjonctive (que, parce que, quand), relative (qui, que, dont) ou interrogative indirecte. Je pense qu'il viendra. L'élève qui travaille réussit.",
+    [
+     [
+      "« qui travaille » est une :",
+      [
+       "relative",
+       "conjonctive",
+       "juxtaposée"
+      ],
+      0,
+      "Nature."
+     ],
+     [
+      "« parce que » introduit :",
+      [
+       "une cause",
+       "un but",
+       "un temps"
+      ],
+      0,
+      "Valeur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Choisis la bonne réponse.",
+   [
+    [
+     "« car » est :",
+     [
+      "coordination",
+      "subordination",
+      "pronom"
+     ],
+     0,
+     "Nature."
+    ],
+    [
+     "« Je sais qu'il viendra » : « qu'il viendra » est :",
+     [
+      "subordonnée conjonctive",
+      "relative",
+      "juxtaposée"
+     ],
+     0,
+     "Nature."
+    ]
+   ],
+   [
+    "Écris trois phrases complexes : une avec coordination, une avec relative, une avec conjonctive.",
+    "Trois phrases correctes. Barème : 2 points chacune."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "fr",
+  "t": "Le courant électrique : sécurité et dangers",
+  "d": "Connaître les règles de sécurité électrique.",
+  "lessons": [
+   [
+    "Dangers de l'électricité",
+    "Le corps humain conduit le courant. Au-delà d'un certain seuil, un courant peut provoquer une brûlure, une paralysie des muscles ou un arrêt cardiaque. L'eau augmente le risque car elle conduit l'électricité.",
+    [
+     [
+      "L'eau et l'électricité :",
+      [
+       "constituent un danger",
+       "sont sans danger",
+       "se neutralisent"
+      ],
+      0,
+      "Précaution."
+     ],
+     [
+      "Un courant dangereux peut provoquer :",
+      [
+       "un arrêt cardiaque",
+       "une amélioration",
+       "aucun effet"
+      ],
+      0,
+      "Risque."
+     ]
+    ]
+   ],
+   [
+    "Règles de prudence",
+    "Ne pas toucher les fils dénudés, ne pas brancher avec les mains mouillées, utiliser des prises avec terre, faire installer un disjoncteur différentiel, couper le courant avant toute réparation. En cas d'accident, ne pas toucher la victime avant de couper le courant.",
+    [
+     [
+      "Avant de réparer, on :",
+      [
+       "coupe le courant",
+       "laisse le courant",
+       "mouille ses mains"
+      ],
+      0,
+      "Règle."
+     ],
+     [
+      "Le disjoncteur différentiel :",
+      [
+       "coupe en cas de fuite",
+       "augmente la tension",
+       "supprime la prise"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un fusible protège contre :",
+     [
+      "la surintensité",
+      "le froid",
+      "le bruit"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Une prise avec terre :",
+     [
+      "évite l'électrocution",
+      "chauffe l'eau",
+      "stocke l'énergie"
+     ],
+     0,
+     "Sécurité."
+    ]
+   ],
+   [
+    "Liste cinq règles de sécurité électrique à respecter à la maison.",
+    "Cinq règles pertinentes. Barème : 1,2 par règle."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b8",
+  "g": "ar",
+  "t": "الدورة الدموية والقلب",
+  "d": "فهم عمل القلب والدم.",
+  "lessons": [
+   [
+    "القلب",
+    "القلب عضلة مجوفة بأربع حجرات: أذينان وبطينان، تضخ الدم في الجسم. ينقبض البطين الأيسر فيدفع الدم الغني بالأكسجين عبر الشريان الأبهر، ويعود الدم الفقير بالأكسجين عبر الأوردة.",
+    [
+     [
+      "للقلب:",
+      [
+       "أربع حجرات",
+       "حجرة واحدة",
+       "عشر حجرات"
+      ],
+      0,
+      "تشريح."
+     ],
+     [
+      "الشرايين تحمل الدم:",
+      [
+       "من القلب",
+       "إلى القلب",
+       "إلى المعدة"
+      ],
+      0,
+      "اتجاه."
+     ]
+    ]
+   ],
+   [
+    "مكونات الدم",
+    "الدم يتكون من البلازما والكريات الحمراء التي تحمل الأكسجين بالهيموغلوبين، والكريات البيضاء للدفاع، والصفيحات لتخثر الدم. ويقاس النبض بعدد ضربات القلب في الدقيقة.",
+    [
+     [
+      "الكريات الحمراء تحمل:",
+      [
+       "الأكسجين",
+       "الأجسام المضادة فقط",
+       "الهرمونات فقط"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "الكريات البيضاء تدافع عن:",
+      [
+       "الجسم",
+       "الدماغ فقط",
+       "العظام فقط"
+      ],
+      0,
+      "وظيفة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الصفيحات الدموية تفيد في:",
+     [
+      "تخثر الدم",
+      "الهضم",
+      "التنفس"
+     ],
+     0,
+     "وظيفة."
+    ],
+    [
+     "النبض يزداد عند:",
+     [
+      "الجهد",
+      "النوم العميق",
+      "الراحة التامة"
+     ],
+     0,
+     "تغير."
+    ]
+   ],
+   [
+    "قارن بين الشرايين والأوردة في الوظيفة والبنية.",
+    "فرقان على الأقل. التنقيط: كل فرق (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b9",
+  "g": "fr",
+  "t": "Le traitement d'images : retouche et formats",
+  "d": "Comprendre résolution, formats et retouche.",
+  "lessons": [
+   [
+    "Résolution et formats",
+    "Une image numérique est formée de pixels ; sa résolution s'exprime en pixels (1920 × 1080) ou en ppp. Les formats courants : JPEG (compressé avec perte, photos), PNG (sans perte, transparence), GIF (animations).",
+    [
+     [
+      "PNG gère :",
+      [
+       "la transparence",
+       "l'audio",
+       "le texte seul"
+      ],
+      0,
+      "Atout."
+     ],
+     [
+      "JPEG convient surtout aux :",
+      [
+       "photos",
+       "icônes transparentes",
+       "feuilles de calcul"
+      ],
+      0,
+      "Usage."
+     ]
+    ]
+   ],
+   [
+    "Retouche",
+    "La retouche consiste à recadrer, ajuster luminosité et contraste, corriger les couleurs, supprimer des défauts. On conserve l'original et on enregistre sous un autre nom. On respecte le droit à l'image et le droit d'auteur.",
+    [
+     [
+      "On conserve :",
+      [
+       "l'original",
+       "rien",
+       "uniquement la copie"
+      ],
+      0,
+      "Bonne pratique."
+     ],
+     [
+      "Le recadrage :",
+      [
+       "supprime les bords",
+       "ajoute du son",
+       "traduit le texte"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une image de 1000 × 500 pixels compte :",
+     [
+      "500 000 pixels",
+      "1 500 pixels",
+      "50 000 pixels"
+     ],
+     0,
+     "⁦1000 × 500⁩."
+    ],
+    [
+     "Le droit à l'image :",
+     [
+      "protège la personne photographiée",
+      "autorise tout",
+      "n'existe pas"
+     ],
+     0,
+     "Règle."
+    ]
+   ],
+   [
+    "Explique les étapes pour préparer une photo à publier sur le site de l'établissement.",
+    "Recadrage, réglages, format, droit à l'image. Barème : 1,5 par étape."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b9",
+  "g": "fr",
+  "t": "Les énergies renouvelables et l'habitat économe",
+  "d": "Comprendre solaire, éolien et isolation.",
+  "lessons": [
+   [
+    "Solaire et éolien",
+    "Le panneau photovoltaïque convertit la lumière en électricité ; le chauffe-eau solaire chauffe l'eau. L'éolienne convertit l'énergie du vent en électricité. Ces énergies sont renouvelables et peu polluantes mais variables.",
+    [
+     [
+      "Un panneau photovoltaïque produit :",
+      [
+       "de l'électricité",
+       "du gaz",
+       "du pétrole"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Le vent est une source :",
+      [
+       "renouvelable",
+       "épuisable",
+       "fossile"
+      ],
+      0,
+      "Nature."
+     ]
+    ]
+   ],
+   [
+    "Habitat économe",
+    "L'isolation thermique, les doubles vitrages et la ventilation réduisent les pertes de chaleur. L'étiquette énergétique classe les appareils de A (économe) à G. Choisir un appareil A réduit la facture.",
+    [
+     [
+      "Un appareil classé A est :",
+      [
+       "économe",
+       "gourmand",
+       "dangereux"
+      ],
+      0,
+      "Classe."
+     ],
+     [
+      "L'isolation réduit :",
+      [
+       "les pertes de chaleur",
+       "la lumière",
+       "la ventilation obligatoirement"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une énergie variable :",
+     [
+      "dépend du soleil ou du vent",
+      "est constante",
+      "est fossile"
+     ],
+     0,
+     "Caractéristique."
+    ],
+    [
+     "Le double vitrage améliore :",
+     [
+      "l'isolation",
+      "la vitesse",
+      "le volume"
+     ],
+     0,
+     "Effet."
+    ]
+   ],
+   [
+    "Propose trois solutions pour réduire la consommation d'énergie d'une maison et justifie.",
+    "Trois solutions justifiées. Barème : 2 points chacune."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b9",
+  "g": "ar",
+  "t": "تونس: الاقتصاد والتنمية الجهوية",
+  "d": "تحليل القطاعات الاقتصادية والفوارق.",
+  "lessons": [
+   [
+    "القطاعات",
+    "يرتكز الاقتصاد التونسي على الفلاحة (الزيتون والحبوب والتمور) والصناعة (النسيج والصناعات الميكانيكية والكهربائية) والخدمات (السياحة والنقل والاتصالات). وتتركز الأنشطة في الشريط الساحلي.",
+    [
+     [
+      "من منتجات الفلاحة التونسية:",
+      [
+       "الزيتون",
+       "الألماس",
+       "الأرز المروي فقط"
+      ],
+      0,
+      "منتج."
+     ],
+     [
+      "تتركز الأنشطة في:",
+      [
+       "الشريط الساحلي",
+       "الصحراء فقط",
+       "الجبال فقط"
+      ],
+      0,
+      "توزيع."
+     ]
+    ]
+   ],
+   [
+    "الفوارق الجهوية",
+    "توجد فوارق بين الساحل والمناطق الداخلية في التشغيل والخدمات والبنية التحتية. وتعتمد الدولة سياسة التنمية الجهوية بإحداث مشاريع وتحفيز الاستثمار ودعم التعليم والصحة.",
+    [
+     [
+      "من أسباب الفوارق:",
+      [
+       "تركز الاستثمار في الساحل",
+       "تساوي الخدمات",
+       "قلة الطرق في كل مكان"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "من حلول التنمية الجهوية:",
+      [
+       "تحفيز الاستثمار في الداخل",
+       "إغلاق المصانع",
+       "منع الهجرة"
+      ],
+      0,
+      "حل."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "السياحة تنتمي إلى قطاع:",
+     [
+      "الخدمات",
+      "الصناعة",
+      "الفلاحة"
+     ],
+     0,
+     "تصنيف."
+    ],
+    [
+     "الاستثمار يوفر:",
+     [
+      "مواطن الشغل",
+      "البطالة",
+      "الفقر"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "اقترح ثلاثة إجراءات لتقليص الفوارق بين الساحل والداخل في تونس مع تعليل.",
+    "ثلاثة إجراءات معللة. التنقيط: كل إجراء (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b9",
+  "g": "ar",
+  "t": "التفكير النقدي ومحاربة الإشاعة",
+  "d": "التثبت من الأخبار.",
+  "lessons": [
+   [
+    "التثبت",
+    "أمر الله بالتثبت من الخبر: ﴿يا أيها الذين آمنوا إن جاءكم فاسق بنبأ فتبينوا﴾. فلا ننشر خبرًا قبل التأكد من مصدره وصحته. والإشاعة تضر الأفراد والمجتمع.",
+    [
+     [
+      "نتثبت من الخبر:",
+      [
+       "قبل نشره",
+       "بعد نشره",
+       "لا نتثبت"
+      ],
+      0,
+      "أمر."
+     ],
+     [
+      "الإشاعة:",
+      [
+       "خبر غير مؤكد يضر",
+       "خبر موثوق",
+       "عبادة"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "أدب الكلمة",
+    "قال النبي: «من كان يؤمن بالله واليوم الآخر فليقل خيرًا أو ليصمت». فنقول الخير ونتجنب الغيبة والنميمة والبهتان، ونتحمل مسؤولية ما ننشره على الشبكات الاجتماعية.",
+    [
+     [
+      "نتجنب:",
+      [
+       "الغيبة والنميمة",
+       "الصدق",
+       "التعاون"
+      ],
+      0,
+      "نهي."
+     ],
+     [
+      "مسؤوليتنا على الشبكات:",
+      [
+       "كل ما ننشره",
+       "لا شيء",
+       "ما يعجبنا فقط"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "البهتان:",
+     [
+      "اتهام كاذب",
+      "قول صادق",
+      "مدح"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "المسلم يتحرى:",
+     [
+      "الصدق",
+      "الكذب",
+      "الغيبة"
+     ],
+     0,
+     "سلوك."
+    ]
+   ],
+   [
+    "اذكر ثلاث خطوات للتحقق من خبر قبل نشره مع دليل شرعي.",
+    "ثلاث خطوات ودليل. التنقيط: الخطوات (3)، الدليل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b9",
+  "g": "ar",
+  "t": "التنمية المستدامة والمواطنة البيئية",
+  "d": "ممارسة المواطنة من أجل البيئة.",
+  "lessons": [
+   [
+    "مفهوم التنمية المستدامة",
+    "التنمية المستدامة تلبي حاجات الحاضر دون الإضرار بحق الأجيال القادمة. وتجمع بين النمو الاقتصادي والعدالة الاجتماعية وحماية البيئة.",
+    [
+     [
+      "التنمية المستدامة تراعي:",
+      [
+       "الأجيال القادمة",
+       "الحاضر فقط",
+       "الأرباح فقط"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "من أبعادها:",
+      [
+       "حماية البيئة",
+       "إتلاف الموارد",
+       "الإهمال"
+      ],
+      0,
+      "بعد."
+     ]
+    ]
+   ],
+   [
+    "سلوكات المواطن البيئي",
+    "المواطن البيئي يرشد استهلاك الماء والطاقة، ويفرز النفايات، ويستعمل النقل العمومي، ويشارك في حملات التشجير والنظافة، ويبلغ عن المخالفات البيئية.",
+    [
+     [
+      "من سلوكات المواطن البيئي:",
+      [
+       "فرز النفايات",
+       "رمي الفضلات",
+       "تبذير الماء"
+      ],
+      0,
+      "سلوك."
+     ],
+     [
+      "النقل العمومي يقلل:",
+      [
+       "التلوث",
+       "الركاب",
+       "الطرق"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التشجير يفيد:",
+     [
+      "البيئة والمناخ",
+      "التلوث",
+      "الضوضاء"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "التبليغ عن المخالفات:",
+     [
+      "واجب مدني",
+      "عيب",
+      "ممنوع"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "ضع خطة لحملة بيئية في معهدك: الهدف والأنشطة والنتيجة المنتظرة.",
+    "هدف وثلاثة أنشطة ونتيجة. التنقيط: الهدف (2)، الأنشطة (3)، النتيجة (1)."
+   ]
+  ]
  }
 ]
