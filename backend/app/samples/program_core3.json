@@ -12010,5 +12010,1192 @@
     "Le prix (si le prix baisse, la demande augmente) et la saison (plus de touristes en été). Barème : facteur et explication, 3 points chacun."
    ]
   ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les listes en Python",
+  "d": "Créer, parcourir et modifier une liste.",
+  "lessons": [
+   [
+    "Créer et lire une liste",
+    "Une liste regroupe plusieurs valeurs : L = [3, 7, 1]. Les indices commencent à 0 : L[0] vaut 3 et L[2] vaut 1. len(L) donne le nombre d'éléments. L.append(9) ajoute 9 à la fin.",
+    [
+     [
+      "Avec L = [3, 7, 1], L[1] vaut :",
+      [
+       "7",
+       "3",
+       "1"
+      ],
+      0,
+      "L'indice 1 est le deuxième élément."
+     ],
+     [
+      "len([4, 5, 6, 7]) vaut :",
+      [
+       "4",
+       "3",
+       "7"
+      ],
+      0,
+      "La liste a quatre éléments."
+     ]
+    ]
+   ],
+   [
+    "Parcourir une liste",
+    "for x in L: print(x) parcourt tous les éléments. Pour la somme : s = 0 ; for x in L: s = s + x. Avec [3, 7, 1], s vaut 11.",
+    [
+     [
+      "Que calcule : s = 0 ; for x in L: s = s + x ?",
+      [
+       "La somme des éléments",
+       "Le maximum",
+       "Le nombre d'éléments"
+      ],
+      0,
+      "On cumule les valeurs."
+     ],
+     [
+      "Avec L = [2, 5, 3], la somme vaut :",
+      [
+       "10",
+       "8",
+       "30"
+      ],
+      0,
+      "2 + 5 + 3."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Listes",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le dernier indice d'une liste de 5 éléments est :",
+     [
+      "4",
+      "5",
+      "6"
+     ],
+     0,
+     "On commence à 0."
+    ],
+    [
+     "Quelle instruction ajoute 8 à la liste L ?",
+     [
+      "L.append(8)",
+      "L.add[8]",
+      "append L 8"
+     ],
+     0,
+     "Méthode append."
+    ]
+   ],
+   [
+    "Écris un programme qui calcule le maximum d'une liste L sans utiliser max().",
+    "m = L[0] ; for x in L: if x > m: m = x ; print(m). Barème : initialisation (2), boucle (2), comparaison (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les fonctions en Python",
+  "d": "Définir et appeler une fonction avec des paramètres.",
+  "lessons": [
+   [
+    "Définir une fonction",
+    "def carre(x): return x * x définit une fonction de paramètre x. L'appel carre(4) renvoie 16. return renvoie la valeur au programme appelant.",
+    [
+     [
+      "carre(5) renvoie :",
+      [
+       "25",
+       "10",
+       "5"
+      ],
+      0,
+      "5 × 5."
+     ],
+     [
+      "Le mot-clé « def » sert à :",
+      [
+       "Définir une fonction",
+       "Afficher un texte",
+       "Lire une saisie"
+      ],
+      0,
+      "def = define."
+     ]
+    ]
+   ],
+   [
+    "return et print",
+    "print affiche une valeur à l'écran mais ne la renvoie pas ; return renvoie une valeur qu'on peut réutiliser. Les variables créées dans une fonction sont locales : elles n'existent pas à l'extérieur.",
+    [
+     [
+      "Pour réutiliser un résultat calculé, on utilise :",
+      [
+       "return",
+       "print seulement",
+       "input"
+      ],
+      0,
+      "return fournit la valeur."
+     ],
+     [
+      "Une variable locale :",
+      [
+       "N'existe que dans la fonction",
+       "Existe partout",
+       "Est toujours globale"
+      ],
+      0,
+      "Portée limitée."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Fonctions",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "def somme(a, b): return a + b. Que vaut somme(3, 4) ?",
+     [
+      "7",
+      "34",
+      "12"
+     ],
+     0,
+     "3 + 4."
+    ],
+    [
+     "Combien de paramètres a def f(x, y, z) ?",
+     [
+      "3",
+      "1",
+      "0"
+     ],
+     0,
+     "x, y et z."
+    ]
+   ],
+   [
+    "Écris une fonction « aire_rectangle(L, l) » qui renvoie l'aire, puis donne l'appel pour L = 5 et l = 3.",
+    "def aire_rectangle(L, l): return L * l ; aire_rectangle(5, 3) renvoie 15. Barème : définition (3), return (1), appel et résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le coût de revient",
+  "d": "Calculer coût d'achat, coût de production et coût de revient.",
+  "lessons": [
+   [
+    "Coût d'achat et de production",
+    "Coût d'achat = prix d'achat + frais d'achat. Coût de production = coût d'achat des matières + main-d'œuvre + charges indirectes. Exemple : 1 000 + 100 = 1 100 de coût d'achat ; 1 100 + 400 + 200 = 1 700 de coût de production.",
+    [
+     [
+      "Prix d'achat 800 et frais d'achat 60 : le coût d'achat est :",
+      [
+       "860",
+       "740",
+       "800"
+      ],
+      0,
+      "800 + 60."
+     ],
+     [
+      "Le coût de production comprend :",
+      [
+       "Matières, main-d'œuvre et charges indirectes",
+       "Seulement le prix de vente",
+       "Seulement l'impôt"
+      ],
+      0,
+      "Tous les coûts de fabrication."
+     ]
+    ]
+   ],
+   [
+    "Coût de revient et résultat",
+    "Coût de revient = coût de production + coût de distribution. Si le coût de production est 1 700 et la distribution 300, le coût de revient est 2 000. Résultat = prix de vente − coût de revient : 2 400 − 2 000 = 400.",
+    [
+     [
+      "Coût de production 1 700 et distribution 300 : le coût de revient est :",
+      [
+       "2 000",
+       "1 400",
+       "1 700"
+      ],
+      0,
+      "1 700 + 300."
+     ],
+     [
+      "Prix de vente 2 400 et coût de revient 2 000 : le résultat est :",
+      [
+       "400",
+       "4 400",
+       "−400"
+      ],
+      0,
+      "2 400 − 2 000."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Coûts",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si le prix de vente est inférieur au coût de revient :",
+     [
+      "L'entreprise perd de l'argent",
+      "Elle gagne",
+      "Le résultat est nul toujours"
+     ],
+     0,
+     "Le résultat est négatif."
+    ],
+    [
+     "Coût d'achat 500, charges de production 300, distribution 100 : le coût de revient est :",
+     [
+      "900",
+      "800",
+      "500"
+     ],
+     0,
+     "500 + 300 + 100."
+    ]
+   ],
+   [
+    "Une entreprise a un coût de production de 5 000 dinars, des frais de distribution de 500 dinars et vend ses produits 6 200 dinars. Calcule le coût de revient et le résultat.",
+    "Coût de revient = 5 000 + 500 = 5 500 ; résultat = 6 200 − 5 500 = 700 dinars. Barème : coût de revient (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'élasticité-prix de la demande",
+  "d": "Mesurer la sensibilité de la demande au prix.",
+  "lessons": [
+   [
+    "Calcul",
+    "L'élasticité-prix e = variation relative de la quantité demandée ÷ variation relative du prix. Si le prix augmente de 10 % et la quantité baisse de 20 %, e = −20 ÷ 10 = −2.",
+    [
+     [
+      "Prix +10 %, quantité −20 % : e vaut :",
+      [
+       "−2",
+       "2",
+       "−0,5"
+      ],
+      0,
+      "−20 ÷ 10."
+     ],
+     [
+      "L'élasticité-prix mesure :",
+      [
+       "La sensibilité de la demande au prix",
+       "Le revenu",
+       "La production"
+      ],
+      0,
+      "C'est son objet."
+     ]
+    ]
+   ],
+   [
+    "Interprétation",
+    "Si |e| > 1, la demande est élastique : elle réagit fortement au prix (voyages, produits de luxe). Si |e| < 1, elle est inélastique : elle réagit peu (pain, médicaments).",
+    [
+     [
+      "Un bien de première nécessité a généralement une demande :",
+      [
+       "Inélastique",
+       "Très élastique",
+       "Nulle"
+      ],
+      0,
+      "On l'achète quel que soit le prix."
+     ],
+     [
+      "Si |e| = 3, la demande est :",
+      [
+       "Élastique",
+       "Inélastique",
+       "Parfaitement stable"
+      ],
+      0,
+      "|e| > 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Élasticité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Prix −5 %, quantité +15 % : e vaut :",
+     [
+      "−3",
+      "3",
+      "−0,33"
+     ],
+     0,
+     "15 ÷ (−5)."
+    ],
+    [
+     "Si un commerçant baisse le prix d'un bien élastique, son chiffre d'affaires tend à :",
+     [
+      "Augmenter",
+      "Diminuer",
+      "Rester nul"
+     ],
+     0,
+     "La quantité augmente plus que la baisse du prix."
+    ]
+   ],
+   [
+    "Le prix d'un article passe de 100 à 110 dinars et la quantité demandée de 200 à 180. Calcule l'élasticité-prix et interprète-la.",
+    "Prix +10 % ; quantité −10 % ; e = −1 : élasticité unitaire (demande ni très élastique ni inélastique). Barème : variations (3), e (2), interprétation (1)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'énergie potentielle et l'énergie mécanique",
+  "d": "Énergie potentielle de pesanteur et conservation de l'énergie mécanique.",
+  "lessons": [
+   [
+    "Énergie potentielle",
+    "L'énergie potentielle de pesanteur est Ep = m × g × h (en joules). Avec m = 2 kg, g = 10 N/kg et h = 5 m, Ep = 100 J. L'énergie cinétique vaut Ec = ½ m v².",
+    [
+     [
+      "Ep pour m = 2 kg, g = 10 N/kg et h = 5 m :",
+      [
+       "100 J",
+       "10 J",
+       "20 J"
+      ],
+      0,
+      "2 × 10 × 5."
+     ],
+     [
+      "L'énergie cinétique dépend de :",
+      [
+       "La masse et la vitesse",
+       "Seulement la hauteur",
+       "La couleur"
+      ],
+      0,
+      "Ec = ½ m v²."
+     ]
+    ]
+   ],
+   [
+    "Énergie mécanique",
+    "L'énergie mécanique Em = Ec + Ep. En l'absence de frottements, Em se conserve : un objet qui tombe perd de l'énergie potentielle et gagne de l'énergie cinétique. Chute libre de 5 m : v = √(2 g h) = 10 m/s.",
+    [
+     [
+      "En chute libre sans frottements, Em :",
+      [
+       "Se conserve",
+       "Diminue toujours",
+       "Devient nulle"
+      ],
+      0,
+      "Ec augmente quand Ep diminue."
+     ],
+     [
+      "Une bille lâchée de 5 m arrive au sol avec une vitesse de :",
+      [
+       "10 m/s",
+       "5 m/s",
+       "50 m/s"
+      ],
+      0,
+      "v = √(2 × 10 × 5)."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Énergie mécanique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un objet de 1 kg à 3 m de hauteur (g = 10) a une énergie potentielle de :",
+     [
+      "30 J",
+      "3 J",
+      "13 J"
+     ],
+     0,
+     "1 × 10 × 3."
+    ],
+    [
+     "Avec frottements, l'énergie mécanique :",
+     [
+      "Diminue",
+      "Augmente toujours",
+      "Est conservée exactement"
+     ],
+     0,
+     "Une partie devient chaleur."
+    ]
+   ],
+   [
+    "Une balle de 0,5 kg est lâchée d'une hauteur de 20 m (g = 10). Calcule Ep au départ puis la vitesse d'arrivée au sol sans frottements.",
+    "Ep = 0,5 × 10 × 20 = 100 J ; Em conservée donc ½ m v² = 100, v² = 400, v = 20 m/s. Barème : Ep (2), conservation (2), vitesse (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "La contraction musculaire et l'énergie",
+  "d": "Origine de l'énergie de la contraction musculaire.",
+  "lessons": [
+   [
+    "L'ATP, source d'énergie",
+    "La contraction musculaire consomme de l'énergie fournie par l'ATP. Le muscle renouvelle son ATP à partir du glucose, avec ou sans dioxygène. Une partie de l'énergie est libérée sous forme de chaleur.",
+    [
+     [
+      "L'énergie directe de la contraction vient de :",
+      [
+       "L'ATP",
+       "Du calcium seul",
+       "De l'eau"
+      ],
+      0,
+      "L'ATP est la molécule énergétique."
+     ],
+     [
+      "Une partie de l'énergie du muscle est perdue sous forme de :",
+      [
+       "Chaleur",
+       "Lumière",
+       "Glucose"
+      ],
+      0,
+      "Rendement incomplet."
+     ]
+    ]
+   ],
+   [
+    "Voies aérobie et anaérobie",
+    "En présence de dioxygène, la respiration produit beaucoup d'ATP à partir du glucose. En effort intense et bref, le muscle utilise la fermentation lactique, moins efficace, qui produit de l'acide lactique et favorise la fatigue.",
+    [
+     [
+      "La fermentation lactique se déroule :",
+      [
+       "Sans dioxygène",
+       "Seulement avec dioxygène",
+       "Dans le sang uniquement"
+      ],
+      0,
+      "Voie anaérobie."
+     ],
+     [
+      "L'accumulation d'acide lactique provoque :",
+      [
+       "De la fatigue musculaire",
+       "Un repos total",
+       "Une croissance du muscle"
+      ],
+      0,
+      "Elle gêne la contraction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Muscle",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Lors d'un effort long et modéré, le muscle utilise surtout :",
+     [
+      "La respiration",
+      "La fermentation lactique",
+      "Aucune énergie"
+     ],
+     0,
+     "Le dioxygène est disponible."
+    ],
+    [
+     "La respiration produit :",
+     [
+      "Plus d'ATP que la fermentation",
+      "Moins d'ATP",
+      "Pas d'ATP"
+     ],
+     0,
+     "Rendement meilleur."
+    ]
+   ],
+   [
+    "Compare les deux voies de production d'ATP du muscle (condition, produits, efficacité).",
+    "Respiration : avec dioxygène, produit CO₂ et eau, beaucoup d'ATP. Fermentation lactique : sans dioxygène, produit acide lactique, peu d'ATP. Barème : 2 points par critère."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Argumenter : thèse, arguments, exemples",
+  "d": "Construire un paragraphe argumentatif.",
+  "lessons": [
+   [
+    "Thèse et arguments",
+    "La thèse est l'opinion défendue. L'argument est une raison qui soutient la thèse. L'exemple illustre l'argument. Exemple : thèse : lire est utile ; argument : la lecture enrichit le vocabulaire ; exemple : un roman fait découvrir des mots nouveaux.",
+    [
+     [
+      "La thèse est :",
+      [
+       "L'opinion défendue",
+       "Un exemple",
+       "Une conclusion seulement"
+      ],
+      0,
+      "Elle est le point de vue."
+     ],
+     [
+      "Un exemple sert à :",
+      [
+       "Illustrer un argument",
+       "Remplacer la thèse",
+       "Terminer le texte"
+      ],
+      0,
+      "Il rend l'argument concret."
+     ]
+    ]
+   ],
+   [
+    "Connecteurs",
+    "Pour organiser : d'abord, ensuite, enfin. Pour ajouter : de plus, en outre. Pour opposer : mais, cependant. Pour conclure : donc, par conséquent. La concession reconnaît un point adverse avant de le réfuter : Certes..., mais...",
+    [
+     [
+      "« Cependant » exprime :",
+      [
+       "L'opposition",
+       "L'addition",
+       "La conclusion"
+      ],
+      0,
+      "Connecteur d'opposition."
+     ],
+     [
+      "« Certes..., mais... » est :",
+      [
+       "Une concession",
+       "Une conclusion",
+       "Un exemple"
+      ],
+      0,
+      "On reconnaît puis on réfute."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Argumentation",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Quel connecteur ajoute un argument ?",
+     [
+      "De plus",
+      "Cependant",
+      "Donc"
+     ],
+     0,
+     "Il ajoute."
+    ],
+    [
+     "Dans un texte argumentatif, la conclusion :",
+     [
+      "Reprend la thèse",
+      "Introduit un nouveau sujet",
+      "Supprime les arguments"
+     ],
+     0,
+     "Elle clôt le raisonnement."
+    ]
+   ],
+   [
+    "Rédige un court paragraphe (4 à 5 phrases) qui défend la thèse « Le sport est indispensable aux jeunes ». Utilise un argument, un exemple et des connecteurs.",
+    "Exemple : Le sport est indispensable aux jeunes. D'abord, il améliore la santé. Par exemple, courir renforce le cœur. De plus, il apprend l'esprit d'équipe. Donc il faut le pratiquer. Barème : thèse (1), argument (2), exemple (1), connecteurs (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Reported speech: statements and questions",
+  "d": "Report statements and questions.",
+  "lessons": [
+   [
+    "Reporting statements",
+    "In reported speech the verb usually moves one tense back and pronouns change. 'I am tired,' she said becomes She said (that) she was tired. Present simple becomes past simple; will becomes would.",
+    [
+     [
+      "Report: 'I like tea,' he said.",
+      [
+       "He said he liked tea.",
+       "He said he likes tea yesterday.",
+       "He said I liked tea."
+      ],
+      0,
+      "Present simple becomes past simple."
+     ],
+     [
+      "Report: 'I will come,' she said.",
+      [
+       "She said she would come.",
+       "She said she will come.",
+       "She said I would come."
+      ],
+      0,
+      "will becomes would."
+     ]
+    ]
+   ],
+   [
+    "Questions and time words",
+    "Yes/no questions use if/whether: 'Are you ready?' becomes He asked if I was ready. Time words change: today → that day, tomorrow → the next day, yesterday → the day before.",
+    [
+     [
+      "Report: 'Do you play football?' he asked.",
+      [
+       "He asked if I played football.",
+       "He asked do I play football.",
+       "He asked that I played football."
+      ],
+      0,
+      "Use if, no inversion."
+     ],
+     [
+      "'tomorrow' becomes:",
+      [
+       "the next day",
+       "the day before",
+       "that night"
+      ],
+      0,
+      "Reported time word."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Reported speech",
+   "Answer using the lesson.",
+   [
+    [
+     "Report: 'We are leaving today,' they said.",
+     [
+      "They said they were leaving that day.",
+      "They said we are leaving today.",
+      "They said they are leaving today."
+     ],
+     0,
+     "Tense and time word change."
+    ],
+    [
+     "Report: 'Where do you live?' she asked me.",
+     [
+      "She asked me where I lived.",
+      "She asked me where do I live.",
+      "She asked me where I live yesterday."
+     ],
+     0,
+     "Question order becomes a statement."
+    ]
+   ],
+   [
+    "Report these sentences: (1) 'I am hungry,' Sami said. (2) 'Do you like music?' Leila asked me.",
+    "(1) Sami said (that) he was hungry. (2) Leila asked me if I liked music. Marking: 3 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "النص الحجاجي",
+  "d": "بناء نص يدافع عن رأي بالحجج.",
+  "lessons": [
+   [
+    "عناصر النص الحجاجي",
+    "النص الحجاجي يقنع القارئ بفكرة. عناصره: الدعوى (الرأي المدافع عنه) والحجج (الأسباب) والأمثلة (تقوّي الحجة) والخاتمة (تؤكد الدعوى).",
+    [
+     [
+      "الدعوى في النص الحجاجي هي:",
+      [
+       "الرأي المدافع عنه",
+       "المثال",
+       "الخاتمة"
+      ],
+      0,
+      "هي الفكرة الأساسية."
+     ],
+     [
+      "الغرض من الحجة:",
+      [
+       "إقناع القارئ",
+       "ملء الفراغ",
+       "الحذف"
+      ],
+      0,
+      "تدعم الدعوى."
+     ]
+    ]
+   ],
+   [
+    "أدوات الربط",
+    "نستعمل أدوات الربط لترتيب الأفكار: أولًا، ثم، لأن (التعليل)، لذلك (النتيجة)، غير أن (الاستدراك)، وأخيرًا. فهي تجعل الاستدلال منسجمًا.",
+    [
+     [
+      "«لأن» أداة:",
+      [
+       "تعليل",
+       "استدراك",
+       "تعداد"
+      ],
+      0,
+      "تبيّن السبب."
+     ],
+     [
+      "«غير أن» تفيد:",
+      [
+       "الاستدراك والمخالفة",
+       "التعليل",
+       "الختام"
+      ],
+      0,
+      "تعارض ما قبلها."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحجاج",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحجة القوية:",
+     [
+      "تدعمها أمثلة ووقائع",
+      "لا تحتاج دليلًا",
+      "تكرّر الدعوى فقط"
+     ],
+     0,
+     "الدليل يقوّيها."
+    ],
+    [
+     "«لذلك» تُستعمل لعرض:",
+     [
+      "النتيجة",
+      "السبب",
+      "الشك"
+     ],
+     0,
+     "تأتي بعد الحجة."
+    ]
+   ],
+   [
+    "دافع في فقرة قصيرة عن الدعوى: «القراءة ضرورية للتلميذ»، مستعملًا حجة ومثالًا وأداتي ربط.",
+    "القراءة ضرورية للتلميذ لأنها تثري لغته. مثال: من يقرأ القصص يتعلم كلمات جديدة. لذلك ينبغي أن يقرأ كل يوم. التنقيط: الدعوى (1)، الحجة (2)، المثال (1)، أدوات الربط (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Le raisonnement par récurrence",
+  "d": "Démontrer une propriété pour tout entier n.",
+  "lessons": [
+   [
+    "Principe",
+    "Pour démontrer qu'une propriété P(n) est vraie pour tout n ≥ n₀ : initialisation (P(n₀) est vraie), hérédité (si P(n) est vraie alors P(n+1) est vraie), conclusion (P(n) est vraie pour tout n ≥ n₀).",
+    [
+     [
+      "L'initialisation consiste à :",
+      [
+       "Vérifier la propriété au premier rang",
+       "Démontrer l'hérédité",
+       "Conclure"
+      ],
+      0,
+      "On commence par n₀."
+     ],
+     [
+      "L'hérédité consiste à montrer que :",
+      [
+       "P(n) vraie implique P(n+1) vraie",
+       "P(n) est fausse",
+       "n est pair"
+      ],
+      0,
+      "On passe d'un rang au suivant."
+     ]
+    ]
+   ],
+   [
+    "Exemple",
+    "Montrons que 1 + 2 + ... + n = n(n+1)/2. Pour n = 1 : 1 = 1×2/2, vrai. Si 1 + ... + n = n(n+1)/2, alors 1 + ... + n + (n+1) = n(n+1)/2 + (n+1) = (n+1)(n+2)/2 : la propriété est vraie au rang n+1.",
+    [
+     [
+      "Pour n = 3, 1 + 2 + 3 vaut :",
+      [
+       "6",
+       "3",
+       "9"
+      ],
+      0,
+      "3×4/2 = 6."
+     ],
+     [
+      "Dans l'hérédité, on utilise :",
+      [
+       "L'hypothèse de récurrence",
+       "Seulement l'initialisation",
+       "Aucune hypothèse"
+      ],
+      0,
+      "On suppose P(n) vraie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Récurrence",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour montrer que 2^n > n pour tout n ≥ 0, l'initialisation est :",
+     [
+      "n = 0 : 1 > 0",
+      "n = 5",
+      "n = −1"
+     ],
+     0,
+     "On commence au premier rang."
+    ],
+    [
+     "Sans initialisation, la preuve par récurrence est :",
+     [
+      "Incomplète",
+      "Complète",
+      "Fausse toujours"
+     ],
+     0,
+     "Il faut un point de départ."
+    ]
+   ],
+   [
+    "Démontre par récurrence que pour tout entier n ≥ 1, la somme 1 + 3 + 5 + ... + (2n − 1) vaut n².",
+    "Initialisation : n = 1, somme = 1 = 1². Hérédité : si la somme est n², alors n² + (2n + 1) = (n + 1)². Conclusion : vrai pour tout n ≥ 1. Barème : initialisation (2), hérédité (3), conclusion (1)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Limites et asymptotes",
+  "d": "Limites en l'infini, en un point et asymptotes d'une courbe.",
+  "lessons": [
+   [
+    "Asymptote horizontale",
+    "Si lim f(x) = l quand x tend vers +∞, la droite y = l est asymptote horizontale à la courbe. Exemple : lim 1/x = 0 en +∞, donc y = 0 est asymptote de la courbe de 1/x.",
+    [
+     [
+      "Si lim f(x) = 2 en +∞, la courbe admet :",
+      [
+       "Une asymptote horizontale y = 2",
+       "Une asymptote verticale x = 2",
+       "Aucune asymptote"
+      ],
+      0,
+      "Limite finie en l'infini."
+     ],
+     [
+      "lim 1/x quand x tend vers +∞ vaut :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "Le quotient devient très petit."
+     ]
+    ]
+   ],
+   [
+    "Asymptote verticale",
+    "Si lim f(x) = ±∞ quand x tend vers a, la droite x = a est asymptote verticale. Pour f(x) = (2x + 1) ÷ (x − 1) : limite 2 en ±∞ donc y = 2 asymptote horizontale ; le dénominateur s'annule en 1 donc x = 1 asymptote verticale.",
+    [
+     [
+      "f(x) = (2x + 1) ÷ (x − 1) a pour asymptote verticale :",
+      [
+       "x = 1",
+       "x = 2",
+       "y = 1"
+      ],
+      0,
+      "Le dénominateur s'annule en 1."
+     ],
+     [
+      "La limite de f en +∞ est :",
+      [
+       "2",
+       "1",
+       "+∞"
+      ],
+      0,
+      "On compare les termes de plus haut degré : 2x ÷ x."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Limites",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f(x) = 1 ÷ (x − 3) a pour asymptote verticale :",
+     [
+      "x = 3",
+      "x = 0",
+      "y = 3"
+     ],
+     0,
+     "Le dénominateur s'annule."
+    ],
+    [
+     "f(x) = 3 + 1/x a pour asymptote horizontale en +∞ :",
+     [
+      "y = 3",
+      "y = 0",
+      "x = 3"
+     ],
+     0,
+     "1/x tend vers 0."
+    ]
+   ],
+   [
+    "Étudie les asymptotes de f(x) = (3x − 2) ÷ (x + 1).",
+    "Limite en ±∞ : 3, donc y = 3 asymptote horizontale. Dénominateur nul en −1, donc x = −1 asymptote verticale. Barème : horizontale (3), verticale (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les lois de Kirchhoff",
+  "d": "Loi des nœuds et loi des mailles.",
+  "lessons": [
+   [
+    "Loi des nœuds",
+    "En un nœud, la somme des intensités des courants qui arrivent est égale à la somme des intensités des courants qui partent. Si I₁ = 3 A et I₂ = 2 A arrivent, I₃ = 5 A repart.",
+    [
+     [
+      "I₁ = 4 A et I₂ = 1 A arrivent à un nœud : le courant qui repart vaut :",
+      [
+       "5 A",
+       "3 A",
+       "4 A"
+      ],
+      0,
+      "4 + 1."
+     ],
+     [
+      "La loi des nœuds exprime la conservation :",
+      [
+       "De la charge électrique",
+       "De la masse seulement",
+       "De la température"
+      ],
+      0,
+      "Le courant n'est pas créé ni perdu."
+     ]
+    ]
+   ],
+   [
+    "Loi des mailles",
+    "Dans une maille, la somme algébrique des tensions est nulle. Pour une pile de 12 V alimentant deux résistances en série, U₁ + U₂ = 12 V : si U₁ = 5 V, alors U₂ = 7 V.",
+    [
+     [
+      "E = 12 V, U₁ = 5 V : U₂ vaut :",
+      [
+       "7 V",
+       "17 V",
+       "5 V"
+      ],
+      0,
+      "12 − 5."
+     ],
+     [
+      "La loi des mailles s'applique à :",
+      [
+       "Une boucle fermée du circuit",
+       "Un seul fil",
+       "Un nœud"
+      ],
+      0,
+      "On parcourt la maille."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Kirchhoff",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Deux courants de 2 A et 3 A sortent d'un nœud : le courant entrant vaut :",
+     [
+      "5 A",
+      "1 A",
+      "6 A"
+     ],
+     0,
+     "Entrant = sortant."
+    ],
+    [
+     "Dans une maille, E = 10 V, U₁ = 4 V, U₂ = 3 V, U₃ = ? :",
+     [
+      "3 V",
+      "7 V",
+      "17 V"
+     ],
+     0,
+     "10 − 4 − 3."
+    ]
+   ],
+   [
+    "Un nœud reçoit I₁ = 6 A et I₂ = 2 A, et deux branches repartent avec I₃ = 5 A et I₄. Calcule I₄. Puis dans une maille de 9 V avec trois tensions U₁ = 2 V, U₂ = 4 V, calcule U₃.",
+    "I₄ = 6 + 2 − 5 = 3 A. U₃ = 9 − 2 − 4 = 3 V. Barème : 3 points par calcul."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "L'analyse fonctionnelle : le diagramme FAST",
+  "d": "Décomposer une fonction de service en fonctions techniques et solutions.",
+  "lessons": [
+   [
+    "Fonction de service",
+    "Une fonction de service exprime ce que le produit doit faire pour l'utilisateur (FP, fonction principale : « Permettre l'ouverture automatique du portail »). Les fonctions techniques (FT) décrivent comment la fonction est assurée.",
+    [
+     [
+      "La fonction principale (FP) décrit :",
+      [
+       "Le service rendu à l'utilisateur",
+       "La couleur de l'objet",
+       "Le prix"
+      ],
+      0,
+      "Pourquoi le produit existe."
+     ],
+     [
+      "Une fonction technique répond à la question :",
+      [
+       "Comment ?",
+       "Qui ?",
+       "Où ?"
+      ],
+      0,
+      "Elle détaille le moyen."
+     ]
+    ]
+   ],
+   [
+    "Lire un diagramme FAST",
+    "Le diagramme FAST se lit de gauche à droite avec la question « Comment ? » et de droite à gauche avec « Pourquoi ? ». Il se termine par les solutions technologiques : moteur, capteur, réducteur, etc.",
+    [
+     [
+      "Pour détailler une fonction vers la droite on demande :",
+      [
+       "Comment ?",
+       "Pourquoi ?",
+       "Quand ?"
+      ],
+      0,
+      "On descend dans les détails."
+     ],
+     [
+      "Une solution technologique est :",
+      [
+       "Un composant réel qui réalise la fonction",
+       "Une idée sans objet",
+       "Le titre du diagramme"
+      ],
+      0,
+      "Ex. : un moteur électrique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "FAST",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Fournir l'énergie mécanique » peut être assuré par :",
+     [
+      "Un moteur électrique",
+      "Une règle",
+      "Un stylo"
+     ],
+     0,
+     "Il convertit l'énergie électrique."
+    ],
+    [
+     "De droite à gauche, on pose la question :",
+     [
+      "Pourquoi ?",
+      "Comment ?",
+      "Combien ?"
+     ],
+     0,
+     "On remonte vers la fonction principale."
+    ]
+   ],
+   [
+    "Pour la FP « Ouvrir automatiquement le portail », propose deux fonctions techniques et une solution technologique pour chacune.",
+    "Exemples : détecter la demande d'ouverture (récepteur radio) ; produire le mouvement (moteur électrique). Barème : 1,5 point par fonction et par solution."
+   ]
+  ]
  }
 ]
