@@ -18,8 +18,8 @@ const pages: RouteRecordRaw[] = [
   { path: '', component: () => import('./features/home/HomeView.vue') },
   {
     path: 'dashboard',
-    component: () => import('./features/home/DashboardView.vue'),
-    meta: signedIn(['student']),
+    component: () => import('./features/dashboard/DashboardView.vue'),
+    meta: signedIn(),
   },
   { path: 'login', component: () => import('./features/auth/LoginView.vue') },
   { path: 'register', component: () => import('./features/auth/RegisterView.vue') },

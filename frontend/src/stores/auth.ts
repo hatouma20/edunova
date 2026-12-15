@@ -4,11 +4,11 @@ import { api, setCsrfToken } from '../api/client'
 import type { Role, Session, User } from '../api/types'
 
 export const homeOf: Record<Role, string> = {
-  teacher: '/teacher/profile',
+  teacher: '/dashboard',
   student: '/dashboard',
-  parent: '/children',
-  admin: '/admin/profiles',
-  super_admin: '/admin/profiles',
+  parent: '/dashboard',
+  admin: '/dashboard',
+  super_admin: '/dashboard',
 }
 
 export const useAuthStore = defineStore('auth', () => {

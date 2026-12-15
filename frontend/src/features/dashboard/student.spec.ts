@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { fakeApi, session, visit } from '../test-utils'
+import { fakeApi, session, visit } from '../../test-utils'
 
 const future = new Date(Date.now() + 3 * 86_400_000).toISOString()
 const past = new Date(Date.now() - 3 * 86_400_000).toISOString()
@@ -53,11 +53,5 @@ describe('student dashboard', () => {
     expect(wrapper.text()).not.toContain('Passée')
     expect(wrapper.text()).not.toContain('Annulée')
     expect(wrapper.text()).toContain('You are not following any course yet')
-  })
-
-  it('is reserved to students', async () => {
-    fakeApi({ 'GET /auth/me': session('teacher') })
-    const { router } = await visit('/dashboard')
-    expect(router.currentRoute.value.path).toBe('/')
   })
 })

@@ -518,6 +518,59 @@
     "nextSession": "Prochaine séance",
     "noSession": "Aucune séance prévue.",
     "findTeacher": "Trouver un enseignant",
-    "start": "Commencer"
+    "start": "Commencer",
+    "teacher": {
+      "intro": "Vos cours, vos élèves et ce qui attend votre réponse.",
+      "newCourse": "Gérer mes cours",
+      "profile": {
+        "missing": "Complétez votre profil enseignant : un administrateur doit le valider avant que vos cours soient publiés.",
+        "pending": "Votre profil est en attente de validation. Vos cours seront publiables dès son approbation.",
+        "rejected": "Votre profil a été refusé. Corrigez-le et renvoyez-le pour une nouvelle validation.",
+        "open": "Ouvrir mon profil"
+      },
+      "toGrade": "Copies à corriger",
+      "pendingBookings": "Séances à confirmer",
+      "openReports": "Signalements sur vos cours",
+      "rating": "Note moyenne ({count} avis)",
+      "published": "Cours publiés",
+      "drafts": "Brouillons",
+      "students": "Élèves inscrits",
+      "assessmentsOpen": "Devoirs en cours",
+      "myCourses": "Mes cours",
+      "noCourses": "Vous n'avez encore aucun cours. Reprenez un cours de départ depuis la bibliothèque.",
+      "library": "Ouvrir la bibliothèque",
+      "courseLine": "{students} élèves · {lessons} leçons",
+      "blocked": "Retiré",
+      "live": "Publié",
+      "draft": "Brouillon",
+      "sessions": "Prochaines séances"
+    },
+    "parent": {
+      "intro": "Le suivi de vos enfants en un coup d'œil.",
+      "noChildren": "Aucun enfant n'est encore rattaché à votre compte.",
+      "quizAverage": "Moyenne aux quiz",
+      "due": "À rendre : {count}",
+      "missed": "Non rendus : {count}",
+      "mark": "Moyenne des devoirs : {mark} / 20"
+    },
+    "admin": {
+      "intro": "L'état de la plateforme et ce qui demande une décision.",
+      "attention": "À traiter",
+      "profiles": "Profils à valider",
+      "reports": "Signalements ouverts",
+      "blocked": "Cours retirés",
+      "suspended": "Comptes suspendus",
+      "platform": "La plateforme",
+      "users": "Utilisateurs",
+      "published": "Cours publiés",
+      "drafts": "Brouillons",
+      "enrollments": "Inscriptions",
+      "quizzes": "Quiz passés",
+      "bookings": "Séances à venir",
+      "bookingsPending": "Séances en attente",
+      "newWeek": "Nouveaux comptes (7 jours)",
+      "lessons": "Leçons",
+      "recent": "Derniers comptes"
+    }
   }
 }
