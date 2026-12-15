@@ -118836,5 +118836,915 @@
     "ثلاث صفات وأدلة. التنقيط: كل صفة (2)."
    ]
   ]
+ },
+ {
+  "s": "french",
+  "l": "b6",
+  "g": "fr",
+  "t": "Le portrait et la description d'un animal",
+  "d": "Décrire avec précision.",
+  "lessons": [
+   [
+    "Décrire un animal",
+    "Pour décrire un animal : le nommer, donner sa taille, son pelage ou sa peau, ses membres, son habitat et son comportement. On emploie des adjectifs précis et le présent de description : Le chat est un petit mammifère au pelage doux.",
+    [
+     [
+      "On décrit un animal par :",
+      [
+       "son aspect, son habitat, son comportement",
+       "son prix",
+       "son nom seulement"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Le temps de la description :",
+      [
+       "le présent",
+       "le futur",
+       "le passé simple"
+      ],
+      0,
+      "Temps."
+     ]
+    ]
+   ],
+   [
+    "Adjectifs et comparaisons",
+    "Les adjectifs précisent : un grand oiseau, des plumes colorées. La comparaison rend l'image vivante : rapide comme l'éclair. Le verbe d'état (être, paraître) relie le nom à ses qualités.",
+    [
+     [
+      "« rapide comme l'éclair » est :",
+      [
+       "une comparaison",
+       "une règle",
+       "un titre"
+      ],
+      0,
+      "Figure."
+     ],
+     [
+      "« paraître » est un verbe :",
+      [
+       "d'état",
+       "de mouvement",
+       "d'action seulement"
+      ],
+      0,
+      "Nature."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Choisis la bonne réponse.",
+   [
+    [
+     "Adjectif de « la girafe » :",
+     [
+      "haute",
+      "mangeons",
+      "vite"
+     ],
+     0,
+     "Adjectif."
+    ],
+    [
+     "Un champ lexical de l'animal :",
+     [
+      "pelage, griffes, queue",
+      "table, chaise",
+      "livre, cahier"
+     ],
+     0,
+     "Lexique."
+    ]
+   ],
+   [
+    "Décris l'animal de ton choix en huit lignes (aspect, habitat, comportement).",
+    "Trois rubriques et un adjectif par ligne. Barème : rubriques (3), langue (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b6",
+  "g": "fr",
+  "t": "Les nombres décimaux : multiplication et division",
+  "d": "Multiplier et diviser des décimaux.",
+  "lessons": [
+   [
+    "Multiplication",
+    "Pour multiplier deux décimaux, on multiplie comme des entiers puis on place la virgule : ⁦2,5 × 3 = 7,5⁩ et ⁦0,4 × 0,5 = 0,20⁩. Multiplier par ⁦10⁩, ⁦100⁩ décale la virgule vers la droite.",
+    [
+     [
+      "⁦1,2 × 5⁩ =",
+      [
+       "6",
+       "60",
+       "0,6"
+      ],
+      0,
+      "⁦12 × 5 ÷ 10⁩."
+     ],
+     [
+      "⁦3,14 × 10⁩ =",
+      [
+       "31,4",
+       "314",
+       "3,14"
+      ],
+      0,
+      "Décalage."
+     ]
+    ]
+   ],
+   [
+    "Division",
+    "Pour diviser par un décimal, on multiplie dividende et diviseur par une puissance de 10 : ⁦7,5 ÷ 2,5 = 75 ÷ 25 = 3⁩. Diviser par ⁦10⁩ décale la virgule vers la gauche.",
+    [
+     [
+      "⁦7,5 ÷ 2,5⁩ =",
+      [
+       "3",
+       "30",
+       "0,3"
+      ],
+      0,
+      "⁦75 ÷ 25⁩."
+     ],
+     [
+      "⁦45 ÷ 10⁩ =",
+      [
+       "4,5",
+       "450",
+       "0,45"
+      ],
+      0,
+      "Décalage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "⁦0,5 × 0,5⁩ =",
+     [
+      "0,25",
+      "2,5",
+      "0,025"
+     ],
+     0,
+     "⁦5 × 5 = 25⁩."
+    ],
+    [
+     "⁦12 ÷ 0,5⁩ =",
+     [
+      "24",
+      "6",
+      "2,4"
+     ],
+     0,
+     "⁦120 ÷ 5⁩."
+    ]
+   ],
+   [
+    "Un ruban de 2,4 m est coupé en morceaux de 0,3 m. Combien de morceaux obtient-on ?",
+    "⁦2,4 ÷ 0,3 = 8⁩ morceaux. Barème : opération (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "Telling the time and talking about daily life",
+  "d": "Say the time and describe your day.",
+  "lessons": [
+   [
+    "The time",
+    "It's three o'clock. It's half past four. It's a quarter to six. It's ten past two. We use 'at' with times: I get up at seven. School starts at eight.",
+    [
+     [
+      "'half past four' is:",
+      [
+       "4:30",
+       "3:30",
+       "5:30"
+      ],
+      0,
+      "Time."
+     ],
+     [
+      "'a quarter to six' is:",
+      [
+       "5:45",
+       "6:15",
+       "5:15"
+      ],
+      0,
+      "Time."
+     ]
+    ]
+   ],
+   [
+    "Daily routine",
+    "I wake up at six, have breakfast, go to school, have lunch at noon, do my homework and go to bed at ten. Use first, then, after that, finally to order actions.",
+    [
+     [
+      "To order actions we use:",
+      [
+       "first, then, finally",
+       "yesterday, tomorrow",
+       "can, must"
+      ],
+      0,
+      "Linkers."
+     ],
+     [
+      "'at' is used with:",
+      [
+       "times",
+       "months",
+       "years"
+      ],
+      0,
+      "Preposition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "'It's ten past two' is:",
+     [
+      "2:10",
+      "1:50",
+      "2:50"
+     ],
+     0,
+     "Time."
+    ],
+    [
+     "Which is correct?",
+     [
+      "I get up at seven.",
+      "I get up in seven.",
+      "I get up on seven."
+     ],
+     0,
+     "Preposition."
+    ]
+   ],
+   [
+    "Describe your typical weekday in eight lines with times.",
+    "Times and linkers. Marking: times (3), linkers (2), accuracy (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b9",
+  "g": "fr",
+  "t": "Les lois de Newton et la chute des corps",
+  "d": "Appliquer le principe fondamental simplement.",
+  "lessons": [
+   [
+    "Force et accélération",
+    "Un corps soumis à une force résultante F de valeur non nulle accélère : F = m × a (en newtons). Une force de 10 N sur une masse de 2 kg donne a = 5 m/s². Sans force résultante, la vitesse reste constante.",
+    [
+     [
+      "F = m a : F = 10 N, m = 2 kg : a =",
+      [
+       "5 m/s²",
+       "20 m/s²",
+       "0,2 m/s²"
+      ],
+      0,
+      "⁦10 ÷ 2⁩."
+     ],
+     [
+      "Sans force résultante :",
+      [
+       "la vitesse est constante",
+       "le corps s'arrête toujours",
+       "il accélère"
+      ],
+      0,
+      "Inertie."
+     ]
+    ]
+   ],
+   [
+    "La chute libre",
+    "Dans le vide, tous les corps tombent avec la même accélération g ≈ 10 m/s² : la vitesse après t secondes vaut v = g t. Après 3 s, v = 30 m/s. Dans l'air, les frottements ralentissent la chute.",
+    [
+     [
+      "Chute libre : v après 2 s =",
+      [
+       "20 m/s",
+       "5 m/s",
+       "12 m/s"
+      ],
+      0,
+      "⁦10 × 2⁩."
+     ],
+     [
+      "Dans le vide, deux masses différentes tombent :",
+      [
+       "ensemble",
+       "la plus lourde d'abord",
+       "la plus légère d'abord"
+      ],
+      0,
+      "Galilée."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le poids d'une masse de 4 kg (g = 10) :",
+     [
+      "40 N",
+      "4 N",
+      "14 N"
+     ],
+     0,
+     "⁦4 × 10⁩."
+    ],
+    [
+     "Les frottements :",
+     [
+      "s'opposent au mouvement",
+      "aident toujours",
+      "n'existent pas"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Un objet de 3 kg subit une force résultante de 12 N. Calcule son accélération et sa vitesse après 4 s à partir du repos.",
+    "a = 4 m/s² ; v = 16 m/s. Barème : accélération (3), vitesse (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b7",
+  "g": "ar",
+  "t": "خصائص الكائنات الحية وتصنيفها",
+  "d": "تمييز الحي من غير الحي وتصنيف الكائنات.",
+  "lessons": [
+   [
+    "خصائص الحياة",
+    "تتميز الكائنات الحية بالتغذية والتنفس والنمو والتكاثر والاستجابة للمنبهات والإخراج. أما الأحجار والماء فهي جمادات لا تملك هذه الخصائص.",
+    [
+     [
+      "من خصائص الحياة:",
+      [
+       "النمو والتكاثر",
+       "الصلابة فقط",
+       "اللون فقط"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "الحجر:",
+      [
+       "جماد",
+       "كائن حي",
+       "نبات"
+      ],
+      0,
+      "تصنيف."
+     ]
+    ]
+   ],
+   [
+    "التصنيف",
+    "نصنف الكائنات إلى ممالك: الحيوانات والنباتات والفطريات والبكتيريا. ويعتمد التصنيف على التشابه في البنية والتغذية والتكاثر. ويعد العالم لينيوس أبا التسمية العلمية للكائنات.",
+    [
+     [
+      "نصنف الكائنات حسب:",
+      [
+       "التشابه في البنية والتغذية",
+       "اللون فقط",
+       "الحجم فقط"
+      ],
+      0,
+      "معيار."
+     ],
+     [
+      "من الممالك:",
+      [
+       "الفطريات",
+       "الصخور",
+       "الغيوم"
+      ],
+      0,
+      "تصنيف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الفطر كائن:",
+     [
+      "حي",
+      "جماد",
+      "معدن"
+     ],
+     0,
+     "تصنيف."
+    ],
+    [
+     "التكاثر يضمن:",
+     [
+      "بقاء النوع",
+      "فناءه",
+      "تغير لونه"
+     ],
+     0,
+     "وظيفة."
+    ]
+   ],
+   [
+    "صنف خمسة كائنات ومواد (قط، نبتة، صخرة، فطر، ماء) إلى حي وغير حي مع التعليل.",
+    "تصنيف صحيح وتعليل. التنقيط: كل عنصر (1,2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b9",
+  "g": "fr",
+  "t": "L'algorithmique : variables, conditions et boucles",
+  "d": "Concevoir de petits algorithmes.",
+  "lessons": [
+   [
+    "Variables et conditions",
+    "Un algorithme est une suite d'étapes qui résout un problème. Les variables mémorisent des valeurs. Une condition choisit une action : si note ≥ 10 alors afficher « admis » sinon afficher « refusé ».",
+    [
+     [
+      "Une variable :",
+      [
+       "mémorise une valeur",
+       "affiche un son",
+       "est un écran"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Une condition permet de :",
+      [
+       "choisir une action",
+       "répéter à l'infini",
+       "supprimer le programme"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Les boucles",
+    "Une boucle répète des instructions : Pour i de 1 à 5, afficher i. Elle évite de réécrire le même code. Une boucle « tant que » s'arrête quand la condition devient fausse.",
+    [
+     [
+      "Pour i de 1 à 5 répète :",
+      [
+       "5 fois",
+       "4 fois",
+       "6 fois"
+      ],
+      0,
+      "Compte."
+     ],
+     [
+      "Une boucle évite :",
+      [
+       "la répétition du code",
+       "les variables",
+       "les conditions"
+      ],
+      0,
+      "Avantage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Algorithme du maximum de deux nombres utilise :",
+     [
+      "une condition",
+      "une image",
+      "un son"
+     ],
+     0,
+     "Structure."
+    ],
+    [
+     "Pour sommer 1 à 4 on utilise :",
+     [
+      "une boucle",
+      "une phrase",
+      "un tableau"
+     ],
+     0,
+     "Outil."
+    ]
+   ],
+   [
+    "Écris un algorithme qui lit un nombre et affiche s'il est pair ou impair.",
+    "Lecture, test du reste, affichage. Barème : 2 points par partie."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b9",
+  "g": "fr",
+  "t": "L'énergie dans l'habitat : chauffage et climatisation",
+  "d": "Comprendre le confort thermique.",
+  "lessons": [
+   [
+    "Transferts de chaleur",
+    "La chaleur se transmet par conduction (contact), convection (mouvement d'un fluide) et rayonnement (ondes). Un radiateur chauffe l'air par convection ; le Soleil chauffe par rayonnement.",
+    [
+     [
+      "Le Soleil chauffe par :",
+      [
+       "rayonnement",
+       "conduction seulement",
+       "convection seulement"
+      ],
+      0,
+      "Mode."
+     ],
+     [
+      "Un radiateur chauffe surtout par :",
+      [
+       "convection",
+       "rayonnement uniquement",
+       "aucun mode"
+      ],
+      0,
+      "Mode."
+     ]
+    ]
+   ],
+   [
+    "Isoler et économiser",
+    "L'isolation réduit les pertes par les murs, le toit et les fenêtres. Les matériaux isolants (laine, liège, polystyrène) ont une faible conductivité. Une température de chauffage adaptée (19 °C) économise l'énergie.",
+    [
+     [
+      "Un isolant a une conductivité :",
+      [
+       "faible",
+       "forte",
+       "infinie"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Baisser le chauffage de 1 °C :",
+      [
+       "économise de l'énergie",
+       "gaspille",
+       "n'a pas d'effet"
+      ],
+      0,
+      "Effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le double vitrage :",
+     [
+      "limite les pertes de chaleur",
+      "augmente les pertes",
+      "supprime la lumière"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Une pompe à chaleur :",
+     [
+      "transfère la chaleur",
+      "produit du froid et du chaud sans énergie",
+      "détruit la chaleur"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Propose quatre actions pour améliorer le confort thermique d'une maison sans augmenter la facture.",
+    "Quatre actions justifiées. Barème : 1,5 par action."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b7",
+  "g": "ar",
+  "t": "الجغرافيا: السكان والمدن في تونس",
+  "d": "قراءة التوزيع السكاني في تونس.",
+  "lessons": [
+   [
+    "توزيع السكان",
+    "يتركز السكان في تونس في الشريط الساحلي وفي المدن الكبرى كتونس وصفاقس وسوسة، لوجود الفرص والخدمات. وتقل الكثافة في الجنوب والمناطق الداخلية الجافة.",
+    [
+     [
+      "يتركز السكان في:",
+      [
+       "الشريط الساحلي",
+       "الصحراء",
+       "قمم الجبال"
+      ],
+      0,
+      "توزيع."
+     ],
+     [
+      "مدينة كبرى:",
+      [
+       "صفاقس",
+       "قرية صغيرة",
+       "واحة معزولة"
+      ],
+      0,
+      "مثال."
+     ]
+    ]
+   ],
+   [
+    "النزوح والتحضر",
+    "ازداد النزوح من الريف إلى المدن طلبًا للشغل والتعليم والصحة، فنمت المدن وظهرت مشكلات السكن والنقل. وتعمل الدولة على التهيئة العمرانية وتحسين الخدمات في الداخل.",
+    [
+     [
+      "النزوح الريفي سببه:",
+      [
+       "البحث عن الشغل والخدمات",
+       "السياحة فقط",
+       "الطقس فقط"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "من مشكلاته:",
+      [
+       "الضغط على السكن والنقل",
+       "فراغ المدن",
+       "قلة السكان"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الكثافة السكانية:",
+     [
+      "عدد السكان في الكيلومتر المربع",
+      "عدد المدن",
+      "مساحة البلاد"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "التهيئة العمرانية:",
+     [
+      "تنظيم المجال",
+      "هدم المدن",
+      "منع السكن"
+     ],
+     0,
+     "معنى."
+    ]
+   ],
+   [
+    "فسر لماذا يتركز السكان في الساحل واقترح حلًّا لتوازن أفضل.",
+    "تفسير وحل. التنقيط: التفسير (3)، الحل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b6",
+  "g": "ar",
+  "t": "الاحتفاظ بالممتلكات واحترام الآخرين",
+  "d": "فهم الملكية الخاصة والعامة.",
+  "lessons": [
+   [
+    "الملكية",
+    "لكل شخص ممتلكات خاصة بحقه (كتبه وألعابه)، وهناك ممتلكات عامة للجميع (المدرسة والحديقة). نحترم ملك غيرنا فلا نأخذه دون إذن، ونحافظ على الملك العام لأنه للجميع.",
+    [
+     [
+      "نأخذ ملك غيرنا:",
+      [
+       "بإذنه",
+       "دون إذن",
+       "بالقوة"
+      ],
+      0,
+      "سلوك."
+     ],
+     [
+      "الحديقة العامة ملك:",
+      [
+       "للجميع",
+       "لواحد",
+       "لا أحد"
+      ],
+      0,
+      "ملكية."
+     ]
+    ]
+   ],
+   [
+    "الأمانة",
+    "إذا وجدنا شيئًا ضائعًا نعيده إلى صاحبه أو نسلمه للمسؤول. وإذا استعرنا شيئًا نرده سليمًا في موعده. فالأمانة تقوي الثقة بين الناس.",
+    [
+     [
+      "إذا وجدنا شيئًا ضائعًا:",
+      [
+       "نعيده لصاحبه",
+       "نحتفظ به",
+       "نرميه"
+      ],
+      0,
+      "سلوك."
+     ],
+     [
+      "نرد المستعار:",
+      [
+       "سليمًا في موعده",
+       "متأخرًا",
+       "تالفًا"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "أتدرب",
+   "اختر الجواب.",
+   [
+    [
+     "الأمانة تقوي:",
+     [
+      "الثقة",
+      "العداوة",
+      "الغش"
+     ],
+     0,
+     "فائدة."
+    ],
+    [
+     "الإتلاف المتعمد للملك العام:",
+     [
+      "مخالفة",
+      "حق",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ]
+   ],
+   [
+    "اكتب موقفًا أعدت فيه شيئًا لصاحبه أو حافظت على ملك عام.",
+    "موقف وقيمة. التنقيط: الموقف (2)، القيمة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b6",
+  "g": "ar",
+  "t": "الأمانة والوفاء بالعهد",
+  "d": "ترسيخ الأمانة والوفاء.",
+  "lessons": [
+   [
+    "الأمانة",
+    "الأمانة أداء الحقوق إلى أهلها وحفظ ما استؤمن عليه. قال تعالى: ﴿إن الله يأمركم أن تؤدوا الأمانات إلى أهلها﴾. وقد لقب النبي بالأمين قبل البعثة.",
+    [
+     [
+      "الأمانة:",
+      [
+       "أداء الحقوق",
+       "إخفاؤها",
+       "إنكارها"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "لقب النبي بـ:",
+      [
+       "الأمين",
+       "الغني",
+       "الفارس"
+      ],
+      0,
+      "سيرة."
+     ]
+    ]
+   ],
+   [
+    "الوفاء بالعهد",
+    "الوفاء بالعهد صدق الوعد وتنفيذه. قال تعالى: ﴿وأوفوا بالعهد إن العهد كان مسؤولًا﴾. ومن أخلف وعده فقد أخل بالثقة. ونأخذ مواعيدنا بجدية.",
+    [
+     [
+      "نفي بـ:",
+      [
+       "العهد والوعد",
+       "الكذب",
+       "النسيان"
+      ],
+      0,
+      "قيمة."
+     ],
+     [
+      "إخلاف الوعد:",
+      [
+       "إخلال بالثقة",
+       "فضيلة",
+       "مباح"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "أتدرب",
+   "اختر الجواب.",
+   [
+    [
+     "نحفظ السر لأنه:",
+     [
+      "أمانة",
+      "لعبة",
+      "عيب"
+     ],
+     0,
+     "قيمة."
+    ],
+    [
+     "الوعد دين:",
+     [
+      "ننفذه",
+      "ننساه",
+      "نتجاهله"
+     ],
+     0,
+     "قاعدة."
+    ]
+   ],
+   [
+    "اكتب وعدًا قطعته على نفسك هذا الشهر وكيف ستفي به.",
+    "وعد وخطة. التنقيط: الوعد (2)، الخطة (2)."
+   ]
+  ]
  }
 ]
