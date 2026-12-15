@@ -49094,5 +49094,1552 @@
     "Alimentation, contacteur, moteur, réducteur. Barème : 1,5 par fonction."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "الحجاج والإقناع: أساليبه وأدواته",
+  "d": "تقنيات الإقناع في النص الحجاجي.",
+  "lessons": [
+   [
+    "أركان الحجاج",
+    "يقوم الحجاج على أطروحة وحجج وأمثلة وروابط منطقية. الحجة قد تكون منطقية أو شاهدًا أو مثالًا أو استشهادًا بخبير، والهدف إقناع المتلقي.",
+    [
+     [
+      "الحجاج يهدف إلى:",
+      [
+       "الإقناع",
+       "الإخبار فقط",
+       "التسلية"
+      ],
+      0,
+      "غاية."
+     ],
+     [
+      "الحجة قد تكون:",
+      [
+       "مثالًا أو شاهدًا",
+       "صمتًا",
+       "لا شيء"
+      ],
+      0,
+      "أنواع."
+     ]
+    ]
+   ],
+   [
+    "الأدوات اللغوية",
+    "نستعمل أدوات التوكيد والاستفهام البلاغي وروابط التعليل والنتيجة والاستدراك: لأن، لذلك، غير أن، ومع ذلك. وننوّع الأساليب لتأثير أقوى.",
+    [
+     [
+      "رابط التعليل:",
+      [
+       "لأن",
+       "غير أن",
+       "ثم"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "رابط الاستدراك:",
+      [
+       "غير أن",
+       "لأن",
+       "لذلك"
+      ],
+      0,
+      "تعارض."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحجاج",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاستفهام البلاغي:",
+     [
+      "يقصد التأثير",
+      "يطلب جوابًا فعلًا",
+      "يلغي الحجة"
+     ],
+     0,
+     "أسلوب."
+    ],
+    [
+     "الأطروحة:",
+     [
+      "الرأي المدافَع عنه",
+      "الخاتمة",
+      "العنوان"
+     ],
+     0,
+     "مركز."
+    ]
+   ],
+   [
+    "اكتب فقرة حجاجية قصيرة تدافع فيها عن القراءة بحجتين ومثال.",
+    "التنقيط: الأطروحة (2)، الحجتان (2)، المثال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الحق في البيئة السليمة والتنمية المستدامة",
+  "d": "حماية البيئة كحق ومسؤولية.",
+  "lessons": [
+   [
+    "حق الإنسان في بيئة سليمة",
+    "للإنسان حق في هواء نقي وماء صالح وبيئة آمنة. تنص الدساتير والمواثيق الدولية على حماية البيئة وتقر مسؤولية الدولة والأفراد والمؤسسات.",
+    [
+     [
+      "حق البيئة السليمة:",
+      [
+       "معترف به",
+       "غير معترف به",
+       "ترف"
+      ],
+      0,
+      "حقوق."
+     ],
+     [
+      "المسؤولية عن البيئة:",
+      [
+       "مشتركة",
+       "على الدولة فقط",
+       "على الأفراد فقط"
+      ],
+      0,
+      "تعاون."
+     ]
+    ]
+   ],
+   [
+    "الأفعال البيئية",
+    "نخفض النفايات ونفرزها وننقل بوسائل نظيفة ونرشد الطاقة والماء. وتفرض الدولة قوانين لمراقبة التلوث الصناعي.",
+    [
+     [
+      "فرز النفايات:",
+      [
+       "يساعد على إعادة التدوير",
+       "يزيد التلوث",
+       "لا فائدة منه"
+      ],
+      0,
+      "منفعة."
+     ],
+     [
+      "الدولة تراقب:",
+      [
+       "التلوث الصناعي",
+       "الأحلام",
+       "الألوان"
+      ],
+      0,
+      "رقابة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "البيئة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التنمية المستدامة تحفظ حق:",
+     [
+      "الأجيال القادمة",
+      "الأغنياء فقط",
+      "لا أحد"
+     ],
+     0,
+     "استمرارية."
+    ],
+    [
+     "مصنع يلوث النهر:",
+     [
+      "يخالف القانون",
+      "يحسن البيئة",
+      "لا شيء"
+     ],
+     0,
+     "مسؤولية."
+    ]
+   ],
+   [
+    "اقترح حملة توعية بيئية في مؤسستك: الأهداف والوسائل.",
+    "أهداف: تقليل النفايات؛ وسائل: ملصقات وورشات. التنقيط: الأهداف (3)، الوسائل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les algorithmes de recherche : séquentielle et dichotomique",
+  "d": "Comparer les deux recherches.",
+  "lessons": [
+   [
+    "Recherche séquentielle",
+    "On parcourt la liste élément par élément jusqu'à trouver la valeur. Au pire on fait n comparaisons pour n éléments. Elle marche sur une liste non triée.",
+    [
+     [
+      "Au pire on compare :",
+      [
+       "n éléments",
+       "1 élément",
+       "0 élément"
+      ],
+      0,
+      "pire cas."
+     ],
+     [
+      "Elle fonctionne sur une liste :",
+      [
+       "Quelconque",
+       "Triée seulement",
+       "Vide seulement"
+      ],
+      0,
+      "général."
+     ]
+    ]
+   ],
+   [
+    "Recherche dichotomique",
+    "Sur une liste triée on compare au milieu, puis on garde la moitié concernée. Pour 1 000 éléments, au plus 10 comparaisons car ⁦2¹⁰ = 1 024⁩. C'est beaucoup plus rapide.",
+    [
+     [
+      "Pour 1 000 éléments triés, comparaisons au plus :",
+      [
+       "10",
+       "1 000",
+       "500"
+      ],
+      0,
+      "log₂."
+     ],
+     [
+      "La dichotomie exige une liste :",
+      [
+       "Triée",
+       "Mélangée",
+       "Vide"
+      ],
+      0,
+      "condition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Recherche",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Dans [2, 5, 8, 11], chercher 8 : milieu :",
+     [
+      "5 ou 8 selon l'indice",
+      "11",
+      "2"
+     ],
+     0,
+     "approche."
+    ],
+    [
+     "Après une comparaison on élimine :",
+     [
+      "La moitié des éléments",
+      "Un seul élément",
+      "Aucun"
+     ],
+     0,
+     "dichotomie."
+    ]
+   ],
+   [
+    "Écris en Python une fonction qui cherche une valeur dans une liste (recherche séquentielle).",
+    "def cherche(l, v): for x in l: if x == v: return True; return False. Barème : boucle (3), test (2), retour (1)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les entreprises : coûts, recettes et profit",
+  "d": "Coût total, recette totale, profit.",
+  "lessons": [
+   [
+    "Coûts et recettes",
+    "Coût total = coûts fixes + coûts variables. Recette totale = prix × quantité. Profit = recette − coût. Exemple : prix 10, quantité 100, coût total 700 : profit = ⁦1 000 − 700 = 300⁩.",
+    [
+     [
+      "Prix 10, quantité 100 : recette :",
+      [
+       "1 000",
+       "110",
+       "100"
+      ],
+      0,
+      "⁦10 × 100⁩."
+     ],
+     [
+      "Profit =",
+      [
+       "Recette − coût",
+       "Coût − recette",
+       "Recette + coût"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Le seuil de rentabilité",
+    "C'est la quantité où recette = coût. Avant, l'entreprise perd ; après, elle gagne. Exemple : coût fixe 500, marge unitaire 5 : seuil = ⁦500 ÷ 5 = 100⁩ unités.",
+    [
+     [
+      "Coût fixe 500, marge 5 : seuil :",
+      [
+       "100",
+       "2 500",
+       "5"
+      ],
+      0,
+      "⁦500 ÷ 5⁩."
+     ],
+     [
+      "Avant le seuil, le résultat est :",
+      [
+       "Une perte",
+       "Un profit",
+       "Nul toujours"
+      ],
+      0,
+      "pertes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Production",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Recette 800, coût 650 : profit :",
+     [
+      "150",
+      "1 450",
+      "−150"
+     ],
+     0,
+     "⁦800 − 650⁩."
+    ],
+    [
+     "Un coût fixe :",
+     [
+      "Ne dépend pas de la quantité",
+      "Augmente avec la quantité",
+      "Est nul"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Une boulangerie vend 200 pains à 1 dinar avec 120 de coûts variables et 50 de coûts fixes. Calcule le profit.",
+    "Recette 200 ; coût 170 ; profit 30. Barème : recette (2), coût (2), profit (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Talking about technology and its effects",
+  "d": "Vocabulary and opinion about technology.",
+  "lessons": [
+   [
+    "Technology vocabulary",
+    "A smartphone, a laptop, social media, artificial intelligence, the internet. We can chat, learn online and work from home. Technology saves time but can reduce face-to-face contact.",
+    [
+     [
+      "« Social media » refers to:",
+      [
+       "Online platforms",
+       "Newspapers",
+       "Television only"
+      ],
+      0,
+      "networks."
+     ],
+     [
+      "A disadvantage of technology:",
+      [
+       "Less face-to-face contact",
+       "Faster communication",
+       "More information"
+      ],
+      0,
+      "drawback."
+     ]
+    ]
+   ],
+   [
+    "Giving opinions",
+    "In my opinion, on the one hand, on the other hand, I agree/disagree because… Use nouns and verbs to support: Technology helps students find information quickly.",
+    [
+     [
+      "« On the other hand » introduces:",
+      [
+       "A contrasting idea",
+       "A conclusion",
+       "A greeting"
+      ],
+      0,
+      "contrast."
+     ],
+     [
+      "To justify an opinion we use:",
+      [
+       "Because",
+       "Although only",
+       "Maybe"
+      ],
+      0,
+      "reason."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Technology",
+   "Answer using the lesson.",
+   [
+    [
+     "« Chat » means:",
+     [
+      "Discuter en ligne",
+      "Dormir",
+      "Courir"
+     ],
+     0,
+     "chat."
+    ],
+    [
+     "An advantage of the internet:",
+     [
+      "Quick access to information",
+      "Slower research",
+      "No communication"
+     ],
+     0,
+     "benefit."
+    ]
+   ],
+   [
+    "Write a paragraph of six lines on the advantages and disadvantages of smartphones.",
+    "Marks: advantages (2), disadvantages (2), linking words (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'écriture d'invention : le dialogue argumentatif",
+  "d": "Écrire un dialogue qui défend un point de vue.",
+  "lessons": [
+   [
+    "Le dialogue argumentatif",
+    "Deux personnages défendent des opinions opposées avec des arguments. On alterne les répliques, on utilise des verbes de parole et des connecteurs de concession ou d'opposition (certes, mais, pourtant).",
+    [
+     [
+      "Un dialogue argumentatif présente :",
+      [
+       "Des opinions opposées",
+       "Un seul avis",
+       "Aucune idée"
+      ],
+      0,
+      "débat."
+     ],
+     [
+      "« Certes, mais » est :",
+      [
+       "Une concession",
+       "Une cause",
+       "Une date"
+      ],
+      0,
+      "nuance."
+     ]
+    ]
+   ],
+   [
+    "Mise en forme",
+    "On change de ligne à chaque réplique, avec tirets, et on respecte le registre de langue. On peut ajouter des didascalies entre parenthèses.",
+    [
+     [
+      "Chaque réplique :",
+      [
+       "Commence à la ligne",
+       "Se colle à la précédente",
+       "Est interdite"
+      ],
+      0,
+      "présentation."
+     ],
+     [
+      "Les didascalies :",
+      [
+       "Précisent le jeu ou le ton",
+       "Remplacent les répliques",
+       "Sont inutiles"
+      ],
+      0,
+      "indications."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Dialogue",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour contredire poliment :",
+     [
+      "Je ne partage pas votre avis",
+      "Taisez-vous",
+      "C'est nul"
+     ],
+     0,
+     "registre."
+    ],
+    [
+     "Un argument est complété par :",
+     [
+      "Un exemple",
+      "Un cri",
+      "Un blanc"
+     ],
+     0,
+     "illustration."
+    ]
+   ],
+   [
+    "Écris un dialogue de huit répliques entre deux élèves sur l'utilité des devoirs.",
+    "Barème : opinions (2), arguments (2), forme (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : les vacances et les voyages",
+  "d": "Reisen : dire où l'on va et ce qu'on fait.",
+  "lessons": [
+   [
+    "Wohin fährst du ?",
+    "Ich fahre nach Tunesien. Wir fahren ans Meer. Verbes : fahren (aller en véhicule), fliegen (voler), reisen. Nach + ville/pays : nach Berlin.",
+    [
+     [
+      "« Ich fahre nach Berlin » signifie :",
+      [
+       "Je vais à Berlin",
+       "Je viens de Berlin",
+       "J'habite Berlin"
+      ],
+      0,
+      "nach."
+     ],
+     [
+      "« Wir fahren ans Meer » :",
+      [
+       "Nous allons à la mer",
+       "Nous quittons la mer",
+       "Nous nageons"
+      ],
+      0,
+      "ans Meer."
+     ]
+    ]
+   ],
+   [
+    "Les activités",
+    "Im Urlaub schwimme ich, besuche Museen und esse Eis. Das Wetter ist schön. Les mois : Juni, Juli, August.",
+    [
+     [
+      "« Das Wetter » :",
+      [
+       "Le temps (météo)",
+       "Le temps (durée)",
+       "La mer"
+      ],
+      0,
+      "météo."
+     ],
+     [
+      "« Im Urlaub » :",
+      [
+       "En vacances",
+       "À l'école",
+       "À la maison"
+      ],
+      0,
+      "Urlaub."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Urlaub",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Ich fliege nach Paris » :",
+     [
+      "Je prends l'avion pour Paris",
+      "Je marche à Paris",
+      "J'arrive de Paris"
+     ],
+     0,
+     "fliegen."
+    ],
+    [
+     "« Juli » :",
+     [
+      "Juillet",
+      "Juin",
+      "Janvier"
+     ],
+     0,
+     "mois."
+    ]
+   ],
+   [
+    "Écris quatre phrases en allemand sur tes vacances d'été.",
+    "Exemple : Im Sommer fahre ich ans Meer. Ich schwimme gern. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "الأزمات الاقتصادية: أزمة 1929",
+  "d": "أسباب الأزمة الكبرى وآثارها.",
+  "lessons": [
+   [
+    "الانهيار",
+    "انهارت بورصة نيويورك في أكتوبر 1929 بعد مضاربات مفرطة وفائض في الإنتاج. أفلست البنوك وأُغلقت المصانع وارتفعت البطالة في أمريكا ثم في العالم.",
+    [
+     [
+      "بدأت الأزمة الكبرى في:",
+      [
+       "بورصة نيويورك",
+       "باريس",
+       "القاهرة"
+      ],
+      0,
+      "1929."
+     ],
+     [
+      "من آثارها:",
+      [
+       "البطالة والإفلاس",
+       "الازدهار",
+       "قلة الفقر"
+      ],
+      0,
+      "كساد."
+     ]
+    ]
+   ],
+   [
+    "المعالجة والعواقب",
+    "اعتمدت الولايات المتحدة سياسة الاتفاق الجديد (New Deal) بتدخل الدولة في الاقتصاد. وأدت الأزمة إلى صعود الأنظمة الاستبدادية في بعض الدول الأوروبية.",
+    [
+     [
+      "تدخل الدولة في الاقتصاد ظهر في:",
+      [
+       "الاتفاق الجديد",
+       "الحرب الباردة",
+       "الثورة الصناعية"
+      ],
+      0,
+      "روزفلت."
+     ],
+     [
+      "من عواقب الأزمة سياسيًا:",
+      [
+       "صعود أنظمة استبدادية",
+       "ازدهار الديمقراطية",
+       "لا شيء"
+      ],
+      0,
+      "تأثير."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأزمة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المضاربة المفرطة:",
+     [
+      "من أسباب الأزمة",
+      "حل للأزمة",
+      "لا علاقة لها"
+     ],
+     0,
+     "أسباب."
+    ],
+    [
+     "البنوك أفلست بسبب:",
+     [
+      "سحب الأموال وسوء الاستثمار",
+      "كثرة الأرباح",
+      "قلة الزبائن فقط"
+     ],
+     0,
+     "ذعر."
+    ]
+   ],
+   [
+    "اذكر سببين وثلاث آثار لأزمة 1929.",
+    "المضاربة، فائض الإنتاج؛ بطالة، إفلاس، تدخل الدولة. التنقيط: الأسباب (2)، الآثار (4)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الأسرة المسلمة: الزواج والحقوق",
+  "d": "مقاصد الزواج وحقوق الزوجين.",
+  "lessons": [
+   [
+    "الزواج",
+    "الزواج عقد يقوم على المودة والرحمة، وتقوم به الأسرة. قال تعالى: «ومن آياته أن خلق لكم من أنفسكم أزواجًا لتسكنوا إليها وجعل بينكم مودة ورحمة».",
+    [
+     [
+      "يقوم الزواج على:",
+      [
+       "المودة والرحمة",
+       "الإكراه",
+       "الخصام"
+      ],
+      0,
+      "آية."
+     ],
+     [
+      "الأسرة تنشأ من:",
+      [
+       "الزواج",
+       "الغربة",
+       "الحرب"
+      ],
+      0,
+      "عقد."
+     ]
+    ]
+   ],
+   [
+    "الحقوق",
+    "لكل من الزوجين حقوق وعليه واجبات: العدل والنفقة والمعاشرة بالمعروف والتشاور. وللأبناء حق في الرعاية والتعليم. وتُقدَّر القوامة بأنها مسؤولية لا تسلط.",
+    [
+     [
+      "المعاشرة بين الزوجين:",
+      [
+       "بالمعروف",
+       "بالإكراه",
+       "بالإهمال"
+      ],
+      0,
+      "أدب."
+     ],
+     [
+      "للأبناء حق في:",
+      [
+       "الرعاية والتعليم",
+       "الإهمال",
+       "العمل المبكر"
+      ],
+      0,
+      "حقوق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأسرة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التشاور في الأسرة:",
+     [
+      "يقوي الأسرة",
+      "يضعفها",
+      "لا فائدة"
+     ],
+     0,
+     "شورى."
+    ],
+    [
+     "القوامة:",
+     [
+      "مسؤولية",
+      "تسلط",
+      "عقاب"
+     ],
+     0,
+     "مفهوم."
+    ]
+   ],
+   [
+    "اذكر أربعة من حقوق الأسرة وواجباتها في الإسلام.",
+    "العدل، النفقة، المعاشرة بالمعروف، رعاية الأبناء. التنقيط: عنصر (1.5)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : les achats et les prix",
+  "d": "Fare la spesa : au marché et au magasin.",
+  "lessons": [
+   [
+    "Al negozio",
+    "Quanto costa ? Costa dieci euro. Vorrei un chilo di mele. Ecco a Lei. Mots : il pane, il latte, la frutta, la verdura, il formaggio.",
+    [
+     [
+      "« Quanto costa ? » :",
+      [
+       "Combien ça coûte ?",
+       "Où est-ce ?",
+       "Qui est-ce ?"
+      ],
+      0,
+      "prix."
+     ],
+     [
+      "« Il pane » :",
+      [
+       "Le pain",
+       "Le lait",
+       "Le fromage"
+      ],
+      0,
+      "pane."
+     ]
+    ]
+   ],
+   [
+    "Les nombres et les quantités",
+    "Un chilo, mezzo chilo, un litro, una bottiglia, un pacchetto. Venti, trenta, quaranta, cinquanta, cento. Un etto = 100 g.",
+    [
+     [
+      "« Mezzo chilo » :",
+      [
+       "Un demi-kilo",
+       "Un kilo",
+       "Un litre"
+      ],
+      0,
+      "mezzo."
+     ],
+     [
+      "« Cinquanta » :",
+      [
+       "50",
+       "15",
+       "5"
+      ],
+      0,
+      "cinquanta."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "La spesa",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Vorrei un litro di latte » :",
+     [
+      "Je voudrais un litre de lait",
+      "Je bois du lait",
+      "J'ai du lait"
+     ],
+     0,
+     "vorrei."
+    ],
+    [
+     "« Ecco a Lei » :",
+     [
+      "Voici pour vous",
+      "Au revoir",
+      "Merci"
+     ],
+     0,
+     "formule."
+    ]
+   ],
+   [
+    "Écris un petit dialogue en italien au marché (acheter des fruits).",
+    "Exemple : Buongiorno, vorrei un chilo di mele. Quanto costa ? Barème : salut (1), demande (2), prix (2), remerciement (1)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le métabolisme : respiration cellulaire et fermentation",
+  "d": "Production d'ATP avec ou sans dioxygène.",
+  "lessons": [
+   [
+    "La respiration cellulaire",
+    "Avec du dioxygène, la cellule oxyde le glucose en CO₂ et H₂O et libère beaucoup d'énergie stockée sous forme d'ATP (environ 36 ATP par glucose). Elle a lieu dans les mitochondries.",
+    [
+     [
+      "La respiration se fait dans :",
+      [
+       "Les mitochondries",
+       "Le noyau",
+       "La membrane seulement"
+      ],
+      0,
+      "centrale énergétique."
+     ],
+     [
+      "Elle libère de l'énergie sous forme :",
+      [
+       "D'ATP",
+       "De sucre",
+       "D'ADN"
+      ],
+      0,
+      "molécule énergétique."
+     ]
+    ]
+   ],
+   [
+    "La fermentation",
+    "Sans dioxygène, certaines cellules font la fermentation : elle produit peu d'énergie (2 ATP par glucose) avec de l'éthanol et du CO₂ (levure) ou de l'acide lactique (muscle, bactéries du yaourt).",
+    [
+     [
+      "La fermentation produit :",
+      [
+       "Peu d'ATP",
+       "Beaucoup d'ATP",
+       "Aucune molécule"
+      ],
+      0,
+      "rendement faible."
+     ],
+     [
+      "La fermentation lactique se fait dans :",
+      [
+       "Le muscle en manque d'O₂",
+       "La feuille",
+       "Le noyau"
+      ],
+      0,
+      "effort intense."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Métabolisme",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La levure fermente et produit :",
+     [
+      "Éthanol et CO₂",
+      "O₂",
+      "Eau seulement"
+     ],
+     0,
+     "pain, bière."
+    ],
+    [
+     "La respiration produit plus d'ATP que la fermentation car :",
+     [
+      "Elle oxyde complètement le glucose",
+      "Elle est plus rapide",
+      "Elle n'a pas de glucose"
+     ],
+     0,
+     "rendement."
+    ]
+   ],
+   [
+    "Compare respiration cellulaire et fermentation (O₂, ATP, produits) dans un tableau.",
+    "Respiration : O₂, 36 ATP, CO₂ + H₂O. Fermentation : sans O₂, 2 ATP, éthanol ou lactate. Barème : colonnes (3), exactitude (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "La comptabilité : le bilan et le compte de résultat",
+  "d": "Lire les états financiers.",
+  "lessons": [
+   [
+    "Le bilan",
+    "Le bilan est une photographie du patrimoine à une date : à gauche l'actif (ce que possède l'entreprise : immobilisations, stocks, créances, trésorerie), à droite le passif (capitaux propres et dettes). Actif = passif.",
+    [
+     [
+      "Actif =",
+      [
+       "Passif",
+       "Charges",
+       "Produits"
+      ],
+      0,
+      "équilibre."
+     ],
+     [
+      "Un stock est à :",
+      [
+       "L'actif",
+       "Le passif",
+       "Aucun"
+      ],
+      0,
+      "bien possédé."
+     ]
+    ]
+   ],
+   [
+    "Le compte de résultat",
+    "Il présente produits et charges sur une période : résultat = produits − charges. Un résultat positif est un bénéfice, négatif une perte.",
+    [
+     [
+      "Produits 500, charges 420 : résultat :",
+      [
+       "80",
+       "920",
+       "−80"
+      ],
+      0,
+      "⁦500 − 420⁩."
+     ],
+     [
+      "Résultat négatif :",
+      [
+       "Une perte",
+       "Un bénéfice",
+       "Un capital"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "États financiers",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le capital social est au :",
+     [
+      "Passif",
+      "Actif",
+      "Compte de résultat"
+     ],
+     0,
+     "ressource."
+    ],
+    [
+     "Un salaire payé est :",
+     [
+      "Une charge",
+      "Un produit",
+      "Une dette seulement"
+     ],
+     0,
+     "dépense."
+    ]
+   ],
+   [
+    "Présente un mini-bilan avec : machines 5 000, stock 2 000, caisse 1 000, capital 6 000, dettes 2 000.",
+    "Actif 8 000 = passif 8 000. Barème : classement (3), totaux (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les suites : limites et convergence",
+  "d": "Limite d'une suite et théorèmes de comparaison.",
+  "lessons": [
+   [
+    "Limite finie et infinie",
+    "Une suite converge vers L si ses termes se rapprochent de L : u(n) = 1 ÷ n tend vers 0. Elle diverge si sa limite est infinie ou n'existe pas : u(n) = n tend vers +∞.",
+    [
+     [
+      "lim 1 ÷ n quand n → +∞ :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "tend vers 0."
+     ],
+     [
+      "u(n) = n² : limite :",
+      [
+       "+∞",
+       "0",
+       "1"
+      ],
+      0,
+      "croît."
+     ]
+    ]
+   ],
+   [
+    "Suites géométriques",
+    "u(n) = u₀ × qⁿ : si |q| < 1, u(n) → 0 ; si q > 1 et u₀ > 0, u(n) → +∞. Exemple : u(n) = 2 × (1/2)ⁿ tend vers 0.",
+    [
+     [
+      "q = 1/2 : u(n) tend vers :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "|q| < 1."
+     ],
+     [
+      "q = 3, u₀ = 1 : u(n) tend vers :",
+      [
+       "+∞",
+       "0",
+       "3"
+      ],
+      0,
+      "q > 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Suites",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Suite géométrique de raison 0,9 :",
+     [
+      "Converge vers 0",
+      "Diverge vers +∞",
+      "Constante"
+     ],
+     0,
+     "q < 1."
+    ],
+    [
+     "u(n) = 5 + 1/n tend vers :",
+     [
+      "5",
+      "0",
+      "+∞"
+     ],
+     0,
+     "limite."
+    ]
+   ],
+   [
+    "Étudie la limite de u(n) = 3 × (0,5)ⁿ et calcule u(3).",
+    "Limite 0 ; u(3) = 3 × 0,125 = 0,375. Barème : limite (3), u(3) (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "اللغة والتواصل",
+  "d": "الكلام والفكر والتواصل الإنساني.",
+  "lessons": [
+   [
+    "اللغة والفكر",
+    "اللغة وسيلة للتعبير والتواصل، وهي أيضًا أداة للتفكير. يرى بعضهم أن الفكر يسبق اللغة، ويرى آخرون أنه لا يتشكل إلا بها. وتحفظ اللغة ذاكرة الشعوب.",
+    [
+     [
+      "اللغة وسيلة:",
+      [
+       "للتعبير والتفكير",
+       "للصمت فقط",
+       "للتنافر"
+      ],
+      0,
+      "وظيفتان."
+     ],
+     [
+      "اللغة تحفظ:",
+      [
+       "ذاكرة الشعوب",
+       "الأرقام فقط",
+       "الأحلام فقط"
+      ],
+      0,
+      "ثقافة."
+     ]
+    ]
+   ],
+   [
+    "التواصل وحدوده",
+    "يتم التواصل بين مرسل ومتلقٍّ برسالة عبر قناة. وقد يعيقه سوء الفهم والاختلاف الثقافي. ويحتاج إلى الحوار والإنصات.",
+    [
+     [
+      "التواصل يحتاج إلى:",
+      [
+       "مرسل ومتلقٍّ ورسالة",
+       "مرسل فقط",
+       "قناة فقط"
+      ],
+      0,
+      "نموذج."
+     ],
+     [
+      "من معوقات التواصل:",
+      [
+       "سوء الفهم",
+       "الإنصات",
+       "الوضوح"
+      ],
+      0,
+      "حدود."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "اللغة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإنصات:",
+     [
+      "شرط التواصل الجيد",
+      "ضياع الوقت",
+      "عيب"
+     ],
+     0,
+     "أهمية."
+    ],
+    [
+     "اللغة والهوية:",
+     [
+      "مرتبطتان",
+      "لا علاقة",
+      "متعارضتان دائمًا"
+     ],
+     0,
+     "ثقافة."
+    ]
+   ],
+   [
+    "ناقش: هل نفكر بدون لغة؟",
+    "عرض موقفين (الفكر سابق للغة، اللغة شرط للفكر) ورأي معلل. التنقيط: الموقفان (4)، الرأي (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'effet Doppler et les ondes sonores",
+  "d": "Fréquence perçue et mouvement de la source.",
+  "lessons": [
+   [
+    "Le son",
+    "Le son est une onde mécanique qui se propage dans l'air à environ 340 m/s. Sa fréquence détermine la hauteur : aigu (haute fréquence), grave (basse fréquence). Unité : hertz (Hz).",
+    [
+     [
+      "Vitesse du son dans l'air :",
+      [
+       "340 m/s environ",
+       "3 m/s",
+       "300 000 km/s"
+      ],
+      0,
+      "valeur."
+     ],
+     [
+      "Un son aigu a une fréquence :",
+      [
+       "Élevée",
+       "Faible",
+       "Nulle"
+      ],
+      0,
+      "hauteur."
+     ]
+    ]
+   ],
+   [
+    "L'effet Doppler",
+    "Quand une source sonore s'approche, la fréquence perçue augmente ; quand elle s'éloigne, elle diminue. C'est pourquoi la sirène d'une ambulance paraît plus aiguë en approche puis plus grave en s'éloignant.",
+    [
+     [
+      "Source qui s'approche : fréquence perçue :",
+      [
+       "Plus élevée",
+       "Plus basse",
+       "Identique"
+      ],
+      0,
+      "Doppler."
+     ],
+     [
+      "L'ambulance qui s'éloigne :",
+      [
+       "Son plus grave",
+       "Son plus aigu",
+       "Silence"
+      ],
+      0,
+      "diminue."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Ondes sonores",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le son ne se propage pas dans :",
+     [
+      "Le vide",
+      "L'eau",
+      "Les solides"
+     ],
+     0,
+     "milieu matériel."
+    ],
+    [
+     "Période T et fréquence f :",
+     [
+      "f = 1 ÷ T",
+      "f = T",
+      "f = T²"
+     ],
+     0,
+     "relation."
+    ]
+   ],
+   [
+    "Une onde sonore a une période de 2 ms. Calcule sa fréquence et sa longueur d'onde (v = 340 m/s).",
+    "f = 500 Hz ; λ = 0,68 m. Barème : f (3), λ (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : la ville et les directions",
+  "d": "Las direcciones : preguntar y orientarse.",
+  "lessons": [
+   [
+    "¿Dónde está… ?",
+    "¿Dónde está la estación ? Está al lado del banco. Enfrente de la farmacia. Cerca / lejos. Mots : la calle, la plaza, el parque, el museo.",
+    [
+     [
+      "« Al lado de » signifie :",
+      [
+       "À côté de",
+       "Loin de",
+       "En face de"
+      ],
+      0,
+      "al lado."
+     ],
+     [
+      "« Enfrente de » signifie :",
+      [
+       "En face de",
+       "Derrière",
+       "Dans"
+      ],
+      0,
+      "enfrente."
+     ]
+    ]
+   ],
+   [
+    "Las direcciones",
+    "Sigue todo recto, gira a la derecha, gira a la izquierda, cruza la calle, toma la segunda calle. Es la segunda a la derecha.",
+    [
+     [
+      "« Gira a la izquierda » :",
+      [
+       "Tourne à gauche",
+       "Tourne à droite",
+       "Va tout droit"
+      ],
+      0,
+      "izquierda."
+     ],
+     [
+      "« Todo recto » :",
+      [
+       "Tout droit",
+       "À droite",
+       "À gauche"
+      ],
+      0,
+      "recto."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Ciudad",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Cruza la calle » :",
+     [
+      "Traverse la rue",
+      "Quitte la rue",
+      "Nomme la rue"
+     ],
+     0,
+     "cruzar."
+    ],
+    [
+     "« Lejos » :",
+     [
+      "Loin",
+      "Près",
+      "Derrière"
+     ],
+     0,
+     "lejos."
+    ]
+   ],
+   [
+    "Explique en espagnol comment aller de ton école à la poste (quatre phrases).",
+    "Exemple : Sigue todo recto. Gira a la derecha. Está al lado del banco. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les systèmes numériques : codage et conversion",
+  "d": "Binaire, décimal et hexadécimal.",
+  "lessons": [
+   [
+    "Le binaire",
+    "Le système binaire utilise 0 et 1. On convertit en décimal en additionnant les puissances de 2 : 101 = ⁦1×4 + 0×2 + 1×1 = 5⁩. Un octet compte 8 bits.",
+    [
+     [
+      "101 en binaire vaut :",
+      [
+       "5",
+       "3",
+       "10"
+      ],
+      0,
+      "⁦4 + 1⁩."
+     ],
+     [
+      "Un octet compte :",
+      [
+       "8 bits",
+       "4 bits",
+       "16 bits"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "L'hexadécimal",
+    "Il utilise 16 symboles : 0-9 et A-F (A = 10, F = 15). Un chiffre hexadécimal remplace 4 bits : 1111 = F. Pratique pour abréger le binaire.",
+    [
+     [
+      "F en décimal :",
+      [
+       "15",
+       "16",
+       "10"
+      ],
+      0,
+      "F = 15."
+     ],
+     [
+      "Un chiffre hexa représente :",
+      [
+       "4 bits",
+       "8 bits",
+       "1 bit"
+      ],
+      0,
+      "regroupement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Codage",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "1010 en décimal :",
+     [
+      "10",
+      "12",
+      "5"
+     ],
+     0,
+     "⁦8 + 2⁩."
+    ],
+    [
+     "1111 en hexadécimal :",
+     [
+      "F",
+      "A",
+      "9"
+     ],
+     0,
+     "15."
+    ]
+   ],
+   [
+    "Convertis 13 en binaire et 11010 en décimal.",
+    "13 = 1101 ; 11010 = 26. Barème : 3 points par conversion."
+   ]
+  ]
  }
 ]
