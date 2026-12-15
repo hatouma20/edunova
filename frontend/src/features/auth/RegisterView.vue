@@ -5,6 +5,7 @@ import { useRouter } from 'vue-router'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction } from '../../lib/use'
 import { homeOf, useAuthStore } from '../../stores/auth'
+import AuthShell from './AuthShell.vue'
 
 const { t, locale } = useI18n()
 const auth = useAuthStore()
@@ -19,7 +20,8 @@ async function submit() {
 </script>
 
 <template>
-  <form class="mx-auto flex max-w-sm flex-col gap-4" @submit.prevent="submit">
+  <AuthShell>
+  <form class="flex flex-col gap-4" @submit.prevent="submit">
     <h1 class="title mb-0">{{ t('auth.registerTitle') }}</h1>
     <label class="field">
       {{ t('auth.role') }}
@@ -50,4 +52,5 @@ async function submit() {
     <ErrorMessage :code="error" />
     <button class="btn" :disabled="busy">{{ t('nav.register') }}</button>
   </form>
+  </AuthShell>
 </template>

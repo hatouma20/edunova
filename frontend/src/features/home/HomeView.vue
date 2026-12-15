@@ -66,7 +66,7 @@ function showLevels() {
         <h3 class="mb-3 text-sm font-bold text-slate-500">{{ t(`home.${cycle.key}`) }}</h3>
         <ul class="grid gap-4 sm:grid-cols-2" :class="cycle.key === 'college' ? 'lg:grid-cols-3' : 'lg:grid-cols-4'">
           <li v-for="code in cycle.levels" :key="code">
-            <RouterLink :to="`/levels/${code}`" class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:border-brand-600 hover:shadow-lg">
+            <RouterLink :to="`/levels/${code}`" class="card card-link flex h-full flex-col gap-3 hover:border-brand-600">
               <span class="grid h-14 min-w-14 place-items-center self-start rounded-2xl px-3 text-xl font-extrabold" :class="examYear(code) ? 'bg-amber-100 text-amber-900' : 'bg-brand-50 text-brand-700'">
                 {{ t(`badge.${code}`) }}
               </span>
@@ -86,8 +86,8 @@ function showLevels() {
     <section>
       <h2 class="section-title">{{ t('home.featuresTitle') }}</h2>
       <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <li v-for="[icon, key] in features" :key="key" class="rounded-2xl bg-slate-50 p-6">
-          <span class="grid size-12 place-items-center rounded-xl bg-white text-brand-600 shadow-sm"><AppIcon :name="icon" /></span>
+        <li v-for="[icon, key] in features" :key="key" class="card p-6">
+          <span class="grid size-12 place-items-center rounded-xl bg-brand-50 text-brand-600"><AppIcon :name="icon" /></span>
           <h3 class="mt-4 font-bold">{{ t(`features.${key}`) }}</h3>
           <p class="mt-2 text-sm text-slate-600">{{ t(`features.${key}Text`) }}</p>
         </li>
@@ -97,7 +97,7 @@ function showLevels() {
     <section>
       <h2 class="section-title">{{ t('home.stepsTitle') }}</h2>
       <ol class="mt-8 grid gap-4 md:grid-cols-3">
-        <li v-for="step in [1, 2, 3]" :key="step" class="rounded-2xl border border-slate-200 p-6">
+        <li v-for="step in [1, 2, 3]" :key="step" class="card p-6">
           <span class="grid size-10 place-items-center rounded-full bg-brand-600 font-bold text-white">{{ step }}</span>
           <h3 class="mt-4 font-bold">{{ t(`steps.title${step}`) }}</h3>
           <p class="mt-2 text-sm text-slate-600">{{ t(`steps.text${step}`) }}</p>
