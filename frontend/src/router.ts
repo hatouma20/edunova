@@ -16,6 +16,11 @@ const signedIn = (roles?: Role[]) => ({ auth: true, roles })
 
 const pages: RouteRecordRaw[] = [
   { path: '', component: () => import('./features/home/HomeView.vue') },
+  {
+    path: 'dashboard',
+    component: () => import('./features/home/DashboardView.vue'),
+    meta: signedIn(['student']),
+  },
   { path: 'login', component: () => import('./features/auth/LoginView.vue') },
   { path: 'register', component: () => import('./features/auth/RegisterView.vue') },
   { path: 'forgot-password', component: () => import('./features/auth/ForgotView.vue') },

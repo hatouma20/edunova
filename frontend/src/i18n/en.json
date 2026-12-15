@@ -20,7 +20,9 @@
     "teacherCourses": "My courses",
     "assessments": "Homework and exams",
     "games": "Games",
-    "reports": "Reports"
+    "reports": "Reports",
+    "menu": "Menu",
+    "dashboard": "Dashboard"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -479,5 +481,24 @@
   "footer": {
     "about": "The platform for pupils, parents and teachers in Tunisia. Starter courses are reviewed by a teacher before publication.",
     "links": "Explore"
+  },
+  "dashboard": {
+    "hello": "Hello, {name}",
+    "intro": "Here is where you stand.",
+    "points": "Points",
+    "lessonsDone": "Lessons done",
+    "coursesFollowed": "Courses followed",
+    "continue": "Pick up where you left off",
+    "seeAll": "See all",
+    "noCourses": "You are not following any course yet. Pick one to start.",
+    "chooseCourse": "Choose a course",
+    "finished": "Finished",
+    "review": "Review",
+    "resume": "Resume",
+    "todo": "Due soon",
+    "noTodo": "Nothing due right now.",
+    "nextSession": "Next session",
+    "noSession": "No session planned.",
+    "findTeacher": "Find a teacher"
   }
 }
