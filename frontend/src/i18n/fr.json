@@ -426,7 +426,11 @@
   "assistant": {
     "draft": "Proposer des questions (assistant IA)",
     "wait": "L’assistant rédige… cela peut prendre quelques minutes.",
-    "review": "Questions proposées par une IA : relisez chaque question et sa réponse avant d’enregistrer."
+    "review": "Questions proposées par une IA : relisez chaque question et sa réponse avant d’enregistrer.",
+    "draftHomework": "Proposer des questions (assistant IA)",
+    "reviewHomework": "Questions proposées par une IA à partir des leçons du cours : relisez chaque question, sa réponse et son corrigé, et ajustez les points avant d’enregistrer.",
+    "starting": "L’assistant IA démarre (environ une minute). Rechargez la page pour l’utiliser.",
+    "dropped": "Écartées automatiquement car introuvables dans la leçon ou douteuses : {count}."
   },
   "reports": {
     "report": "Signaler un problème dans cette leçon",

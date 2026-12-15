@@ -19,6 +19,7 @@ const emit = defineEmits<{ save: [body: LessonData] }>()
 const { t } = useI18n()
 const drafting = useAction()
 const drafted = ref(false)
+const dropped = ref(0)
 // Saisie : un choix par ligne, réponse numérotée à partir de 1.
 function toFields(q: LessonData['questions'][number]) {
   return { ...q, choices: q.choices.join('\n'), answer: q.answer + 1 }
@@ -36,8 +37,9 @@ const add = () => form.questions.push({ prompt: '', choices: '', answer: 1, expl
 async function draft() {
   await drafting.run(async () => {
     const body = { title: form.title, content: form.content }
-    const { questions } = await api<Pick<LessonData, 'questions'>>('POST', `/teacher/courses/${props.draftFor}/quiz-draft`, body)
-    form.questions.push(...questions.map(toFields))
+    const proposal = await api<Pick<LessonData, 'questions'> & { dropped: number }>('POST', `/teacher/courses/${props.draftFor}/quiz-draft`, body)
+    form.questions.push(...proposal.questions.map(toFields))
+    dropped.value = proposal.dropped
     drafted.value = true
   })
 }
@@ -71,7 +73,10 @@ function save() {
       <label class="field">{{ t('courses.explanation') }}<input v-model="question.explanation" class="input" dir="auto" maxlength="2000" /></label>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
-    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">{{ t('assistant.review') }}</p>
+    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">
+      {{ t('assistant.review') }}
+      <span v-if="dropped"> {{ t('assistant.dropped', { count: dropped }) }}</span>
+    </p>
     <p v-if="drafting.busy.value" role="status" class="text-sm text-slate-600">{{ t('assistant.wait') }}</p>
     <ErrorMessage :code="drafting.error.value" />
     <div class="flex flex-wrap gap-2">
