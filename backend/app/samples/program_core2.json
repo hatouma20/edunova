@@ -1272,5 +1272,1279 @@
     "100 → 50 → 25 → 12,5 g : trois demi-vies, soit 3 × 8 = 24 jours. Barème : méthode (2), nombre de demi-vies (2), durée (2)."
    ]
   ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Le futur simple de l'indicatif",
+  "d": "Former le futur simple, verbes réguliers et irréguliers.",
+  "lessons": [
+   [
+    "Former le futur",
+    "Au futur simple, on ajoute à l'infinitif les terminaisons -ai, -as, -a, -ons, -ez, -ont : je chanterai, tu finiras. Pour les verbes en -re, on supprime le e : prendre donne je prendrai.",
+    [
+     [
+      "Le futur de « chanter » à la première personne du singulier est :",
+      [
+       "je chanterai",
+       "je chantais",
+       "je chanterais"
+      ],
+      0,
+      "Infinitif + -ai."
+     ],
+     [
+      "La terminaison de « ils » au futur est :",
+      [
+       "-ont",
+       "-ent",
+       "-ons"
+      ],
+      0,
+      "ils chanteront."
+     ]
+    ]
+   ],
+   [
+    "Les verbes irréguliers",
+    "Certains verbes ont un radical particulier au futur : être donne je serai, avoir donne j'aurai, aller donne j'irai, faire donne je ferai.",
+    [
+     [
+      "Le futur de « être » (je) est :",
+      [
+       "je serai",
+       "j'étais",
+       "je suis"
+      ],
+      0,
+      "Radical ser-."
+     ],
+     [
+      "Le futur de « aller » (je) est :",
+      [
+       "j'irai",
+       "j'allerai",
+       "j'allais"
+      ],
+      0,
+      "Radical ir-."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Conjuguer au futur",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« Demain, nous (finir) le travail. » On écrit :",
+     [
+      "finirons",
+      "finissons",
+      "finissions"
+     ],
+     0,
+     "Infinitif + -ons."
+    ],
+    [
+     "« Elle (avoir) vingt ans l'an prochain. » On écrit :",
+     [
+      "aura",
+      "avait",
+      "aurait"
+     ],
+     0,
+     "Radical aur-."
+    ]
+   ],
+   [
+    "Écrivez cinq phrases décrivant votre week-end prochain, avec cinq verbes différents au futur simple.",
+    "Verbes correctement conjugués, dont au moins un irrégulier. Barème : une phrase correcte (1) × 5, orthographe (1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b8",
+  "g": "fr",
+  "t": "Les propositions subordonnées relatives",
+  "d": "Les pronoms relatifs qui, que, où et dont.",
+  "lessons": [
+   [
+    "Qui et que",
+    "Le pronom relatif « qui » est sujet : le livre qui est sur la table. « Que » est complément d'objet direct : le livre que j'ai lu.",
+    [
+     [
+      "« La fille ... chante est ma sœur. » On écrit :",
+      [
+       "qui",
+       "que",
+       "dont"
+      ],
+      0,
+      "Le pronom est sujet de « chante »."
+     ],
+     [
+      "« Le film ... j'ai vu hier est drôle. » On écrit :",
+      [
+       "que",
+       "qui",
+       "où"
+      ],
+      0,
+      "Le pronom est complément de « j'ai vu »."
+     ]
+    ]
+   ],
+   [
+    "Où et dont",
+    "« Où » remplace un lieu ou un moment : la ville où je vis. « Dont » remplace un complément introduit par « de » : le livre dont je parle (je parle de ce livre).",
+    [
+     [
+      "« La ville ... j'habite est grande. » On écrit :",
+      [
+       "où",
+       "dont",
+       "que"
+      ],
+      0,
+      "Complément de lieu."
+     ],
+     [
+      "« Le film ... je parle est récent. » On écrit :",
+      [
+       "dont",
+       "qui",
+       "où"
+      ],
+      0,
+      "On parle de ce film."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Choisir le pronom relatif",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« L'élève ... a gagné est mon ami. » On écrit :",
+     [
+      "qui",
+      "que",
+      "dont"
+     ],
+     0,
+     "Le pronom est sujet."
+    ],
+    [
+     "« Voici le livre ... j'ai besoin. » On écrit :",
+     [
+      "dont",
+      "que",
+      "où"
+     ],
+     0,
+     "On a besoin de ce livre."
+    ]
+   ],
+   [
+    "Réunissez chaque paire de phrases avec un pronom relatif : 1. J'ai un ami. Il joue au football. 2. Voici le cahier. J'ai acheté ce cahier hier.",
+    "1. J'ai un ami qui joue au football. 2. Voici le cahier que j'ai acheté hier. Barème : pronom (2 + 2), phrase correcte (1 + 1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b9",
+  "g": "fr",
+  "t": "Le conditionnel présent et l'hypothèse",
+  "d": "Exprimer une hypothèse avec si + imparfait + conditionnel.",
+  "lessons": [
+   [
+    "L'hypothèse",
+    "Pour exprimer une hypothèse peu probable ou irréelle, on emploie « si » + imparfait dans la subordonnée et le conditionnel présent dans la principale : « Si j'avais le temps, je voyagerais. »",
+    [
+     [
+      "« Si j'avais de l'argent, j'... une voiture. » On écrit :",
+      [
+       "achèterais",
+       "achèterai",
+       "achetais"
+      ],
+      0,
+      "Conditionnel présent."
+     ],
+     [
+      "Après « si » exprimant une hypothèse, on n'emploie pas :",
+      [
+       "le conditionnel",
+       "l'imparfait",
+       "le présent"
+      ],
+      0,
+      "« Si j'aurais » est une faute."
+     ]
+    ]
+   ],
+   [
+    "Former le conditionnel",
+    "Le conditionnel présent se forme avec le radical du futur et les terminaisons de l'imparfait : je mangerais, nous finirions.",
+    [
+     [
+      "Le conditionnel de « finir » (tu) est :",
+      [
+       "tu finirais",
+       "tu finiras",
+       "tu finissais"
+      ],
+      0,
+      "Radical du futur + -ais."
+     ],
+     [
+      "Le conditionnel de « être » (je) est :",
+      [
+       "je serais",
+       "je serai",
+       "j'étais"
+      ],
+      0,
+      "Radical ser- + -ais."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Hypothèses et politesse",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« Si tu travaillais, tu ... » On écrit :",
+     [
+      "réussirais",
+      "réussiras",
+      "réussissais"
+     ],
+     0,
+     "Conditionnel présent."
+    ],
+    [
+     "Le conditionnel peut aussi exprimer :",
+     [
+      "la politesse",
+      "le passé simple",
+      "l'ordre"
+     ],
+     0,
+     "« Pourriez-vous m'aider ? »"
+    ]
+   ],
+   [
+    "Complétez trois hypothèses : « Si j'étais ministre de l'Éducation, … » ; « Si j'avais une journée libre, … » ; « Si nous parlions plus de langues, … »",
+    "Structure si + imparfait + conditionnel présent dans chaque phrase. Barème : 2 points par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Le champ lexical et le champ sémantique",
+  "d": "Repérer le thème d'un texte et distinguer les sens d'un mot.",
+  "lessons": [
+   [
+    "Le champ lexical",
+    "Un champ lexical est l'ensemble des mots d'un texte qui se rapportent au même thème : « mer, vague, plage, sable » forment le champ lexical de la mer.",
+    [
+     [
+      "« école, élève, classe, cahier » forment le champ lexical :",
+      [
+       "de l'école",
+       "de la mer",
+       "du sport"
+      ],
+      0,
+      "Même thème."
+     ],
+     [
+      "Relever un champ lexical sert à :",
+      [
+       "trouver le thème d'un texte",
+       "compter les phrases",
+       "corriger l'orthographe"
+      ],
+      0,
+      "Il révèle ce dont parle le texte."
+     ]
+    ]
+   ],
+   [
+    "Le champ sémantique",
+    "Le champ sémantique d'un mot regroupe l'ensemble de ses sens. Le mot « terre » peut désigner la planète, le sol ou un pays.",
+    [
+     [
+      "L'ensemble des sens d'un mot forme son champ :",
+      [
+       "sémantique",
+       "lexical",
+       "grammatical"
+      ],
+      0,
+      "Il s'agit de la signification."
+     ],
+     [
+      "« Avocat » désigne un fruit ou un métier : ce sont deux :",
+      [
+       "sens du mot",
+       "phrases",
+       "verbes"
+      ],
+      0,
+      "Le mot est polysémique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Repérer les champs",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Quel mot appartient au champ lexical de la peur ?",
+     [
+      "frisson",
+      "sourire",
+      "festin"
+     ],
+     0,
+     "Il exprime l'effroi."
+    ],
+    [
+     "« Pied » d'une table et « pied » du corps sont :",
+     [
+      "deux sens d'un même mot",
+      "deux verbes",
+      "deux préfixes"
+     ],
+     0,
+     "Polysémie."
+    ]
+   ],
+   [
+    "Relevez et nommez le champ lexical dominant : « Le vent hurlait, les vagues s'écrasaient sur la jetée, la barque tanguait dangereusement. » Dites ce qu'il révèle.",
+    "Champ lexical de la tempête (vent, vagues, jetée, barque, tanguer) : il installe une ambiance dangereuse. Barème : relevé (3), nom du champ (1), effet (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le texte poétique : les figures de style",
+  "d": "Comparaison, métaphore, personnification et hyperbole.",
+  "lessons": [
+   [
+    "Comparaison et métaphore",
+    "La comparaison rapproche deux éléments avec un outil de comparaison (comme, tel, pareil à) : « fort comme un lion ». La métaphore les rapproche sans outil : « cet homme est un lion ».",
+    [
+     [
+      "« Il est fort comme un lion » est :",
+      [
+       "une comparaison",
+       "une métaphore",
+       "une hyperbole"
+      ],
+      0,
+      "L'outil « comme » est présent."
+     ],
+     [
+      "« Cet enfant est un ange » est :",
+      [
+       "une métaphore",
+       "une comparaison",
+       "une question"
+      ],
+      0,
+      "Il n'y a pas d'outil de comparaison."
+     ]
+    ]
+   ],
+   [
+    "Personnification et hyperbole",
+    "La personnification donne des traits humains à une chose ou à un animal : « la mer gronde ». L'hyperbole exagère : « je meurs de faim ».",
+    [
+     [
+      "« Le vent murmure » est :",
+      [
+       "une personnification",
+       "une comparaison",
+       "une hyperbole"
+      ],
+      0,
+      "Murmurer est humain."
+     ],
+     [
+      "« Je meurs de faim » est :",
+      [
+       "une hyperbole",
+       "une métaphore",
+       "une définition"
+      ],
+      0,
+      "C'est une exagération."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Reconnaître les figures",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« Elle est belle comme le jour » : l'outil de comparaison est :",
+     [
+      "comme",
+      "belle",
+      "jour"
+     ],
+     0,
+     "C'est le mot qui rapproche."
+    ],
+    [
+     "« Je te l'ai dit mille fois » est :",
+     [
+      "une hyperbole",
+      "une personnification",
+      "une métaphore"
+     ],
+     0,
+     "Exagération."
+    ]
+   ],
+   [
+    "Écrivez quatre phrases, chacune illustrant une figure : comparaison, métaphore, personnification, hyperbole.",
+    "Une phrase correcte par figure. Barème : 1,5 point par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le commentaire composé : méthode",
+  "d": "Lire un texte, relever des procédés et organiser un commentaire en axes.",
+  "lessons": [
+   [
+    "Lire le texte",
+    "Le commentaire composé étudie un texte littéraire : on le lit attentivement, on relève les procédés d'écriture (figures de style, vocabulaire, temps verbaux) et on cherche l'effet de chacun.",
+    [
+     [
+      "Le commentaire composé porte sur :",
+      [
+       "un texte littéraire",
+       "un tableau",
+       "un graphique"
+      ],
+      0,
+      "C'est un exercice sur un texte."
+     ],
+     [
+      "On y relève :",
+      [
+       "des procédés d'écriture et leurs effets",
+       "seulement le nombre de mots",
+       "uniquement la biographie"
+      ],
+      0,
+      "Le relevé doit être interprété."
+     ]
+    ]
+   ],
+   [
+    "Organiser en axes",
+    "On regroupe les observations en deux ou trois axes, chacun avec une idée directrice. La rédaction comprend une introduction (présentation du texte et annonce des axes), un développement et une conclusion.",
+    [
+     [
+      "Un commentaire composé est organisé en :",
+      [
+       "axes",
+       "strophes",
+       "chapitres"
+      ],
+      0,
+      "Chaque axe a une idée directrice."
+     ],
+     [
+      "L'introduction annonce :",
+      [
+       "les axes d'étude",
+       "la fin du texte",
+       "les notes de lecture"
+      ],
+      0,
+      "Elle présente le plan."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Préparer un commentaire",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Dans un axe, on associe chaque procédé à :",
+     [
+      "son effet sur le lecteur",
+      "la date du texte",
+      "le nom de l'imprimeur"
+     ],
+     0,
+     "C'est l'analyse."
+    ],
+    [
+     "La conclusion :",
+     [
+      "résume l'étude et ouvre sur une réflexion",
+      "recopie le texte",
+      "est supprimée"
+     ],
+     0,
+     "Elle clôt le commentaire."
+    ]
+   ],
+   [
+    "Proposez deux axes d'étude pour un poème qui décrit une mer en tempête (un axe sur la description, un axe sur les émotions), en justifiant chacun par un procédé.",
+    "Axe 1 : une nature puissante (champ lexical, personnification) ; axe 2 : un poète bouleversé (rythme, exclamations). Barème : axes (2 + 2), procédés (1 + 1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "La dissertation : problématique et plan",
+  "d": "Transformer un sujet en problématique et construire un plan.",
+  "lessons": [
+   [
+    "La problématique",
+    "La dissertation répond à une question en s'appuyant sur des arguments illustrés d'exemples. La problématique transforme le sujet en une question à résoudre.",
+    [
+     [
+      "Une dissertation s'appuie sur :",
+      [
+       "des arguments et des exemples",
+       "un seul exemple",
+       "des citations sans commentaire"
+      ],
+      0,
+      "Chaque argument est illustré."
+     ],
+     [
+      "La problématique est :",
+      [
+       "la question centrale que pose le sujet",
+       "la conclusion",
+       "le titre du livre"
+      ],
+      0,
+      "Elle guide tout le devoir."
+     ]
+    ]
+   ],
+   [
+    "Le plan",
+    "Le plan dialectique oppose une thèse, une antithèse puis une synthèse ; le plan thématique traite plusieurs aspects du sujet.",
+    [
+     [
+      "Le plan dialectique comprend :",
+      [
+       "thèse, antithèse, synthèse",
+       "introduction seulement",
+       "trois exemples"
+      ],
+      0,
+      "Il confronte des positions."
+     ],
+     [
+      "Chaque partie contient :",
+      [
+       "des arguments illustrés d'exemples",
+       "uniquement des définitions",
+       "un seul mot"
+      ],
+      0,
+      "C'est la règle de la dissertation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Construire une dissertation",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "L'introduction contient :",
+     [
+      "l'accroche, le sujet, la problématique et l'annonce du plan",
+      "le dernier argument",
+      "l'exemple final"
+     ],
+     0,
+     "Elle ouvre le devoir."
+    ],
+    [
+     "Une transition sert à :",
+     [
+      "relier deux parties",
+      "supprimer un argument",
+      "citer l'auteur"
+     ],
+     0,
+     "Elle assure la logique."
+    ]
+   ],
+   [
+    "Pour le sujet « La littérature peut-elle changer le monde ? », proposez une problématique et un plan en deux parties.",
+    "Problématique claire sous forme de question ; partie 1 (oui : exemples d'œuvres engagées) et partie 2 (limites : portée réelle). Barème : problématique (2), plan (2), exemples (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "There is, there are and prepositions of place",
+  "d": "Describing a room: singular and plural, and where things are.",
+  "lessons": [
+   [
+    "Singular and plural",
+    "We use « there is » with singular nouns and « there are » with plural nouns: There is a book on the desk. There are two pens in the bag.",
+    [
+     [
+      "___ three chairs in the room.",
+      [
+       "There are",
+       "There is",
+       "There be"
+      ],
+      0,
+      "Chairs is plural."
+     ],
+     [
+      "___ a cat under the table.",
+      [
+       "There is",
+       "There are",
+       "They are"
+      ],
+      0,
+      "A cat is singular."
+     ]
+    ]
+   ],
+   [
+    "Prepositions of place",
+    "Common prepositions of place are in, on, under, next to, between, behind and in front of.",
+    [
+     [
+      "The cat is ___ the box (inside it).",
+      [
+       "in",
+       "on",
+       "under"
+      ],
+      0,
+      "Inside."
+     ],
+     [
+      "The lamp is ___ the table (on top of it).",
+      [
+       "on",
+       "in",
+       "between"
+      ],
+      0,
+      "On top."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Describing a room",
+   "Choose the correct answer.",
+   [
+    [
+     "The ball is ___ the chair and the table (in the middle).",
+     [
+      "between",
+      "behind",
+      "on"
+     ],
+     0,
+     "Between two things."
+    ],
+    [
+     "Is there a library near here? Short answer (yes):",
+     [
+      "Yes, there is.",
+      "Yes, it is.",
+      "Yes, there are."
+     ],
+     0,
+     "Use there is."
+    ]
+   ],
+   [
+    "Describe your bedroom in five sentences using there is / there are and at least three prepositions of place.",
+    "Correct use of there is / there are and three different prepositions. Marking: grammar (3), prepositions (2), clarity (1)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b8",
+  "g": "en",
+  "t": "The future with will and going to",
+  "d": "Decisions, predictions and plans.",
+  "lessons": [
+   [
+    "Will",
+    "We use « will » for decisions made at the moment of speaking and for predictions: I think it will rain. The phone is ringing: I'll answer it.",
+    [
+     [
+      "A sudden decision: « I ___ help you. »",
+      [
+       "will",
+       "have",
+       "am"
+      ],
+      0,
+      "Decision at the moment of speaking."
+     ],
+     [
+      "« I think it ___ rain tomorrow. »",
+      [
+       "will",
+       "was",
+       "is"
+      ],
+      0,
+      "A prediction."
+     ]
+    ]
+   ],
+   [
+    "Going to",
+    "We use « be going to » for plans made before and for predictions based on evidence: I'm going to visit my aunt. Look at those clouds! It's going to rain.",
+    [
+     [
+      "A plan made earlier: « We ___ visit Sfax next week. »",
+      [
+       "are going to",
+       "will to",
+       "go to"
+      ],
+      0,
+      "Plan already decided."
+     ],
+     [
+      "« Look at the clouds! It ___ rain. »",
+      [
+       "is going to",
+       "will to",
+       "was"
+      ],
+      0,
+      "Evidence in the present."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Talking about the future",
+   "Choose the correct answer.",
+   [
+    [
+     "She has bought the tickets. She ___ travel on Friday.",
+     [
+      "is going to",
+      "will",
+      "was"
+     ],
+     0,
+     "A plan already made."
+    ],
+    [
+     "« I'm cold. » « I ___ close the window. »",
+     [
+      "will",
+      "am going",
+      "going to"
+     ],
+     0,
+     "A decision made now."
+    ]
+   ],
+   [
+    "Write four sentences about your future: two with will and two with going to.",
+    "Correct form and a suitable choice of will or going to. Marking: 1,5 points per sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b9",
+  "g": "en",
+  "t": "The present perfect",
+  "d": "Form and use of the present perfect.",
+  "lessons": [
+   [
+    "Form",
+    "We form the present perfect with have or has and the past participle: I have finished. She has visited Tunis.",
+    [
+     [
+      "She ___ visited Carthage.",
+      [
+       "has",
+       "have",
+       "is"
+      ],
+      0,
+      "She takes has."
+     ],
+     [
+      "The past participle of « go » is:",
+      [
+       "gone",
+       "went",
+       "going"
+      ],
+      0,
+      "Irregular verb."
+     ]
+    ]
+   ],
+   [
+    "Use",
+    "We use the present perfect for experiences (Have you ever been to Sousse?) and for recent actions with a result now (I've lost my keys). Typical words are ever, never, already, yet and just.",
+    [
+     [
+      "Have you ___ eaten couscous?",
+      [
+       "ever",
+       "yesterday",
+       "ago"
+      ],
+      0,
+      "Experience."
+     ],
+     [
+      "« I have ___ finished my homework. »",
+      [
+       "just",
+       "last year",
+       "in 2010"
+      ],
+      0,
+      "No finished time word."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Using the present perfect",
+   "Choose the correct answer.",
+   [
+    [
+     "Which sentence is correct?",
+     [
+      "I have seen that film.",
+      "I have seen that film yesterday.",
+      "I has seen that film."
+     ],
+     0,
+     "No finished time with the present perfect."
+    ],
+    [
+     "They ___ never ___ to Italy.",
+     [
+      "have / been",
+      "has / been",
+      "have / was"
+     ],
+     0,
+     "have + been."
+    ]
+   ],
+   [
+    "Write five sentences about things you have done and things you have never done.",
+    "Correct have/has + past participle. Marking: 1 point per sentence, one point for variety."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Modal verbs: can, must and should",
+  "d": "Ability, obligation, advice and prohibition.",
+  "lessons": [
+   [
+    "Can, must, should",
+    "Can expresses ability or permission; must expresses obligation; should gives advice. A modal verb is followed by the base form: You must wear a helmet.",
+    [
+     [
+      "You ___ study more. (advice)",
+      [
+       "should",
+       "did",
+       "are"
+      ],
+      0,
+      "Advice."
+     ],
+     [
+      "A school rule: « Students ___ wear a uniform. »",
+      [
+       "must",
+       "maybe",
+       "did"
+      ],
+      0,
+      "Obligation."
+     ]
+    ]
+   ],
+   [
+    "Negative forms",
+    "Can't expresses inability or prohibition; mustn't means forbidden; shouldn't advises against: You mustn't smoke here.",
+    [
+     [
+      "« You ___ park here. » (it is forbidden)",
+      [
+       "mustn't",
+       "didn't",
+       "hasn't"
+      ],
+      0,
+      "Prohibition."
+     ],
+     [
+      "« He ___ swim. » (he is not able to)",
+      [
+       "can't",
+       "mustn't",
+       "doesn't can"
+      ],
+      0,
+      "Inability."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Modal verbs",
+   "Choose the correct answer.",
+   [
+    [
+     "A modal verb is followed by:",
+     [
+      "the base form",
+      "the -ing form",
+      "the past participle"
+     ],
+     0,
+     "I can swim."
+    ],
+    [
+     "Which sentence is correct?",
+     [
+      "He can swim.",
+      "He can swims.",
+      "He cans swim."
+     ],
+     0,
+     "No -s after a modal."
+    ]
+   ],
+   [
+    "Write five rules for your classroom using must, mustn't, can and should.",
+    "Correct modal + base form, five different ideas. Marking: 1 point per rule, one for variety."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "g": "en",
+  "t": "Relative clauses",
+  "d": "Who, which, that, whose and where.",
+  "lessons": [
+   [
+    "Who, which, that",
+    "We use « who » for people, « which » for things and « that » for both: The teacher who helps me is kind. The book which I read was long.",
+    [
+     [
+      "The man ___ lives next door is a doctor.",
+      [
+       "who",
+       "which",
+       "whose"
+      ],
+      0,
+      "A person."
+     ],
+     [
+      "The car ___ is red is mine.",
+      [
+       "which",
+       "who",
+       "where"
+      ],
+      0,
+      "A thing."
+     ]
+    ]
+   ],
+   [
+    "Whose and where",
+    "« Whose » shows possession: the girl whose bag is red. « Where » refers to a place: the town where I was born.",
+    [
+     [
+      "The boy ___ father is a pilot is my friend.",
+      [
+       "whose",
+       "who",
+       "where"
+      ],
+      0,
+      "Possession."
+     ],
+     [
+      "This is the school ___ I studied.",
+      [
+       "where",
+       "whose",
+       "who"
+      ],
+      0,
+      "A place."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Joining sentences",
+   "Choose the correct answer.",
+   [
+    [
+     "She is the singer ___ I like most.",
+     [
+      "that",
+      "where",
+      "whose"
+     ],
+     0,
+     "That can replace who or which."
+    ],
+    [
+     "A hospital is a place ___ sick people are treated.",
+     [
+      "where",
+      "who",
+      "whose"
+     ],
+     0,
+     "A place."
+    ]
+   ],
+   [
+    "Combine each pair with a relative pronoun: 1. I know a girl. She speaks four languages. 2. This is the restaurant. We had lunch there.",
+    "1. I know a girl who speaks four languages. 2. This is the restaurant where we had lunch. Marking: 3 points per sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Linking words: contrast, cause and result",
+  "d": "However, although, despite, because, so and therefore.",
+  "lessons": [
+   [
+    "Contrast",
+    "However, but, although and despite show contrast: Although it was raining, we went out. Despite the rain, we went out.",
+    [
+     [
+      "___ it was cold, he wore a T-shirt.",
+      [
+       "Although",
+       "Because",
+       "So"
+      ],
+      0,
+      "Contrast."
+     ],
+     [
+      "She is rich; ___, she is not happy.",
+      [
+       "however",
+       "therefore",
+       "because"
+      ],
+      0,
+      "Contrast between two sentences."
+     ]
+    ]
+   ],
+   [
+    "Cause and result",
+    "Because and since give a reason; so and therefore show a result: He was tired, so he went to bed.",
+    [
+     [
+      "He missed the bus, ___ he was late.",
+      [
+       "so",
+       "because",
+       "although"
+      ],
+      0,
+      "Result."
+     ],
+     [
+      "We stayed at home ___ it was raining.",
+      [
+       "because",
+       "so",
+       "however"
+      ],
+      0,
+      "Reason."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Using linking words",
+   "Choose the best word.",
+   [
+    [
+     "I studied hard; ___, I failed.",
+     [
+      "however",
+      "so",
+      "because"
+     ],
+     0,
+     "Unexpected result."
+    ],
+    [
+     "___ the heavy rain, the match took place.",
+     [
+      "Despite",
+      "Because",
+      "So"
+     ],
+     0,
+     "Contrast with a noun phrase."
+    ]
+   ],
+   [
+    "Write a paragraph of six sentences about a difficult decision using at least four linking words.",
+    "Appropriate linking words, clear ideas. Marking: linking words (3), coherence (2), accuracy (1)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "Writing an opinion essay",
+  "d": "Structure and useful language for an opinion essay.",
+  "lessons": [
+   [
+    "Structure",
+    "An opinion essay has an introduction that gives your opinion, two or three body paragraphs (one argument each, with an example) and a conclusion that restates your view.",
+    [
+     [
+      "Where do you first state your opinion?",
+      [
+       "In the introduction",
+       "Only in the conclusion",
+       "Nowhere"
+      ],
+      0,
+      "It guides the reader."
+     ],
+     [
+      "Each body paragraph should have:",
+      [
+       "one main argument with an example",
+       "three unrelated ideas",
+       "only questions"
+      ],
+      0,
+      "Clear development."
+     ]
+    ]
+   ],
+   [
+    "Useful language",
+    "To give an opinion: In my opinion, I believe that, I strongly feel that. To add: Moreover, In addition. To give an example: For instance. To conclude: In conclusion, To sum up.",
+    [
+     [
+      "A phrase to finish an essay is:",
+      [
+       "In conclusion",
+       "For instance",
+       "Moreover"
+      ],
+      0,
+      "It closes the text."
+     ],
+     [
+      "To add an idea we can use:",
+      [
+       "Moreover",
+       "However",
+       "In conclusion"
+      ],
+      0,
+      "It adds."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Planning an essay",
+   "Choose the correct answer.",
+   [
+    [
+     "Which sentence gives an opinion?",
+     [
+      "I strongly believe that schools should start later.",
+      "The school opens at 8.",
+      "There are 20 students."
+     ],
+     0,
+     "It uses I strongly believe."
+    ],
+    [
+     "An example is introduced by:",
+     [
+      "For instance",
+      "In conclusion",
+      "Although"
+     ],
+     0,
+     "Illustration."
+    ]
+   ],
+   [
+    "Write an opinion essay of about 120 words: « Should students use phones in class? »",
+    "Clear opinion, two arguments with examples, linking words, a conclusion. Marking: structure (2), arguments (2), language (2)."
+   ]
+  ]
  }
 ]
