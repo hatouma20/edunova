@@ -24,15 +24,14 @@ const published = {
   teacher_name: 'Sami',
 }
 
-describe('home page', () => {
+describe('home and about pages', () => {
   it('leads to each level from the seventh year to the baccalaureate', async () => {
     fakeApi({ 'GET /catalog': catalog })
-    const { wrapper } = await visit('/')
+    const { wrapper } = await visit('/about')
 
     for (const code of ['b7', 'b8', 'b9', 's1', 's2', 's3', 's4']) {
       expect(wrapper.find(`main a[href="/levels/${code}"]`).exists(), code).toBe(true)
     }
-    expect(wrapper.find('main a[href="/register"]').exists()).toBe(true)
   })
 
   it('shows published courses and the best-rated teachers only when there are some', async () => {

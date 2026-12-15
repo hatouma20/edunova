@@ -29,7 +29,8 @@
     "audit": "سجل النشاط",
     "home": "الرئيسية",
     "tutors": "الأساتذة",
-    "gamesAi": "ألعاب وذكاء"
+    "gamesAi": "ألعاب وذكاء",
+    "about": "من نحن"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -75,8 +76,8 @@
     "statCourses": "دروس متاحة",
     "funTitle": "التعلّم متعة أيضًا!",
     "funText": "اربح الشارات وخض التحديات وتقدّم مع EduNova.",
-    "popularTitle": "دروس شائعة",
-    "bestTitle": "أفضل أساتذتنا",
+    "popularTitle": "الدروس الأكثر رواجًا",
+    "bestTitle": "أفضل مدرّسينا",
     "lessonsCount": "{count} حصة",
     "tagline": "Learn · Create · Inspire",
     "searchPlaceholder": "ابحث عن درس أو أستاذ…",
@@ -104,7 +105,11 @@
       "webText": "أنشئ مواقعك وتطبيقاتك",
       "ai": "الذكاء الاصطناعي",
       "aiText": "اكتشف الذكاء الاصطناعي وإمكاناته"
-    }
+    },
+    "signUp": "التسجيل",
+    "levelLabel": "المستوى: {level}",
+    "prev": "الدروس السابقة",
+    "next": "الدروس التالية"
   },
   "notFound": {
     "title": "الصفحة غير موجودة",
