@@ -47911,5 +47911,1188 @@
     "Pivot glissant ou glissière, pivot, encastrement. Barème : 2 points par liaison."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "النص الوصفي والتصويري",
+  "d": "تحليل الوصف وأدواته.",
+  "lessons": [
+   [
+    "الوصف",
+    "الوصف نمط يرسم الأشياء والأماكن والأشخاص بالكلمات. يعتمد على الصفات والتشبيهات والحواس، ويرتب العناصر من العام إلى الخاص أو من القريب إلى البعيد.",
+    [
+     [
+      "الوصف يعتمد على:",
+      [
+       "الصفات والصور",
+       "الأرقام فقط",
+       "الأوامر"
+      ],
+      0,
+      "تصوير."
+     ],
+     [
+      "نرتب الوصف:",
+      [
+       "بنظام واضح",
+       "عشوائيًا",
+       "بلا ترتيب"
+      ],
+      0,
+      "تنظيم."
+     ]
+    ]
+   ],
+   [
+    "الوصف الموضوعي والذاتي",
+    "الوصف الموضوعي ينقل الواقع بدقة كالتقرير، والذاتي يعبّر عن إحساس الواصف وانطباعه. نستعمل الجمل الاسمية للثبات والفعلية للحركة.",
+    [
+     [
+      "الوصف الذاتي:",
+      [
+       "يعبّر عن الانطباع",
+       "ينقل الأرقام فقط",
+       "يمنع الشعور"
+      ],
+      0,
+      "ذاتية."
+     ],
+     [
+      "الجملة الاسمية تفيد:",
+      [
+       "الثبات",
+       "الحركة",
+       "النفي"
+      ],
+      0,
+      "نحو."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الوصف",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نص يصف الحديقة بألوانها وروائحها يعتمد:",
+     [
+      "الحواس",
+      "الأرقام",
+      "القانون"
+     ],
+     0,
+     "تصوير."
+    ],
+    [
+     "الوصف التقريري:",
+     [
+      "موضوعي",
+      "ذاتي",
+      "شعري"
+     ],
+     0,
+     "دقة."
+    ]
+   ],
+   [
+    "اكتب فقرة وصفية قصيرة لمدرستك صباحًا مستعملًا ثلاثة تشبيهات.",
+    "التنقيط: الوصف (3)، التشبيهات (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "الأسرة والمجتمع: التماسك والتحولات",
+  "d": "تغيرات الأسرة وأدوار أفرادها.",
+  "lessons": [
+   [
+    "وظائف الأسرة",
+    "للأسرة وظائف: الرعاية والتربية والحماية والتنشئة الاجتماعية. وهي أول مؤسسة تنقل القيم واللغة والعادات.",
+    [
+     [
+      "الأسرة أول مؤسسة لـ:",
+      [
+       "التنشئة",
+       "الصناعة",
+       "الجباية"
+      ],
+      0,
+      "قيم."
+     ],
+     [
+      "من وظائفها:",
+      [
+       "الرعاية والتربية",
+       "الدفاع الوطني",
+       "التشريع"
+      ],
+      0,
+      "أسرية."
+     ]
+    ]
+   ],
+   [
+    "التحولات",
+    "تغيرت الأسرة: الأسرة النووية صارت أكثر انتشارًا، وخرجت المرأة للعمل، وتأثرت العلاقات بالتقنيات. وتتطلب هذه التحولات تقاسم الأدوار والحوار.",
+    [
+     [
+      "من التحولات:",
+      [
+       "عمل المرأة",
+       "منع التعليم",
+       "غياب الأسرة"
+      ],
+      0,
+      "تطور."
+     ],
+     [
+      "لتجاوز الخلافات الأسرية:",
+      [
+       "الحوار",
+       "العنف",
+       "الصمت التام"
+      ],
+      0,
+      "تفاهم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأسرة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الأسرة النووية تضم:",
+     [
+      "الأبوين والأبناء",
+      "العائلة الكبيرة",
+      "الجيران"
+     ],
+     0,
+     "نمط."
+    ],
+    [
+     "تقاسم الأعباء:",
+     [
+      "يقوي الأسرة",
+      "يضعفها",
+      "لا أثر له"
+     ],
+     0,
+     "تعاون."
+    ]
+   ],
+   [
+    "اقترح ثلاث طرق لتقوية الحوار داخل الأسرة.",
+    "جلسات عائلية، الإنصات، احترام الرأي. التنقيط: طريقة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "HTML et CSS : mettre en forme une page",
+  "d": "Styles, couleurs et mise en page.",
+  "lessons": [
+   [
+    "Le CSS",
+    "Le CSS décrit la présentation d'une page HTML : couleurs, polices, marges. Exemple : p { color: blue; font-size: 16px; } met tous les paragraphes en bleu.",
+    [
+     [
+      "Le CSS sert à :",
+      [
+       "Mettre en forme",
+       "Structurer uniquement",
+       "Programmer un serveur"
+      ],
+      0,
+      "présentation."
+     ],
+     [
+      "p { color: blue; } concerne :",
+      [
+       "Les paragraphes",
+       "Les titres",
+       "Les images"
+      ],
+      0,
+      "sélecteur."
+     ]
+    ]
+   ],
+   [
+    "Sélecteurs et classes",
+    "Un sélecteur cible des éléments : une balise (h1), une classe (.rouge) ou un identifiant (#titre). On sépare HTML (contenu) et CSS (style) dans un fichier .css lié par <link>.",
+    [
+     [
+      "Une classe commence par :",
+      [
+       "Un point",
+       "Un dièse",
+       "Un tiret"
+      ],
+      0,
+      ".classe."
+     ],
+     [
+      "On lie un fichier CSS avec :",
+      [
+       "<link>",
+       "<img>",
+       "<br>"
+      ],
+      0,
+      "balise."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Style",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour mettre un titre en rouge :",
+     [
+      "h1 { color: red; }",
+      "h1 = red",
+      "color h1 red"
+     ],
+     0,
+     "syntaxe."
+    ],
+    [
+     "Séparer HTML et CSS permet :",
+     [
+      "Une meilleure maintenance",
+      "De tout mélanger",
+      "De supprimer le style"
+     ],
+     0,
+     "bonnes pratiques."
+    ]
+   ],
+   [
+    "Écris le CSS pour afficher les titres h2 en vert et les paragraphes en gris avec une police de 18 px.",
+    "h2 { color: green; } p { color: gray; font-size: 18px; } Barème : h2 (3), p (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les entreprises et les marchés",
+  "d": "Concurrence et formation des prix.",
+  "lessons": [
+   [
+    "Les marchés",
+    "Un marché met en relation vendeurs et acheteurs. Selon le nombre d'acteurs on parle de concurrence (nombreux), de monopole (un seul vendeur) ou d'oligopole (quelques vendeurs).",
+    [
+     [
+      "Un monopole :",
+      [
+       "Un seul vendeur",
+       "Plusieurs vendeurs",
+       "Aucun vendeur"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Un marché de concurrence :",
+      [
+       "De nombreux acteurs",
+       "Un seul",
+       "Aucun acheteur"
+      ],
+      0,
+      "pluralité."
+     ]
+    ]
+   ],
+   [
+    "La formation du prix",
+    "Le prix d'équilibre est celui pour lequel l'offre égale la demande. Si le prix est plus haut, il y a excédent d'offre et le prix baisse ; s'il est plus bas, excédent de demande et le prix monte.",
+    [
+     [
+      "Prix d'équilibre :",
+      [
+       "Offre = demande",
+       "Offre > demande",
+       "Demande = 0"
+      ],
+      0,
+      "égalité."
+     ],
+     [
+      "Excédent d'offre :",
+      [
+       "Le prix baisse",
+       "Le prix monte",
+       "Rien ne change"
+      ],
+      0,
+      "ajustement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Marchés",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si la demande augmente, le prix tend à :",
+     [
+      "Augmenter",
+      "Baisser",
+      "Disparaître"
+     ],
+     0,
+     "pression."
+    ],
+    [
+     "Un oligopole compte :",
+     [
+      "Quelques vendeurs",
+      "Un vendeur",
+      "Des milliers de vendeurs"
+     ],
+     0,
+     "peu."
+    ]
+   ],
+   [
+    "Explique pourquoi le prix des fruits baisse en pleine saison.",
+    "L'offre augmente, excédent d'offre, le prix baisse. Barème : offre (3), prix (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "g": "en",
+  "t": "Phrasal verbs and everyday English",
+  "d": "Common phrasal verbs.",
+  "lessons": [
+   [
+    "Phrasal verbs",
+    "A phrasal verb is a verb + particle with a special meaning: get up (se lever), look for (chercher), give up (abandonner), turn off (éteindre), find out (découvrir).",
+    [
+     [
+      "« Give up » means:",
+      [
+       "Abandonner",
+       "Donner",
+       "Monter"
+      ],
+      0,
+      "phrasal."
+     ],
+     [
+      "« Turn off the light » means:",
+      [
+       "Éteindre la lumière",
+       "Allumer",
+       "Casser"
+      ],
+      0,
+      "turn off."
+     ]
+    ]
+   ],
+   [
+    "In context",
+    "I get up at six. She is looking for her keys. Don't give up! We found out the truth. Some phrasal verbs are separable: turn the light off / turn off the light.",
+    [
+     [
+      "« Look for » means:",
+      [
+       "Chercher",
+       "Regarder à travers",
+       "Voir"
+      ],
+      0,
+      "search."
+     ],
+     [
+      "Complete : Don't ___ up!",
+      [
+       "give",
+       "gives",
+       "giving"
+      ],
+      0,
+      "imperative."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Verbs",
+   "Answer using the lesson.",
+   [
+    [
+     "« Find out » is closest to:",
+     [
+      "Discover",
+      "Lose",
+      "Hide"
+     ],
+     0,
+     "discover."
+    ],
+    [
+     "« Get up » means:",
+     [
+      "Se lever",
+      "Se coucher",
+      "Partir"
+     ],
+     0,
+     "get up."
+    ]
+   ],
+   [
+    "Write four sentences using four different phrasal verbs.",
+    "Example : I turn off the computer. I look for my pen. 1,5 point per sentence."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le texte théâtral : comique et tragique",
+  "d": "Reconnaître les registres au théâtre.",
+  "lessons": [
+   [
+    "Le registre comique",
+    "Le comique provoque le rire : comique de gestes, de mots, de situation, de caractère. Molière met en scène les défauts humains pour les corriger (castigat ridendo mores).",
+    [
+     [
+      "Le comique de gestes repose sur :",
+      [
+       "Les mouvements des acteurs",
+       "Les mots d'esprit seulement",
+       "La lecture"
+      ],
+      0,
+      "visuel."
+     ],
+     [
+      "Molière utilise le rire pour :",
+      [
+       "Corriger les défauts",
+       "Fâcher",
+       "Éviter la critique"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ],
+   [
+    "Le registre tragique",
+    "Le tragique expose un héros face à un destin fatal ; il suscite la pitié et la crainte. La tragédie classique (Racine, Corneille) respecte les règles des trois unités : temps, lieu, action.",
+    [
+     [
+      "Les trois unités :",
+      [
+       "Temps, lieu, action",
+       "Roi, reine, peuple",
+       "Acte, scène, vers"
+      ],
+      0,
+      "règle classique."
+     ],
+     [
+      "La tragédie suscite :",
+      [
+       "Pitié et crainte",
+       "Rire seulement",
+       "Indifférence"
+      ],
+      0,
+      "effet."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Théâtre",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Phèdre » de Racine est :",
+     [
+      "Une tragédie",
+      "Une comédie",
+      "Un roman"
+     ],
+     0,
+     "classicisme."
+    ],
+    [
+     "Une didascalie est :",
+     [
+      "Une indication scénique",
+      "Une réplique",
+      "Un titre"
+     ],
+     0,
+     "mise en scène."
+    ]
+   ],
+   [
+    "Distingue en cinq lignes comédie et tragédie avec un exemple.",
+    "Comédie : rire, défauts (Molière). Tragédie : destin, pitié (Racine). Barème : définitions (4), exemples (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s2",
+  "g": "ar",
+  "t": "الحرب العالمية الثانية: مراحلها ونتائجها",
+  "d": "تطور الحرب وأثرها في العالم.",
+  "lessons": [
+   [
+    "الاندلاع والمراحل",
+    "بدأت الحرب سنة 1939 بغزو ألمانيا لبولندا، ووقف الحلفاء ضد المحور (ألمانيا وإيطاليا واليابان). انتهت في أوروبا سنة 1945 ثم في آسيا بعد الضربات النووية على هيروشيما وناكازاكي.",
+    [
+     [
+      "بدأت الحرب بغزو ألمانيا:",
+      [
+       "بولندا",
+       "فرنسا",
+       "مصر"
+      ],
+      0,
+      "1939."
+     ],
+     [
+      "المحور يضم:",
+      [
+       "ألمانيا وإيطاليا واليابان",
+       "فرنسا وبريطانيا",
+       "أمريكا وكندا"
+      ],
+      0,
+      "تحالف."
+     ]
+    ]
+   ],
+   [
+    "النتائج",
+    "خلفت الحرب ملايين الضحايا ودمارًا هائلًا. أنشئت الأمم المتحدة (1945) وبدأ استقلال المستعمرات، وبرز قطبان: الولايات المتحدة والاتحاد السوفيتي.",
+    [
+     [
+      "نشأت بعد الحرب:",
+      [
+       "الأمم المتحدة",
+       "المحور",
+       "الحلف المقدس"
+      ],
+      0,
+      "تنظيم دولي."
+     ],
+     [
+      "القطبان الجديدان:",
+      [
+       "أمريكا والاتحاد السوفيتي",
+       "فرنسا وبريطانيا",
+       "اليابان وألمانيا"
+      ],
+      0,
+      "حرب باردة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحرب",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "سلاح أنهى الحرب في آسيا:",
+     [
+      "القنبلة النووية",
+      "الشراع",
+      "السهم"
+     ],
+     0,
+     "هيروشيما."
+    ],
+    [
+     "استقلال المستعمرات:",
+     [
+      "تسارع بعد الحرب",
+      "توقف",
+      "اختفى"
+     ],
+     0,
+     "تحرر."
+    ]
+   ],
+   [
+    "اذكر ثلاث نتائج للحرب العالمية الثانية.",
+    "الضحايا، الأمم المتحدة، القطبية الثنائية. التنقيط: نتيجة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s2",
+  "g": "ar",
+  "t": "الشورى والعدل في الحكم",
+  "d": "مبادئ الحكم الرشيد في الإسلام.",
+  "lessons": [
+   [
+    "الشورى",
+    "الشورى مبدأ قرآني: «وأمرهم شورى بينهم». تعني أخذ الرأي والتشاور في الأمور العامة، وقد مارسها الرسول ﷺ في بدر وأحد والخندق.",
+    [
+     [
+      "الشورى:",
+      [
+       "أخذ الرأي والتشاور",
+       "الاستبداد",
+       "الصمت"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "مارسها الرسول في:",
+      [
+       "بدر وأحد",
+       "رحلة تجارية فقط",
+       "لا مكان"
+      ],
+      0,
+      "غزوات."
+     ]
+    ]
+   ],
+   [
+    "العدل والمحاسبة",
+    "الحاكم العادل يخضع للقانون ويحاسب على أفعاله. قال عمر: «متى استعبدتم الناس وقد ولدتهم أمهاتهم أحرارًا». العدل أساس الملك.",
+    [
+     [
+      "الحاكم في الإسلام:",
+      [
+       "يحاسب على أفعاله",
+       "فوق القانون",
+       "لا يُسأل"
+      ],
+      0,
+      "مسؤولية."
+     ],
+     [
+      "العدل أساس:",
+      [
+       "الملك",
+       "الظلم",
+       "الفوضى"
+      ],
+      0,
+      "حكمة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحكم",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاستبداد يخالف:",
+     [
+      "الشورى",
+      "الظلم",
+      "الإهمال"
+     ],
+     0,
+     "ضد."
+    ],
+    [
+     "المساواة أمام القانون:",
+     [
+      "من مقاصد العدل",
+      "ترف",
+      "ممنوعة"
+     ],
+     0,
+     "قيمة."
+    ]
+   ],
+   [
+    "اذكر ثلاثة مظاهر للحكم الرشيد في الإسلام.",
+    "الشورى، العدل، المحاسبة. التنقيط: مظهر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le système cardio-vasculaire et la respiration",
+  "d": "Circulation, échanges et effort.",
+  "lessons": [
+   [
+    "La circulation",
+    "Le cœur est une pompe à deux circuits : petite circulation (cœur–poumons, le sang se charge en O₂) et grande circulation (cœur–organes, le sang apporte O₂ et nutriments). Les artères quittent le cœur, les veines y reviennent.",
+    [
+     [
+      "Les artères :",
+      [
+       "Quittent le cœur",
+       "Reviennent au cœur",
+       "Sont des muscles"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Le sang se charge en O₂ :",
+      [
+       "Aux poumons",
+       "Dans le foie",
+       "À la peau"
+      ],
+      0,
+      "échanges gazeux."
+     ]
+    ]
+   ],
+   [
+    "Effort et adaptation",
+    "À l'effort, la fréquence cardiaque et respiratoire augmentent pour apporter plus d'O₂ aux muscles et évacuer le CO₂. L'entraînement améliore l'efficacité du cœur : à repos, la fréquence est plus basse.",
+    [
+     [
+      "À l'effort la fréquence cardiaque :",
+      [
+       "Augmente",
+       "Diminue",
+       "Reste nulle"
+      ],
+      0,
+      "besoins."
+     ],
+     [
+      "L'entraînement :",
+      [
+       "Améliore l'efficacité du cœur",
+       "Fatigue toujours",
+       "Supprime le cœur"
+      ],
+      0,
+      "adaptation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Cœur",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le sang riche en O₂ circule dans :",
+     [
+      "Les artères (grande circulation)",
+      "Toutes les veines",
+      "Aucun vaisseau"
+     ],
+     0,
+     "principe."
+    ],
+    [
+     "La fréquence au repos est de :",
+     [
+      "70 battements/min environ",
+      "7 battements/min",
+      "700 battements/min"
+     ],
+     0,
+     "valeur."
+    ]
+   ],
+   [
+    "Explique pourquoi la fréquence cardiaque augmente pendant une course.",
+    "Besoin accru en O₂ et nutriments des muscles. Barème : cause (3), mécanisme (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les achats et la gestion des fournisseurs",
+  "d": "Choisir un fournisseur et passer commande.",
+  "lessons": [
+   [
+    "Choisir un fournisseur",
+    "On compare les offres selon le prix, la qualité, les délais, les conditions de paiement et la fiabilité. On demande des devis et on évalue le rapport qualité-prix.",
+    [
+     [
+      "Un devis est :",
+      [
+       "Une offre de prix",
+       "Une facture payée",
+       "Un contrat de travail"
+      ],
+      0,
+      "proposition."
+     ],
+     [
+      "On compare selon :",
+      [
+       "Prix, qualité, délais",
+       "La couleur du logo",
+       "L'âge du dirigeant"
+      ],
+      0,
+      "critères."
+     ]
+    ]
+   ],
+   [
+    "La commande",
+    "Le cycle d'achat : besoin, demande de devis, bon de commande, réception, facture, paiement. Chaque document trace l'opération.",
+    [
+     [
+      "Le bon de commande :",
+      [
+       "Engage l'achat",
+       "Annule l'achat",
+       "Est une publicité"
+      ],
+      0,
+      "document."
+     ],
+     [
+      "Après la réception on reçoit :",
+      [
+       "La facture",
+       "Un devis",
+       "Un CV"
+      ],
+      0,
+      "ordre."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Achats",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Fournisseur A : 100 pour 10 jours ; B : 95 pour 30 jours. Critère délai favorise :",
+     [
+      "A",
+      "B",
+      "Aucun"
+     ],
+     0,
+     "rapide."
+    ],
+    [
+     "Un bon fournisseur est :",
+     [
+      "Fiable",
+      "Toujours le moins cher",
+      "Anonyme"
+     ],
+     0,
+     "confiance."
+    ]
+   ],
+   [
+    "Compare deux devis (prix, délai, qualité) pour l'achat d'ordinateurs et conclus.",
+    "Barème : tableau (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les inéquations du premier degré et les systèmes",
+  "d": "Résoudre inéquations et systèmes de deux équations.",
+  "lessons": [
+   [
+    "Inéquations",
+    "On résout comme une équation en gardant le sens de l'inégalité, sauf si on multiplie ou divise par un nombre négatif (le sens s'inverse). Exemple : 2x + 3 > 7 donne x > 2.",
+    [
+     [
+      "Résolution de 2x + 3 > 7 :",
+      [
+       "x > 2",
+       "x < 2",
+       "x > 5"
+      ],
+      0,
+      "⁦7 − 3 = 4, 4 ÷ 2 = 2⁩."
+     ],
+     [
+      "Diviser par −2 :",
+      [
+       "Inverse le sens",
+       "Garde le sens",
+       "Supprime l'inégalité"
+      ],
+      0,
+      "règle."
+     ]
+    ]
+   ],
+   [
+    "Systèmes",
+    "Par substitution ou combinaison : x + y = 5 et x − y = 1 : on ajoute : 2x = 6 donc x = 3 et y = 2. On vérifie dans les deux équations.",
+    [
+     [
+      "Solution de x + y = 5, x − y = 1 :",
+      [
+       "x = 3, y = 2",
+       "x = 2, y = 3",
+       "x = 4, y = 1"
+      ],
+      0,
+      "addition."
+     ],
+     [
+      "On vérifie en :",
+      [
+       "Remplaçant dans les équations",
+       "Rien",
+       "Multipliant"
+      ],
+      0,
+      "contrôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Algèbre",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "x − 3 ≤ 5 donne :",
+     [
+      "x ≤ 8",
+      "x ≥ 8",
+      "x ≤ 2"
+     ],
+     0,
+     "⁦5 + 3⁩."
+    ],
+    [
+     "Système x + y = 7, x = 4 : y =",
+     [
+      "3",
+      "11",
+      "28"
+     ],
+     0,
+     "⁦7 − 4⁩."
+    ]
+   ],
+   [
+    "Résous le système 2x + y = 10 et x − y = 2.",
+    "Addition : 3x = 12, x = 4, y = 2. Barème : méthode (2), x (2), y (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "La lumière : propagation, réflexion et réfraction",
+  "d": "Rayons, miroirs et lois de Snell-Descartes.",
+  "lessons": [
+   [
+    "Propagation et réflexion",
+    "La lumière se propage en ligne droite dans un milieu homogène. Loi de la réflexion : l'angle de réflexion est égal à l'angle d'incidence (mesurés par rapport à la normale).",
+    [
+     [
+      "La lumière se propage :",
+      [
+       "En ligne droite",
+       "En cercle",
+       "En zigzag"
+      ],
+      0,
+      "milieu homogène."
+     ],
+     [
+      "Angle d'incidence 30° : angle de réflexion :",
+      [
+       "30°",
+       "60°",
+       "90°"
+      ],
+      0,
+      "égalité."
+     ]
+    ]
+   ],
+   [
+    "Réfraction",
+    "Quand la lumière passe d'un milieu à un autre, elle change de direction : n₁ sin i₁ = n₂ sin i₂. Dans l'eau (n = 1,33) le rayon se rapproche de la normale par rapport à l'air (n = 1).",
+    [
+     [
+      "La réfraction est :",
+      [
+       "Le changement de direction à l'interface",
+       "Le retour du rayon",
+       "L'absorption"
+      ],
+      0,
+      "phénomène."
+     ],
+     [
+      "Un rayon passant de l'air à l'eau se :",
+      [
+       "Rapproche de la normale",
+       "S'éloigne",
+       "Disparaît"
+      ],
+      0,
+      "n plus grand."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Optique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un miroir plan donne une image :",
+     [
+      "Symétrique de l'objet",
+      "Plus grande",
+      "Inversée dans l'espace"
+     ],
+     0,
+     "réflexion."
+    ],
+    [
+     "Un bâton paraît brisé dans l'eau à cause de :",
+     [
+      "La réfraction",
+      "La réflexion",
+      "L'ombre"
+     ],
+     0,
+     "indice."
+    ]
+   ],
+   [
+    "Explique pourquoi une piscine paraît moins profonde qu'elle ne l'est.",
+    "La réfraction dévie les rayons, l'image apparente est plus proche de la surface. Barème : phénomène (3), explication (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les actionneurs et les préactionneurs",
+  "d": "Moteurs, vérins et distributeurs.",
+  "lessons": [
+   [
+    "Actionneurs",
+    "Les actionneurs convertissent l'énergie en mouvement : moteur (rotation), vérin (translation). Le vérin pneumatique utilise l'air comprimé, le vérin hydraulique l'huile sous pression.",
+    [
+     [
+      "Un vérin produit :",
+      [
+       "Une translation",
+       "Une rotation",
+       "De la lumière"
+      ],
+      0,
+      "mouvement."
+     ],
+     [
+      "Un moteur produit :",
+      [
+       "Une rotation",
+       "Une translation",
+       "Du son"
+      ],
+      0,
+      "mouvement."
+     ]
+    ]
+   ],
+   [
+    "Préactionneurs",
+    "Le préactionneur distribue l'énergie à l'actionneur : contacteur pour un moteur, distributeur pour un vérin. Il est commandé par la partie commande (automate).",
+    [
+     [
+      "Un contacteur commande :",
+      [
+       "Un moteur",
+       "Un vérin seulement",
+       "Un capteur"
+      ],
+      0,
+      "préactionneur électrique."
+     ],
+     [
+      "Un distributeur commande :",
+      [
+       "Un vérin",
+       "Une lampe",
+       "Un clavier"
+      ],
+      0,
+      "préactionneur pneumatique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Actionneurs",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La chaîne d'énergie : alimenter, distribuer, convertir, transmettre. « Distribuer » =",
+     [
+      "Préactionneur",
+      "Capteur",
+      "Écran"
+     ],
+     0,
+     "fonction."
+    ],
+    [
+     "Le vérin pneumatique utilise :",
+     [
+      "De l'air comprimé",
+      "De l'huile",
+      "De l'eau chaude"
+     ],
+     0,
+     "énergie."
+    ]
+   ],
+   [
+    "Décris la chaîne d'énergie d'un portail à moteur électrique.",
+    "Alimentation, contacteur, moteur, réducteur. Barème : 1,5 par fonction."
+   ]
+  ]
  }
 ]
