@@ -54,7 +54,21 @@
     "finalTitle": "Ready to start?",
     "finalText": "Create a pupil, parent or teacher account.",
     "sampleSubject": "Mathematics · 9th year",
-    "sampleQuestion": "Right triangle with sides 3 cm and 4 cm: the hypotenuse?"
+    "sampleQuestion": "Right triangle with sides 3 cm and 4 cm: the hypotenuse?",
+    "heroLine1": "Learn today,",
+    "heroLine2": "build tomorrow",
+    "start": "Start for free",
+    "universesTitle": "Explore our universes",
+    "universesText": "Learn, practise and create, beyond the lessons.",
+    "statLevels": "levels, from 7th year to the bac",
+    "statLangs": "languages: Arabic, French, English",
+    "statGrades": "homework graded out of 20",
+    "statCourses": "published courses",
+    "funTitle": "Learning can be fun too!",
+    "funText": "Earn badges and take on challenges with the games.",
+    "popularTitle": "Courses to discover",
+    "bestTitle": "Our teachers",
+    "lessonsCount": "{count} lesson(s)"
   },
   "notFound": {
     "title": "Page not found",

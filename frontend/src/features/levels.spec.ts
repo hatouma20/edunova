@@ -35,6 +35,29 @@ describe('home page', () => {
     expect(wrapper.find('main a[href="/register"]').exists()).toBe(true)
   })
 
+  it('shows published courses and the best-rated teachers only when there are some', async () => {
+    const teacher = { id: 't1', full_name: 'Sami Hamdi', headline: '', bio: '', diplomas: '', experience_years: 3, subjects: ['math'], levels: ['b9'], languages: ['fr'], price_millimes: 0, mode: 'online', governorate: null, video_url: null, photo_url: null, status: 'approved', rating: 4.8, review_count: 5 }
+    fakeApi({
+      'GET /catalog': catalog,
+      'GET /courses': [{ ...published, lessons: [{ id: 'l1', title: 'One' }] }],
+      'GET /teachers': { items: [{ ...teacher, id: 't0', full_name: 'Zied Low', rating: 3.1 }, teacher], total: 2, page: 1, page_size: 12 },
+    })
+    const { wrapper } = await visit('/')
+
+    expect(wrapper.find('main a[href="/courses/c1"]').exists()).toBe(true)
+    const names = wrapper.findAll('main a[href^="/teachers/t"]').map((link) => link.text())
+    expect(names[0]).toContain('Sami Hamdi')
+    expect(wrapper.text()).toContain('★ 4.8')
+  })
+
+  it('hides the course and teacher blocks while there are none', async () => {
+    fakeApi({ 'GET /catalog': catalog, 'GET /courses': [], 'GET /teachers': { items: [], total: 0, page: 1, page_size: 12 } })
+    const { wrapper } = await visit('/')
+
+    expect(wrapper.find('main a[href^="/courses/"]').exists()).toBe(false)
+    expect(wrapper.text()).not.toContain('Our teachers')
+  })
+
   it('sends a signed-in person to their own space instead of registration', async () => {
     fakeApi({ 'GET /auth/me': session('parent'), 'GET /catalog': catalog })
     const { wrapper } = await visit('/')

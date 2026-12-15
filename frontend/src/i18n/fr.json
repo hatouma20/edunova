@@ -54,7 +54,21 @@
     "finalTitle": "Prêt à commencer ?",
     "finalText": "Créez un compte élève, parent ou enseignant.",
     "sampleSubject": "Mathématiques · 9ᵉ année",
-    "sampleQuestion": "Triangle rectangle de côtés 3 cm et 4 cm : l’hypoténuse ?"
+    "sampleQuestion": "Triangle rectangle de côtés 3 cm et 4 cm : l’hypoténuse ?",
+    "heroLine1": "Apprendre aujourd’hui,",
+    "heroLine2": "Construire demain",
+    "start": "Commencer gratuitement",
+    "universesTitle": "Explorez nos univers",
+    "universesText": "Apprendre, pratiquer et créer, au-delà des cours.",
+    "statLevels": "niveaux, de la 7ᵉ au bac",
+    "statLangs": "langues : arabe, français, anglais",
+    "statGrades": "devoirs notés sur 20",
+    "statCourses": "cours publiés",
+    "funTitle": "Apprendre, c’est aussi s’amuser !",
+    "funText": "Gagnez des badges et relevez des défis avec les jeux.",
+    "popularTitle": "Cours à découvrir",
+    "bestTitle": "Nos enseignants",
+    "lessonsCount": "{count} leçon(s)"
   },
   "notFound": {
     "title": "Page introuvable",
