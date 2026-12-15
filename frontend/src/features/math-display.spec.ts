@@ -45,6 +45,31 @@ describe('calculations in right-to-left text', () => {
     expect(wrapper.get('label').text()).toContain(ltr('8 - 2 = 6'))
   })
 
+  it('previews a written answer with its calculation in reading order', async () => {
+    fakeApi({
+      'GET /auth/me': session('student'),
+      'GET /assessments/a2': {
+        id: 'a2',
+        kind: 'homework',
+        title: 'الطرح',
+        instructions: '',
+        due_at: '2027-01-05T17:00:00Z',
+        duration_minutes: null,
+        status: 'todo',
+        seconds_left: null,
+        questions: [{ type: 'text', prompt: 'اشرح', choices: [], points: 6 }],
+        answers: ['الناتج 9 - 4 = 5'],
+        mark: null,
+        feedback: '',
+        corrections: null,
+      },
+    })
+    const { wrapper } = await visit('/assessments/a2')
+
+    expect(wrapper.get('textarea').attributes('dir')).toBe('auto')
+    expect(wrapper.text()).toContain(ltr('9 - 4 = 5'))
+  })
+
   it('does the same on a test sheet and on the copy being marked', async () => {
     const question = { type: 'choice', prompt: 'احسب: 7 - 3', choices: ['7 - 3 = 4'], points: 2 }
     fakeApi({

@@ -300,6 +300,7 @@
     "saveFirst": "To attach a PDF, save the lesson, then click its title."
   },
   "assessments": {
+    "answerPreview": "Preview of your answer",
     "homework": "Homework",
     "exam": "Exam",
     "empty": "No homework or exam yet.",

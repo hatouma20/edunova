@@ -300,6 +300,7 @@
     "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre."
   },
   "assessments": {
+    "answerPreview": "Aperçu de votre réponse",
     "homework": "Devoir",
     "exam": "Examen",
     "empty": "Aucun devoir ni examen pour le moment.",

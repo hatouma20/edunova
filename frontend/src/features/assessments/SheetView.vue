@@ -5,6 +5,7 @@ import { useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { Sheet } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import MathPreview from '../../components/MathPreview.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
@@ -98,7 +99,10 @@ onUnmounted(() => clearInterval(timer))
                 <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" /> {{ isolateMath(choice) }}
               </label>
             </template>
-            <textarea v-else v-model="answers[index] as string" class="input w-full" rows="4" maxlength="5000" :aria-label="question.prompt" />
+            <template v-else>
+              <textarea v-model="answers[index] as string" class="input w-full" dir="auto" rows="4" maxlength="5000" :aria-label="question.prompt" />
+              <MathPreview :text="String(answers[index] ?? '')" :label="t('assessments.answerPreview')" />
+            </template>
             <p v-if="sheet.corrections?.[index]" class="mt-2 rounded-lg bg-slate-100 p-2 text-sm">
               <span dir="ltr">{{ sheet.corrections[index]!.awarded ?? '–' }}/{{ question.points }}</span>
               <span v-if="sheet.corrections[index]!.answer !== null"> · {{ isolateMath(question.choices[sheet.corrections[index]!.answer!] ?? '') }}</span>
