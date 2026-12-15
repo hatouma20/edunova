@@ -22,7 +22,8 @@
     "games": "Games",
     "reports": "Reports",
     "menu": "Menu",
-    "dashboard": "Dashboard"
+    "dashboard": "Dashboard",
+    "unread": "{count} unread"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -334,7 +335,8 @@
     "showMore": "Show more",
     "newCourse": "New course",
     "myCourses": "My courses",
-    "information": "Course details"
+    "information": "Course details",
+    "search": "Search a course"
   },
   "assessments": {
     "answerPreview": "Preview of your answer",

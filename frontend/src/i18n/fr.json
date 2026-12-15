@@ -22,7 +22,8 @@
     "games": "Jeux",
     "reports": "Signalements",
     "menu": "Menu",
-    "dashboard": "Tableau de bord"
+    "dashboard": "Tableau de bord",
+    "unread": "{count} non lue(s)"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
@@ -334,7 +335,8 @@
     "showMore": "Afficher plus",
     "newCourse": "Nouveau cours",
     "myCourses": "Mes cours",
-    "information": "Informations du cours"
+    "information": "Informations du cours",
+    "search": "Rechercher un cours"
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",
