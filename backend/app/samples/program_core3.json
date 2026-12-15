@@ -84219,5 +84219,1006 @@
     "فتح الصورة، قص، ضبط السطوع، حفظ بصيغة JPG أو PNG. التنقيط: الخطوات (6)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s1",
+  "g": "ar",
+  "t": "النص المسرحي: الحوار والصراع",
+  "d": "قراءة نص مسرحي وتحليله.",
+  "lessons": [
+   [
+    "عناصر النص المسرحي",
+    "النص المسرحي حوار بين شخصيات يدور حول صراع. عناصره: الشخصيات والحوار والصراع والحبكة والإرشادات المسرحية (بين قوسين) التي تصف الحركة والانفعال والديكور.",
+    [
+     [
+      "الإرشادات المسرحية تصف:",
+      [
+       "الحركة والانفعال والديكور",
+       "الحوار فقط",
+       "اسم الكاتب"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "الصراع هو:",
+      [
+       "تعارض بين قوى أو رغبات",
+       "اتفاق تام",
+       "وصف الطبيعة"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "تحليل مشهد",
+    "نحدد الشخصيات والمكان والزمان، ثم الفكرة الرئيسة، ثم لغة الحوار، وأثر الصراع في تطور الأحداث. ونبين وظيفة الإرشادات في الإيحاء بالجو.",
+    [
+     [
+      "نبدأ تحليل المشهد بـ:",
+      [
+       "تحديد الشخصيات والفضاء",
+       "التلخيص المبتور",
+       "نسخ النص"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "الحبكة هي:",
+      [
+       "تسلسل الأحداث وعقدتها",
+       "اسم المسرحية",
+       "الديكور"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحوار يكشف:",
+     [
+      "طبائع الشخصيات",
+      "عدد الصفحات",
+      "دار النشر"
+     ],
+     0,
+     "وظيفة."
+    ],
+    [
+     "العقدة:",
+     [
+      "ذروة الصراع",
+      "الخاتمة فقط",
+      "المقدمة"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "حلل في خمسة أسطر مشهدًا من مسرحية قرأتها: الشخصيات والصراع.",
+    "تحديد الشخصيات، الصراع، لغة الحوار. التنقيط: الشخصيات (2)، الصراع (2)، اللغة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Lire un poème : versification et musicalité",
+  "d": "Compter les syllabes et repérer les sonorités.",
+  "lessons": [
+   [
+    "Le vers",
+    "Un vers est une ligne de poème. L'alexandrin a douze syllabes, le décasyllabe dix. On compte les syllabes en tenant compte du e muet. Les rimes peuvent être plates, croisées ou embrassées.",
+    [
+     [
+      "L'alexandrin compte :",
+      [
+       "12 syllabes",
+       "10 syllabes",
+       "8 syllabes"
+      ],
+      0,
+      "mesure."
+     ],
+     [
+      "Des rimes ABAB sont :",
+      [
+       "croisées",
+       "plates",
+       "embrassées"
+      ],
+      0,
+      "schéma."
+     ]
+    ]
+   ],
+   [
+    "Les sonorités",
+    "Les allitérations (répétition de consonnes) et les assonances (répétition de voyelles) créent une musique et suggèrent un sens. Ex. : « Pour qui sont ces serpents qui sifflent sur vos têtes ? » répète le son [s].",
+    [
+     [
+      "Une allitération répète :",
+      [
+       "des consonnes",
+       "des voyelles",
+       "des mots entiers"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Une assonance répète :",
+      [
+       "des voyelles",
+       "des consonnes",
+       "des phrases"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un quatrain compte :",
+     [
+      "4 vers",
+      "3 vers",
+      "14 vers"
+     ],
+     0,
+     "strophe."
+    ],
+    [
+     "Le sonnet compte :",
+     [
+      "14 vers",
+      "4 vers",
+      "20 vers"
+     ],
+     0,
+     "forme fixe."
+    ]
+   ],
+   [
+    "Analyse en quatre lignes la musicalité d'un quatrain de ton choix (rimes, sonorités).",
+    "Schéma de rimes, sonorités, effet produit. Barème : rimes (2), sonorités (2), effet (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Conditionals: zero, first and second",
+  "d": "Express facts, real and unreal situations.",
+  "lessons": [
+   [
+    "Zero and first",
+    "Zero conditional: facts. If you heat ice, it melts. First conditional: real future possibility. If it rains, we will stay at home. If + present simple, will + base verb.",
+    [
+     [
+      "If you heat water, it ...",
+      [
+       "boils",
+       "will boiled",
+       "would boil"
+      ],
+      0,
+      "fact."
+     ],
+     [
+      "If it rains, we ...",
+      [
+       "will stay",
+       "stayed",
+       "would stay"
+      ],
+      0,
+      "first conditional."
+     ]
+    ]
+   ],
+   [
+    "Second conditional",
+    "Second conditional: unreal or unlikely situations. If I had a lot of money, I would travel the world. If + past simple, would + base verb. With be we often say 'were': If I were you, I would study.",
+    [
+     [
+      "If I ... rich, I would help people.",
+      [
+       "were",
+       "will be",
+       "am"
+      ],
+      0,
+      "unreal."
+     ],
+     [
+      "If she studied more, she ...",
+      [
+       "would pass",
+       "will pass",
+       "passes"
+      ],
+      0,
+      "second conditional."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Which sentence is unreal?",
+     [
+      "If I were a bird, I would fly",
+      "If it rains, I will stay",
+      "If you heat ice, it melts"
+     ],
+     0,
+     "second."
+    ],
+    [
+     "\"If + past simple\" goes with:",
+     [
+      "would",
+      "will",
+      "have"
+     ],
+     0,
+     "form."
+    ]
+   ],
+   [
+    "Write one sentence for each conditional type about your life.",
+    "Zero, first and second correctly formed. Marking: each sentence (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les vecteurs : opérations et coordonnées",
+  "d": "Additionner des vecteurs et calculer avec les coordonnées.",
+  "lessons": [
+   [
+    "Coordonnées",
+    "Dans un repère, le vecteur AB a pour coordonnées (xB − xA ; yB − yA). Si A(1 ; 2) et B(4 ; 6), alors AB(3 ; 4). La norme est ‖AB‖ = √(3² + 4²) = 5.",
+    [
+     [
+      "A(1 ; 2), B(4 ; 6) : AB =",
+      [
+       "(3 ; 4)",
+       "(5 ; 8)",
+       "(4 ; 3)"
+      ],
+      0,
+      "⁦4 − 1 ; 6 − 2⁩."
+     ],
+     [
+      "Norme de (3 ; 4) :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "⁦√25⁩."
+     ]
+    ]
+   ],
+   [
+    "Opérations",
+    "Somme : (a ; b) + (c ; d) = (a + c ; b + d). Produit par un réel k : k(a ; b) = (k a ; k b). Deux vecteurs sont colinéaires si leurs coordonnées sont proportionnelles.",
+    [
+     [
+      "(1 ; 2) + (3 ; −1) =",
+      [
+       "(4 ; 1)",
+       "(2 ; 3)",
+       "(4 ; 3)"
+      ],
+      0,
+      "somme."
+     ],
+     [
+      "(2 ; 4) et (1 ; 2) sont :",
+      [
+       "colinéaires",
+       "orthogonaux",
+       "égaux"
+      ],
+      0,
+      "proportionnels."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "2 × (3 ; 1) =",
+     [
+      "(6 ; 2)",
+      "(5 ; 3)",
+      "(3 ; 2)"
+     ],
+     0,
+     "produit."
+    ],
+    [
+     "Le milieu de [AB] a pour coordonnées :",
+     [
+      "la moyenne des coordonnées",
+      "la somme",
+      "la différence"
+     ],
+     0,
+     "formule."
+    ]
+   ],
+   [
+    "Soit A(0 ; 1) et B(4 ; 3). Calcule AB, la norme de AB et le milieu de [AB].",
+    "AB(4 ; 2) ; norme √20 = 2√5 ; milieu (2 ; 2). Barème : coordonnées (2), norme (2), milieu (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s1",
+  "g": "fr",
+  "t": "La mole et la quantité de matière",
+  "d": "Relier masse, quantité de matière et nombre d'entités.",
+  "lessons": [
+   [
+    "La mole",
+    "La mole est l'unité de quantité de matière. Une mole contient 6,02 × 10²³ entités (nombre d'Avogadro). La masse molaire M (en g/mol) relie masse et quantité : n = m ÷ M.",
+    [
+     [
+      "n = m ÷ M : m = 36 g, M = 18 g/mol :",
+      [
+       "2 mol",
+       "0,5 mol",
+       "54 mol"
+      ],
+      0,
+      "⁦36 ÷ 18⁩."
+     ],
+     [
+      "Une mole contient environ :",
+      [
+       "6,02 × 10²³ entités",
+       "100 entités",
+       "un million"
+      ],
+      0,
+      "Avogadro."
+     ]
+    ]
+   ],
+   [
+    "Calculs",
+    "M(H₂O) = 2 × 1 + 16 = 18 g/mol. 9 g d'eau correspondent à 0,5 mol. Pour un gaz dans les conditions usuelles, 1 mol occupe environ 24 L.",
+    [
+     [
+      "M(H₂O) :",
+      [
+       "18 g/mol",
+       "10 g/mol",
+       "34 g/mol"
+      ],
+      0,
+      "⁦2 + 16⁩."
+     ],
+     [
+      "9 g d'eau : n =",
+      [
+       "0,5 mol",
+       "2 mol",
+       "9 mol"
+      ],
+      0,
+      "⁦9 ÷ 18⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "M(CO₂) avec C = 12 et O = 16 :",
+     [
+      "44 g/mol",
+      "28 g/mol",
+      "32 g/mol"
+     ],
+     0,
+     "⁦12 + 32⁩."
+    ],
+    [
+     "n = 2 mol, M = 40 g/mol : m =",
+     [
+      "80 g",
+      "20 g",
+      "42 g"
+     ],
+     0,
+     "⁦2 × 40⁩."
+    ]
+   ],
+   [
+    "Calcule la quantité de matière dans 90 g de glucose C₆H₁₂O₆ (C = 12, H = 1, O = 16).",
+    "M = 180 g/mol ; n = 0,5 mol. Barème : M (3), n (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s1",
+  "g": "fr",
+  "t": "La reproduction humaine et les hormones",
+  "d": "Cycle féminin et fécondation.",
+  "lessons": [
+   [
+    "Le cycle menstruel",
+    "Le cycle dure environ 28 jours. Les hormones ovariennes (œstrogènes et progestérone), commandées par le cerveau, préparent l'utérus à une éventuelle grossesse. L'ovulation a lieu vers le 14e jour.",
+    [
+     [
+      "L'ovulation a lieu vers le :",
+      [
+       "14e jour",
+       "1er jour",
+       "28e jour"
+      ],
+      0,
+      "repère."
+     ],
+     [
+      "Les hormones ovariennes préparent :",
+      [
+       "l'utérus",
+       "l'estomac",
+       "le foie"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Fécondation et contraception",
+    "La fécondation est la rencontre d'un spermatozoïde et d'un ovule. L'œuf s'installe dans l'utérus (nidation). La contraception permet de choisir le moment d'une grossesse (pilule, préservatif, stérilet).",
+    [
+     [
+      "La fécondation produit :",
+      [
+       "un œuf",
+       "un spermatozoïde",
+       "une hormone"
+      ],
+      0,
+      "résultat."
+     ],
+     [
+      "Le préservatif protège aussi contre :",
+      [
+       "les infections sexuellement transmissibles",
+       "le froid",
+       "la faim"
+      ],
+      0,
+      "avantage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La nidation a lieu dans :",
+     [
+      "l'utérus",
+      "l'ovaire",
+      "l'estomac"
+     ],
+     0,
+     "lieu."
+    ],
+    [
+     "Le gamète mâle :",
+     [
+      "le spermatozoïde",
+      "l'ovule",
+      "l'embryon"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Explique en cinq lignes le trajet de l'ovule de l'ovulation à la nidation.",
+    "Ovulation, trompe, fécondation, migration, nidation. Barème : étapes (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s1",
+  "g": "ar",
+  "t": "الجغرافيا: الطاقة والموارد في العالم",
+  "d": "مصادر الطاقة وتوزعها.",
+  "lessons": [
+   [
+    "مصادر الطاقة",
+    "تنقسم مصادر الطاقة إلى أحفورية (نفط وغاز وفحم) ومتجددة (شمس ورياح وماء). يتركز النفط والغاز في الشرق الأوسط وروسيا وأمريكا الشمالية. وتتحكم الدول المنتجة في أسعار السوق جزئيًا.",
+    [
+     [
+      "من الطاقات المتجددة:",
+      [
+       "الشمس والرياح",
+       "الفحم",
+       "النفط"
+      ],
+      0,
+      "تصنيف."
+     ],
+     [
+      "يتركز النفط خاصة في:",
+      [
+       "الشرق الأوسط",
+       "القطب",
+       "غابات الأمازون"
+      ],
+      0,
+      "توزع."
+     ]
+    ]
+   ],
+   [
+    "التحديات",
+    "الإفراط في الطاقة الأحفورية يلوث ويغير المناخ، لذلك يتجه العالم إلى الطاقات المتجددة وترشيد الاستهلاك. وتونس تنتج النفط والغاز وتطور الطاقة الشمسية والريحية.",
+    [
+     [
+      "سبب التوجه إلى المتجددة:",
+      [
+       "التلوث وتغير المناخ",
+       "قلة السكان",
+       "كثرة الأمطار"
+      ],
+      0,
+      "سبب."
+     ],
+     [
+      "ترشيد الاستهلاك يعني:",
+      [
+       "الاقتصاد في الطاقة",
+       "التبذير",
+       "إيقاف الإنتاج"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الطاقة الأحفورية:",
+     [
+      "تنفد",
+      "لا تنفد",
+      "غير ملوثة"
+     ],
+     0,
+     "خاصية."
+    ],
+    [
+     "الطاقة الريحية:",
+     [
+      "متجددة",
+      "أحفورية",
+      "نووية"
+     ],
+     0,
+     "تصنيف."
+    ]
+   ],
+   [
+    "اشرح بثلاثة أسطر لماذا تحتاج تونس إلى تنويع مصادر طاقتها.",
+    "تقلبات الأسعار، التلوث، وفرة الشمس والرياح. التنقيط: كل سبب (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "القرآن الكريم: التدبر وأثره في السلوك",
+  "d": "قراءة وفهم.",
+  "lessons": [
+   [
+    "التدبر",
+    "التدبر التأمل في معاني القرآن ليؤثر في القلب والسلوك. قال تعالى: «أفلا يتدبرون القرآن». نقرأ بتأن ونفهم المعنى ونربطه بحياتنا.",
+    [
+     [
+      "التدبر هو:",
+      [
+       "التأمل في المعنى",
+       "الإسراع في القراءة",
+       "الحفظ بلا فهم"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "يظهر أثر القرآن في:",
+      [
+       "السلوك",
+       "اللون",
+       "الطول"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ],
+   [
+    "آداب التلاوة",
+    "نتوضأ ونستعيذ بالله ونرتل ونحسن الصوت ونصغي بخشوع. ونعمل بما نقرأ فنجعل القرآن منهج حياتنا.",
+    [
+     [
+      "نبدأ التلاوة بـ:",
+      [
+       "الاستعاذة",
+       "الصراخ",
+       "الضحك"
+      ],
+      0,
+      "أدب."
+     ],
+     [
+      "الترتيل:",
+      [
+       "قراءة بتأن وتجويد",
+       "قراءة سريعة",
+       "قراءة صامتة فقط"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "العمل بالقرآن:",
+     [
+      "غاية القراءة",
+      "غير مطلوب",
+      "اختياري تمامًا"
+     ],
+     0,
+     "هدف."
+    ],
+    [
+     "نربط الآية بـ:",
+     [
+      "حياتنا",
+      "الخيال",
+      "لا شيء"
+     ],
+     0,
+     "تطبيق."
+    ]
+   ],
+   [
+    "اختر آية عن الصدق أو العدل واربطها بمثال من حياتك.",
+    "آية صحيحة ومثال. التنقيط: الآية (2)، المثال (2)، الربط (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s1",
+  "g": "ar",
+  "t": "الحقوق السياسية والمشاركة المدنية",
+  "d": "حق الانتخاب والترشح.",
+  "lessons": [
+   [
+    "الحقوق السياسية",
+    "من الحقوق السياسية: الانتخاب والترشح وتأسيس الأحزاب وحرية الصحافة والتجمع السلمي. يمارسها المواطن حين يبلغ السن القانونية.",
+    [
+     [
+      "من الحقوق السياسية:",
+      [
+       "الانتخاب والترشح",
+       "اللعب فقط",
+       "الأكل"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "التجمع السلمي:",
+      [
+       "حق",
+       "جريمة",
+       "واجب فقط"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ],
+   [
+    "المشاركة المسؤولة",
+    "المشاركة تتطلب معرفة البرامج واحترام القانون ونبذ العنف وقبول نتائج الانتخابات. وتحمي القوانين المواطن من التمييز بسبب رأيه السياسي.",
+    [
+     [
+      "نقبل:",
+      [
+       "نتائج الانتخابات",
+       "التزوير",
+       "العنف"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "نتعرف إلى:",
+      [
+       "البرامج",
+       "الإشاعات فقط",
+       "الشخصيات فقط"
+      ],
+      0,
+      "واجب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "السن القانونية للانتخاب في تونس:",
+     [
+      "18 سنة",
+      "10 سنوات",
+      "40 سنة"
+     ],
+     0,
+     "قاعدة."
+    ],
+    [
+     "الصحافة الحرة:",
+     [
+      "تعزز الديمقراطية",
+      "تضعفها",
+      "لا علاقة"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "اشرح لماذا يعد الانتخاب حقًّا ومسؤولية.",
+    "حق التعبير عن الإرادة ومسؤولية حسن الاختيار. التنقيط: الحق (3)، المسؤولية (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les liaisons et les mécanismes de transformation du mouvement",
+  "d": "Étudier une vis-écrou et un système bielle-manivelle.",
+  "lessons": [
+   [
+    "Transformer le mouvement",
+    "Certains mécanismes transforment une rotation en translation : vis-écrou, pignon-crémaillère, came, bielle-manivelle. Le système vis-écrou convertit la rotation de la vis en translation de l'écrou.",
+    [
+     [
+      "Pignon-crémaillère transforme :",
+      [
+       "rotation en translation",
+       "translation en chaleur",
+       "lumière en son"
+      ],
+      0,
+      "fonction."
+     ],
+     [
+      "Le système vis-écrou :",
+      [
+       "rotation → translation",
+       "translation → couleur",
+       "son → lumière"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ],
+   [
+    "Réversibilité",
+    "Un mécanisme est réversible si le mouvement peut être transmis dans les deux sens. Le système bielle-manivelle est réversible ; le vis-écrou à filet fin ne l'est souvent pas.",
+    [
+     [
+      "Réversible veut dire :",
+      [
+       "fonctionne dans les deux sens",
+       "ne fonctionne jamais",
+       "est silencieux"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Bielle-manivelle :",
+      [
+       "réversible",
+       "irréversible",
+       "un capteur"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un exemple de came :",
+     [
+      "l'arbre à cames du moteur",
+      "la lampe",
+      "le câble"
+     ],
+     0,
+     "exemple."
+    ],
+    [
+     "Un cric de voiture utilise :",
+     [
+      "une vis-écrou",
+      "un pignon seul",
+      "un câble"
+     ],
+     0,
+     "application."
+    ]
+   ],
+   [
+    "Indique le mécanisme adapté à : (1) une porte coulissante ; (2) un étau ; (3) un moteur de voiture.",
+    "Pignon-crémaillère ; vis-écrou ; bielle-manivelle. Barème : chaque choix (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Python : fonctions et modules",
+  "d": "Découper un programme en fonctions.",
+  "lessons": [
+   [
+    "Les fonctions",
+    "Une fonction regroupe des instructions réutilisables : def carre(x): return x * x. On l'appelle avec des arguments : carre(4) renvoie 16. Elle rend le programme plus lisible.",
+    [
+     [
+      "carre(5) renvoie :",
+      [
+       "25",
+       "10",
+       "5"
+      ],
+      0,
+      "⁦5 × 5⁩."
+     ],
+     [
+      "Le mot-clé pour définir une fonction :",
+      [
+       "def",
+       "for",
+       "if"
+      ],
+      0,
+      "syntaxe."
+     ]
+    ]
+   ],
+   [
+    "Les modules",
+    "Un module est un fichier de fonctions réutilisables que l'on importe : import math puis math.sqrt(16) donne 4,0. Cela évite de tout réécrire.",
+    [
+     [
+      "Pour utiliser un module :",
+      [
+       "import",
+       "return",
+       "while"
+      ],
+      0,
+      "syntaxe."
+     ],
+     [
+      "math.sqrt(9) :",
+      [
+       "3,0",
+       "9",
+       "81"
+      ],
+      0,
+      "racine carrée."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "return sert à :",
+     [
+      "renvoyer un résultat",
+      "boucler",
+      "effacer"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "Une fonction évite :",
+     [
+      "la répétition du code",
+      "toute erreur",
+      "l'exécution"
+     ],
+     0,
+     "intérêt."
+    ]
+   ],
+   [
+    "Écris une fonction Python aire_rectangle(l, h) qui renvoie l'aire, puis appelle-la pour 5 et 3.",
+    "def aire_rectangle(l, h): return l * h ; aire_rectangle(5, 3) = 15. Barème : définition (3), appel (3)."
+   ]
+  ]
  }
 ]
