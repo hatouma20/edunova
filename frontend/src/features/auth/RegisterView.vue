@@ -5,16 +5,18 @@ import { useRouter } from 'vue-router'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction } from '../../lib/use'
 import { homeOf, useAuthStore } from '../../stores/auth'
+import { useCatalog } from '../../stores/catalog'
 import AuthShell from './AuthShell.vue'
 
 const { t, locale } = useI18n()
 const auth = useAuthStore()
 const router = useRouter()
-const form = reactive({ role: 'parent', full_name: '', email: '', password: '', birth_date: '' })
+const { store, text } = useCatalog()
+const form = reactive({ role: 'parent', full_name: '', email: '', password: '', birth_date: '', level: '' })
 const { error, busy, run } = useAction()
 
 async function submit() {
-  const payload = { ...form, birth_date: form.role === 'student' ? form.birth_date : null, locale: locale.value }
+  const payload = { ...form, birth_date: form.role === 'student' ? form.birth_date : null, level: form.role === 'student' && form.level ? form.level : null, locale: locale.value }
   if (await run(() => auth.register(payload))) router.push(homeOf[auth.user!.role])
 }
 </script>
@@ -43,6 +45,13 @@ async function submit() {
     <label v-if="form.role === 'student'" class="field">
       {{ t('auth.birthDate') }}
       <input v-model="form.birth_date" type="date" class="input" required />
+    </label>
+    <label v-if="form.role === 'student'" class="field">
+      {{ t('auth.level') }}
+      <select v-model="form.level" class="input">
+        <option value="">{{ t('auth.levelNone') }}</option>
+        <option v-for="item in store.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
+      </select>
     </label>
     <label class="field">
       {{ t('auth.password') }}

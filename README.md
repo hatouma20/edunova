@@ -14,6 +14,9 @@ anglais. Elle est **en développement : ne pas l'utiliser avec de vraies donnée
 - Deux jeux d'entraînement : calcul mental et paires de calcul, scores gardés sur l'appareil.
 - Assistant local facultatif : propose des questions de quiz à l'enseignant, qui les relit.
 - Fichiers PDF joints aux leçons par les enseignants validés, réservés aux élèves inscrits.
+- Bibliothèque publique : documents, livres (PDF) et liens vers des vidéos, publiés par l'administration ou
+  les enseignants validés ; l'élève qui a choisi sa classe ne voit que les contenus de son niveau.
+- Tableaux de bord par rôle ; l'élève cherche un enseignant par niveau, matière et prix.
 - Devoirs et examens chronométrés : QCM corrigés par le code, réponses rédigées par l'enseignant,
   notes sur 20 visibles par l'élève et ses parents.
 - Notifications internes, référentiel scolaire tunisien, affichage de droite à gauche.

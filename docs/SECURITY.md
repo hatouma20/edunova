@@ -96,6 +96,11 @@
   corrigé est montré. Elles se présentent comme non officielles et n'ont pas de vérification publique.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note
   d'une copie entièrement en QCM est visible dès la remise.
+- Bibliothèque publique : les PDF (20 Mo, 100 Mo par enseignant) sont gardés en base, sans antivirus ni
+  relecture avant publication ; l'administration peut masquer ou retirer un contenu après coup. Une
+  vidéo n'est qu'un lien https vers un site externe, ouvert dans un nouvel onglet : EduNova n'héberge
+  aucune vidéo et ne contrôle pas ce que ce site affiche. Un élève qui n'a pas choisi sa classe voit
+  tous les niveaux ; le filtre par classe n'empêche pas de mentir sur sa classe.
 - Aucun audit de sécurité indépendant.
 
 ## Droit tunisien — à vérifier avec un juriste

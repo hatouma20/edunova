@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { RouterLink } from 'vue-router'
+import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { Course } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
@@ -14,7 +14,8 @@ import { useCatalog } from '../../stores/catalog'
 
 const { t } = useI18n()
 const { store, label, text, tracksOf } = useCatalog()
-const filters = reactive({ subject: '', level: '', track: '', language: '', q: '' })
+const { query: preset } = useRoute() // liens venant du tableau de bord
+const filters = reactive({ subject: String(preset.subject ?? ''), level: String(preset.level ?? ''), track: '', language: '', q: '' })
 const PAGE_SIZE = 24 // identique au serveur
 const page = ref(1)
 const { data, error, loading, reload } = useLoad(() => {

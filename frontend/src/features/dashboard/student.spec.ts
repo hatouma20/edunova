@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { fakeApi, session, visit } from '../../test-utils'
+import { catalog, fakeApi, session, settle, visit } from '../../test-utils'
 
 const future = new Date(Date.now() + 3 * 86_400_000).toISOString()
 const past = new Date(Date.now() - 3 * 86_400_000).toISOString()
@@ -53,5 +53,25 @@ describe('student dashboard', () => {
     expect(wrapper.text()).not.toContain('Passée')
     expect(wrapper.text()).not.toContain('Annulée')
     expect(wrapper.text()).toContain('You are not following any course yet')
+  })
+
+  it('sends the chosen level, subject and price to the teacher search', async () => {
+    fakeApi({
+      ...base,
+      'GET /catalog': catalog,
+      'GET /my/courses': [],
+      'GET /my/assessments': [],
+      'GET /bookings': [],
+      'GET /teachers': { items: [], total: 0, page: 1, page_size: 12 },
+    })
+    const { wrapper, router } = await visit('/dashboard')
+    const form = wrapper.find('form')
+    await form.findAll('select')[0]!.setValue(catalog.levels[0]!.code)
+    await form.find('input[type="number"]').setValue('25')
+    await form.trigger('submit')
+    await settle()
+
+    expect(router.currentRoute.value.path).toBe('/teachers')
+    expect(router.currentRoute.value.query).toMatchObject({ level: catalog.levels[0]!.code, max: '25' })
   })
 })

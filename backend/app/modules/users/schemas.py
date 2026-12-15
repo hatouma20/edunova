@@ -4,6 +4,8 @@ from typing import Annotated, Literal
 
 from pydantic import AfterValidator, BaseModel, EmailStr, Field, StringConstraints
 
+from app.modules.catalog.data import CODES
+
 Locale = Literal["ar", "fr", "en"]
 Password = Annotated[str, Field(min_length=10, max_length=128)]
 FullName = Annotated[str, StringConstraints(strip_whitespace=True, min_length=2, max_length=120)]
@@ -22,12 +24,22 @@ def _plausible_birth_date(value: date) -> date:
 BirthDate = Annotated[date, AfterValidator(_plausible_birth_date)]
 
 
+def _known_level(value: str) -> str:
+    if value not in CODES["levels"]:
+        raise ValueError("unknown level")
+    return value
+
+
+LevelCode = Annotated[str, AfterValidator(_known_level)]
+
+
 class RegisterIn(BaseModel):
     role: Literal["teacher", "student", "parent"]
     full_name: FullName
     email: EmailStr
     password: Password
     birth_date: BirthDate | None = None
+    level: LevelCode | None = None  # élèves seulement
     locale: Locale = "fr"
 
 
@@ -38,7 +50,12 @@ class LoginIn(BaseModel):
 
 class ProfileIn(BaseModel):
     full_name: FullName | None = None
+    level: LevelCode | None = None
     locale: Locale | None = None
+
+
+class ChildLevelIn(BaseModel):
+    level: LevelCode
 
 
 class PasswordChangeIn(BaseModel):
@@ -69,6 +86,7 @@ class ChildIn(BaseModel):
     username: Username
     password: Password
     birth_date: BirthDate
+    level: LevelCode | None = None
     locale: Locale = "ar"
 
 
@@ -78,6 +96,7 @@ class UserOut(BaseModel):
     username: str | None
     full_name: str
     role: str
+    level: str | None
     locale: str
     is_active: bool
     is_minor: bool

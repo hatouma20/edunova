@@ -22,7 +22,7 @@ const filters = reactive({
   language: '',
   governorate: '',
   mode: '',
-  max: '',
+  max: String(preset.max ?? ''),
 })
 const page = ref(1)
 

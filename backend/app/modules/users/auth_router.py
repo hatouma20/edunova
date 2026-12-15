@@ -56,6 +56,7 @@ def register(
         full_name=body.full_name,
         role=body.role,
         birth_date=body.birth_date if body.role == "student" else None,
+        level=body.level if body.role == "student" else None,
         locale=body.locale,
     )
     service.audit(db, "user.registered", user.id, ip=client_ip(request))
@@ -104,6 +105,8 @@ def export_my_data(auth: CurrentAuth, request: Request, db: Db) -> Response:
 
 @router.patch("/me")
 def update_me(body: ProfileIn, auth: CurrentAuth, request: Request, db: Db) -> SessionOut:
+    if body.level is not None and auth.user.role != "student":
+        raise ApiError(422, "level_for_students", "Only students have a school level")
     for field, value in body.model_dump(exclude_none=True).items():
         setattr(auth.user, field, value)
     db.commit()

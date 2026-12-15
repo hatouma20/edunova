@@ -101,6 +101,16 @@ const pages: RouteRecordRaw[] = [
     meta: signedIn(),
   },
   {
+    path: 'library',
+    component: () => import('./features/resources/LibraryView.vue'),
+    meta: signedIn(),
+  },
+  {
+    path: 'library/publish',
+    component: () => import('./features/resources/PublishView.vue'),
+    meta: signedIn(['teacher', 'admin', 'super_admin']),
+  },
+  {
     path: 'games',
     component: () => import('./features/games/GamesView.vue'),
     meta: signedIn(),

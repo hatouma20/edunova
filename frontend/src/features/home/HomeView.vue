@@ -20,6 +20,7 @@ const features: readonly (readonly [IconName, string, string])[] = [
   ['teacher', 'teachers', 'bg-emerald-100 text-emerald-700'],
   ['family', 'parents', 'bg-sky-100 text-sky-800'],
   ['star', 'games', 'bg-violet-100 text-violet-800'],
+  ['inbox', 'library', 'bg-rose-100 text-rose-800'],
 ]
 const trust: readonly (readonly [IconName, string])[] = [
   ['map', 'trust1'],

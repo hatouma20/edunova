@@ -25,6 +25,7 @@ def to_out(user: User, adult_age: int) -> UserOut:
         username=user.username,
         full_name=user.full_name,
         role=user.role,
+        level=user.level,
         locale=user.locale,
         is_active=user.is_active,
         is_minor=user.birth_date is not None and age_of(user.birth_date) < adult_age,

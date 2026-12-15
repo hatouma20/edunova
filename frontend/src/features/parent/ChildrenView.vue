@@ -8,9 +8,11 @@ import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import UserAvatar from '../../components/UserAvatar.vue'
 import { useAction, useLoad } from '../../lib/use'
+import { useCatalog } from '../../stores/catalog'
 
 const { t, locale } = useI18n()
-const empty = { full_name: '', username: '', password: '', birth_date: '' }
+const { store, text, label } = useCatalog()
+const empty = { full_name: '', username: '', password: '', birth_date: '', level: '' }
 const form = reactive({ ...empty })
 const reset = reactive({ id: '', password: '' })
 const saved = ref(false)
@@ -18,10 +20,15 @@ const { data, error, loading, reload } = useLoad(() => api<User[]>('GET', '/fami
 const action = useAction()
 
 async function add() {
-  if (await action.run(() => api('POST', '/family/children', { ...form, locale: locale.value }))) {
+  const level = form.level || null
+  if (await action.run(() => api('POST', '/family/children', { ...form, level, locale: locale.value }))) {
     Object.assign(form, empty)
     await reload()
   }
+}
+
+async function setLevel(child: User, level: string) {
+  if (await action.run(() => api('PATCH', `/family/children/${child.id}`, { level }))) await reload()
 }
 
 async function changePassword() {
@@ -44,10 +51,15 @@ async function changePassword() {
             <span class="min-w-0">
               <span class="block truncate font-bold" dir="auto">{{ child.full_name }}</span>
               <span class="muted block truncate" dir="ltr">{{ child.username }}</span>
+              <span class="muted block truncate">{{ child.level ? label('levels', child.level) : t('auth.levelNone') }}</span>
             </span>
           </span>
           <span class="flex flex-wrap gap-2">
             <a :href="`/api/v1/family/children/${child.id}/export`" download class="btn-light">{{ t('privacy.childData') }}</a>
+            <select class="input min-h-10 w-auto py-1" :value="child.level ?? ''" :aria-label="t('auth.level')" @change="setLevel(child, ($event.target as HTMLSelectElement).value)">
+              <option value="" disabled>{{ t('auth.levelNone') }}</option>
+              <option v-for="item in store.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
+            </select>
             <button class="btn-light" @click="reset.id = child.id">{{ t('children.resetPassword') }}</button>
           </span>
           <form v-if="reset.id === child.id" class="flex w-full flex-wrap gap-2" @submit.prevent="changePassword">
@@ -66,6 +78,13 @@ async function changePassword() {
         <span class="font-normal text-slate-500">{{ t('children.hint') }}</span>
       </label>
       <label class="field">{{ t('auth.birthDate') }}<input v-model="form.birth_date" type="date" class="input" required /></label>
+      <label class="field">
+        {{ t('auth.level') }}
+        <select v-model="form.level" class="input">
+          <option value="">{{ t('auth.levelNone') }}</option>
+          <option v-for="item in store.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
+        </select>
+      </label>
       <label class="field">
         {{ t('auth.password') }}
         <input v-model="form.password" type="password" class="input" required minlength="10" autocomplete="new-password" />

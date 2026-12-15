@@ -38,6 +38,7 @@ const common = [
 ]
 const admin = [
   ['/dashboard', 'dashboard'],
+  ['/library', 'library'],
   ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
   ['/admin/reports', 'reports'],
@@ -45,9 +46,9 @@ const admin = [
   ...common,
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/dashboard', 'dashboard'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
-  student: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
-  parent: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
+  teacher: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
+  student: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
+  parent: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
   admin,
   super_admin: admin,
 }
@@ -61,6 +62,7 @@ const ICONS: Record<string, IconName> = {
   notifications: 'bell',
   account: 'cog',
   courses: 'book',
+  library: 'inbox',
   assessments: 'exam',
   myCourses: 'trend',
   games: 'trophy',

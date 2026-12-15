@@ -14,7 +14,7 @@ import { useAuthStore } from '../../stores/auth'
 import DashHero from './DashHero.vue'
 import HeroTile from './HeroTile.vue'
 import DashPanel from './DashPanel.vue'
-import StatCard from './StatCard.vue'
+import GradientStat from './GradientStat.vue'
 
 const { t, locale } = useI18n()
 const auth = useAuthStore()
@@ -48,12 +48,23 @@ const todo = computed<{ icon: IconName; label: string; count: number; to: string
     { icon: 'clock', label: t('dashboard.admin.bookingsPending'), count: data.bookings_pending, to: '/bookings' },
   ]
 })
+
+/** Raccourcis vers les pages d'administration qui existent. */
+const quick = computed<{ icon: IconName; label: string; to: string; tone: string }[]>(() => [
+  { icon: 'user', label: t('nav.users'), to: '/admin/users', tone: 'bg-brand-50 text-brand-700' },
+  { icon: 'teacher', label: t('dashboard.admin.profiles'), to: '/admin/profiles', tone: 'bg-emerald-100 text-emerald-700' },
+  { icon: 'shield', label: t('dashboard.admin.reports'), to: '/admin/reports', tone: 'bg-rose-100 text-rose-800' },
+  { icon: 'inbox', label: t('nav.library'), to: '/library', tone: 'bg-violet-100 text-violet-800' },
+  { icon: 'book', label: t('resources.publish'), to: '/library/publish', tone: 'bg-sky-100 text-sky-800' },
+  { icon: 'clock', label: t('nav.audit'), to: '/admin/audit', tone: 'bg-amber-100 text-amber-700' },
+])
 </script>
 
 <template>
   <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.admin.intro')">
     <RouterLink to="/admin/users" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('nav.users') }}</RouterLink>
     <RouterLink to="/admin/audit" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.audit') }}</RouterLink>
+    <RouterLink to="/library" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('nav.library') }}</RouterLink>
     <template v-if="stats.data.value" #tiles>
       <HeroTile icon="teacher" :value="stats.data.value.profiles_pending" :label="t('dashboard.admin.profiles')" to="/admin/profiles" :alert="stats.data.value.profiles_pending > 0" />
       <HeroTile icon="shield" :value="stats.data.value.open_reports" :label="t('dashboard.admin.reports')" to="/admin/reports" :alert="stats.data.value.open_reports > 0" />
@@ -64,10 +75,10 @@ const todo = computed<{ icon: IconName; label: string; count: number; to: string
   <StateBlock :loading="stats.loading.value && !stats.data.value" :error="stats.error.value">
     <template v-if="stats.data.value">
       <ul class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <StatCard icon="user" tone="brand" :value="total" :label="t('dashboard.admin.users')" :hint="`${t('dashboard.admin.newWeek')} : ${stats.data.value.users_new_week}`" to="/admin/users" />
-        <StatCard icon="book" tone="emerald" :value="stats.data.value.courses_published" :label="t('dashboard.admin.published')" :hint="`${t('dashboard.admin.drafts')} : ${stats.data.value.courses_draft}`" />
-        <StatCard icon="check" tone="sky" :value="stats.data.value.enrollments" :label="t('dashboard.admin.enrollments')" :hint="`${t('dashboard.admin.lessons')} : ${stats.data.value.lessons}`" />
-        <StatCard icon="exam" tone="violet" :value="stats.data.value.quizzes_taken" :label="t('dashboard.admin.quizzes')" :hint="`${t('dashboard.admin.bookings')} : ${stats.data.value.bookings_upcoming}`" />
+        <GradientStat icon="user" hue="blue" :value="total" :label="t('dashboard.admin.users')" :hint="`${t('dashboard.admin.newWeek')} : ${stats.data.value.users_new_week}`" to="/admin/users" :spark="stats.data.value.signups_14d" />
+        <GradientStat icon="teacher" hue="emerald" :value="stats.data.value.users.teacher ?? 0" :label="t('roles.teacher')" :hint="`${t('dashboard.admin.profiles')} : ${stats.data.value.profiles_pending}`" to="/admin/profiles" :alert="stats.data.value.profiles_pending > 0" />
+        <GradientStat icon="book" hue="violet" :value="stats.data.value.courses_published" :label="t('dashboard.admin.published')" :hint="`${t('dashboard.admin.drafts')} : ${stats.data.value.courses_draft} · ${t('dashboard.admin.lessons')} : ${stats.data.value.lessons}`" />
+        <GradientStat icon="check" hue="amber" :value="stats.data.value.enrollments" :label="t('dashboard.admin.enrollments')" :hint="`${t('dashboard.admin.quizzes')} : ${stats.data.value.quizzes_taken} · ${t('dashboard.admin.bookings')} : ${stats.data.value.bookings_upcoming}`" />
       </ul>
 
       <div class="mb-6 grid gap-6 lg:grid-cols-3">
@@ -103,6 +114,17 @@ const todo = computed<{ icon: IconName; label: string; count: number; to: string
           </ul>
         </DashPanel>
       </div>
+
+      <DashPanel :title="t('dashboard.admin.quick')" class="mt-6">
+        <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6">
+          <li v-for="item in quick" :key="item.to">
+            <RouterLink :to="item.to" class="flex h-full flex-col items-center gap-2 rounded-2xl border border-slate-200 bg-surface p-4 text-center text-sm font-semibold transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
+              <span class="grid size-11 place-items-center rounded-xl" :class="item.tone"><AppIcon :name="item.icon" class="size-5" /></span>
+              {{ item.label }}
+            </RouterLink>
+          </li>
+        </ul>
+      </DashPanel>
     </template>
   </StateBlock>
 </template>

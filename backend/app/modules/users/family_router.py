@@ -8,7 +8,7 @@ from app.core.errors import ApiError
 from app.modules.users import export, service
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ParentLink, User
-from app.modules.users.schemas import ChildIn, PasswordResetIn, UserOut
+from app.modules.users.schemas import ChildIn, ChildLevelIn, PasswordResetIn, UserOut
 
 router = APIRouter(prefix="/family", tags=["family"])
 Parent = Annotated[User, Depends(require_role("parent"))]
@@ -49,12 +49,23 @@ def create_child(body: ChildIn, parent: Parent, request: Request, db: Db) -> Use
         full_name=body.full_name,
         role="student",
         birth_date=body.birth_date,
+        level=body.level,
         locale=body.locale,
     )
     db.add(ParentLink(parent_id=parent.id, child_id=child.id))
     service.audit(db, "family.child_created", parent.id, str(child.id))
     db.commit()
     return service.to_out(child, adult_age)
+
+
+@router.patch("/children/{child_id}")
+def set_child_level(
+    child_id: uuid.UUID, body: ChildLevelIn, parent: Parent, request: Request, db: Db
+) -> UserOut:
+    child = own_child(db, parent, child_id)
+    child.level = body.level
+    db.commit()
+    return service.to_out(child, request.app.state.settings.adult_age)
 
 
 @router.post("/children/{child_id}/password", status_code=204)

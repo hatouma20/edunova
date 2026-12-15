@@ -23,6 +23,8 @@ class User(Base):
     full_name: Mapped[str] = mapped_column(String(120))
     role: Mapped[str] = mapped_column(String(20), index=True)
     birth_date: Mapped[date | None]
+    # Classe de l'élève (code du référentiel) ; sert à trier la bibliothèque.
+    level: Mapped[str | None] = mapped_column(String(16))
     locale: Mapped[str] = mapped_column(String(2), default="fr")
     # Vide tant que la personne n'a pas confirmé, connectée, le lien reçu à cette adresse.
     email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
