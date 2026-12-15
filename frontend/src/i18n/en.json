@@ -243,7 +243,8 @@
     "add": "Add a child",
     "empty": "No child account yet.",
     "hint": "Your child signs in with this username (latin letters, digits).",
-    "resetPassword": "Change their password"
+    "resetPassword": "Change their password",
+    "intro": "Create your child's account and follow their work from your dashboard."
   },
   "admin": {
     "approve": "Approve",
@@ -435,7 +436,9 @@
     "block": "Take the course down",
     "blockedCourses": "Courses taken down",
     "lift": "Restore",
-    "blockedNotice": "The administration took this course down:"
+    "blockedNotice": "The administration took this course down:",
+    "intro": "Each report awaits your decision: dismiss it, or take the course down with a note to the teacher.",
+    "by": "Reported by: {role}"
   },
   "privacy": {
     "title": "My data",
