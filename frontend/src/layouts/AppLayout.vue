@@ -38,6 +38,7 @@ const common = [
 ]
 const admin = [
   ['/dashboard', 'dashboard'],
+  ['/library', 'library'],
   ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
   ['/admin/reports', 'reports'],
@@ -45,9 +46,9 @@ const admin = [
   ...common,
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/dashboard', 'dashboard'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
-  student: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
-  parent: [['/dashboard', 'dashboard'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
+  teacher: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
+  student: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
+  parent: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
   admin,
   super_admin: admin,
 }
@@ -61,6 +62,7 @@ const ICONS: Record<string, IconName> = {
   notifications: 'bell',
   account: 'cog',
   courses: 'book',
+  library: 'inbox',
   assessments: 'exam',
   myCourses: 'trend',
   games: 'trophy',
@@ -158,7 +160,7 @@ async function logout() {
         </div>
       </header>
       <header v-else class="sticky top-0 z-30 border-b border-slate-200 bg-surface lg:bg-surface/95 lg:backdrop-blur print:hidden">
-        <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3">
           <RouterLink to="/" class="flex items-center gap-2 text-xl font-extrabold text-brand-700 lg:order-1">
             <span aria-hidden="true" class="grid size-9 place-items-center rounded-xl bg-brand-600 text-white">E</span>
             EduNova
@@ -168,13 +170,13 @@ async function logout() {
           </button>
 
           <div id="site-menu" class="max-h-[calc(100dvh-5rem)] basis-full flex-col gap-3 overflow-y-auto pb-3 pt-2 lg:contents lg:max-h-none lg:overflow-visible" :class="open ? 'flex' : 'hidden'">
-            <div class="order-2 flex flex-wrap items-center gap-3 lg:order-2 lg:ms-auto">
+            <div class="order-2 flex flex-wrap items-center gap-3 lg:order-3 lg:ms-auto">
               <LanguageSwitcher />
               <ThemeSwitcher />
               <RouterLink to="/login" class="btn-light">{{ t('nav.login') }}</RouterLink>
               <RouterLink to="/register" class="btn min-h-10 px-4 py-1.5 text-sm">{{ t('nav.register') }}</RouterLink>
             </div>
-            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 lg:order-3 lg:basis-full lg:flex-row lg:flex-wrap">
+            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 lg:order-2 lg:flex-1 lg:flex-row lg:ps-6">
               <RouterLink v-for="[to, key] in links" :key="to" :to="to!" class="rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 lg:py-1.5" active-class="bg-brand-50! text-brand-700!">
                 {{ t(`nav.${key}`) }}
               </RouterLink>

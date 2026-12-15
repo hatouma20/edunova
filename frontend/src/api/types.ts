@@ -6,11 +6,38 @@ export interface User {
   username: string | null
   full_name: string
   role: Role
+  level?: string | null
   locale: string
   is_active: boolean
   is_minor: boolean
   must_change_password?: boolean
   email_verified?: boolean
+}
+
+export type ResourceKind = 'document' | 'book' | 'video'
+
+export interface Resource {
+  id: string
+  kind: ResourceKind
+  title: string
+  description: string | null
+  subject: string
+  level: string
+  size: number | null
+  url: string | null
+  author_name: string
+  by_admin: boolean
+  hidden: boolean
+  mine: boolean
+  created_at: string
+}
+
+export interface ResourcePage {
+  items: Resource[]
+  total: number
+  page: number
+  page_size: number
+  counts: Record<ResourceKind, number>
 }
 
 export interface Session {

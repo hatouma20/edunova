@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { fakeApi, failure, session, visit } from '../../test-utils'
+import { fakeApi, failure, session, settle, visit } from '../../test-utils'
 
 const future = new Date(Date.now() + 3 * 86_400_000).toISOString()
 
@@ -118,6 +118,28 @@ describe('parent dashboard', () => {
     expect(wrapper.text()).toContain('Homework average: 14 / 20')
     expect(wrapper.text()).toContain('Devoir 1')
     expect(wrapper.text()).not.toContain('Devoir 0')
+  })
+
+  it('switches between children and recommends the library of the child level', async () => {
+    const second = { ...child, id: 's2', full_name: 'Youssef Trabelsi', level: '8e' }
+    const calls = fakeApi({
+      'GET /auth/me': session('parent'),
+      'GET /family/children': [child, second],
+      'GET /my/courses': [],
+      'GET /my/rewards': [{ student_id: 's2', student_name: 'Youssef Trabelsi', points: 25, badges: [] }],
+      'GET /my/assessments': [],
+      'GET /bookings': [],
+      'GET /resources': { items: [{ id: 'r1', kind: 'book', title: 'Livre de maths', description: '', subject: 'math', level: '8e', url: null, filename: 'm.pdf', size: 1000, author_name: 'Admin', by_admin: true, hidden: false, created_at: future }], total: 1, page: 1, page_size: 4, counts: { document: 0, book: 1, video: 0 } },
+    })
+    const { wrapper } = await visit('/dashboard')
+    expect(wrapper.text()).not.toContain('25 Points')
+
+    await wrapper.findAll('[role="tab"]')[1].trigger('click')
+    await settle()
+
+    expect(wrapper.text()).toContain('25 Points')
+    expect(wrapper.text()).toContain('Livre de maths')
+    expect(calls.some((call) => call.url.includes('level=8e'))).toBe(true)
   })
 
   it('invites the parent to add a child when there is none', async () => {

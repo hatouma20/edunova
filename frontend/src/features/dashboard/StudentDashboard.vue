@@ -1,29 +1,50 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, reactive, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { RouterLink } from 'vue-router'
+import { RouterLink, useRouter } from 'vue-router'
 import { api } from '../../api/client'
-import type { AssessmentSummary, Booking, Progress, Rewards } from '../../api/types'
-import AppIcon from '../../components/AppIcon.vue'
+import type { AssessmentSummary, Booking, Progress, ResourceKind, ResourcePage, Rewards, Teacher } from '../../api/types'
+import AppIcon, { type IconName } from '../../components/AppIcon.vue'
 import ProgressBar from '../../components/ProgressBar.vue'
 import RingProgress from '../../components/charts/RingProgress.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import UserAvatar from '../../components/UserAvatar.vue'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import { useCatalog } from '../../stores/catalog'
+import LevelPicker from '../resources/LevelPicker.vue'
+import ResourceCard from '../resources/ResourceCard.vue'
 import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
+import DashPanel from './DashPanel.vue'
 import DateBadge from './DateBadge.vue'
 import HeroTile from './HeroTile.vue'
-import DashPanel from './DashPanel.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
-const { date } = useFormat()
+const router = useRouter()
+const { date, price } = useFormat()
+const { store: catalog, text, label } = useCatalog()
 
 const courses = useLoad(() => api<Progress[]>('GET', '/my/courses'))
 const rewards = useLoad(() => api<Rewards[]>('GET', '/my/rewards'))
 const assessments = useLoad(() => api<AssessmentSummary[]>('GET', '/my/assessments'))
 const bookings = useLoad(() => api<Booking[]>('GET', '/bookings'))
+/** Les enseignants du niveau de l'élève (tous niveaux tant qu'il n'a pas choisi sa classe). */
+const teachers = useLoad(() => api<{ items: Teacher[] }>('GET', `/teachers?page_size=4${auth.user?.level ? `&level=${auth.user.level}` : ''}`))
+/** Bibliothèque : le serveur impose la classe de l'élève ; l'onglet choisit le type. */
+const libraryKind = ref<ResourceKind | ''>('')
+const library = useLoad(() => api<ResourcePage>('GET', `/resources?page_size=4${libraryKind.value ? `&kind=${libraryKind.value}` : ''}`))
+watch(libraryKind, () => library.reload())
+const libraryTabs = computed(() => {
+  const counts = library.data.value?.counts
+  return [
+    { value: '' as const, label: t('resources.tabAll'), count: counts ? counts.document + counts.book + counts.video : 0 },
+    { value: 'document' as const, label: t('resources.tabDocument'), count: counts?.document ?? 0 },
+    { value: 'book' as const, label: t('resources.tabBook'), count: counts?.book ?? 0 },
+    { value: 'video' as const, label: t('resources.tabVideo'), count: counts?.video ?? 0 },
+  ]
+})
 
 const firstName = computed(() => auth.user?.full_name.split(/\s+/)[0] ?? '')
 const finished = (item: Progress) => item.lessons > 0 && item.completed >= item.lessons
@@ -33,31 +54,67 @@ const inProgress = computed(() =>
 )
 const lessonsDone = computed(() => (courses.data.value ?? []).reduce((sum, item) => sum + item.completed, 0))
 const lessonsTotal = computed(() => (courses.data.value ?? []).reduce((sum, item) => sum + item.lessons, 0))
+const percent = computed(() => (lessonsTotal.value ? Math.round((lessonsDone.value / lessonsTotal.value) * 100) : 0))
+const resumeTo = computed(() => {
+  const next = inProgress.value.find((item) => !finished(item)) ?? inProgress.value[0]
+  return next ? `/courses/${next.course_id}` : '/courses'
+})
+
 const pending = computed(() =>
   (assessments.data.value ?? [])
     .filter((item) => item.status === 'todo' || item.status === 'in_progress')
     .sort((a, b) => a.due_at.localeCompare(b.due_at)),
 )
-const todo = computed(() => pending.value.slice(0, 3))
 const dueCount = computed(() => pending.value.length)
+const assessmentKind = ref<'homework' | 'exam'>('homework')
+const todo = computed(() => pending.value.filter((item) => item.kind === assessmentKind.value).slice(0, 3))
+
 const nextSession = computed(() =>
   (bookings.data.value ?? [])
     .filter((item) => item.status !== 'cancelled' && new Date(item.starts_at) > new Date())
     .sort((a, b) => a.starts_at.localeCompare(b.starts_at))[0],
 )
-const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
+const reward = computed(() => rewards.data.value?.[0])
+const points = computed(() => reward.value?.points ?? 0)
+const earned = computed(() => (reward.value?.badges ?? []).filter((badge) => badge.value >= badge.target).length)
+/** Le badge le plus avancé qui n'est pas encore gagné. */
+const nextBadge = computed(() =>
+  [...(reward.value?.badges ?? [])]
+    .filter((badge) => badge.value < badge.target)
+    .sort((a, b) => b.value / b.target - a.value / a.target)[0],
+)
+
+const finder = reactive({ level: auth.user?.level ?? '', subject: '', max: '' })
+/** La recherche d'enseignants reprend les filtres choisis ici. */
+function findTeachers() {
+  const query = Object.fromEntries(Object.entries(finder).filter(([, value]) => value))
+  void router.push({ path: '/teachers', query })
+}
+
+/** Univers à explorer : ceux qui existent déjà ouvrent une page, les autres sont annoncés « bientôt ». */
+const universes: { key: string; icon: IconName; tone: string; to?: string }[] = [
+  { key: 'games', icon: 'trophy', tone: 'from-violet-700 to-fuchsia-500', to: '/games' },
+  { key: 'coding', icon: 'code', tone: 'from-emerald-700 to-teal-400', to: '/courses?subject=computing' },
+  { key: 'robotics', icon: 'cog', tone: 'from-amber-600 to-orange-400' },
+  { key: 'web', icon: 'globe', tone: 'from-sky-700 to-cyan-400' },
+  { key: 'ai', icon: 'flask', tone: 'from-indigo-700 to-purple-500' },
+]
 </script>
 
 <template>
   <DashHero :title="t('dashboard.hello', { name: firstName })" :subtitle="t('dashboard.intro')">
-    <RouterLink to="/courses" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('dashboard.chooseCourse') }}</RouterLink>
-    <template v-if="lessonsTotal" #aside>
-      <div class="flex items-center gap-4 rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
-        <RingProgress :value="lessonsDone" :max="lessonsTotal" :label="t('dashboard.lessonsDone')" :size="88" light />
-        <div>
-          <p class="text-2xl font-extrabold leading-tight" dir="ltr">{{ lessonsDone }} / {{ lessonsTotal }}</p>
-          <p class="text-sm text-white/75">{{ t('dashboard.lessonsDone') }}</p>
+    <RouterLink :to="resumeTo" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white px-5 py-2 font-semibold text-ink shadow-sm transition hover:bg-white/90">{{ t('dashboard.student.continuePath') }}</RouterLink>
+    <RouterLink to="/courses" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-white/10 px-5 py-2 font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">{{ t('dashboard.chooseCourse') }}</RouterLink>
+    <template #aside>
+      <div class="w-72 max-w-full rounded-2xl bg-white/10 p-4 ring-1 ring-white/15 backdrop-blur">
+        <p class="text-sm text-white/75">{{ t('dashboard.student.currentLevel') }}</p>
+        <p v-if="auth.user?.level" class="mt-0.5 text-lg font-extrabold" dir="auto">{{ label('levels', auth.user.level) }}</p>
+        <RouterLink v-else to="/account" class="mt-0.5 block text-lg font-extrabold underline">{{ t('dashboard.student.pickLevel') }}</RouterLink>
+        <div v-if="lessonsTotal" class="mt-3 flex items-center gap-3" aria-hidden="true">
+          <span class="h-2 flex-1 overflow-hidden rounded-full bg-white/20"><span class="block h-full rounded-full bg-emerald-400" :style="{ width: `${percent}%` }" /></span>
+          <span class="text-sm font-bold" dir="ltr">{{ percent }}%</span>
         </div>
+        <p v-if="lessonsTotal" class="mt-1 text-sm text-white/75" dir="ltr">{{ lessonsDone }} / {{ lessonsTotal }} {{ t('dashboard.lessonsDone') }}</p>
       </div>
     </template>
     <template #tiles>
@@ -67,7 +124,7 @@ const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
     </template>
   </DashHero>
 
-  <div class="grid gap-6 lg:grid-cols-5">
+  <div class="mb-6 grid gap-6 lg:grid-cols-5">
     <DashPanel :title="t('dashboard.continue')" to="/my/courses" class="lg:col-span-3" flush>
       <StateBlock :loading="courses.loading.value" :error="courses.error.value">
         <DashEmpty v-if="!inProgress.length" icon="book" :text="t('dashboard.noCourses')">
@@ -90,37 +147,133 @@ const points = computed(() => rewards.data.value?.[0]?.points ?? 0)
       </StateBlock>
     </DashPanel>
 
-    <div class="flex flex-col gap-6 lg:col-span-2">
-      <DashPanel :title="t('dashboard.todo')" to="/my/assessments" flush>
-        <StateBlock :loading="assessments.loading.value" :error="assessments.error.value">
-          <DashEmpty v-if="!todo.length" icon="check" :text="t('dashboard.noTodo')" />
-          <ul v-else class="divide-y divide-slate-100">
-            <li v-for="item in todo" :key="item.id" class="flex items-center gap-3 px-5 py-3">
-              <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-amber-100 text-amber-700"><AppIcon name="exam" class="size-5" /></span>
-              <div class="min-w-0">
-                <RouterLink :to="`/assessments/${item.id}`" class="font-semibold hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
-                <p class="muted">{{ t('assessments.dueAt', { date: date(item.due_at) }) }}</p>
-              </div>
-            </li>
+    <DashPanel :title="t('dashboard.student.progress')" to="/my/courses" class="lg:col-span-2">
+      <div class="flex flex-wrap items-center gap-6">
+        <RingProgress :value="lessonsDone" :max="lessonsTotal" :label="t('dashboard.lessonsDone')" :size="112" />
+        <dl class="flex flex-1 flex-col gap-3">
+          <div class="flex items-center gap-3"><AppIcon name="trophy" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ earned }}</dd><dt class="muted">{{ t('dashboard.student.badges') }}</dt></div>
+          <div class="flex items-center gap-3"><AppIcon name="star" class="size-6 text-amber-500" /><dd class="text-xl font-extrabold" dir="ltr">{{ points }}</dd><dt class="muted">{{ t('dashboard.points') }}</dt></div>
+        </dl>
+      </div>
+    </DashPanel>
+  </div>
+
+  <DashPanel :title="t('dashboard.student.universes')" class="mb-6">
+    <p class="muted -mt-2 mb-4">{{ t('dashboard.student.universesHint') }}</p>
+    <ul class="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-5">
+      <li v-for="item in universes" :key="item.key">
+        <component :is="item.to ? RouterLink : 'div'" :to="item.to" class="relative flex h-full min-h-36 flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br p-4 text-white shadow-sm transition" :class="[item.tone, item.to ? 'hover:-translate-y-0.5 hover:shadow-lift' : 'opacity-80']" :aria-disabled="item.to ? undefined : 'true'">
+          <AppIcon :name="item.icon" class="size-8" />
+          <span>
+            <span class="block font-extrabold leading-tight">{{ t(`dashboard.student.${item.key}`) }}</span>
+            <span class="block text-xs text-white/80">{{ t(`dashboard.student.${item.key}Text`) }}</span>
+          </span>
+          <span class="mt-2 self-start rounded-full bg-white/25 px-3 py-1 text-xs font-bold">{{ item.to ? t('dashboard.student.open') : t('dashboard.student.soon') }}</span>
+        </component>
+      </li>
+    </ul>
+  </DashPanel>
+
+  <DashPanel :title="t('dashboard.student.teachers')" to="/teachers" class="mb-6">
+    <form class="mb-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:items-end" @submit.prevent="findTeachers">
+      <label class="field">
+        {{ t('teachers.level') }}
+        <select v-model="finder.level" class="input">
+          <option value="">{{ t('common.all') }}</option>
+          <option v-for="item in catalog.data.levels" :key="item.code" :value="item.code">{{ text(item) }}</option>
+        </select>
+      </label>
+      <label class="field">
+        {{ t('teachers.subject') }}
+        <select v-model="finder.subject" class="input">
+          <option value="">{{ t('common.all') }}</option>
+          <option v-for="item in catalog.data.subjects" :key="item.code" :value="item.code">{{ text(item) }}</option>
+        </select>
+      </label>
+      <label class="field">
+        {{ t('dashboard.finder.price') }}
+        <input v-model="finder.max" type="number" min="0" step="1" class="input" />
+      </label>
+      <button class="btn">{{ t('common.search') }}</button>
+    </form>
+    <StateBlock :loading="teachers.loading.value && !teachers.data.value" :error="teachers.error.value" :empty="!teachers.data.value?.items.length" :empty-text="t('dashboard.student.teachersEmpty')">
+      <ul class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <li v-for="teacher in teachers.data.value!.items" :key="teacher.id" class="flex flex-col items-center gap-2 rounded-2xl border border-slate-200 p-4 text-center">
+          <UserAvatar :name="teacher.full_name" :src="teacher.photo_url" :alt="teacher.full_name" />
+          <p class="font-bold" dir="auto">{{ teacher.full_name }}</p>
+          <p class="muted" dir="auto">{{ teacher.subjects[0] ? label('subjects', teacher.subjects[0]) : '' }}</p>
+          <p v-if="teacher.rating" class="text-sm"><span class="text-amber-500" aria-hidden="true">★</span> {{ teacher.rating }} <span class="muted">({{ t('dashboard.student.reviews', { count: teacher.review_count }) }})</span></p>
+          <p class="text-sm font-semibold text-brand-700">{{ t('dashboard.student.perHour', { price: price(teacher.price_millimes) }) }}</p>
+          <RouterLink :to="`/teachers/${teacher.id}`" class="btn-light mt-auto">{{ t('dashboard.student.viewProfile') }}</RouterLink>
+        </li>
+      </ul>
+    </StateBlock>
+  </DashPanel>
+
+  <DashPanel :title="t('resources.dashTitle')" to="/library" class="mb-6">
+      <LevelPicker v-if="!auth.user?.level" />
+      <template v-else>
+        <div class="mb-4 flex flex-wrap gap-2" role="tablist">
+          <button v-for="tab in libraryTabs" :key="tab.value" type="button" role="tab" :aria-selected="libraryKind === tab.value" class="rounded-full px-3 py-1.5 text-sm font-semibold transition" :class="libraryKind === tab.value ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="libraryKind = tab.value">
+            {{ tab.label }} <span dir="ltr">· {{ tab.count }}</span>
+          </button>
+        </div>
+        <StateBlock :loading="library.loading.value && !library.data.value" :error="library.error.value" :empty="!library.data.value?.items.length" :empty-text="t('resources.dashNone')">
+          <ul class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+            <li v-for="item in library.data.value!.items" :key="item.id"><ResourceCard :item="item" class="h-full" /></li>
           </ul>
         </StateBlock>
-      </DashPanel>
+      </template>
+  </DashPanel>
 
-      <DashPanel :title="t('dashboard.nextSession')" to="/bookings" flush>
-        <StateBlock :loading="bookings.loading.value" :error="bookings.error.value">
-          <div v-if="nextSession" class="flex items-center gap-3 px-5 py-3">
-            <DateBadge :iso="nextSession.starts_at" />
+  <div class="grid gap-6 lg:grid-cols-3">
+    <DashPanel :title="t('dashboard.student.assessmentsTitle')" to="/my/assessments" flush>
+      <div class="flex gap-2 px-5 pb-3" role="tablist">
+        <button v-for="kind in (['homework', 'exam'] as const)" :key="kind" type="button" role="tab" :aria-selected="assessmentKind === kind" class="rounded-full px-3 py-1.5 text-sm font-semibold transition" :class="assessmentKind === kind ? 'bg-brand-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" @click="assessmentKind = kind">
+          {{ t(kind === 'homework' ? 'dashboard.student.tabHomework' : 'dashboard.student.tabExam') }}
+        </button>
+      </div>
+      <StateBlock :loading="assessments.loading.value" :error="assessments.error.value">
+        <DashEmpty v-if="!todo.length" icon="check" :text="t('dashboard.noTodo')" />
+        <ul v-else class="divide-y divide-slate-100">
+          <li v-for="item in todo" :key="item.id" class="flex items-center gap-3 px-5 py-3">
+            <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-amber-100 text-amber-700"><AppIcon name="exam" class="size-5" /></span>
             <div class="min-w-0 flex-1">
-              <p class="truncate font-semibold" dir="auto">{{ nextSession.teacher_name }}</p>
-              <p class="muted">{{ date(nextSession.starts_at) }}</p>
+              <RouterLink :to="`/assessments/${item.id}`" class="font-semibold hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
+              <p class="muted">{{ t('assessments.dueAt', { date: date(item.due_at) }) }}</p>
             </div>
-            <span class="pill" :class="nextSession.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${nextSession.status}`) }}</span>
+            <RouterLink :to="`/assessments/${item.id}`" class="btn-light shrink-0">{{ t('dashboard.student.openIt') }}</RouterLink>
+          </li>
+        </ul>
+      </StateBlock>
+    </DashPanel>
+
+    <DashPanel :title="t('dashboard.student.meetings')" to="/bookings" flush>
+      <StateBlock :loading="bookings.loading.value" :error="bookings.error.value">
+        <div v-if="nextSession" class="flex items-center gap-3 px-5 py-3">
+          <DateBadge :iso="nextSession.starts_at" />
+          <div class="min-w-0 flex-1">
+            <p class="truncate font-semibold" dir="auto">{{ nextSession.teacher_name }}</p>
+            <p class="muted">{{ date(nextSession.starts_at) }}</p>
           </div>
-          <DashEmpty v-else icon="calendar" :text="t('dashboard.noSession')">
-            <RouterLink to="/teachers" class="btn-light">{{ t('dashboard.findTeacher') }}</RouterLink>
-          </DashEmpty>
-        </StateBlock>
-      </DashPanel>
-    </div>
+          <span class="pill" :class="nextSession.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${nextSession.status}`) }}</span>
+        </div>
+        <DashEmpty v-else icon="calendar" :text="t('dashboard.noSession')">
+          <RouterLink to="/teachers" class="btn-light">{{ t('dashboard.findTeacher') }}</RouterLink>
+        </DashEmpty>
+      </StateBlock>
+    </DashPanel>
+
+    <DashPanel :title="t('dashboard.student.rewards')" to="/my/courses">
+      <div v-if="nextBadge" class="flex items-center gap-4">
+        <span class="grid size-14 shrink-0 place-items-center rounded-2xl bg-amber-100 text-amber-600"><AppIcon name="trophy" class="size-8" /></span>
+        <div class="min-w-0 flex-1">
+          <p class="font-semibold">{{ t('dashboard.student.rewardsNext', { name: t(`rewards.badges.${nextBadge.code}`) }) }}</p>
+          <div class="mt-2"><ProgressBar :value="nextBadge.value" :max="nextBadge.target" :label="t(`rewards.badges.${nextBadge.code}`)" /></div>
+          <p class="muted mt-1" dir="ltr">{{ t('rewards.progress', { value: nextBadge.value, target: nextBadge.target }) }}</p>
+        </div>
+      </div>
+      <DashEmpty v-else icon="star" :text="earned ? t('dashboard.student.rewardsAll') : t('dashboard.student.rewardsNone')" />
+    </DashPanel>
   </div>
 </template>

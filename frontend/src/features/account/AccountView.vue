@@ -8,6 +8,7 @@ import PageHeader from '../../components/PageHeader.vue'
 import UserAvatar from '../../components/UserAvatar.vue'
 import { useAction } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import LevelPicker from '../resources/LevelPicker.vue'
 import EmailSection from './EmailSection.vue'
 
 const { t } = useI18n()
@@ -56,6 +57,7 @@ async function save() {
         <p v-if="saved" role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('common.saved') }}</p>
         <button class="btn" :disabled="action.busy.value">{{ t('common.save') }}</button>
       </form>
+      <section v-if="auth.user?.role === 'student'" class="card"><LevelPicker /></section>
       <EmailSection />
     </div>
 

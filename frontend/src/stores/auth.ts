@@ -34,10 +34,15 @@ export const useAuthStore = defineStore('auth', () => {
     apply(await api<Session>('POST', '/auth/register', payload))
   }
 
+  /** Met à jour la classe (élève) ; le serveur renvoie la session complète. */
+  async function setLevel(level: string) {
+    apply(await api<Session>('PATCH', '/auth/me', { level }))
+  }
+
   async function logout() {
     await api('POST', '/auth/logout').catch(() => {})
     apply(null)
   }
 
-  return { user, ensureLoaded, login, register, logout }
+  return { user, ensureLoaded, login, register, setLevel, logout }
 })

@@ -1,5 +1,6 @@
 {
   "nav": {
+    "library": "Bibliothèque",
     "skip": "Aller au contenu",
     "language": "Choix de la langue",
     "main": "Navigation principale",
@@ -30,6 +31,10 @@
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
     "kicker": "Collège et lycée en Tunisie",
+    "trust1": "De la 7ᵉ au baccalauréat",
+    "trust2": "Arabe, français, anglais",
+    "trust3": "Devoirs notés sur 20",
+    "trust4": "Enseignants validés",
     "intro": "Des cours clairs avec quiz, des devoirs notés sur 20 et des enseignants dont le profil est vérifié. En arabe, en français et en anglais.",
     "chooseLevel": "Choisir mon niveau",
     "mySpace": "Mon espace",
@@ -72,6 +77,8 @@
     "next": "Suivant"
   },
   "auth": {
+    "level": "Classe",
+    "levelNone": "Classe non choisie",
     "loginTitle": "Connexion",
     "registerTitle": "Créer un compte",
     "identifier": "E-mail ou nom d’utilisateur",
@@ -106,6 +113,9 @@
     "super_admin": "Super administrateur"
   },
   "errors": {
+    "resource_too_large": "Ce fichier dépasse 20 Mo.",
+    "https_required": "Le lien de la vidéo doit commencer par https.",
+    "level_for_students": "Seuls les élèves ont une classe.",
     "generic": "Une erreur est survenue. Réessayez.",
     "network": "Serveur injoignable.",
     "invalid_credentials": "Identifiant ou mot de passe incorrect.",
@@ -494,6 +504,8 @@
     "s4": "L’année du baccalauréat."
   },
   "features": {
+    "library": "Bibliothèque publique",
+    "libraryText": "Documents, livres et vidéos publiés par l’administration et les enseignants, triés par niveau.",
     "courses": "Cours et quiz",
     "coursesText": "Des leçons courtes suivies de quiz corrigés aussitôt, avec l’explication.",
     "exams": "Devoirs et examens",
@@ -528,6 +540,43 @@
     "links": "Explorer"
   },
   "dashboard": {
+    "student": {
+      "currentLevel": "Niveau actuel",
+      "continuePath": "Continuer mon parcours",
+      "pickLevel": "Choisir ma classe",
+      "universes": "Univers interactifs",
+      "universesHint": "Apprendre en créant et en jouant",
+      "soon": "Bientôt",
+      "open": "Ouvrir",
+      "games": "Jeux intelligents",
+      "gamesText": "Défis et logique",
+      "coding": "Coding & Dev",
+      "codingText": "Informatique et programmation",
+      "robotics": "Robotique",
+      "roboticsText": "Projets et robots",
+      "web": "Création Web",
+      "webText": "Sites et design",
+      "ai": "IA & Data",
+      "aiText": "Données et apprentissage automatique",
+      "progress": "Ma progression",
+      "badges": "Badges",
+      "overall": "Global",
+      "teachers": "Mes enseignants",
+      "teachersEmpty": "Aucun enseignant ne correspond pour le moment.",
+      "viewProfile": "Voir le profil",
+      "reviews": "{count} avis",
+      "perHour": "{price} / h",
+      "tabHomework": "Devoirs",
+      "tabExam": "Examens",
+      "assessmentsTitle": "Devoirs et examens",
+      "openIt": "Voir",
+      "meetings": "Mes séances",
+      "rewards": "Bonus et récompenses",
+      "rewardsNext": "Prochain badge : {name}",
+      "rewardsAll": "Tous les badges",
+      "rewardsNone": "Gagnez des points en réussissant des quiz.",
+      "all": "Tous"
+    },
     "hello": "Bonjour, {name}",
     "intro": "Voici où vous en êtes dans votre travail.",
     "points": "Points",
@@ -545,6 +594,11 @@
     "nextSession": "Prochaine séance",
     "noSession": "Aucune séance prévue.",
     "findTeacher": "Trouver un enseignant",
+    "finder": {
+      "title": "Trouver un enseignant",
+      "hint": "Choisissez un niveau, une matière et un prix maximum : les enseignants correspondants s’affichent.",
+      "price": "Prix max. (DT)"
+    },
     "start": "Commencer",
     "teacher": {
       "intro": "Vos cours, vos élèves et ce qui attend votre réponse.",
@@ -579,7 +633,14 @@
       "sessionsHint": "{count} séance(s) ce mois · réglé hors plateforme",
       "lessonsHint": "{count} leçons rédigées",
       "trend": "Inscriptions à vos cours · 14 jours",
-      "todo": "À traiter"
+      "todo": "À traiter",
+      "noContent": "Vous n'avez encore rien publié ici.",
+      "tools": "Outils pédagogiques",
+      "assistant": "Assistant IA pour vos quiz",
+      "assistantText": "Dans l'éditeur d'un cours, l'assistant propose des questions de quiz que vous relisez et corrigez avant de les publier.",
+      "assistantOpen": "Ouvrir mes cours",
+      "pupils": "Mes élèves",
+      "noPupils": "Aucun élève n'a de séance prévue."
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",
@@ -587,7 +648,8 @@
       "quizAverage": "Moyenne aux quiz",
       "due": "À rendre : {count}",
       "missed": "Non rendus : {count}",
-      "mark": "Moyenne des devoirs : {mark} / 20"
+      "mark": "Moyenne des devoirs : {mark} / 20",
+      "recommended": "Bibliothèque recommandée"
     },
     "admin": {
       "trend": "Nouveaux comptes · 14 jours",
@@ -609,7 +671,8 @@
       "bookingsPending": "Séances en attente",
       "newWeek": "Nouveaux comptes (7 jours)",
       "lessons": "Leçons",
-      "recent": "Derniers comptes"
+      "recent": "Derniers comptes",
+      "quick": "Gestion rapide"
     }
   },
   "audit": {
@@ -619,6 +682,10 @@
     "on": "sur {name}",
     "system": "par le système",
     "actions": {
+      "resource_published": "Contenu publié dans la bibliothèque",
+      "resource_deleted": "Contenu retiré de la bibliothèque",
+      "resource_hidden": "Contenu masqué",
+      "resource_shown": "Contenu rétabli",
       "admin_created": "Compte administrateur créé",
       "admin_password_reset": "Mot de passe temporaire donné",
       "admin_course_blocked": "Cours retiré",
@@ -642,5 +709,54 @@
       "user_password_reset_requested": "Réinitialisation demandée",
       "user_registered": "Inscription"
     }
+  },
+  "resources": {
+    "title": "Bibliothèque",
+    "intro": "Documents, livres et vidéos publiés par l’administration et les enseignants.",
+    "publish": "Publier un contenu",
+    "mine": "Mes publications",
+    "tabAll": "Tout",
+    "tabVideo": "Vidéos",
+    "tabBook": "Livres",
+    "tabDocument": "Documents PDF",
+    "kindDocument": "Document",
+    "kindBook": "Livre",
+    "kindVideo": "Vidéo",
+    "subject": "Matière",
+    "level": "Niveau",
+    "by": "Publié par",
+    "all": "Tous",
+    "admin": "Administration",
+    "teacher": "Enseignants",
+    "search": "Rechercher un titre",
+    "locked": "Niveau : {level} (automatique)",
+    "lockedHint": "Vous ne voyez que ce qui correspond à votre classe.",
+    "empty": "Aucun contenu pour ces critères.",
+    "author": "par {name}",
+    "download": "Télécharger",
+    "watch": "Regarder",
+    "hide": "Masquer",
+    "show": "Rétablir",
+    "hidden": "Masqué",
+    "remove": "Supprimer",
+    "formTitle": "Titre",
+    "formDescription": "Description (facultative)",
+    "formKind": "Type",
+    "formFile": "Fichier PDF",
+    "formUrl": "Lien de la vidéo",
+    "urlHint": "Lien https vers une vidéo hébergée ailleurs.",
+    "fileHint": "PDF, 20 Mo au maximum.",
+    "submit": "Publier",
+    "published": "Contenu publié.",
+    "back": "Retour à la bibliothèque",
+    "pickTitle": "Choisissez votre classe",
+    "pickHint": "La bibliothèque ne vous montre alors que ce qui correspond à votre niveau.",
+    "pickSave": "Enregistrer ma classe",
+    "dashTitle": "Bibliothèque de votre niveau",
+    "dashVideos": "Vidéos récentes",
+    "dashFiles": "Livres et documents",
+    "dashAll": "Tout voir ({count})",
+    "dashNone": "Rien n’est encore publié pour ce niveau.",
+    "parentHint": "Documents, livres et vidéos publiés pour chaque niveau."
   }
 }
