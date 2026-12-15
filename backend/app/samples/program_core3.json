@@ -35039,5 +35039,1659 @@
     "Graissage mensuel, contrôle visuel hebdomadaire, remplacement des pièces d'usure. Barème : 2 par action."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Arithmétique : divisibilité et congruences",
+  "d": "Divisibilité, division euclidienne et congruences.",
+  "lessons": [
+   [
+    "Divisibilité",
+    "a divise b s'il existe un entier k tel que b = k × a. La division euclidienne de a par b donne a = b q + r avec 0 ≤ r < b. Exemple : 17 = 5 × 3 + 2.",
+    [
+     [
+      "Reste de 17 divisé par 5 :",
+      [
+       "2",
+       "3",
+       "5"
+      ],
+      0,
+      "⁦17 = 5 × 3 + 2⁩."
+     ],
+     [
+      "Le reste r vérifie :",
+      [
+       "0 ≤ r < b",
+       "r > b",
+       "r = b"
+      ],
+      0,
+      "condition."
+     ]
+    ]
+   ],
+   [
+    "Congruences",
+    "On écrit a ≡ b (mod n) si a − b est un multiple de n. Exemple : 17 ≡ 2 (mod 5). Les congruences se combinent : si a ≡ b et c ≡ d alors a + c ≡ b + d et a c ≡ b d (mod n).",
+    [
+     [
+      "17 ≡ ? (mod 5)",
+      [
+       "2",
+       "3",
+       "7"
+      ],
+      0,
+      "reste."
+     ],
+     [
+      "Si a ≡ 3 et b ≡ 4 (mod 5) alors a + b ≡ :",
+      [
+       "2",
+       "7",
+       "1"
+      ],
+      0,
+      "⁦3 + 4 = 7 ≡ 2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Arithmétique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Reste de 100 par 7 :",
+     [
+      "2",
+      "1",
+      "5"
+     ],
+     0,
+     "⁦100 = 7 × 14 + 2⁩."
+    ],
+    [
+     "Quel entier est divisible par 9 ?",
+     [
+      "27",
+      "28",
+      "29"
+     ],
+     0,
+     "⁦27 = 9 × 3⁩."
+    ]
+   ],
+   [
+    "Montre que 2ⁿ + 2ⁿ⁺¹ est divisible par 3 pour tout entier naturel n (indice : factoriser).",
+    "2ⁿ(1 + 2) = 3 × 2ⁿ, multiple de 3. Barème : factorisation (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Dénombrement et loi binomiale",
+  "d": "Combinaisons, arrangements et loi binomiale.",
+  "lessons": [
+   [
+    "Dénombrer",
+    "Le nombre de façons de choisir k éléments parmi n sans ordre est C(n, k) = n! ÷ (k! (n − k)!). Exemple : C(5, 2) = ⁦5 × 4 ÷ 2 = 10⁩. Un arrangement tient compte de l'ordre.",
+    [
+     [
+      "C(5, 2) =",
+      [
+       "10",
+       "20",
+       "5"
+      ],
+      0,
+      "⁦5 × 4 ÷ 2⁩."
+     ],
+     [
+      "Choisir 2 élèves parmi 6 sans ordre :",
+      [
+       "15",
+       "30",
+       "12"
+      ],
+      0,
+      "⁦6 × 5 ÷ 2⁩."
+     ]
+    ]
+   ],
+   [
+    "Loi binomiale",
+    "Si on répète n fois, de manière indépendante, une épreuve de Bernoulli de succès p, le nombre de succès suit B(n, p) : P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ. Espérance E(X) = n p.",
+    [
+     [
+      "E(X) pour B(10 ; 0,3) :",
+      [
+       "3",
+       "7",
+       "0,3"
+      ],
+      0,
+      "⁦10 × 0,3⁩."
+     ],
+     [
+      "Une pièce lancée 4 fois, P(2 faces) =",
+      [
+       "6/16",
+       "2/16",
+       "4/16"
+      ],
+      0,
+      "⁦C(4,2)/16 = 6/16⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Probabilités",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "C(4, 1) =",
+     [
+      "4",
+      "1",
+      "6"
+     ],
+     0,
+     "n."
+    ],
+    [
+     "La loi binomiale suppose des épreuves :",
+     [
+      "Indépendantes",
+      "Dépendantes",
+      "Impossibles"
+     ],
+     0,
+     "indépendance."
+    ]
+   ],
+   [
+    "On lance 3 fois un dé équilibré. Calcule la probabilité d'obtenir exactement deux six.",
+    "P = C(3,2) (1/6)² (5/6) = 15/216. Barème : modèle (2), calcul (4)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Les oscillations électriques libres : circuit LC",
+  "d": "Dipôle LC et période propre.",
+  "lessons": [
+   [
+    "Le circuit LC",
+    "Un condensateur chargé relié à une bobine donne des oscillations électriques : l'énergie passe du condensateur à la bobine et inversement. La période propre est T₀ = 2π √(L C).",
+    [
+     [
+      "T₀ dépend de :",
+      [
+       "L et C",
+       "R seulement",
+       "La tension seule"
+      ],
+      0,
+      "formule."
+     ],
+     [
+      "Dans un circuit LC idéal l'énergie :",
+      [
+       "Se conserve",
+       "Disparaît",
+       "Augmente"
+      ],
+      0,
+      "pas de résistance."
+     ]
+    ]
+   ],
+   [
+    "Calcul de la période",
+    "Pour L = 0,1 H et C = 10 μF : T₀ = 2π √(0,1 × 10⁻⁵) ≈ 6,3 ms. Si on double C, T₀ est multipliée par √2.",
+    [
+     [
+      "Si C double, T₀ :",
+      [
+       "Est multipliée par √2",
+       "Est doublée",
+       "Est divisée par 2"
+      ],
+      0,
+      "T ∝ √C."
+     ],
+     [
+      "T₀ s'exprime en :",
+      [
+       "Secondes",
+       "Henrys",
+       "Farads"
+      ],
+      0,
+      "période."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Oscillations",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Avec une résistance, les oscillations deviennent :",
+     [
+      "Amorties",
+      "Plus grandes",
+      "Constantes"
+     ],
+     0,
+     "perte d'énergie."
+    ],
+    [
+     "L'énergie électrique du condensateur :",
+     [
+      "Q² ÷ 2C",
+      "L I²",
+      "R I"
+     ],
+     0,
+     "formule."
+    ]
+   ],
+   [
+    "Calcule T₀ pour L = 50 mH et C = 2 μF, puis la fréquence.",
+    "T₀ = 2π √(5×10⁻² × 2×10⁻⁶) ≈ 2 ms, f ≈ 500 Hz. Barème : conversion (2), T₀ (2), f (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les enzymes et la catalyse biologique",
+  "d": "Action et spécificité des enzymes.",
+  "lessons": [
+   [
+    "Qu'est-ce qu'une enzyme ?",
+    "Une enzyme est une protéine qui accélère une réaction chimique sans être consommée. Elle est spécifique d'un substrat grâce à son site actif. Exemple : l'amylase digère l'amidon.",
+    [
+     [
+      "Une enzyme est :",
+      [
+       "Un catalyseur biologique",
+       "Un sucre",
+       "Une vitamine"
+      ],
+      0,
+      "accélère."
+     ],
+     [
+      "L'amylase digère :",
+      [
+       "L'amidon",
+       "Les protéines",
+       "Les lipides"
+      ],
+      0,
+      "spécificité."
+     ]
+    ]
+   ],
+   [
+    "Conditions d'action",
+    "L'activité enzymatique dépend de la température et du pH : elle est maximale à un optimum, et la chaleur excessive dénature l'enzyme. La spécificité tient à la complémentarité entre site actif et substrat.",
+    [
+     [
+      "Une température trop élevée :",
+      [
+       "Dénature l'enzyme",
+       "L'active toujours",
+       "Ne change rien"
+      ],
+      0,
+      "perte de structure."
+     ],
+     [
+      "Le site actif est :",
+      [
+       "Complémentaire du substrat",
+       "Identique à tous les substrats",
+       "Absent"
+      ],
+      0,
+      "clé-serrure."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Enzymes",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "À l'optimum, l'activité est :",
+     [
+      "Maximale",
+      "Nulle",
+      "Négative"
+     ],
+     0,
+     "optimum."
+    ],
+    [
+     "La pepsine agit dans :",
+     [
+      "L'estomac",
+      "La bouche",
+      "Le sang"
+     ],
+     0,
+     "pH acide."
+    ]
+   ],
+   [
+    "Décris une expérience montrant l'effet de la température sur l'amylase.",
+    "Tubes d'amidon + amylase à plusieurs températures, test à l'iode. Barème : protocole (3), résultats (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Le génie génétique et ses applications",
+  "d": "Transgenèse, OGM et enjeux éthiques.",
+  "lessons": [
+   [
+    "Les techniques",
+    "Le génie génétique permet de transférer un gène d'une espèce à une autre (transgenèse). On utilise des enzymes de restriction pour couper l'ADN et des vecteurs pour introduire le gène. Exemple : insuline humaine produite par des bactéries.",
+    [
+     [
+      "La transgenèse consiste à :",
+      [
+       "Transférer un gène",
+       "Détruire l'ADN",
+       "Fabriquer du sucre"
+      ],
+      0,
+      "génie génétique."
+     ],
+     [
+      "L'insuline produite par bactéries :",
+      [
+       "Application du génie génétique",
+       "Phénomène naturel",
+       "Erreur"
+      ],
+      0,
+      "biotechnologie."
+     ]
+    ]
+   ],
+   [
+    "Enjeux",
+    "Les OGM peuvent augmenter les rendements ou la résistance aux maladies mais soulèvent des questions de sécurité alimentaire, de biodiversité et d'éthique. La loi encadre leur usage.",
+    [
+     [
+      "Un enjeu des OGM :",
+      [
+       "Risques et bénéfices à évaluer",
+       "Aucun enjeu",
+       "Interdiction naturelle"
+      ],
+      0,
+      "débat."
+     ],
+     [
+      "Les enzymes de restriction :",
+      [
+       "Coupent l'ADN",
+       "Fabriquent l'ADN",
+       "Digèrent l'amidon"
+      ],
+      0,
+      "outils."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Biotechnologies",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un OGM est un organisme :",
+     [
+      "Génétiquement modifié",
+      "Non vivant",
+      "Toujours dangereux"
+     ],
+     0,
+     "définition."
+    ],
+    [
+     "Pour décider de l'usage d'un OGM on doit :",
+     [
+      "Évaluer risques et bénéfices",
+      "Ignorer la science",
+      "Interdire tout"
+     ],
+     0,
+     "démarche."
+    ]
+   ],
+   [
+    "Présente un avantage et un risque possibles d'une plante transgénique.",
+    "Avantage : résistance aux insectes. Risque : effets sur la biodiversité. Barème : avantage (3), risque (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "La cinétique chimique",
+  "d": "Vitesse de réaction et facteurs cinétiques.",
+  "lessons": [
+   [
+    "Vitesse de réaction",
+    "La vitesse de réaction mesure la variation de la quantité de produit (ou de réactif) par unité de temps. Elle diminue au cours du temps car les réactifs se consomment.",
+    [
+     [
+      "La vitesse d'une réaction diminue car :",
+      [
+       "Les réactifs se consomment",
+       "Le temps passe seul",
+       "La masse change"
+      ],
+      0,
+      "concentration."
+     ],
+     [
+      "Elle se mesure en :",
+      [
+       "mol par seconde (ou mol/L/s)",
+       "Kg",
+       "Volts"
+      ],
+      0,
+      "quantité/temps."
+     ]
+    ]
+   ],
+   [
+    "Facteurs cinétiques",
+    "La concentration, la température et un catalyseur augmentent la vitesse. Un catalyseur accélère sans être consommé et sans modifier l'état final.",
+    [
+     [
+      "Augmenter la température :",
+      [
+       "Accélère la réaction",
+       "Ralentit toujours",
+       "N'a aucun effet"
+      ],
+      0,
+      "agitation."
+     ],
+     [
+      "Un catalyseur :",
+      [
+       "Accélère sans être consommé",
+       "Est consommé",
+       "Change le produit"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Cinétique",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour ralentir une réaction on peut :",
+     [
+      "Refroidir",
+      "Chauffer",
+      "Concentrer"
+     ],
+     0,
+     "baisser la température."
+    ],
+    [
+     "Les enzymes sont des :",
+     [
+      "Catalyseurs biologiques",
+      "Réactifs",
+      "Produits"
+     ],
+     0,
+     "catalyse."
+    ]
+   ],
+   [
+    "Cite trois moyens d'accélérer la dissolution d'un comprimé effervescent dans l'eau et explique.",
+    "Température, broyage, agitation. Barème : moyens (3), explications (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "La résistance des matériaux : traction simple",
+  "d": "Contrainte, allongement et coefficient de sécurité.",
+  "lessons": [
+   [
+    "Contrainte normale",
+    "Une poutre soumise à une traction F subit une contrainte σ = F ÷ S (S : section). Elle s'exprime en MPa (N/mm²). Exemple : F = 10 000 N, S = 100 mm² : σ = 100 MPa.",
+    [
+     [
+      "σ =",
+      [
+       "F ÷ S",
+       "F × S",
+       "S ÷ F"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "F = 10 000 N, S = 100 mm² : σ =",
+      [
+       "100 MPa",
+       "10 MPa",
+       "1 000 MPa"
+      ],
+      0,
+      "⁦10 000 ÷ 100⁩."
+     ]
+    ]
+   ],
+   [
+    "Condition de résistance",
+    "On vérifie que σ ≤ Rpe ÷ s où Rpe est la limite élastique et s le coefficient de sécurité (souvent 2 à 4). Si la condition n'est pas respectée on augmente la section ou on change de matériau.",
+    [
+     [
+      "Si σ dépasse la limite admissible :",
+      [
+       "On augmente la section",
+       "On diminue la section",
+       "On ignore"
+      ],
+      0,
+      "sécurité."
+     ],
+     [
+      "Le coefficient de sécurité sert à :",
+      [
+       "Garder une marge",
+       "Réduire le prix",
+       "Colorer"
+      ],
+      0,
+      "incertitudes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "RDM",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Rpe = 240 MPa, s = 3 : limite admissible :",
+     [
+      "80 MPa",
+      "720 MPa",
+      "240 MPa"
+     ],
+     0,
+     "⁦240 ÷ 3⁩."
+    ],
+    [
+     "Unité de contrainte :",
+     [
+      "MPa",
+      "m/s",
+      "J"
+     ],
+     0,
+     "pression."
+    ]
+   ],
+   [
+    "Un tirant de section 200 mm² supporte 20 kN. Calcule σ et vérifie avec Rpe = 250 MPa et s = 2.",
+    "σ = 100 MPa ≤ 125 MPa donc OK. Barème : σ (3), vérification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "L'amplificateur opérationnel",
+  "d": "Montages de base à AOP idéal.",
+  "lessons": [
+   [
+    "L'AOP idéal",
+    "Un amplificateur opérationnel possède une entrée inverseuse (−), une entrée non inverseuse (+) et une sortie. En régime linéaire, la tension différentielle est nulle : V₊ = V₋ et les courants d'entrée sont nuls.",
+    [
+     [
+      "En régime linéaire :",
+      [
+       "V₊ = V₋",
+       "V₊ = 2 V₋",
+       "V₊ = 0 toujours"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "Le courant d'entrée de l'AOP idéal est :",
+      [
+       "Nul",
+       "Infini",
+       "Constant non nul"
+      ],
+      0,
+      "impédance infinie."
+     ]
+    ]
+   ],
+   [
+    "Montage amplificateur",
+    "Montage inverseur : Vs = −(R₂ ÷ R₁) Ve. Montage non inverseur : Vs = (1 + R₂ ÷ R₁) Ve. Exemple : R₁ = 1 kΩ, R₂ = 10 kΩ, inverseur : gain = −10.",
+    [
+     [
+      "Gain de l'inverseur R₁ = 1 kΩ, R₂ = 10 kΩ :",
+      [
+       "−10",
+       "10",
+       "11"
+      ],
+      0,
+      "⁦−R₂/R₁⁩."
+     ],
+     [
+      "Le non inverseur a un gain :",
+      [
+       "Supérieur ou égal à 1",
+       "Négatif",
+       "Nul"
+      ],
+      0,
+      "1 + R₂/R₁."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "AOP",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Ve = 0,5 V, gain −4 : Vs =",
+     [
+      "−2 V",
+      "2 V",
+      "−4 V"
+     ],
+     0,
+     "⁦−4 × 0,5⁩."
+    ],
+    [
+     "Un AOP en saturation :",
+     [
+      "Sortie bloquée près de l'alimentation",
+      "Linéaire",
+      "Éteint"
+     ],
+     0,
+     "limites."
+    ]
+   ],
+   [
+    "Calcule Vs pour un non-inverseur avec R₁ = 2 kΩ, R₂ = 6 kΩ et Ve = 1 V.",
+    "Gain = 4 donc Vs = 4 V. Barème : gain (3), Vs (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Les automates programmables industriels",
+  "d": "Structure d'un API et programmation en Ladder.",
+  "lessons": [
+   [
+    "L'automate",
+    "Un API (automate programmable industriel) comporte une unité centrale, des entrées (capteurs, boutons), des sorties (préactionneurs, voyants) et une alimentation. Il exécute en boucle : lecture des entrées, traitement, mise à jour des sorties.",
+    [
+     [
+      "Le cycle d'un API commence par :",
+      [
+       "Lecture des entrées",
+       "Écriture des sorties",
+       "Arrêt"
+      ],
+      0,
+      "cycle."
+     ],
+     [
+      "Les entrées proviennent de :",
+      [
+       "Capteurs et boutons",
+       "Moteurs",
+       "Voyants"
+      ],
+      0,
+      "acquisition."
+     ]
+    ]
+   ],
+   [
+    "Langage Ladder",
+    "Le langage Ladder (à contacts) représente le programme avec des contacts et des bobines. Un contact en série réalise un ET, en parallèle un OU. Exemple : bobine M = (I0.0 ET I0.1) OU I0.2.",
+    [
+     [
+      "Deux contacts en série réalisent :",
+      [
+       "ET",
+       "OU",
+       "NON"
+      ],
+      0,
+      "série."
+     ],
+     [
+      "Deux contacts en parallèle réalisent :",
+      [
+       "OU",
+       "ET",
+       "XOR"
+      ],
+      0,
+      "parallèle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "API",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La bobine représente :",
+     [
+      "Une sortie",
+      "Une entrée",
+      "Un capteur"
+     ],
+     0,
+     "action."
+    ],
+    [
+     "Un voyant est branché sur :",
+     [
+      "Une sortie",
+      "Une entrée",
+      "L'alimentation seule"
+     ],
+     0,
+     "indication."
+    ]
+   ],
+   [
+    "Écris l'équation et le schéma Ladder d'une pompe qui démarre si bouton Marche ET niveau bas, avec arrêt par bouton Arrêt.",
+    "Pompe = (Marche OU Pompe) ET NON Arrêt ET Niveau_bas. Barème : équation (3), logique (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Les fluctuations économiques et le chômage",
+  "d": "Cycles, conjoncture et politique conjoncturelle.",
+  "lessons": [
+   [
+    "Le cycle économique",
+    "Une économie alterne phases d'expansion (croissance forte, emploi), de ralentissement et de récession (baisse du PIB, chômage). Le PIB mesure la production annuelle du pays.",
+    [
+     [
+      "Une récession est :",
+      [
+       "Une baisse du PIB",
+       "Une hausse durable de l'emploi",
+       "Une baisse des prix"
+      ],
+      0,
+      "phase basse."
+     ],
+     [
+      "Le PIB mesure :",
+      [
+       "La production annuelle",
+       "La population",
+       "Les prix"
+      ],
+      0,
+      "indicateur."
+     ]
+    ]
+   ],
+   [
+    "Politiques conjoncturelles",
+    "Pour lutter contre la récession l'État peut relancer l'activité (hausse des dépenses publiques, baisse des impôts), et la banque centrale peut baisser les taux d'intérêt. En cas d'inflation forte, on mène une politique de rigueur.",
+    [
+     [
+      "Pour relancer l'économie :",
+      [
+       "Hausse des dépenses publiques",
+       "Hausse des impôts",
+       "Fermeture des entreprises"
+      ],
+      0,
+      "keynésien."
+     ],
+     [
+      "Baisser les taux d'intérêt :",
+      [
+       "Stimule le crédit",
+       "Réduit le crédit",
+       "Supprime l'inflation seul"
+      ],
+      0,
+      "monnaie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Conjoncture",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un PIB qui passe de 100 à 103 : croissance :",
+     [
+      "3 %",
+      "103 %",
+      "0,3 %"
+     ],
+     0,
+     "⁦3 ÷ 100⁩."
+    ],
+    [
+     "Une politique de rigueur vise à :",
+     [
+      "Réduire l'inflation et le déficit",
+      "Augmenter les prix",
+      "Créer des emplois publics"
+     ],
+     0,
+     "stabilisation."
+    ]
+   ],
+   [
+    "Explique comment une baisse des impôts peut relancer la croissance et un risque associé.",
+    "Hausse du revenu disponible donc de la consommation ; risque : déficit public. Barème : mécanisme (4), risque (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "L'évaluation d'un investissement : VAN et délai de récupération",
+  "d": "Choisir entre projets d'investissement.",
+  "lessons": [
+   [
+    "Flux et actualisation",
+    "Un investissement dépense I aujourd'hui pour obtenir des flux futurs. On actualise : valeur actuelle = flux ÷ (1 + t)ⁿ. Exemple : 1 100 dans 1 an avec t = 10 % vaut aujourd'hui ⁦1 100 ÷ 1,1 = 1 000⁩.",
+    [
+     [
+      "1 100 dans 1 an, t = 10 % : valeur actuelle :",
+      [
+       "1 000",
+       "990",
+       "1 210"
+      ],
+      0,
+      "actualisation."
+     ],
+     [
+      "Actualiser sert à :",
+      [
+       "Comparer des flux à des dates différentes",
+       "Augmenter les flux",
+       "Payer l'impôt"
+      ],
+      0,
+      "valeur du temps."
+     ]
+    ]
+   ],
+   [
+    "VAN et délai",
+    "VAN = somme des flux actualisés − investissement initial. Si VAN > 0 le projet est rentable. Le délai de récupération est la durée pour récupérer l'investissement.",
+    [
+     [
+      "VAN > 0 signifie :",
+      [
+       "Projet rentable",
+       "Projet perdant",
+       "Aucune information"
+      ],
+      0,
+      "critère."
+     ],
+     [
+      "Le délai de récupération :",
+      [
+       "Durée de remboursement de l'investissement",
+       "Durée de vie du produit",
+       "Taux d'impôt"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Investir",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "I = 1 000 ; flux actualisés = 1 150 : VAN =",
+     [
+      "150",
+      "−150",
+      "2 150"
+     ],
+     0,
+     "⁦1 150 − 1 000⁩."
+    ],
+    [
+     "Entre deux projets, on choisit :",
+     [
+      "La VAN la plus élevée",
+      "La plus faible",
+      "Au hasard"
+     ],
+     0,
+     "rentabilité."
+    ]
+   ],
+   [
+    "Un projet coûte 5 000 et rapporte 3 000 chaque année pendant 2 ans (t = 10 %). Calcule la VAN approximative et conclus.",
+    "VA = 3 000/1,1 + 3 000/1,21 ≈ 2 727 + 2 479 = 5 206 ; VAN ≈ 206 > 0, rentable. Barème : actualisation (3), VAN (2), conclusion (1)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les arbres binaires",
+  "d": "Arbres, parcours et recherche.",
+  "lessons": [
+   [
+    "Arbres binaires",
+    "Un arbre binaire est formé de nœuds ayant au plus deux fils : gauche et droit. Le nœud sans parent est la racine, un nœud sans fils est une feuille. La hauteur est la longueur du plus long chemin racine-feuille.",
+    [
+     [
+      "Un nœud sans fils est :",
+      [
+       "Une feuille",
+       "La racine",
+       "Un parent"
+      ],
+      0,
+      "extrémité."
+     ],
+     [
+      "Un arbre binaire a, par nœud, au plus :",
+      [
+       "2 fils",
+       "3 fils",
+       "1 fils"
+      ],
+      0,
+      "binaire."
+     ]
+    ]
+   ],
+   [
+    "Parcours",
+    "Parcours préfixe : racine, gauche, droite. Infixe : gauche, racine, droite. Postfixe : gauche, droite, racine. Dans un arbre binaire de recherche, l'infixe donne les valeurs triées.",
+    [
+     [
+      "Le parcours infixe d'un ABR donne :",
+      [
+       "Les valeurs triées",
+       "Les valeurs aléatoires",
+       "Aucune valeur"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "Le préfixe commence par :",
+      [
+       "La racine",
+       "Une feuille",
+       "Le fils droit"
+      ],
+      0,
+      "racine d'abord."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Arbres",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Arbre à 7 nœuds complet : hauteur :",
+     [
+      "2",
+      "3",
+      "7"
+     ],
+     0,
+     "1+2+4 nœuds."
+    ],
+    [
+     "Dans un ABR, le fils gauche est :",
+     [
+      "Plus petit que le parent",
+      "Plus grand",
+      "Égal"
+     ],
+     0,
+     "règle."
+    ]
+   ],
+   [
+    "Construis l'ABR obtenu en insérant 8, 3, 10, 1, 6 et donne son parcours infixe.",
+    "Racine 8 ; 3 à gauche (1 et 6) ; 10 à droite. Infixe : 1, 3, 6, 8, 10. Barème : arbre (3), infixe (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "La programmation orientée objet",
+  "d": "Classes, objets, attributs et méthodes.",
+  "lessons": [
+   [
+    "Classe et objet",
+    "Une classe est un modèle qui décrit les attributs (données) et les méthodes (fonctions) d'un type d'objet. Un objet est une instance de la classe. Exemple : class Eleve avec nom et moyenne.",
+    [
+     [
+      "Une classe est :",
+      [
+       "Un modèle d'objets",
+       "Un objet unique",
+       "Un fichier texte"
+      ],
+      0,
+      "modèle."
+     ],
+     [
+      "Un objet est :",
+      [
+       "Une instance d'une classe",
+       "Une variable de type int",
+       "Une boucle"
+      ],
+      0,
+      "instance."
+     ]
+    ]
+   ],
+   [
+    "Encapsulation et héritage",
+    "L'encapsulation protège les données en passant par des méthodes. L'héritage permet de créer une classe fille qui reprend les attributs et méthodes de la classe mère et en ajoute. Exemple : Etudiant hérite de Personne.",
+    [
+     [
+      "L'héritage permet de :",
+      [
+       "Réutiliser le code d'une classe mère",
+       "Supprimer la classe mère",
+       "Éviter les méthodes"
+      ],
+      0,
+      "extension."
+     ],
+     [
+      "L'encapsulation :",
+      [
+       "Protège les données",
+       "Détruit les objets",
+       "Rend tout public"
+      ],
+      0,
+      "sécurité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "POO",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une méthode est :",
+     [
+      "Une fonction de la classe",
+      "Un attribut",
+      "Une variable globale"
+     ],
+     0,
+     "comportement."
+    ],
+    [
+     "self désigne :",
+     [
+      "L'objet courant",
+      "La classe mère",
+      "Un module"
+     ],
+     0,
+     "Python."
+    ]
+   ],
+   [
+    "Écris une classe Python Rectangle avec longueur, largeur et une méthode aire().",
+    "def __init__(self, l, w) ; def aire(self): return self.l * self.w. Barème : constructeur (3), méthode (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "f": "letters",
+  "g": "ar",
+  "t": "المسرح: عناصر النص المسرحي وتحليله",
+  "d": "الحوار والصراع والشخصيات والإخراج في المسرحية.",
+  "lessons": [
+   [
+    "عناصر المسرحية",
+    "تقوم المسرحية على: الشخصيات، والحوار (ديالوغ) والمناجاة (مونولوغ)، والصراع الذي يدفع الأحداث، والعقدة والحل، والإرشادات المسرحية التي ترشد إلى الأداء والديكور.",
+    [
+     [
+      "المناجاة هي:",
+      [
+       "كلام الشخصية مع نفسها",
+       "حوار بين شخصين",
+       "ترجمة"
+      ],
+      0,
+      "مونولوغ."
+     ],
+     [
+      "الإرشادات المسرحية تحدد:",
+      [
+       "الأداء والديكور",
+       "اسم الناشر",
+       "الطباعة"
+      ],
+      0,
+      "تعليمات."
+     ]
+    ]
+   ],
+   [
+    "الصراع والبناء",
+    "يتطور الصراع من العرض إلى العقدة فالذروة ثم الحل. وقد يكون الصراع داخليًا في نفس الشخصية أو خارجيًا مع غيرها. ومن أعلام المسرح العربي توفيق الحكيم وسعد الله ونوس.",
+    [
+     [
+      "ذروة المسرحية هي:",
+      [
+       "أشد لحظات الصراع",
+       "البداية",
+       "الخاتمة فقط"
+      ],
+      0,
+      "قمة التوتر."
+     ],
+     [
+      "من كتّاب المسرح العربي:",
+      [
+       "توفيق الحكيم",
+       "امرؤ القيس",
+       "المتنبي"
+      ],
+      0,
+      "رائد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المسرح",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الصراع الداخلي يكون:",
+     [
+      "في نفس الشخصية",
+      "بين دولتين",
+      "بين كتابين"
+     ],
+     0,
+     "نفسي."
+    ],
+    [
+     "الحوار يكشف:",
+     [
+      "الشخصيات وأفكارها",
+      "الطباعة",
+      "الورق"
+     ],
+     0,
+     "وسيلة التعبير."
+    ]
+   ],
+   [
+    "حلل مشهدًا مسرحيًا مبينًا الشخصيات والصراع والإرشادات.",
+    "تعيين الشخصيات، نوع الصراع، دور الإرشادات. التنقيط: الشخصيات (2)، الصراع (2)، الإرشادات (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "f": "letters",
+  "g": "fr",
+  "t": "Le roman : analyser un incipit et un dénouement",
+  "d": "Étudier l'ouverture et la fin d'un roman.",
+  "lessons": [
+   [
+    "L'incipit",
+    "L'incipit est le début du roman. Il présente le cadre (lieu, époque), les personnages, le narrateur et le ton, et doit accrocher le lecteur. On étudie le pacte de lecture qu'il propose.",
+    [
+     [
+      "L'incipit est :",
+      [
+       "Le début du roman",
+       "La fin",
+       "Le titre seulement"
+      ],
+      0,
+      "ouverture."
+     ],
+     [
+      "Il doit :",
+      [
+       "Accrocher le lecteur",
+       "Décourager",
+       "Résumer toute l'intrigue"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ],
+   [
+    "Le dénouement",
+    "Le dénouement clôt l'intrigue : fin heureuse, tragique ou ouverte. Il répond aux questions posées et donne sens à l'histoire. Une fin ouverte laisse le lecteur interpréter.",
+    [
+     [
+      "Une fin ouverte :",
+      [
+       "Laisse place à l'interprétation",
+       "Explique tout",
+       "N'existe pas"
+      ],
+      0,
+      "ambiguïté."
+     ],
+     [
+      "Le dénouement :",
+      [
+       "Clôt l'intrigue",
+       "Ouvre le roman",
+       "Décrit un décor"
+      ],
+      0,
+      "conclusion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Le roman",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le pacte de lecture est :",
+     [
+      "Ce que le début promet au lecteur",
+      "Un contrat d'édition",
+      "Une dédicace"
+     ],
+     0,
+     "attente."
+    ],
+    [
+     "Pour analyser une fin on regarde :",
+     [
+      "Le sens et le ton",
+      "Le prix du livre",
+      "La couverture"
+     ],
+     0,
+     "interprétation."
+    ]
+   ],
+   [
+    "Analyse en dix lignes l'incipit d'un roman que tu connais.",
+    "Barème : cadre et personnages (2), narrateur et ton (2), accroche (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "f": "letters",
+  "g": "en",
+  "t": "Literary movements and writers",
+  "d": "Romanticism, Realism and Modernism.",
+  "lessons": [
+   [
+    "Romanticism and Realism",
+    "Romanticism (early 19th century) values emotion, nature and imagination (Wordsworth, Byron). Realism shows everyday life with accuracy (Dickens, George Eliot) and social criticism.",
+    [
+     [
+      "Romanticism values:",
+      [
+       "Emotion and nature",
+       "Only logic",
+       "Machines"
+      ],
+      0,
+      "feeling."
+     ],
+     [
+      "Dickens is associated with:",
+      [
+       "Realism and social criticism",
+       "Romantic poetry",
+       "Science fiction"
+      ],
+      0,
+      "Victorian novel."
+     ]
+    ]
+   ],
+   [
+    "Modernism",
+    "Modernism (early 20th century) breaks with tradition: stream of consciousness, fragmented structure and experimentation (Virginia Woolf, James Joyce, T. S. Eliot).",
+    [
+     [
+      "Stream of consciousness shows:",
+      [
+       "A character's flow of thoughts",
+       "A clear timeline only",
+       "A summary"
+      ],
+      0,
+      "technique."
+     ],
+     [
+      "Virginia Woolf is a:",
+      [
+       "Modernist writer",
+       "Romantic poet",
+       "Playwright of the 1500s"
+      ],
+      0,
+      "Mrs Dalloway."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Literature",
+   "Answer using the lesson.",
+   [
+    [
+     "Realism focuses on:",
+     [
+      "Everyday life",
+      "Fairy tales",
+      "Magic"
+     ],
+     0,
+     "accuracy."
+    ],
+    [
+     "Modernist texts often have a:",
+     [
+      "Fragmented structure",
+      "Simple chronology",
+      "No narrator"
+     ],
+     0,
+     "experiment."
+    ]
+   ],
+   [
+    "Compare Romanticism and Realism in a short paragraph with one example each.",
+    "Marks: Romanticism (2), Realism (2), comparison (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "الفن والجمال",
+  "d": "ماهية الجمال ودور الفن في حياة الإنسان.",
+  "lessons": [
+   [
+    "ما الجمال؟",
+    "اختلف الفلاسفة في الجمال: هل هو صفة موضوعية في الشيء (التناسق والنظام) أم حكم ذاتي يختلف باختلاف الأذواق؟ رأى كانط أن الحكم الجمالي ذاتي لكنه يطلب موافقة الجميع.",
+    [
+     [
+      "اختلف الفلاسفة في الجمال بين:",
+      [
+       "الموضوعية والذاتية",
+       "الشكل والقلم",
+       "الرقم والحرف"
+      ],
+      0,
+      "إشكال."
+     ],
+     [
+      "الحكم الجمالي عند كانط:",
+      [
+       "ذاتي ويطلب الاتفاق",
+       "علمي بحت",
+       "عشوائي"
+      ],
+      0,
+      "حكم الذوق."
+     ]
+    ]
+   ],
+   [
+    "وظائف الفن",
+    "للفن وظائف: التعبير عن المشاعر، والمتعة الجمالية، والتربية، والنقد الاجتماعي، وحفظ الذاكرة. ويرى أرسطو أن الفن محاكاة تطهّر النفس.",
+    [
+     [
+      "من وظائف الفن:",
+      [
+       "التعبير والتربية",
+       "التخويف فقط",
+       "الإلهاء المطلق"
+      ],
+      0,
+      "أبعاد."
+     ],
+     [
+      "المحاكاة عند أرسطو:",
+      [
+       "تمثيل الواقع فنيًا",
+       "نقل حرفي",
+       "تعطيل الخيال"
+      ],
+      0,
+      "الفن يحاكي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الفن",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الذوق:",
+     [
+      "يتأثر بالثقافة",
+      "ثابت عند الجميع",
+      "لا وجود له"
+     ],
+     0,
+     "نسبي."
+    ],
+    [
+     "الفن يمكن أن:",
+     [
+      "يوقظ الوعي",
+      "يمنع التفكير",
+      "يلغي القيم"
+     ],
+     0,
+     "دوره."
+    ]
+   ],
+   [
+    "ناقش: هل الجمال ذاتي أم موضوعي؟",
+    "عرض الموقفين وحجة لكل منهما ثم رأي معلل. التنقيط: الموقفان (3)، الحجج (2)، الرأي (1)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "الفكر العربي الحديث والنهضة",
+  "d": "رواد النهضة العربية وإصلاحاتهم.",
+  "lessons": [
+   [
+    "رواد النهضة",
+    "مع القرن التاسع عشر تأثر العالم العربي بالاحتكاك مع أوروبا فبرزت دعوات للإصلاح: رفاعة الطهطاوي ومحمد عبده وخير الدين التونسي. دعوا إلى التعليم والدستور وتحديث الدولة.",
+    [
+     [
+      "من رواد الإصلاح في تونس:",
+      [
+       "خير الدين التونسي",
+       "حنبعل",
+       "عقبة"
+      ],
+      0,
+      "وزير مصلح."
+     ],
+     [
+      "دعا المصلحون إلى:",
+      [
+       "التعليم والدستور",
+       "الجهل",
+       "الانغلاق"
+      ],
+      0,
+      "نهضة."
+     ]
+    ]
+   ],
+   [
+    "أثرها",
+    "أثّرت النهضة في الصحافة والتعليم والمسرح والترجمة، وفي تأسيس مدارس حديثة كالصادقية بتونس، وساهمت في الفكر الوطني والتحرري.",
+    [
+     [
+      "المدرسة الصادقية تأسست في:",
+      [
+       "تونس",
+       "القاهرة",
+       "دمشق"
+      ],
+      0,
+      "قرن 19."
+     ],
+     [
+      "من ميادين النهضة:",
+      [
+       "الصحافة والترجمة",
+       "الحروب فقط",
+       "الصيد فقط"
+      ],
+      0,
+      "ثقافة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "النهضة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الطهطاوي ارتبط بـ:",
+     [
+      "الترجمة والتعليم",
+      "النفط",
+      "الصناعة الثقيلة"
+     ],
+     0,
+     "بعثة باريس."
+    ],
+    [
+     "الغاية من الإصلاح:",
+     [
+      "تحديث المجتمع",
+      "إلغاء الهوية",
+      "الانعزال"
+     ],
+     0,
+     "نهضة."
+    ]
+   ],
+   [
+    "اذكر مصلحين اثنين وإسهامهما في النهضة.",
+    "خير الدين التونسي (إصلاح الدولة والتعليم)، الطهطاوي (الترجمة). التنقيط: المصلحان (2)، الإسهامان (4)."
+   ]
+  ]
  }
 ]
