@@ -64341,5 +64341,1370 @@
     "Quiero pan y leche. ¿Cuánto es ? Gracias. Barème : dialogue (4), politesse (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "b9",
+  "g": "ar",
+  "t": "الجملة الشرطية وإعراب فعل الشرط وجوابه",
+  "d": "أدوات الشرط الجازمة وغير الجازمة.",
+  "lessons": [
+   [
+    "أدوات الشرط",
+    "أدوات الشرط الجازمة: إن، من، ما، مهما، متى، أينما. وغير الجازمة: إذا، لو، لولا. نقول: من يجتهد ينجح. فعل الشرط «يجتهد» وجوابه «ينجح» مجزومان.",
+    [
+     [
+      "أداة شرط جازمة:",
+      [
+       "من",
+       "إذا",
+       "لو"
+      ],
+      0,
+      "تجزم فعلين."
+     ],
+     [
+      "«إن تدرس تنجح» جواب الشرط:",
+      [
+       "تنجح",
+       "تدرس",
+       "إن"
+      ],
+      0,
+      "الفعل الثاني."
+     ]
+    ]
+   ],
+   [
+    "الإعراب",
+    "يُجزم فعلا الشرط والجواب إذا كانا مضارعين. وعلامة الجزم السكون أو حذف النون أو حذف حرف العلة. ونربط الجواب بالفاء إن لم يصلح أن يكون شرطًا.",
+    [
+     [
+      "علامة جزم «تجتهد»:",
+      [
+       "السكون",
+       "الضمة",
+       "الفتحة"
+      ],
+      0,
+      "مضارع صحيح."
+     ],
+     [
+      "نربط الجواب بالفاء إذا كان:",
+      [
+       "جملة اسمية",
+       "فعلًا مضارعًا",
+       "فعلًا مجزومًا"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«مهما تفعل تجد» أداة الشرط:",
+     [
+      "مهما",
+      "تجد",
+      "تفعل"
+     ],
+     0,
+     "تحديد."
+    ],
+    [
+     "«إذا» أداة شرط:",
+     [
+      "غير جازمة",
+      "جازمة",
+      "ناهية"
+     ],
+     0,
+     "قاعدة."
+    ]
+   ],
+   [
+    "اكتب جملتين شرطيتين: إحداهما بـ«من» والأخرى بـ«إذا»، وحدد فعل الشرط وجوابه.",
+    "جملتان صحيحتان مع التحديد. التنقيط: كل جملة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b9",
+  "g": "fr",
+  "t": "La phrase complexe : juxtaposition, coordination et subordination",
+  "d": "Reconnaître les propositions et leurs liens.",
+  "lessons": [
+   [
+    "Les propositions",
+    "Une phrase simple a un seul verbe conjugué ; une phrase complexe en a plusieurs. Les propositions sont juxtaposées (virgule), coordonnées (mais, ou, et, donc, or, ni, car) ou subordonnées (qui, que, quand, parce que).",
+    [
+     [
+      "Je viens, je vois, je pars : propositions :",
+      [
+       "juxtaposées",
+       "coordonnées",
+       "subordonnées"
+      ],
+      0,
+      "virgules."
+     ],
+     [
+      "« Il pleut mais je sors » : lien :",
+      [
+       "coordination",
+       "subordination",
+       "juxtaposition"
+      ],
+      0,
+      "mais."
+     ]
+    ]
+   ],
+   [
+    "La subordonnée",
+    "La subordonnée dépend de la principale. Relative : l'homme qui parle. Complétive : je pense que tu viens. Circonstancielle : je sors quand il pleut.",
+    [
+     [
+      "« qui parle » dans « l'homme qui parle » :",
+      [
+       "subordonnée relative",
+       "principale",
+       "coordonnée"
+      ],
+      0,
+      "pronom relatif."
+     ],
+     [
+      "« que tu viens » :",
+      [
+       "subordonnée complétive",
+       "relative",
+       "juxtaposée"
+      ],
+      0,
+      "complément du verbe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« parce que » introduit :",
+     [
+      "une cause",
+      "un lieu",
+      "un but"
+     ],
+     0,
+     "circonstancielle."
+    ],
+    [
+     "Une phrase complexe contient :",
+     [
+      "plusieurs verbes conjugués",
+      "un seul verbe",
+      "aucun verbe"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Souligne les propositions de : « Je pense que tu réussiras car tu travailles beaucoup. »",
+    "Principale ; complétive ; coordonnée introduite par car. Barème : chaque proposition (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b9",
+  "g": "en",
+  "t": "The passive voice in different tenses",
+  "d": "Form and use the passive.",
+  "lessons": [
+   [
+    "Forming the passive",
+    "The passive is be + past participle. Present: The book is read. Past: The book was written in 1990. Future: The book will be sold. The agent is introduced by 'by'.",
+    [
+     [
+      "Passive of \"They build houses\":",
+      [
+       "Houses are built",
+       "Houses build",
+       "Houses are building"
+      ],
+      0,
+      "be + participle."
+     ],
+     [
+      "Past passive: The cake ... yesterday.",
+      [
+       "was eaten",
+       "is eaten",
+       "eats"
+      ],
+      0,
+      "was + participle."
+     ]
+    ]
+   ],
+   [
+    "Using the passive",
+    "We use the passive when the action is more important than the doer: English is spoken worldwide. Questions: Was the letter sent? Negatives: It wasn't finished.",
+    [
+     [
+      "Question: ... the car repaired?",
+      [
+       "Was",
+       "Did",
+       "Has"
+      ],
+      0,
+      "was + subject + participle."
+     ],
+     [
+      "Negative: The window ... broken.",
+      [
+       "wasn't",
+       "didn't",
+       "doesn't"
+      ],
+      0,
+      "was not."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Future passive: The test ... tomorrow.",
+     [
+      "will be given",
+      "will give",
+      "is giving"
+     ],
+     0,
+     "will be + participle."
+    ],
+    [
+     "\"by\" introduces:",
+     [
+      "the doer",
+      "the verb",
+      "the time"
+     ],
+     0,
+     "agent."
+    ]
+   ],
+   [
+    "Change into the passive: \"The teacher corrected the exams\" and \"People speak Arabic in Tunisia\".",
+    "The exams were corrected by the teacher. Arabic is spoken in Tunisia. Marking: tense (2), participle (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b9",
+  "g": "ar",
+  "t": "الانعكاس والانكسار والعدسات",
+  "d": "ظواهر الضوء الأساسية.",
+  "lessons": [
+   [
+    "الانعكاس والانكسار",
+    "الانعكاس ارتداد الضوء عند سطح عاكس وزاوية السقوط تساوي زاوية الانعكاس. الانكسار انحراف الضوء عند مروره من وسط إلى آخر مختلف، كمرور الضوء من الهواء إلى الماء.",
+    [
+     [
+      "زاوية السقوط تساوي:",
+      [
+       "زاوية الانعكاس",
+       "ضعفها",
+       "صفرًا"
+      ],
+      0,
+      "قانون."
+     ],
+     [
+      "الانكسار يحدث عند:",
+      [
+       "المرور بين وسطين",
+       "الارتداد فقط",
+       "الظلام"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "العدسات",
+    "العدسة المجمعة تجمع أشعة الضوء، والمفرقة تفرقها. تستعمل المجمعة في النظارات لعلاج طول النظر وفي الآلة المصورة. للعدسة بعد بؤري.",
+    [
+     [
+      "العدسة التي تجمع الأشعة:",
+      [
+       "المجمعة",
+       "المفرقة",
+       "المسطحة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "تستعمل المجمعة في:",
+      [
+       "الآلة المصورة",
+       "المرايا فقط",
+       "المصابيح"
+      ],
+      0,
+      "تطبيق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "قلم يبدو مكسورًا في كأس ماء بسبب:",
+     [
+      "الانكسار",
+      "الانعكاس",
+      "التبخر"
+     ],
+     0,
+     "ظاهرة."
+    ],
+    [
+     "المرآة المستوية تعطي صورة:",
+     [
+      "افتراضية",
+      "حقيقية مقلوبة",
+      "لا صورة"
+     ],
+     0,
+     "خاصية."
+    ]
+   ],
+   [
+    "فسر لماذا تبدو ملعقة منكسرة في كأس ماء.",
+    "يتغير اتجاه الضوء عند الانتقال من الماء إلى الهواء (انكسار). التنقيط: الظاهرة (3)، التفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b9",
+  "g": "ar",
+  "t": "المناعة واللقاحات",
+  "d": "كيف يدافع الجسم عن نفسه.",
+  "lessons": [
+   [
+    "الدفاع الطبيعي",
+    "يدافع الجسم عن نفسه بحواجز طبيعية كالجلد والدموع، وبخلايا دفاعية في الدم هي الكريات البيضاء. تبتلع بعضها الجراثيم، وتصنع أخرى أجسامًا مضادة تبطل مفعول الميكروبات.",
+    [
+     [
+      "الكريات البيضاء:",
+      [
+       "تدافع عن الجسم",
+       "تنقل الأكسجين",
+       "تهضم الطعام"
+      ],
+      0,
+      "وظيفة."
+     ],
+     [
+      "الأجسام المضادة:",
+      [
+       "تحيد الميكروبات",
+       "تنقل الدم",
+       "تبني العظام"
+      ],
+      0,
+      "وظيفة."
+     ]
+    ]
+   ],
+   [
+    "التلقيح",
+    "اللقاح يحتوي على ميكروب ضعيف أو جزء منه فيعلم الجسم صنع الأجسام المضادة دون إصابته بالمرض الشديد. تكتسب بذلك مناعة تدوم طويلًا. التلقيح وقاية للفرد والمجتمع.",
+    [
+     [
+      "اللقاح يكسب:",
+      [
+       "مناعة",
+       "مرضًا شديدًا",
+       "جوعًا"
+      ],
+      0,
+      "فائدة."
+     ],
+     [
+      "التلقيح يحمي:",
+      [
+       "الفرد والمجتمع",
+       "الفرد فقط",
+       "لا أحد"
+      ],
+      0,
+      "أثر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحاجز الطبيعي الأول:",
+     [
+      "الجلد",
+      "المعدة فقط",
+      "الكلية"
+     ],
+     0,
+     "حماية."
+    ],
+    [
+     "المضاد الحيوي يعالج:",
+     [
+      "الأمراض البكتيرية",
+      "الفيروسات دائمًا",
+      "كسور العظام"
+     ],
+     0,
+     "استعمال."
+    ]
+   ],
+   [
+    "اشرح مبدأ عمل اللقاح في ثلاث جمل.",
+    "ميكروب مضعف، استجابة مناعية، ذاكرة مناعية. التنقيط: كل فكرة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b9",
+  "g": "ar",
+  "t": "المصفوفات والحلقات في الخوارزميات",
+  "d": "تخزين عدة قيم ومعالجتها.",
+  "lessons": [
+   [
+    "المصفوفة",
+    "المصفوفة مجموعة قيم من نفس النوع تحمل اسمًا واحدًا، ونصل إلى كل قيمة برقمها (الفهرس). مثال: النقاط = [12، 15، 9]. الفهرس يبدأ غالبًا من صفر.",
+    [
+     [
+      "المصفوفة تخزن:",
+      [
+       "عدة قيم تحت اسم واحد",
+       "قيمة واحدة فقط",
+       "صورة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "نصل إلى عنصر بـ:",
+      [
+       "الفهرس",
+       "اللون",
+       "الحجم"
+      ],
+      0,
+      "ترقيم."
+     ]
+    ]
+   ],
+   [
+    "المرور على العناصر",
+    "نستعمل حلقة «من أجل» للمرور على كل العناصر: نبدأ من الفهرس الأول إلى الأخير. نحسب بذلك المجموع والمعدل وأكبر قيمة.",
+    [
+     [
+      "نمر على كل العناصر بـ:",
+      [
+       "حلقة",
+       "شرط واحد",
+       "تعليق"
+      ],
+      0,
+      "تكرار."
+     ],
+     [
+      "لحساب المعدل نحتاج إلى:",
+      [
+       "المجموع وعدد العناصر",
+       "اللون",
+       "الاسم"
+      ],
+      0,
+      "حساب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أول فهرس في كثير من اللغات:",
+     [
+      "صفر",
+      "واحد",
+      "عشرة"
+     ],
+     0,
+     "قاعدة."
+    ],
+    [
+     "أكبر قيمة نجدها بـ:",
+     [
+      "المقارنة أثناء المرور",
+      "الحذف",
+      "الطباعة"
+     ],
+     0,
+     "خوارزمية."
+    ]
+   ],
+   [
+    "اكتب بالكلمات خطوات خوارزمية تجد أكبر عدد في مصفوفة.",
+    "نبدأ بأول عنصر كأكبر، نقارن مع كل عنصر، نحدث القيمة، نعرضها. التنقيط: الخطوات (6)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b9",
+  "g": "ar",
+  "t": "المغرب العربي: التعاون والتحديات",
+  "d": "إمكانات الاتحاد المغاربي.",
+  "lessons": [
+   [
+    "المغرب العربي",
+    "يضم المغرب العربي المغرب والجزائر وتونس وليبيا وموريتانيا. يجمعها التاريخ واللغة والدين والجغرافيا. تأسس اتحاد المغرب العربي سنة 1989.",
+    [
+     [
+      "سنة تأسيس الاتحاد:",
+      [
+       "1989",
+       "1956",
+       "1881"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "من دول المغرب العربي:",
+      [
+       "تونس",
+       "مصر",
+       "العراق"
+      ],
+      0,
+      "عضوية."
+     ]
+    ]
+   ],
+   [
+    "التحديات",
+    "يواجه التعاون صعوبات سياسية واقتصادية، لكن إمكاناته كبيرة: سوق واسعة وموارد وطاقة. التبادل التجاري بين دول المنطقة ضعيف مقارنة بتبادلها مع أوروبا.",
+    [
+     [
+      "من إمكانات المنطقة:",
+      [
+       "سوق واسعة",
+       "عزلة تامة",
+       "غياب الموارد"
+      ],
+      0,
+      "فرصة."
+     ],
+     [
+      "التبادل بين دول المغرب العربي:",
+      [
+       "ضعيف",
+       "قوي جدًا",
+       "متساوٍ"
+      ],
+      0,
+      "واقع."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يجمع دول المغرب العربي:",
+     [
+      "التاريخ واللغة والدين",
+      "الصحراء فقط",
+      "البحر فقط"
+     ],
+     0,
+     "روابط."
+    ],
+    [
+     "لتقوية الاتحاد:",
+     [
+      "التعاون الاقتصادي",
+      "القطيعة",
+      "الحدود المغلقة"
+     ],
+     0,
+     "حل."
+    ]
+   ],
+   [
+    "اقترح ثلاث مجالات للتعاون بين دول المغرب العربي.",
+    "التجارة، الطاقة، التعليم والنقل. التنقيط: مجال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "g": "ar",
+  "t": "الشعر الحر والتجديد في الشعر العربي الحديث",
+  "d": "ملامح التجديد في القصيدة الحديثة.",
+  "lessons": [
+   [
+    "التجديد",
+    "ظهر الشعر الحر بعد الحرب العالمية الثانية على يد نازك الملائكة وبدر شاكر السياب. لا يلتزم بعدد التفعيلات في كل بيت ولا بقافية موحدة، ويعتمد وحدة التفعيلة.",
+    [
+     [
+      "رائدا الشعر الحر:",
+      [
+       "نازك الملائكة والسياب",
+       "المتنبي والبحتري",
+       "شوقي وحافظ"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "الشعر الحر يعتمد:",
+      [
+       "وحدة التفعيلة",
+       "قافية واحدة ثابتة",
+       "النثر فقط"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ],
+   [
+    "الخصائص الفنية",
+    "من خصائصه: الرمز والأسطورة والصور الجديدة واللغة اليومية، وتوظيف التراث. ويعبر عن هموم الإنسان المعاصر والحرية والاغتراب.",
+    [
+     [
+      "من خصائصه:",
+      [
+       "الرمز والأسطورة",
+       "المدح التقليدي",
+       "التقيد بالقافية"
+      ],
+      0,
+      "فني."
+     ],
+     [
+      "من موضوعاته:",
+      [
+       "الاغتراب والحرية",
+       "الفخر القبلي فقط",
+       "الوصف الجامد"
+      ],
+      0,
+      "مضمون."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يختلف الشعر الحر عن العمودي في:",
+     [
+      "نظام الشطرين والقافية",
+      "اللغة العربية",
+      "الموضوع فقط"
+     ],
+     0,
+     "بنية."
+    ],
+    [
+     "استعمال الرمز يعطي النص:",
+     [
+      "عمقًا",
+      "جمودًا",
+      "ضعفًا"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "قارن بين القصيدة العمودية وقصيدة التفعيلة في بنيتهما.",
+    "العمودية شطران وقافية واحدة؛ التفعيلة أسطر متفاوتة وقوافٍ متنوعة. التنقيط: كل نوع (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "Le roman : lire un incipit et un portrait",
+  "d": "Analyser le début d'un roman.",
+  "lessons": [
+   [
+    "L'incipit",
+    "L'incipit est le début d'un roman. Il présente le cadre (lieu, temps), les personnages et le ton, et capte l'attention du lecteur. On y repère le narrateur et le pacte de lecture.",
+    [
+     [
+      "L'incipit est :",
+      [
+       "le début du roman",
+       "la fin",
+       "le titre seulement"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Il présente souvent :",
+      [
+       "le cadre et les personnages",
+       "la conclusion",
+       "la bibliographie"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ],
+   [
+    "Le portrait",
+    "Un portrait décrit l'apparence physique (portrait physique) et le caractère (portrait moral). On observe le lexique des qualités, les comparaisons et le point de vue.",
+    [
+     [
+      "Un portrait moral décrit :",
+      [
+       "le caractère",
+       "le visage",
+       "les vêtements"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "On repère dans un portrait :",
+      [
+       "les comparaisons et les adjectifs",
+       "les dates",
+       "les chiffres"
+      ],
+      0,
+      "outils."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le pacte de lecture est :",
+     [
+      "l'engagement entre auteur et lecteur",
+      "un contrat commercial",
+      "une chanson"
+     ],
+     0,
+     "définition."
+    ],
+    [
+     "Le point de vue est :",
+     [
+      "le regard du narrateur",
+      "la date",
+      "l'éditeur"
+     ],
+     0,
+     "focalisation."
+    ]
+   ],
+   [
+    "Rédige un court portrait (cinq lignes) d'un personnage, physique puis moral.",
+    "Apparence, qualités et défauts, comparaison. Barème : portrait physique (2), moral (2), langue (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "Global issues: technology, environment and society",
+  "d": "Discuss global topics in English.",
+  "lessons": [
+   [
+    "Vocabulary",
+    "Climate change, global warming, pollution, renewable energy, artificial intelligence, social media, inequality, unemployment. We say: Governments should act. We need to reduce waste.",
+    [
+     [
+      "\"Renewable energy\" includes:",
+      [
+       "solar power",
+       "coal",
+       "oil"
+      ],
+      0,
+      "meaning."
+     ],
+     [
+      "\"Unemployment\" means:",
+      [
+       "lack of jobs",
+       "lack of water",
+       "lack of food"
+      ],
+      0,
+      "meaning."
+     ]
+    ]
+   ],
+   [
+    "Giving opinions and solutions",
+    "In my opinion... / I strongly believe that... / One solution is to... Moreover / However / As a result. Example: Climate change is a serious problem. Therefore, we must use less energy.",
+    [
+     [
+      "A connector for contrast:",
+      [
+       "However",
+       "Moreover",
+       "Therefore"
+      ],
+      0,
+      "contrast."
+     ],
+     [
+      "A connector for consequence:",
+      [
+       "As a result",
+       "But",
+       "Although"
+      ],
+      0,
+      "result."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "\"I strongly believe that\" introduces:",
+     [
+      "an opinion",
+      "a question",
+      "a date"
+     ],
+     0,
+     "function."
+    ],
+    [
+     "\"Reduce\" means:",
+     [
+      "make smaller",
+      "make bigger",
+      "make louder"
+     ],
+     0,
+     "meaning."
+    ]
+   ],
+   [
+    "Write a short paragraph (6 lines) on one global issue, with an opinion and a solution.",
+    "Topic sentence, opinion, solution, linking words. Marking: content (3), language (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Force de Laplace et moteur électrique",
+  "d": "Décrire un champ magnétique et la force sur un conducteur.",
+  "lessons": [
+   [
+    "Le champ magnétique",
+    "Un aimant ou un courant crée un champ magnétique B, mesuré en teslas (T) ; ses lignes de champ vont du pôle nord au pôle sud à l'extérieur de l'aimant. Un solénoïde crée un champ B = μ₀ n I à l'intérieur.",
+    [
+     [
+      "Unité du champ magnétique :",
+      [
+       "tesla",
+       "newton",
+       "joule"
+      ],
+      0,
+      "SI."
+     ],
+     [
+      "À l'extérieur d'un aimant les lignes vont :",
+      [
+       "du nord au sud",
+       "du sud au nord",
+       "en cercles fermés autour de nous"
+      ],
+      0,
+      "convention."
+     ]
+    ]
+   ],
+   [
+    "La force de Laplace",
+    "Un conducteur de longueur L parcouru par un courant I dans un champ B subit la force F = I L B sin α. La direction est donnée par la règle de la main droite. Elle explique le fonctionnement des moteurs électriques.",
+    [
+     [
+      "F = I L B quand le conducteur est :",
+      [
+       "perpendiculaire à B",
+       "parallèle à B",
+       "immobile"
+      ],
+      0,
+      "sin 90° = 1."
+     ],
+     [
+      "F pour I = 2 A, L = 0,5 m, B = 0,1 T (α = 90°) :",
+      [
+       "0,1 N",
+       "1 N",
+       "0,01 N"
+      ],
+      0,
+      "⁦2 × 0,5 × 0,1⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La force de Laplace sert dans :",
+     [
+      "un moteur électrique",
+      "une lampe",
+      "un thermomètre"
+     ],
+     0,
+     "application."
+    ],
+    [
+     "Si I = 0 alors F =",
+     [
+      "0",
+      "B",
+      "L"
+     ],
+     0,
+     "proportionnelle à I."
+    ]
+   ],
+   [
+    "Un fil de 20 cm parcouru par 3 A est perpendiculaire à un champ de 0,05 T. Calcule la force de Laplace.",
+    "F = 3 × 0,2 × 0,05 = 0,03 N. Barème : formule (2), conversion en m (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "Insuline, glucagon et diabète : la glycémie",
+  "d": "Insuline, glucagon et diabète.",
+  "lessons": [
+   [
+    "La glycémie",
+    "La glycémie est le taux de glucose dans le sang, voisin de 1 g/L. Après un repas, le pancréas sécrète de l'insuline qui fait baisser la glycémie en stockant le glucose dans le foie et les muscles.",
+    [
+     [
+      "La glycémie normale est voisine de :",
+      [
+       "1 g/L",
+       "10 g/L",
+       "0 g/L"
+      ],
+      0,
+      "valeur."
+     ],
+     [
+      "L'insuline :",
+      [
+       "fait baisser la glycémie",
+       "fait monter la glycémie",
+       "détruit le glucose"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Le diabète",
+    "Le glucagon fait remonter la glycémie en libérant du glucose du foie. Dans le diabète de type 1, le pancréas ne produit plus assez d'insuline ; dans le type 2, les cellules y répondent mal. Le traitement associe alimentation, activité physique et parfois insuline.",
+    [
+     [
+      "Le glucagon :",
+      [
+       "fait monter la glycémie",
+       "fait baisser la glycémie",
+       "est un aliment"
+      ],
+      0,
+      "antagoniste."
+     ],
+     [
+      "Diabète de type 1 :",
+      [
+       "manque d'insuline",
+       "excès d'insuline",
+       "trop de glucagon"
+      ],
+      0,
+      "cause."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les deux hormones de la régulation sont :",
+     [
+      "insuline et glucagon",
+      "adrénaline et cortisol",
+      "thyroxine et FSH"
+     ],
+     0,
+     "rappel."
+    ],
+    [
+     "Un mode de vie sain :",
+     [
+      "aide à prévenir le type 2",
+      "cause le type 1",
+      "n'a aucun effet"
+     ],
+     0,
+     "prévention."
+    ]
+   ],
+   [
+    "Explique comment l'organisme ramène la glycémie à la normale après un repas.",
+    "Hausse, pancréas, insuline, stockage foie et muscles, retour à la normale. Barème : étapes (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "الحرية بين الحتمية والمسؤولية",
+  "d": "العلاقة بين الحرية والواجب.",
+  "lessons": [
+   [
+    "معنى الحرية",
+    "الحرية قدرة الإنسان على الاختيار والفعل دون إكراه. تتقيد بالقانون وحقوق الآخرين. وقد اختلف الفلاسفة: فمنهم من قال بالحتمية ومنهم من أثبت الاختيار.",
+    [
+     [
+      "الحرية تعني:",
+      [
+       "الاختيار دون إكراه",
+       "فعل ما نشاء بلا حدود",
+       "الطاعة العمياء"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "الحتمية تقول إن الأفعال:",
+      [
+       "مسبَّبة بعلل",
+       "كلها اختيار",
+       "بلا أسباب"
+      ],
+      0,
+      "مذهب."
+     ]
+    ]
+   ],
+   [
+    "المسؤولية",
+    "يتحمل الإنسان نتائج أفعاله إذا كان حرًا وعاقلًا. المسؤولية أخلاقية وقانونية واجتماعية. ولا مسؤولية على المكره أو فاقد العقل.",
+    [
+     [
+      "لا مسؤولية على:",
+      [
+       "المكره",
+       "العاقل الحر",
+       "المخطط"
+      ],
+      0,
+      "شرط."
+     ],
+     [
+      "من أنواعها:",
+      [
+       "الأخلاقية والقانونية",
+       "الجسدية فقط",
+       "اللونية"
+      ],
+      0,
+      "أنواع."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حرية بلا مسؤولية:",
+     [
+      "تؤدي إلى الفوضى",
+      "تبني مجتمعًا",
+      "قيمة عليا"
+     ],
+     0,
+     "نقد."
+    ],
+    [
+     "حدود الحرية:",
+     [
+      "حقوق الآخرين",
+      "رغبة الفرد",
+      "لا حدود"
+     ],
+     0,
+     "تقييد."
+    ]
+   ],
+   [
+    "هل تتعارض الحرية مع المسؤولية؟ أجب في فقرة قصيرة.",
+    "لا تتعارض؛ المسؤولية شرط الحرية الحقيقية. التنقيط: الموقف (2)، الحجة (2)، المثال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "L'inflation et la politique monétaire",
+  "d": "Comprendre la hausse des prix et le rôle de la banque centrale.",
+  "lessons": [
+   [
+    "L'inflation",
+    "L'inflation est la hausse générale et durable des prix ; elle réduit le pouvoir d'achat. On la mesure par l'indice des prix à la consommation (IPC). Le taux d'inflation = variation de l'IPC en %.",
+    [
+     [
+      "L'inflation est :",
+      [
+       "une hausse générale des prix",
+       "une baisse des prix",
+       "une hausse d'un seul prix"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Elle réduit :",
+      [
+       "le pouvoir d'achat",
+       "les prix",
+       "les impôts"
+      ],
+      0,
+      "effet."
+     ]
+    ]
+   ],
+   [
+    "La politique monétaire",
+    "La banque centrale lutte contre l'inflation en augmentant son taux directeur : le crédit devient plus cher, la demande baisse et les prix ralentissent. En période de déflation, elle baisse le taux.",
+    [
+     [
+      "Pour freiner l'inflation, la banque centrale :",
+      [
+       "augmente le taux directeur",
+       "baisse le taux directeur",
+       "imprime plus de monnaie"
+      ],
+      0,
+      "outil."
+     ],
+     [
+      "Un crédit plus cher fait :",
+      [
+       "baisser la demande",
+       "monter la demande",
+       "disparaître les prix"
+      ],
+      0,
+      "mécanisme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "IPC passe de 100 à 105 : inflation :",
+     [
+      "5 %",
+      "105 %",
+      "0,5 %"
+     ],
+     0,
+     "⁦(105 − 100) ÷ 100⁩."
+    ],
+    [
+     "La déflation est :",
+     [
+      "une baisse générale des prix",
+      "une hausse des prix",
+      "un impôt"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Explique deux effets de l'inflation sur les ménages et un outil pour la limiter.",
+    "Perte de pouvoir d'achat, érosion de l'épargne ; hausse du taux directeur. Barème : effets (4), outil (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "Le tableau de bord et le contrôle de gestion",
+  "d": "Suivre la performance de l'entreprise.",
+  "lessons": [
+   [
+    "Le contrôle de gestion",
+    "Le contrôle de gestion mesure la performance en comparant les objectifs aux résultats. Il utilise des budgets, des coûts et des indicateurs pour détecter les écarts et agir.",
+    [
+     [
+      "Un écart est :",
+      [
+       "la différence entre prévu et réalisé",
+       "un impôt",
+       "un salaire"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Le contrôle de gestion sert à :",
+      [
+       "piloter la performance",
+       "recruter",
+       "fabriquer"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Le tableau de bord",
+    "Le tableau de bord rassemble quelques indicateurs clés (chiffre d'affaires, marge, délai de livraison, taux de retours) pour décider vite. Il doit être clair, régulier et utile.",
+    [
+     [
+      "Un indicateur clé :",
+      [
+       "le chiffre d'affaires",
+       "la couleur du logo",
+       "le nom du directeur"
+      ],
+      0,
+      "exemple."
+     ],
+     [
+      "Un bon tableau de bord est :",
+      [
+       "clair et régulier",
+       "illisible",
+       "annuel seulement"
+      ],
+      0,
+      "qualité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Prévu 100, réalisé 90 : écart :",
+     [
+      "−10",
+      "+10",
+      "190"
+     ],
+     0,
+     "⁦90 − 100⁩."
+    ],
+    [
+     "Un écart défavorable demande :",
+     [
+      "une action corrective",
+      "rien",
+      "un nouveau logo"
+     ],
+     0,
+     "réaction."
+    ]
+   ],
+   [
+    "Propose quatre indicateurs pour le tableau de bord d'une boulangerie.",
+    "Chiffre d'affaires, invendus, marge, satisfaction client. Barème : indicateur (1,5)."
+   ]
+  ]
  }
 ]
