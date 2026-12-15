@@ -13,7 +13,7 @@ import StatCard from './StatCard.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
-const { date } = useFormat()
+const { date, price } = useFormat()
 const stats = useLoad(() => api<TeacherDashboard>('GET', '/dashboard/teacher'))
 const firstName = computed(() => auth.user?.full_name.split(/\s+/)[0] ?? '')
 /** Tant que le profil n'est pas validé, aucun cours ne peut être publié. */
@@ -45,6 +45,8 @@ const profileNotice = computed(() => {
         <StatCard icon="pen" :value="stats.data.value.courses_draft" :label="t('dashboard.teacher.drafts')" to="/teacher/courses" />
         <StatCard icon="family" :value="stats.data.value.students" :label="t('dashboard.teacher.students')" />
         <StatCard icon="check" :value="stats.data.value.assessments_open" :label="t('dashboard.teacher.assessmentsOpen')" />
+        <StatCard icon="calendar" :value="stats.data.value.sessions_month" :label="t('dashboard.teacher.sessionsMonth')" to="/bookings" />
+        <StatCard icon="coins" :value="price(stats.data.value.income_month_millimes)" :label="t('dashboard.teacher.incomeMonth')" />
       </ul>
 
       <section v-if="stats.data.value.grading.length" aria-labelledby="grading-title" class="mb-8">

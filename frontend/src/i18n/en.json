@@ -568,7 +568,9 @@
       "draft": "Draft",
       "sessions": "Upcoming sessions",
       "grading": "Copies to grade",
-      "copies": "{count} copy(ies)"
+      "copies": "{count} copy(ies)",
+      "sessionsMonth": "Sessions given this month",
+      "incomeMonth": "Value of this month's sessions (paid outside the platform)"
     },
     "parent": {
       "intro": "Your children's progress at a glance.",

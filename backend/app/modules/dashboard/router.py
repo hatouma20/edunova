@@ -55,6 +55,8 @@ class TeacherDashboard(BaseModel):
     assessments_open: int
     open_reports: int
     pending_bookings: int
+    sessions_month: int
+    income_month_millimes: int
     rating: float | None
     reviews: int
     next_sessions: list[BookingOut]
@@ -145,6 +147,17 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
                 )
             )
 
+    month_start = now.replace(day=1, hour=0, minute=0, second=0, microsecond=0)
+    sessions_month, income_month = db.execute(
+        select(func.count(), func.coalesce(func.sum(Booking.price_millimes), 0))
+        .join(TeacherSlot, TeacherSlot.id == Booking.slot_id)
+        .where(
+            TeacherSlot.teacher_id == teacher.id,
+            Booking.status == "confirmed",
+            TeacherSlot.ends_at <= now,
+            TeacherSlot.starts_at >= month_start,
+        )
+    ).one()
     ratings = db.execute(
         select(func.avg(Review.rating), func.count())
         .join(Booking, Booking.id == Review.booking_id)
@@ -174,6 +187,8 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
         open_reports=count(
             db, select(Report.id).where(Report.course_id.in_(my_courses), Report.status == "open")
         ),
+        sessions_month=sessions_month,
+        income_month_millimes=int(income_month),
         pending_bookings=sum(1 for item in upcoming if item.status == "pending"),
         rating=round(float(ratings[0]), 1) if ratings[0] is not None else None,
         reviews=ratings[1],

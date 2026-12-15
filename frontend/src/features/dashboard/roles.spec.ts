@@ -14,6 +14,8 @@ const teacherStats = {
   assessments_open: 1,
   open_reports: 0,
   pending_bookings: 2,
+  sessions_month: 4,
+  income_month_millimes: 120000,
   rating: 4.5,
   reviews: 6,
   next_sessions: [
@@ -33,6 +35,7 @@ describe('teacher dashboard', () => {
     expect(wrapper.text()).toContain('Amal Trabelsi')
     expect(wrapper.find('a[href="/teacher/courses/c1"]').text()).toBe('Fractions')
     expect(wrapper.text()).toContain('14 students · 4 lessons')
+    expect(wrapper.text()).toContain('Sessions given this month')
     expect(wrapper.text()).not.toContain('awaiting approval')
     expect(wrapper.find('section a[href="/teacher/assessments/a9"]').text()).toBe('Devoir 7')
     expect(wrapper.text()).toContain('3 copy(ies)')
