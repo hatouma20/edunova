@@ -59427,5 +59427,1279 @@
     "Longueur, plis, villosités donc grande surface ; réseau sanguin. Barème : adaptation (3), explication (3)."
    ]
   ]
+ },
+ {
+  "s": "english",
+  "l": "s2",
+  "g": "en",
+  "t": "Reported speech and indirect questions",
+  "d": "Report statements, questions and commands.",
+  "lessons": [
+   [
+    "Statements and commands",
+    "In reported speech we shift the tense back: \"I am busy\" → She said she was busy. For commands we use to + verb: \"Close the door\" → He told me to close the door.",
+    [
+     [
+      "\"I like music\" → She said she ...",
+      [
+       "liked music",
+       "likes music",
+       "like music"
+      ],
+      0,
+      "backshift."
+     ],
+     [
+      "\"Sit down\" → He told me ...",
+      [
+       "to sit down",
+       "sit down",
+       "sat down"
+      ],
+      0,
+      "to + infinitive."
+     ]
+    ]
+   ],
+   [
+    "Questions",
+    "Yes/no questions use if or whether. Wh-questions keep the question word, with statement order: \"Where do you live?\" → He asked where I lived.",
+    [
+     [
+      "\"Do you speak French?\" → She asked ...",
+      [
+       "if I spoke French",
+       "do I speak French",
+       "that I spoke French"
+      ],
+      0,
+      "if."
+     ],
+     [
+      "\"What time is it?\" → He asked ...",
+      [
+       "what time it was",
+       "what time was it",
+       "what is the time"
+      ],
+      0,
+      "no inversion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "\"I have finished\" → She said she ...",
+     [
+      "had finished",
+      "has finished",
+      "finished has"
+     ],
+     0,
+     "present perfect → past perfect."
+    ],
+    [
+     "\"tomorrow\" becomes:",
+     [
+      "the next day",
+      "yesterday",
+      "today"
+     ],
+     0,
+     "time word."
+    ]
+   ],
+   [
+    "Report: \"I will call you tomorrow\" and \"Did you do your homework?\"",
+    "She said she would call me the next day. He asked if I had done my homework. Marking: each sentence (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b1",
+  "g": "ar",
+  "t": "أحب أسرتي وأحترم والديّ",
+  "d": "الأدب مع الأسرة.",
+  "lessons": [
+   [
+    "حب الأسرة",
+    "أحب أمي وأبي وإخوتي. أقول لهم: صباح الخير وشكرًا. أساعد أمي في البيت وأطيع أبي. الأسرة نعمة من الله.",
+    [
+     [
+      "أقول لأمي صباحًا:",
+      [
+       "صباح الخير",
+       "اسكتي",
+       "لا أقول شيئًا"
+      ],
+      0,
+      "أدب."
+     ],
+     [
+      "الأسرة:",
+      [
+       "نعمة من الله",
+       "عبء",
+       "غريبة"
+      ],
+      0,
+      "تقدير."
+     ]
+    ]
+   ],
+   [
+    "الطاعة والمساعدة",
+    "نطيع والدينا في الخير ونساعد في ترتيب الغرفة. نقبل يد الأم والأب احترامًا. نشكر الله على أسرتنا.",
+    [
+     [
+      "أساعد أمي في:",
+      [
+       "ترتيب البيت",
+       "كسر الأشياء",
+       "الصراخ"
+      ],
+      0,
+      "عمل صالح."
+     ],
+     [
+      "نشكر الله على:",
+      [
+       "أسرتنا",
+       "الغضب",
+       "الكسل"
+      ],
+      0,
+      "شكر."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأسرة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أطيع والديّ في:",
+     [
+      "الخير",
+      "كل شيء حتى الشر",
+      "لا أطيع"
+     ],
+     0,
+     "أدب."
+    ],
+    [
+     "أقبّل يد أمي:",
+     [
+      "احترامًا",
+      "لأخذ مالها",
+      "مزاحًا"
+     ],
+     0,
+     "تقدير."
+    ]
+   ],
+   [
+    "اذكر شيئين تفعلهما لتساعد أسرتك.",
+    "مثال: أرتب سريري، أحمل الأكياس. التنقيط: كل عمل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "b2",
+  "g": "ar",
+  "t": "الصلاة: عدد الصلوات وأوقاتها",
+  "d": "تعرف الصلوات الخمس.",
+  "lessons": [
+   [
+    "الصلوات الخمس",
+    "فرض الله علينا خمس صلوات في اليوم: الفجر والظهر والعصر والمغرب والعشاء. نصلي لله ونشكره ونتذكر أنه معنا.",
+    [
+     [
+      "عدد الصلوات في اليوم:",
+      [
+       "خمس",
+       "ثلاث",
+       "عشر"
+      ],
+      0,
+      "فرض."
+     ],
+     [
+      "أول الصلوات في اليوم:",
+      [
+       "الفجر",
+       "العشاء",
+       "الظهر"
+      ],
+      0,
+      "ترتيب."
+     ]
+    ]
+   ],
+   [
+    "الطهارة والأدب",
+    "قبل الصلاة نتوضأ ونلبس ثيابًا نظيفة ونتوجه إلى القبلة. نقف بخشوع ونقول: الله أكبر. ونصلي في المسجد مع الجماعة إن استطعنا.",
+    [
+     [
+      "قبل الصلاة:",
+      [
+       "نتوضأ",
+       "نلعب",
+       "نأكل فقط"
+      ],
+      0,
+      "طهارة."
+     ],
+     [
+      "نتوجه إلى:",
+      [
+       "القبلة",
+       "الباب",
+       "الشارع"
+      ],
+      0,
+      "اتجاه."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الصلاة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "صلاة الغروب:",
+     [
+      "المغرب",
+      "العصر",
+      "الفجر"
+     ],
+     0,
+     "وقت."
+    ],
+    [
+     "نبدأ الصلاة بقول:",
+     [
+      "الله أكبر",
+      "صباح الخير",
+      "شكرًا"
+     ],
+     0,
+     "تكبير."
+    ]
+   ],
+   [
+    "اكتب أسماء الصلوات الخمس بالترتيب.",
+    "الفجر، الظهر، العصر، المغرب، العشاء. التنقيط: صلاة (1)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b3",
+  "g": "ar",
+  "t": "الأجسام التقنية والمواد البلاستيكية والخشبية",
+  "d": "الخصائص واستعمال المواد.",
+  "lessons": [
+   [
+    "الخشب والبلاستيك",
+    "الخشب مادة طبيعية صلبة تستعمل في الأثاث. البلاستيك مادة صناعية خفيفة لا تصدأ تستعمل في الأواني واللعب. نختار المادة حسب الاستعمال.",
+    [
+     [
+      "مادة طبيعية:",
+      [
+       "الخشب",
+       "البلاستيك",
+       "الزجاج الصناعي"
+      ],
+      0,
+      "طبيعي."
+     ],
+     [
+      "خفيف لا يصدأ:",
+      [
+       "البلاستيك",
+       "الحديد",
+       "الحجر"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ],
+   [
+    "اختيار المادة",
+    "نصنع الكرسي من الخشب لأنه صلب، ونصنع الدلو من البلاستيك لأنه خفيف. الحديد قوي لكنه يصدأ في الرطوبة. نحافظ على البيئة بإعادة استعمال المواد.",
+    [
+     [
+      "نصنع الكرسي من:",
+      [
+       "الخشب",
+       "الورق الرقيق",
+       "الإسفنج فقط"
+      ],
+      0,
+      "صلابة."
+     ],
+     [
+      "الحديد يصدأ في:",
+      [
+       "الرطوبة",
+       "الجفاف",
+       "الظل"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المواد",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مادة للدلو:",
+     [
+      "البلاستيك",
+      "الورق",
+      "الصوف"
+     ],
+     0,
+     "ماء."
+    ],
+    [
+     "إعادة الاستعمال:",
+     [
+      "تحمي البيئة",
+      "تلوثها",
+      "لا فائدة"
+     ],
+     0,
+     "حماية."
+    ]
+   ],
+   [
+    "اختر مادة لصنع طاولة ومادة لصنع قارورة، وعلل.",
+    "خشب للطاولة (صلب)، بلاستيك أو زجاج للقارورة. التنقيط: كل اختيار وتعليله (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "b4",
+  "g": "ar",
+  "t": "نتعاون في الحي",
+  "d": "التعاون والتضامن مع الجيران.",
+  "lessons": [
+   [
+    "التعاون في الحي",
+    "الحي مكان نعيش فيه مع الجيران. نتعاون في تنظيف الشارع وزراعة الأشجار. نساعد المسن والمريض. التعاون يقوي المحبة.",
+    [
+     [
+      "نتعاون في:",
+      [
+       "تنظيف الحي",
+       "الصراخ",
+       "رمي الأوساخ"
+      ],
+      0,
+      "مشاركة."
+     ],
+     [
+      "نساعد:",
+      [
+       "المسن والمريض",
+       "لا أحد",
+       "الأقوياء فقط"
+      ],
+      0,
+      "تضامن."
+     ]
+    ]
+   ],
+   [
+    "آداب الجيرة",
+    "نسلم على الجيران ونتجنب الضجيج في الليل ونحافظ على نظافة المدخل. إذا احتاج الجار مساعدة سارعنا إليها.",
+    [
+     [
+      "نتجنب في الليل:",
+      [
+       "الضجيج",
+       "النوم",
+       "الهدوء"
+      ],
+      0,
+      "أدب."
+     ],
+     [
+      "نسلم على:",
+      [
+       "الجيران",
+       "لا أحد",
+       "الغرباء فقط"
+      ],
+      0,
+      "جيرة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحي",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التعاون يقوي:",
+     [
+      "المحبة",
+      "الخلاف",
+      "الكسل"
+     ],
+     0,
+     "أثر."
+    ],
+    [
+     "المدخل المشترك:",
+     [
+      "نحافظ على نظافته",
+      "نترك فيه الأوساخ",
+      "نغلقه"
+     ],
+     0,
+     "ملك مشترك."
+    ]
+   ],
+   [
+    "اقترح مبادرة يقوم بها أطفال الحي لتحسين المحيط.",
+    "تنظيف، غرس أشجار، جمع لعب. التنقيط: فكرة (3)، تفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b5",
+  "g": "en",
+  "t": "Hobbies and free time",
+  "d": "Talk about likes and free-time activities.",
+  "lessons": [
+   [
+    "Hobbies",
+    "People have different hobbies: reading, swimming, drawing, playing football. We say: I like drawing. She loves swimming. He enjoys reading.",
+    [
+     [
+      "I like ... (swim)",
+      [
+       "swimming",
+       "swim",
+       "swims"
+      ],
+      0,
+      "like + -ing."
+     ],
+     [
+      "A hobby:",
+      [
+       "drawing",
+       "chair",
+       "blue"
+      ],
+      0,
+      "activity."
+     ]
+    ]
+   ],
+   [
+    "Asking questions",
+    "We ask: What do you like doing? Do you play football? We answer: Yes, I do. / No, I don't. I like painting.",
+    [
+     [
+      "Do you play chess? Yes, ...",
+      [
+       "I do",
+       "I am",
+       "I does"
+      ],
+      0,
+      "short answer."
+     ],
+     [
+      "Question about hobbies:",
+      [
+       "What do you like doing?",
+       "Where is chess?",
+       "Who blue?"
+      ],
+      0,
+      "question."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "She ... reading.",
+     [
+      "loves",
+      "love",
+      "loving"
+     ],
+     0,
+     "third person."
+    ],
+    [
+     "No, I ...",
+     [
+      "don't",
+      "doesn't",
+      "isn't"
+     ],
+     0,
+     "negative."
+    ]
+   ],
+   [
+    "Write three sentences about your hobbies.",
+    "Example: I like football. I enjoy drawing. I don't like cooking. Marking: sentence (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "b7",
+  "g": "ar",
+  "t": "التمثيل بالرسم: المنظورات والمساقط",
+  "d": "قراءة رسم تقني بسيط.",
+  "lessons": [
+   [
+    "المسقط والمنظور",
+    "نمثل الشيء التقني بمسقط أمامي ومسقط علوي ومسقط جانبي. المنظور يعطي صورة مجسمة للشيء. نستعمل المسطرة والقلم لرسم الأضلاع.",
+    [
+     [
+      "المنظور يعطي:",
+      [
+       "صورة مجسمة",
+       "الألوان فقط",
+       "اسم الصانع"
+      ],
+      0,
+      "تمثيل."
+     ],
+     [
+      "المساقط:",
+      [
+       "أمامي وعلوي وجانبي",
+       "ألوان",
+       "أصوات"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "الأبعاد",
+    "نضع المقاييس (الأبعاد) على الرسم: الطول والعرض والارتفاع. تُكتب بالمليمتر عادة. الرسم المقيس يسمح بالتصنيع الدقيق.",
+    [
+     [
+      "الوحدة الشائعة في الرسم التقني:",
+      [
+       "المليمتر",
+       "الكيلومتر",
+       "اللتر"
+      ],
+      0,
+      "قياس."
+     ],
+     [
+      "الرسم المقيس يسمح بـ:",
+      [
+       "التصنيع الدقيق",
+       "اللعب",
+       "التلوين"
+      ],
+      0,
+      "فائدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الرسم",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نرسم الأضلاع بـ:",
+     [
+      "المسطرة",
+      "الملعقة",
+      "المقص"
+     ],
+     0,
+     "أداة."
+    ],
+    [
+     "المسقط الأمامي يمثل الشيء من:",
+     [
+      "الأمام",
+      "الأسفل",
+      "الخلف دائمًا"
+     ],
+     0,
+     "اتجاه."
+    ]
+   ],
+   [
+    "ارسم مسقطًا أمام لعلبة مستطيلة وضع عليها الأبعاد.",
+    "رسم مستطيل مع الطول والارتفاع. التنقيط: الرسم (3)، الأبعاد (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "b8",
+  "g": "ar",
+  "t": "الدولة الأغلبية والحفصية",
+  "d": "فترات الحكم بإفريقية.",
+  "lessons": [
+   [
+    "الأغالبة",
+    "حكم الأغالبة إفريقية (تونس) في القرن التاسع الميلادي. بنوا القيروان وجامعها وتوسعوا في البحر، وفتحوا صقلية. ازدهرت الفلاحة والتجارة.",
+    [
+     [
+      "عاصمة الأغالبة:",
+      [
+       "القيروان",
+       "قرطاج",
+       "صفاقس"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "فتحوا:",
+      [
+       "صقلية",
+       "فرنسا",
+       "الصين"
+      ],
+      0,
+      "توسع."
+     ]
+    ]
+   ],
+   [
+    "الحفصيون",
+    "ازدهرت الدولة الحفصية من القرن الثالث عشر وكانت عاصمتها تونس. اهتموا بالعلم والتجارة والعمارة، وأنشأوا المدارس. استقبلوا الأندلسيين.",
+    [
+     [
+      "عاصمة الحفصيين:",
+      [
+       "تونس",
+       "القيروان",
+       "المهدية"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "اهتم الحفصيون بـ:",
+      [
+       "العلم والتجارة",
+       "الحرب فقط",
+       "ترك البلاد"
+      ],
+      0,
+      "ازدهار."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بنى الأغالبة:",
+     [
+      "القيروان وجامعها",
+      "برج إيفل",
+      "الأهرام"
+     ],
+     0,
+     "عمارة."
+    ],
+    [
+     "استقبل الحفصيون:",
+     [
+      "الأندلسيين",
+      "الصينيين",
+      "الفينيقيين"
+     ],
+     0,
+     "هجرة."
+    ]
+   ],
+   [
+    "قارن بين الدولة الأغلبية والدولة الحفصية: العاصمة وأهم الإنجازات.",
+    "الأغالبة: القيروان وصقلية؛ الحفصيون: تونس والمدارس. التنقيط: كل دولة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s1",
+  "g": "fr",
+  "t": "La représentation graphique d'un objet technique",
+  "d": "Lire et interpréter un schéma et une perspective.",
+  "lessons": [
+   [
+    "Les vues",
+    "On représente un objet par des vues : face, dessus et gauche. Les traits forts sont les contours visibles, les traits interrompus fins les contours cachés. La perspective cavalière donne une image en volume.",
+    [
+     [
+      "Un trait interrompu représente :",
+      [
+       "un contour caché",
+       "un contour visible",
+       "une cote"
+      ],
+      0,
+      "convention."
+     ],
+     [
+      "La perspective sert à :",
+      [
+       "voir l'objet en volume",
+       "calculer",
+       "colorier"
+      ],
+      0,
+      "intérêt."
+     ]
+    ]
+   ],
+   [
+    "La cotation",
+    "La cotation indique les dimensions en millimètres : longueur, largeur, hauteur, diamètre (Ø). Chaque cote est écrite une seule fois. Elle est placée en dehors de la vue.",
+    [
+     [
+      "Ø signifie :",
+      [
+       "diamètre",
+       "rayon",
+       "angle"
+      ],
+      0,
+      "symbole."
+     ],
+     [
+      "Une cote est écrite :",
+      [
+       "une seule fois",
+       "plusieurs fois",
+       "jamais"
+      ],
+      0,
+      "règle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Unité des cotes :",
+     [
+      "le millimètre",
+      "le litre",
+      "le gramme"
+     ],
+     0,
+     "norme."
+    ],
+    [
+     "Les traits forts :",
+     [
+      "contours visibles",
+      "axes",
+      "cotes"
+     ],
+     0,
+     "convention."
+    ]
+   ],
+   [
+    "Dessine à main levée les vues de face et de dessus d'un cube de 20 mm de côté et cote-les.",
+    "Deux carrés de 20 mm cotés. Barème : vues (3), cotes (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Flux réels, flux monétaires et circuit ouvert",
+  "d": "Flux réels et flux monétaires.",
+  "lessons": [
+   [
+    "Les agents et les flux",
+    "Les ménages travaillent et reçoivent des revenus, puis consomment ; les entreprises produisent et versent des salaires. Les flux réels (biens, travail) circulent dans un sens, les flux monétaires dans l'autre.",
+    [
+     [
+      "Les ménages fournissent :",
+      [
+       "du travail",
+       "des machines",
+       "des brevets"
+      ],
+      0,
+      "flux réel."
+     ],
+     [
+      "Les entreprises versent :",
+      [
+       "des salaires",
+       "des impôts seulement",
+       "des tarifs"
+      ],
+      0,
+      "flux monétaire."
+     ]
+    ]
+   ],
+   [
+    "L'État et l'extérieur",
+    "L'État prélève des impôts et verse des prestations. Le reste du monde achète nos exportations et nous vend des importations. Le circuit devient ouvert.",
+    [
+     [
+      "Un impôt est :",
+      [
+       "un prélèvement de l'État",
+       "un salaire",
+       "une vente"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Une exportation est :",
+      [
+       "une vente à l'étranger",
+       "un achat à l'étranger",
+       "un impôt"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les ménages dépensent leur revenu en :",
+     [
+      "consommation et épargne",
+      "production",
+      "investissement d'État"
+     ],
+     0,
+     "emploi du revenu."
+    ],
+    [
+     "Un flux monétaire est :",
+     [
+      "un échange d'argent",
+      "un échange de biens",
+      "un déplacement"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Décris le circuit économique entre ménages et entreprises avec deux flux réels et deux flux monétaires.",
+    "Travail et biens ; salaires et dépenses de consommation. Barème : flux réels (3), flux monétaires (3)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : la maison et les pièces",
+  "d": "Parler de son logement.",
+  "lessons": [
+   [
+    "Les pièces",
+    "Das Haus : das Wohnzimmer (salon), die Küche (cuisine), das Schlafzimmer (chambre), das Badezimmer (salle de bains), der Garten (jardin). On dit : Ich wohne in einem Haus.",
+    [
+     [
+      "« die Küche » veut dire :",
+      [
+       "la cuisine",
+       "le salon",
+       "le jardin"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« Schlafzimmer » veut dire :",
+      [
+       "chambre",
+       "salle de bains",
+       "cuisine"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Décrire son logement",
+    "Meine Wohnung ist groß. Es gibt drei Zimmer. Im Wohnzimmer steht ein Sofa. Mein Zimmer ist klein, aber gemütlich.",
+    [
+     [
+      "« groß » veut dire :",
+      [
+       "grand",
+       "petit",
+       "joli"
+      ],
+      0,
+      "adjectif."
+     ],
+     [
+      "« Es gibt » veut dire :",
+      [
+       "il y a",
+       "il est",
+       "il va"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« das Badezimmer » :",
+     [
+      "la salle de bains",
+      "le salon",
+      "le garage"
+     ],
+     0,
+     "pièce."
+    ],
+    [
+     "« klein » veut dire :",
+     [
+      "petit",
+      "grand",
+      "beau"
+     ],
+     0,
+     "adjectif."
+    ]
+   ],
+   [
+    "Écris deux phrases en allemand pour décrire ta chambre.",
+    "Ex. : Mein Zimmer ist klein. Es gibt ein Bett und einen Tisch. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : la maison et les meubles",
+  "d": "Parler de son logement.",
+  "lessons": [
+   [
+    "Les pièces",
+    "La casa : il salotto (salon), la cucina (cuisine), la camera da letto (chambre), il bagno (salle de bains), il giardino (jardin). On dit : Abito in una casa.",
+    [
+     [
+      "« la cucina » veut dire :",
+      [
+       "la cuisine",
+       "le salon",
+       "le jardin"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« la camera » :",
+      [
+       "la chambre",
+       "la cuisine",
+       "le bain"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Les meubles",
+    "Nella mia camera c'è un letto, una scrivania e un armadio. Il divano è nel salotto. C'è = il y a (un seul) ; ci sono = il y a (plusieurs).",
+    [
+     [
+      "« c'è » :",
+      [
+       "il y a (un seul)",
+       "il y a (plusieurs)",
+       "il va"
+      ],
+      0,
+      "singulier."
+     ],
+     [
+      "« l'armadio » :",
+      [
+       "l'armoire",
+       "le lit",
+       "la table"
+      ],
+      0,
+      "meuble."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« il letto » :",
+     [
+      "le lit",
+      "la table",
+      "la chaise"
+     ],
+     0,
+     "meuble."
+    ],
+    [
+     "« ci sono » :",
+     [
+      "il y a (plusieurs)",
+      "il y a (un seul)",
+      "ils vont"
+     ],
+     0,
+     "pluriel."
+    ]
+   ],
+   [
+    "Écris deux phrases en italien pour décrire ta chambre.",
+    "Ex. : Nella mia camera c'è un letto. Ci sono due sedie. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : la tecnología y las redes sociales",
+  "d": "Parler de la technologie et des réseaux.",
+  "lessons": [
+   [
+    "Vocabulaire",
+    "el móvil (portable), el ordenador (ordinateur), internet, las redes sociales (réseaux sociaux), el mensaje (message), descargar (télécharger), conectarse (se connecter).",
+    [
+     [
+      "« el ordenador » :",
+      [
+       "l'ordinateur",
+       "le portable",
+       "le message"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« descargar » :",
+      [
+       "télécharger",
+       "envoyer",
+       "effacer"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Donner son avis",
+    "Creo que las redes sociales son útiles, pero hay que usarlas con cuidado. Por un lado nos comunican; por otro lado pueden crear adicción.",
+    [
+     [
+      "« por un lado » :",
+      [
+       "d'un côté",
+       "à gauche",
+       "parfois"
+      ],
+      0,
+      "connecteur."
+     ],
+     [
+      "« creo que » :",
+      [
+       "je crois que",
+       "je vois que",
+       "je veux que"
+      ],
+      0,
+      "opinion."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« las redes sociales » :",
+     [
+      "les réseaux sociaux",
+      "les ordinateurs",
+      "les messages"
+     ],
+     0,
+     "vocabulaire."
+    ],
+    [
+     "« peligro » :",
+     [
+      "danger",
+      "avantage",
+      "temps"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en espagnol sur un avantage et un risque des réseaux sociaux.",
+    "Ex. : Nos comunican. Pueden crear adicción. Barème : avantage (3), risque (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "Past simple: regular and irregular verbs",
+  "d": "Talk about the past.",
+  "lessons": [
+   [
+    "Regular verbs",
+    "For regular verbs we add -ed: play → played, walk → walked, study → studied. The past simple is the same for all persons: I played, she played.",
+    [
+     [
+      "Past of play:",
+      [
+       "played",
+       "plaied",
+       "plays"
+      ],
+      0,
+      "-ed."
+     ],
+     [
+      "Past of study:",
+      [
+       "studied",
+       "studyed",
+       "studies"
+      ],
+      0,
+      "y → ied."
+     ]
+    ]
+   ],
+   [
+    "Irregular verbs",
+    "Some verbs change: go → went, see → saw, eat → ate, have → had. Questions use did + base verb: Did you go? Negatives: I didn't go.",
+    [
+     [
+      "Past of go:",
+      [
+       "went",
+       "goed",
+       "gone"
+      ],
+      0,
+      "irregular."
+     ],
+     [
+      "Question: ... you see the film?",
+      [
+       "Did",
+       "Do",
+       "Were"
+      ],
+      0,
+      "did."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "She ... a cake yesterday. (eat)",
+     [
+      "ate",
+      "eated",
+      "eats"
+     ],
+     0,
+     "irregular."
+    ],
+    [
+     "I ... go there. (negative)",
+     [
+      "didn't",
+      "don't",
+      "not"
+     ],
+     0,
+     "didn't + base."
+    ]
+   ],
+   [
+    "Write three sentences about what you did yesterday.",
+    "Example: I went to school. I played football. I didn't watch TV. Marking: sentence (2)."
+   ]
+  ]
  }
 ]
