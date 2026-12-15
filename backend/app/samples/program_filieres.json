@@ -1470,5 +1470,1477 @@
     "13 = 2×6 + 1 ; 6 = 2×3 + 0 ; 3 = 2×1 + 1 ; 1 = 2×0 + 1 ; lecture de bas en haut : 1101. Barème : divisions (3), restes (1), résultat (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Probabilités conditionnelles et indépendance",
+  "d": "Probabilité sachant un événement, indépendance et probabilités totales.",
+  "lessons": [
+   [
+    "Probabilité conditionnelle",
+    "La probabilité de A sachant B est P(A | B) = P(A ∩ B) / P(B), avec P(B) ≠ 0.",
+    [
+     [
+      "P(A ∩ B) = 0,2 et P(B) = 0,5 : P(A | B) vaut",
+      [
+       "0,4",
+       "0,1",
+       "2,5"
+      ],
+      0,
+      "0,2 / 0,5 = 0,4."
+     ],
+     [
+      "Dans P(A | B), l'événement que l'on suppose réalisé est :",
+      [
+       "B",
+       "A",
+       "A ∩ B"
+      ],
+      0,
+      "On se place dans le cas où B a lieu."
+     ]
+    ]
+   ],
+   [
+    "Indépendance et probabilités totales",
+    "A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Si B1 et B2 forment une partition, P(A) = P(A | B1) × P(B1) + P(A | B2) × P(B2).",
+    [
+     [
+      "A et B indépendants avec P(A) = 0,5 et P(B) = 0,4 : P(A ∩ B) vaut",
+      [
+       "0,2",
+       "0,9",
+       "0,1"
+      ],
+      0,
+      "0,5 × 0,4."
+     ],
+     [
+      "Si A et B sont indépendants et P(B) > 0, alors :",
+      [
+       "P(A | B) = P(A)",
+       "P(A | B) = 1",
+       "P(A ∩ B) = 0"
+      ],
+      0,
+      "Savoir B ne change pas la probabilité de A."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Conditionner",
+   "Une urne contient 3 boules rouges et 2 vertes.",
+   [
+    [
+     "On tire deux boules sans remise. P(2e rouge | 1re rouge) vaut",
+     [
+      "1/2",
+      "3/5",
+      "2/5"
+     ],
+     0,
+     "Il reste 2 rouges sur 4 boules."
+    ],
+    [
+     "Deux tirages avec remise dans cette urne sont :",
+     [
+      "indépendants",
+      "dépendants",
+      "impossibles"
+     ],
+     0,
+     "La composition de l'urne ne change pas."
+    ]
+   ],
+   [
+    "Deux machines fabriquent des pièces : M1 en produit 60 % avec 2 % de défauts, M2 en produit 40 % avec 5 % de défauts. Calculez la probabilité qu'une pièce soit défectueuse.",
+    "P(D) = 0,6 × 0,02 + 0,4 × 0,05 = 0,012 + 0,020 = 0,032. Barème : formule des probabilités totales (2), produits (2), résultat 3,2 % (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Charge d'un condensateur et constante de temps",
+  "d": "Charge du condensateur et constante de temps.",
+  "lessons": [
+   [
+    "Le condensateur",
+    "Un condensateur de capacité C, soumis à la tension u, porte la charge q = C × u. La capacité s'exprime en farads (F).",
+    [
+     [
+      "C = 2 µF et u = 5 V : la charge q vaut",
+      [
+       "10 µC",
+       "2,5 µC",
+       "7 µC"
+      ],
+      0,
+      "2 × 5 = 10."
+     ],
+     [
+      "L'unité de la capacité est :",
+      [
+       "le farad",
+       "l'ohm",
+       "le henry"
+      ],
+      0,
+      "Symbole F."
+     ]
+    ]
+   ],
+   [
+    "La charge d'un condensateur",
+    "Dans un circuit RC, la constante de temps est τ = R × C. Après une durée voisine de 5 τ, la charge est pratiquement terminée.",
+    [
+     [
+      "R = 1 kΩ et C = 1 µF : τ vaut",
+      [
+       "1 ms",
+       "1 s",
+       "1 µs"
+      ],
+      0,
+      "1 000 × 10⁻⁶ = 10⁻³ s."
+     ],
+     [
+      "La charge est pratiquement terminée après environ :",
+      [
+       "5 τ",
+       "0,1 τ",
+       "τ / 5"
+      ],
+      0,
+      "Règle usuelle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Étudier un dipôle RC",
+   "Utilisez q = C × u et τ = R × C.",
+   [
+    [
+     "Un condensateur chargé à 6 µC sous 3 V a une capacité de :",
+     [
+      "2 µF",
+      "18 µF",
+      "0,5 µF"
+     ],
+     0,
+     "6 / 3 = 2."
+    ],
+    [
+     "On double R sans changer C. La constante de temps est :",
+     [
+      "doublée",
+      "divisée par 2",
+      "inchangée"
+     ],
+     0,
+     "τ est proportionnelle à R."
+    ]
+   ],
+   [
+    "Expliquez comment τ influence la durée de charge d'un condensateur, puis estimez cette durée pour R = 10 kΩ et C = 100 µF.",
+    "τ = 10 000 × 100 × 10⁻⁶ = 1 s ; charge en environ 5 s. Plus τ est grande, plus la charge est lente. Barème : τ (2), durée (2), explication (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le compte de résultat",
+  "d": "Charges, produits, bénéfice et perte.",
+  "lessons": [
+   [
+    "Charges et produits",
+    "Le compte de résultat récapitule les charges (achats, salaires, loyers) et les produits (ventes) d'une période. Résultat = produits − charges.",
+    [
+     [
+      "Un salaire versé est :",
+      [
+       "une charge",
+       "un produit",
+       "un apport"
+      ],
+      0,
+      "C'est une dépense de l'entreprise."
+     ],
+     [
+      "Produits de 80 000 DT et charges de 65 000 DT : le résultat est",
+      [
+       "un bénéfice de 15 000 DT",
+       "145 000 DT",
+       "une perte de 15 000 DT"
+      ],
+      0,
+      "80 000 − 65 000."
+     ]
+    ]
+   ],
+   [
+    "Bénéfice ou perte",
+    "Si les produits dépassent les charges, l'entreprise réalise un bénéfice ; sinon elle subit une perte. Le chiffre d'affaires est le montant des ventes de la période.",
+    [
+     [
+      "Charges de 90 000 DT et produits de 85 000 DT :",
+      [
+       "perte de 5 000 DT",
+       "bénéfice de 5 000 DT",
+       "résultat nul"
+      ],
+      0,
+      "85 000 − 90 000 est négatif."
+     ],
+     [
+      "Le chiffre d'affaires correspond :",
+      [
+       "aux ventes de la période",
+       "aux charges",
+       "aux dettes"
+      ],
+      0,
+      "C'est le total des ventes."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculer un résultat",
+   "Montants en dinars.",
+   [
+    [
+     "Ventes 120 000, achats 70 000, salaires 30 000 : le résultat est",
+     [
+      "20 000",
+      "100 000",
+      "−20 000"
+     ],
+     0,
+     "120 000 − 100 000."
+    ],
+    [
+     "Un loyer payé augmente :",
+     [
+      "les charges",
+      "les produits",
+      "le capital"
+     ],
+     0,
+     "C'est une dépense."
+    ]
+   ],
+   [
+    "Une boutique a vendu pour 50 000 DT, acheté des marchandises pour 28 000 DT, payé 12 000 DT de salaires et 4 000 DT de loyer. Calculez le résultat et commentez.",
+    "Charges = 28 000 + 12 000 + 4 000 = 44 000 ; résultat = 50 000 − 44 000 = 6 000 DT, un bénéfice. Barème : total des charges (2), résultat (2), commentaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Le GRAFCET",
+  "d": "Étapes, transitions, réceptivités et actions.",
+  "lessons": [
+   [
+    "Étapes et transitions",
+    "Le GRAFCET décrit le fonctionnement d'un automatisme par des étapes (carrés) reliées par des transitions auxquelles sont associées des réceptivités.",
+    [
+     [
+      "Une étape est représentée par :",
+      [
+       "un carré",
+       "un cercle",
+       "un triangle"
+      ],
+      0,
+      "Convention du GRAFCET."
+     ],
+     [
+      "Une transition est franchie quand l'étape précédente est active et que :",
+      [
+       "sa réceptivité est vraie",
+       "sa réceptivité est fausse",
+       "l'étape suivante est active"
+      ],
+      0,
+      "Les deux conditions sont nécessaires."
+     ]
+    ]
+   ],
+   [
+    "Les actions",
+    "Une action est associée à une étape : elle s'exécute tant que cette étape est active. L'étape initiale, active au départ, se dessine en double carré.",
+    [
+     [
+      "L'étape initiale se dessine :",
+      [
+       "en double carré",
+       "en rouge",
+       "sans cadre"
+      ],
+      0,
+      "Elle est repérée par un double carré."
+     ],
+     [
+      "Une action associée à l'étape 2 s'exécute :",
+      [
+       "tant que l'étape 2 est active",
+       "toujours",
+       "jamais"
+      ],
+      0,
+      "Elle est liée à l'étape."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Lire un GRAFCET",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "La condition associée à une transition s'appelle :",
+     [
+      "la réceptivité",
+      "l'action",
+      "l'étape"
+     ],
+     0,
+     "Elle autorise le franchissement."
+    ],
+    [
+     "Au démarrage, la seule étape active est :",
+     [
+      "l'étape initiale",
+      "la dernière étape",
+      "toutes les étapes"
+     ],
+     0,
+     "Le système part de l'étape initiale."
+    ]
+   ],
+   [
+    "Décrivez en étapes un portail qui s'ouvre sur appui d'un bouton, s'arrête au capteur « ouvert » et se referme après une temporisation.",
+    "Étape initiale (repos) ; étape 1 ouverture du moteur (bouton) ; étape 2 attente (capteur ouvert) ; étape 3 fermeture (fin de temporisation) ; retour à l'étape initiale. Barème : étapes (3), réceptivités (2), bouclage (1)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les sous-programmes : fonctions et procédures",
+  "d": "Découper un problème, paramètres formels et effectifs.",
+  "lessons": [
+   [
+    "Les fonctions",
+    "Une fonction reçoit des paramètres et renvoie une valeur ; on l'appelle dans une expression. Exemple : max(a, b).",
+    [
+     [
+      "Une fonction se distingue d'une procédure car elle :",
+      [
+       "renvoie une valeur",
+       "n'a jamais de paramètre",
+       "ne s'appelle pas"
+      ],
+      0,
+      "Elle retourne un résultat."
+     ],
+     [
+      "L'appel max(3, 8) renvoie :",
+      [
+       "8",
+       "3",
+       "11"
+      ],
+      0,
+      "Le plus grand des deux."
+     ]
+    ]
+   ],
+   [
+    "Procédures et paramètres",
+    "Une procédure exécute une suite d'actions sans renvoyer de valeur. Le paramètre formel est le nom donné à la définition ; le paramètre effectif est la valeur fournie à l'appel.",
+    [
+     [
+      "Dans l'appel carre(5), le nombre 5 est un paramètre :",
+      [
+       "effectif",
+       "formel",
+       "local seulement"
+      ],
+      0,
+      "C'est la valeur transmise."
+     ],
+     [
+      "Les sous-programmes servent à :",
+      [
+       "éviter de répéter du code",
+       "ralentir le programme",
+       "supprimer les variables"
+      ],
+      0,
+      "Ils découpent le problème."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Écrire des sous-programmes",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une fonction carre(x) renvoie x × x. carre(4) vaut",
+     [
+      "16",
+      "8",
+      "4"
+     ],
+     0,
+     "4 × 4."
+    ],
+    [
+     "Découper un programme en sous-programmes permet de :",
+     [
+      "résoudre un problème par morceaux",
+      "supprimer les tests",
+      "éviter toute saisie"
+     ],
+     0,
+     "Chaque morceau est plus simple."
+    ]
+   ],
+   [
+    "Écrivez une fonction maximum(T, n) qui renvoie le plus grand élément d'un tableau T de n cases.",
+    "Initialiser m à T[1] ; boucle Pour i de 2 à n ; si T[i] > m alors m ← T[i] ; renvoyer m. Barème : initialisation (2), boucle et test (2), retour (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "f": "letters",
+  "g": "fr",
+  "t": "Le texte théâtral",
+  "d": "Didascalies, répliques, monologue, tirade et aparté.",
+  "lessons": [
+   [
+    "Didascalies et répliques",
+    "Un texte de théâtre est composé de répliques, les paroles des personnages, et de didascalies, les indications de l'auteur (décor, gestes, ton), souvent écrites en italique ou entre parenthèses.",
+    [
+     [
+      "Les didascalies sont :",
+      [
+       "les indications de l'auteur",
+       "les paroles des personnages",
+       "le titre de la pièce"
+      ],
+      0,
+      "Elles guident la mise en scène."
+     ],
+     [
+      "Une réplique est :",
+      [
+       "une prise de parole d'un personnage",
+       "un décor",
+       "un acte"
+      ],
+      0,
+      "C'est ce que dit un personnage."
+     ]
+    ]
+   ],
+   [
+    "Monologue, tirade, aparté",
+    "Le monologue est la parole d'un personnage seul ; la tirade est une longue réplique ; l'aparté est une parole que les autres personnages sont censés ne pas entendre.",
+    [
+     [
+      "Une parole destinée au public que les autres personnages n'entendent pas est :",
+      [
+       "un aparté",
+       "un monologue",
+       "une didascalie"
+      ],
+      0,
+      "Convention du théâtre."
+     ],
+     [
+      "Un personnage seul sur scène qui exprime ses pensées fait :",
+      [
+       "un monologue",
+       "un dialogue",
+       "une didascalie"
+      ],
+      0,
+      "Il parle seul."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Lire une scène",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "« (Il se lève, furieux.) » est :",
+     [
+      "une didascalie",
+      "une réplique",
+      "un aparté"
+     ],
+     0,
+     "Indication de jeu."
+    ],
+    [
+     "Une pièce est découpée en :",
+     [
+      "actes et scènes",
+      "chapitres",
+      "strophes"
+     ],
+     0,
+     "Structure du texte théâtral."
+    ]
+   ],
+   [
+    "Écrivez un court dialogue théâtral de quatre répliques contenant deux didascalies.",
+    "Quatre répliques alternées, deux didascalies distinguées de la parole (parenthèses ou italique). Barème : dialogue (3), didascalies (2), présentation (1)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Le cercle trigonométrique",
+  "d": "Cosinus, sinus et valeurs usuelles.",
+  "lessons": [
+   [
+    "Cosinus et sinus",
+    "Sur le cercle trigonométrique, de rayon 1, le point associé à l'angle x a pour coordonnées (cos x, sin x). Pour tout x, cos² x + sin² x = 1.",
+    [
+     [
+      "cos² x + sin² x vaut :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "Le point est à distance 1 de l'origine."
+     ],
+     [
+      "cos 0 vaut :",
+      [
+       "1",
+       "0",
+       "−1"
+      ],
+      0,
+      "Le point est (1, 0)."
+     ]
+    ]
+   ],
+   [
+    "Valeurs usuelles",
+    "cos(π/3) = 1/2 ; sin(π/6) = 1/2 ; cos(π/2) = 0 ; sin(π/2) = 1 ; cos π = −1.",
+    [
+     [
+      "sin(π/2) vaut :",
+      [
+       "1",
+       "0",
+       "1/2"
+      ],
+      0,
+      "Le point est (0, 1)."
+     ],
+     [
+      "cos π vaut :",
+      [
+       "−1",
+       "1",
+       "0"
+      ],
+      0,
+      "Le point est (−1, 0)."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Utiliser le cercle",
+   "π radians valent 180°.",
+   [
+    [
+     "x est aigu et cos x = 3/5. Alors sin x vaut",
+     [
+      "4/5",
+      "3/5",
+      "5/4"
+     ],
+     0,
+     "sin² x = 1 − 9/25 = 16/25."
+    ],
+    [
+     "180° valent, en radians :",
+     [
+      "π",
+      "π/2",
+      "2π"
+     ],
+     0,
+     "Un demi-tour."
+    ]
+   ],
+   [
+    "Démontrez que cos² x + sin² x = 1 à partir du cercle trigonométrique.",
+    "Le point M(cos x, sin x) est sur le cercle de rayon 1 : OM² = cos² x + sin² x = 1² d'après le théorème de Pythagore. Barème : coordonnées (2), distance (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "La mitose et la division cellulaire",
+  "d": "Cycle cellulaire et phases de la mitose.",
+  "lessons": [
+   [
+    "Le cycle cellulaire",
+    "Le cycle cellulaire comprend l'interphase, pendant laquelle l'ADN est répliqué, puis la mitose, qui répartit le matériel génétique entre deux cellules filles.",
+    [
+     [
+      "L'ADN est répliqué pendant :",
+      [
+       "l'interphase",
+       "la télophase",
+       "l'anaphase"
+      ],
+      0,
+      "Avant la mitose."
+     ],
+     [
+      "La mitose produit :",
+      [
+       "deux cellules filles identiques",
+       "quatre cellules différentes",
+       "une seule cellule"
+      ],
+      0,
+      "Elle conserve le nombre de chromosomes."
+     ]
+    ]
+   ],
+   [
+    "Les phases de la mitose",
+    "La prophase condense les chromosomes ; la métaphase les aligne au centre ; l'anaphase sépare les chromatides ; la télophase reforme deux noyaux.",
+    [
+     [
+      "La séparation des chromatides a lieu en :",
+      [
+       "anaphase",
+       "prophase",
+       "métaphase"
+      ],
+      0,
+      "Chacune migre vers un pôle."
+     ],
+     [
+      "L'alignement au centre de la cellule a lieu en :",
+      [
+       "métaphase",
+       "télophase",
+       "interphase"
+      ],
+      0,
+      "Plan équatorial."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Suivre une mitose",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une cellule à 2n = 46 chromosomes fait une mitose. Chaque cellule fille a :",
+     [
+      "46 chromosomes",
+      "23 chromosomes",
+      "92 chromosomes"
+     ],
+     0,
+     "Le nombre est conservé."
+    ],
+    [
+     "Dans l'ordre, la deuxième phase de la mitose est :",
+     [
+      "la métaphase",
+      "l'anaphase",
+      "la télophase"
+     ],
+     0,
+     "Prophase, métaphase, anaphase, télophase."
+    ]
+   ],
+   [
+    "Décrivez en quatre phrases les quatre phases de la mitose, dans l'ordre.",
+    "Prophase, métaphase, anaphase, télophase, avec un fait caractéristique par phase. Barème : ordre (2), faits (4)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Revenu, consommation et épargne",
+  "d": "Revenu disponible, épargne et propension à consommer.",
+  "lessons": [
+   [
+    "Le revenu disponible",
+    "Le revenu disponible d'un ménage est son revenu après impôts et cotisations, augmenté des prestations reçues. Il sert à consommer ou à épargner.",
+    [
+     [
+      "Le revenu disponible sert à :",
+      [
+       "consommer ou épargner",
+       "produire",
+       "payer seulement des impôts"
+      ],
+      0,
+      "Deux emplois possibles."
+     ],
+     [
+      "Un impôt payé :",
+      [
+       "diminue le revenu disponible",
+       "augmente le revenu disponible",
+       "ne change rien"
+      ],
+      0,
+      "Il est prélevé sur le revenu."
+     ]
+    ]
+   ],
+   [
+    "Consommation et épargne",
+    "L'épargne est la part du revenu non consommée : S = R − C. La propension à consommer est le rapport C / R.",
+    [
+     [
+      "R = 1 000 et C = 800 : l'épargne S vaut",
+      [
+       "200",
+       "1 800",
+       "800"
+      ],
+      0,
+      "1 000 − 800."
+     ],
+     [
+      "La propension à consommer vaut alors :",
+      [
+       "0,8",
+       "0,2",
+       "1,25"
+      ],
+      0,
+      "800 / 1 000."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Épargner ou consommer",
+   "Montants en dinars.",
+   [
+    [
+     "R = 2 000 et S = 500 : la consommation C vaut",
+     [
+      "1 500",
+      "2 500",
+      "500"
+     ],
+     0,
+     "C = R − S."
+    ],
+    [
+     "Un ménage consomme tout son revenu. Son épargne est :",
+     [
+      "nulle",
+      "positive",
+      "négative"
+     ],
+     0,
+     "R − C = 0."
+    ]
+   ],
+   [
+    "Un ménage a un revenu de 1 200 DT et consomme 900 DT. Calculez son épargne et sa propension à consommer, puis commentez.",
+    "S = 300 DT ; C / R = 0,75 : il épargne 25 % de son revenu. Barème : épargne (2), propension (2), commentaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "Loi d'Ohm et puissance électrique",
+  "d": "Tension, intensité, résistance, puissance et énergie.",
+  "lessons": [
+   [
+    "La loi d'Ohm",
+    "Aux bornes d'un conducteur ohmique de résistance R, traversé par un courant d'intensité I : U = R × I (U en volts, R en ohms, I en ampères).",
+    [
+     [
+      "R = 10 Ω et I = 2 A : U vaut",
+      [
+       "20 V",
+       "5 V",
+       "12 V"
+      ],
+      0,
+      "10 × 2."
+     ],
+     [
+      "L'unité de la résistance est :",
+      [
+       "l'ohm",
+       "le volt",
+       "l'ampère"
+      ],
+      0,
+      "Symbole Ω."
+     ]
+    ]
+   ],
+   [
+    "Puissance et énergie",
+    "La puissance reçue est P = U × I, en watts. L'énergie consommée est E = P × t.",
+    [
+     [
+      "U = 12 V et I = 2 A : P vaut",
+      [
+       "24 W",
+       "6 W",
+       "14 W"
+      ],
+      0,
+      "12 × 2."
+     ],
+     [
+      "Une lampe de 60 W fonctionne 2 h : E vaut",
+      [
+       "120 Wh",
+       "30 Wh",
+       "62 Wh"
+      ],
+      0,
+      "60 × 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculs électriques",
+   "Utilisez U = R × I, P = U × I et E = P × t.",
+   [
+    [
+     "Sous 6 V, un conducteur laisse passer 0,5 A. Sa résistance est :",
+     [
+      "12 Ω",
+      "3 Ω",
+      "0,08 Ω"
+     ],
+     0,
+     "6 / 0,5."
+    ],
+    [
+     "Un radiateur de 2 000 W fonctionne 3 h. Il consomme :",
+     [
+      "6 kWh",
+      "6 Wh",
+      "0,6 kWh"
+     ],
+     0,
+     "2 kW × 3 h."
+    ]
+   ],
+   [
+    "Un fer à repasser de 1 100 W est branché sur 220 V. Calculez l'intensité du courant et la résistance du fer.",
+    "I = P / U = 5 A ; R = U / I = 44 Ω. Barème : intensité (3), résistance (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les chaînes de caractères",
+  "d": "Longueur, accès à un caractère, parcours et concaténation.",
+  "lessons": [
+   [
+    "Longueur et accès",
+    "Une chaîne de caractères est une suite de caractères. Sa longueur est donnée par long(ch) et ch[i] désigne le caractère de rang i. Exemple : long(« EduNova ») = 7.",
+    [
+     [
+      "long(« EduNova ») vaut :",
+      [
+       "7",
+       "6",
+       "8"
+      ],
+      0,
+      "Sept caractères."
+     ],
+     [
+      "ch[1] désigne :",
+      [
+       "le premier caractère",
+       "le dernier caractère",
+       "la longueur"
+      ],
+      0,
+      "Les rangs commencent à 1."
+     ]
+    ]
+   ],
+   [
+    "Parcours et concaténation",
+    "On parcourt une chaîne avec une boucle Pour i de 1 à long(ch). La concaténation colle deux chaînes : « abc » + « de » donne « abcde ».",
+    [
+     [
+      "« AB » + « CD » donne :",
+      [
+       "« ABCD »",
+       "« BA »",
+       "« AB CD »"
+      ],
+      0,
+      "On colle les deux chaînes."
+     ],
+     [
+      "Pour compter les voyelles d'une chaîne, on :",
+      [
+       "parcourt tous ses caractères",
+       "lit seulement le premier",
+       "calcule seulement sa longueur"
+      ],
+      0,
+      "Il faut tester chaque caractère."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Manipuler des chaînes",
+   "Les rangs commencent à 1.",
+   [
+    [
+     "long(« bonjour ») vaut :",
+     [
+      "7",
+      "6",
+      "8"
+     ],
+     0,
+     "Sept lettres."
+    ],
+    [
+     "Un palindrome se lit :",
+     [
+      "de la même façon dans les deux sens",
+      "dans un seul sens",
+      "en majuscules seulement"
+     ],
+     0,
+     "Comme « radar »."
+    ]
+   ],
+   [
+    "Écrivez l'algorithme qui compte le nombre de lettres « a » d'une chaîne ch.",
+    "Compteur à 0 ; boucle Pour i de 1 à long(ch) ; si ch[i] = « a » alors incrémenter ; afficher le compteur. Barème : compteur (2), boucle (2), test (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "f": "letters",
+  "g": "en",
+  "t": "Writing a formal letter",
+  "d": "Layout, greetings, closings and formal tone.",
+  "lessons": [
+   [
+    "The layout",
+    "A formal letter has your address, the date, the recipient's address, a greeting, the body and a closing. With « Dear Sir or Madam » we close with « Yours faithfully »; with « Dear Mr Smith » we close with « Yours sincerely ».",
+    [
+     [
+      "After « Dear Sir or Madam », the closing is:",
+      [
+       "Yours faithfully",
+       "Yours sincerely",
+       "Love from"
+      ],
+      0,
+      "We do not know the name."
+     ],
+     [
+      "After « Dear Mr Smith », the closing is:",
+      [
+       "Yours sincerely",
+       "Yours faithfully",
+       "See you"
+      ],
+      0,
+      "We know the name."
+     ]
+    ]
+   ],
+   [
+    "A formal tone",
+    "Use full forms (I am, not I'm), polite expressions such as « I would be grateful if… » and no slang.",
+    [
+     [
+      "Which sentence is formal?",
+      [
+       "I would be grateful if you could reply.",
+       "Hey, write back soon!",
+       "Gimme an answer."
+      ],
+      0,
+      "It is polite and complete."
+     ],
+     [
+      "In a formal letter you should avoid:",
+      [
+       "slang and contractions",
+       "a greeting",
+       "a closing"
+      ],
+      0,
+      "They sound informal."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Formal writing",
+   "Answer using the lesson.",
+   [
+    [
+     "« I am writing to apply for the post » is usually:",
+     [
+      "the opening sentence",
+      "the closing",
+      "the address"
+     ],
+     0,
+     "It states the purpose."
+    ],
+    [
+     "Which request is more polite?",
+     [
+      "Could you send me the details?",
+      "Send me the details.",
+      "Details now."
+     ],
+     0,
+     "It uses a polite question."
+    ]
+   ],
+   [
+    "Write a short formal letter (about 80 words) to a school director asking for information about a summer course.",
+    "Correct layout, formal tone, a clear request and a closing that matches the greeting. Marking: layout (2), tone (2), content (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "f": "letters",
+  "g": "fr",
+  "t": "Le schéma narratif",
+  "d": "Les cinq étapes d'un récit.",
+  "lessons": [
+   [
+    "Les étapes du récit",
+    "Un récit comporte une situation initiale, un élément perturbateur, des péripéties, un dénouement et une situation finale.",
+    [
+     [
+      "L'événement qui bouleverse la situation de départ est :",
+      [
+       "l'élément perturbateur",
+       "le dénouement",
+       "la situation finale"
+      ],
+      0,
+      "Il lance l'histoire."
+     ],
+     [
+      "La situation initiale présente :",
+      [
+       "les personnages et le cadre",
+       "la fin de l'histoire",
+       "le dénouement"
+      ],
+      0,
+      "C'est le point de départ."
+     ]
+    ]
+   ],
+   [
+    "Péripéties et dénouement",
+    "Les péripéties sont les actions qui font avancer l'histoire ; le dénouement résout le problème posé ; la situation finale décrit le nouvel équilibre.",
+    [
+     [
+      "Le dénouement :",
+      [
+       "résout le problème",
+       "introduit le problème",
+       "décrit le décor"
+      ],
+      0,
+      "Il met fin à l'intrigue."
+     ],
+     [
+      "Les péripéties se situent :",
+      [
+       "entre l'élément perturbateur et le dénouement",
+       "avant la situation initiale",
+       "après la situation finale"
+      ],
+      0,
+      "Elles forment le milieu du récit."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Repérer les étapes",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Un chat disparaît le soir de l'anniversaire : c'est :",
+     [
+      "l'élément perturbateur",
+      "la situation finale",
+      "le dénouement"
+     ],
+     0,
+     "Il trouble la situation initiale."
+    ],
+    [
+     "Un récit commence par :",
+     [
+      "la situation initiale",
+      "le dénouement",
+      "l'élément perturbateur"
+     ],
+     0,
+     "Elle ouvre l'histoire."
+    ]
+   ],
+   [
+    "Résumez en cinq phrases, une par étape, un conte que vous connaissez.",
+    "Une phrase par étape du schéma narratif, dans l'ordre. Barème : une étape correcte (1) × 5, clarté (1)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "La photosynthèse : conditions et bilan",
+  "d": "Conditions et bilan de la photosynthèse.",
+  "lessons": [
+   [
+    "Ce qu'il faut à la plante",
+    "La photosynthèse se déroule dans les parties vertes, grâce à la chlorophylle. Elle utilise l'eau, le dioxyde de carbone et la lumière.",
+    [
+     [
+      "La photosynthèse a besoin de :",
+      [
+       "lumière, eau et dioxyde de carbone",
+       "oxygène seulement",
+       "sucre seulement"
+      ],
+      0,
+      "Les trois conditions."
+     ],
+     [
+      "Le pigment qui capte la lumière est :",
+      [
+       "la chlorophylle",
+       "l'amidon",
+       "l'hémoglobine"
+      ],
+      0,
+      "Il donne la couleur verte."
+     ]
+    ]
+   ],
+   [
+    "Ce que la plante produit",
+    "La plante produit des sucres, souvent stockés sous forme d'amidon, et libère du dioxygène. Bilan : dioxyde de carbone + eau → glucose + dioxygène, à la lumière.",
+    [
+     [
+      "La photosynthèse libère :",
+      [
+       "du dioxygène",
+       "du dioxyde de carbone",
+       "de l'azote"
+      ],
+      0,
+      "Le dioxygène est rejeté."
+     ],
+     [
+      "Le sucre produit est souvent stocké sous forme :",
+      [
+       "d'amidon",
+       "de protéines",
+       "d'hémoglobine"
+      ],
+      0,
+      "Réserve de la plante."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Étudier la photosynthèse",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une plante laissée longtemps à l'obscurité :",
+     [
+      "ne fait pas de photosynthèse",
+      "en fait davantage",
+      "produit plus de dioxygène"
+     ],
+     0,
+     "Il manque la lumière."
+    ],
+    [
+     "L'eau iodée colore l'amidon en :",
+     [
+      "bleu-noir",
+      "rouge",
+      "vert"
+     ],
+     0,
+     "Test de l'amidon."
+    ]
+   ],
+   [
+    "Décrivez une expérience simple montrant que la lumière est nécessaire à la production d'amidon par une feuille.",
+    "Une feuille exposée et une feuille maintenue à l'obscurité (ou en partie couverte), puis test à l'eau iodée : amidon seulement à la lumière. Barème : protocole (2), témoin (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "Le circuit économique",
+  "d": "Flux réels, flux monétaires et rôle de l'État.",
+  "lessons": [
+   [
+    "Les flux",
+    "Les ménages offrent leur travail et reçoivent des revenus ; les entreprises produisent des biens et des services et les vendent aux ménages. On distingue les flux réels (biens, travail) et les flux monétaires (paiements, revenus).",
+    [
+     [
+      "Un salaire est un flux :",
+      [
+       "monétaire",
+       "réel",
+       "gratuit"
+      ],
+      0,
+      "C'est un paiement."
+     ],
+     [
+      "La livraison d'un bien est un flux :",
+      [
+       "réel",
+       "monétaire",
+       "fiscal"
+      ],
+      0,
+      "Un bien circule."
+     ]
+    ]
+   ],
+   [
+    "Le rôle de l'État",
+    "L'État prélève des impôts, verse des prestations et des salaires et produit des services publics comme l'école ou la santé. Il intervient dans le circuit entre ménages et entreprises.",
+    [
+     [
+      "Les impôts sont un flux :",
+      [
+       "des agents vers l'État",
+       "de l'État vers les entreprises seulement",
+       "entre deux ménages"
+      ],
+      0,
+      "Ils alimentent le budget."
+     ],
+     [
+      "L'école publique est :",
+      [
+       "un service public",
+       "un impôt",
+       "un profit privé"
+      ],
+      0,
+      "Elle est financée par l'État."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Lire le circuit",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Les ménages dépensent leur revenu pour acheter :",
+     [
+      "des biens et des services",
+      "uniquement des impôts",
+      "du capital"
+     ],
+     0,
+     "Ce sont leurs achats."
+    ],
+    [
+     "Les entreprises versent aux ménages :",
+     [
+      "des salaires",
+      "des impôts",
+      "des allocations"
+     ],
+     0,
+     "Rémunération du travail."
+    ]
+   ],
+   [
+    "Décrivez le circuit économique simple entre ménages et entreprises, avec les flux réels et monétaires.",
+    "Ménages vers entreprises : travail (réel) ; entreprises vers ménages : salaires (monétaire) ; entreprises vers ménages : biens (réel) ; ménages vers entreprises : dépenses (monétaire). Barème : 1,5 point par flux."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "Architecture d'un ordinateur",
+  "d": "Processeur, mémoires et périphériques.",
+  "lessons": [
+   [
+    "L'unité centrale",
+    "Le processeur exécute les instructions ; la mémoire vive (RAM) conserve temporairement les données et les programmes en cours ; le disque conserve durablement les fichiers.",
+    [
+     [
+      "La mémoire vive conserve les données :",
+      [
+       "temporairement",
+       "même éteinte",
+       "jamais"
+      ],
+      0,
+      "Elle se vide à l'extinction."
+     ],
+     [
+      "Le composant qui exécute les instructions est :",
+      [
+       "le processeur",
+       "le disque",
+       "l'écran"
+      ],
+      0,
+      "C'est le cerveau de la machine."
+     ]
+    ]
+   ],
+   [
+    "Les périphériques",
+    "Les périphériques d'entrée (clavier, souris) envoient des données à l'ordinateur ; ceux de sortie (écran, imprimante) les restituent.",
+    [
+     [
+      "Un clavier est un périphérique :",
+      [
+       "d'entrée",
+       "de sortie",
+       "de stockage"
+      ],
+      0,
+      "Il envoie des données."
+     ],
+     [
+      "Une imprimante est un périphérique :",
+      [
+       "de sortie",
+       "d'entrée",
+       "de calcul"
+      ],
+      0,
+      "Elle restitue des données."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Reconnaître les composants",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Pour conserver un fichier après l'extinction, on l'enregistre :",
+     [
+      "sur le disque",
+      "en mémoire vive",
+      "sur l'écran"
+     ],
+     0,
+     "Stockage durable."
+    ],
+    [
+     "Un écran tactile est :",
+     [
+      "à la fois d'entrée et de sortie",
+      "uniquement de sortie",
+      "uniquement d'entrée"
+     ],
+     0,
+     "Il affiche et reçoit les touches."
+    ]
+   ],
+   [
+    "Expliquez la différence entre la mémoire vive et le disque dur, avec un exemple.",
+    "Mémoire vive : rapide mais temporaire (programmes ouverts) ; disque : durable mais plus lent (documents). Barème : mémoire vive (2), disque (2), exemple (2)."
+   ]
+  ]
  }
 ]

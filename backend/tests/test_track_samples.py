@@ -1,5 +1,7 @@
 """Cours de départ propres à une filière."""
 
+from collections import Counter
+
 from fastapi.testclient import TestClient
 
 from app.modules.catalog.data import LEVEL_TRACKS, TRACK_PROGRAM
@@ -11,9 +13,11 @@ TRACK_SAMPLES = [sample for sample in SAMPLES if sample.get("track")]
 API = "/api/v1"
 
 
-def test_every_track_of_every_level_has_a_starter_course() -> None:
-    offered = {(sample["level"], sample["track"]) for sample in TRACK_SAMPLES}
-    assert offered == {(level, track) for level, tracks in LEVEL_TRACKS.items() for track in tracks}
+def test_every_track_of_every_level_has_two_starter_courses() -> None:
+    offered = Counter((sample["level"], sample["track"]) for sample in TRACK_SAMPLES)
+    wanted = {(level, track) for level, tracks in LEVEL_TRACKS.items() for track in tracks}
+    assert set(offered) == wanted
+    assert min(offered.values()) >= 2, offered
     for sample in TRACK_SAMPLES:
         assert sample["subject"] in TRACK_PROGRAM[sample["track"]], sample["title"]
 
