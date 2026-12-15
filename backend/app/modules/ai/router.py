@@ -22,10 +22,12 @@ class LessonText(BaseModel):
 
 class Draft(BaseModel):
     questions: list[QuestionIn]
+    dropped: int = 0  # questions du modèle écartées car invérifiables dans la leçon
 
 
 class HomeworkDraft(BaseModel):
     questions: list[ItemIn]
+    dropped: int = 0
 
 
 class Availability(BaseModel):
@@ -51,16 +53,10 @@ def quiz_draft(
     language, level = course.language, course.level
     db.close()  # la génération dure des minutes : ne pas garder de connexion à la base
     settings = request.app.state.settings
-    return Draft(
-        questions=orchestrator.quiz_draft(
-            settings.ai_url,
-            settings.ai_timeout_seconds,
-            body.title,
-            body.content,
-            language,
-            level,
-        )
+    questions, dropped = orchestrator.quiz_draft(
+        settings.ai_url, settings.ai_timeout_seconds, body.title, body.content, language, level
     )
+    return Draft(questions=questions, dropped=dropped)
 
 
 @router.post("/courses/{course_id}/homework-draft")
@@ -78,8 +74,7 @@ def homework_draft(
     title, language, level = course.title, course.language, course.level
     db.close()  # la génération dure des minutes : ne pas garder de connexion à la base
     settings = request.app.state.settings
-    return HomeworkDraft(
-        questions=orchestrator.homework_draft(
-            settings.ai_url, settings.ai_timeout_seconds, title, lessons, language, level
-        )
+    questions, dropped = orchestrator.homework_draft(
+        settings.ai_url, settings.ai_timeout_seconds, title, lessons, language, level
     )
+    return HomeworkDraft(questions=questions, dropped=dropped)

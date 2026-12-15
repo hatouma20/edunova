@@ -192,7 +192,9 @@ def test_a_draft_is_filtered_against_the_lesson(
     invented = {**GOOD, "fact": "Le soleil est une étoile très chaude."}
 
     model.reply = json.dumps({"questions": [invented, GOOD]})
-    assert len(ask(teacher, course_id).json()["questions"]) == 1
+    draft = ask(teacher, course_id).json()
+    assert len(draft["questions"]) == 1
+    assert draft["dropped"] == 1  # l'enseignant sait qu'une question a été écartée
 
     model.reply = json.dumps({"questions": [invented]})
     assert ask(teacher, course_id).json()["error"]["code"] == "ai_unusable"
@@ -259,7 +261,9 @@ def test_homework_questions_not_backed_by_the_lesson_are_dropped(
     }
 
     model.reply = json.dumps({"choice": [GOOD], "open": [invented]})
-    assert len(ask_homework(teacher, course_id).json()["questions"]) == 1
+    draft = ask_homework(teacher, course_id).json()
+    assert len(draft["questions"]) == 1
+    assert draft["dropped"] == 1
 
     model.reply = json.dumps({"choice": [], "open": [invented]})
     assert ask_homework(teacher, course_id).json()["error"]["code"] == "ai_unusable"

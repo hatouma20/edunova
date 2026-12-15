@@ -196,9 +196,21 @@ def usable(raw: str, lesson_text: str = "") -> list[QuestionIn]:
     return questions
 
 
+def proposed(raw: str, *keys: str) -> int:
+    """Nombre de questions que le modèle a proposées, écartées ou non."""
+    try:
+        data = json.loads(raw)
+        if not keys:
+            return len(data["questions"])
+        return sum(len(data[key]) for key in keys)
+    except (ValueError, KeyError, TypeError):
+        return 0
+
+
 def quiz_draft(
     url: str, timeout: int, title: str, content: str, language: str, level: str
-) -> list[QuestionIn]:
+) -> tuple[list[QuestionIn], int]:
+    """Les questions gardées, et combien ont été écartées faute de pouvoir les vérifier."""
     if not url:
         raise UNAVAILABLE
     if not BUSY.acquire(blocking=False):
@@ -206,14 +218,13 @@ def quiz_draft(
     try:
         system = SYSTEM.format(language=LANGUAGES[language], level=level)
         lesson = f"Lesson title: {title}\n\nLesson:\n{content[:MAX_LESSON_CHARS]}"
-        questions = usable(
-            complete(url, timeout, system, lesson), f"{title}\n{content[:MAX_LESSON_CHARS]}"
-        )
+        raw = complete(url, timeout, system, lesson)
+        questions = usable(raw, f"{title}\n{content[:MAX_LESSON_CHARS]}")
     finally:
         BUSY.release()
     if not questions:
         raise UNUSABLE
-    return questions
+    return questions, max(proposed(raw) - len(questions), 0)
 
 
 def is_ready(url: str) -> bool:
@@ -279,7 +290,7 @@ def homework_draft(
     lessons: list[tuple[str, str]],
     language: str,
     level: str,
-) -> list[ItemIn]:
+) -> tuple[list[ItemIn], int]:
     if not url:
         raise UNAVAILABLE
     if not BUSY.acquire(blocking=False):
@@ -290,9 +301,10 @@ def homework_draft(
             f"Lesson: {title}\n{content}" for title, content in lessons
         )
         text = text[:MAX_LESSON_CHARS]
-        items = usable_homework(complete(url, timeout, system, text, HOMEWORK_SCHEMA), text)
+        raw = complete(url, timeout, system, text, HOMEWORK_SCHEMA)
+        items = usable_homework(raw, text)
     finally:
         BUSY.release()
     if not items:
         raise UNUSABLE
-    return items
+    return items, max(proposed(raw, "choice", "open") - len(items), 0)

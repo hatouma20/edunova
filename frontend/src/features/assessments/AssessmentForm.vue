@@ -24,6 +24,7 @@ const form = reactive({
 const element = ref<HTMLFormElement>()
 const drafting = useAction()
 const drafted = ref(false)
+const dropped = ref(0)
 
 const add = (type: 'choice' | 'text') =>
   form.questions.push({ type, prompt: '', choices: '', answer: 1, explanation: '', points: 2 })
@@ -32,7 +33,9 @@ if (!props.assessment) add('choice')
 /** Les propositions rejoignent le formulaire : rien n'est enregistré sans l'enseignant. */
 async function draft() {
   await drafting.run(async () => {
-    const { questions } = await api<{ questions: Item[] }>('POST', `/teacher/courses/${props.draftFor}/homework-draft`)
+    const proposal = await api<{ questions: Item[]; dropped: number }>('POST', `/teacher/courses/${props.draftFor}/homework-draft`)
+    const { questions } = proposal
+    dropped.value = proposal.dropped
     // Une question vierge (celle d'un nouveau devoir) laisse la place aux propositions.
     form.questions = form.questions.filter((q) => q.prompt.trim() || q.choices.trim())
     form.questions.push(...questions.map((q) => ({ ...q, choices: q.choices.join('\n'), answer: (q.answer ?? 0) + 1 })))
@@ -88,7 +91,10 @@ function send(publish: boolean) {
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
 
-    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">{{ t('assistant.reviewHomework') }}</p>
+    <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">
+      {{ t('assistant.reviewHomework') }}
+      <span v-if="dropped"> {{ t('assistant.dropped', { count: dropped }) }}</span>
+    </p>
     <p v-if="drafting.busy.value" role="status" class="text-sm text-slate-600">{{ t('assistant.wait') }}</p>
     <ErrorMessage :code="drafting.error.value" />
     <div class="flex flex-wrap gap-2">

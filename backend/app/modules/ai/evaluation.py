@@ -6,10 +6,12 @@ gardées et pourquoi les autres sont écartées. Le modèle doit tourner (AI_URL
 """
 
 import json
+import os
 import random
 import sys
 import time
 from collections import Counter
+from pathlib import Path
 
 from app.core.config import Settings
 from app.modules.ai import orchestrator
@@ -35,37 +37,69 @@ def lessons(count: int, seed: int) -> list[tuple[str, str, str, str]]:
     return picked
 
 
-def main() -> int:
-    count = int(sys.argv[1]) if len(sys.argv) > 1 else 6
-    seed = int(sys.argv[2]) if len(sys.argv) > 2 else 1
-    settings = Settings()
-    if not settings.ai_url:
-        print("AI_URL n'est pas défini : aucun modèle à mesurer.", file=sys.stderr)
-        return 1
-    reasons: Counter[str] = Counter()
-    asked = kept = failures = 0
-    started = time.monotonic()
+def generate(count: int, seed: int, settings: Settings) -> list[dict[str, str]]:
+    runs = []
     for language, level, title, content in lessons(count, seed):
         system = orchestrator.SYSTEM.format(language=orchestrator.LANGUAGES[language], level=level)
         text = f"Lesson title: {title}\n\nLesson:\n{content[: orchestrator.MAX_LESSON_CHARS]}"
+        started = time.monotonic()
         try:
             raw = orchestrator.complete(settings.ai_url, settings.ai_timeout_seconds, system, text)
-            items = json.loads(raw)["questions"]
         except Exception as error:  # noqa: BLE001 - on mesure, on ne s'arrête pas à un échec
+            raw = f"ERREUR {type(error).__name__}"
+        seconds = f"{time.monotonic() - started:.0f}"
+        runs.append(
+            {
+                "language": language,
+                "level": level,
+                "title": title,
+                "content": content,
+                "raw": raw,
+                "seconds": seconds,
+            }
+        )
+    return runs
+
+
+def main() -> int:
+    """EVAL_DUMP=fichier garde les sorties brutes ; EVAL_REPLAY=fichier les rejuge sans modèle ;
+    EVAL_SHOW=1 affiche les questions écartées."""
+    count = int(sys.argv[1]) if len(sys.argv) > 1 else 6
+    seed = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+    replay = os.environ.get("EVAL_REPLAY")
+    if replay:
+        runs = json.loads(Path(replay).read_text(encoding="utf-8"))
+    else:
+        settings = Settings()
+        if not settings.ai_url:
+            print("AI_URL n'est pas défini : aucun modèle à mesurer.", file=sys.stderr)
+            return 1
+        runs = generate(count, seed, settings)
+        if dump := os.environ.get("EVAL_DUMP"):
+            Path(dump).write_text(json.dumps(runs, ensure_ascii=False), encoding="utf-8")
+    reasons: Counter[str] = Counter()
+    asked = kept = failures = seconds = 0
+    for run in runs:
+        try:
+            items = json.loads(run["raw"])["questions"]
+        except (ValueError, KeyError, TypeError):
             failures += 1
-            print(f"[{language} {level}] {title[:40]} : échec ({type(error).__name__})")
+            print(f"[{run['language']} {run['level']}] {run['title'][:40]} : échec")
             continue
-        lesson_words = orchestrator.words(f"{title}\n{content}")
+        seconds += int(run.get("seconds", 0))
+        lesson_words = orchestrator.words(f"{run['title']}\n{run['content']}")
         verdicts = [orchestrator.judge(item, lesson_words) for item in items]
         asked += len(verdicts)
         kept += sum(verdict is None for verdict in verdicts)
         reasons.update(verdict for verdict in verdicts if verdict)
         good = sum(verdict is None for verdict in verdicts)
-        print(f"[{language} {level}] {title[:40]} : {good}/{len(verdicts)}")
-    minutes = (time.monotonic() - started) / 60
-    print(
-        f"\n{kept}/{asked} questions gardées, {failures} génération(s) en échec, {minutes:.1f} min"
-    )
+        print(f"[{run['language']} {run['level']}] {run['title'][:40]} : {good}/{len(verdicts)}")
+        if os.environ.get("EVAL_SHOW"):
+            for item, verdict in zip(items, verdicts, strict=True):
+                if verdict:
+                    print(f"    ÉCARTÉE ({verdict}) : {json.dumps(item, ensure_ascii=False)}")
+    mean = seconds / max(len(runs) - failures, 1)
+    print(f"\n{kept}/{asked} questions gardées, {failures} échec(s), {mean:.0f} s par génération")
     for reason, number in reasons.most_common():
         print(f"  écartées : {reason} × {number}")
     return 0
