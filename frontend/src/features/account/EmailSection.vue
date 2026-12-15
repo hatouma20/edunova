@@ -31,7 +31,7 @@ async function change() {
 </script>
 
 <template>
-  <section v-if="auth.user?.email" class="card mt-6 flex max-w-sm flex-col gap-2">
+  <section v-if="auth.user?.email" class="card flex flex-col gap-2">
     <h2 class="font-semibold">{{ t('auth.email') }}</h2>
     <p dir="ltr" class="break-all text-start">{{ auth.user.email }}</p>
     <p v-if="auth.user.email_verified" class="text-sm text-emerald-700">{{ t('email.confirmed') }}</p>

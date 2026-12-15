@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
@@ -37,14 +38,17 @@ async function send(method: string, path: string, body?: unknown) {
 </script>
 
 <template>
-  <h1 class="title">{{ t('nav.reports') }}</h1>
+  <PageHeader :title="t('nav.reports')" :subtitle="t('reports.intro')" />
   <ErrorMessage :code="action.error.value" class="mb-4" />
   <StateBlock :loading="loading && !data" :error="error">
-    <p v-if="!data?.open.length" class="text-slate-600">{{ t('reports.none') }}</p>
+    <p v-if="!data?.open.length" class="card text-center text-slate-600">{{ t('reports.none') }}</p>
     <ul class="flex flex-col gap-3">
-      <li v-for="item in data?.open" :key="item.id" class="card flex flex-col gap-2">
-        <p class="font-semibold" dir="auto">{{ item.course_title }} · {{ item.lesson_title }}</p>
-        <p class="text-sm text-slate-600">{{ item.teacher_name }} · {{ t(`roles.${item.reporter_role}`) }} · {{ date(item.created_at) }}</p>
+      <li v-for="item in data?.open" :key="item.id" class="card flex flex-col gap-3">
+        <div class="flex flex-wrap items-start justify-between gap-2">
+          <p class="font-bold" dir="auto">{{ item.course_title }} · {{ item.lesson_title }}</p>
+          <span class="pill pill-warn">{{ t('reports.by', { role: t(`roles.${item.reporter_role}`) }) }}</span>
+        </div>
+        <p class="text-sm text-slate-600" dir="auto">{{ item.teacher_name }} · {{ date(item.created_at) }}</p>
         <p class="whitespace-pre-line rounded-lg bg-amber-50 p-3" dir="auto">{{ isolateMath(item.reason) }}</p>
         <div class="flex flex-wrap gap-3">
           <RouterLink v-if="item.lesson_id" :to="`/lessons/${item.lesson_id}`" class="text-brand-700 underline">{{ t('reports.open') }}</RouterLink>
@@ -58,7 +62,7 @@ async function send(method: string, path: string, body?: unknown) {
     </ul>
 
     <template v-if="data?.blocked.length">
-      <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('reports.blockedCourses') }}</h2>
+      <h2 class="mt-8 mb-3 text-xl font-bold">{{ t('reports.blockedCourses') }}</h2>
       <ul class="flex flex-col gap-2">
         <li v-for="course in data.blocked" :key="course.course_id" class="card flex flex-wrap items-center justify-between gap-2">
           <span dir="auto">{{ course.title }} · {{ course.teacher_name }} — {{ isolateMath(course.note) }}</span>

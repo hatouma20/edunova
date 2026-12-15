@@ -243,7 +243,8 @@
     "add": "Ajouter un enfant",
     "empty": "Aucun compte enfant.",
     "hint": "Votre enfant se connecte avec ce nom d’utilisateur (lettres latines, chiffres).",
-    "resetPassword": "Changer son mot de passe"
+    "resetPassword": "Changer son mot de passe",
+    "intro": "Créez le compte de votre enfant et suivez son travail depuis votre tableau de bord."
   },
   "admin": {
     "approve": "Valider",
@@ -435,7 +436,9 @@
     "block": "Retirer le cours",
     "blockedCourses": "Cours retirés",
     "lift": "Rétablir",
-    "blockedNotice": "Ce cours a été retiré par l’administration :"
+    "blockedNotice": "Ce cours a été retiré par l’administration :",
+    "intro": "Chaque signalement attend votre décision : l'écarter, ou retirer le cours avec une note à l'enseignant.",
+    "by": "Signalé par : {role}"
   },
   "privacy": {
     "title": "Mes données",
