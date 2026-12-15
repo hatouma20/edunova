@@ -50641,5 +50641,1552 @@
     "13 = 1101 ; 11010 = 26. Barème : 3 points par conversion."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s4",
+  "g": "ar",
+  "t": "الأدب الأندلسي والموشحات",
+  "d": "الشعر الأندلسي وخصائصه وفن الموشح.",
+  "lessons": [
+   [
+    "الأندلس وأدبها",
+    "ازدهر الأدب في الأندلس بعد الفتح الإسلامي، وتأثر بالطبيعة الخلابة والحضارة المتنوعة. من أعلامه ابن زيدون وابن خفاجة وابن حزم الظاهري ولسان الدين بن الخطيب.",
+    [
+     [
+      "من شعراء الأندلس:",
+      [
+       "ابن زيدون",
+       "المتنبي",
+       "الفرزدق"
+      ],
+      0,
+      "قرطبة."
+     ],
+     [
+      "ميّز الأدب الأندلسي:",
+      [
+       "وصف الطبيعة",
+       "غياب الشعر",
+       "هجر الغزل"
+      ],
+      0,
+      "جمال البيئة."
+     ]
+    ]
+   ],
+   [
+    "الموشح",
+    "الموشح فن شعري أندلسي يتكون من أدوار وأقفال وتتنوع قوافيه، وغالبًا ما يُغنّى. ابتكره الأندلسيون خروجًا عن وحدة القافية الصارمة. ومن أشهره موشح «جادك الغيث».",
+    [
+     [
+      "الموشح:",
+      [
+       "فن أندلسي متنوع القوافي",
+       "قصيدة جاهلية",
+       "نثر خطابي"
+      ],
+      0,
+      "ابتكار."
+     ],
+     [
+      "اشتهر موشح:",
+      [
+       "جادك الغيث",
+       "قفا نبك",
+       "لامية العرب"
+      ],
+      0,
+      "لسان الدين."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الأندلس",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الموشح يتميز بـ:",
+     [
+      "تعدد القوافي والأقفال",
+      "قافية واحدة",
+      "لا وزن له"
+     ],
+     0,
+     "شكل."
+    ],
+    [
+     "الطبيعة في الشعر الأندلسي:",
+     [
+      "حاضرة بقوة",
+      "غائبة",
+      "محرمة"
+     ],
+     0,
+     "وصف."
+    ]
+   ],
+   [
+    "قارن بين القصيدة العمودية والموشح في الشكل.",
+    "العمودية: قافية موحدة وشطران. الموشح: أدوار وأقفال وقوافٍ متعددة. التنقيط: العمودية (3)، الموشح (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "الدستور والنظام السياسي التونسي",
+  "d": "مبادئ الدستور والسلط العمومية.",
+  "lessons": [
+   [
+    "الدستور",
+    "الدستور القانون الأعلى في الدولة، ينظم السلطات ويضمن الحقوق والحريات. وفي تونس تنص الدساتير على سيادة الشعب وفصل السلط واستقلال القضاء.",
+    [
+     [
+      "الدستور هو:",
+      [
+       "القانون الأعلى",
+       "قرار وزاري",
+       "عرف اجتماعي"
+      ],
+      0,
+      "تدرج القواعد."
+     ],
+     [
+      "يضمن الدستور:",
+      [
+       "الحقوق والحريات",
+       "التمييز",
+       "الاستبداد"
+      ],
+      0,
+      "وظيفة."
+     ]
+    ]
+   ],
+   [
+    "السلط والمؤسسات",
+    "تتوزع الوظائف بين رئيس الدولة والحكومة والبرلمان والقضاء. ويتولى البرلمان التشريع والرقابة، ويضمن القضاء احترام القانون، وتراقب المحكمة الدستورية دستورية القوانين.",
+    [
+     [
+      "مراقبة دستورية القوانين من دور:",
+      [
+       "المحكمة الدستورية",
+       "الحكومة",
+       "الصحافة"
+      ],
+      0,
+      "رقابة."
+     ],
+     [
+      "البرلمان:",
+      [
+       "يشرّع ويراقب",
+       "ينفذ فقط",
+       "يحاكم"
+      ],
+      0,
+      "مهام."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الدستور",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "سيادة الشعب تعني:",
+     [
+      "الشعب مصدر السلطة",
+      "الحاكم مصدرها",
+      "لا مصدر"
+     ],
+     0,
+     "مبدأ."
+    ],
+    [
+     "استقلال القضاء يحمي:",
+     [
+      "الحقوق",
+      "الاستبداد",
+      "التزوير"
+     ],
+     0,
+     "ضمانة."
+    ]
+   ],
+   [
+    "اشرح بمثال كيف يحمي الدستور المواطن من تعسف السلطة.",
+    "المحكمة الدستورية تلغي قانونًا مخالفًا للحريات. التنقيط: المبدأ (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les bases de données relationnelles : modélisation",
+  "d": "Entités, associations et clés.",
+  "lessons": [
+   [
+    "Le modèle entité-association",
+    "On représente les données par des entités (Élève, Cours) liées par des associations (s'inscrit à). Chaque entité devient une table avec une clé primaire ; une association plusieurs-à-plusieurs devient une table de liaison.",
+    [
+     [
+      "Une entité devient :",
+      [
+       "Une table",
+       "Une colonne",
+       "Un fichier image"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "Une association n–n devient :",
+      [
+       "Une table de liaison",
+       "Une clé primaire seule",
+       "Rien"
+      ],
+      0,
+      "modélisation."
+     ]
+    ]
+   ],
+   [
+    "Clés et intégrité",
+    "La clé primaire identifie une ligne. La clé étrangère référence la clé primaire d'une autre table et garantit l'intégrité référentielle : on ne peut pas inscrire un élève inexistant.",
+    [
+     [
+      "La clé étrangère :",
+      [
+       "Référence une autre table",
+       "Supprime les lignes",
+       "Trie les lignes"
+      ],
+      0,
+      "lien."
+     ],
+     [
+      "L'intégrité référentielle évite :",
+      [
+       "Les références à des lignes inexistantes",
+       "Les requêtes",
+       "Les tables"
+      ],
+      0,
+      "cohérence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Modèle",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Table ELEVE(id, nom) et INSCRIPTION(id_eleve, id_cours) : id_eleve est :",
+     [
+      "Une clé étrangère",
+      "Une clé primaire seule",
+      "Un index inutile"
+     ],
+     0,
+     "référence."
+    ],
+    [
+     "Une clé primaire doit être :",
+     [
+      "Unique",
+      "Répétée",
+      "Vide"
+     ],
+     0,
+     "identifiant."
+    ]
+   ],
+   [
+    "Modélise en trois tables (élèves, cours, inscriptions) et indique les clés.",
+    "ELEVE(id), COURS(id), INSCRIPTION(id_eleve, id_cours). Barème : tables (3), clés (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les inégalités et la redistribution",
+  "d": "Mesurer les inégalités et rôle de l'État.",
+  "lessons": [
+   [
+    "Les inégalités",
+    "Les inégalités de revenus se mesurent par le rapport entre revenus des plus riches et des plus pauvres, ou par le coefficient de Gini (0 = égalité parfaite, 1 = inégalité maximale). Elles peuvent être économiques, sociales ou territoriales.",
+    [
+     [
+      "Un coefficient de Gini proche de 1 indique :",
+      [
+       "Fortes inégalités",
+       "Égalité parfaite",
+       "Aucune donnée"
+      ],
+      0,
+      "indicateur."
+     ],
+     [
+      "Un coefficient de 0 signifie :",
+      [
+       "Égalité parfaite",
+       "Inégalité totale",
+       "Revenu nul"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "La redistribution",
+    "L'État redistribue par l'impôt progressif (les revenus élevés paient un taux plus élevé), les prestations sociales (allocations, santé, éducation) et les services publics. Elle réduit les inégalités mais peut avoir un coût.",
+    [
+     [
+      "Un impôt progressif :",
+      [
+       "Taux plus élevé pour revenus élevés",
+       "Taux unique",
+       "Taux nul"
+      ],
+      0,
+      "principe."
+     ],
+     [
+      "La redistribution sert à :",
+      [
+       "Réduire les inégalités",
+       "Les augmenter",
+       "Supprimer l'État"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Inégalités",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une allocation familiale est :",
+     [
+      "Une prestation sociale",
+      "Un impôt",
+      "Un prix"
+     ],
+     0,
+     "transfert."
+    ],
+    [
+     "L'école publique gratuite favorise :",
+     [
+      "L'égalité des chances",
+      "L'inégalité",
+      "Le chômage"
+     ],
+     0,
+     "éducation."
+    ]
+   ],
+   [
+    "Propose deux mesures pour réduire les inégalités entre régions et justifie.",
+    "Investissement public dans les régions défavorisées, services de santé et d'éducation. Barème : mesures (3), justification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s4",
+  "g": "en",
+  "t": "Writing a report and a summary",
+  "d": "Report structure and summarising skills.",
+  "lessons": [
+   [
+    "The report",
+    "A report is factual and objective. It has a title, an introduction, findings in headed sections and a conclusion with recommendations. Use the passive voice and formal language.",
+    [
+     [
+      "A report is:",
+      [
+       "Factual and objective",
+       "Emotional",
+       "Fiction"
+      ],
+      0,
+      "style."
+     ],
+     [
+      "The conclusion includes:",
+      [
+       "Recommendations",
+       "A joke",
+       "A story"
+      ],
+      0,
+      "structure."
+     ]
+    ]
+   ],
+   [
+    "Summarising",
+    "To summarise: identify the main idea, remove examples and details, use your own words and keep the original order. A summary is about one quarter of the text.",
+    [
+     [
+      "In a summary we remove:",
+      [
+       "Examples and details",
+       "The main idea",
+       "The topic"
+      ],
+      0,
+      "essential only."
+     ],
+     [
+      "A summary uses:",
+      [
+       "Your own words",
+       "The author's exact paragraphs",
+       "No sentences"
+      ],
+      0,
+      "paraphrase."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Report",
+   "Answer using the lesson.",
+   [
+    [
+     "The passive is common in reports because it is:",
+     [
+      "Objective",
+      "Emotional",
+      "Informal"
+     ],
+     0,
+     "formal."
+    ],
+    [
+     "A summary keeps:",
+     [
+      "The original order",
+      "A random order",
+      "Only the end"
+     ],
+     0,
+     "faithful."
+    ]
+   ],
+   [
+    "Write a short report (title, introduction, two findings, conclusion) on how students use the internet.",
+    "Marks: structure (3), objectivity (2), language (1)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s4",
+  "g": "fr",
+  "t": "L'écriture poétique : lire et écrire un poème",
+  "d": "Procédés poétiques et écriture créative.",
+  "lessons": [
+   [
+    "Lire un poème",
+    "On repère le thème, le ton (lyrique, satirique), les images (comparaison, métaphore), les sonorités (allitération, assonance) et le rythme. Chaque procédé sert le sens du poème.",
+    [
+     [
+      "Le ton lyrique exprime :",
+      [
+       "Des sentiments personnels",
+       "Des chiffres",
+       "Des lois"
+      ],
+      0,
+      "lyrisme."
+     ],
+     [
+      "Une métaphore :",
+      [
+       "Rapproche sans outil de comparaison",
+       "Utilise comme",
+       "Répète un mot"
+      ],
+      0,
+      "figure."
+     ]
+    ]
+   ],
+   [
+    "Écrire un poème",
+    "On choisit un thème, des images originales, un rythme régulier ou libre, et on joue avec les sonorités. Le poème en vers libres n'impose ni rime ni mètre fixes.",
+    [
+     [
+      "Un vers libre :",
+      [
+       "N'a pas de mesure fixe",
+       "A 12 syllabes toujours",
+       "Est interdit"
+      ],
+      0,
+      "liberté."
+     ],
+     [
+      "Les sonorités servent à :",
+      [
+       "Créer musicalité et effet",
+       "Rallonger",
+       "Supprimer le sens"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Poésie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Hugo est un poète :",
+     [
+      "Romantique",
+      "Réaliste",
+      "Naturaliste"
+     ],
+     0,
+     "XIXe siècle."
+    ],
+    [
+     "L'anaphore est :",
+     [
+      "La répétition en début de vers",
+      "La rime",
+      "Un tiret"
+     ],
+     0,
+     "figure."
+    ]
+   ],
+   [
+    "Écris un poème de huit vers sur la mer avec une métaphore et une allitération.",
+    "Barème : thème (2), figures (2), rythme (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : l'environnement et l'avenir",
+  "d": "Umwelt : pollution, recyclage et solutions.",
+  "lessons": [
+   [
+    "Umweltprobleme",
+    "Die Luftverschmutzung, der Müll, der Klimawandel sind Probleme. Wir müssen Energie sparen, Müll trennen und mit dem Fahrrad fahren. Man soll (on devrait) die Umwelt schützen.",
+    [
+     [
+      "« Der Müll » signifie :",
+      [
+       "Les déchets",
+       "L'eau",
+       "L'air"
+      ],
+      0,
+      "Müll."
+     ],
+     [
+      "« Man soll » exprime :",
+      [
+       "Un devoir ou conseil",
+       "Une impossibilité",
+       "Un passé"
+      ],
+      0,
+      "sollen."
+     ]
+    ]
+   ],
+   [
+    "Lösungen",
+    "Wir sollten Energie sparen. Ich trenne den Müll. Wir können mehr Rad fahren. Après les modaux (müssen, sollen, können) le verbe est à l'infinitif en fin de phrase.",
+    [
+     [
+      "Où est l'infinitif après un modal ?",
+      [
+       "À la fin",
+       "Au début",
+       "Au milieu"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "« Ich trenne den Müll » :",
+      [
+       "Je trie les déchets",
+       "Je jette les déchets",
+       "J'achète des déchets"
+      ],
+      0,
+      "trennen."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Umwelt",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Das Fahrrad » :",
+     [
+      "Le vélo",
+      "La voiture",
+      "Le bus"
+     ],
+     0,
+     "Fahrrad."
+    ],
+    [
+     "« Der Klimawandel » :",
+     [
+      "Le changement climatique",
+      "La météo du jour",
+      "La mer"
+     ],
+     0,
+     "Klima."
+    ]
+   ],
+   [
+    "Écris quatre phrases en allemand sur ce que tu fais pour protéger l'environnement.",
+    "Exemple : Ich trenne den Müll. Wir sollen Energie sparen. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "التحولات الجيوسياسية بعد الحرب الباردة",
+  "d": "العالم الأحادي القطبية والقوى الصاعدة.",
+  "lessons": [
+   [
+    "نهاية الحرب الباردة",
+    "انتهت الحرب الباردة بسقوط جدار برلين (1989) وتفكك الاتحاد السوفيتي (1991). صارت الولايات المتحدة القوة العظمى المهيمنة، وظهر نظام عالمي جديد أحادي القطبية.",
+    [
+     [
+      "سقط جدار برلين سنة:",
+      [
+       "1989",
+       "1945",
+       "2001"
+      ],
+      0,
+      "رمز نهاية الحرب."
+     ],
+     [
+      "تفكك الاتحاد السوفيتي سنة:",
+      [
+       "1991",
+       "1945",
+       "1973"
+      ],
+      0,
+      "نهاية القطب."
+     ]
+    ]
+   ],
+   [
+    "القوى الصاعدة",
+    "برزت قوى جديدة كالصين والهند والبرازيل وروسيا (بريكس)، فازداد وزنها الاقتصادي والسياسي، وتحول العالم نحو تعدد الأقطاب. وبرزت تحديات جديدة: الإرهاب والهجرة والتغير المناخي.",
+    [
+     [
+      "من القوى الصاعدة:",
+      [
+       "الصين والهند",
+       "ليختنشتاين",
+       "مالطا"
+      ],
+      0,
+      "اقتصاد."
+     ],
+     [
+      "اتجاه العالم اليوم:",
+      [
+       "تعدد الأقطاب",
+       "قطب واحد دائمًا",
+       "قطبان فقط"
+      ],
+      0,
+      "تحول."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العالم",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مجموعة بريكس تضم قوى:",
+     [
+      "صاعدة",
+      "منقرضة",
+      "استعمارية"
+     ],
+     0,
+     "اقتصادية."
+    ],
+    [
+     "من التحديات الجديدة:",
+     [
+      "التغير المناخي",
+      "اختراع الطباعة",
+      "الفروسية"
+     ],
+     0,
+     "معاصر."
+    ]
+   ],
+   [
+    "اشرح بثلاثة أسطر الانتقال من الثنائية القطبية إلى تعدد الأقطاب.",
+    "سقوط الجدار وتفكك السوفيتي ثم صعود قوى جديدة. التنقيط: الانتقال (3)، القوى الجديدة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "الإسلام والصحة: الوقاية والعلاج",
+  "d": "حفظ النفس والجسم.",
+  "lessons": [
+   [
+    "حفظ النفس",
+    "من مقاصد الشريعة حفظ النفس: أمر الإسلام بالتداوي والوقاية والنظافة والطعام الطيب، ونهى عن إلقاء النفس في التهلكة. قال النبي ﷺ: «تداووا عباد الله».",
+    [
+     [
+      "حفظ النفس من:",
+      [
+       "مقاصد الشريعة",
+       "المحرمات",
+       "العادات فقط"
+      ],
+      0,
+      "ضرورة."
+     ],
+     [
+      "التداوي:",
+      [
+       "مشروع",
+       "ممنوع",
+       "عيب"
+      ],
+      0,
+      "حديث."
+     ]
+    ]
+   ],
+   [
+    "الوقاية والعلاج",
+    "الوقاية خير من العلاج: النظافة والتطعيم والاعتدال في الأكل والرياضة. ونجتنب المحرمات الضارة كالمخدرات والتدخين. والطب علم مشروع يتقدم باجتهاد الأطباء.",
+    [
+     [
+      "المخدرات:",
+      [
+       "محرمة لضررها",
+       "مباحة",
+       "مستحبة"
+      ],
+      0,
+      "مقاصد."
+     ],
+     [
+      "الوقاية:",
+      [
+       "خير من العلاج",
+       "أصعب من العلاج",
+       "لا أثر لها"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الصحة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التطعيم يخدم:",
+     [
+      "حفظ النفس",
+      "الإسراف",
+      "الكسل"
+     ],
+     0,
+     "وقاية."
+    ],
+    [
+     "الاعتدال في الأكل:",
+     [
+      "من الصحة",
+      "يضر",
+      "ممنوع"
+     ],
+     0,
+     "وسطية."
+    ]
+   ],
+   [
+    "اذكر ثلاثة أحكام شرعية تحفظ الصحة مع دليل عام.",
+    "الاعتدال، النظافة، التداوي. التنقيط: حكم ودليل (2)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : les médias et la communication",
+  "d": "I media : internet, giornali e tv.",
+  "lessons": [
+   [
+    "I media",
+    "I media sono internet, la televisione, i giornali, la radio. Uso il telefono per mandare messaggi e guardare video. Mots : il giornale (journal), il sito (site), il messaggio.",
+    [
+     [
+      "« Il giornale » :",
+      [
+       "Le journal",
+       "La télé",
+       "La radio"
+      ],
+      0,
+      "giornale."
+     ],
+     [
+      "« Il messaggio » :",
+      [
+       "Le message",
+       "Le site",
+       "Le film"
+      ],
+      0,
+      "messaggio."
+     ]
+    ]
+   ],
+   [
+    "Pro et contro",
+    "Vantaggi : trovare informazioni, comunicare velocemente. Svantaggi : perdere tempo, notizie false. Si può dire : secondo me, internet è utile ma bisogna stare attenti.",
+    [
+     [
+      "« Notizie false » :",
+      [
+       "Fausses nouvelles",
+       "Bonnes nouvelles",
+       "Anciennes nouvelles"
+      ],
+      0,
+      "fake."
+     ],
+     [
+      "« Bisogna stare attenti » :",
+      [
+       "Il faut faire attention",
+       "Il faut dormir",
+       "Il faut manger"
+      ],
+      0,
+      "prudence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Comunicazione",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Velocemente » :",
+     [
+      "Rapidement",
+      "Lentement",
+      "Souvent"
+     ],
+     0,
+     "adverbe."
+    ],
+    [
+     "« Internet è utile » :",
+     [
+      "Internet est utile",
+      "Internet est cher",
+      "Internet est lent"
+     ],
+     0,
+     "utile."
+    ]
+   ],
+   [
+    "Écris quatre phrases en italien sur l'usage d'internet : un avantage et un risque.",
+    "Exemple : Internet è utile per studiare. Ma ci sono notizie false. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "La génétique humaine et les maladies héréditaires",
+  "d": "Hérédité, arbre généalogique et maladies génétiques.",
+  "lessons": [
+   [
+    "Arbre généalogique",
+    "Un arbre généalogique montre la transmission d'un caractère dans une famille. Un allèle récessif ne s'exprime que si l'individu en possède deux copies (homozygote). Les parents hétérozygotes sont porteurs sains.",
+    [
+     [
+      "Un allèle récessif s'exprime si on a :",
+      [
+       "Deux copies",
+       "Une seule copie",
+       "Aucune copie"
+      ],
+      0,
+      "homozygote."
+     ],
+     [
+      "Un porteur sain est :",
+      [
+       "Hétérozygote sans symptômes",
+       "Malade",
+       "Homozygote dominant"
+      ],
+      0,
+      "génotype."
+     ]
+    ]
+   ],
+   [
+    "Maladies génétiques",
+    "La mucoviscidose est une maladie récessive autosomique ; l'hémophilie est liée au chromosome X. Un conseil génétique évalue le risque pour une famille. Le diagnostic prénatal peut détecter certaines anomalies.",
+    [
+     [
+      "Le conseil génétique sert à :",
+      [
+       "Évaluer le risque de transmission",
+       "Guérir immédiatement",
+       "Changer l'ADN"
+      ],
+      0,
+      "prévention."
+     ],
+     [
+      "L'hémophilie est liée :",
+      [
+       "Au chromosome X",
+       "Au chromosome 21",
+       "À aucun chromosome"
+      ],
+      0,
+      "liée au sexe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Hérédité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Deux parents porteurs sains : risque d'enfant malade :",
+     [
+      "1 sur 4",
+      "1 sur 2",
+      "0"
+     ],
+     0,
+     "Aa × Aa."
+    ],
+    [
+     "Un caractère dominant s'exprime avec :",
+     [
+      "Au moins un allèle",
+      "Deux allèles seulement",
+      "Aucun allèle"
+     ],
+     0,
+     "dominance."
+    ]
+   ],
+   [
+    "Dessine l'échiquier de croisement de deux parents Aa × Aa et donne les proportions.",
+    "AA 1/4, Aa 1/2, aa 1/4. Barème : échiquier (3), proportions (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s4",
+  "g": "fr",
+  "t": "La gestion de la production : planification et qualité",
+  "d": "Organiser la production et contrôler la qualité.",
+  "lessons": [
+   [
+    "Planifier la production",
+    "On planifie en fonction de la demande : quantités, matières, main-d'œuvre, machines et délais. Un planning (diagramme de Gantt) montre les tâches dans le temps.",
+    [
+     [
+      "Un diagramme de Gantt :",
+      [
+       "Planifie les tâches dans le temps",
+       "Mesure le chômage",
+       "Calcule les impôts"
+      ],
+      0,
+      "outil."
+     ],
+     [
+      "On planifie selon :",
+      [
+       "La demande",
+       "La météo seulement",
+       "Le hasard"
+      ],
+      0,
+      "base."
+     ]
+    ]
+   ],
+   [
+    "La qualité",
+    "La qualité est l'aptitude d'un produit à satisfaire les besoins du client. On contrôle par échantillonnage, on corrige les défauts et on améliore en continu (démarche qualité, normes ISO).",
+    [
+     [
+      "Le contrôle par échantillonnage :",
+      [
+       "Vérifie une partie de la production",
+       "Vérifie rien",
+       "Détruit tout"
+      ],
+      0,
+      "méthode."
+     ],
+     [
+      "Une norme ISO :",
+      [
+       "Garantit des exigences de qualité",
+       "Fixe les prix",
+       "Supprime les contrôles"
+      ],
+      0,
+      "référence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Production",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Sur 200 pièces on trouve 6 défauts : taux :",
+     [
+      "3 %",
+      "6 %",
+      "30 %"
+     ],
+     0,
+     "⁦6 ÷ 200⁩."
+    ],
+    [
+     "Améliorer en continu :",
+     [
+      "Réduire les défauts peu à peu",
+      "Ne rien changer",
+      "Arrêter"
+     ],
+     0,
+     "démarche."
+    ]
+   ],
+   [
+    "Une usine produit 500 pièces et en rebute 15. Calcule le taux de défauts et propose une action d'amélioration.",
+    "Taux 3 % ; action : contrôle en cours de fabrication, maintenance. Barème : taux (3), action (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les équations différentielles et applications",
+  "d": "Modéliser une évolution par y' = a y + b.",
+  "lessons": [
+   [
+    "y' = a y + b",
+    "Les solutions de y' = a y + b (a ≠ 0) sont y = C e^(a x) − b ÷ a. La constante C se détermine par une condition initiale. Exemple : y' = 2y, y(0) = 3 donne y = 3 e^(2x).",
+    [
+     [
+      "y' = 2y, y(0) = 3 : y =",
+      [
+       "3 e^(2x)",
+       "2 e^(3x)",
+       "e^(2x)"
+      ],
+      0,
+      "C = 3."
+     ],
+     [
+      "La constante C est donnée par :",
+      [
+       "La condition initiale",
+       "Le hasard",
+       "La dérivée seconde"
+      ],
+      0,
+      "détermination."
+     ]
+    ]
+   ],
+   [
+    "Modèles d'évolution",
+    "La décroissance radioactive y' = −λ y a pour solution y = y₀ e^(−λ t). La demi-vie est le temps où y est divisé par 2 : t = ln 2 ÷ λ.",
+    [
+     [
+      "Décroissance radioactive :",
+      [
+       "y = y₀ e^(−λ t)",
+       "y = y₀ + λ t",
+       "y = y₀ λ t"
+      ],
+      0,
+      "exponentielle."
+     ],
+     [
+      "La demi-vie :",
+      [
+       "Temps pour diviser par 2",
+       "Temps pour doubler",
+       "Temps pour tout éliminer"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Équations",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "y' = −y, y(0) = 5 : y(0) vaut :",
+     [
+      "5",
+      "0",
+      "−5"
+     ],
+     0,
+     "condition initiale."
+    ],
+    [
+     "y' = 3y a pour solutions :",
+     [
+      "C e^(3x)",
+      "C e^(−3x)",
+      "3x + C"
+     ],
+     0,
+     "forme générale."
+    ]
+   ],
+   [
+    "Résous y' = 4y avec y(0) = 2 et calcule y(ln 2 ÷ 4).",
+    "y = 2 e^(4x) ; y(ln2/4) = 2 e^(ln 2) = 4. Barème : solution (3), valeur (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "العلم والتقنية: بين التقدم والمسؤولية",
+  "d": "العلاقة بين العلم والأخلاق.",
+  "lessons": [
+   [
+    "العلم والتقنية",
+    "العلم معرفة منظمة تفسر الظواهر، والتقنية تطبيق عملي لهذه المعرفة. ساهمت التقنية في تحسين الحياة (الطب، الاتصال) وأثارت مخاوف (التلوث، الأسلحة، المراقبة).",
+    [
+     [
+      "التقنية هي:",
+      [
+       "تطبيق عملي للعلم",
+       "تفسير الأحلام",
+       "فن الشعر"
+      ],
+      0,
+      "علاقة."
+     ],
+     [
+      "من آثار التقنية الإيجابية:",
+      [
+       "تقدم الطب",
+       "تلويث الهواء",
+       "الحروب"
+      ],
+      0,
+      "فوائد."
+     ]
+    ]
+   ],
+   [
+    "المسؤولية الأخلاقية",
+    "يقول البعض إن العلم محايد وإن الاستعمال هو المسؤول، ويرى آخرون أن العالم يتحمل مسؤولية نتائج أبحاثه. ولذلك تُوضع أخلاقيات البحث والقوانين.",
+    [
+     [
+      "أخلاقيات البحث:",
+      [
+       "تنظم عمل العلماء",
+       "تمنع العلم",
+       "تلغي القانون"
+      ],
+      0,
+      "قواعد."
+     ],
+     [
+      "العلم محايد عند البعض لأن:",
+      [
+       "الاستعمال هو المسؤول",
+       "لا نتائج له",
+       "لا يفيد"
+      ],
+      0,
+      "رأي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العلم",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاستنساخ يثير:",
+     [
+      "نقاشًا أخلاقيًا",
+      "نقاشًا نحويًا",
+      "نقاشًا جغرافيًا"
+     ],
+     0,
+     "أخلاق."
+    ],
+    [
+     "المسؤولية تعني:",
+     [
+      "تحمل النتائج",
+      "التهرب",
+      "الإنكار"
+     ],
+     0,
+     "التزام."
+    ]
+   ],
+   [
+    "ناقش: هل العالِم مسؤول عن استعمال اختراعاته؟",
+    "موقفان: الحياد، المسؤولية، ثم رأي معلل. التنقيط: الموقفان (4)، الرأي (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les oscillations mécaniques libres : le pendule élastique",
+  "d": "Oscillateur harmonique et période propre.",
+  "lessons": [
+   [
+    "Le pendule élastique",
+    "Une masse m accrochée à un ressort de raideur k oscille. Sa période propre est T₀ = 2π √(m ÷ k). Pour m = 0,1 kg et k = 10 N/m : T₀ = 2π √0,01 ≈ 0,63 s.",
+    [
+     [
+      "T₀ dépend de :",
+      [
+       "m et k",
+       "L'amplitude seulement",
+       "La couleur"
+      ],
+      0,
+      "formule."
+     ],
+     [
+      "Si m augmente, T₀ :",
+      [
+       "Augmente",
+       "Diminue",
+       "Reste nulle"
+      ],
+      0,
+      "√m."
+     ]
+    ]
+   ],
+   [
+    "Énergie",
+    "L'énergie mécanique E = ½ k x² + ½ m v² se conserve sans frottement : elle passe de potentielle élastique à cinétique. Avec des frottements, l'amplitude diminue (oscillations amorties).",
+    [
+     [
+      "Sans frottement l'énergie mécanique :",
+      [
+       "Se conserve",
+       "Disparaît",
+       "Augmente"
+      ],
+      0,
+      "conservation."
+     ],
+     [
+      "Avec frottements :",
+      [
+       "L'amplitude diminue",
+       "L'amplitude augmente",
+       "Rien ne change"
+      ],
+      0,
+      "amortissement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Oscillations",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "k = 40 N/m, m = 0,1 kg : T₀ ≈",
+     [
+      "0,31 s",
+      "3,1 s",
+      "0,031 s"
+     ],
+     0,
+     "⁦2π × 0,05⁩."
+    ],
+    [
+     "Pour doubler la période on peut :",
+     [
+      "Multiplier m par 4",
+      "Doubler m",
+      "Diviser k par 2"
+     ],
+     0,
+     "√4 = 2."
+    ]
+   ],
+   [
+    "Calcule la période d'un pendule élastique avec m = 0,25 kg et k = 100 N/m puis sa fréquence.",
+    "T₀ = 2π × 0,05 ≈ 0,31 s ; f ≈ 3,2 Hz. Barème : T₀ (3), f (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : opiniones y debates",
+  "d": "Dar y justificar una opinión en español.",
+  "lessons": [
+   [
+    "Dar la opinión",
+    "Creo que… Pienso que… En mi opinión… Estoy de acuerdo / no estoy de acuerdo. Para justificar : porque, ya que. Ejemplo : Creo que el deporte es importante porque mejora la salud.",
+    [
+     [
+      "« Creo que » signifie :",
+      [
+       "Je crois que",
+       "Je veux que",
+       "Je sais que"
+      ],
+      0,
+      "creer."
+     ],
+     [
+      "« Porque » :",
+      [
+       "Parce que",
+       "Pourquoi",
+       "Quand"
+      ],
+      0,
+      "justification."
+     ]
+    ]
+   ],
+   [
+    "Ventajas y desventajas",
+    "Una ventaja es… Una desventaja es… Por un lado… por otro lado… Además… Sin embargo… En conclusión.",
+    [
+     [
+      "« Sin embargo » :",
+      [
+       "Cependant",
+       "Donc",
+       "Alors"
+      ],
+      0,
+      "contraste."
+     ],
+     [
+      "« En conclusión » :",
+      [
+       "En conclusion",
+       "Au début",
+       "Par exemple"
+      ],
+      0,
+      "fin."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Debate",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« No estoy de acuerdo » :",
+     [
+      "Je ne suis pas d'accord",
+      "Je suis d'accord",
+      "Je ne sais pas"
+     ],
+     0,
+     "désaccord."
+    ],
+    [
+     "« Por un lado… por otro lado » :",
+     [
+      "D'un côté… de l'autre",
+      "Hier… demain",
+      "Ici… là"
+     ],
+     0,
+     "contraste."
+    ]
+   ],
+   [
+    "Écris un court paragraphe en espagnol avec ton opinion sur les réseaux sociaux (avantage, inconvénient, conclusion).",
+    "Barème : opinion (2), avantage/inconvénient (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "g": "fr",
+  "t": "L'éco-conception et le cycle de vie d'un produit",
+  "d": "Impact environnemental d'un produit technique.",
+  "lessons": [
+   [
+    "Le cycle de vie",
+    "Le cycle de vie d'un produit comprend : extraction des matières, fabrication, transport, utilisation, fin de vie (recyclage, réemploi, mise en décharge). Chaque étape a un impact environnemental.",
+    [
+     [
+      "Le cycle de vie comprend :",
+      [
+       "De l'extraction à la fin de vie",
+       "Seulement l'usage",
+       "Seulement la fabrication"
+      ],
+      0,
+      "approche globale."
+     ],
+     [
+      "Le recyclage concerne :",
+      [
+       "La fin de vie",
+       "L'extraction",
+       "Le transport"
+      ],
+      0,
+      "étape."
+     ]
+    ]
+   ],
+   [
+    "Réduire l'impact",
+    "L'éco-conception réduit l'impact : matériaux recyclés, moins de matière, durée de vie plus longue, réparabilité, emballage réduit. L'analyse de cycle de vie compare plusieurs solutions.",
+    [
+     [
+      "Une meilleure durée de vie :",
+      [
+       "Réduit l'impact par année d'usage",
+       "Augmente les déchets",
+       "Ne change rien"
+      ],
+      0,
+      "avantage."
+     ],
+     [
+      "La réparabilité permet de :",
+      [
+       "Prolonger l'usage",
+       "Jeter plus vite",
+       "Supprimer le produit"
+      ],
+      0,
+      "durabilité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Éco-conception",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Utiliser du plastique recyclé :",
+     [
+      "Réduit l'extraction de matières",
+      "Augmente le pétrole",
+      "Est inutile"
+     ],
+     0,
+     "économie."
+    ],
+    [
+     "Un produit modulaire :",
+     [
+      "Se répare et s'améliore facilement",
+      "Se jette après usage",
+      "Ne se démonte pas"
+     ],
+     0,
+     "conception."
+    ]
+   ],
+   [
+    "Propose trois améliorations éco-conçues pour une bouteille d'eau.",
+    "Matière recyclée, moins de plastique, bouchon attaché et recyclable. Barème : 2 par amélioration."
+   ]
+  ]
  }
 ]
