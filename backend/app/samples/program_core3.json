@@ -113730,5 +113730,1016 @@
     "موقف وأثر. التنقيط: الموقف (2)، الأثر (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Suites : termes généraux, raison et somme des premiers termes",
+  "d": "Calculer termes et sommes.",
+  "lessons": [
+   [
+    "Suite arithmétique",
+    "Une suite arithmétique a une différence constante r : uₙ₊₁ = uₙ + r et uₙ = u₀ + n r. Pour u₀ = 3 et r = 2, u₅ = 13. La somme de n + 1 premiers termes est (n + 1)(u₀ + uₙ) ÷ 2.",
+    [
+     [
+      "u₀ = 3, r = 2 : u₅ =",
+      [
+       "13",
+       "10",
+       "16"
+      ],
+      0,
+      "⁦3 + 5 × 2⁩."
+     ],
+     [
+      "Une suite arithmétique a :",
+      [
+       "une différence constante",
+       "un rapport constant",
+       "aucun lien"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Suite géométrique",
+    "Une suite géométrique a une raison q constante : uₙ₊₁ = q uₙ et uₙ = u₀ qⁿ. Pour u₀ = 2 et q = 3, u₃ = 54. Si |q| < 1, la suite tend vers 0.",
+    [
+     [
+      "u₀ = 2, q = 3 : u₃ =",
+      [
+       "54",
+       "18",
+       "11"
+      ],
+      0,
+      "⁦2 × 27⁩."
+     ],
+     [
+      "Si 0 < q < 1, la suite :",
+      [
+       "décroît vers 0",
+       "croît vers l'infini",
+       "est constante"
+      ],
+      0,
+      "Limite."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Suite 1, 3, 5, 7 : raison arithmétique =",
+     [
+      "2",
+      "1",
+      "3"
+     ],
+     0,
+     "⁦3 − 1⁩."
+    ],
+    [
+     "Suite 2, 4, 8, 16 : raison géométrique =",
+     [
+      "2",
+      "4",
+      "8"
+     ],
+     0,
+     "⁦4 ÷ 2⁩."
+    ]
+   ],
+   [
+    "Calcule la somme des 10 premiers termes de la suite arithmétique de premier terme 4 et de raison 3.",
+    "u₉ = 31 ; S = 10 × (4 + 31) ÷ 2 = 175. Barème : u₉ (3), somme (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "L'induction électromagnétique et l'auto-induction",
+  "d": "Comprendre la loi de Faraday.",
+  "lessons": [
+   [
+    "Induction",
+    "Quand le flux magnétique à travers un circuit varie, il apparaît une force électromotrice induite e = −dΦ/dt (loi de Faraday). Le sens est tel qu'il s'oppose à la cause (loi de Lenz).",
+    [
+     [
+      "Une f.é.m. induite apparaît quand :",
+      [
+       "le flux varie",
+       "le flux est constant",
+       "il n'y a pas d'aimant"
+      ],
+      0,
+      "Condition."
+     ],
+     [
+      "La loi de Lenz affirme que l'effet :",
+      [
+       "s'oppose à la cause",
+       "renforce la cause",
+       "est nul"
+      ],
+      0,
+      "Sens."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "L'alternateur et le transformateur reposent sur l'induction. Un transformateur change la tension : U₂ ÷ U₁ = N₂ ÷ N₁. Pour N₁ = 100, N₂ = 500, U₁ = 20 V, on obtient U₂ = 100 V.",
+    [
+     [
+      "U₁ = 20 V, N₁ = 100, N₂ = 500 : U₂ =",
+      [
+       "100 V",
+       "4 V",
+       "500 V"
+      ],
+      0,
+      "⁦20 × 500 ÷ 100⁩."
+     ],
+     [
+      "Un transformateur fonctionne en régime :",
+      [
+       "variable",
+       "continu pur",
+       "nul"
+      ],
+      0,
+      "Condition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'alternateur transforme :",
+     [
+      "énergie mécanique en électrique",
+      "chaleur en son",
+      "lumière en mouvement"
+     ],
+     0,
+     "Rôle."
+    ],
+    [
+     "Le flux s'exprime en :",
+     [
+      "webers",
+      "ohms",
+      "farads"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Un transformateur abaisseur a 1 000 spires au primaire (230 V) et 50 au secondaire. Calcule U₂.",
+    "U₂ = 11,5 V. Barème : relation (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "f": "experimental",
+  "g": "ar",
+  "t": "الجهاز المناعي: الفيروسات واللقاحات",
+  "d": "فهم مرض الإيدز والتلقيح.",
+  "lessons": [
+   [
+    "الفيروس والمناعة",
+    "الفيروس كائن دقيق يتكاثر داخل الخلايا. تتعرف عليه الخلايا المناعية وتنتج أجسامًا مضادة. بعض الفيروسات كفيروس نقص المناعة (VIH) تهاجم الخلايا المناعية نفسها فتضعف دفاعات الجسم.",
+    [
+     [
+      "الفيروس يتكاثر:",
+      [
+       "داخل الخلايا",
+       "في الماء فقط",
+       "على الصخور"
+      ],
+      0,
+      "خاصية."
+     ],
+     [
+      "VIH يهاجم:",
+      [
+       "الخلايا المناعية",
+       "العظام",
+       "الجلد فقط"
+      ],
+      0,
+      "تأثير."
+     ]
+    ]
+   ],
+   [
+    "الوقاية",
+    "تقي اللقاحات من أمراض كالحصبة وشلل الأطفال. ونتقي VIH بتجنب الحقن المشتركة وبالعلاقات المشروعة والفحص. وتخفف الأدوية المضادة للفيروسات من أثره دون أن تشفيه تمامًا.",
+    [
+     [
+      "اللقاح يحمي من:",
+      [
+       "أمراض مثل الحصبة",
+       "كسور العظام",
+       "الصداع الدائم"
+      ],
+      0,
+      "فائدة."
+     ],
+     [
+      "للوقاية من VIH نتجنب:",
+      [
+       "الحقن المشتركة",
+       "الاستحمام",
+       "الرياضة"
+      ],
+      0,
+      "وقاية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المضادات الحيوية تؤثر في:",
+     [
+      "البكتيريا",
+      "الفيروسات",
+      "الفطريات فقط"
+     ],
+     0,
+     "معلومة."
+    ],
+    [
+     "الفحص المبكر:",
+     [
+      "يساعد على العلاج",
+      "غير مفيد",
+      "ممنوع"
+     ],
+     0,
+     "فائدة."
+    ]
+   ],
+   [
+    "اشرح لماذا يضعف فيروس نقص المناعة الجسم وكيف نتقي العدوى.",
+    "الآلية والوقاية. التنقيط: الآلية (3)، الوقاية (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "Les structures de contrôle avancées et les fonctions récursives",
+  "d": "Écrire des algorithmes avec fonctions et boucles imbriquées.",
+  "lessons": [
+   [
+    "Boucles imbriquées",
+    "Une boucle imbriquée exécute une boucle dans une autre. Pour afficher une table de multiplication : for i in range(1, 4): for j in range(1, 4): print(i * j). Le nombre d'itérations est le produit des deux bornes.",
+    [
+     [
+      "Deux boucles de 3 itérations imbriquées :",
+      [
+       "9 itérations",
+       "6 itérations",
+       "3 itérations"
+      ],
+      0,
+      "⁦3 × 3⁩."
+     ],
+     [
+      "range(1, 4) génère :",
+      [
+       "1, 2, 3",
+       "1, 2, 3, 4",
+       "0, 1, 2, 3"
+      ],
+      0,
+      "Borne exclue."
+     ]
+    ]
+   ],
+   [
+    "Fonctions et tests",
+    "Une fonction doit être testée avec des cas simples et des cas limites. Par exemple factorielle(0) = 1. Les assertions permettent de vérifier : assert factorielle(3) == 6.",
+    [
+     [
+      "assert factorielle(3) == 6 vérifie :",
+      [
+       "le résultat attendu",
+       "la syntaxe de for",
+       "la mémoire"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "Un cas limite :",
+      [
+       "une valeur extrême",
+       "une valeur moyenne seulement",
+       "aucune valeur"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Dans for i in range(5), i vaut jusqu'à :",
+     [
+      "4",
+      "5",
+      "6"
+     ],
+     0,
+     "Borne exclue."
+    ],
+    [
+     "Une fonction bien nommée est :",
+     [
+      "plus lisible",
+      "plus lente",
+      "interdite"
+     ],
+     0,
+     "Qualité."
+    ]
+   ],
+   [
+    "Écris une fonction somme_chiffres(n) et teste-la avec trois valeurs.",
+    "Fonction, boucle, tests. Barème : fonction (3), tests (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Les politiques économiques et le circuit économique",
+  "d": "Lire le circuit économique.",
+  "lessons": [
+   [
+    "Le circuit économique",
+    "Le circuit économique décrit les flux entre ménages, entreprises, État, banques et reste du monde. Les ménages offrent du travail et reçoivent des revenus ; les entreprises produisent des biens ; l'État prélève des impôts et verse des prestations.",
+    [
+     [
+      "Les ménages fournissent :",
+      [
+       "du travail",
+       "des machines",
+       "du pétrole"
+      ],
+      0,
+      "Rôle."
+     ],
+     [
+      "L'État prélève :",
+      [
+       "des impôts",
+       "des salaires",
+       "des dividendes"
+      ],
+      0,
+      "Rôle."
+     ]
+    ]
+   ],
+   [
+    "Politique budgétaire et monétaire",
+    "La politique budgétaire joue sur les dépenses publiques et les impôts ; la politique monétaire sur les taux d'intérêt et la masse monétaire. En période de récession, l'État peut relancer par la dépense et la banque centrale baisser les taux.",
+    [
+     [
+      "Baisser les taux d'intérêt :",
+      [
+       "stimule l'investissement",
+       "freine tout",
+       "ruine l'État"
+      ],
+      0,
+      "Effet."
+     ],
+     [
+      "La politique budgétaire concerne :",
+      [
+       "impôts et dépenses publiques",
+       "taux de change seulement",
+       "salaires privés seulement"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Revenu = consommation + :",
+     [
+      "épargne",
+      "impôts seulement",
+      "dettes"
+     ],
+     0,
+     "Équation."
+    ],
+    [
+     "L'épargne finance :",
+     [
+      "l'investissement",
+      "la consommation immédiate seulement",
+      "rien"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Dessine le circuit économique à trois agents et explique l'effet d'une baisse d'impôts.",
+    "Circuit et effet. Barème : circuit (3), effet (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "Le financement de l'entreprise : capitaux propres et dettes",
+  "d": "Choisir un mode de financement.",
+  "lessons": [
+   [
+    "Les sources",
+    "L'entreprise se finance par ses capitaux propres (capital, bénéfices mis en réserve) et par l'endettement (emprunt bancaire, crédit fournisseur). L'autofinancement vient des bénéfices non distribués.",
+    [
+     [
+      "L'emprunt bancaire est :",
+      [
+       "une dette",
+       "un capital propre",
+       "un bénéfice"
+      ],
+      0,
+      "Nature."
+     ],
+     [
+      "L'autofinancement vient :",
+      [
+       "des bénéfices conservés",
+       "des clients",
+       "de l'État"
+      ],
+      0,
+      "Source."
+     ]
+    ]
+   ],
+   [
+    "Coût et risque",
+    "Un emprunt coûte des intérêts mais ne dilue pas la propriété. Les capitaux propres ne coûtent pas d'intérêt mais exigent une rémunération des associés. Trop de dettes augmente le risque. Un emprunt de 10 000 à 5 % coûte 500 par an.",
+    [
+     [
+      "10 000 à 5 % par an : intérêt =",
+      [
+       "500",
+       "50",
+       "5 000"
+      ],
+      0,
+      "⁦10000 × 5 ÷ 100⁩."
+     ],
+     [
+      "Trop de dettes accroît :",
+      [
+       "le risque",
+       "la liberté totale",
+       "la rentabilité garantie"
+      ],
+      0,
+      "Conséquence."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le capital est apporté par :",
+     [
+      "les associés",
+      "la banque seulement",
+      "l'État"
+     ],
+     0,
+     "Source."
+    ],
+    [
+     "Un crédit fournisseur permet de :",
+     [
+      "payer plus tard",
+      "ne jamais payer",
+      "vendre plus cher"
+     ],
+     0,
+     "Principe."
+    ]
+   ],
+   [
+    "Une entreprise a besoin de 50 000 D : propose un plan de financement avec deux sources et calcule les intérêts d'un emprunt de 20 000 D à 6 %.",
+    "Plan et intérêts 1 200 D. Barème : plan (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "L'automatisme : le GRAFCET",
+  "d": "Décrire un cycle automatisé.",
+  "lessons": [
+   [
+    "Étapes et transitions",
+    "Le GRAFCET décrit un automatisme par des étapes (rectangles numérotés), des transitions (traits) et des réceptivités (conditions). Une étape active déclenche des actions ; la transition est franchie quand la réceptivité est vraie.",
+    [
+     [
+      "Une étape est représentée par :",
+      [
+       "un rectangle numéroté",
+       "un cercle",
+       "un triangle"
+      ],
+      0,
+      "Symbole."
+     ],
+     [
+      "Une transition est franchie quand :",
+      [
+       "la réceptivité est vraie",
+       "l'étape est inactive",
+       "le programme est arrêté"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Exemple",
+    "Pour un portail : étape 1 (portail fermé) ; réceptivité « bouton » ; étape 2 (moteur en ouverture) ; réceptivité « fin de course ouvert » ; étape 3 (portail ouvert). Le GRAFCET donne un cycle clair et vérifiable.",
+    [
+     [
+      "Après « bouton », le moteur :",
+      [
+       "démarre l'ouverture",
+       "reste arrêté",
+       "s'arrête définitivement"
+      ],
+      0,
+      "Logique."
+     ],
+     [
+      "Le fin de course sert à :",
+      [
+       "détecter la position finale",
+       "chauffer",
+       "mesurer la vitesse"
+      ],
+      0,
+      "Capteur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une action associée à une étape s'exécute :",
+     [
+      "tant que l'étape est active",
+      "toujours",
+      "jamais"
+     ],
+     0,
+     "Principe."
+    ],
+    [
+     "Le GRAFCET sert à :",
+     [
+      "spécifier un automatisme",
+      "dessiner un plan d'architecte",
+      "écrire un roman"
+     ],
+     0,
+     "Usage."
+    ]
+   ],
+   [
+    "Écris le GRAFCET d'une porte automatique : fermée, ouverture, ouverte, fermeture.",
+    "Quatre étapes et transitions. Barème : étapes (3), transitions (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Les fonctions exponentielles et logarithmes",
+  "d": "Résoudre équations et inéquations avec exp et ln.",
+  "lessons": [
+   [
+    "Exponentielle",
+    "La fonction exp est définie sur ℝ, strictement positive, croissante, avec exp(0) = 1. On a exp(a + b) = exp(a) × exp(b). Elle est sa propre dérivée.",
+    [
+     [
+      "exp(0) =",
+      [
+       "1",
+       "0",
+       "e"
+      ],
+      0,
+      "Valeur."
+     ],
+     [
+      "exp(x) > 0 pour :",
+      [
+       "tout x réel",
+       "x > 0 seulement",
+       "x < 0 seulement"
+      ],
+      0,
+      "Signe."
+     ]
+    ]
+   ],
+   [
+    "Logarithme népérien",
+    "ln est la fonction réciproque de exp, définie sur ]0 ; +∞[. ln(1) = 0 ; ln(a b) = ln a + ln b ; ln(a/b) = ln a − ln b. Pour résoudre eˣ = 5, x = ln 5.",
+    [
+     [
+      "ln(1) =",
+      [
+       "0",
+       "1",
+       "e"
+      ],
+      0,
+      "Valeur."
+     ],
+     [
+      "eˣ = 5 donne :",
+      [
+       "x = ln 5",
+       "x = 5 e",
+       "x = 5"
+      ],
+      0,
+      "Réciproque."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "ln(2) + ln(3) =",
+     [
+      "ln 6",
+      "ln 5",
+      "ln 1"
+     ],
+     0,
+     "⁦ln(2 × 3)⁩."
+    ],
+    [
+     "(eˣ)′ =",
+     [
+      "eˣ",
+      "x eˣ",
+      "1"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Résous e^(2x) = 7 et ln(x) = 2.",
+    "x = ln 7 ÷ 2 ; x = e². Barème : 3 + 3."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "f": "letters",
+  "g": "ar",
+  "t": "أدب الرحلة وأدب السيرة",
+  "d": "قراءة النصوص السردية الواقعية.",
+  "lessons": [
+   [
+    "أدب الرحلة",
+    "أدب الرحلة يصف ما رآه الرحالة من بلدان وعادات وأحداث، كرحلة ابن بطوطة وابن جبير. ويجمع بين الوصف والسرد والمعلومة الجغرافية والتاريخية، ويكشف نظرة الكاتب إلى الآخر.",
+    [
+     [
+      "من الرحالة العرب:",
+      [
+       "ابن بطوطة",
+       "امرؤ القيس",
+       "المتنبي"
+      ],
+      0,
+      "علم."
+     ],
+     [
+      "يجمع أدب الرحلة بين:",
+      [
+       "الوصف والسرد والمعلومة",
+       "الأرقام فقط",
+       "الشعر فقط"
+      ],
+      0,
+      "خصائص."
+     ]
+    ]
+   ],
+   [
+    "أدب السيرة",
+    "السيرة الذاتية تروي فيها الشخصية حياتها بضمير المتكلم، كـ«الأيام» لطه حسين، وتجمع بين الصدق الفني والبعد الإنساني. وتختلف عن السيرة الغيرية التي يكتبها غيره عنه.",
+    [
+     [
+      "«الأيام» سيرة:",
+      [
+       "ذاتية",
+       "غيرية",
+       "شعرية"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "ضمير السيرة الذاتية:",
+      [
+       "المتكلم",
+       "الغائب فقط",
+       "المخاطب فقط"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "كاتب «الأيام»:",
+     [
+      "طه حسين",
+      "نجيب محفوظ",
+      "المعري"
+     ],
+     0,
+     "علم."
+    ],
+    [
+     "السيرة الغيرية يكتبها:",
+     [
+      "كاتب آخر",
+      "صاحبها",
+      "لا أحد"
+     ],
+     0,
+     "تعريف."
+    ]
+   ],
+   [
+    "قارن بين أدب الرحلة والسيرة الذاتية في ثلاث نقاط.",
+    "ثلاث نقاط. التنقيط: كل نقطة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "f": "letters",
+  "g": "en",
+  "t": "Literature: reading poetry and prose",
+  "d": "Analyse figurative language and themes.",
+  "lessons": [
+   [
+    "Figures of speech",
+    "Simile compares with like or as: as brave as a lion. Metaphor says one thing is another: Time is a thief. Personification gives human qualities to things: The wind whispered. These create images and emotion.",
+    [
+     [
+      "'Time is a thief' is a:",
+      [
+       "metaphor",
+       "simile",
+       "fact"
+      ],
+      0,
+      "Figure."
+     ],
+     [
+      "'as brave as a lion' is a:",
+      [
+       "simile",
+       "metaphor",
+       "question"
+      ],
+      0,
+      "Figure."
+     ]
+    ]
+   ],
+   [
+    "Analysing a poem",
+    "To analyse a poem, identify the theme, the tone, the imagery, the rhyme scheme and sound devices (alliteration). Support each point with a quotation and explain its effect.",
+    [
+     [
+      "Alliteration is:",
+      [
+       "repetition of initial sounds",
+       "a rhyme at the end",
+       "a type of paragraph"
+      ],
+      0,
+      "Definition."
+     ],
+     [
+      "We support our analysis with:",
+      [
+       "quotations",
+       "guesses",
+       "only the title"
+      ],
+      0,
+      "Method."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "Tone is:",
+     [
+      "the poet's attitude",
+      "the number of lines",
+      "the author's name"
+     ],
+     0,
+     "Definition."
+    ],
+    [
+     "Imagery appeals to:",
+     [
+      "the senses",
+      "only logic",
+      "nothing"
+     ],
+     0,
+     "Function."
+    ]
+   ],
+   [
+    "Choose a short poem and write a paragraph on its theme and two figures of speech.",
+    "Theme, two figures, quotations. Marking: theme (3), figures (3), quotations (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s4",
+  "g": "ar",
+  "t": "تونس والعالم العربي: التعاون والتحديات",
+  "d": "فهم العلاقات العربية والإقليمية.",
+  "lessons": [
+   [
+    "جامعة الدول العربية",
+    "تأسست جامعة الدول العربية سنة ⁦1945⁩ للتنسيق بين الدول العربية سياسيًا واقتصاديًا وثقافيًا. ويقع مقرها في القاهرة وانضمت إليها تونس سنة ⁦1958⁩. وتعمل على قضايا الأمن والتنمية.",
+    [
+     [
+      "تأسست الجامعة العربية سنة:",
+      [
+       "1945",
+       "1990",
+       "1914"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "هدفها:",
+      [
+       "التنسيق بين الدول العربية",
+       "إلغاء الحدود",
+       "الحرب"
+      ],
+      0,
+      "غاية."
+     ]
+    ]
+   ],
+   [
+    "اتحاد المغرب العربي",
+    "تأسس اتحاد المغرب العربي سنة ⁦1989⁩ بين تونس والجزائر والمغرب وليبيا وموريتانيا لتعزيز التكامل الاقتصادي. وتعرقله الخلافات السياسية رغم فرص التجارة والتنمية.",
+    [
+     [
+      "تأسس الاتحاد المغاربي سنة:",
+      [
+       "1989",
+       "1945",
+       "2011"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "يعرقله:",
+      [
+       "الخلافات السياسية",
+       "قلة السكان",
+       "الطقس"
+      ],
+      0,
+      "عائق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التكامل الاقتصادي يعني:",
+     [
+      "تعاونًا وتبادلًا بين الدول",
+      "الانغلاق",
+      "الحرب التجارية"
+     ],
+     0,
+     "معنى."
+    ],
+    [
+     "مقر الجامعة العربية:",
+     [
+      "القاهرة",
+      "تونس",
+      "الرباط"
+     ],
+     0,
+     "عاصمة."
+    ]
+   ],
+   [
+    "حلل أسباب ضعف التكامل المغاربي واقترح ثلاثة حلول.",
+    "الأسباب وثلاثة حلول. التنقيط: الأسباب (3)، الحلول (3)."
+   ]
+  ]
  }
 ]
