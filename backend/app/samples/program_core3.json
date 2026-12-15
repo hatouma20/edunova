@@ -54366,5 +54366,1699 @@
     "الصدق (عدم الغش)، التعاون (مساعدة الزملاء)، الأمانة. التنقيط: قيمة وتطبيق (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année secondaire : dérivation et études de fonctions",
+  "d": "Fiche de méthodes et questions types.",
+  "lessons": [
+   [
+    "Dérivées usuelles",
+    "(xⁿ)' = n xⁿ⁻¹ ; (√x)' = 1 ÷ (2√x) ; (1/x)' = −1/x² ; (u + v)' = u' + v' ; (u v)' = u' v + u v' ; (u/v)' = (u' v − u v') ÷ v². La tangente en a : y = f'(a)(x − a) + f(a).",
+    [
+     [
+      "(x³)' =",
+      [
+       "3x²",
+       "x²",
+       "3x³"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "(1/x)' =",
+      [
+       "−1/x²",
+       "1/x²",
+       "ln x"
+      ],
+      0,
+      "usuelle."
+     ],
+     [
+      "Tangente à f(x) = x² en 1 : pente :",
+      [
+       "2",
+       "1",
+       "0"
+      ],
+      0,
+      "f'(1) = 2."
+     ]
+    ]
+   ],
+   [
+    "Variations et extremums",
+    "On calcule f', on étudie son signe, on dresse le tableau de variations, on cherche les extremums et on trace. Un extremum local apparaît quand f' s'annule en changeant de signe.",
+    [
+     [
+      "f'(x) > 0 sur I donne :",
+      [
+       "f croissante",
+       "f décroissante",
+       "f constante"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "f(x) = x² − 2x : f' s'annule en :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "⁦2x − 2 = 0⁩."
+     ],
+     [
+      "Le minimum de x² − 2x vaut :",
+      [
+       "−1",
+       "0",
+       "1"
+      ],
+      0,
+      "f(1) = 1 − 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "(2x + 1)' =",
+     [
+      "2",
+      "1",
+      "2x"
+     ],
+     0,
+     "constante."
+    ],
+    [
+     "(x²)' en x = 3 :",
+     [
+      "6",
+      "9",
+      "3"
+     ],
+     0,
+     "2x."
+    ],
+    [
+     "(e^x)' =",
+     [
+      "e^x",
+      "x e^x",
+      "1"
+     ],
+     0,
+     "usuelle."
+    ]
+   ],
+   [
+    "Étudie les variations de f(x) = x³ − 3x et donne ses extremums.",
+    "f' = 3x² − 3 s'annule en ±1 ; maximum f(−1) = 2, minimum f(1) = −2. Barème : dérivée (2), tableau (2), extremums (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année secondaire : mécanique et électricité",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Mécanique",
+    "Principe d'inertie, deuxième loi de Newton ΣF = m a, énergies Ec = ½ m v² et Ep = m g h, conservation de l'énergie mécanique sans frottement, mouvement rectiligne uniformément varié.",
+    [
+     [
+      "Ec pour m = 2 kg et v = 3 m/s :",
+      [
+       "9 J",
+       "6 J",
+       "18 J"
+      ],
+      0,
+      "⁦½ × 2 × 9⁩."
+     ],
+     [
+      "Ep pour m = 1 kg, h = 5 m (g = 10) :",
+      [
+       "50 J",
+       "5 J",
+       "15 J"
+      ],
+      0,
+      "⁦m g h⁩."
+     ],
+     [
+      "ΣF = 0 donne :",
+      [
+       "Mouvement rectiligne uniforme ou repos",
+       "Accélération",
+       "Chute"
+      ],
+      0,
+      "inertie."
+     ]
+    ]
+   ],
+   [
+    "Électricité",
+    "Loi d'Ohm U = R I, puissance P = U I, énergie W = P t, lois de Kirchhoff (loi des nœuds et des mailles). Association de résistances en série et en parallèle.",
+    [
+     [
+      "R = 5 Ω, I = 2 A : U =",
+      [
+       "10 V",
+       "2,5 V",
+       "7 V"
+      ],
+      0,
+      "⁦5 × 2⁩."
+     ],
+     [
+      "P = 100 W pendant 2 h : énergie :",
+      [
+       "200 Wh",
+       "50 Wh",
+       "102 Wh"
+      ],
+      0,
+      "⁦100 × 2⁩."
+     ],
+     [
+      "Loi des nœuds :",
+      [
+       "Somme des courants entrants = sortants",
+       "Somme des tensions = 0 partout",
+       "I = U"
+      ],
+      0,
+      "Kirchhoff."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Deux résistances de 10 Ω en série :",
+     [
+      "20 Ω",
+      "5 Ω",
+      "10 Ω"
+     ],
+     0,
+     "somme."
+    ],
+    [
+     "Poids de 3 kg (g = 10) :",
+     [
+      "30 N",
+      "3 N",
+      "13 N"
+     ],
+     0,
+     "P = m g."
+    ],
+    [
+     "Énergie mécanique =",
+     [
+      "Ec + Ep",
+      "Ec − Ep",
+      "Ec × Ep"
+     ],
+     0,
+     "somme."
+    ]
+   ],
+   [
+    "Une bille de 0,2 kg est lâchée de 5 m (g = 10). Calcule Ep initiale et sa vitesse au sol sans frottement.",
+    "Ep = 10 J ; v = 10 m/s. Barème : Ep (3), v (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année secondaire : génétique et physiologie",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Génétique",
+    "ADN → ARNm (transcription) → protéine (traduction). Mitose : 2n → 2n ; méiose : 2n → n. Mutation : modification de l'ADN. Expression : un allèle dominant masque un récessif chez l'hétérozygote.",
+    [
+     [
+      "La transcription produit :",
+      [
+       "De l'ARNm",
+       "Une protéine",
+       "De l'ADN"
+      ],
+      0,
+      "étape."
+     ],
+     [
+      "La méiose produit des cellules :",
+      [
+       "Haploïdes",
+       "Diploïdes",
+       "Sans ADN"
+      ],
+      0,
+      "réduction."
+     ],
+     [
+      "Une mutation est :",
+      [
+       "Une modification de l'ADN",
+       "Une division",
+       "Un aliment"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Physiologie",
+    "Contraction musculaire et énergie (ATP), système nerveux (neurone, synapse, réflexe), défenses de l'organisme (barrières, phagocytes, lymphocytes, anticorps, vaccination).",
+    [
+     [
+      "Un anticorps est produit par :",
+      [
+       "Un lymphocyte B",
+       "Un globule rouge",
+       "Un neurone"
+      ],
+      0,
+      "défense."
+     ],
+     [
+      "À la synapse le message est :",
+      [
+       "Chimique",
+       "Sonore",
+       "Lumineux"
+      ],
+      0,
+      "neurotransmetteurs."
+     ],
+     [
+      "Un réflexe passe par :",
+      [
+       "La moelle épinière",
+       "Le foie",
+       "L'os"
+      ],
+      0,
+      "arc réflexe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "L'ATP est :",
+     [
+      "Une molécule énergétique",
+      "Un chromosome",
+      "Un microbe"
+     ],
+     0,
+     "énergie."
+    ],
+    [
+     "Le vaccin entraîne :",
+     [
+      "Une mémoire immunitaire",
+      "Une maladie",
+      "Une mutation"
+     ],
+     0,
+     "prévention."
+    ],
+    [
+     "Un gène code :",
+     [
+      "Une protéine",
+      "Un os",
+      "Un organe entier"
+     ],
+     0,
+     "information."
+    ]
+   ],
+   [
+    "Explique en cinq lignes le trajet de l'information génétique de l'ADN à la protéine.",
+    "ADN, transcription en ARNm, sortie du noyau, traduction au ribosome, protéine. Barème : étapes (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "مراجعة السنة الثالثة: الأدب والبلاغة",
+  "d": "ملخص المحاور الأدبية والبلاغية.",
+  "lessons": [
+   [
+    "الأدب والنصوص",
+    "من محاور السنة: الشعر القديم (المدح والفخر والغزل)، الشعر الحديث (الإحياء والتفعيلة)، النثر (الخطابة والمقالة)، والحجاج. وفي كل نص نحدد الفكرة والأسلوب والصور.",
+    [
+     [
+      "من أغراض الشعر القديم:",
+      [
+       "المدح",
+       "الخبر الصحفي",
+       "المعادلة"
+      ],
+      0,
+      "غرض."
+     ],
+     [
+      "رائدة شعر التفعيلة:",
+      [
+       "نازك الملائكة",
+       "البحتري",
+       "ابن زيدون"
+      ],
+      0,
+      "حديث."
+     ],
+     [
+      "المقالة:",
+      [
+       "نثر فكري",
+       "شعر",
+       "ملخص"
+      ],
+      0,
+      "نوع."
+     ]
+    ]
+   ],
+   [
+    "البلاغة والنحو",
+    "التشبيه والاستعارة والكناية، والطباق والجناس والسجع. والنحو: النواسخ والتوابع والأساليب. ونراعي التماسك في الإنشاء.",
+    [
+     [
+      "«وجهه بدر» تشبيه:",
+      [
+       "بليغ",
+       "تام",
+       "محذوف الوجه فقط"
+      ],
+      0,
+      "حُذفت الأداة."
+     ],
+     [
+      "الجناس:",
+      [
+       "تشابه لفظين مع اختلاف المعنى",
+       "تضاد",
+       "تكرار"
+      ],
+      0,
+      "بديع."
+     ],
+     [
+      "الطباق:",
+      [
+       "جمع الضدين",
+       "جمع المتشابهين",
+       "حذف"
+      ],
+      0,
+      "تضاد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى المراجعة.",
+   [
+    [
+     "«الصبر مفتاح الفرج» تقوم على:",
+     [
+      "تشبيه بليغ",
+      "كناية",
+      "طباق"
+     ],
+     0,
+     "استعارة."
+    ],
+    [
+     "الكناية:",
+     [
+      "لفظ يراد به لازم معناه",
+      "تصريح بالمعنى",
+      "ضد"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الإشكال في الإنشاء:",
+     [
+      "سؤال تدور حوله الفكرة",
+      "الخاتمة",
+      "العنوان"
+     ],
+     0,
+     "محور."
+    ]
+   ],
+   [
+    "حلل صورة بيانية واحدة من نص درسته مبينًا نوعها وأثرها.",
+    "التنقيط: النوع (2)، الشرح (2)، الأثر (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année secondaire : textes et expression",
+  "d": "Fiche : argumentation, narration, poésie.",
+  "lessons": [
+   [
+    "Les types de textes",
+    "Narratif (récit, narrateur, point de vue), argumentatif (thèse, arguments, exemples), descriptif, poétique (vers, rimes, figures). On identifie le type par les indices de la langue.",
+    [
+     [
+      "Thèse, arguments, exemples :",
+      [
+       "Texte argumentatif",
+       "Texte narratif",
+       "Poème"
+      ],
+      0,
+      "structure."
+     ],
+     [
+      "Un narrateur interne :",
+      [
+       "Est un personnage",
+       "Est absent",
+       "N'existe pas"
+      ],
+      0,
+      "point de vue."
+     ],
+     [
+      "Rimes et vers :",
+      [
+       "Poésie",
+       "Argumentation",
+       "Description"
+      ],
+      0,
+      "forme."
+     ]
+    ]
+   ],
+   [
+    "Méthodes",
+    "Commentaire composé : introduction (problématique, plan), axes, conclusion. Résumé : essentiel au quart. Dissertation : problématique, plan dialectique, conclusion.",
+    [
+     [
+      "Le résumé respecte :",
+      [
+       "L'essentiel et l'ordre du texte",
+       "Les détails",
+       "Ses opinions"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "Un plan dialectique comporte :",
+      [
+       "Thèse, antithèse, synthèse",
+       "Un seul argument",
+       "Une liste"
+      ],
+      0,
+      "méthode."
+     ],
+     [
+      "La problématique est :",
+      [
+       "La question à traiter",
+       "Le titre",
+       "La date"
+      ],
+      0,
+      "fil conducteur."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "« Cependant » marque :",
+     [
+      "L'opposition",
+      "La cause",
+      "Le temps"
+     ],
+     0,
+     "connecteur."
+    ],
+    [
+     "Une métaphore :",
+     [
+      "Compare sans outil",
+      "Répète un mot",
+      "Pose une question"
+     ],
+     0,
+     "figure."
+    ],
+    [
+     "L'imparfait décrit :",
+     [
+      "Le décor ou l'habitude",
+      "Une action brève",
+      "Le futur"
+     ],
+     0,
+     "valeur."
+    ]
+   ],
+   [
+    "Rédige une problématique et un plan en deux parties pour un commentaire d'un texte de ton choix.",
+    "Barème : problématique (2), plan (4)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Revision for the 3rd year: tenses, passive and conditionals",
+  "d": "Grammar review with practice.",
+  "lessons": [
+   [
+    "Tenses",
+    "Present simple/continuous, past simple/continuous, present perfect, future (will, going to). Use time markers: already, yet, since, for, ago, tomorrow.",
+    [
+     [
+      "« I have lived here for five years » is:",
+      [
+       "Present perfect",
+       "Past simple",
+       "Future"
+      ],
+      0,
+      "for + duration."
+     ],
+     [
+      "« She was cooking when I arrived » shows:",
+      [
+       "Past continuous + past simple",
+       "Present simple",
+       "Future"
+      ],
+      0,
+      "interruption."
+     ],
+     [
+      "« Tomorrow » goes with:",
+      [
+       "Future",
+       "Past simple",
+       "Present perfect"
+      ],
+      0,
+      "marker."
+     ]
+    ]
+   ],
+   [
+    "Passive and conditionals",
+    "Passive: be + past participle (The letter was written by Sami). Conditionals: zero, first (if + present, will), second (if + past, would), third (if + past perfect, would have).",
+    [
+     [
+      "« The cake was eaten » is:",
+      [
+       "Passive",
+       "Active",
+       "Imperative"
+      ],
+      0,
+      "be + participle."
+     ],
+     [
+      "« If I had money, I would travel » is:",
+      [
+       "Second conditional",
+       "First conditional",
+       "Third conditional"
+      ],
+      0,
+      "unreal present."
+     ],
+     [
+      "« If you heat ice, it melts » is:",
+      [
+       "Zero conditional",
+       "Second conditional",
+       "Passive"
+      ],
+      0,
+      "general truth."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Revision",
+   "Answer using the lesson.",
+   [
+    [
+     "Past participle of « write » :",
+     [
+      "written",
+      "wrote",
+      "writed"
+     ],
+     0,
+     "irregular."
+    ],
+    [
+     "« They ___ since 2020 » (live)",
+     [
+      "have lived",
+      "lived",
+      "live"
+     ],
+     0,
+     "since."
+    ],
+    [
+     "Reported: « I am tired » → He said he ___ tired.",
+     [
+      "was",
+      "is",
+      "will be"
+     ],
+     0,
+     "backshift."
+    ]
+   ],
+   [
+    "Write a short text (six lines) mixing present perfect, passive and a conditional on a topic of your choice.",
+    "Marks: tenses (3), passive (1), conditional (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "مراجعة السنة الثالثة: التاريخ والجغرافيا",
+  "d": "ملخص الحربين والحرب الباردة والتنمية.",
+  "lessons": [
+   [
+    "التاريخ",
+    "الحرب العالمية الأولى بين 1914 و1918 ثم الثانية بين 1939 و1945، ونشأة الأمم المتحدة، والحرب الباردة بين المعسكرين الغربي والشرقي، واستقلال المستعمرات.",
+    [
+     [
+      "بدأت الحرب العالمية الثانية:",
+      [
+       "1939",
+       "1914",
+       "1945"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "الحرب الباردة بين:",
+      [
+       "أمريكا والاتحاد السوفيتي",
+       "فرنسا وألمانيا",
+       "اليابان والصين"
+      ],
+      0,
+      "قطبان."
+     ],
+     [
+      "أنشئت الأمم المتحدة:",
+      [
+       "1945",
+       "1918",
+       "1956"
+      ],
+      0,
+      "بعد الحرب."
+     ]
+    ]
+   ],
+   [
+    "الجغرافيا",
+    "تنمية الدول وتفاوت مستوياتها، مؤشر التنمية البشرية، السكان والنمو الديمغرافي، الهجرة، العولمة والتجارة العالمية.",
+    [
+     [
+      "مؤشر التنمية البشرية يقيس:",
+      [
+       "الدخل والتعليم والصحة",
+       "الجيش",
+       "المناخ"
+      ],
+      0,
+      "أبعاد."
+     ],
+     [
+      "الهجرة قد تكون:",
+      [
+       "اقتصادية أو سياسية",
+       "اقتصادية فقط",
+       "لا سبب لها"
+      ],
+      0,
+      "أسباب."
+     ],
+     [
+      "العولمة تعني:",
+      [
+       "ترابط العالم",
+       "العزلة",
+       "الاكتفاء الذاتي"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى المراجعة.",
+   [
+    [
+     "سقوط جدار برلين:",
+     [
+      "1989",
+      "1945",
+      "1973"
+     ],
+     0,
+     "نهاية الحرب الباردة."
+    ],
+    [
+     "عدد سكان العالم:",
+     [
+      "في ازدياد",
+      "في انخفاض",
+      "ثابت"
+     ],
+     0,
+     "نمو."
+    ],
+    [
+     "فوارق التنمية سببها:",
+     [
+      "التاريخ والاقتصاد",
+      "الحظ",
+      "الأسماء"
+     ],
+     0,
+     "عوامل."
+    ]
+   ],
+   [
+    "لخص في خمسة أسطر أسباب الحرب الباردة ونتائجها.",
+    "التنافس الأيديولوجي، السباق إلى التسلح، تقسيم العالم. التنقيط: الأسباب (3)، النتائج (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année : microéconomie et macroéconomie",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Marché et prix",
+    "Offre et demande, prix d'équilibre, élasticité-prix, concurrence et monopole. Le consommateur arbitre selon son revenu, le producteur selon ses coûts.",
+    [
+     [
+      "Prix d'équilibre quand :",
+      [
+       "Offre = demande",
+       "Offre = 0",
+       "Demande = 0"
+      ],
+      0,
+      "équilibre."
+     ],
+     [
+      "Demande élastique : une hausse du prix :",
+      [
+       "Réduit beaucoup la quantité",
+       "Augmente les achats",
+       "Ne change rien"
+      ],
+      0,
+      "sensibilité."
+     ],
+     [
+      "Un monopole :",
+      [
+       "Un vendeur",
+       "Mille vendeurs",
+       "Aucun vendeur"
+      ],
+      0,
+      "structure."
+     ]
+    ]
+   ],
+   [
+    "Macroéconomie",
+    "PIB, croissance, inflation, chômage, politique budgétaire et monétaire, commerce extérieur (balance commerciale). Le taux de chômage = chômeurs ÷ population active.",
+    [
+     [
+      "Inflation :",
+      [
+       "Hausse générale des prix",
+       "Baisse des prix",
+       "Hausse des salaires"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Balance commerciale excédentaire :",
+      [
+       "Exportations > importations",
+       "Importations > exportations",
+       "Égales"
+      ],
+      0,
+      "solde."
+     ],
+     [
+      "PIB signifie :",
+      [
+       "Production intérieure brute",
+       "Prix intérieur bancaire",
+       "Plan d'investissement"
+      ],
+      0,
+      "agrégat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Chômeurs 100, population active 1 000 : taux :",
+     [
+      "10 %",
+      "1 %",
+      "100 %"
+     ],
+     0,
+     "⁦100 ÷ 1 000⁩."
+    ],
+    [
+     "Impôt sur le revenu : politique :",
+     [
+      "Budgétaire",
+      "Monétaire",
+      "Commerciale"
+     ],
+     0,
+     "État."
+    ],
+    [
+     "Un taux d'intérêt élevé :",
+     [
+      "Freine le crédit",
+      "Augmente le crédit",
+      "Supprime les prix"
+     ],
+     0,
+     "monnaie."
+    ]
+   ],
+   [
+    "Explique l'effet d'une hausse du prix du pétrole sur les coûts des entreprises et sur l'inflation.",
+    "Hausse des coûts, hausse des prix, inflation par les coûts. Barème : coûts (3), inflation (3)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année : comptabilité et gestion",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Comptabilité",
+    "Journal, grand livre, balance, bilan (actif = passif), compte de résultat (produits − charges). Amortissement : répartition du coût d'un bien sur sa durée de vie : ⁦10 000 ÷ 5 = 2 000⁩ par an.",
+    [
+     [
+      "Amortissement annuel de 6 000 sur 3 ans :",
+      [
+       "2 000",
+       "18 000",
+       "3 000"
+      ],
+      0,
+      "⁦6 000 ÷ 3⁩."
+     ],
+     [
+      "Actif =",
+      [
+       "Passif",
+       "Charges",
+       "Produits"
+      ],
+      0,
+      "égalité."
+     ],
+     [
+      "Résultat =",
+      [
+       "Produits − charges",
+       "Charges − produits",
+       "Actif − passif"
+      ],
+      0,
+      "calcul."
+     ]
+    ]
+   ],
+   [
+    "Gestion",
+    "Coûts : coût d'achat, de production, de revient. Seuil de rentabilité = charges fixes ÷ taux de marge. Stocks : stock initial + entrées − sorties = stock final.",
+    [
+     [
+      "Stock initial 100, entrées 50, sorties 70 : final :",
+      [
+       "80",
+       "220",
+       "120"
+      ],
+      0,
+      "⁦100 + 50 − 70⁩."
+     ],
+     [
+      "Coût de revient = :",
+      [
+       "Production + distribution",
+       "Prix de vente",
+       "Charges fixes seules"
+      ],
+      0,
+      "somme."
+     ],
+     [
+      "Sous le seuil :",
+      [
+       "Perte",
+       "Bénéfice",
+       "Équilibre toujours"
+      ],
+      0,
+      "résultat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Charges fixes 20 000, taux de marge 0,4 : seuil :",
+     [
+      "50 000",
+      "8 000",
+      "20 000"
+     ],
+     0,
+     "⁦20 000 ÷ 0,4⁩."
+    ],
+    [
+     "Le journal enregistre :",
+     [
+      "Les opérations chronologiquement",
+      "Seulement les stocks",
+      "Les salaires de l'État"
+     ],
+     0,
+     "ordre."
+    ],
+    [
+     "Un compte débité et un crédité :",
+     [
+      "Partie double",
+      "Partie simple",
+      "Erreur"
+     ],
+     0,
+     "principe."
+    ]
+   ],
+   [
+    "Calcule le résultat : produits 120 000, charges d'exploitation 90 000, charges financières 5 000.",
+    "Résultat = 25 000. Barème : total charges (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année : Python et algorithmique",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Python de base",
+    "Variables, types (int, float, str, bool), opérateurs, conditions (if/elif/else), boucles (for, while), fonctions (def, return), listes et dictionnaires. L'indentation est essentielle.",
+    [
+     [
+      "range(3) génère :",
+      [
+       "0, 1, 2",
+       "1, 2, 3",
+       "0, 1, 2, 3"
+      ],
+      0,
+      "départ 0."
+     ],
+     [
+      "len([4, 5, 6]) =",
+      [
+       "3",
+       "6",
+       "4"
+      ],
+      0,
+      "taille."
+     ],
+     [
+      "5 // 2 =",
+      [
+       "2",
+       "2,5",
+       "3"
+      ],
+      0,
+      "division entière."
+     ]
+    ]
+   ],
+   [
+    "Algorithmique",
+    "Algorithmes classiques : somme, maximum, recherche séquentielle, tri par sélection, dichotomie. On vérifie un algorithme par des jeux de tests.",
+    [
+     [
+      "Pour trouver le maximum on :",
+      [
+       "Garde le plus grand rencontré",
+       "Trie toujours",
+       "Ajoute tout"
+      ],
+      0,
+      "méthode."
+     ],
+     [
+      "Un jeu de test sert à :",
+      [
+       "Vérifier l'algorithme",
+       "Cacher les erreurs",
+       "Supprimer le code"
+      ],
+      0,
+      "validation."
+     ],
+     [
+      "La dichotomie nécessite :",
+      [
+       "Une liste triée",
+       "Une liste vide",
+       "Des chaînes seulement"
+      ],
+      0,
+      "condition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "« 3 » + « 4 » en str :",
+     [
+      "34",
+      "7",
+      "Erreur obligatoire"
+     ],
+     0,
+     "concaténation."
+    ],
+    [
+     "not True =",
+     [
+      "False",
+      "True",
+      "0"
+     ],
+     0,
+     "négation."
+    ],
+    [
+     "def f(x): return x*2 ; f(4) =",
+     [
+      "8",
+      "4",
+      "6"
+     ],
+     0,
+     "fonction."
+    ]
+   ],
+   [
+    "Écris une fonction Python qui renvoie le maximum d'une liste de nombres.",
+    "def maxi(l): m = l[0]; for x in l: if x > m: m = x; return m. Barème : initialisation (2), parcours (2), retour (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "Révision de la 3e année : technologie",
+  "d": "Fiche de synthèse.",
+  "lessons": [
+   [
+    "Analyse des systèmes",
+    "Analyse fonctionnelle : besoin, diagramme FAST, cahier des charges. Chaînes d'énergie et d'information. Liaisons mécaniques, transmission (engrenages, poulies-courroie), rendement η = Pu ÷ Pa.",
+    [
+     [
+      "Pu = 90 W, Pa = 100 W : η =",
+      [
+       "90 %",
+       "110 %",
+       "10 %"
+      ],
+      0,
+      "⁦90 ÷ 100⁩."
+     ],
+     [
+      "La liaison pivot autorise :",
+      [
+       "Une rotation",
+       "Une translation",
+       "Aucun mouvement"
+      ],
+      0,
+      "mouvement."
+     ],
+     [
+      "Un capteur :",
+      [
+       "Acquiert l'information",
+       "Fournit l'énergie",
+       "Transmet la puissance"
+      ],
+      0,
+      "rôle."
+     ]
+    ]
+   ],
+   [
+    "Électronique et commande",
+    "Logique combinatoire : ET, OU, NON, tables de vérité. Capteurs tout ou rien, actionneurs, GRAFCET (étapes, transitions, actions). Binaire et hexadécimal.",
+    [
+     [
+      "ET(1,1) =",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "ET."
+     ],
+     [
+      "1101 en décimal :",
+      [
+       "13",
+       "11",
+       "14"
+      ],
+      0,
+      "⁦8 + 4 + 1⁩."
+     ],
+     [
+      "Une transition GRAFCET contient :",
+      [
+       "Une condition",
+       "Une action",
+       "Un moteur"
+      ],
+      0,
+      "réceptivité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur la fiche.",
+   [
+    [
+     "Rapport de transmission Z₁ = 20, Z₂ = 60 :",
+     [
+      "3",
+      "1/3",
+      "0,5"
+     ],
+     0,
+     "⁦60 ÷ 20⁩."
+    ],
+    [
+     "Le diagramme FAST décompose :",
+     [
+      "Les fonctions de service",
+      "Les prix",
+      "Les couleurs"
+     ],
+     0,
+     "outil."
+    ],
+    [
+     "Un actionneur :",
+     [
+      "Produit un mouvement",
+      "Mesure une température",
+      "Stocke un fichier"
+     ],
+     0,
+     "chaîne d'énergie."
+    ]
+   ],
+   [
+    "Décris en cinq lignes la chaîne d'énergie et la chaîne d'information d'un portail automatique.",
+    "Alimenter, distribuer, convertir, transmettre ; acquérir, traiter, communiquer. Barème : énergie (3), information (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "مراجعة السنة الثالثة: الفلسفة",
+  "d": "ملخص المحاور والمنهجية.",
+  "lessons": [
+   [
+    "المحاور",
+    "من محاور السنة: الدهشة والسؤال الفلسفي، الحرية والمسؤولية، الإنسان والعمل، اللغة والتواصل، الوعي واللاوعي. وفي كل محور مواقف لفلاسفة وحجج ونقد.",
+    [
+     [
+      "بدأت الفلسفة بـ:",
+      [
+       "الدهشة والسؤال",
+       "الحفظ",
+       "الغضب"
+      ],
+      0,
+      "أفلاطون."
+     ],
+     [
+      "الحرية بلا مسؤولية:",
+      [
+       "فوضى",
+       "فضيلة",
+       "قانون"
+      ],
+      0,
+      "قاعدة."
+     ],
+     [
+      "العمل يحقق:",
+      [
+       "الإنسانية والكرامة",
+       "العبودية فقط",
+       "الضياع"
+      ],
+      0,
+      "قيمة."
+     ]
+    ]
+   ],
+   [
+    "المنهجية",
+    "نحلل الموضوع، نصوغ الإشكال، نضع خطة جدلية ونحاجّ بأمثلة، ونختم بموقف معلل. ونتجنب الجزم والتناقض.",
+    [
+     [
+      "الخطة الجدلية:",
+      [
+       "أطروحة ثم نقيض ثم تركيب",
+       "حكاية",
+       "تعريف فقط"
+      ],
+      0,
+      "منهج."
+     ],
+     [
+      "الإشكال:",
+      [
+       "سؤال فلسفي",
+       "جواب جاهز",
+       "عنوان"
+      ],
+      0,
+      "صياغة."
+     ],
+     [
+      "الخاتمة:",
+      [
+       "موقف معلل",
+       "تكرار",
+       "لا شيء"
+      ],
+      0,
+      "ختام."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى المراجعة.",
+   [
+    [
+     "ديكارت:",
+     [
+      "أنا أفكر إذن أنا موجود",
+      "الإنسان ذئب",
+      "الحياة حلم"
+     ],
+     0,
+     "كوجيتو."
+    ],
+    [
+     "اللاوعي عند فرويد:",
+     [
+      "دوافع مكبوتة",
+      "معرفة عقلية",
+      "نوم"
+     ],
+     0,
+     "نفس."
+    ],
+    [
+     "المناقشة تتطلب:",
+     [
+      "حججًا",
+      "صراخًا",
+      "تقليدًا"
+     ],
+     0,
+     "منهج."
+    ]
+   ],
+   [
+    "ناقش بإيجاز: هل الحرية تعني عدم وجود قيود؟",
+    "أطروحة، نقيض، تركيب. التنقيط: الأطروحة (2)، النقيض (2)، التركيب (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "مراجعة السنة الثالثة: التربية الإسلامية",
+  "d": "ملخص المحاور والقيم.",
+  "lessons": [
+   [
+    "المحاور",
+    "مقاصد الشريعة (حفظ الدين والنفس والعقل والنسل والمال)، المعاملات المالية (العقود، تحريم الربا والغش)، الاجتهاد وتجدد الفقه، العدل والتسامح.",
+    [
+     [
+      "من مقاصد الشريعة:",
+      [
+       "حفظ النفس",
+       "ضياع المال",
+       "نشر الجهل"
+      ],
+      0,
+      "ضروريات."
+     ],
+     [
+      "الربا:",
+      [
+       "محرم",
+       "مباح",
+       "مستحب"
+      ],
+      0,
+      "معاملات."
+     ],
+     [
+      "الاجتهاد:",
+      [
+       "بذل الجهد لاستنباط الحكم",
+       "تقليد أعمى",
+       "ترك الدين"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ],
+   [
+    "القيم",
+    "العدل والأمانة والصدق والوفاء والتعاون والتسامح. ونحترم حرية الاعتقاد ونتعايش مع المختلف. ونعمل بما نتعلم.",
+    [
+     [
+      "لا إكراه في الدين:",
+      [
+       "مبدأ قرآني",
+       "قول مرفوض",
+       "رأي فقط"
+      ],
+      0,
+      "آية."
+     ],
+     [
+      "الأمانة:",
+      [
+       "أداء الحقوق",
+       "إهمالها",
+       "إخفاؤها"
+      ],
+      0,
+      "قيمة."
+     ],
+     [
+      "التعايش يقوم على:",
+      [
+       "الاحترام والعدل",
+       "الإقصاء",
+       "الكراهية"
+      ],
+      0,
+      "سلم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى المراجعة.",
+   [
+    [
+     "حفظ العقل يمنع:",
+     [
+      "المسكرات والمخدرات",
+      "التعلم",
+      "القراءة"
+     ],
+     0,
+     "مقصد."
+    ],
+    [
+     "الغش في البيع:",
+     [
+      "محرم",
+      "جائز",
+      "مستحب"
+     ],
+     0,
+     "حديث."
+    ],
+    [
+     "الشورى:",
+     [
+      "مشاورة أهل الرأي",
+      "فردانية الحكم",
+      "لا شيء"
+     ],
+     0,
+     "مبدأ."
+    ]
+   ],
+   [
+    "اذكر ثلاثة من مقاصد الشريعة ومثالًا معاصرًا لكل منها.",
+    "حفظ النفس (قواعد المرور)، حفظ العقل (محاربة المخدرات)، حفظ المال (منع الغش). التنقيط: مقصد ومثال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "مراجعة السنة الثالثة: التربية المدنية",
+  "d": "ملخص الدولة والعدالة والمستهلك.",
+  "lessons": [
+   [
+    "الدولة والقانون",
+    "الدولة شعب وإقليم وسلطة سيادية. فصل السلط (تشريعية، تنفيذية، قضائية) يضمن الحريات. الدستور القانون الأعلى. العدالة الاجتماعية: تكافؤ الفرص وتوزيع عادل للثروة.",
+    [
+     [
+      "أركان الدولة:",
+      [
+       "شعب وإقليم وسلطة",
+       "جيش فقط",
+       "مال فقط"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "فصل السلط يمنع:",
+      [
+       "الاستبداد",
+       "القانون",
+       "الحريات"
+      ],
+      0,
+      "ضمانة."
+     ],
+     [
+      "العدالة الاجتماعية تعني:",
+      [
+       "تكافؤ الفرص",
+       "التمييز",
+       "الإقصاء"
+      ],
+      0,
+      "مبدأ."
+     ]
+    ]
+   ],
+   [
+    "الحقوق",
+    "حقوق المستهلك: السلامة والإعلام والاختيار والتعويض. وحقوق الإنسان كونية. والتنمية المستدامة تحفظ حق الأجيال القادمة.",
+    [
+     [
+      "حق المستهلك في:",
+      [
+       "معلومة صادقة",
+       "الغش",
+       "الإخفاء"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "حقوق الإنسان:",
+      [
+       "كونية",
+       "خاصة بدولة",
+       "اختيارية"
+      ],
+      0,
+      "عالمية."
+     ],
+     [
+      "التنمية المستدامة:",
+      [
+       "تراعي الأجيال القادمة",
+       "تهملها",
+       "تلغي الاقتصاد"
+      ],
+      0,
+      "مبدأ."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المراجعة",
+   "أجب مستندًا إلى المراجعة.",
+   [
+    [
+     "المحكمة تمثل السلطة:",
+     [
+      "القضائية",
+      "التنفيذية",
+      "التشريعية"
+     ],
+     0,
+     "قضاء."
+    ],
+    [
+     "الغش التجاري:",
+     [
+      "مخالف للقانون",
+      "مباح",
+      "مستحب"
+     ],
+     0,
+     "حماية."
+    ],
+    [
+     "المساواة أمام القانون:",
+     [
+      "مبدأ",
+      "ترف",
+      "غير ممكنة"
+     ],
+     0,
+     "عدل."
+    ]
+   ],
+   [
+    "اشرح بمثال حق المستهلك في الإعلام وواجبه عند الشراء.",
+    "قراءة الملصق مقابل حق الإعلام. التنقيط: الحق (3)، الواجب (3)."
+   ]
+  ]
  }
 ]
