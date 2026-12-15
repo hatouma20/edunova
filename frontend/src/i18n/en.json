@@ -56,6 +56,7 @@
     "unavailable": "Service unavailable"
   },
   "common": {
+    "preview": "Preview as the student reads it",
     "save": "Save",
     "cancel": "Cancel",
     "loading": "Loading…",

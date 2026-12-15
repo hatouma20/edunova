@@ -2,6 +2,7 @@
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Assessment } from '../../api/types'
+import MathPreview from '../../components/MathPreview.vue'
 import { fromIso, toTunisIso } from '../../lib/format'
 
 const props = defineProps<{ assessment?: Assessment }>()
@@ -53,12 +54,14 @@ function send(publish: boolean) {
     </label>
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
     <label class="field">{{ t('assessments.instructions') }}<textarea v-model="form.instructions" class="input" dir="auto" rows="2" maxlength="2000" /></label>
+    <MathPreview :text="form.instructions" />
     <label class="field">{{ t('assessments.due') }}<input v-model="form.due" type="datetime-local" class="input" required /></label>
     <label v-if="form.kind === 'exam'" class="field">{{ t('slots.duration') }}<input v-model.number="form.duration_minutes" type="number" min="5" max="240" class="input" required /></label>
 
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }} · {{ t(`assessments.type_${question.type}`) }}</legend>
       <textarea v-model="question.prompt" class="input" dir="auto" rows="2" required :aria-label="t('courses.question')" />
+      <MathPreview :text="question.prompt" />
       <template v-if="question.type === 'choice'">
         <label class="field">{{ t('courses.choices') }}<textarea v-model="question.choices" class="input" dir="auto" rows="3" required /></label>
         <label class="field">{{ t('courses.answer') }}<input v-model.number="question.answer" type="number" min="1" max="6" class="input w-24" required /></label>
