@@ -1,0 +1,1276 @@
+[
+ {
+  "s": "math",
+  "l": "b7",
+  "g": "ar",
+  "t": "الزوايا وقياسها",
+  "d": "أنواع الزوايا والزاويتان المتتامتان والمتكاملتان.",
+  "lessons": [
+   [
+    "أنواع الزوايا",
+    "الزاوية الحادة قياسها أصغر من 90°، والقائمة قياسها 90°، والمنفرجة قياسها بين 90° و180°، والمستقيمة قياسها 180°.",
+    [
+     [
+      "قياس الزاوية القائمة:",
+      [
+       "90°",
+       "180°",
+       "45°"
+      ],
+      0,
+      "الزاوية القائمة تساوي ربع دورة."
+     ],
+     [
+      "زاوية قياسها 120° هي زاوية:",
+      [
+       "منفرجة",
+       "حادة",
+       "قائمة"
+      ],
+      0,
+      "قياسها بين 90° و180°."
+     ]
+    ]
+   ],
+   [
+    "الزاويتان المتتامتان والمتكاملتان",
+    "تكون زاويتان متتامتين إذا كان مجموع قياسيهما 90°، ومتكاملتين إذا كان مجموع قياسيهما 180°.",
+    [
+     [
+      "قياس متتامة الزاوية 30° هو:",
+      [
+       "60°",
+       "150°",
+       "90°"
+      ],
+      0,
+      "⁦90 - 30 = 60⁩."
+     ],
+     [
+      "قياس متكاملة الزاوية 70° هو:",
+      [
+       "110°",
+       "20°",
+       "90°"
+      ],
+      0,
+      "⁦180 - 70 = 110⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "تطبيقات على الزوايا",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "مجموع قياسات زوايا المثلث:",
+     [
+      "180°",
+      "360°",
+      "90°"
+     ],
+     0,
+     "خاصية المثلث."
+    ],
+    [
+     "مثلث فيه زاويتان قياسهما 50° و60°، فإن قياس الزاوية الثالثة:",
+     [
+      "70°",
+      "110°",
+      "80°"
+     ],
+     0,
+     "⁦180 - (50 + 60) = 70⁩."
+    ]
+   ],
+   [
+    "في المثلث ABC، قياس الزاوية A هو 40° وقياس الزاوية B هو 75°. احسب قياس الزاوية C ثم بيّن نوع المثلث بالنسبة إلى زواياه.",
+    "⁦C = 180 - (40 + 75) = 65⁩°، والمثلث حاد الزوايا لأن زواياه الثلاث أصغر من 90°. التنقيط: المجموع (2)، الحساب (2)، نوع المثلث (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b8",
+  "g": "ar",
+  "t": "النسبة المئوية",
+  "d": "حساب نسبة مئوية من عدد، والزيادة والتخفيض.",
+  "lessons": [
+   [
+    "معنى النسبة المئوية",
+    "النسبة المئوية كسر مقامه 100، فـ 25% تعني ⁦25/100⁩. لحساب p% من عدد x نضرب x في ⁦p/100⁩.",
+    [
+     [
+      "20% من 50 تساوي:",
+      [
+       "10",
+       "20",
+       "5"
+      ],
+      0,
+      "⁦50 × 20/100 = 10⁩."
+     ],
+     [
+      "50% من عدد تعني:",
+      [
+       "نصف العدد",
+       "ضعف العدد",
+       "ربع العدد"
+      ],
+      0,
+      "⁦50/100⁩ هي نصف."
+     ]
+    ]
+   ],
+   [
+    "الزيادة والتخفيض",
+    "عند تخفيض سعر بنسبة 10% نطرح 10% من السعر، وعند الزيادة نضيفها.",
+    [
+     [
+      "ثمن سلعة 100 دينار بعد تخفيض 20% يصبح:",
+      [
+       "80 دينارًا",
+       "120 دينارًا",
+       "20 دينارًا"
+      ],
+      0,
+      "⁦100 - 20 = 80⁩."
+     ],
+     [
+      "زيادة 10% على 50 دينارًا تعطي:",
+      [
+       "55 دينارًا",
+       "60 دينارًا",
+       "5 دنانير"
+      ],
+      0,
+      "⁦50 + 5 = 55⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مسائل على النسبة المئوية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "35% من 200 تساوي:",
+     [
+      "70",
+      "35",
+      "7"
+     ],
+     0,
+     "⁦200 × 35/100 = 70⁩."
+    ],
+    [
+     "كتاب ثمنه 20 دينارًا خُفِّض ثمنه بنسبة 25%. مقدار التخفيض:",
+     [
+      "5 دنانير",
+      "25 دينارًا",
+      "15 دينارًا"
+     ],
+     0,
+     "⁦20 × 25/100 = 5⁩."
+    ]
+   ],
+   [
+    "اشترى تاجر سلعة بـ 400 دينار وباعها بربح قدره 15% من ثمن الشراء. احسب مقدار الربح وثمن البيع.",
+    "الربح ⁦400 × 15/100 = 60⁩ دينارًا، وثمن البيع ⁦400 + 60 = 460⁩ دينارًا. التنقيط: الربح (3)، ثمن البيع (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "b9",
+  "g": "ar",
+  "t": "الدالة الخطية",
+  "d": "تعريف الدالة الخطية ومعامل التناسب وتمثيلها البياني.",
+  "lessons": [
+   [
+    "تعريف الدالة الخطية",
+    "الدالة الخطية هي كل دالة من الشكل ⁦f(x) = ax⁩ حيث a عدد ثابت يسمى معامل التناسب. تمثيلها البياني مستقيم يمر بأصل المعلم.",
+    [
+     [
+      "الدالة ⁦f(x) = 3x⁩: قيمة f(2) تساوي:",
+      [
+       "6",
+       "5",
+       "1.5"
+      ],
+      0,
+      "⁦3 × 2 = 6⁩."
+     ],
+     [
+      "التمثيل البياني لدالة خطية هو مستقيم يمر بـ:",
+      [
+       "أصل المعلم",
+       "النقطة التي فاصلتها 0 وترتيبها 1",
+       "محور الفواصل فقط"
+      ],
+      0,
+      "لأن f(0) = 0."
+     ]
+    ]
+   ],
+   [
+    "حساب معامل التناسب",
+    "إذا علمنا قيمة f(x) عند عدد x غير معدوم فإن المعامل a يساوي حاصل قسمة f(x) على x.",
+    [
+     [
+      "دالة خطية f فيها f(4) = 20. معاملها:",
+      [
+       "5",
+       "16",
+       "80"
+      ],
+      0,
+      "⁦20 ÷ 4 = 5⁩."
+     ],
+     [
+      "دالة خطية معاملها 0.5. قيمة f(10) تساوي:",
+      [
+       "5",
+       "10.5",
+       "20"
+      ],
+      0,
+      "⁦0.5 × 10 = 5⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "تطبيقات على الدالة الخطية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الدالة ⁦f(x) = 4x⁩: قيمة f(5) تساوي:",
+     [
+      "20",
+      "9",
+      "1"
+     ],
+     0,
+     "⁦4 × 5 = 20⁩."
+    ],
+    [
+     "يمر التمثيل البياني لدالة خطية بالنقطة (2 ، 10). معاملها:",
+     [
+      "5",
+      "12",
+      "20"
+     ],
+     0,
+     "⁦10 ÷ 2 = 5⁩."
+    ]
+   ],
+   [
+    "دالة خطية f تحقق f(4) = 12. أوجد معاملها، واكتب عبارة f(x)، ثم احسب f(7).",
+    "المعامل ⁦12 ÷ 4 = 3⁩، إذن ⁦f(x) = 3x⁩ و⁦f(7) = 3 × 7 = 21⁩. التنقيط: المعامل (2)، العبارة (2)، f(7) (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les fonctions affines",
+  "d": "Forme f(x) = ax + b, coefficient directeur, ordonnée à l'origine et sens de variation.",
+  "lessons": [
+   [
+    "Définition et représentation",
+    "Une fonction affine s'écrit f(x) = a x + b. Sa représentation graphique est une droite ; a est le coefficient directeur et b l'ordonnée à l'origine.",
+    [
+     [
+      "f(x) = 2x + 1 : f(3) vaut",
+      [
+       "7",
+       "6",
+       "5"
+      ],
+      0,
+      "2 × 3 + 1 = 7."
+     ],
+     [
+      "L'ordonnée à l'origine de f(x) = 2x + 1 est :",
+      [
+       "1",
+       "2",
+       "3"
+      ],
+      0,
+      "C'est la valeur de f(0)."
+     ]
+    ]
+   ],
+   [
+    "Sens de variation",
+    "Si a > 0, f est croissante ; si a < 0, elle est décroissante ; si a = 0, elle est constante.",
+    [
+     [
+      "f(x) = −3x + 2 est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "Le coefficient directeur −3 est négatif."
+     ],
+     [
+      "Une droite horizontale correspond à :",
+      [
+       "a = 0",
+       "a = 1",
+       "b = 0"
+      ],
+      0,
+      "La fonction est constante."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Étudier une fonction affine",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "La droite passant par (0, 1) et (1, 3) a pour coefficient directeur :",
+     [
+      "2",
+      "1",
+      "3"
+     ],
+     0,
+     "(3 − 1) / (1 − 0) = 2."
+    ],
+    [
+     "Si f(x) = 5x − 2, alors f(0) vaut",
+     [
+      "−2",
+      "2",
+      "5"
+     ],
+     0,
+     "L'ordonnée à l'origine est −2."
+    ]
+   ],
+   [
+    "Une location coûte 10 DT de frais fixes plus 4 DT par heure. Écrivez le coût f(x) pour x heures, calculez f(5) et interprétez le coefficient 4.",
+    "f(x) = 4x + 10 ; f(5) = 30 DT ; chaque heure supplémentaire coûte 4 DT. Barème : expression (2), calcul (2), interprétation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les vecteurs du plan",
+  "d": "Vecteur, égalité, relation de Chasles et vecteur opposé.",
+  "lessons": [
+   [
+    "Définition d'un vecteur",
+    "Un vecteur AB se définit par sa direction, son sens et sa norme, qui est la longueur AB. Deux vecteurs sont égaux s'ils ont la même direction, le même sens et la même norme.",
+    [
+     [
+      "ABCD est un parallélogramme : les vecteurs AB et DC sont",
+      [
+       "égaux",
+       "opposés",
+       "orthogonaux"
+      ],
+      0,
+      "Mêmes direction, sens et norme."
+     ],
+     [
+      "La norme du vecteur AB est :",
+      [
+       "la longueur AB",
+       "l'angle en A",
+       "le milieu de [AB]"
+      ],
+      0,
+      "C'est la distance entre A et B."
+     ]
+    ]
+   ],
+   [
+    "Somme et relation de Chasles",
+    "Relation de Chasles : AB + BC = AC. Le vecteur opposé de AB est BA.",
+    [
+     [
+      "AB + BC est égal à :",
+      [
+       "AC",
+       "AB",
+       "BA"
+      ],
+      0,
+      "On enchaîne les déplacements."
+     ],
+     [
+      "Le vecteur opposé de AB est :",
+      [
+       "BA",
+       "AB",
+       "AA"
+      ],
+      0,
+      "Sens contraire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculer avec des vecteurs",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Si I est le milieu de [AB], alors AI est égal à :",
+     [
+      "IB",
+      "BI",
+      "AB"
+     ],
+     0,
+     "Même direction, même sens, même norme."
+    ],
+    [
+     "AB + BA est égal à :",
+     [
+      "le vecteur nul",
+      "AB",
+      "2AB"
+     ],
+     0,
+     "Chasles : AB + BA = AA."
+    ]
+   ],
+   [
+    "ABCD est un parallélogramme. Démontrez que AC = AB + AD (vecteurs).",
+    "Chasles : AC = AD + DC ; comme DC = AB dans un parallélogramme, AC = AD + AB. Barème : Chasles (2), égalité DC = AB (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Limites de fonctions : premiers calculs",
+  "d": "Limites en l'infini, asymptotes horizontales et verticales.",
+  "lessons": [
+   [
+    "Limites en l'infini",
+    "Quand x tend vers +∞, la limite de 1/x est 0 et celle de x² est +∞. La limite d'un polynôme en +∞ est celle de son terme de plus haut degré.",
+    [
+     [
+      "La limite de 1/x en +∞ est :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "1/x devient aussi petit qu'on veut."
+     ],
+     [
+      "La limite de 3x² − 5x en +∞ est :",
+      [
+       "+∞",
+       "0",
+       "−∞"
+      ],
+      0,
+      "Seul 3x² compte."
+     ]
+    ]
+   ],
+   [
+    "Asymptotes",
+    "Si la limite de f en a est infinie, la droite x = a est asymptote verticale. Si la limite de f en +∞ vaut ℓ, la droite y = ℓ est asymptote horizontale.",
+    [
+     [
+      "f(x) = 1/x a pour asymptote horizontale, en +∞, la droite :",
+      [
+       "y = 0",
+       "x = 0",
+       "y = 1"
+      ],
+      0,
+      "La limite est 0."
+     ],
+     [
+      "f(x) = 1/(x − 2) a pour asymptote verticale la droite :",
+      [
+       "x = 2",
+       "y = 2",
+       "x = −2"
+      ],
+      0,
+      "Le dénominateur s'annule en 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculer des limites",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "La limite de (2x + 1)/x en +∞ est :",
+     [
+      "2",
+      "0",
+      "+∞"
+     ],
+     0,
+     "(2x + 1)/x = 2 + 1/x."
+    ],
+    [
+     "La limite de −x³ en +∞ est :",
+     [
+      "−∞",
+      "+∞",
+      "0"
+     ],
+     0,
+     "Le terme dominant est −x³."
+    ]
+   ],
+   [
+    "Déterminez la limite en +∞ de f(x) = (3x + 1)/(x + 2) et interprétez-la graphiquement.",
+    "On divise numérateur et dénominateur par x : (3 + 1/x)/(1 + 2/x) tend vers 3 ; la droite y = 3 est asymptote horizontale. Barème : méthode (2), limite (2), interprétation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Primitives et intégrales",
+  "d": "Primitive d'une fonction, calcul d'intégrale et aire sous une courbe.",
+  "lessons": [
+   [
+    "Les primitives",
+    "F est une primitive de f si F'(x) = f(x). Une primitive de x est x²/2, une primitive de x² est x³/3 ; deux primitives d'une même fonction diffèrent d'une constante.",
+    [
+     [
+      "Une primitive de f(x) = 2x est :",
+      [
+       "x²",
+       "2",
+       "x"
+      ],
+      0,
+      "La dérivée de x² est 2x."
+     ],
+     [
+      "Deux primitives d'une même fonction diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur 2",
+       "d'un signe seulement"
+      ],
+      0,
+      "La dérivée d'une constante est nulle."
+     ]
+    ]
+   ],
+   [
+    "L'intégrale",
+    "Si F est une primitive de f, l'intégrale de a à b de f(x) dx vaut F(b) − F(a). Pour une fonction positive, c'est l'aire sous la courbe.",
+    [
+     [
+      "L'intégrale de 0 à 2 de x dx vaut :",
+      [
+       "2",
+       "4",
+       "1"
+      ],
+      0,
+      "[x²/2] de 0 à 2 : 2 − 0."
+     ],
+     [
+      "L'intégrale de 1 à 3 de 1 dx vaut :",
+      [
+       "2",
+       "3",
+       "1"
+      ],
+      0,
+      "F(x) = x : 3 − 1."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculer des intégrales",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "L'intégrale de 0 à 1 de 3x² dx vaut :",
+     [
+      "1",
+      "3",
+      "0"
+     ],
+     0,
+     "F(x) = x³ : 1 − 0."
+    ],
+    [
+     "L'aire sous la courbe de f(x) = x entre 0 et 4 vaut :",
+     [
+      "8",
+      "16",
+      "4"
+     ],
+     0,
+     "[x²/2] de 0 à 4 : 8."
+    ]
+   ],
+   [
+    "Calculez l'intégrale de 1 à 2 de (2x + 1) dx et interprétez le résultat.",
+    "Primitive F(x) = x² + x ; F(2) − F(1) = 6 − 2 = 4 : l'aire sous la droite y = 2x + 1 entre x = 1 et x = 2 vaut 4 unités d'aire. Barème : primitive (2), calcul (2), interprétation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b7",
+  "g": "ar",
+  "t": "انتشار الضوء",
+  "d": "الانتشار المستقيم للضوء وتكوّن الظل وسرعة الضوء.",
+  "lessons": [
+   [
+    "الانتشار المستقيم",
+    "ينتشر الضوء في الأوساط الشفافة المتجانسة وفق خطوط مستقيمة تسمى الأشعة الضوئية. يتكون الظل عندما يعترض جسم معتم مسار الضوء.",
+    [
+     [
+      "ينتشر الضوء في وسط شفاف متجانس:",
+      [
+       "على خط مستقيم",
+       "على خط منحنٍ",
+       "على شكل دائرة"
+      ],
+      0,
+      "هذا هو الانتشار المستقيم."
+     ],
+     [
+      "يتكون الظل عند اعتراض الضوء بجسم:",
+      [
+       "معتم",
+       "شفاف",
+       "شفاف تمامًا"
+      ],
+      0,
+      "الجسم المعتم يحجب الضوء."
+     ]
+    ]
+   ],
+   [
+    "سرعة الضوء",
+    "سرعة الضوء في الفراغ حوالي 300000 km/s، وهي أكبر بكثير من سرعة الصوت.",
+    [
+     [
+      "سرعة الضوء في الفراغ تقارب:",
+      [
+       "300000 km/s",
+       "340 m/s",
+       "100 km/h"
+      ],
+      0,
+      "سرعة كبيرة جدًا."
+     ],
+     [
+      "نرى البرق قبل أن نسمع الرعد لأن:",
+      [
+       "الضوء أسرع من الصوت",
+       "الصوت أسرع من الضوء",
+       "البرق قريب دائمًا"
+      ],
+      0,
+      "الضوء يصلنا أولًا."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الضوء والظل",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "أي الأجسام الآتية يعطي ظلًا واضحًا؟",
+     [
+      "لوح خشبي",
+      "زجاج شفاف تمامًا",
+      "هواء نقي"
+     ],
+     0,
+     "اللوح الخشبي معتم."
+    ],
+    [
+     "نمثل الشعاع الضوئي بـ:",
+     [
+      "مستقيم عليه سهم",
+      "منحنى مغلق",
+      "نقطة فقط"
+     ],
+     0,
+     "السهم يبين جهة الانتشار."
+    ]
+   ],
+   [
+    "اشرح بتجربة بسيطة كيف تبرهن أن الضوء ينتشر وفق خط مستقيم.",
+    "نضع ثلاث ورقات مثقوبة، فيمر الضوء فقط عندما تكون الثقوب على استقامة واحدة. التنقيط: وصف التجربة (3)، الملاحظة (2)، الاستنتاج (1)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "ar",
+  "t": "الصوت وانتشاره",
+  "d": "مصدر الصوت وأوساط انتشاره وسرعته والصدى.",
+  "lessons": [
+   [
+    "مصدر الصوت وانتشاره",
+    "ينتج الصوت عن اهتزاز جسم، وينتشر في وسط مادي كالهواء والماء والأجسام الصلبة، ولا ينتشر في الفراغ.",
+    [
+     [
+      "ينتشر الصوت في:",
+      [
+       "الهواء والماء والأجسام الصلبة",
+       "الفراغ فقط",
+       "الضوء فقط"
+      ],
+      0,
+      "يحتاج إلى وسط مادي."
+     ],
+     [
+      "مصدر الصوت جسم:",
+      [
+       "مهتز",
+       "ساكن تمامًا",
+       "شفاف"
+      ],
+      0,
+      "الاهتزاز يولد الصوت."
+     ]
+    ]
+   ],
+   [
+    "سرعة الصوت والصدى",
+    "سرعة الصوت في الهواء حوالي 340 m/s. يحدث الصدى عندما ينعكس الصوت على حاجز بعيد.",
+    [
+     [
+      "سرعة الصوت في الهواء تقارب:",
+      [
+       "340 m/s",
+       "300000 km/s",
+       "34 m/s"
+      ],
+      0,
+      "قيمة معروفة."
+     ],
+     [
+      "الصدى ناتج عن:",
+      [
+       "انعكاس الصوت",
+       "امتصاص الصوت",
+       "اهتزاز الضوء"
+      ],
+      0,
+      "الصوت يرتد عن الحاجز."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الصوت في حياتنا",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يقطع الصوت في الهواء خلال 2 s مسافة تقارب:",
+     [
+      "680 m",
+      "170 m",
+      "340 m"
+     ],
+     0,
+     "⁦340 × 2 = 680⁩."
+    ],
+    [
+     "لا نسمع الصوت في الفضاء لأن:",
+     [
+      "الفضاء خالٍ من الهواء",
+      "الفضاء مظلم",
+      "الفضاء بارد"
+     ],
+     0,
+     "الصوت يحتاج إلى وسط مادي."
+    ]
+   ],
+   [
+    "يسمع شخص صدى صوته بعد 2 s أمام جبل. احسب بعده عن الجبل علمًا أن سرعة الصوت 340 m/s.",
+    "المسافة الكلية ⁦340 × 2 = 680⁩ m (ذهابًا وإيابًا)، إذن البعد ⁦680 ÷ 2 = 340⁩ m. التنقيط: المسافة الكلية (3)، البعد (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b9",
+  "g": "ar",
+  "t": "الضغط",
+  "d": "تعريف الضغط ووحدته وتطبيقاته.",
+  "lessons": [
+   [
+    "تعريف الضغط",
+    "الضغط هو حاصل قسمة القوة العمودية على مساحة السطح: ⁦P = F / S⁩. وحدته الباسكال Pa، و⁦1 Pa = 1 N/m²⁩.",
+    [
+     [
+      "وحدة الضغط في النظام الدولي:",
+      [
+       "الباسكال",
+       "النيوتن",
+       "الجول"
+      ],
+      0,
+      "رمزها Pa."
+     ],
+     [
+      "كلما صغرت المساحة مع بقاء القوة نفسها فإن الضغط:",
+      [
+       "يكبر",
+       "يصغر",
+       "لا يتغير"
+      ],
+      0,
+      "الضغط يتناسب عكسيًا مع المساحة."
+     ]
+    ]
+   ],
+   [
+    "تطبيقات الضغط",
+    "تُدبَّب المسامير وتُحدَّد السكاكين لزيادة الضغط، وتُجعل عجلات الآلات الثقيلة عريضة لتقليله.",
+    [
+     [
+      "تدبيب رأس المسمار من أجل:",
+      [
+       "زيادة الضغط",
+       "تقليل الضغط",
+       "تقليل القوة"
+      ],
+      0,
+      "المساحة الصغيرة تعطي ضغطًا كبيرًا."
+     ],
+     [
+      "عجلات الشاحنات الثقيلة عريضة لـ:",
+      [
+       "تقليل الضغط على الأرض",
+       "زيادة الضغط",
+       "زيادة الوزن"
+      ],
+      0,
+      "المساحة الكبيرة تقلل الضغط."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "حساب الضغط",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "قوة 100 N تؤثر على مساحة 2 m². الضغط:",
+     [
+      "50 Pa",
+      "200 Pa",
+      "98 Pa"
+     ],
+     0,
+     "⁦100 ÷ 2 = 50⁩."
+    ],
+    [
+     "قوة 600 N تؤثر على مساحة 0.5 m². الضغط:",
+     [
+      "1200 Pa",
+      "300 Pa",
+      "600 Pa"
+     ],
+     0,
+     "⁦600 ÷ 0.5 = 1200⁩."
+    ]
+   ],
+   [
+    "يقف تلميذ وزنه 500 N على قدمين مساحة ملامستهما 0.04 m². احسب الضغط الذي يمارسه على الأرض.",
+    "⁦P = 500 ÷ 0.04 = 12500⁩ Pa. التنقيط: القانون (2)، التعويض (2)، النتيجة والوحدة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s1",
+  "g": "fr",
+  "t": "L'atome et les ions",
+  "d": "Structure de l'atome, numéro atomique, cations et anions.",
+  "lessons": [
+   [
+    "Structure de l'atome",
+    "Un atome comprend un noyau (protons et neutrons) entouré d'électrons. Il est électriquement neutre : il a autant de protons que d'électrons. Le numéro atomique Z est le nombre de protons.",
+    [
+     [
+      "Un atome neutre possède :",
+      [
+       "autant de protons que d'électrons",
+       "plus d'électrons que de protons",
+       "seulement des neutrons"
+      ],
+      0,
+      "Les charges se compensent."
+     ],
+     [
+      "Le numéro atomique Z représente :",
+      [
+       "le nombre de protons",
+       "le nombre de neutrons",
+       "la masse de l'atome"
+      ],
+      0,
+      "C'est la définition de Z."
+     ]
+    ]
+   ],
+   [
+    "Les ions",
+    "Un ion est un atome ou un groupe d'atomes qui a gagné ou perdu des électrons. Un atome qui perd un électron devient un cation (charge positive) ; s'il en gagne un, il devient un anion (charge négative).",
+    [
+     [
+      "Un atome qui perd un électron devient :",
+      [
+       "un cation",
+       "un anion",
+       "un neutron"
+      ],
+      0,
+      "Il devient positif."
+     ],
+     [
+      "L'ion Na+ possède :",
+      [
+       "un électron de moins que l'atome Na",
+       "un proton de plus",
+       "un neutron de moins"
+      ],
+      0,
+      "Il a perdu un électron."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Atomes et ions",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Un atome neutre de numéro atomique 11 possède :",
+     [
+      "11 électrons",
+      "12 électrons",
+      "10 électrons"
+     ],
+     0,
+     "Autant d'électrons que de protons."
+    ],
+    [
+     "L'ion Cl− est :",
+     [
+      "un anion",
+      "un cation",
+      "un atome neutre"
+     ],
+     0,
+     "Il a gagné un électron."
+    ]
+   ],
+   [
+    "L'atome de magnésium (Z = 12) forme l'ion Mg2+. Donnez le nombre d'électrons de l'atome puis celui de l'ion, et expliquez.",
+    "L'atome neutre a 12 électrons ; l'ion Mg2+ a perdu 2 électrons et en possède 10, tandis que le nombre de protons reste 12. Barème : atome (2), ion (2), explication (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Équilibre d'un solide soumis à deux forces",
+  "d": "Conditions d'équilibre, poids et tension d'un fil.",
+  "lessons": [
+   [
+    "La condition d'équilibre",
+    "Un solide soumis à deux forces est en équilibre si elles ont la même droite d'action, la même valeur et des sens opposés.",
+    [
+     [
+      "Deux forces qui équilibrent un solide ont :",
+      [
+       "la même valeur et des sens opposés",
+       "le même sens",
+       "des valeurs différentes"
+      ],
+      0,
+      "Elles se compensent."
+     ],
+     [
+      "Ces deux forces doivent avoir :",
+      [
+       "la même droite d'action",
+       "des droites parallèles distinctes",
+       "des directions perpendiculaires"
+      ],
+      0,
+      "Sinon le solide tourne."
+     ]
+    ]
+   ],
+   [
+    "Un objet suspendu",
+    "Un objet suspendu à un fil est en équilibre sous l'action de son poids et de la tension du fil : la tension a la même valeur que le poids.",
+    [
+     [
+      "Un objet de poids 5 N est suspendu à un fil. La tension du fil vaut :",
+      [
+       "5 N",
+       "10 N",
+       "0 N"
+      ],
+      0,
+      "Elle équilibre le poids."
+     ],
+     [
+      "Le poids est dirigé :",
+      [
+       "verticalement vers le bas",
+       "horizontalement",
+       "vers le haut"
+      ],
+      0,
+      "Vers le centre de la Terre."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Forces et équilibre",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Un livre posé sur une table est en équilibre sous l'action de :",
+     [
+      "son poids et de la réaction de la table",
+      "son poids seulement",
+      "la réaction seulement"
+     ],
+     0,
+     "Deux forces opposées."
+    ],
+    [
+     "Deux forces de même valeur qui ne sont pas sur la même droite :",
+     [
+      "peuvent faire tourner le solide",
+      "laissent le solide en équilibre",
+      "annulent la masse"
+     ],
+     0,
+     "La condition de même droite d'action n'est pas remplie."
+    ]
+   ],
+   [
+    "Une lampe de 2 kg est suspendue au plafond (g = 10 N/kg). Représentez les forces et calculez la tension du fil.",
+    "P = m × g = 2 × 10 = 20 N ; la tension du fil vaut 20 N, de sens opposé au poids. Barème : poids (2), schéma (2), tension (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les ondes mécaniques : période et longueur d'onde",
+  "d": "Onde progressive, période, fréquence et longueur d'onde.",
+  "lessons": [
+   [
+    "Onde mécanique progressive",
+    "Une onde mécanique progressive transporte de l'énergie sans transport de matière dans un milieu matériel. Elle est transversale si la perturbation est perpendiculaire à la direction de propagation, longitudinale si elle lui est parallèle.",
+    [
+     [
+      "Une onde mécanique progressive transporte :",
+      [
+       "de l'énergie sans transport de matière",
+       "de la matière",
+       "ni énergie ni matière"
+      ],
+      0,
+      "Le milieu oscille sur place."
+     ],
+     [
+      "Le son dans l'air est une onde :",
+      [
+       "longitudinale",
+       "transversale",
+       "électromagnétique"
+      ],
+      0,
+      "Compressions et détentes parallèles à la propagation."
+     ]
+    ]
+   ],
+   [
+    "Période et longueur d'onde",
+    "La période T est la durée d'un motif ; la fréquence est f = 1 / T. La longueur d'onde λ est la distance parcourue pendant une période : λ = v × T.",
+    [
+     [
+      "v = 340 m/s et T = 0,01 s : la longueur d'onde vaut",
+      [
+       "3,4 m",
+       "34 m",
+       "0,34 m"
+      ],
+      0,
+      "340 × 0,01."
+     ],
+     [
+      "La fréquence f est égale à :",
+      [
+       "1 / T",
+       "T",
+       "v × T"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Caractériser une onde",
+   "Utilisez λ = v × T et f = 1 / T.",
+   [
+    [
+     "Une onde de fréquence 50 Hz et de célérité 10 m/s a pour longueur d'onde :",
+     [
+      "0,2 m",
+      "5 m",
+      "500 m"
+     ],
+     0,
+     "10 / 50."
+    ],
+    [
+     "La période d'une onde de fréquence 100 Hz est :",
+     [
+      "0,01 s",
+      "100 s",
+      "0,1 s"
+     ],
+     0,
+     "1 / 100."
+    ]
+   ],
+   [
+    "Une onde se propage le long d'une corde à 8 m/s avec une fréquence de 4 Hz. Calculez sa période puis sa longueur d'onde.",
+    "T = 1 / 4 = 0,25 s ; λ = v × T = 8 × 0,25 = 2 m. Barème : période (3), longueur d'onde (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s4",
+  "g": "fr",
+  "t": "La radioactivité et la décroissance",
+  "d": "Noyaux radioactifs, désintégration et demi-vie.",
+  "lessons": [
+   [
+    "Le noyau radioactif",
+    "Un noyau radioactif est instable : il se désintègre spontanément en émettant un rayonnement α, β ou γ. Le nombre de noyaux radioactifs d'un échantillon diminue au cours du temps.",
+    [
+     [
+      "La désintégration d'un noyau radioactif est :",
+      [
+       "spontanée et aléatoire",
+       "commandée par l'opérateur",
+       "impossible à observer"
+      ],
+      0,
+      "On ne peut pas prévoir l'instant."
+     ],
+     [
+      "Le nombre de noyaux radioactifs d'un échantillon :",
+      [
+       "diminue",
+       "augmente",
+       "reste constant"
+      ],
+      0,
+      "Ils se désintègrent."
+     ]
+    ]
+   ],
+   [
+    "La demi-vie",
+    "La demi-vie est la durée au bout de laquelle la moitié des noyaux d'un échantillon s'est désintégrée. Après n demi-vies, il reste N0 / 2^n noyaux.",
+    [
+     [
+      "Après deux demi-vies, il reste :",
+      [
+       "le quart des noyaux",
+       "la moitié des noyaux",
+       "le huitième des noyaux"
+      ],
+      0,
+      "1/2 × 1/2."
+     ],
+     [
+      "Demi-vie de 5 jours : après 10 jours, il reste :",
+      [
+       "25 % des noyaux",
+       "50 % des noyaux",
+       "12,5 % des noyaux"
+      ],
+      0,
+      "Deux demi-vies."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Utiliser la demi-vie",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Un échantillon de 800 noyaux compte, après 3 demi-vies :",
+     [
+      "100 noyaux",
+      "400 noyaux",
+      "200 noyaux"
+     ],
+     0,
+     "800 / 8."
+    ],
+    [
+     "La demi-vie dépend :",
+     [
+      "du noyau considéré",
+      "de la température seulement",
+      "de la masse de l'échantillon"
+     ],
+     0,
+     "Elle caractérise chaque noyau."
+    ]
+   ],
+   [
+    "L'iode 131 a une demi-vie de 8 jours. Il reste 12,5 g d'un échantillon initial de 100 g : quelle durée s'est écoulée ?",
+    "100 → 50 → 25 → 12,5 g : trois demi-vies, soit 3 × 8 = 24 jours. Barème : méthode (2), nombre de demi-vies (2), durée (2)."
+   ]
+  ]
+ }
+]
