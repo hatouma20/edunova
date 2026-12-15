@@ -2546,5 +2546,1279 @@
     "Clear opinion, two arguments with examples, linking words, a conclusion. Marking: structure (2), arguments (2), language (2)."
    ]
   ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b7",
+  "g": "ar",
+  "t": "التكاثر عند النباتات الزهرية",
+  "d": "أجزاء الزهرة والتلقيح والإخصاب وتكوّن الثمرة.",
+  "lessons": [
+   [
+    "أجزاء الزهرة",
+    "تتكون الزهرة من كأس وتويج وأسدية، وهي عضو التذكير، ومدقة، وهي عضو التأنيث. تحمل الأسدية حبوب اللقاح وتحتوي المدقة على المبيض.",
+    [
+     [
+      "عضو التذكير في الزهرة هو:",
+      [
+       "الأسدية",
+       "المدقة",
+       "الكأس"
+      ],
+      0,
+      "الأسدية تنتج حبوب اللقاح."
+     ],
+     [
+      "يوجد المبيض في:",
+      [
+       "المدقة",
+       "الأسدية",
+       "التويج"
+      ],
+      0,
+      "المبيض جزء من المدقة."
+     ]
+    ]
+   ],
+   [
+    "التلقيح والإخصاب",
+    "ينتقل حب اللقاح إلى المدقة فيحدث التلقيح، ثم يحدث الإخصاب فيتحول المبيض إلى ثمرة وتتحول البويضات إلى بذور.",
+    [
+     [
+      "ينتقل حب اللقاح بواسطة:",
+      [
+       "الحشرات والرياح",
+       "الجذور فقط",
+       "التربة"
+      ],
+      0,
+      "الحشرات والرياح تنقله بين الأزهار."
+     ],
+     [
+      "بعد الإخصاب يتحول المبيض إلى:",
+      [
+       "ثمرة",
+       "زهرة",
+       "جذر"
+      ],
+      0,
+      "الثمرة تحمي البذور."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "من الزهرة إلى الثمرة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "تتحول البويضة بعد الإخصاب إلى:",
+     [
+      "بذرة",
+      "ثمرة",
+      "ورقة"
+     ],
+     0,
+     "البذرة تنتج نباتًا جديدًا."
+    ],
+    [
+     "وظيفة التويج الملون:",
+     [
+      "جذب الحشرات",
+      "امتصاص الماء",
+      "تخزين الغذاء"
+     ],
+     0,
+     "يساعد على التلقيح."
+    ]
+   ],
+   [
+    "اشرح باختصار مراحل تكوّن الثمرة انطلاقًا من الزهرة.",
+    "تلقيح ثم إخصاب ثم تحول المبيض إلى ثمرة والبويضات إلى بذور. التنقيط: التلقيح (2)، الإخصاب (2)، التحول (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b8",
+  "g": "ar",
+  "t": "الدورة الدموية",
+  "d": "القلب والأوعية الدموية ومكونات الدم.",
+  "lessons": [
+   [
+    "القلب والأوعية",
+    "القلب عضو عضلي يضخ الدم. تنقل الشرايين الدم من القلب إلى أعضاء الجسم، وتعيده الأوردة إلى القلب.",
+    [
+     [
+      "تنقل الشرايين الدم:",
+      [
+       "من القلب إلى الأعضاء",
+       "من الأعضاء إلى القلب",
+       "من الرئتين إلى الدماغ فقط"
+      ],
+      0,
+      "هذا دورها الأساسي."
+     ],
+     [
+      "القلب عضو:",
+      [
+       "عضلي",
+       "عظمي",
+       "غدي"
+      ],
+      0,
+      "يتقلص ليضخ الدم."
+     ]
+    ]
+   ],
+   [
+    "مكونات الدم",
+    "يتكون الدم من البلازما، والكريات الحمراء التي تنقل الأكسجين، والكريات البيضاء التي تدافع عن الجسم، والصفيحات الدموية التي تساهم في التخثر.",
+    [
+     [
+      "الكريات الحمراء تنقل:",
+      [
+       "الأكسجين",
+       "الغذاء فقط",
+       "الأجسام المضادة فقط"
+      ],
+      0,
+      "بفضل الهيموغلوبين."
+     ],
+     [
+      "وظيفة الكريات البيضاء:",
+      [
+       "الدفاع عن الجسم",
+       "نقل الأكسجين",
+       "التخثر فقط"
+      ],
+      0,
+      "تقاوم الميكروبات."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الدم وجريانه",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "يعود الدم إلى القلب عبر:",
+     [
+      "الأوردة",
+      "الشرايين",
+      "الأعصاب"
+     ],
+     0,
+     "الأوردة تعيده إلى القلب."
+    ],
+    [
+     "الصفيحات الدموية تساهم في:",
+     [
+      "التخثر",
+      "التنفس",
+      "الهضم"
+     ],
+     0,
+     "توقف النزيف."
+    ]
+   ],
+   [
+    "قارن بين الشرايين والأوردة من حيث اتجاه جريان الدم.",
+    "الشرايين تنقل الدم من القلب إلى الأعضاء، والأوردة تعيده من الأعضاء إلى القلب. التنقيط: الشرايين (3)، الأوردة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "b9",
+  "g": "ar",
+  "t": "الجهاز العصبي والفعل المنعكس",
+  "d": "المراكز العصبية والعصبون ومسار الفعل المنعكس.",
+  "lessons": [
+   [
+    "المراكز العصبية",
+    "يتكون الجهاز العصبي من الدماغ والنخاع الشوكي، وهما المراكز العصبية، ومن الأعصاب. العصبون هو الخلية العصبية.",
+    [
+     [
+      "من المراكز العصبية:",
+      [
+       "الدماغ",
+       "القلب",
+       "الرئة"
+      ],
+      0,
+      "الدماغ والنخاع الشوكي."
+     ],
+     [
+      "الخلية العصبية تسمى:",
+      [
+       "العصبون",
+       "الكرية",
+       "الهيولى"
+      ],
+      0,
+      "وحدة الجهاز العصبي."
+     ]
+    ]
+   ],
+   [
+    "الفعل المنعكس",
+    "الفعل المنعكس استجابة سريعة ولا إرادية لمنبه. يمر المسار من المستقبل إلى العصب الحسي، فالنخاع الشوكي، فالعصب الحركي، فالعضو المنفذ.",
+    [
+     [
+      "سحب اليد عند لمس جسم ساخن مثال على:",
+      [
+       "فعل منعكس",
+       "فعل إرادي",
+       "نمو"
+      ],
+      0,
+      "استجابة سريعة ولا إرادية."
+     ],
+     [
+      "المركز العصبي للفعل المنعكس النخاعي هو:",
+      [
+       "النخاع الشوكي",
+       "المعدة",
+       "الكبد"
+      ],
+      0,
+      "تتم المعالجة فيه."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الرسالة العصبية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "ينقل العصب الحسي الرسالة:",
+     [
+      "من المستقبل إلى المركز العصبي",
+      "من المركز العصبي إلى العضلة",
+      "بين العظام"
+     ],
+     0,
+     "اتجاه الرسالة الحسية."
+    ],
+    [
+     "الفعل المنعكس يتميز بأنه:",
+     [
+      "سريع ولا إرادي",
+      "بطيء وإرادي",
+      "بلا مسار"
+     ],
+     0,
+     "هذا تعريفه."
+    ]
+   ],
+   [
+    "صف مسار الفعل المنعكس عند سحب اليد من جسم ساخن.",
+    "مستقبل في الجلد ثم عصب حسي ثم نخاع شوكي ثم عصب حركي ثم عضلة. التنقيط: العناصر الخمسة (4)، الترتيب (2)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les écosystèmes et les chaînes alimentaires",
+  "d": "Biotope, biocénose, producteurs, consommateurs et décomposeurs.",
+  "lessons": [
+   [
+    "L'écosystème",
+    "Un écosystème est formé d'un milieu, le biotope, et des êtres vivants qui l'habitent, la biocénose. Les êtres vivants interagissent entre eux et avec le milieu.",
+    [
+     [
+      "Le biotope désigne :",
+      [
+       "le milieu de vie",
+       "l'ensemble des êtres vivants",
+       "un animal"
+      ],
+      0,
+      "Facteurs physiques du milieu."
+     ],
+     [
+      "La biocénose désigne :",
+      [
+       "l'ensemble des êtres vivants",
+       "le sol seulement",
+       "le climat"
+      ],
+      0,
+      "Les êtres vivants du milieu."
+     ]
+    ]
+   ],
+   [
+    "Les chaînes alimentaires",
+    "Une chaîne alimentaire relie des êtres vivants par la relation « est mangé par ». Les producteurs (plantes) fabriquent leur matière, les consommateurs mangent d'autres êtres vivants, les décomposeurs recyclent la matière morte.",
+    [
+     [
+      "Les producteurs sont :",
+      [
+       "les plantes vertes",
+       "les carnivores",
+       "les champignons seulement"
+      ],
+      0,
+      "Elles fabriquent la matière organique."
+     ],
+     [
+      "Les décomposeurs :",
+      [
+       "recyclent la matière morte",
+       "fabriquent la matière organique",
+       "produisent de la lumière"
+      ],
+      0,
+      "Ils la transforment en matière minérale."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Lire une chaîne alimentaire",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Dans « herbe → lapin → renard », le lapin est :",
+     [
+      "un consommateur primaire",
+      "un producteur",
+      "un décomposeur"
+     ],
+     0,
+     "Il mange un producteur."
+    ],
+    [
+     "La flèche d'une chaîne alimentaire signifie :",
+     [
+      "« est mangé par »",
+      "« produit »",
+      "« habite avec »"
+     ],
+     0,
+     "Elle indique le transfert de matière."
+    ]
+   ],
+   [
+    "Construisez une chaîne alimentaire de quatre maillons dans le milieu de votre choix et nommez le rôle de chacun.",
+    "Producteur, consommateur primaire, consommateur secondaire, décomposeur (ou consommateur tertiaire), flèches « est mangé par ». Barème : chaîne (3), rôles (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "fr",
+  "t": "La respiration cellulaire et la production d'énergie",
+  "d": "Bilan de la respiration, mitochondries et usage de l'énergie.",
+  "lessons": [
+   [
+    "Le bilan",
+    "Dans la cellule, la respiration utilise du glucose et du dioxygène et libère du dioxyde de carbone, de l'eau et de l'énergie. Elle a lieu dans les mitochondries.",
+    [
+     [
+      "La respiration cellulaire a lieu dans :",
+      [
+       "les mitochondries",
+       "le noyau",
+       "la paroi"
+      ],
+      0,
+      "Ce sont les centrales énergétiques."
+     ],
+     [
+      "Elle produit :",
+      [
+       "de l'énergie, du dioxyde de carbone et de l'eau",
+       "du glucose et du dioxygène",
+       "de l'amidon"
+      ],
+      0,
+      "C'est son bilan."
+     ]
+    ]
+   ],
+   [
+    "Utiliser l'énergie",
+    "L'énergie libérée sert aux activités de la cellule : mouvement, fabrication de molécules, maintien de la température. Sans dioxygène, la production d'énergie diminue fortement.",
+    [
+     [
+      "L'énergie produite sert à :",
+      [
+       "faire fonctionner la cellule",
+       "produire du dioxygène",
+       "fabriquer de la lumière"
+      ],
+      0,
+      "Elle est utilisée par la cellule."
+     ],
+     [
+      "En manque de dioxygène, la production d'énergie :",
+      [
+       "diminue",
+       "augmente",
+       "reste identique"
+      ],
+      0,
+      "La respiration est ralentie."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Respirer et produire de l'énergie",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Quel gaz est consommé par la respiration cellulaire ?",
+     [
+      "le dioxygène",
+      "le dioxyde de carbone",
+      "l'azote"
+     ],
+     0,
+     "Il est nécessaire à la réaction."
+    ],
+    [
+     "La photosynthèse et la respiration échangent des gaz :",
+     [
+      "en sens opposés",
+      "dans le même sens",
+      "sans lien"
+     ],
+     0,
+     "L'une produit le dioxygène, l'autre le consomme."
+    ]
+   ],
+   [
+    "Comparez les échanges gazeux de la photosynthèse et de ceux de la respiration cellulaire.",
+    "Photosynthèse : absorbe du dioxyde de carbone et rejette du dioxygène (à la lumière) ; respiration : absorbe du dioxygène et rejette du dioxyde de carbone. Barème : photosynthèse (3), respiration (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "De l'ADN aux protéines : transcription et traduction",
+  "d": "Du gène à la protéine par l'ARN messager.",
+  "lessons": [
+   [
+    "La transcription",
+    "Un gène est copié dans le noyau sous forme d'ARN messager : c'est la transcription. L'ARN messager quitte ensuite le noyau vers le cytoplasme.",
+    [
+     [
+      "La transcription produit :",
+      [
+       "un ARN messager",
+       "une protéine",
+       "un chromosome"
+      ],
+      0,
+      "C'est une copie du gène."
+     ],
+     [
+      "L'ARN messager quitte le noyau vers :",
+      [
+       "le cytoplasme",
+       "la membrane seule",
+       "un autre noyau"
+      ],
+      0,
+      "Il rejoint les ribosomes."
+     ]
+    ]
+   ],
+   [
+    "La traduction",
+    "Dans le cytoplasme, les ribosomes lisent l'ARN messager par groupes de trois nucléotides, les codons, et assemblent les acides aminés correspondants : c'est la traduction. L'enchaînement d'acides aminés forme une protéine.",
+    [
+     [
+      "La traduction a lieu :",
+      [
+       "au niveau des ribosomes",
+       "dans le noyau",
+       "dans le sang"
+      ],
+      0,
+      "Les ribosomes assemblent la protéine."
+     ],
+     [
+      "Un codon est formé de :",
+      [
+       "trois nucléotides",
+       "un acide aminé",
+       "deux protéines"
+      ],
+      0,
+      "Chaque codon correspond à un acide aminé."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Du gène à la protéine",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une protéine est un enchaînement :",
+     [
+      "d'acides aminés",
+      "de nucléotides",
+      "de sucres"
+     ],
+     0,
+     "Elle est faite d'acides aminés."
+    ],
+    [
+     "L'ordre des nucléotides d'un gène détermine :",
+     [
+      "la séquence de la protéine",
+      "la couleur de la cellule",
+      "la taille du noyau"
+     ],
+     0,
+     "C'est le code génétique."
+    ]
+   ],
+   [
+    "Résumez en quatre phrases le trajet de l'information génétique du gène à la protéine.",
+    "Gène dans le noyau, transcription en ARN messager, sortie dans le cytoplasme, traduction par les ribosomes en protéine. Barème : une étape correcte (1,5) × 4."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s4",
+  "g": "fr",
+  "t": "La méiose et le brassage génétique",
+  "d": "Méiose, gamètes haploïdes, brassage et fécondation.",
+  "lessons": [
+   [
+    "La méiose",
+    "La méiose est une double division qui produit, à partir d'une cellule diploïde (2n), quatre cellules haploïdes (n) : les gamètes.",
+    [
+     [
+      "La méiose produit :",
+      [
+       "quatre cellules haploïdes",
+       "deux cellules diploïdes",
+       "une seule cellule"
+      ],
+      0,
+      "Deux divisions successives."
+     ],
+     [
+      "Les gamètes sont :",
+      [
+       "haploïdes",
+       "diploïdes",
+       "dépourvus d'ADN"
+      ],
+      0,
+      "Ils portent n chromosomes."
+     ]
+    ]
+   ],
+   [
+    "Brassage et fécondation",
+    "Le brassage des chromosomes pendant la méiose et la fécondation, rencontre de deux gamètes, donnent des individus génétiquement différents. La fécondation rétablit le nombre 2n.",
+    [
+     [
+      "La fécondation rétablit :",
+      [
+       "l'état diploïde",
+       "l'état haploïde",
+       "l'absence d'ADN"
+      ],
+      0,
+      "Deux gamètes n donnent 2n."
+     ],
+     [
+      "Le brassage génétique explique :",
+      [
+       "la diversité des individus",
+       "l'identité parfaite des enfants",
+       "la disparition des gènes"
+      ],
+      0,
+      "Chaque gamète est unique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Gamètes et diversité",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Une cellule 2n = 6 produit par méiose des gamètes à :",
+     [
+      "3 chromosomes",
+      "6 chromosomes",
+      "12 chromosomes"
+     ],
+     0,
+     "n = 3."
+    ],
+    [
+     "Une méiose donne un nombre de gamètes égal à :",
+     [
+      "4",
+      "2",
+      "1"
+     ],
+     0,
+     "Deux divisions successives."
+    ]
+   ],
+   [
+    "Expliquez pourquoi deux frères n'ont pas exactement le même patrimoine génétique.",
+    "Brassage des chromosomes à la méiose : gamètes différents ; fécondation par deux gamètes parmi un très grand nombre de combinaisons. Barème : méiose (2), fécondation (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b7",
+  "g": "ar",
+  "t": "تنظيم الملفات والمجلدات",
+  "d": "الملف والمجلد والامتداد والعمليات الأساسية على الملفات.",
+  "lessons": [
+   [
+    "الملف والمجلد",
+    "الملف وعاء لحفظ المعلومات، ويُعرَّف باسمه وبامتداده مثل jpg أو docx. المجلد يجمع ملفات ومجلدات أخرى لتنظيمها.",
+    [
+     [
+      "المجلد يستعمل من أجل:",
+      [
+       "تنظيم الملفات",
+       "حذف البرامج",
+       "طباعة الصور"
+      ],
+      0,
+      "يجمع الملفات المتقاربة."
+     ],
+     [
+      "امتداد الملف يدل على:",
+      [
+       "نوعه",
+       "حجمه فقط",
+       "تاريخ شرائه"
+      ],
+      0,
+      "مثل jpg للصور."
+     ]
+    ]
+   ],
+   [
+    "العمليات على الملفات",
+    "من العمليات الأساسية: الإنشاء والنسخ والنقل وإعادة التسمية والحذف. النسخ يبقي الأصل في مكانه، أما النقل فيغير مكانه.",
+    [
+     [
+      "عند النسخ:",
+      [
+       "يبقى الأصل في مكانه",
+       "يُحذف الأصل",
+       "يتغير امتداد الملف"
+      ],
+      0,
+      "يُنشأ ملف إضافي."
+     ],
+     [
+      "لتغيير اسم ملف نستعمل:",
+      [
+       "إعادة التسمية",
+       "النسخ",
+       "الطباعة"
+      ],
+      0,
+      "عملية خاصة بالاسم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "تنظيم الملفات",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "عملية تغيّر مكان الملف دون ترك نسخة:",
+     [
+      "النقل",
+      "النسخ",
+      "إعادة التسمية"
+     ],
+     0,
+     "الأصل يغادر مكانه."
+    ],
+    [
+     "الملف الذي امتداده jpg هو غالبًا:",
+     [
+      "صورة",
+      "نص",
+      "برنامج"
+     ],
+     0,
+     "هذا امتداد الصور."
+    ]
+   ],
+   [
+    "اقترح تنظيمًا لمجلدات تلميذ يضم دروس الرياضيات والفرنسية والعربية، مع تسمية واضحة للملفات.",
+    "مجلد لكل مادة وأسماء مفهومة للملفات (مثل: رياضيات_الكسور). التنقيط: المجلدات (2)، التسمية (2)، الوضوح (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b8",
+  "g": "ar",
+  "t": "المخططات الانسيابية",
+  "d": "رموز المخطط الانسيابي وقراءته.",
+  "lessons": [
+   [
+    "رموز المخطط",
+    "المخطط الانسيابي رسم يمثل خطوات خوارزمية. يرمز للبداية والنهاية بشكل بيضوي، وللعمليات بمستطيل، وللقرار بمعيّن.",
+    [
+     [
+      "يُرمز للقرار بـ:",
+      [
+       "معيّن",
+       "مستطيل",
+       "دائرة"
+      ],
+      0,
+      "المعيّن يطرح سؤالًا بنعم أو لا."
+     ],
+     [
+      "يُرمز للبداية والنهاية بشكل:",
+      [
+       "بيضوي",
+       "مثلث",
+       "نجمة"
+      ],
+      0,
+      "هذا هو الرمز المتفق عليه."
+     ]
+    ]
+   ],
+   [
+    "قراءة مخطط",
+    "نتتبع الأسهم من البداية إلى النهاية. عند رمز القرار يتفرع المسار حسب الإجابة بنعم أو لا.",
+    [
+     [
+      "عند رمز القرار يتفرع المسار إلى:",
+      [
+       "مسارين: نعم أو لا",
+       "ثلاثة مسارات عشوائية",
+       "مسار واحد فقط"
+      ],
+      0,
+      "الجواب إما نعم وإما لا."
+     ],
+     [
+      "نتتبع الأسهم من:",
+      [
+       "البداية إلى النهاية",
+       "النهاية إلى البداية",
+       "أي مكان"
+      ],
+      0,
+      "هذا ترتيب التنفيذ."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "رسم خوارزمية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "رمز المستطيل يمثل:",
+     [
+      "عملية أو حسابًا",
+      "قرارًا",
+      "نهاية"
+     ],
+     0,
+     "العمليات داخل مستطيل."
+    ],
+    [
+     "خوارزمية تتحقق من أن عددًا موجب تحتوي حتمًا على:",
+     [
+      "رمز قرار",
+      "حلقة لا نهائية",
+      "نجمة"
+     ],
+     0,
+     "لأنها تختبر شرطًا."
+    ]
+   ],
+   [
+    "صف مخططًا انسيابيًا لخوارزمية تقرأ عددًا وتعرض «موجب» إذا كان أكبر من 0، وإلا تعرض «غير موجب».",
+    "بداية، ثم إدخال العدد، ثم قرار (هل العدد أكبر من 0؟)؛ نعم: عرض «موجب»، لا: عرض «غير موجب»، ثم نهاية. التنقيط: الإدخال (1)، القرار (2)، المساران (2)، النهاية (1)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b9",
+  "g": "ar",
+  "t": "الإنترنت والسلامة الرقمية",
+  "d": "كلمات المرور القوية والاحتيال الإلكتروني وحماية المعلومات الشخصية.",
+  "lessons": [
+   [
+    "حماية الحسابات",
+    "كلمة المرور القوية طويلة وتجمع حروفًا وأرقامًا ورموزًا. لا نشاركها مع أحد، ولا نستعمل كلمة واحدة لكل المواقع.",
+    [
+     [
+      "كلمة المرور القوية:",
+      [
+       "طويلة ومتنوعة الرموز",
+       "تاريخ ميلادك فقط",
+       "اسمك فقط"
+      ],
+      0,
+      "يصعب تخمينها."
+     ],
+     [
+      "نشارك كلمة مرورنا مع:",
+      [
+       "لا أحد",
+       "أي صديق",
+       "كل المواقع"
+      ],
+      0,
+      "هي معلومة سرية."
+     ]
+    ]
+   ],
+   [
+    "الاحتيال والخصوصية",
+    "الاحتيال الإلكتروني رسالة مزيفة تدفعنا إلى إدخال معلوماتنا في موقع زائف. لا نفتح الروابط المشبوهة ولا ننشر معلوماتنا الشخصية.",
+    [
+     [
+      "رسالة تطلب كلمة مرورك عبر رابط مجهول هي:",
+      [
+       "محاولة احتيال",
+       "هدية",
+       "إعلان مفيد دائمًا"
+      ],
+      0,
+      "الهدف سرقة الحساب."
+     ],
+     [
+      "معلومة لا ننشرها على الإنترنت:",
+      [
+       "عنوان المنزل ورقم الهاتف",
+       "رياضتنا المفضلة",
+       "طعامنا المفضل"
+      ],
+      0,
+      "معلومات شخصية حساسة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الإنترنت بأمان",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "قبل فتح رابط مجهول يجب:",
+     [
+      "التأكد من مصدره",
+      "فتحه بسرعة",
+      "إرساله إلى الجميع"
+     ],
+     0,
+     "الحذر ضروري."
+    ],
+    [
+     "نبلّغ عن محتوى مسيء إلى:",
+     [
+      "الموقع أو شخص بالغ موثوق",
+      "أي غريب",
+      "لا أحد"
+     ],
+     0,
+     "لطلب المساعدة."
+    ]
+   ],
+   [
+    "اكتب خمس نصائح تحمي بها حسابك على الإنترنت.",
+    "كلمة مرور قوية، عدم مشاركتها، الحذر من الروابط المشبوهة، عدم نشر المعلومات الشخصية، الإبلاغ عن المحتوى المسيء. التنقيط: نصيحة صحيحة (1) × 5، الصياغة (1)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les réseaux informatiques",
+  "d": "Réseau local, Internet, adresse IP, protocole et routeur.",
+  "lessons": [
+   [
+    "Qu'est-ce qu'un réseau ?",
+    "Un réseau relie des ordinateurs pour qu'ils échangent des données. Un réseau local (LAN) couvre un lieu restreint ; Internet relie des réseaux du monde entier.",
+    [
+     [
+      "Un réseau local (LAN) relie des machines :",
+      [
+       "dans un lieu restreint",
+       "dans le monde entier uniquement",
+       "sans câble ni ondes"
+      ],
+      0,
+      "Une salle, un bâtiment."
+     ],
+     [
+      "Internet est :",
+      [
+       "un réseau de réseaux",
+       "un seul ordinateur",
+       "un logiciel"
+      ],
+      0,
+      "Il relie des réseaux."
+     ]
+    ]
+   ],
+   [
+    "Adresse IP et protocole",
+    "Chaque machine a une adresse IP. Un protocole est un ensemble de règles de communication, par exemple HTTP pour le web. Le routeur dirige les données d'un réseau à un autre.",
+    [
+     [
+      "Le routeur :",
+      [
+       "dirige les données entre réseaux",
+       "stocke les fichiers",
+       "affiche les pages"
+      ],
+      0,
+      "Il relie les réseaux."
+     ],
+     [
+      "HTTP est :",
+      [
+       "un protocole du web",
+       "un câble",
+       "un écran"
+      ],
+      0,
+      "Il règle l'échange des pages."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Comprendre un réseau",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "L'adresse IP sert à :",
+     [
+      "identifier une machine sur le réseau",
+      "colorier l'écran",
+      "stocker des données"
+     ],
+     0,
+     "C'est son adresse."
+    ],
+    [
+     "Le Wi-Fi permet de se connecter :",
+     [
+      "sans câble",
+      "uniquement par câble",
+      "sans ordinateur"
+     ],
+     0,
+     "Il utilise des ondes."
+    ]
+   ],
+   [
+    "Expliquez le trajet d'une page web demandée depuis votre ordinateur jusqu'à son affichage, en citant le routeur et le protocole HTTP.",
+    "Requête HTTP envoyée vers le réseau local, routeur vers Internet, serveur qui renvoie la page, affichage par le navigateur. Barème : requête (2), routeur (2), réponse et affichage (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Types de données, div et mod",
+  "d": "Types entier, réel, chaîne et booléen ; quotient et reste.",
+  "lessons": [
+   [
+    "Les types de données",
+    "Les principaux types sont l'entier, le réel, la chaîne de caractères et le booléen. Le type d'une variable détermine les valeurs qu'elle peut contenir et les opérations permises.",
+    [
+     [
+      "La valeur 3,5 est de type :",
+      [
+       "réel",
+       "entier",
+       "booléen"
+      ],
+      0,
+      "Elle a une partie décimale."
+     ],
+     [
+      "VRAI ou FAUX est de type :",
+      [
+       "booléen",
+       "chaîne",
+       "réel"
+      ],
+      0,
+      "Ce sont les deux valeurs logiques."
+     ]
+    ]
+   ],
+   [
+    "Les opérateurs div et mod",
+    "div donne le quotient entier d'une division et mod donne le reste : 17 div 5 = 3 et 17 mod 5 = 2. Un nombre n est pair si n mod 2 = 0.",
+    [
+     [
+      "17 div 5 vaut :",
+      [
+       "3",
+       "2",
+       "4"
+      ],
+      0,
+      "5 × 3 = 15."
+     ],
+     [
+      "17 mod 5 vaut :",
+      [
+       "2",
+       "3",
+       "12"
+      ],
+      0,
+      "17 − 15 = 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Calculer avec div et mod",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "20 mod 6 vaut :",
+     [
+      "2",
+      "3",
+      "4"
+     ],
+     0,
+     "20 = 6 × 3 + 2."
+    ],
+    [
+     "Pour tester si n est pair, on écrit :",
+     [
+      "n mod 2 = 0",
+      "n div 2 = 0",
+      "n = 2"
+     ],
+     0,
+     "Le reste doit être nul."
+    ]
+   ],
+   [
+    "Écrivez l'algorithme qui lit un entier n et affiche « pair » ou « impair ».",
+    "Lecture de n ; si n mod 2 = 0 alors afficher « pair » sinon afficher « impair ». Barème : lecture (1), test (3), affichages (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le tri à bulles",
+  "d": "Échanges d'éléments voisins et déroulement du tri.",
+  "lessons": [
+   [
+    "Le principe",
+    "Le tri à bulles parcourt le tableau et échange deux éléments voisins mal ordonnés. Après un parcours, le plus grand élément est à la fin.",
+    [
+     [
+      "Le tri à bulles échange :",
+      [
+       "deux éléments voisins mal ordonnés",
+       "les premier et dernier éléments",
+       "toutes les cases"
+      ],
+      0,
+      "C'est un tri par échanges."
+     ],
+     [
+      "Après un parcours, le plus grand élément est :",
+      [
+       "à la fin",
+       "au début",
+       "supprimé"
+      ],
+      0,
+      "Il remonte comme une bulle."
+     ]
+    ]
+   ],
+   [
+    "Le déroulement",
+    "On recommence les parcours jusqu'à ce qu'aucun échange ne soit nécessaire. Exemple : [3, 1, 2] devient [1, 3, 2] puis [1, 2, 3] pendant le premier parcours.",
+    [
+     [
+      "On s'arrête quand :",
+      [
+       "aucun échange n'est nécessaire",
+       "le tableau est vide",
+       "on a lu une fois le tableau"
+      ],
+      0,
+      "Le tableau est alors trié."
+     ],
+     [
+      "[3, 1, 2] devient, après un parcours :",
+      [
+       "[1, 2, 3]",
+       "[3, 1, 2]",
+       "[2, 3, 1]"
+      ],
+      0,
+      "3 puis 1, puis 3 et 2."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Dérouler un tri",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Dans [5, 4, 3], après le premier parcours on obtient :",
+     [
+      "[4, 3, 5]",
+      "[3, 4, 5]",
+      "[5, 4, 3]"
+     ],
+     0,
+     "5 et 4 échangés, puis 5 et 3."
+    ],
+    [
+     "Le tri à bulles est un tri :",
+     [
+      "par échanges",
+      "par recherche dichotomique",
+      "par copie dans un fichier"
+     ],
+     0,
+     "On échange les voisins."
+    ]
+   ],
+   [
+    "Décrivez le premier parcours du tri à bulles pour le tableau [4, 2, 5, 1].",
+    "(4, 2) échangés : [2, 4, 5, 1] ; (4, 5) pas d'échange ; (5, 1) échangés : [2, 4, 1, 5]. Barème : trois comparaisons (1 + 1 + 2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s4",
+  "g": "fr",
+  "t": "Interroger une base de données : SELECT",
+  "d": "SELECT, FROM, WHERE, ORDER BY, COUNT et DISTINCT.",
+  "lessons": [
+   [
+    "SELECT, FROM et WHERE",
+    "En SQL, SELECT choisit les colonnes et FROM indique la table : SELECT nom, age FROM eleves. WHERE filtre les lignes : SELECT nom FROM eleves WHERE age > 15.",
+    [
+     [
+      "FROM indique :",
+      [
+       "la table interrogée",
+       "la colonne affichée",
+       "le tri"
+      ],
+      0,
+      "Table source."
+     ],
+     [
+      "WHERE sert à :",
+      [
+       "filtrer les lignes",
+       "créer une table",
+       "supprimer la base"
+      ],
+      0,
+      "Condition de sélection."
+     ]
+    ]
+   ],
+   [
+    "Tri et comptage",
+    "ORDER BY trie le résultat, COUNT(*) compte les lignes : SELECT COUNT(*) FROM eleves. DISTINCT supprime les doublons.",
+    [
+     [
+      "COUNT(*) renvoie :",
+      [
+       "le nombre de lignes",
+       "la somme des âges",
+       "le premier élève"
+      ],
+      0,
+      "Il compte les lignes."
+     ],
+     [
+      "ORDER BY nom permet de :",
+      [
+       "trier par nom",
+       "supprimer les noms",
+       "compter les noms"
+      ],
+      0,
+      "Tri du résultat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Écrire des requêtes",
+   "Répondez en vous appuyant sur le cours.",
+   [
+    [
+     "Pour afficher les noms des élèves de plus de 15 ans, on écrit :",
+     [
+      "SELECT nom FROM eleves WHERE age > 15",
+      "SELECT age FROM nom",
+      "FROM eleves SELECT nom"
+     ],
+     0,
+     "SELECT, FROM puis WHERE."
+    ],
+    [
+     "DISTINCT sert à :",
+     [
+      "éviter les doublons",
+      "trier",
+      "filtrer par âge"
+     ],
+     0,
+     "Chaque valeur n'apparaît qu'une fois."
+    ]
+   ],
+   [
+    "Écrivez la requête SQL qui affiche les noms et les notes des élèves de la table eleves, triés par note décroissante.",
+    "SELECT nom, note FROM eleves ORDER BY note DESC. Barème : SELECT et FROM (2), ORDER BY (2), DESC (2)."
+   ]
+  ]
  }
 ]
