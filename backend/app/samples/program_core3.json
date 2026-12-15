@@ -10190,5 +10190,1097 @@
     "Menaces : destruction des habitats, pollution. Mesures : aires protégées, lutte contre le braconnage. Barème : 1,5 point par élément."
    ]
   ]
+ },
+ {
+  "s": "french",
+  "l": "b7",
+  "g": "fr",
+  "t": "Les types et les formes de phrases",
+  "d": "Distinguer les types de phrases et les formes affirmative et négative.",
+  "lessons": [
+   [
+    "Les quatre types",
+    "La phrase déclarative donne une information (Il pleut.). L'interrogative pose une question (Pleut-il ?). L'exclamative exprime une émotion (Quelle belle journée !). L'impérative donne un ordre ou un conseil (Ferme la porte.).",
+    [
+     [
+      "« Quelle belle journée ! » est une phrase :",
+      [
+       "Exclamative",
+       "Interrogative",
+       "Impérative"
+      ],
+      0,
+      "Elle exprime une émotion."
+     ],
+     [
+      "« Ouvre la fenêtre. » est une phrase :",
+      [
+       "Impérative",
+       "Déclarative",
+       "Exclamative"
+      ],
+      0,
+      "Elle donne un ordre."
+     ]
+    ]
+   ],
+   [
+    "Forme négative",
+    "La forme négative utilise une négation : ne ... pas, ne ... jamais, ne ... plus, ne ... rien. Exemple : Je ne mange pas. À l'oral, « ne » disparaît souvent, mais à l'écrit il est obligatoire.",
+    [
+     [
+      "Quelle phrase est à la forme négative ?",
+      [
+       "Il ne joue plus.",
+       "Il joue encore.",
+       "Il joue beaucoup."
+      ],
+      0,
+      "ne ... plus."
+     ],
+     [
+      "La négation encadre :",
+      [
+       "Le verbe conjugué",
+       "Le sujet",
+       "Le complément seulement"
+      ],
+      0,
+      "ne + verbe + pas."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Types de phrases",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Viens-tu demain ? » est une phrase :",
+     [
+      "Interrogative",
+      "Déclarative",
+      "Impérative"
+     ],
+     0,
+     "Elle pose une question."
+    ],
+    [
+     "Transforme à la forme négative : « Elle chante. »",
+     [
+      "Elle ne chante pas.",
+      "Elle chante pas.",
+      "Ne elle chante."
+     ],
+     0,
+     "ne ... pas encadre le verbe."
+    ]
+   ],
+   [
+    "Écris quatre phrases sur la rentrée : une de chaque type (déclarative, interrogative, exclamative, impérative).",
+    "Exemple : La rentrée a lieu en septembre. Quand commence l'école ? Comme j'ai hâte ! Prépare ton cartable. Barème : 1,5 point par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b8",
+  "g": "fr",
+  "t": "Le discours direct et indirect",
+  "d": "Rapporter des paroles et passer du direct à l'indirect.",
+  "lessons": [
+   [
+    "Le discours direct",
+    "Le discours direct rapporte les paroles telles quelles, entre guillemets, après deux-points : Sami dit : « J'ai faim. »",
+    [
+     [
+      "Dans le discours direct, les paroles sont :",
+      [
+       "Entre guillemets",
+       "Sans ponctuation",
+       "Toujours à la troisième personne"
+      ],
+      0,
+      "On les cite telles quelles."
+     ],
+     [
+      "« Je viens », dit Sami. Ce discours est :",
+      [
+       "Direct",
+       "Indirect",
+       "Narratif"
+      ],
+      0,
+      "Il y a des guillemets."
+     ]
+    ]
+   ],
+   [
+    "Le discours indirect",
+    "Le discours indirect intègre les paroles dans la phrase avec « que » ou « si » : Sami dit qu'il a faim. Les pronoms changent et, avec un verbe introducteur au passé, le temps aussi : Il a dit qu'il avait faim.",
+    [
+     [
+      "Passe à l'indirect : Il dit : « Je suis fatigué. »",
+      [
+       "Il dit qu'il est fatigué.",
+       "Il dit que je suis fatigué.",
+       "Il dit : qu'il est fatigué."
+      ],
+      0,
+      "Je devient il, que remplace les guillemets."
+     ],
+     [
+      "Une question « Viens-tu ? » devient à l'indirect :",
+      [
+       "Il demande si tu viens.",
+       "Il demande que tu viens.",
+       "Il demande tu viens."
+      ],
+      0,
+      "On utilise « si »."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Paroles rapportées",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Elle dit : « Je pars demain. » devient :",
+     [
+      "Elle dit qu'elle part demain.",
+      "Elle dit que je pars demain.",
+      "Elle dit « qu'elle part »."
+     ],
+     0,
+     "Je devient elle."
+    ],
+    [
+     "Dans le discours indirect, on supprime :",
+     [
+      "Les guillemets",
+      "Le verbe",
+      "Le sujet"
+     ],
+     0,
+     "Les paroles sont intégrées."
+    ]
+   ],
+   [
+    "Transforme en discours indirect : Le professeur dit : « Vous aurez un contrôle lundi. »",
+    "Le professeur dit que nous aurons un contrôle lundi. Barème : que (2), changement de pronom (2), conjugaison (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "b9",
+  "g": "fr",
+  "t": "Le subjonctif présent",
+  "d": "Former et employer le subjonctif présent.",
+  "lessons": [
+   [
+    "Formes",
+    "Le subjonctif présent se forme sur le radical de ils/elles du présent, avec les terminaisons -e, -es, -e, -ions, -iez, -ent : que je chante, que tu finisses, qu'il parte. Verbes irréguliers : que je sois, que j'aie, que je fasse, que j'aille.",
+    [
+     [
+      "Que je ___ (être) :",
+      [
+       "sois",
+       "suis",
+       "serai"
+      ],
+      0,
+      "Subjonctif présent de être."
+     ],
+     [
+      "Qu'il ___ (avoir) :",
+      [
+       "ait",
+       "a",
+       "aura"
+      ],
+      0,
+      "Subjonctif présent de avoir."
+     ]
+    ]
+   ],
+   [
+    "Emplois",
+    "On l'emploie après des verbes de volonté, de nécessité ou de sentiment : il faut que, je veux que, je souhaite que, j'ai peur que. Exemple : Il faut que tu finisses ton travail.",
+    [
+     [
+      "Après « il faut que », on emploie :",
+      [
+       "Le subjonctif",
+       "L'indicatif futur",
+       "L'impératif"
+      ],
+      0,
+      "C'est une expression de nécessité."
+     ],
+     [
+      "Choisis la phrase correcte :",
+      [
+       "Je veux que tu viennes.",
+       "Je veux que tu viens.",
+       "Je veux que tu viendras."
+      ],
+      0,
+      "Après vouloir que, subjonctif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Subjonctif",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Il faut que nous ___ (finir) :",
+     [
+      "finissions",
+      "finissons",
+      "finirons"
+     ],
+     0,
+     "-ions avec radical finiss-."
+    ],
+    [
+     "Il faut que tu ___ (faire) ton devoir.",
+     [
+      "fasses",
+      "fais",
+      "feras"
+     ],
+     0,
+     "Subjonctif de faire."
+    ]
+   ],
+   [
+    "Complète au subjonctif présent : Il faut que je (partir) tôt ; je veux que vous (être) à l'heure ; il souhaite que tu (avoir) du courage.",
+    "parte, soyez, aies. Barème : 2 points par forme."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les étapes du récit : le schéma narratif",
+  "d": "Identifier les étapes d'un récit.",
+  "lessons": [
+   [
+    "Les étapes du récit",
+    "Un récit suit souvent cinq étapes : la situation initiale (présentation), l'élément perturbateur (début de l'action), les péripéties (événements), l'élément de résolution (dénouement) et la situation finale (nouvel équilibre).",
+    [
+     [
+      "L'élément perturbateur :",
+      [
+       "Déclenche l'action",
+       "Conclut le récit",
+       "Présente les personnages seulement"
+      ],
+      0,
+      "Il rompt l'équilibre initial."
+     ],
+     [
+      "La situation finale :",
+      [
+       "Montre le nouvel équilibre",
+       "Présente le lieu",
+       "Introduit une péripétie"
+      ],
+      0,
+      "Elle clôt l'histoire."
+     ]
+    ]
+   ],
+   [
+    "Repérer les étapes",
+    "Dans « Sami vivait paisiblement. Un jour, il perdit son chien. Il le chercha partout. Un voisin le lui ramena. Sami fut heureux. », l'élément perturbateur est la perte du chien.",
+    [
+     [
+      "Dans l'exemple, « Il le chercha partout » est :",
+      [
+       "Une péripétie",
+       "La situation finale",
+       "La situation initiale"
+      ],
+      0,
+      "Ce sont des événements."
+     ],
+     [
+      "« Un voisin le lui ramena » est :",
+      [
+       "L'élément de résolution",
+       "L'élément perturbateur",
+       "La situation initiale"
+      ],
+      0,
+      "Il résout le problème."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Récit",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Dans l'ordre, après la situation initiale vient :",
+     [
+      "L'élément perturbateur",
+      "La situation finale",
+      "L'élément de résolution"
+     ],
+     0,
+     "Il lance l'action."
+    ],
+    [
+     "Les péripéties sont :",
+     [
+      "Les événements entre la perturbation et la résolution",
+      "Le titre",
+      "Le narrateur"
+     ],
+     0,
+     "Elles font avancer l'histoire."
+    ]
+   ],
+   [
+    "Résume un conte que tu connais en cinq phrases qui suivent le schéma narratif.",
+    "Une phrase par étape : situation initiale, élément perturbateur, péripétie, résolution, situation finale. Barème : 1,2 point par étape correctement identifiée."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b7",
+  "g": "en",
+  "t": "Can and can't: abilities",
+  "d": "Talk about abilities with can and can't.",
+  "lessons": [
+   [
+    "Can and can't",
+    "We use can to say what we are able to do: I can swim. We use can't (cannot) for what we are not able to do: She can't drive. After can we use the base verb, with no -s: He can run.",
+    [
+     [
+      "Choose the correct sentence.",
+      [
+       "He can swim.",
+       "He cans swim.",
+       "He can swims."
+      ],
+      0,
+      "Can never takes -s and is followed by the base verb."
+     ],
+     [
+      "The negative of 'I can sing' is:",
+      [
+       "I can't sing.",
+       "I don't can sing.",
+       "I not can sing."
+      ],
+      0,
+      "Can becomes can't."
+     ]
+    ]
+   ],
+   [
+    "Questions and answers",
+    "To ask about ability we put can before the subject: Can you play the guitar? Short answers: Yes, I can. / No, I can't.",
+    [
+     [
+      "Choose the correct question.",
+      [
+       "Can she cook?",
+       "She can cook?",
+       "Does she can cook?"
+      ],
+      0,
+      "Can comes before the subject."
+     ],
+     [
+      "Short answer: Can you swim? (yes)",
+      [
+       "Yes, I can.",
+       "Yes, I do.",
+       "Yes, I am."
+      ],
+      0,
+      "Use can in the answer."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Abilities",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: Birds ___ fly.",
+     [
+      "can",
+      "cans",
+      "are"
+     ],
+     0,
+     "Can + base verb."
+    ],
+    [
+     "Complete: Fish ___ walk.",
+     [
+      "can't",
+      "cans",
+      "don't can"
+     ],
+     0,
+     "Fish are unable to walk."
+    ]
+   ],
+   [
+    "Write three sentences about what you can and can't do.",
+    "Example: I can swim. I can play football. I can't drive a car. Marking: 2 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b8",
+  "g": "en",
+  "t": "Countable and uncountable nouns",
+  "d": "Use a, an, some, any, much and many correctly.",
+  "lessons": [
+   [
+    "Countable or not?",
+    "Countable nouns can be counted: an apple, two books. Uncountable nouns cannot: water, milk, bread, information. We say some water and a glass of water.",
+    [
+     [
+      "Which noun is uncountable?",
+      [
+       "milk",
+       "book",
+       "apple"
+      ],
+      0,
+      "We cannot say 'two milks' without a container word."
+     ],
+     [
+      "Which noun is countable?",
+      [
+       "chair",
+       "rice",
+       "money"
+      ],
+      0,
+      "We can say one chair, two chairs."
+     ]
+    ]
+   ],
+   [
+    "Much and many",
+    "We use many with countable nouns and much with uncountable nouns in questions and negatives: How many books? How much water? We use some in positive sentences and any in questions and negatives.",
+    [
+     [
+      "Complete: How ___ sugar do you want?",
+      [
+       "much",
+       "many",
+       "a"
+      ],
+      0,
+      "Sugar is uncountable."
+     ],
+     [
+      "Complete: How ___ eggs are there?",
+      [
+       "many",
+       "much",
+       "any"
+      ],
+      0,
+      "Eggs are countable."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Quantity",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: I don't have ___ money.",
+     [
+      "any",
+      "some",
+      "an"
+     ],
+     0,
+     "Negative sentence with uncountable noun: any."
+    ],
+    [
+     "Complete: There are ___ apples on the table.",
+     [
+      "some",
+      "much",
+      "a"
+     ],
+     0,
+     "Positive sentence with a plural countable noun."
+    ]
+   ],
+   [
+    "Write two questions: one with 'How many' and one with 'How much', each with a suitable noun.",
+    "Example: How many books do you have? How much milk is there? Marking: 3 points per correct question."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "b9",
+  "g": "en",
+  "t": "The first conditional",
+  "d": "Express real possibilities with if + present simple, will + verb.",
+  "lessons": [
+   [
+    "Form",
+    "The first conditional describes a possible future situation: If it rains, we will stay at home. The structure is: If + present simple, will + base verb.",
+    [
+     [
+      "Choose the correct sentence.",
+      [
+       "If I study, I will pass.",
+       "If I will study, I pass.",
+       "If I studied, I will pass."
+      ],
+      0,
+      "If + present simple, will + verb."
+     ],
+     [
+      "The first conditional talks about:",
+      [
+       "Possible future situations",
+       "Impossible past events",
+       "Habits only"
+      ],
+      0,
+      "It is about real possibilities."
+     ]
+    ]
+   ],
+   [
+    "Using it",
+    "The if-clause can come second: We will stay at home if it rains. We can use unless (= if not): Unless you hurry, you will be late.",
+    [
+     [
+      "'Unless you hurry' means:",
+      [
+       "If you don't hurry",
+       "If you hurry",
+       "Because you hurry"
+      ],
+      0,
+      "Unless = if not."
+     ],
+     [
+      "Complete: If she ___ early, she will catch the bus.",
+      [
+       "leaves",
+       "will leave",
+       "left"
+      ],
+      0,
+      "Present simple in the if-clause."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Conditionals",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: If you ___ hard, you will succeed.",
+     [
+      "work",
+      "will work",
+      "worked"
+     ],
+     0,
+     "Present simple after if."
+    ],
+    [
+     "Complete: We ___ the match if it rains.",
+     [
+      "will cancel",
+      "cancel yesterday",
+      "cancelled"
+     ],
+     0,
+     "Will + base verb in the main clause."
+    ]
+   ],
+   [
+    "Write three first-conditional sentences about your plans.",
+    "Example: If I finish my homework, I will watch a film. Marking: 2 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Passive voice: present and past simple",
+  "d": "Form and use the present and past simple passive.",
+  "lessons": [
+   [
+    "Form",
+    "The passive focuses on the action rather than the doer. Present: am/is/are + past participle: English is spoken here. Past: was/were + past participle: The book was written in 1950.",
+    [
+     [
+      "Choose the passive sentence.",
+      [
+       "The letter was sent yesterday.",
+       "He sent the letter yesterday.",
+       "They are sending a letter."
+      ],
+      0,
+      "was + past participle."
+     ],
+     [
+      "Complete: Cars ___ made in this factory.",
+      [
+       "are",
+       "is",
+       "does"
+      ],
+      0,
+      "Plural subject in the present passive."
+     ]
+    ]
+   ],
+   [
+    "Using by",
+    "We add 'by' to name the doer when it is important: The song was written by a famous poet. We can omit it when the doer is unknown or obvious.",
+    [
+     [
+      "Turn into the passive: The teacher corrected the tests.",
+      [
+       "The tests were corrected by the teacher.",
+       "The tests corrected the teacher.",
+       "The tests are correcting."
+      ],
+      0,
+      "Object becomes subject."
+     ],
+     [
+      "'by' introduces:",
+      [
+       "The doer of the action",
+       "The time",
+       "The place"
+      ],
+      0,
+      "It names the agent."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Passive",
+   "Answer using the lesson.",
+   [
+    [
+     "Complete: The window ___ broken by the ball.",
+     [
+      "was",
+      "were",
+      "is being"
+     ],
+     0,
+     "Singular subject in the past passive."
+    ],
+    [
+     "Which is passive?",
+     [
+      "Many books are read every year.",
+      "Many people read books.",
+      "People are reading."
+     ],
+     0,
+     "are read."
+    ]
+   ],
+   [
+    "Rewrite in the passive: (1) They built this school in 1990. (2) People speak French in Tunisia.",
+    "(1) This school was built in 1990. (2) French is spoken in Tunisia. Marking: 3 points per correct sentence."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b7",
+  "g": "ar",
+  "t": "معالج النصوص",
+  "d": "كتابة نص وتنسيقه وحفظه.",
+  "lessons": [
+   [
+    "الكتابة والتنسيق",
+    "معالج النصوص برنامج لكتابة المستندات وتنسيقها. يمكننا تغيير نوع الخط وحجمه ولونه، وجعل النص غليظًا أو مائلًا، واختيار محاذاة النص إلى اليمين أو اليسار أو الوسط.",
+    [
+     [
+      "نغيّر حجم الخط من أجل:",
+      [
+       "تكبير الكتابة أو تصغيرها",
+       "حفظ الملف",
+       "طباعة الصورة"
+      ],
+      0,
+      "هذه وظيفة الحجم."
+     ],
+     [
+      "المحاذاة تحدد:",
+      [
+       "موضع النص في الصفحة",
+       "لون الشاشة",
+       "نوع الحاسوب"
+      ],
+      0,
+      "يمينًا أو يسارًا أو وسطًا."
+     ]
+    ]
+   ],
+   [
+    "الحفظ والنسخ",
+    "نحفظ المستند بالاختصار Ctrl+S. ننسخ نصًّا بـ Ctrl+C ونلصقه بـ Ctrl+V. ونتحقق من الإملاء قبل الطباعة.",
+    [
+     [
+      "اختصار الحفظ هو:",
+      [
+       "Ctrl+S",
+       "Ctrl+P",
+       "Ctrl+Z"
+      ],
+      0,
+      "S من Save."
+     ],
+     [
+      "للصق نصٍّ منسوخ نستعمل:",
+      [
+       "Ctrl+V",
+       "Ctrl+C",
+       "Ctrl+A"
+      ],
+      0,
+      "V للصق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المعالجة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "لتحديد كامل النص نستعمل:",
+     [
+      "Ctrl+A",
+      "Ctrl+S",
+      "Ctrl+N"
+     ],
+     0,
+     "A لتحديد الكل."
+    ],
+    [
+     "نحفظ المستند من أجل:",
+     [
+      "عدم فقدان العمل",
+      "حذف الملف",
+      "إغلاق الحاسوب"
+     ],
+     0,
+     "الحفظ يحمي العمل."
+    ]
+   ],
+   [
+    "اذكر ثلاث عمليات تنسيق في معالج النصوص وفائدة كل منها.",
+    "تغيير الخط (وضوح)، تغليظ العنوان (إبرازه)، محاذاة الفقرة (ترتيب الصفحة). التنقيط: درجتان لكل عملية."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b8",
+  "g": "ar",
+  "t": "التتابع والتكرار والشرط",
+  "d": "ثلاثة هياكل أساسية للبرمجة.",
+  "lessons": [
+   [
+    "التتابع والتكرار",
+    "تنفَّذ التعليمات بالترتيب، وهذا هو التتابع. وإذا أردنا تكرار تعليمة نستعمل حلقة تكرار، مثل: كرّر 4 مرات: تقدّم خطوة.",
+    [
+     [
+      "التتابع يعني تنفيذ التعليمات:",
+      [
+       "واحدة بعد أخرى بالترتيب",
+       "بشكل عشوائي",
+       "مرة واحدة فقط"
+      ],
+      0,
+      "الترتيب مهم."
+     ],
+     [
+      "التكرار يوفّر:",
+      [
+       "كتابة التعليمة نفسها مرات عديدة",
+       "ذاكرة الحاسوب",
+       "الكهرباء"
+      ],
+      0,
+      "نكتبها مرة ونكررها."
+     ]
+    ]
+   ],
+   [
+    "الشرط",
+    "الشرط يسمح باتخاذ قرار: إذا كان الشرط صحيحًا ننفّذ تعليمة، وإلا ننفّذ أخرى. مثال: إذا لمس الشخصية الحائط فليستدر.",
+    [
+     [
+      "الشرط يُستعمل من أجل:",
+      [
+       "اتخاذ قرار حسب حالة",
+       "تكرار بلا نهاية",
+       "رسم الصور فقط"
+      ],
+      0,
+      "نختار بين مسارين."
+     ],
+     [
+      "«إذا كان المطر نازلًا فخذ مظلة» جملة:",
+      [
+       "شرطية",
+       "تكرارية",
+       "ترتيبية"
+      ],
+      0,
+      "فيها شرط ونتيجة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "البرمجة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "لرسم مربع بأربعة أضلاع متساوية نستعمل:",
+     [
+      "التكرار",
+      "الشرط وحده",
+      "لا شيء"
+     ],
+     0,
+     "نكرر تقدّم ودوران أربع مرات."
+    ],
+    [
+     "ترتيب التعليمات الخاطئ:",
+     [
+      "قد يعطي نتيجة خاطئة",
+      "لا يؤثر",
+      "يحسّن البرنامج دائمًا"
+     ],
+     0,
+     "التتابع مهم."
+    ]
+   ],
+   [
+    "اكتب بلغة بسيطة برنامجًا يجعل شخصية ترسم مثلثًا متقايس الأضلاع باستعمال التكرار.",
+    "كرّر 3 مرات: تقدّم 100 خطوة، استدر 120 درجة. التنقيط: التكرار (3)، الأرقام الصحيحة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "b9",
+  "g": "ar",
+  "t": "العروض التقديمية",
+  "d": "إعداد عرض تقديمي واضح وجذّاب.",
+  "lessons": [
+   [
+    "الشرائح",
+    "العرض التقديمي مجموعة شرائح. تحتوي كل شريحة على عنوان ونص قصير وربما صورة أو رسم بياني. وننظّم الأفكار شريحة لكل فكرة.",
+    [
+     [
+      "نخصص لكل شريحة:",
+      [
+       "فكرة رئيسية واحدة",
+       "كل الأفكار",
+       "صورة فقط"
+      ],
+      0,
+      "كي تكون واضحة."
+     ],
+     [
+      "تحتوي الشريحة غالبًا على:",
+      [
+       "عنوان ونص قصير",
+       "فصل كامل",
+       "ملف صوتي فقط"
+      ],
+      0,
+      "الاختصار مهم."
+     ]
+    ]
+   ],
+   [
+    "قواعد التصميم",
+    "نستعمل خطًّا كبيرًا واضحًا وألوانًا متباينة، ونتجنب كثرة النصوص والمؤثرات. ونراجع العرض ونتدرب عليه قبل تقديمه.",
+    [
+     [
+      "من قواعد التصميم الجيد:",
+      [
+       "خط كبير وألوان متباينة",
+       "نص طويل جدًّا",
+       "عشرات المؤثرات"
+      ],
+      0,
+      "لسهولة القراءة."
+     ],
+     [
+      "قبل تقديم العرض يجب أن:",
+      [
+       "نتدرب عليه",
+       "نغيّر كل ألوانه",
+       "نغلق البرنامج"
+      ],
+      0,
+      "التدريب يحسّن الأداء."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العرض",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الشريحة المكتظة بالنصوص:",
+     [
+      "يصعب قراءتها",
+      "ممتازة",
+      "ضرورية"
+     ],
+     0,
+     "يجب الاختصار."
+    ],
+    [
+     "نستعمل الصور من أجل:",
+     [
+      "توضيح الفكرة",
+      "ملء الفراغ دائمًا",
+      "إخفاء النص"
+     ],
+     0,
+     "تدعم الشرح."
+    ]
+   ],
+   [
+    "اقترح ثلاث نصائح لإعداد عرض تقديمي ناجح.",
+    "نص قصير، خط واضح، صور مناسبة، التدرب قبل العرض. التنقيط: درجتان لكل نصيحة."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s1",
+  "g": "fr",
+  "t": "Python : variables et conditions",
+  "d": "Variables, types et structure if/else en Python.",
+  "lessons": [
+   [
+    "Variables et types",
+    "Une variable stocke une valeur : age = 16. Les principaux types sont int (entier), float (décimal) et str (texte). La fonction print() affiche une valeur ; input() lit une saisie sous forme de texte.",
+    [
+     [
+      "Que fait « print(age) » ?",
+      [
+       "Affiche la valeur de age",
+       "Crée une variable",
+       "Efface age"
+      ],
+      0,
+      "print affiche."
+     ],
+     [
+      "Le type de « 3.5 » est :",
+      [
+       "float",
+       "int",
+       "str"
+      ],
+      0,
+      "Nombre décimal."
+     ]
+    ]
+   ],
+   [
+    "La condition if / else",
+    "if age >= 18: print('majeur') else: print('mineur'). Le test utilise ==, !=, <, >, <=, >=. L'indentation délimite le bloc.",
+    [
+     [
+      "Quel symbole teste l'égalité ?",
+      [
+       "==",
+       "=",
+       "=>"
+      ],
+      0,
+      "= est l'affectation."
+     ],
+     [
+      "Avec age = 15, « if age >= 18 » est :",
+      [
+       "Faux",
+       "Vrai",
+       "Une erreur de syntaxe"
+      ],
+      0,
+      "15 est inférieur à 18."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Python",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Que vaut x après : x = 4 ; x = x + 1 ?",
+     [
+      "5",
+      "4",
+      "41"
+     ],
+     0,
+     "On ajoute 1."
+    ],
+    [
+     "« input() » renvoie une valeur de type :",
+     [
+      "str",
+      "int",
+      "float"
+     ],
+     0,
+     "Texte par défaut."
+    ]
+   ],
+   [
+    "Écris un programme qui lit un entier n et affiche « pair » ou « impair ».",
+    "n = int(input()) ; if n % 2 == 0: print('pair') else: print('impair'). Barème : lecture (2), test (2), affichage (2)."
+   ]
+  ]
  }
 ]
