@@ -5,6 +5,7 @@ import { type Locale, locales, rememberLocale } from '../i18n'
 import AppIcon from './AppIcon.vue'
 
 /** Choix de la langue en menu déroulant (barre supérieure de l'espace connecté). */
+defineProps<{ small?: boolean }>()
 const { locale, t } = useI18n()
 const labels: Record<Locale, string> = { ar: 'العربية', fr: 'FR', en: 'EN' }
 const open = ref(false)
@@ -24,7 +25,7 @@ onBeforeUnmount(() => document.removeEventListener('click', outside))
 
 <template>
   <div ref="root" class="relative" @keydown.esc="open = false">
-    <button type="button" :aria-label="t('nav.language')" aria-haspopup="true" :aria-expanded="open" class="inline-flex h-11 items-center gap-2 rounded-xl bg-surface/80 px-3 text-sm font-bold text-slate-700 shadow-sm ring-1 ring-slate-200/70 backdrop-blur transition hover:bg-surface" @click="open = !open">
+    <button type="button" :aria-label="t('nav.language')" aria-haspopup="true" :aria-expanded="open" class="inline-flex items-center gap-2 bg-surface/80 text-slate-700 shadow-sm ring-1 ring-slate-200/70 backdrop-blur transition hover:bg-surface" :class="small ? 'h-9 rounded-full px-3 text-[0.8rem] font-semibold' : 'h-11 rounded-xl px-3 text-sm font-bold'" @click="open = !open">
       <AppIcon name="globe" class="size-5 text-brand-700" />
       <span>{{ labels[locale as Locale] }}</span>
       <AppIcon name="chevron" class="size-4 text-slate-500" />

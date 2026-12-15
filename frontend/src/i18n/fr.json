@@ -29,7 +29,8 @@
     "audit": "Journal",
     "home": "Accueil",
     "tutors": "Enseignants",
-    "gamesAi": "Jeux & IA"
+    "gamesAi": "Jeux & IA",
+    "about": "À propos"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -75,8 +76,8 @@
     "statCourses": "cours disponibles",
     "funTitle": "Apprendre, c’est aussi s’amuser !",
     "funText": "Gagnez des badges, relevez des défis et progressez avec EduNova.",
-    "popularTitle": "Cours populaires",
-    "bestTitle": "Nos meilleurs enseignants",
+    "popularTitle": "Cours Populaires",
+    "bestTitle": "Nos Meilleurs Enseignants",
     "lessonsCount": "{count} leçon(s)",
     "tagline": "Learn · Create · Inspire",
     "searchPlaceholder": "Rechercher un cours, un enseignant…",
@@ -104,7 +105,11 @@
       "webText": "Créez vos propres sites et applications",
       "ai": "Intelligence Artificielle",
       "aiText": "Découvrez l’IA et ses possibilités"
-    }
+    },
+    "signUp": "S'inscrire",
+    "levelLabel": "Niveau : {level}",
+    "prev": "Cours précédents",
+    "next": "Cours suivants"
   },
   "notFound": {
     "title": "Page introuvable",

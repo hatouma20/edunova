@@ -29,7 +29,8 @@
     "audit": "Activity log",
     "home": "Home",
     "tutors": "Teachers",
-    "gamesAi": "Games & AI"
+    "gamesAi": "Games & AI",
+    "about": "About"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -75,8 +76,8 @@
     "statCourses": "available courses",
     "funTitle": "Learning is fun too!",
     "funText": "Earn badges, take on challenges and progress with EduNova.",
-    "popularTitle": "Popular courses",
-    "bestTitle": "Our best teachers",
+    "popularTitle": "Popular Courses",
+    "bestTitle": "Our Best Teachers",
     "lessonsCount": "{count} lesson(s)",
     "tagline": "Learn · Create · Inspire",
     "searchPlaceholder": "Search a course, a teacher…",
@@ -104,7 +105,11 @@
       "webText": "Create your own sites and applications",
       "ai": "Artificial Intelligence",
       "aiText": "Discover AI and its possibilities"
-    }
+    },
+    "signUp": "Sign up",
+    "levelLabel": "Level: {level}",
+    "prev": "Previous courses",
+    "next": "Next courses"
   },
   "notFound": {
     "title": "Page not found",

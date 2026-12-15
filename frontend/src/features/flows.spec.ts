@@ -33,7 +33,7 @@ describe('signing in', () => {
 
   it('sends the CSRF token with later changes', async () => {
     const calls = fakeApi({ 'GET /auth/me': session('teacher'), 'POST /auth/logout': {} })
-    const { wrapper } = await visit('/')
+    const { wrapper } = await visit('/dashboard')
 
     await wrapper.get('[data-test="logout"]').trigger('click')
     await settle()
