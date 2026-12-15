@@ -31945,5 +31945,1552 @@
     "Capteur de présence → unité de traitement → lampe (commande). Barème : maillons (4), explication (2)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "الشعر العربي الحديث: التجديد والمضامين",
+  "d": "مدرسة الإحياء والتجديد وخصائص القصيدة الحديثة.",
+  "lessons": [
+   [
+    "الإحياء والتجديد",
+    "ظهرت مدرسة الإحياء مع البارودي وشوقي وحافظ إبراهيم، فأحيت الشعر العربي القديم في لغته وأغراضه مع موضوعات عصرها. ثم دعا شعراء التجديد إلى التعبير عن الذات والوجدان.",
+    [
+     [
+      "من شعراء مدرسة الإحياء:",
+      [
+       "البارودي",
+       "المتنبي",
+       "امرؤ القيس"
+      ],
+      0,
+      "الإحياء في القرن 19."
+     ],
+     [
+      "دعا التجديد إلى:",
+      [
+       "التعبير عن الذات",
+       "تقليد القدماء حرفيًا",
+       "ترك الشعر"
+      ],
+      0,
+      "وجدانية."
+     ]
+    ]
+   ],
+   [
+    "شعر التفعيلة",
+    "ظهر الشعر الحر أو شعر التفعيلة في منتصف القرن العشرين مع بدر شاكر السياب ونازك الملائكة، فتحرر من وحدة القافية والتزم بالتفعيلة. وعالج موضوعات الإنسان والوطن والحياة المعاصرة.",
+    [
+     [
+      "شعر التفعيلة يتحرر من:",
+      [
+       "وحدة القافية",
+       "الوزن كله",
+       "المعنى"
+      ],
+      0,
+      "يلتزم التفعيلة."
+     ],
+     [
+      "من روّاده:",
+      [
+       "نازك الملائكة",
+       "الأخطل",
+       "الفرزدق"
+      ],
+      0,
+      "رائدة التفعيلة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الشعر الحديث",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإحياء حاول:",
+     [
+      "إحياء الأصالة الشعرية",
+      "هدم الشعر",
+      "ترك اللغة"
+     ],
+     0,
+     "رجوع للتراث."
+    ],
+    [
+     "موضوع حديث:",
+     [
+      "قضايا الوطن والإنسان",
+      "المدح فقط",
+      "الهجاء فقط"
+     ],
+     0,
+     "تجديد."
+    ]
+   ],
+   [
+    "قارن بين القصيدة القديمة وقصيدة التفعيلة في الشكل والمضمون.",
+    "القديمة: شطران وقافية موحدة، تقليدية الأغراض. التفعيلة: أسطر متفاوتة وموضوعات معاصرة. التنقيط: الشكل (3)، المضمون (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الدولة والسيادة والمؤسسات",
+  "d": "مكونات الدولة والسلطات وتوازنها.",
+  "lessons": [
+   [
+    "مكونات الدولة",
+    "تقوم الدولة على ثلاثة أركان: شعب وإقليم وسلطة سياسية ذات سيادة. السيادة تعني أن الدولة تقرر شؤونها دون خضوع لسلطة خارجية.",
+    [
+     [
+      "أركان الدولة:",
+      [
+       "الشعب والإقليم والسلطة",
+       "الجيش فقط",
+       "المال فقط"
+      ],
+      0,
+      "الثلاثة."
+     ],
+     [
+      "السيادة تعني:",
+      [
+       "استقلال القرار",
+       "التبعية",
+       "الضعف"
+      ],
+      0,
+      "قرار وطني."
+     ]
+    ]
+   ],
+   [
+    "السلطات والمؤسسات",
+    "في الدولة الحديثة سلطة تشريعية تسن القوانين، وتنفيذية تطبقها، وقضائية تفصل في النزاعات. يضمن فصلها الحقوق ويمنع الاستبداد.",
+    [
+     [
+      "السلطة التي تسن القوانين:",
+      [
+       "التشريعية",
+       "التنفيذية",
+       "القضائية"
+      ],
+      0,
+      "البرلمان."
+     ],
+     [
+      "فصل السلطات يمنع:",
+      [
+       "الاستبداد",
+       "الحريات",
+       "القانون"
+      ],
+      0,
+      "توازن."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الدولة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "المحكمة تمثل السلطة:",
+     [
+      "القضائية",
+      "التشريعية",
+      "الصحفية"
+     ],
+     0,
+     "قضاء."
+    ],
+    [
+     "الحكومة تمثل السلطة:",
+     [
+      "التنفيذية",
+      "القضائية",
+      "التشريعية"
+     ],
+     0,
+     "تنفيذ."
+    ]
+   ],
+   [
+    "اشرح بمثال كيف يحمي فصل السلطات المواطن.",
+    "إذا خالفت الحكومة القانون يمكن للقضاء إلزامها بالتراجع. التنقيط: الشرح (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les fichiers et la persistance des données",
+  "d": "Lire et écrire un fichier texte en Python.",
+  "lessons": [
+   [
+    "Ouvrir et lire",
+    "open('notes.txt', 'r') ouvre un fichier en lecture. read() lit tout le contenu, readline() lit une ligne. On ferme avec close() ou on utilise with.",
+    [
+     [
+      "Le mode 'r' signifie :",
+      [
+       "Lecture",
+       "Écriture",
+       "Suppression"
+      ],
+      0,
+      "read."
+     ],
+     [
+      "with open(...) évite :",
+      [
+       "D'oublier de fermer",
+       "De lire",
+       "D'écrire"
+      ],
+      0,
+      "fermeture automatique."
+     ]
+    ]
+   ],
+   [
+    "Écrire",
+    "Le mode 'w' crée ou écrase le fichier, 'a' ajoute à la fin. Exemple : with open('a.txt','w') as f: f.write('Bonjour'). Attention : 'w' efface l'ancien contenu.",
+    [
+     [
+      "Pour ajouter sans effacer :",
+      [
+       "Mode 'a'",
+       "Mode 'w'",
+       "Mode 'r'"
+      ],
+      0,
+      "append."
+     ],
+     [
+      "Le mode 'w' :",
+      [
+       "Écrase le contenu",
+       "Ajoute",
+       "Lit seulement"
+      ],
+      0,
+      "attention."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Fichiers",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f.write('A') s'utilise sur un fichier ouvert en :",
+     [
+      "Écriture",
+      "Lecture seule",
+      "Suppression"
+     ],
+     0,
+     "w ou a."
+    ],
+    [
+     "Un fichier permet :",
+     [
+      "De conserver des données",
+      "D'accélérer l'écran",
+      "De dessiner"
+     ],
+     0,
+     "persistance."
+    ]
+   ],
+   [
+    "Écris un programme qui crée un fichier contenant trois noms puis les lit.",
+    "with open(...,'w') puis with open(...,'r'). Barème : écriture (3), lecture (3)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'inflation et le pouvoir d'achat",
+  "d": "Mesurer la hausse des prix et ses effets.",
+  "lessons": [
+   [
+    "L'inflation",
+    "L'inflation est la hausse générale et durable des prix. On la mesure par l'indice des prix à la consommation (IPC). Si les prix augmentent de 5 % par an et le salaire de 2 %, le pouvoir d'achat diminue.",
+    [
+     [
+      "L'inflation est :",
+      [
+       "Une hausse générale des prix",
+       "Une baisse des prix",
+       "Une hausse des salaires"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Si les prix montent plus que les salaires :",
+      [
+       "Le pouvoir d'achat baisse",
+       "Il augmente",
+       "Il ne change pas"
+      ],
+      0,
+      "effet."
+     ]
+    ]
+   ],
+   [
+    "Causes et effets",
+    "Elle peut venir d'un excès de demande, de coûts de production plus élevés ou de la création monétaire. Elle pénalise les épargnants et les salariés mais allège la dette.",
+    [
+     [
+      "Une cause possible :",
+      [
+       "Hausse des coûts de production",
+       "Baisse du chômage uniquement",
+       "Baisse des prix"
+      ],
+      0,
+      "inflation par les coûts."
+     ],
+     [
+      "L'inflation pénalise :",
+      [
+       "Les épargnants",
+       "Les débiteurs",
+       "Les États"
+      ],
+      0,
+      "valeur de l'argent baisse."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Prix",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Inflation 4 %, salaire +4 % : pouvoir d'achat :",
+     [
+      "Stable",
+      "Augmente",
+      "Diminue fortement"
+     ],
+     0,
+     "compense."
+    ],
+    [
+     "L'IPC mesure :",
+     [
+      "L'évolution des prix",
+      "La production",
+      "Le chômage"
+     ],
+     0,
+     "indice."
+    ]
+   ],
+   [
+    "Un salaire passe de 1 000 à 1 030 dinars alors que les prix augmentent de 5 %. Que devient le pouvoir d'achat ?",
+    "Salaire +3 % < prix +5 % donc baisse d'environ 2 %. Barème : calcul (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Writing an argumentative essay",
+  "d": "Structure an opinion essay with arguments and examples.",
+  "lessons": [
+   [
+    "Structure",
+    "An essay has an introduction (hook and thesis), body paragraphs (one idea each with evidence), and a conclusion (restating the thesis). Use linking words: firstly, moreover, however, in conclusion.",
+    [
+     [
+      "The thesis is in the:",
+      [
+       "Introduction",
+       "Conclusion only",
+       "Title only"
+      ],
+      0,
+      "states your position."
+     ],
+     [
+      "Each body paragraph has:",
+      [
+       "One main idea",
+       "Five ideas",
+       "No idea"
+      ],
+      0,
+      "clarity."
+     ]
+    ]
+   ],
+   [
+    "Language for arguing",
+    "I strongly believe that… ; On the one hand… on the other hand… ; For instance… ; Therefore… Support your points with examples and avoid informal language.",
+    [
+     [
+      "To give an example:",
+      [
+       "For instance",
+       "However",
+       "Therefore"
+      ],
+      0,
+      "illustration."
+     ],
+     [
+      "To contrast:",
+      [
+       "However",
+       "Moreover",
+       "For instance"
+      ],
+      0,
+      "opposition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Essay",
+   "Answer using the lesson.",
+   [
+    [
+     "« In conclusion » introduces the:",
+     [
+      "Last paragraph",
+      "First paragraph",
+      "Title"
+     ],
+     0,
+     "ending."
+    ],
+    [
+     "An essay should avoid:",
+     [
+      "Slang",
+      "Examples",
+      "Linking words"
+     ],
+     0,
+     "formal register."
+    ]
+   ],
+   [
+    "Write an introduction and one body paragraph on: Should homework be abolished ?",
+    "Marks: thesis (2), argument and example (2), linking words (2)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le roman réaliste et le roman naturaliste",
+  "d": "Reconnaître les procédés du réalisme et du naturalisme.",
+  "lessons": [
+   [
+    "Le réalisme",
+    "Le roman réaliste (Balzac, Stendhal, Flaubert) peint la société de son temps avec précision : descriptions détaillées, personnages ordinaires, milieux sociaux, narrateur souvent omniscient.",
+    [
+     [
+      "Le réalisme cherche à :",
+      [
+       "Représenter fidèlement la société",
+       "Inventer des mondes magiques",
+       "Faire rire seulement"
+      ],
+      0,
+      "vraisemblance."
+     ],
+     [
+      "Un auteur réaliste :",
+      [
+       "Balzac",
+       "Hugo en poésie lyrique seulement",
+       "Molière"
+      ],
+      0,
+      "La Comédie humaine."
+     ]
+    ]
+   ],
+   [
+    "Le naturalisme",
+    "Avec Zola, le naturalisme applique la méthode scientifique au roman : l'hérédité et le milieu déterminent les personnages. Zola écrit Les Rougon-Macquart et dénonce les injustices sociales.",
+    [
+     [
+      "Zola illustre :",
+      [
+       "Le naturalisme",
+       "Le romantisme pur",
+       "Le classicisme"
+      ],
+      0,
+      "méthode scientifique."
+     ],
+     [
+      "Pour le naturalisme, le personnage dépend :",
+      [
+       "De l'hérédité et du milieu",
+       "Du hasard seul",
+       "D'aucune cause"
+      ],
+      0,
+      "déterminisme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Le roman",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Germinal » est un roman de :",
+     [
+      "Zola",
+      "Camus",
+      "Voltaire"
+     ],
+     0,
+     "naturalisme."
+    ],
+    [
+     "Une description détaillée du décor est typique du :",
+     [
+      "Réalisme",
+      "Fantastique pur",
+      "Théâtre absurde"
+     ],
+     0,
+     "précision."
+    ]
+   ],
+   [
+    "Explique en quelques lignes la différence entre réalisme et naturalisme.",
+    "Réalisme : peinture fidèle de la société. Naturalisme : application de la méthode scientifique, déterminisme. Barème : définitions (4), différence (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : l'école et les matières",
+  "d": "Die Schule : fächer et phrases avec haben.",
+  "lessons": [
+   [
+    "Die Schulfächer",
+    "Mathe (maths), Deutsch, Englisch, Geschichte, Sport. Ich habe heute Mathe. Mein Lieblingsfach ist Englisch. Le verbe haben : ich habe, du hast, er hat.",
+    [
+     [
+      "« Mein Lieblingsfach » signifie :",
+      [
+       "Ma matière préférée",
+       "Mon sac",
+       "Mon cahier"
+      ],
+      0,
+      "Lieblingsfach."
+     ],
+     [
+      "« Er hat » :",
+      [
+       "Il a",
+       "Il est",
+       "Il va"
+      ],
+      0,
+      "haben."
+     ]
+    ]
+   ],
+   [
+    "Le stundenplan",
+    "Der Stundenplan : l'emploi du temps. Um acht Uhr habe ich Deutsch. Les jours : Montag, Dienstag, Mittwoch, Donnerstag, Freitag.",
+    [
+     [
+      "« Montag » est :",
+      [
+       "Lundi",
+       "Mardi",
+       "Mercredi"
+      ],
+      0,
+      "premier jour."
+     ],
+     [
+      "« Der Stundenplan » :",
+      [
+       "L'emploi du temps",
+       "Le cours",
+       "L'école"
+      ],
+      0,
+      "planning."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Schule",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Ich habe heute Sport » signifie :",
+     [
+      "J'ai sport aujourd'hui",
+      "Je suis sportif",
+      "Je pars"
+     ],
+     0,
+     "haben + Sport."
+    ],
+    [
+     "« Mittwoch » est :",
+     [
+      "Mercredi",
+      "Jeudi",
+      "Vendredi"
+     ],
+     0,
+     "milieu de la semaine."
+    ]
+   ],
+   [
+    "Écris quatre phrases en allemand sur ton emploi du temps du lundi.",
+    "Exemple : Am Montag habe ich Mathe. Mein Lieblingsfach ist Englisch. Barème : 1,5 point par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "التنمية والفوارق بين الدول",
+  "d": "مؤشرات التنمية وتفاوت مستويات العيش.",
+  "lessons": [
+   [
+    "مؤشرات التنمية",
+    "تقاس التنمية بمؤشرات: الدخل الفردي، والتعليم، والصحة (أمل الحياة)، ويجمعها مؤشر التنمية البشرية. تصنف الدول إلى متقدمة ونامية.",
+    [
+     [
+      "مؤشر التنمية البشرية يجمع:",
+      [
+       "الدخل والتعليم والصحة",
+       "الجيش فقط",
+       "الطقس"
+      ],
+      0,
+      "ثلاثة أبعاد."
+     ],
+     [
+      "أمل الحياة يعبّر عن:",
+      [
+       "البعد الصحي",
+       "الدخل",
+       "الأرض"
+      ],
+      0,
+      "الصحة."
+     ]
+    ]
+   ],
+   [
+    "أسباب الفوارق",
+    "تعود الفوارق إلى التاريخ الاستعماري، وضعف البنية التحتية، والحروب، وسوء الاستثمار في التعليم والصحة. وتعمل الدول والمنظمات على التعاون لتقليصها.",
+    [
+     [
+      "من أسباب الفوارق:",
+      [
+       "ضعف الاستثمار في التعليم",
+       "كثرة المدارس",
+       "الاستقرار"
+      ],
+      0,
+      "عوامل بنيوية."
+     ],
+     [
+      "لتقليص الفوارق:",
+      [
+       "التعاون الدولي",
+       "الإقصاء",
+       "الحروب"
+      ],
+      0,
+      "تنمية مشتركة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "التنمية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "دولة بدخل مرتفع وتعليم جيد:",
+     [
+      "مرتفعة التنمية",
+      "ضعيفة التنمية",
+      "لا يمكن الحكم"
+     ],
+     0,
+     "مؤشرات جيدة."
+    ],
+    [
+     "أهم أداة للتنمية:",
+     [
+      "الاستثمار في الإنسان",
+      "الإنفاق العسكري فقط",
+      "العزلة"
+     ],
+     0,
+     "تعليم وصحة."
+    ]
+   ],
+   [
+    "اذكر ثلاثة مؤشرات لقياس التنمية وسببين لتفاوتها بين الدول.",
+    "الدخل والتعليم والصحة. الاستعمار وضعف البنية التحتية. التنقيط: المؤشرات (3)، الأسباب (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "حرية الاعتقاد والتعايش",
+  "d": "التسامح وحرية المعتقد في الإسلام.",
+  "lessons": [
+   [
+    "لا إكراه في الدين",
+    "قال تعالى: «لا إكراه في الدين». الإيمان قناعة قلبية لا تُفرض بالقوة. وأقرّ الإسلام حرية الاعتقاد وحمى دور العبادة لغير المسلمين.",
+    [
+     [
+      "لا إكراه في الدين تعني:",
+      [
+       "لا يجبر أحد على الاعتقاد",
+       "يجبر الناس",
+       "لا أحكام"
+      ],
+      0,
+      "حرية."
+     ],
+     [
+      "الإيمان:",
+      [
+       "قناعة قلبية",
+       "إكراه",
+       "عادة"
+      ],
+      0,
+      "اختيار."
+     ]
+    ]
+   ],
+   [
+    "التعايش",
+    "عاش المسلمون مع أهل الكتاب في ظل صحيفة المدينة بحقوق وواجبات. والتعايش قائم على العدل والاحترام والبر دون تفريط في الثوابت.",
+    [
+     [
+      "صحيفة المدينة نظمت:",
+      [
+       "العلاقات بين سكان المدينة",
+       "الحرب فقط",
+       "التجارة فقط"
+      ],
+      0,
+      "عقد اجتماعي."
+     ],
+     [
+      "التعايش يقوم على:",
+      [
+       "العدل والاحترام",
+       "الإقصاء",
+       "العداء"
+      ],
+      0,
+      "تسامح."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحرية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حماية دور العبادة:",
+     [
+      "من الحقوق",
+      "ممنوعة",
+      "غير مهمة"
+     ],
+     0,
+     "حق مصان."
+    ],
+    [
+     "التسامح لا يعني:",
+     [
+      "التخلي عن الثوابت",
+      "احترام الآخر",
+      "العدل"
+     ],
+     0,
+     "احترام دون ذوبان."
+    ]
+   ],
+   [
+    "اشرح بمثال من التاريخ أو الواقع كيف يتحقق التعايش.",
+    "صحيفة المدينة أو جوار أتباع ديانات مختلفة. التنقيط: المثال (3)، الربط بالقيم (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : les loisirs et le week-end",
+  "d": "Il tempo libero : verbes et fréquence.",
+  "lessons": [
+   [
+    "Il tempo libero",
+    "Nel tempo libero mi piace giocare a calcio, leggere e ascoltare musica. Mi piace + infinitif. Les jours : lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica.",
+    [
+     [
+      "« Mi piace leggere » signifie :",
+      [
+       "J'aime lire",
+       "Je dois lire",
+       "Je lis hier"
+      ],
+      0,
+      "mi piace."
+     ],
+     [
+      "« Domenica » est :",
+      [
+       "Dimanche",
+       "Samedi",
+       "Lundi"
+      ],
+      0,
+      "dernier jour."
+     ]
+    ]
+   ],
+   [
+    "La fréquenza",
+    "Spesso (souvent), a volte (parfois), mai (jamais), sempre (toujours). Esempio : Il sabato gioco spesso a calcio.",
+    [
+     [
+      "« Mai » signifie :",
+      [
+       "Jamais",
+       "Toujours",
+       "Souvent"
+      ],
+      0,
+      "mai."
+     ],
+     [
+      "« A volte » signifie :",
+      [
+       "Parfois",
+       "Jamais",
+       "Toujours"
+      ],
+      0,
+      "a volte."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Tempo libero",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Sabato » est :",
+     [
+      "Samedi",
+      "Dimanche",
+      "Vendredi"
+     ],
+     0,
+     "sabato."
+    ],
+    [
+     "« Sempre » :",
+     [
+      "Toujours",
+      "Jamais",
+      "Rarement"
+     ],
+     0,
+     "toujours."
+    ]
+   ],
+   [
+    "Écris quatre phrases en italien sur tes loisirs avec des adverbes de fréquence.",
+    "Exemple : A volte leggo un libro. Il sabato gioco a calcio. Barème : 1,5 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "Immunité et défense de l'organisme",
+  "d": "Barrières, réponse innée et acquise, vaccination.",
+  "lessons": [
+   [
+    "Les défenses de l'organisme",
+    "La peau et les muqueuses sont des barrières. En cas d'infection, les globules blancs (phagocytes) détruisent les microbes. C'est la réponse immunitaire innée.",
+    [
+     [
+      "La peau est :",
+      [
+       "Une barrière",
+       "Un organe digestif",
+       "Un antigène"
+      ],
+      0,
+      "protège."
+     ],
+     [
+      "Les phagocytes :",
+      [
+       "Détruisent les microbes",
+       "Fabriquent l'ADN",
+       "Transportent l'oxygène"
+      ],
+      0,
+      "défense."
+     ]
+    ]
+   ],
+   [
+    "Réponse acquise et vaccination",
+    "Les lymphocytes reconnaissent un antigène et produisent des anticorps spécifiques. La mémoire immunitaire permet une réponse plus rapide lors d'un second contact. Le vaccin provoque cette mémoire sans maladie.",
+    [
+     [
+      "Un anticorps est :",
+      [
+       "Spécifique d'un antigène",
+       "Un microbe",
+       "Un aliment"
+      ],
+      0,
+      "reconnaissance."
+     ],
+     [
+      "Le vaccin permet :",
+      [
+       "Une mémoire immunitaire",
+       "Une maladie grave",
+       "De remplacer l'eau"
+      ],
+      0,
+      "préparation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Immunité",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les lymphocytes B produisent :",
+     [
+      "Des anticorps",
+      "De l'insuline",
+      "De l'urine"
+     ],
+     0,
+     "défense."
+    ],
+    [
+     "Un second contact avec le même microbe donne :",
+     [
+      "Une réponse plus rapide",
+      "Aucune réponse",
+      "Une réponse plus lente"
+     ],
+     0,
+     "mémoire."
+    ]
+   ],
+   [
+    "Explique en quelques phrases pourquoi un vaccin protège contre une maladie.",
+    "Il contient un antigène inactivé : l'organisme fabrique des anticorps et garde la mémoire. Barème : mécanisme (4), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "La fonction commerciale et le marketing",
+  "d": "Étude de marché et mix marketing.",
+  "lessons": [
+   [
+    "L'étude de marché",
+    "L'étude de marché recueille des informations sur la demande, la concurrence et l'environnement pour décider de lancer un produit. On utilise questionnaires, entretiens et sources statistiques.",
+    [
+     [
+      "L'étude de marché sert à :",
+      [
+       "Connaître la demande et la concurrence",
+       "Fixer les salaires",
+       "Payer les impôts"
+      ],
+      0,
+      "décision."
+     ],
+     [
+      "Un questionnaire est :",
+      [
+       "Un outil d'enquête",
+       "Un produit",
+       "Un impôt"
+      ],
+      0,
+      "collecte."
+     ]
+    ]
+   ],
+   [
+    "Le mix marketing",
+    "Le mix regroupe les 4 P : Produit, Prix, Place (distribution), Promotion (communication). Ils doivent être cohérents entre eux.",
+    [
+     [
+      "Les 4 P :",
+      [
+       "Produit, prix, place, promotion",
+       "Personnel, pétrole, plan, profit",
+       "Papier, plume, poste, paix"
+      ],
+      0,
+      "mix."
+     ],
+     [
+      "La publicité relève de :",
+      [
+       "La promotion",
+       "Le prix",
+       "Le produit"
+      ],
+      0,
+      "communication."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Marketing",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La distribution correspond à :",
+     [
+      "Place",
+      "Prix",
+      "Produit"
+     ],
+     0,
+     "canaux."
+    ],
+    [
+     "Un prix cohérent doit tenir compte :",
+     [
+      "Du coût et de la concurrence",
+      "Du hasard",
+      "De la météo"
+     ],
+     0,
+     "positionnement."
+    ]
+   ],
+   [
+    "Propose un mix marketing pour une marque de jus de fruits locale.",
+    "Produit : jus naturel ; prix abordable ; place : supermarchés ; promotion : réseaux sociaux. Barème : 1,5 par P."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les fonctions : sens de variation et extremums",
+  "d": "Étudier les variations d'une fonction par sa dérivée.",
+  "lessons": [
+   [
+    "Signe de la dérivée",
+    "Si f'(x) > 0 sur un intervalle, f est croissante ; si f'(x) < 0, f est décroissante. Exemple : f(x) = x² − 4x : f'(x) = 2x − 4 s'annule en x = 2.",
+    [
+     [
+      "Si f'(x) > 0, f est :",
+      [
+       "Croissante",
+       "Décroissante",
+       "Constante"
+      ],
+      0,
+      "règle."
+     ],
+     [
+      "f(x) = x² − 4x : f'(x) =",
+      [
+       "2x − 4",
+       "x − 4",
+       "2x"
+      ],
+      0,
+      "dérivée."
+     ]
+    ]
+   ],
+   [
+    "Tableau de variations",
+    "f'(x) = 2x − 4 est négative avant 2 et positive après : f décroît puis croît, et admet un minimum en x = 2 de valeur ⁦f(2) = 4 − 8 = −4⁩.",
+    [
+     [
+      "Le minimum de x² − 4x vaut :",
+      [
+       "−4",
+       "4",
+       "0"
+      ],
+      0,
+      "f(2)."
+     ],
+     [
+      "Un extremum apparaît quand f' :",
+      [
+       "Change de signe",
+       "Est toujours positive",
+       "Est infinie"
+      ],
+      0,
+      "changement de variation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Variations",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "f(x) = x² : f est croissante sur :",
+     [
+      "[0 ; +∞[",
+      "]−∞ ; 0]",
+      "Nulle part"
+     ],
+     0,
+     "f'(x) = 2x ≥ 0 pour x ≥ 0."
+    ],
+    [
+     "f(x) = −x² + 6x admet un :",
+     [
+      "Maximum en x = 3",
+      "Minimum en x = 3",
+      "Aucun extremum"
+     ],
+     0,
+     "f'(x) = −2x + 6."
+    ]
+   ],
+   [
+    "Étudie les variations de f(x) = x² − 6x + 5 et donne son minimum.",
+    "f'(x) = 2x − 6, zéro en 3 ; minimum f(3) = −4. Barème : dérivée (2), signe (2), minimum (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الوعي واللاوعي",
+  "d": "الوعي الذاتي والجانب اللاواعي من النفس.",
+  "lessons": [
+   [
+    "الوعي",
+    "الوعي هو معرفة الإنسان لذاته وأفعاله والعالم من حوله. به يفكر ويقيّم ويختار. وعرّفه ديكارت بأنه أساس اليقين: «أنا أفكر إذن أنا موجود».",
+    [
+     [
+      "الوعي:",
+      [
+       "معرفة الذات والعالم",
+       "نوم عميق",
+       "فقدان الذاكرة"
+      ],
+      0,
+      "تعريفه."
+     ],
+     [
+      "قال ديكارت:",
+      [
+       "أنا أفكر إذن أنا موجود",
+       "الإنسان حر مجبر",
+       "الحياة حلم"
+      ],
+      0,
+      "الكوجيتو."
+     ]
+    ]
+   ],
+   [
+    "اللاوعي",
+    "بيّن فرويد أن في النفس جانبًا لاواعيًا يؤثر في سلوكنا: الدوافع المكبوتة والذكريات المنسية والأحلام. ولا يتحكم الوعي وحده في الأفعال.",
+    [
+     [
+      "فرويد اهتم بـ:",
+      [
+       "اللاوعي",
+       "الجغرافيا",
+       "الرياضيات فقط"
+      ],
+      0,
+      "التحليل النفسي."
+     ],
+     [
+      "من مظاهر اللاوعي:",
+      [
+       "الأحلام",
+       "المعادلات",
+       "الخرائط"
+      ],
+      0,
+      "تعبير."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "النفس",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الدوافع المكبوتة تعمل في:",
+     [
+      "اللاوعي",
+      "الوعي فقط",
+      "الحس المشترك"
+     ],
+     0,
+     "خفية."
+    ],
+    [
+     "الوعي يمكّن من:",
+     [
+      "مراجعة الأفعال",
+      "نسيان كل شيء",
+      "إلغاء الحرية"
+     ],
+     0,
+     "تأمل."
+    ]
+   ],
+   [
+    "ناقش: هل الإنسان سيد أفعاله أم يحركه لاوعيه؟",
+    "عرض موقفين: الوعي والإرادة مقابل اللاوعي، ثم موقف شخصي معلل. التنقيط: العرض (3)، الحجة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le champ magnétique et la force de Laplace",
+  "d": "Aimants, champ magnétique et force sur un conducteur.",
+  "lessons": [
+   [
+    "Le champ magnétique",
+    "Un aimant crée un champ magnétique, représenté par des lignes de champ allant du pôle nord au pôle sud à l'extérieur. On le mesure en tesla (T). Une boussole s'oriente selon le champ.",
+    [
+     [
+      "Unité du champ magnétique :",
+      [
+       "Le tesla",
+       "Le newton",
+       "Le volt"
+      ],
+      0,
+      "T."
+     ],
+     [
+      "À l'extérieur de l'aimant les lignes vont :",
+      [
+       "Du nord au sud",
+       "Du sud au nord",
+       "En cercle fermé inversé"
+      ],
+      0,
+      "convention."
+     ]
+    ]
+   ],
+   [
+    "La force de Laplace",
+    "Un conducteur parcouru par un courant I dans un champ B subit une force F = B × I × L (si perpendiculaire). Elle est utilisée dans les moteurs et les haut-parleurs. Exemple : B = 0,2 T, I = 5 A, L = 0,1 m : F = ⁦0,2 × 5 × 0,1 = 0,1⁩ N.",
+    [
+     [
+      "F = B I L avec B = 0,2, I = 5, L = 0,1 :",
+      [
+       "0,1 N",
+       "1 N",
+       "10 N"
+      ],
+      0,
+      "⁦0,2 × 5 × 0,1⁩."
+     ],
+     [
+      "La force de Laplace sert dans :",
+      [
+       "Les moteurs électriques",
+       "Les piles",
+       "Les thermomètres"
+      ],
+      0,
+      "conversion électrique-mécanique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Magnétisme",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Si le courant est nul, la force de Laplace est :",
+     [
+      "Nulle",
+      "Maximale",
+      "Infinie"
+     ],
+     0,
+     "F ∝ I."
+    ],
+    [
+     "Un champ est dit uniforme si :",
+     [
+      "Il est identique en tout point",
+      "Il varie partout",
+      "Il est nul"
+     ],
+     0,
+     "lignes parallèles."
+    ]
+   ],
+   [
+    "Un fil de 0,2 m parcouru par 4 A est placé perpendiculairement à un champ de 0,5 T. Calcule la force.",
+    "F = 0,5 × 4 × 0,2 = 0,4 N. Barème : formule (2), calcul (2), unité (2)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : la routine quotidienne",
+  "d": "La rutina diaria : verbes réfléchis et heures.",
+  "lessons": [
+   [
+    "Mi día",
+    "Me levanto a las siete. Desayuno a las siete y media. Voy al instituto a las ocho. Comemos a las dos. Me acuesto a las diez. Verbes réfléchis : levantarse (se lever), acostarse (se coucher).",
+    [
+     [
+      "« Me levanto » signifie :",
+      [
+       "Je me lève",
+       "Je mange",
+       "Je pars"
+      ],
+      0,
+      "levantarse."
+     ],
+     [
+      "« Me acuesto » signifie :",
+      [
+       "Je me couche",
+       "Je me lève",
+       "Je travaille"
+      ],
+      0,
+      "acostarse."
+     ]
+    ]
+   ],
+   [
+    "Dire l'heure",
+    "Es la una. Son las dos. Son las tres y media. Son las cuatro menos cuarto. À + heure : a las ocho.",
+    [
+     [
+      "« Son las cinco y cuarto » :",
+      [
+       "Il est cinq heures et quart",
+       "Il est cinq heures moins le quart",
+       "Il est six heures"
+      ],
+      0,
+      "y cuarto."
+     ],
+     [
+      "« A las ocho » signifie :",
+      [
+       "À huit heures",
+       "Hier",
+       "Demain"
+      ],
+      0,
+      "à + heure."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Rutina",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Desayuno » :",
+     [
+      "Je prends le petit déjeuner",
+      "Je dors",
+      "Je cours"
+     ],
+     0,
+     "desayunar."
+    ],
+    [
+     "« Son las doce » :",
+     [
+      "Il est midi / minuit",
+      "Il est une heure",
+      "Il est six heures"
+     ],
+     0,
+     "doce."
+    ]
+   ],
+   [
+    "Écris cinq phrases sur ta routine avec les heures.",
+    "Exemple : Me levanto a las seis. Voy al instituto a las ocho. Barème : 1,2 par phrase."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'algorithmique appliquée aux systèmes automatisés",
+  "d": "Décrire un comportement par organigramme.",
+  "lessons": [
+   [
+    "L'organigramme",
+    "Un organigramme représente un algorithme : début/fin (ovale), action (rectangle), test (losange). Exemple : si la température > 25 alors mettre en marche le ventilateur, sinon l'arrêter.",
+    [
+     [
+      "Le losange représente :",
+      [
+       "Un test",
+       "Une action",
+       "Le début"
+      ],
+      0,
+      "décision."
+     ],
+     [
+      "Le rectangle représente :",
+      [
+       "Une action",
+       "Un test",
+       "La fin"
+      ],
+      0,
+      "traitement."
+     ]
+    ]
+   ],
+   [
+    "Commande d'un système",
+    "Un système automatisé suit un programme : lire les capteurs, comparer, commander les actionneurs. Exemple : portail : si présence détectée alors ouvrir, puis fermer après 10 s.",
+    [
+     [
+      "Dans un portail, l'actionneur est :",
+      [
+       "Le moteur",
+       "Le capteur",
+       "L'afficheur"
+      ],
+      0,
+      "exécute."
+     ],
+     [
+      "Le programme commence par :",
+      [
+       "Lire les capteurs",
+       "Éteindre",
+       "Couper l'énergie"
+      ],
+      0,
+      "acquisition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Programmation",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un test est suivi de :",
+     [
+      "Deux branches (oui/non)",
+      "Zéro branche",
+      "Dix branches"
+     ],
+     0,
+     "alternative."
+    ],
+    [
+     "Un organigramme sert à :",
+     [
+      "Décrire un algorithme",
+      "Mesurer une tension",
+      "Usiner une pièce"
+     ],
+     0,
+     "représentation."
+    ]
+   ],
+   [
+    "Dessine l'organigramme d'un éclairage automatique qui s'allume si la nuit est tombée.",
+    "Début → lire capteur de lumière → test nuit ? → oui : allumer, non : éteindre → fin. Barème : symboles (3), logique (3)."
+   ]
+  ]
  }
 ]
