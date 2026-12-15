@@ -3,7 +3,7 @@ from typing import Any
 from fastapi import APIRouter
 
 from app.core.errors import ApiError
-from app.modules.catalog.data import CATALOG, CODES, PROGRAM, SUBJECTS
+from app.modules.catalog.data import CATALOG, CODES, LEVEL_TRACKS, PROGRAM, SUBJECTS, TRACK_PROGRAM
 from app.samples import SAMPLES
 
 router = APIRouter(prefix="/catalog", tags=["catalog"])
@@ -15,13 +15,16 @@ def catalog() -> dict[str, list[dict[str, str]]]:
 
 
 @router.get("/levels/{code}")
-def level_program(code: str) -> dict[str, Any]:
-    """Programme d'un niveau : matières et plan des cours préparés.
+def level_program(code: str, track: str | None = None) -> dict[str, Any]:
+    """Programme d'un niveau (ou d'une de ses filières) : matières et plan des cours préparés.
 
     Seuls les titres sont publics : leçons et corrigés attendent la relecture d'un enseignant.
     """
     if code not in CODES["levels"]:
         raise ApiError(404, "not_found", "Level not found")
+    tracks = LEVEL_TRACKS.get(code, [])
+    if track is not None and track not in tracks:
+        raise ApiError(404, "not_found", "Track not found")
     outlines: dict[str, list[dict[str, Any]]] = {}
     for sample in SAMPLES:
         if sample["level"] == code:
@@ -32,8 +35,15 @@ def level_program(code: str) -> dict[str, Any]:
                     "lessons": [lesson["title"] for lesson in sample["lessons"]],
                 }
             )
-    # Le tronc commun d'abord, puis les options pour lesquelles un cours existe.
-    wanted = set(PROGRAM.get(code, [])) | set(outlines)
-    order = PROGRAM.get(code, []) + [item["code"] for item in SUBJECTS]
-    subjects = sorted(wanted, key=order.index)
-    return {"subjects": [{"code": s, "outline": outlines.get(s, [])} for s in subjects]}
+    if track is not None:
+        # Une filière : ses matières seulement, dans son ordre.
+        subjects = TRACK_PROGRAM[track]
+    else:
+        # Le tronc commun d'abord, puis les options pour lesquelles un cours existe.
+        wanted = set(PROGRAM.get(code, [])) | set(outlines)
+        order = PROGRAM.get(code, []) + [item["code"] for item in SUBJECTS]
+        subjects = sorted(wanted, key=order.index)
+    return {
+        "tracks": tracks,
+        "subjects": [{"code": s, "outline": outlines.get(s, [])} for s in subjects],
+    }

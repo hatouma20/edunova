@@ -70,6 +70,39 @@ PROGRAM = {
     "s4": _UPPER,
 }
 
+# Filières du secondaire (le sport est laissé de côté). Matières de chaque filière rédigées de
+# mémoire par l'assistant : à faire relire contre les programmes officiels.
+TRACKS = [
+    item("letters", "الآداب", "Lettres", "Letters"),
+    item("sciences", "العلوم", "Sciences", "Sciences"),
+    item("services", "الاقتصاد والخدمات", "Économie et services", "Economics and services"),
+    item("it_tech", "تكنولوجيات الإعلامية", "Technologies de l'informatique", "IT technology"),
+    item("mathematics", "الرياضيات", "Mathématiques", "Mathematics"),
+    item("experimental", "العلوم التجريبية", "Sciences expérimentales", "Experimental sciences"),
+    item("economy", "الاقتصاد والتصرف", "Économie et gestion", "Economics and management"),
+    item("technical", "العلوم التقنية", "Sciences techniques", "Technical sciences"),
+    item("computing", "علوم الإعلامية", "Sciences informatiques", "Computer science track"),
+]
+_UPPER_TRACKS = ["letters", "mathematics", "experimental", "economy", "technical", "computing"]
+LEVEL_TRACKS = {
+    "s2": ["letters", "sciences", "services", "it_tech"],
+    "s3": _UPPER_TRACKS,
+    "s4": _UPPER_TRACKS,
+}
+_BASE = ["arabic", "french", "english"]
+_END = ["computer_science", "history_geography", "islamic_education"]
+TRACK_PROGRAM = {
+    "letters": _BASE + ["philosophy", "history_geography", "islamic_education", "computer_science"],
+    "sciences": _BASE + ["math", "physics", "life_sciences", "technology"] + _END,
+    "services": _BASE + ["math", "economics", "management"] + _END,
+    "it_tech": _BASE + ["math", "physics", "technology"] + _END,
+    "mathematics": _BASE + ["math", "physics", "life_sciences", "philosophy"] + _END,
+    "experimental": _BASE + ["math", "physics", "life_sciences", "philosophy"] + _END,
+    "economy": _BASE + ["math", "economics", "management", "philosophy"] + _END,
+    "technical": _BASE + ["math", "physics", "technology", "philosophy"] + _END,
+    "computing": _BASE + ["math", "physics", "philosophy"] + _END,
+}
+
 GOVERNORATES = [
     item("tunis", "تونس", "Tunis", "Tunis"),
     item("ariana", "أريانة", "Ariana", "Ariana"),
@@ -97,5 +130,10 @@ GOVERNORATES = [
     item("kebili", "قبلي", "Kébili", "Kebili"),
 ]
 
-CATALOG = {"levels": LEVELS, "subjects": SUBJECTS, "governorates": GOVERNORATES}
+CATALOG = {
+    "levels": LEVELS,
+    "subjects": SUBJECTS,
+    "tracks": TRACKS,
+    "governorates": GOVERNORATES,
+}
 CODES = {group: {entry["code"] for entry in entries} for group, entries in CATALOG.items()}
