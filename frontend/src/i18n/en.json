@@ -215,7 +215,8 @@
     "capacity": "Number of places",
     "add": "Add the slot",
     "remove": "Cancel the slot",
-    "empty": "You have no upcoming slot."
+    "empty": "You have no upcoming slot.",
+    "intro": "Publish the times you are available; families book among them."
   },
   "bookings": {
     "empty": "No lesson yet.",
@@ -230,7 +231,13 @@
     "rate": "Rate the lesson",
     "rating": "Rating out of 5",
     "comment": "Comment",
-    "rated": "Lesson rated"
+    "rated": "Lesson rated",
+    "tab": {
+      "upcoming": "Upcoming",
+      "past": "Past",
+      "cancelled": "Cancelled"
+    },
+    "emptyTab": "No session in this list."
   },
   "children": {
     "add": "Add a child",

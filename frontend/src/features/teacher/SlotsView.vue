@@ -4,6 +4,7 @@ import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import type { Slot } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { toTunisIso } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
@@ -27,8 +28,9 @@ async function remove(slot: Slot) {
 </script>
 
 <template>
-  <h1 class="title">{{ t('nav.slots') }}</h1>
-  <form class="card mb-4 grid gap-3 sm:grid-cols-4" @submit.prevent="add">
+  <PageHeader :title="t('nav.slots')" :subtitle="t('slots.intro')" />
+  <form class="card mb-6 grid gap-3 sm:grid-cols-4" @submit.prevent="add">
+    <h2 class="font-bold sm:col-span-4">{{ t('slots.add') }}</h2>
     <label class="field">{{ t('slots.startsAt') }}<input v-model="form.start" type="datetime-local" class="input" required /></label>
     <label class="field">{{ t('slots.duration') }}<input v-model.number="form.minutes" type="number" min="15" max="240" step="15" class="input" required /></label>
     <label class="field">{{ t('slots.capacity') }}<input v-model.number="form.capacity" type="number" min="1" max="30" class="input" required /></label>
@@ -43,8 +45,12 @@ async function remove(slot: Slot) {
   <ErrorMessage :code="action.error.value" class="mb-4" />
   <StateBlock :loading="loading && !data" :error="error" :empty="!data?.length" :empty-text="t('slots.empty')">
     <ul class="flex flex-col gap-2">
-      <li v-for="slot in data" :key="slot.id" class="card flex flex-wrap items-center justify-between gap-2">
-        <span>{{ date(slot.starts_at) }} · {{ t(`teachers.${slot.mode}`) }} · {{ t('teachers.places', { count: slot.remaining }) }}</span>
+      <li v-for="slot in data" :key="slot.id" class="card flex flex-wrap items-center justify-between gap-3 p-4">
+        <span class="flex flex-wrap items-center gap-2">
+          <span class="font-semibold">{{ date(slot.starts_at) }}</span>
+          <span class="pill pill-neutral">{{ t(`teachers.${slot.mode}`) }}</span>
+          <span class="pill" :class="slot.remaining ? 'pill-success' : 'pill-warn'">{{ t('teachers.places', { count: slot.remaining }) }}</span>
+        </span>
         <button class="btn-light" @click="remove(slot)">{{ t('slots.remove') }}</button>
       </li>
     </ul>

@@ -3,6 +3,7 @@ import { computed, reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import type { Booking, Slot } from '../../api/types'
+import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction, useFormat } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
@@ -35,12 +36,18 @@ async function showSlots() {
 </script>
 
 <template>
-  <li class="card flex flex-col gap-2">
-    <p class="font-semibold">{{ date(booking.starts_at) }} · {{ t(`teachers.${booking.mode}`) }}</p>
-    <p class="text-sm">
-      {{ t('bookings.teacher') }} : {{ booking.teacher_name }} · {{ t('bookings.student') }} : {{ booking.student_name }}
-    </p>
-    <p class="text-sm">{{ price(booking.price_millimes) }} · {{ t(`bookings.${booking.status}`) }}</p>
+  <li class="card flex flex-col gap-3">
+    <div class="flex items-start gap-3">
+      <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-sky-100 text-sky-800"><AppIcon name="calendar" class="size-5" /></span>
+      <div class="min-w-0 flex-1">
+        <p class="font-semibold">{{ date(booking.starts_at) }}</p>
+        <p class="muted" dir="auto">{{ t('bookings.teacher') }} : {{ booking.teacher_name }} · {{ t('bookings.student') }} : {{ booking.student_name }}</p>
+      </div>
+      <div class="flex flex-col items-end gap-1.5">
+        <span class="pill" :class="booking.status === 'confirmed' ? 'pill-success' : booking.status === 'pending' ? 'pill-warn' : 'pill-neutral'">{{ t(`bookings.${booking.status}`) }}</span>
+        <span class="pill pill-neutral">{{ t(`teachers.${booking.mode}`) }} · {{ price(booking.price_millimes) }}</span>
+      </div>
+    </div>
     <div v-if="upcoming && canManage" class="flex flex-wrap gap-2">
       <button v-if="isTeacher && booking.status === 'pending'" class="btn" @click="send('confirm')">{{ t('bookings.accept') }}</button>
       <button class="btn-light" @click="send('cancel')">{{ t('common.cancel') }}</button>
