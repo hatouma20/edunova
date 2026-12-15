@@ -7,10 +7,24 @@ Une question : [énoncé, [choix…], indice de la bonne réponse, explication].
 """
 
 import json
+import random
 from pathlib import Path
 from typing import Any
 
 from app.samples.helpers import mcq, q, written
+
+
+def mixed(item: list[Any]) -> list[Any]:
+    """Place la bonne réponse à un rang imprévisible, toujours le même pour une même question.
+
+    Les cours sont écrits avec la bonne réponse en premier : sans ce mélange, il suffirait de
+    toujours cocher le premier choix. Le tirage dépend de l'énoncé, donc il est stable d'un
+    chargement à l'autre.
+    """
+    prompt, choices, answer, explanation = item
+    order = list(range(len(choices)))
+    random.Random(prompt).shuffle(order)  # noqa: S311 (ordre d'affichage, rien de secret)
+    return [prompt, [choices[i] for i in order], order.index(answer), explanation]
 
 
 def expand(course: dict[str, Any]) -> dict[str, Any]:
@@ -24,13 +38,17 @@ def expand(course: dict[str, Any]) -> dict[str, Any]:
         "title": course["t"],
         "description": course["d"],
         "lessons": [
-            {"title": name, "content": content, "questions": [q(*item) for item in questions]}
+            {
+                "title": name,
+                "content": content,
+                "questions": [q(*mixed(item)) for item in questions],
+            }
             for name, content, questions in course["lessons"]
         ],
         "homework": {
             "title": title,
             "instructions": instructions,
-            "questions": [mcq(*item) for item in choices] + [written(*text)],
+            "questions": [mcq(*mixed(item)) for item in choices] + [written(*text)],
         },
     }
 

@@ -13,6 +13,7 @@ from app.modules.catalog.data import CODES, PROGRAM
 from app.modules.courses.schemas import CourseIn, LessonIn
 from app.modules.users.models import User
 from app.samples import SAMPLES, load_samples
+from app.samples.from_json import mixed
 from tests.conftest import Signup
 from tests.test_courses import approved_teacher
 
@@ -105,3 +106,18 @@ def test_arabic_content_keeps_calculations_left_to_right() -> None:
             assert not re.search(r"[\d²]\s*[+\-−×÷=]\s*[(\d]|=\s*؟", outside), value
             # Un nombre signé isolé s'affiche « 3− ».
             assert not re.search(r"(?:^|[\s(])[−+]\d", outside), value
+
+
+def test_mixing_keeps_the_right_answer_and_spreads_its_position() -> None:
+    item = ["Combien font 2 et 2 ?", ["4", "3", "5"], 0, "somme"]
+    prompt, choices, answer, _ = mixed(item)
+    assert prompt == item[0] and sorted(choices) == sorted(item[1])
+    assert choices[answer] == "4"
+    assert mixed(item) == mixed(item)  # stable d'un chargement à l'autre
+    positions = {
+        sample_question["answer"]
+        for sample in SAMPLES
+        for lesson in sample["lessons"]
+        for sample_question in lesson["questions"]
+    }
+    assert positions >= {0, 1, 2}
