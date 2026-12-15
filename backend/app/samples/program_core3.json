@@ -6732,5 +6732,1006 @@
     "سائلة: ماء الشرب. صلبة: ثلج. غازية: بخار الماء. التنقيط: درجتان لكل حالة."
    ]
   ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : la famille",
+  "d": "Die Familie : membres de la famille, possessifs et verbe haben.",
+  "lessons": [
+   [
+    "Die Familie",
+    "Das ist meine Familie.\nMein Vater heißt Karim, meine Mutter heißt Salma.\nIch habe einen Bruder und eine Schwester.\nMeine Großmutter wohnt in Sousse.",
+    [
+     [
+      "« Meine Mutter » signifie :",
+      [
+       "Mon père",
+       "Ma mère",
+       "Ma sœur"
+      ],
+      1,
+      "die Mutter : la mère ; meine est le possessif féminin."
+     ],
+     [
+      "« Ich habe einen Bruder » signifie :",
+      [
+       "J'ai un frère",
+       "Je suis un frère",
+       "Je vois un frère"
+      ],
+      0,
+      "haben : avoir ; der Bruder : le frère."
+     ]
+    ]
+   ],
+   [
+    "Le verbe haben",
+    "ich habe, du hast, er/sie hat, wir haben, ihr habt, sie haben. Exemple : Er hat eine Schwester.",
+    [
+     [
+      "Complète : Du ___ einen Bruder.",
+      [
+       "habe",
+       "hast",
+       "hat"
+      ],
+      1,
+      "du hast."
+     ],
+     [
+      "Complète : Sie (elle) ___ zwei Brüder.",
+      [
+       "haben",
+       "habe",
+       "hat"
+      ],
+      2,
+      "er/sie/es hat."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Meine Familie",
+   "Attention au verbe haben et aux possessifs.",
+   [
+    [
+     "Ich ___ eine Schwester. (haben)",
+     [
+      "habe",
+      "hast",
+      "hat"
+     ],
+     0,
+     "ich habe."
+    ],
+    [
+     "« Der Vater » signifie :",
+     [
+      "La mère",
+      "Le père",
+      "Le frère"
+     ],
+     1,
+     "der Vater : le père."
+    ]
+   ],
+   [
+    "Présentez votre famille en trois phrases en allemand.",
+    "Exemple : Das ist meine Familie. Mein Vater heißt Ali. Ich habe einen Bruder. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : l'heure et la journée",
+  "d": "Dire l'heure et décrire sa journée en allemand.",
+  "lessons": [
+   [
+    "Wie spät ist es ?",
+    "Es ist acht Uhr. Es ist Viertel nach drei (3 h 15). Es ist halb acht (7 h 30). Es ist Viertel vor vier (3 h 45).",
+    [
+     [
+      "« Es ist halb acht » signifie :",
+      [
+       "Il est huit heures",
+       "Il est sept heures trente",
+       "Il est huit heures trente"
+      ],
+      1,
+      "halb acht : la demie avant huit, soit 7 h 30."
+     ],
+     [
+      "« Viertel nach drei » signifie :",
+      [
+       "3 h 15",
+       "2 h 45",
+       "3 h 45"
+      ],
+      0,
+      "Viertel nach : et quart."
+     ]
+    ]
+   ],
+   [
+    "Ma journée",
+    "Ich stehe um sieben Uhr auf. Ich gehe um acht Uhr zur Schule. Ich esse um eins zu Mittag. Les verbes à particule séparable (aufstehen) rejettent la particule à la fin.",
+    [
+     [
+      "« Ich stehe um sieben Uhr auf » signifie :",
+      [
+       "Je me lève à sept heures",
+       "Je me couche à sept heures",
+       "Je mange à sept heures"
+      ],
+      0,
+      "aufstehen : se lever."
+     ],
+     [
+      "Dans « Ich stehe auf », « auf » est :",
+      [
+       "La particule séparée du verbe",
+       "Un nom",
+       "Un adjectif"
+      ],
+      0,
+      "Verbe à particule séparable."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Die Uhrzeit",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Es ist Viertel vor vier » signifie :",
+     [
+      "4 h 15",
+      "3 h 45",
+      "3 h 15"
+     ],
+     1,
+     "Viertel vor : moins le quart."
+    ],
+    [
+     "« Ich gehe zur Schule » signifie :",
+     [
+      "Je vais à l'école",
+      "Je viens de l'école",
+      "Je quitte l'école"
+     ],
+     0,
+     "gehen : aller."
+    ]
+   ],
+   [
+    "Écrivez trois phrases en allemand sur votre matinée avec l'heure.",
+    "Exemple : Ich stehe um sieben Uhr auf. Ich frühstücke um halb acht. Ich gehe um acht Uhr zur Schule. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : la famille",
+  "d": "La famiglia : membres, possessifs et verbe avere.",
+  "lessons": [
+   [
+    "La mia famiglia",
+    "Questa è la mia famiglia.\nMio padre si chiama Karim e mia madre si chiama Salma.\nHo un fratello e una sorella.\nMia nonna abita a Sousse.",
+    [
+     [
+      "« Mia madre » signifie :",
+      [
+       "Mon père",
+       "Ma mère",
+       "Ma sœur"
+      ],
+      1,
+      "madre : mère."
+     ],
+     [
+      "« Ho un fratello » signifie :",
+      [
+       "J'ai un frère",
+       "Je suis un frère",
+       "Je vois un frère"
+      ],
+      0,
+      "avere : avoir."
+     ]
+    ]
+   ],
+   [
+    "Le verbe avere",
+    "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno. Exemple : Lei ha una sorella.",
+    [
+     [
+      "Complète : Tu ___ un fratello.",
+      [
+       "ho",
+       "hai",
+       "ha"
+      ],
+      1,
+      "tu hai."
+     ],
+     [
+      "Complète : Loro ___ due figli.",
+      [
+       "hanno",
+       "ha",
+       "abbiamo"
+      ],
+      0,
+      "loro hanno."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "La famiglia",
+   "Attention au verbe avere.",
+   [
+    [
+     "Io ___ una sorella. (avere)",
+     [
+      "ho",
+      "hai",
+      "ha"
+     ],
+     0,
+     "io ho."
+    ],
+    [
+     "« Il padre » signifie :",
+     [
+      "La mère",
+      "Le père",
+      "Le frère"
+     ],
+     1,
+     "padre : père."
+    ]
+   ],
+   [
+    "Présentez votre famille en trois phrases en italien.",
+    "Exemple : Questa è la mia famiglia. Mio padre si chiama Ali. Ho un fratello. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : au restaurant",
+  "d": "Commander au restaurant et demander l'addition.",
+  "lessons": [
+   [
+    "Ordinare",
+    "Buongiorno! Vorrei una pizza margherita e un'acqua minerale, per favore. Il cameriere risponde : Certo!",
+    [
+     [
+      "« Vorrei una pizza » signifie :",
+      [
+       "Je voudrais une pizza",
+       "J'ai une pizza",
+       "Je mange une pizza"
+      ],
+      0,
+      "vorrei : je voudrais."
+     ],
+     [
+      "« per favore » signifie :",
+      [
+       "s'il vous plaît",
+       "au revoir",
+       "merci"
+      ],
+      0,
+      "formule de politesse."
+     ]
+    ]
+   ],
+   [
+    "Il conto",
+    "Il conto, per favore. Quanto costa? — Sono dodici euro. « Il conto » signifie l'addition.",
+    [
+     [
+      "« Il conto, per favore » signifie :",
+      [
+       "L'addition, s'il vous plaît",
+       "Le menu, s'il vous plaît",
+       "L'eau, s'il vous plaît"
+      ],
+      0,
+      "il conto : l'addition."
+     ],
+     [
+      "« Quanto costa ? » signifie :",
+      [
+       "Combien ça coûte ?",
+       "Où est-ce ?",
+       "Quand ouvrez-vous ?"
+      ],
+      0,
+      "Demande de prix."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Al ristorante",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour demander l'addition, on dit :",
+     [
+      "Il conto, per favore",
+      "Vorrei una pizza",
+      "Buongiorno"
+     ],
+     0,
+     "formule pour payer."
+    ],
+    [
+     "« Un'acqua minerale » signifie :",
+     [
+      "Une eau minérale",
+      "Un jus",
+      "Un café"
+     ],
+     0,
+     "acqua : eau."
+    ]
+   ],
+   [
+    "Écrivez un petit dialogue en italien : vous commandez une boisson et un plat, puis demandez l'addition.",
+    "Exemple : Vorrei una pizza e un'acqua, per favore. — Certo! — Il conto, per favore. Barème : commande (3), addition (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : la famille",
+  "d": "La familia : membres, possessifs et verbe tener.",
+  "lessons": [
+   [
+    "Mi familia",
+    "Esta es mi familia.\nMi padre se llama Karim y mi madre se llama Salma.\nTengo un hermano y una hermana.\nMi abuela vive en Susa.",
+    [
+     [
+      "« Mi madre » signifie :",
+      [
+       "Mon père",
+       "Ma mère",
+       "Ma sœur"
+      ],
+      1,
+      "madre : mère."
+     ],
+     [
+      "« Tengo un hermano » signifie :",
+      [
+       "J'ai un frère",
+       "Je suis un frère",
+       "Je vois un frère"
+      ],
+      0,
+      "tener : avoir."
+     ]
+    ]
+   ],
+   [
+    "Le verbe tener",
+    "yo tengo, tú tienes, él/ella tiene, nosotros tenemos, vosotros tenéis, ellos tienen. Exemple : Ella tiene una hermana.",
+    [
+     [
+      "Complète : Tú ___ un hermano.",
+      [
+       "tengo",
+       "tienes",
+       "tiene"
+      ],
+      1,
+      "tú tienes."
+     ],
+     [
+      "Complète : Ellos ___ dos hijos.",
+      [
+       "tienen",
+       "tiene",
+       "tenemos"
+      ],
+      0,
+      "ellos tienen."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "La familia",
+   "Attention au verbe tener.",
+   [
+    [
+     "Yo ___ una hermana. (tener)",
+     [
+      "tengo",
+      "tienes",
+      "tiene"
+     ],
+     0,
+     "yo tengo."
+    ],
+    [
+     "« El padre » signifie :",
+     [
+      "La mère",
+      "Le père",
+      "Le frère"
+     ],
+     1,
+     "padre : père."
+    ]
+   ],
+   [
+    "Présentez votre famille en trois phrases en espagnol.",
+    "Exemple : Esta es mi familia. Mi padre se llama Ali. Tengo un hermano. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : au restaurant",
+  "d": "Commander au restaurant et demander l'addition.",
+  "lessons": [
+   [
+    "Pedir",
+    "Buenos días. Quisiera una paella y un agua mineral, por favor. El camarero responde : Muy bien.",
+    [
+     [
+      "« Quisiera una paella » signifie :",
+      [
+       "Je voudrais une paella",
+       "J'ai une paella",
+       "Je cuisine une paella"
+      ],
+      0,
+      "quisiera : je voudrais."
+     ],
+     [
+      "« por favor » signifie :",
+      [
+       "s'il vous plaît",
+       "au revoir",
+       "merci"
+      ],
+      0,
+      "formule de politesse."
+     ]
+    ]
+   ],
+   [
+    "La cuenta",
+    "La cuenta, por favor. ¿Cuánto es? — Son doce euros. « La cuenta » signifie l'addition.",
+    [
+     [
+      "« La cuenta, por favor » signifie :",
+      [
+       "L'addition, s'il vous plaît",
+       "Le menu, s'il vous plaît",
+       "L'eau, s'il vous plaît"
+      ],
+      0,
+      "la cuenta : l'addition."
+     ],
+     [
+      "« ¿Cuánto es ? » signifie :",
+      [
+       "C'est combien ?",
+       "Où est-ce ?",
+       "Qui est-ce ?"
+      ],
+      0,
+      "Demande de prix."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "En el restaurante",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour demander l'addition, on dit :",
+     [
+      "La cuenta, por favor",
+      "Quisiera una paella",
+      "Buenos días"
+     ],
+     0,
+     "formule pour payer."
+    ],
+    [
+     "« Un agua mineral » signifie :",
+     [
+      "Une eau minérale",
+      "Un jus",
+      "Un café"
+     ],
+     0,
+     "agua : eau."
+    ]
+   ],
+   [
+    "Écrivez un petit dialogue en espagnol : vous commandez un plat et une boisson, puis demandez l'addition.",
+    "Exemple : Quisiera una paella y un agua, por favor. — Muy bien. — La cuenta, por favor. Barème : commande (3), addition (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الحرية والمسؤولية",
+  "d": "معنى الحرية وعلاقتها بالمسؤولية الأخلاقية.",
+  "lessons": [
+   [
+    "ما الحرية؟",
+    "الحرية القدرة على الاختيار والفعل دون إكراه خارجي. ولا تعني الفوضى، لأن حرية الفرد تنتهي حيث تبدأ حرية الآخرين، ويضبطها القانون والأخلاق.",
+    [
+     [
+      "الحرية تعني:",
+      [
+       "القدرة على الاختيار دون إكراه",
+       "فعل كل شيء دون حدود",
+       "الخضوع للغير"
+      ],
+      0,
+      "هي اختيار واعٍ."
+     ],
+     [
+      "حرية الفرد تتحدد بـ:",
+      [
+       "حرية الآخرين والقانون",
+       "رغباته وحدها",
+       "قوته"
+      ],
+      0,
+      "لا حرية بلا حدود تحمي الجميع."
+     ]
+    ]
+   ],
+   [
+    "المسؤولية",
+    "المسؤولية تحمّل الإنسان نتائج أفعاله. ولا يُسأل الفرد عن فعل أُكره عليه، فالمسؤولية مشروطة بالوعي والحرية.",
+    [
+     [
+      "لا تُنسب المسؤولية الكاملة إلى فعل:",
+      [
+       "أُكره عليه صاحبه",
+       "اختاره بوعي",
+       "فكّر فيه طويلًا"
+      ],
+      0,
+      "غابت الحرية."
+     ],
+     [
+      "المسؤولية شرطها:",
+      [
+       "الوعي والحرية",
+       "الثروة",
+       "الشهرة"
+      ],
+      0,
+      "من دونهما لا مساءلة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الحرية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الخلط بين الحرية والفوضى خطأ لأن الفوضى:",
+     [
+      "تهدّد حرية الجميع",
+      "تحقق الحرية الكاملة",
+      "تقوّي القانون"
+     ],
+     0,
+     "تلغي الضوابط."
+    ],
+    [
+     "الإنسان الحر مسؤول لأنه:",
+     [
+      "اختار فعله",
+      "أُجبر عليه",
+      "لا يدري ما فعل"
+     ],
+     0,
+     "الاختيار أساس المساءلة."
+    ]
+   ],
+   [
+    "هل تلغي الحرية المسؤولية؟ ناقش في فقرة موجزة.",
+    "لا، لأن الحرية تقتضي المسؤولية: من يختار فعله يتحمل نتائجه، ولا حرية حقيقية دون احترام حرية الآخرين والقانون. التنقيط: الموقف (2)، الحجة (2)، المثال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s4",
+  "g": "ar",
+  "t": "العدالة والدولة",
+  "d": "معنى العدالة ودور الدولة في تحقيقها.",
+  "lessons": [
+   [
+    "معنى العدالة",
+    "العدالة إعطاء كل ذي حق حقه. وتنقسم إلى عدالة قانونية، وهي المساواة أمام القانون، وعدالة اجتماعية، وهي توزيع عادل للفرص والثروة.",
+    [
+     [
+      "العدالة القانونية تعني:",
+      [
+       "المساواة أمام القانون",
+       "المساواة في الدخل بالضرورة",
+       "تفوق الأقوياء"
+      ],
+      0,
+      "الجميع سواسية."
+     ],
+     [
+      "العدالة الاجتماعية تهتم بـ:",
+      [
+       "تكافؤ الفرص",
+       "إقصاء الضعفاء",
+       "حماية الامتيازات"
+      ],
+      0,
+      "توزيع عادل للفرص."
+     ]
+    ]
+   ],
+   [
+    "دور الدولة",
+    "ترى نظريات العقد الاجتماعي، كما عند روسو، أن الأفراد يتنازلون عن جزء من حريتهم للدولة مقابل حماية حقوقهم وضمان العدالة. وتتحدد شرعية الدولة بقدرتها على ذلك.",
+    [
+     [
+      "العقد الاجتماعي يقوم على:",
+      [
+       "اتفاق الأفراد على سلطة تحميهم",
+       "فرض القوة وحدها",
+       "إلغاء الحقوق"
+      ],
+      0,
+      "يتنازلون مقابل الحماية."
+     ],
+     [
+      "من فلاسفة العقد الاجتماعي:",
+      [
+       "روسو",
+       "أرشميدس",
+       "ابن بطوطة"
+      ],
+      0,
+      "كتب «العقد الاجتماعي»."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العدالة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "دولة تطبّق القانون على الجميع بلا استثناء تحقق:",
+     [
+      "العدالة القانونية",
+      "الفوضى",
+      "الاستبداد"
+     ],
+     0,
+     "المساواة أمام القانون."
+    ],
+    [
+     "تفقد الدولة شرعيتها حين:",
+     [
+      "تعجز عن حماية الحقوق وتحقيق العدالة",
+      "تحترم القانون",
+      "تحمي الجميع"
+     ],
+     0,
+     "هذا شرط شرعيتها."
+    ]
+   ],
+   [
+    "ما العلاقة بين العدالة وشرعية الدولة؟ اشرح في فقرة موجزة.",
+    "الدولة العادلة التي تحمي الحقوق وتساوي بين المواطنين تكتسب رضا الناس وشرعيتها، وإذا غابت العدالة ضعفت الثقة بها. التنقيط: الفكرة (3)، التعليل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s3",
+  "g": "ar",
+  "t": "التشبيه والاستعارة",
+  "d": "الصورة البيانية: التشبيه والاستعارة.",
+  "lessons": [
+   [
+    "التشبيه",
+    "التشبيه ربط بين شيئين لاشتراكهما في صفة. أركانه: المشبّه والمشبّه به والأداة ووجه الشبه. نقول: العلم كالنور في الهداية، فالعلم مشبّه والنور مشبّه به والكاف أداة والهداية وجه الشبه.",
+    [
+     [
+      "في «العلم كالنور» المشبّه هو:",
+      [
+       "العلم",
+       "النور",
+       "الكاف"
+      ],
+      0,
+      "هو الشيء الذي نصفه."
+     ],
+     [
+      "الكاف في «العلم كالنور» هي:",
+      [
+       "أداة التشبيه",
+       "وجه الشبه",
+       "المشبّه به"
+      ],
+      0,
+      "تربط الطرفين."
+     ]
+    ]
+   ],
+   [
+    "الاستعارة",
+    "الاستعارة تشبيه حُذف أحد طرفيه. إذا ذُكر المشبّه به فهي تصريحية، مثل: رأيت أسدًا يخطب. وإذا حُذف المشبّه به وبقي من لوازمه فهي مكنية، مثل: ضحك الزهر.",
+    [
+     [
+      "«رأيت أسدًا يخطب» استعارة:",
+      [
+       "تصريحية",
+       "مكنية",
+       "ليست استعارة"
+      ],
+      0,
+      "ذُكر المشبّه به وهو الأسد."
+     ],
+     [
+      "«ضحك الزهر» استعارة:",
+      [
+       "مكنية",
+       "تصريحية",
+       "تشبيه تام"
+      ],
+      0,
+      "شبّه الزهر بإنسان وحذف المشبّه به."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "الصورة البيانية",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حذف أداة التشبيه ووجه الشبه يسمى:",
+     [
+      "تشبيهًا بليغًا",
+      "استعارة مكنية",
+      "كناية"
+     ],
+     0,
+     "مثل: العلم نور."
+    ],
+    [
+     "الاستعارة هي تشبيه:",
+     [
+      "حُذف أحد طرفيه",
+      "ذُكرت فيه كل الأركان",
+      "لا طرف له"
+     ],
+     0,
+     "هذا فرقها عن التشبيه."
+    ]
+   ],
+   [
+    "حلّل التشبيه: «الصبر كالمفتاح في فتح الأبواب»، وحدّد أركانه.",
+    "المشبّه: الصبر. المشبّه به: المفتاح. الأداة: الكاف. وجه الشبه: فتح الأبواب (أي الوصول إلى الحل). التنقيط: ركن لكل درجة ونصف."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "العدالة الاجتماعية",
+  "d": "تكافؤ الفرص والتضامن في المجتمع.",
+  "lessons": [
+   [
+    "تكافؤ الفرص",
+    "العدالة الاجتماعية أن تتاح لكل مواطن الفرص نفسها في التعليم والعمل والصحة بغض النظر عن أصله أو جهته أو ثروته. وتسعى الدولة إلى ذلك بالتعليم المجاني والتنمية الجهوية.",
+    [
+     [
+      "تكافؤ الفرص يعني:",
+      [
+       "فرصًا متساوية للجميع",
+       "فرصًا للأغنياء فقط",
+       "حرمان بعض الجهات"
+      ],
+      0,
+      "هذا تعريفه."
+     ],
+     [
+      "من وسائل تحقيقه:",
+      [
+       "التعليم المجاني",
+       "التفاوت الجهوي",
+       "التمييز"
+      ],
+      0,
+      "يفتح الباب للجميع."
+     ]
+    ]
+   ],
+   [
+    "التضامن والحماية الاجتماعية",
+    "تقوم الحماية الاجتماعية على التأمين على المرض والتقاعد ومساعدة الفئات الهشة. ويموَّل جزء منها بالضرائب والمساهمات، وهي تقلّل الفقر والفوارق.",
+    [
+     [
+      "من الحماية الاجتماعية:",
+      [
+       "التأمين على المرض",
+       "رفع الأسعار",
+       "حرمان المتقاعدين"
+      ],
+      0,
+      "تحمي المواطن."
+     ],
+     [
+      "الضرائب تساهم في:",
+      [
+       "تمويل الخدمات العامة",
+       "تعطيل المدارس",
+       "منع التضامن"
+      ],
+      0,
+      "هي مورد للدولة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العدالة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التنمية الجهوية تهدف إلى:",
+     [
+      "تقليص الفوارق بين الجهات",
+      "زيادة الفوارق",
+      "إغلاق المصانع"
+     ],
+     0,
+     "توزّع الاستثمار."
+    ],
+    [
+     "الفئات الهشة تحتاج إلى:",
+     [
+      "دعم ومساعدة",
+      "إقصاء",
+      "إهمال"
+     ],
+     0,
+     "تحميها الدولة."
+    ]
+   ],
+   [
+    "اشرح كيف يساهم التعليم المجاني في العدالة الاجتماعية.",
+    "يتيح لكل طفل الدراسة مهما كانت ثروة أسرته، فيتكافأ الحظ في العمل لاحقًا ويقلّ الفقر. التنقيط: الفكرة (3)، التفسير (3)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "حرية التعبير والصحافة",
+  "d": "حدود حرية التعبير ودور الإعلام.",
+  "lessons": [
+   [
+    "حرية التعبير",
+    "حرية التعبير حق يضمنه الدستور: أن يعبّر الفرد عن رأيه بالكلام أو الكتابة. لكنها تنتهي حين تمسّ كرامة الآخرين أو تحرّض على الكراهية أو العنف.",
+    [
+     [
+      "حرية التعبير حق:",
+      [
+       "يضمنه الدستور",
+       "لا وجود له",
+       "للأغنياء فقط"
+      ],
+      0,
+      "من الحقوق الأساسية."
+     ],
+     [
+      "تنتهي حرية التعبير عند:",
+      [
+       "المساس بكرامة الآخرين والتحريض على العنف",
+       "نقد الحكومة بأدب",
+       "كتابة مقال"
+      ],
+      0,
+      "لها حدود قانونية."
+     ]
+    ]
+   ],
+   [
+    "دور الصحافة",
+    "الصحافة تنقل الأخبار وتنقد وتراقب الشأن العام. ويجب أن تتحرّى الصدق وتحترم الأخلاقيات. ويحمي القانون استقلالها وحق المواطن في المعلومة.",
+    [
+     [
+      "من أدوار الصحافة:",
+      [
+       "الإعلام ومراقبة الشأن العام",
+       "اختلاق الأخبار",
+       "نشر الكراهية"
+      ],
+      0,
+      "تخدم المواطن."
+     ],
+     [
+      "الصحفي المسؤول:",
+      [
+       "يتحرّى صحة الخبر",
+       "ينشر الإشاعة",
+       "يخفي الحقيقة"
+      ],
+      0,
+      "المصداقية شرط."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "التعبير",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "نشر إشاعة تمسّ سمعة شخص:",
+     [
+      "يتجاوز حدود حرية التعبير",
+      "ممارسة مشروعة",
+      "واجب"
+     ],
+     0,
+     "يمسّ كرامة الآخرين."
+    ],
+    [
+     "حق الحصول على المعلومة يقوّي:",
+     [
+      "الشفافية والمشاركة",
+      "السرية المطلقة",
+      "الاستبداد"
+     ],
+     0,
+     "يمكّن المواطن من المراقبة."
+    ]
+   ],
+   [
+    "ما حدود حرية التعبير؟ وما دور الصحافة في دولة ديمقراطية؟",
+    "لا تمسّ كرامة الآخرين ولا تحرّض على الكراهية. والصحافة تنقل الأخبار وتراقب الشأن العام وتحترم المصداقية. التنقيط: الحدود (3)، الدور (3)."
+   ]
+  ]
  }
 ]
