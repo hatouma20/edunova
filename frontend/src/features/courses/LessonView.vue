@@ -101,7 +101,7 @@ function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idl
             :key="value"
             class="flex min-h-12 cursor-pointer items-center gap-3 rounded-xl border-2 px-4 py-2.5 transition has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-brand-600"
             :class="{
-              'border-slate-200 bg-white hover:border-brand-300 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50': choiceState(index, value) === 'idle',
+              'border-slate-200 bg-surface hover:border-brand-300 has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50': choiceState(index, value) === 'idle',
               'border-emerald-500 bg-emerald-50': choiceState(index, value) === 'right',
               'border-rose-400 bg-rose-50': choiceState(index, value) === 'wrong',
             }"

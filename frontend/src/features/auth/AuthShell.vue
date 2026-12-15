@@ -11,7 +11,7 @@ const points = [
 </script>
 
 <template>
-  <div class="mx-auto grid max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-lift lg:grid-cols-[2fr_3fr]">
+  <div class="mx-auto grid max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-surface shadow-lift lg:grid-cols-[2fr_3fr]">
     <aside class="relative hidden flex-col justify-between gap-8 overflow-hidden bg-linear-to-br from-brand-900 via-brand-700 to-brand-600 p-8 text-white lg:flex">
       <div aria-hidden="true" class="absolute -end-16 -top-16 size-52 rounded-full bg-white/10" />
       <div class="relative">

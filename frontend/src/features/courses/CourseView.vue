@@ -119,7 +119,7 @@ async function enroll() {
             <span class="min-w-0 flex-1 font-semibold text-slate-900">{{ lesson.title }}</span>
             <span class="text-slate-400 rtl:rotate-180"><AppIcon name="arrow" class="size-5" /></span>
           </RouterLink>
-          <div v-else class="card flex items-center gap-4 bg-white/60 p-4">
+          <div v-else class="card flex items-center gap-4 bg-surface/60 p-4">
             <span class="grid size-9 shrink-0 place-items-center rounded-full bg-slate-100 font-bold text-slate-500" dir="ltr">{{ index + 1 }}</span>
             <span class="min-w-0 flex-1 font-medium text-slate-700">{{ lesson.title }}</span>
             <span v-if="auth.user && learner" class="text-slate-400"><AppIcon name="lock" class="size-4" /></span>

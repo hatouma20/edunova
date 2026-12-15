@@ -48,7 +48,7 @@ function showLevels() {
           </div>
         </div>
         <!-- Illustration : à quoi ressemble une question corrigée. -->
-        <div aria-hidden="true" class="hidden rounded-2xl bg-white p-6 text-slate-900 shadow-2xl lg:block">
+        <div aria-hidden="true" class="hidden rounded-2xl bg-surface p-6 text-slate-900 shadow-2xl lg:block">
           <p class="text-sm font-semibold text-brand-600">{{ t('home.sampleSubject') }}</p>
           <p class="mt-1 text-lg font-bold">{{ t('home.sampleQuestion') }}</p>
           <p class="mt-4 rounded-lg border border-slate-200 px-4 py-2 text-start" dir="ltr">4 cm</p>
@@ -105,12 +105,12 @@ function showLevels() {
       </ol>
     </section>
 
-    <section class="grid gap-6 rounded-3xl bg-slate-900 p-6 text-white sm:p-10 md:grid-cols-[2fr_3fr]">
+    <section class="grid gap-6 rounded-3xl bg-ink p-6 text-white ring-1 ring-white/10 sm:p-10 md:grid-cols-[2fr_3fr]">
       <div>
         <span class="text-emerald-400"><AppIcon name="shield" /></span>
         <h2 class="mt-3 text-2xl font-extrabold">{{ t('home.safetyTitle') }}</h2>
       </div>
-      <ul class="grid gap-3 text-slate-200">
+      <ul class="grid gap-3 text-white/85">
         <li v-for="item in [1, 2, 3, 4]" :key="item" class="flex gap-3">
           <span aria-hidden="true" class="text-emerald-400">✓</span>{{ t(`home.safety${item}`) }}
         </li>

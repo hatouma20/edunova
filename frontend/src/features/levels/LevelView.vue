@@ -59,7 +59,7 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
       v-for="item in LEVEL_CODES"
       :key="item"
       :to="`/levels/${item}`"
-      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
+      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-surface px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
       exact-active-class="border-brand-600 bg-brand-600 text-white"
     >
       {{ t(`badge.${item}`) }}
@@ -71,7 +71,7 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
       v-for="item in ['', ...data.program.tracks]"
       :key="item"
       :to="item ? { query: { track: item } } : { query: {} }"
-      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
+      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-surface px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
       :class="{ 'border-brand-600 bg-brand-600 text-white': item === track }"
       :aria-current="item === track ? 'true' : undefined"
     >

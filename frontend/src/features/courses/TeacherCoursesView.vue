@@ -63,7 +63,7 @@ async function create(body: object) {
           :key="key"
           type="button"
           :aria-pressed="status === key"
-          class="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 hover:border-brand-600 aria-pressed:border-brand-600 aria-pressed:bg-brand-600 aria-pressed:text-white"
+          class="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-slate-300 bg-surface px-4 text-sm font-semibold text-slate-700 hover:border-brand-600 aria-pressed:border-brand-600 aria-pressed:bg-brand-600 aria-pressed:text-white"
           @click="filter(key)"
         >
           {{ key === 'all' ? t('common.all') : t(`courses.${key}`) }}

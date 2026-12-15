@@ -23,7 +23,8 @@
     "reports": "Signalements",
     "menu": "Menu",
     "dashboard": "Tableau de bord",
-    "unread": "{count} non lue(s)"
+    "unread": "{count} non lue(s)",
+    "darkMode": "Mode sombre"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
