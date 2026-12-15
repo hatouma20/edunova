@@ -45,17 +45,19 @@ describe('home page', () => {
     const { wrapper } = await visit('/')
 
     expect(wrapper.find('main a[href="/courses/c1"]').exists()).toBe(true)
-    const names = wrapper.findAll('main a[href^="/teachers/t"]').map((link) => link.text())
-    expect(names[0]).toContain('Sami Hamdi')
+    const text = wrapper.text()
+    expect(text.indexOf('Sami Hamdi')).toBeGreaterThan(-1)
+    expect(text.indexOf('Sami Hamdi')).toBeLessThan(text.indexOf('Zied Low'))
     expect(wrapper.text()).toContain('★ 4.8')
   })
 
-  it('hides the course and teacher blocks while there are none', async () => {
+  it('says so while there are no courses or teachers yet', async () => {
     fakeApi({ 'GET /catalog': catalog, 'GET /courses': [], 'GET /teachers': { items: [], total: 0, page: 1, page_size: 12 } })
     const { wrapper } = await visit('/')
 
     expect(wrapper.find('main a[href^="/courses/"]').exists()).toBe(false)
-    expect(wrapper.text()).not.toContain('Our teachers')
+    expect(wrapper.text()).toContain('The first courses will be published soon.')
+    expect(wrapper.text()).toContain('Verified profiles will appear here.')
   })
 
   it('sends a signed-in person to their own space instead of registration', async () => {

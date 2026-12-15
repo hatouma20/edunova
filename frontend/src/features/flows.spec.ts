@@ -25,7 +25,7 @@ describe('signing in', () => {
 
     await wrapper.get('input[name="identifier"]').setValue('amal@example.com')
     await wrapper.get('input[name="password"]').setValue('mauvais-mot')
-    await wrapper.get('form').trigger('submit')
+    await wrapper.get('main form').trigger('submit')
     await settle()
 
     expect(wrapper.get('[role="alert"]').text()).toBe('Wrong identifier or password.')

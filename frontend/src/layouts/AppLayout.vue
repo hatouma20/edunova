@@ -82,6 +82,23 @@ const links = computed(() =>
       ],
 )
 
+/** Menu public, comme sur la maquette : le lien « Accueil » n'est actif que sur la page d'accueil. */
+const publicLinks: readonly (readonly [string, string, IconName])[] = [
+  ['/', 'home', 'home'],
+  ['/courses', 'courses', 'book'],
+  ['/teachers', 'tutors', 'teacher'],
+  ['/library', 'library', 'inbox'],
+  ['/games', 'gamesAi', 'trophy'],
+]
+const query = ref('')
+function search() {
+  const q = query.value.trim()
+  router.push({ path: '/courses', query: q ? { q } : {} })
+  open.value = false
+}
+/** L'accueil du visiteur occupe toute la largeur : le bandeau et les rangées gèrent leurs marges. */
+const wide = computed(() => !auth.user && route.path === '/')
+
 // Menu replié sur petit écran : un seul jeu de liens, mis en page par le CSS.
 const open = ref(false)
 const burger = ref<HTMLButtonElement>()
@@ -159,62 +176,69 @@ async function logout() {
           <ThemeSwitcher />
         </div>
       </header>
-      <header v-else class="sticky top-0 z-30 border-b border-slate-200 bg-surface lg:bg-surface/95 lg:backdrop-blur print:hidden">
-        <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3">
-          <RouterLink to="/" class="flex items-center gap-2 text-xl font-extrabold text-brand-700 lg:order-1">
-            <span aria-hidden="true" class="grid size-9 place-items-center rounded-xl bg-brand-600 text-white">E</span>
-            EduNova
+      <header v-else class="sticky top-0 z-30 border-b border-brand-100 bg-surface/95 backdrop-blur print:hidden">
+        <div class="mx-auto flex max-w-none flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3 sm:px-6 xl:px-8">
+          <RouterLink to="/" class="flex items-center gap-3 xl:order-1">
+            <span aria-hidden="true" class="grid size-10 place-items-center rounded-xl bg-gradient-to-br from-brand-600 to-violet-600 text-lg font-extrabold text-white shadow-md shadow-brand-600/30">E</span>
+            <span class="leading-tight">
+              <span class="block text-xl font-extrabold text-brand-800">EduNova</span>
+              <span class="block text-[11px] font-medium text-slate-500">{{ t('home.tagline') }}</span>
+            </span>
           </RouterLink>
-          <button ref="burger" type="button" class="btn-light ms-auto size-11 p-0 lg:hidden" :aria-label="t('nav.menu')" :aria-expanded="open" aria-controls="site-menu" data-test="menu" @click="open = !open">
+          <button ref="burger" type="button" class="btn-light ms-auto size-11 p-0 xl:hidden" :aria-label="t('nav.menu')" :aria-expanded="open" aria-controls="site-menu" data-test="menu" @click="open = !open">
             <AppIcon :name="open ? 'close' : 'menu'" />
           </button>
 
-          <div id="site-menu" class="max-h-[calc(100dvh-5rem)] basis-full flex-col gap-3 overflow-y-auto pb-3 pt-2 lg:contents lg:max-h-none lg:overflow-visible" :class="open ? 'flex' : 'hidden'">
-            <div class="order-2 flex flex-wrap items-center gap-3 lg:order-3 lg:ms-auto">
+          <div id="site-menu" class="max-h-[calc(100dvh-5rem)] basis-full flex-col gap-3 overflow-y-auto pb-3 pt-2 xl:contents xl:max-h-none xl:overflow-visible" :class="open ? 'flex' : 'hidden'">
+            <div class="order-2 flex flex-wrap items-center gap-3 xl:order-3 xl:ms-auto">
+              <form role="search" class="relative w-full 2xl:w-64 xl:hidden 2xl:block" @submit.prevent="search">
+                <AppIcon name="search" class="pointer-events-none absolute start-3 top-1/2 size-4 -translate-y-1/2 text-slate-500" />
+                <input v-model="query" type="search" maxlength="80" class="input h-10 w-full rounded-full ps-9 text-sm" :placeholder="t('home.searchPlaceholder')" :aria-label="t('home.searchPlaceholder')" />
+              </form>
               <LanguageSwitcher />
               <ThemeSwitcher />
-              <RouterLink to="/login" class="btn-light">{{ t('nav.login') }}</RouterLink>
-              <RouterLink to="/register" class="btn min-h-10 px-4 py-1.5 text-sm">{{ t('nav.register') }}</RouterLink>
+              <RouterLink to="/login" class="btn-light min-h-10 whitespace-nowrap rounded-full px-5 py-1.5 text-sm">{{ t('nav.login') }}</RouterLink>
+              <RouterLink to="/register" class="btn min-h-10 whitespace-nowrap rounded-full px-5 py-1.5 text-sm">{{ t('nav.register') }}</RouterLink>
             </div>
-            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 lg:order-2 lg:flex-1 lg:flex-row lg:ps-6">
-              <RouterLink v-for="[to, key] in links" :key="to" :to="to!" class="rounded-xl px-3 py-2.5 text-sm font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 lg:py-1.5" active-class="bg-brand-50! text-brand-700!">
-                {{ t(`nav.${key}`) }}
+            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 xl:order-2 xl:flex-1 xl:flex-row xl:items-center xl:justify-center">
+              <RouterLink v-for="[to, key, icon] in publicLinks" :key="to" :to="to" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-2 text-sm font-semibold text-slate-700 transition hover:bg-brand-50 hover:text-brand-800" :active-class="to === '/' ? '' : 'bg-brand-600! text-white! hover:bg-brand-700!'" exact-active-class="bg-brand-600! text-white! hover:bg-brand-700!">
+                <AppIcon :name="icon" class="size-4 xl:hidden 2xl:block" />{{ t(`nav.${key}`) }}
               </RouterLink>
             </nav>
           </div>
         </div>
       </header>
 
-      <main id="content" class="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-8 sm:py-8">
+      <main id="content" class="mx-auto w-full flex-1" :class="wide ? '' : 'max-w-6xl px-4 py-6 sm:px-8 sm:py-8'">
         <RouterView :key="$route.fullPath" />
       </main>
 
       <footer v-if="auth.user" class="border-t border-slate-200 bg-surface px-4 py-3 sm:px-8 print:hidden">
         <ApiStatus />
       </footer>
-      <footer v-else class="border-t border-slate-200 bg-surface print:hidden">
-        <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3">
-          <div>
-            <p class="text-lg font-extrabold text-brand-700">EduNova</p>
-            <p class="mt-2 text-sm text-slate-600">{{ t('footer.about') }}</p>
-          </div>
-          <div>
-            <p class="text-sm font-bold">{{ t('home.levelsTitle') }}</p>
-            <ul class="mt-3 flex flex-wrap gap-2 text-sm">
-              <li v-for="code in LEVEL_CODES" :key="code">
-                <RouterLink :to="`/levels/${code}`" class="inline-flex min-h-9 items-center rounded-full border border-slate-200 bg-surface px-3 hover:border-brand-600">{{ t(`badge.${code}`) }}</RouterLink>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p class="text-sm font-bold">{{ t('footer.links') }}</p>
-            <ul class="mt-3 flex flex-col gap-1 text-sm text-slate-600">
-              <li><RouterLink to="/courses" class="hover:underline">{{ t('nav.courses') }}</RouterLink></li>
-              <li><RouterLink to="/teachers" class="hover:underline">{{ t('nav.teachers') }}</RouterLink></li>
-            </ul>
-          </div>
+      <footer v-else class="bg-gradient-to-r from-[#0b1b4d] to-[#14286b] text-white print:hidden">
+        <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-4 py-6 sm:px-8">
+          <RouterLink to="/" class="flex items-center gap-3">
+            <span aria-hidden="true" class="grid size-10 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-violet-500 text-lg font-extrabold">E</span>
+            <span class="leading-tight">
+              <span class="block text-xl font-extrabold">EduNova</span>
+              <span class="block text-[11px] text-white/70">{{ t('home.tagline') }}</span>
+            </span>
+          </RouterLink>
+          <nav :aria-label="t('footer.links')" class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/85">
+            <RouterLink to="/courses" class="hover:underline">{{ t('nav.courses') }}</RouterLink>
+            <RouterLink to="/teachers" class="hover:underline">{{ t('nav.tutors') }}</RouterLink>
+            <RouterLink to="/games" class="hover:underline">{{ t('nav.gamesAi') }}</RouterLink>
+            <RouterLink to="/register" class="hover:underline">{{ t('nav.register') }}</RouterLink>
+          </nav>
+          <p class="text-sm text-white/85">{{ t('home.together') }} <span aria-hidden="true" class="text-rose-400">♥</span></p>
         </div>
-        <div class="mx-auto max-w-6xl border-t border-slate-200 px-4 py-3">
+        <ul class="mx-auto flex max-w-7xl flex-wrap gap-2 border-t border-white/10 px-4 py-3 text-sm sm:px-8">
+          <li v-for="code in LEVEL_CODES" :key="code">
+            <RouterLink :to="`/levels/${code}`" class="inline-flex min-h-9 items-center rounded-full border border-white/20 px-3 text-white/85 hover:bg-white/10">{{ t(`badge.${code}`) }}</RouterLink>
+          </li>
+        </ul>
+        <div class="mx-auto max-w-7xl border-t border-white/10 px-4 py-3 sm:px-8 [&_p]:text-white/70!">
           <ApiStatus />
         </div>
       </footer>
