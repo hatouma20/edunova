@@ -21753,5 +21753,1097 @@
     "Capteur : cellule de luminosité. Actionneur : moteur. Partie commande : boîtier ou automate. Barème : 2 points par élément."
    ]
   ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : manger et boire",
+  "d": "Essen und Trinken : aliments, verbe essen et möchten.",
+  "lessons": [
+   [
+    "Essen und Trinken",
+    "Ich esse gern Brot und Käse. Ich trinke Wasser und Tee. Der Apfel, die Banane, das Brot : trois articles pour trois genres. Verbes : ich esse, du isst, er isst ; ich trinke, du trinkst.",
+    [
+     [
+      "« Ich trinke Wasser » signifie :",
+      [
+       "Je bois de l'eau",
+       "Je mange de l'eau",
+       "J'aime l'eau"
+      ],
+      0,
+      "trinken : boire."
+     ],
+     [
+      "« Der Apfel » est :",
+      [
+       "Masculin",
+       "Féminin",
+       "Neutre"
+      ],
+      0,
+      "der : masculin."
+     ]
+    ]
+   ],
+   [
+    "Möchten",
+    "Ich möchte einen Apfel. Möchtest du ein Brot ? Möchten : vouloir (poli). Après möchte, le COD masculin prend « einen ».",
+    [
+     [
+      "« Ich möchte einen Tee » signifie :",
+      [
+       "Je voudrais un thé",
+       "J'ai un thé",
+       "Je fais un thé"
+      ],
+      0,
+      "möchte : je voudrais."
+     ],
+     [
+      "Complète : Ich möchte ___ Apfel.",
+      [
+       "einen",
+       "eine",
+       "ein"
+      ],
+      0,
+      "Apfel est masculin à l'accusatif."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Essen",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Du isst » est la forme de :",
+     [
+      "essen",
+      "trinken",
+      "möchten"
+     ],
+     0,
+     "du isst : tu manges."
+    ],
+    [
+     "« Die Banane » est :",
+     [
+      "Féminin",
+      "Masculin",
+      "Neutre"
+     ],
+     0,
+     "die : féminin."
+    ]
+   ],
+   [
+    "Écris trois phrases en allemand sur ce que tu manges et bois au petit déjeuner.",
+    "Exemple : Ich esse Brot. Ich trinke Milch. Ich möchte einen Apfel. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : la ville et les directions",
+  "d": "La città : lieux et indications de direction.",
+  "lessons": [
+   [
+    "Dove è ?",
+    "Dov'è la stazione ? Dov'è il museo ? Mots utiles : la strada (la rue), la piazza (la place), il parco, la farmacia, la banca.",
+    [
+     [
+      "« Dov'è la stazione ? » signifie :",
+      [
+       "Où est la gare ?",
+       "Quand part le train ?",
+       "Combien coûte le billet ?"
+      ],
+      0,
+      "dov'è : où est."
+     ],
+     [
+      "« La farmacia » est :",
+      [
+       "La pharmacie",
+       "La banque",
+       "Le parc"
+      ],
+      0,
+      "farmacia : pharmacie."
+     ]
+    ]
+   ],
+   [
+    "Les directions",
+    "Vai dritto (tout droit), gira a destra (tourne à droite), gira a sinistra (tourne à gauche), è vicino (c'est près), è lontano (c'est loin).",
+    [
+     [
+      "« Gira a destra » signifie :",
+      [
+       "Tourne à droite",
+       "Tourne à gauche",
+       "Va tout droit"
+      ],
+      0,
+      "destra : droite."
+     ],
+     [
+      "« È lontano » signifie :",
+      [
+       "C'est loin",
+       "C'est près",
+       "C'est fermé"
+      ],
+      0,
+      "lontano : loin."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Direzioni",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Vai dritto » signifie :",
+     [
+      "Va tout droit",
+      "Reviens",
+      "Arrête-toi"
+     ],
+     0,
+     "dritto : tout droit."
+    ],
+    [
+     "« A sinistra » signifie :",
+     [
+      "À gauche",
+      "À droite",
+      "Devant"
+     ],
+     0,
+     "sinistra : gauche."
+    ]
+   ],
+   [
+    "Tu expliques à un touriste comment aller de l'école à la gare : écris trois phrases en italien.",
+    "Exemple : Vai dritto. Poi gira a sinistra. La stazione è vicino. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : les nombres et l'heure",
+  "d": "Los números y la hora.",
+  "lessons": [
+   [
+    "Los números",
+    "uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Pour demander l'heure : ¿Qué hora es ? Réponse : Es la una. Son las tres.",
+    [
+     [
+      "« Cinco » est :",
+      [
+       "5",
+       "6",
+       "4"
+      ],
+      0,
+      "cinco : cinq."
+     ],
+     [
+      "« Son las tres » signifie :",
+      [
+       "Il est trois heures",
+       "Il est une heure",
+       "Il est dix heures"
+      ],
+      0,
+      "Pour plusieurs heures on emploie « son las »."
+     ]
+    ]
+   ],
+   [
+    "Les minutes",
+    "Son las tres y media (trois heures et demie). Son las cuatro y cuarto (quatre heures et quart). Son las cinco menos cuarto (cinq heures moins le quart).",
+    [
+     [
+      "« Son las tres y media » signifie :",
+      [
+       "3 h 30",
+       "2 h 30",
+       "3 h 15"
+      ],
+      0,
+      "media : demie."
+     ],
+     [
+      "« Son las cinco menos cuarto » signifie :",
+      [
+       "4 h 45",
+       "5 h 15",
+       "5 h 45"
+      ],
+      0,
+      "menos cuarto : moins le quart."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "La hora",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Pour 1 h, on dit :",
+     [
+      "Es la una",
+      "Son las unas",
+      "Es las uno"
+     ],
+     0,
+     "Singulier pour l'heure une."
+    ],
+    [
+     "« ¿Qué hora es ? » signifie :",
+     [
+      "Quelle heure est-il ?",
+      "Où es-tu ?",
+      "Comment vas-tu ?"
+     ],
+     0,
+     "Demande de l'heure."
+    ]
+   ],
+   [
+    "Écris en espagnol l'heure de ton réveil, de ton départ à l'école et du déjeuner.",
+    "Exemple : Me levanto a las siete. Salgo a las ocho. Como a la una. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "حماية المستهلك",
+  "d": "حقوق المستهلك وواجباته.",
+  "lessons": [
+   [
+    "حقوق المستهلك",
+    "المستهلك من يشتري سلعة أو خدمة. له حق الإعلام الصحيح والسلامة وجودة المنتج والتعويض عند الضرر. ويحمي القانون هذه الحقوق.",
+    [
+     [
+      "من حقوق المستهلك:",
+      [
+       "الإعلام الصحيح",
+       "الغش",
+       "الاحتكار"
+      ],
+      0,
+      "يعرف ما يشتري."
+     ],
+     [
+      "عند الضرر للمستهلك الحق في:",
+      [
+       "التعويض",
+       "الصمت",
+       "الدفع مرتين"
+      ],
+      0,
+      "يحميه القانون."
+     ]
+    ]
+   ],
+   [
+    "واجبات المستهلك",
+    "على المستهلك أن يتحقق من تاريخ الصلاحية ويحتفظ بالفاتورة ويبلغ عن الغش، وأن يستهلك بوعي دون إسراف.",
+    [
+     [
+      "نحتفظ بالفاتورة ل:",
+      [
+       "إثبات الشراء",
+       "تزيين المنزل",
+       "الكتابة عليها"
+      ],
+      0,
+      "ضمان للحقوق."
+     ],
+     [
+      "الاستهلاك الواعي:",
+      [
+       "بلا إسراف",
+       "اندفاعي",
+       "بلا فحص"
+      ],
+      0,
+      "يحمي المال والبيئة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المستهلك",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "تاريخ الصلاحية يدل على:",
+     [
+      "مدة صلاحية المنتج",
+      "ثمنه",
+      "لون العلبة"
+     ],
+     0,
+     "نتحقق منه قبل الشراء."
+    ],
+    [
+     "الغش التجاري:",
+     [
+      "مخالف للقانون",
+      "مباح",
+      "مطلوب"
+     ],
+     0,
+     "يضر المستهلك."
+    ]
+   ],
+   [
+    "اذكر ثلاثة حقوق للمستهلك وواجبًا واحدًا.",
+    "الإعلام الصحيح، السلامة، التعويض؛ الواجب: التحقق من تاريخ الصلاحية. التنقيط: الحقوق (4)، الواجب (2)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "سكان العالم والنمو الديمغرافي",
+  "d": "تطور عدد السكان في العالم وتوزعهم.",
+  "lessons": [
+   [
+    "النمو السكاني",
+    "تجاوز عدد سكان العالم ثمانية مليارات نسمة. وشهد النمو سرعة كبيرة منذ القرن العشرين بسبب تحسن الصحة وانخفاض الوفيات. وتتفاوت المعدلات بين الدول.",
+    [
+     [
+      "عدد سكان العالم:",
+      [
+       "أكثر من 8 مليارات",
+       "نحو مليار",
+       "نحو 100 مليون"
+      ],
+      0,
+      "حسب التقديرات الحالية."
+     ],
+     [
+      "سبب النمو السريع:",
+      [
+       "تحسن الصحة وانخفاض الوفيات",
+       "ازدياد المجاعات",
+       "الحروب"
+      ],
+      0,
+      "يعيش الناس أكثر."
+     ]
+    ]
+   ],
+   [
+    "التوزع",
+    "يتركز السكان في آسيا خاصة الصين والهند، وفي السهول الساحلية والمدن. وتقل الكثافة في الصحارى والجبال والمناطق القطبية.",
+    [
+     [
+      "أكثر قارة سكانًا:",
+      [
+       "آسيا",
+       "أستراليا",
+       "أوروبا"
+      ],
+      0,
+      "فيها الصين والهند."
+     ],
+     [
+      "تقل الكثافة في:",
+      [
+       "الصحارى والمناطق القطبية",
+       "الدلتا الخصبة",
+       "السواحل المزدحمة"
+      ],
+      0,
+      "ظروف قاسية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "السكان",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الكثافة السكانية تقاس بـ:",
+     [
+      "عدد السكان لكل كيلومتر مربع",
+      "عدد المدن",
+      "طول السواحل"
+     ],
+     0,
+     "مؤشر التوزع."
+    ],
+    [
+     "المدن الكبرى تظهر في:",
+     [
+      "مناطق الخدمات والعمل",
+      "الصحارى",
+      "القطبين"
+     ],
+     0,
+     "جاذبية اقتصادية."
+    ]
+   ],
+   [
+    "اشرح سببين لارتفاع عدد سكان العالم.",
+    "تحسّن الرعاية الصحية، انخفاض الوفيات، وتحسّن الغذاء. التنقيط: ثلاث درجات لكل سبب مع الشرح."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "المعاملات المالية في الإسلام",
+  "d": "الأمانة في البيع والنهي عن الربا.",
+  "lessons": [
+   [
+    "البيع والأمانة",
+    "أحل الله البيع بالتراضي والصدق والبيان، قال النبي ﷺ: «التاجر الصدوق الأمين مع النبيين والصديقين والشهداء». ونُهي عن الغش والاحتكار والتطفيف.",
+    [
+     [
+      "أحل الله:",
+      [
+       "البيع",
+       "الغش",
+       "الاحتكار"
+      ],
+      0,
+      "بالتراضي والصدق."
+     ],
+     [
+      "التاجر الصدوق:",
+      [
+       "محبوب عند الله",
+       "مذموم",
+       "ملعون"
+      ],
+      0,
+      "جاء في الحديث."
+     ]
+    ]
+   ],
+   [
+    "الربا",
+    "الربا زيادة مشروطة في القرض أو في التبادل. حرّمه الإسلام لأنه يضر بالمحتاج ويكرّس الظلم. والبديل هو التمويل بالمشاركة والمرابحة والقرض الحسن.",
+    [
+     [
+      "حرّم الإسلام:",
+      [
+       "الربا",
+       "البيع الحلال",
+       "القرض الحسن"
+      ],
+      0,
+      "لما فيه من ظلم."
+     ],
+     [
+      "من بدائل الربا:",
+      [
+       "القرض الحسن",
+       "الغش",
+       "التطفيف"
+      ],
+      0,
+      "يرد المقترض ما اقترض."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المعاملات",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بائع يخفي عيب السلعة:",
+     [
+      "غشّ محرم",
+      "ذكاء",
+      "أمانة"
+     ],
+     0,
+     "يجب البيان."
+    ],
+    [
+     "الاحتكار هو:",
+     [
+      "حبس السلعة لرفع ثمنها",
+      "بيعها بثمن عادل",
+      "التبرع بها"
+     ],
+     0,
+     "يضر الناس."
+    ]
+   ],
+   [
+    "اذكر ثلاثة سلوكيات منهي عنها في البيع.",
+    "الغش، الاحتكار، التطفيف في الكيل والميزان. التنقيط: درجتان لكل سلوك."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الإنسان والعمل",
+  "d": "العمل وقيمته وأثر التقنية.",
+  "lessons": [
+   [
+    "معنى العمل",
+    "العمل نشاط يبذله الإنسان لتحويل الطبيعة وتلبية حاجاته. وهو ما يميز الإنسان عن الحيوان لأنه يخطط لعمله ويستعمل أدوات متطورة.",
+    [
+     [
+      "العمل نشاط يهدف إلى:",
+      [
+       "تلبية الحاجات وتحويل الطبيعة",
+       "اللهو فقط",
+       "الراحة"
+      ],
+      0,
+      "هو أساس الاقتصاد."
+     ],
+     [
+      "يختلف عمل الإنسان عن الحيوان بـ:",
+      [
+       "التخطيط والأدوات المتطورة",
+       "السرعة فقط",
+       "اللون"
+      ],
+      0,
+      "يفكر قبل أن يعمل."
+     ]
+    ]
+   ],
+   [
+    "العمل والتقنية",
+    "تطورت التقنية فخفّفت المجهود وزادت الإنتاج، لكنها قد تُفقد بعض الناس عملهم وتجعل العمل رتيبًا. فنحتاج إلى توازن بين الإنتاج وكرامة الإنسان.",
+    [
+     [
+      "من إيجابيات التقنية:",
+      [
+       "زيادة الإنتاج وتخفيف الجهد",
+       "فقدان كل الوظائف",
+       "إلغاء العمل"
+      ],
+      0,
+      "تحسّن الأداء."
+     ],
+     [
+      "من سلبياتها:",
+      [
+       "احتمال فقدان بعض الوظائف",
+       "كثرة الراحة فقط",
+       "عدم الإنتاج"
+      ],
+      0,
+      "تثير مشكلات اجتماعية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العمل",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "قيمة العمل أنه:",
+     [
+      "يحقق الذات والتقدم",
+      "عقوبة دائمة",
+      "لا معنى له"
+     ],
+     0,
+     "يبني الإنسان والمجتمع."
+    ],
+    [
+     "الآلة وكرامة العامل:",
+     [
+      "يجب التوفيق بينهما",
+      "الآلة أهم دائمًا",
+      "لا علاقة لهما"
+     ],
+     0,
+     "العدل الاجتماعي."
+    ]
+   ],
+   [
+    "ناقش في فقرة موجزة: هل تُحرّر التقنية الإنسان من العمل أم تقيّده؟",
+    "تحرّره بتخفيف الجهد وزيادة الإنتاج، وقد تقيّده برتابة العمل وفقدان وظائف؛ والحل التوازن وإعادة التأهيل. التنقيط: الموقف (2)، الحجة (2)، المثال (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : le passé composé (Perfekt)",
+  "d": "Parler du passé avec haben + participe passé.",
+  "lessons": [
+   [
+    "Le Perfekt avec haben",
+    "Le Perfekt se forme avec haben au présent + participe passé à la fin de la phrase : Ich habe Fußball gespielt (J'ai joué au football). Wir haben Musik gehört. Participes réguliers : ge- + radical + -t.",
+    [
+     [
+      "« Ich habe gespielt » signifie :",
+      [
+       "J'ai joué",
+       "Je joue",
+       "Je jouerai"
+      ],
+      0,
+      "haben + participe passé."
+     ],
+     [
+      "Le participe passé se place :",
+      [
+       "À la fin de la phrase",
+       "Au début",
+       "Avant le sujet"
+      ],
+      0,
+      "Règle de la phrase allemande."
+     ]
+    ]
+   ],
+   [
+    "Exemples",
+    "Gestern habe ich gelernt. Er hat Brot gekauft. Sie haben gesungen. Les verbes de mouvement utilisent plutôt sein : Ich bin gegangen.",
+    [
+     [
+      "Complète : Er ___ Brot gekauft.",
+      [
+       "hat",
+       "bin",
+       "habe"
+      ],
+      0,
+      "er hat."
+     ],
+     [
+      "« Ich bin gegangen » est un Perfekt avec :",
+      [
+       "sein",
+       "haben",
+       "werden"
+      ],
+      0,
+      "gehen utilise sein."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Perfekt",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Participe de « machen » :",
+     [
+      "gemacht",
+      "machen",
+      "gemachen"
+     ],
+     0,
+     "ge- + mach + -t."
+    ],
+    [
+     "Complète : Wir ___ gelacht.",
+     [
+      "haben",
+      "hat",
+      "habt"
+     ],
+     0,
+     "wir haben."
+    ]
+   ],
+   [
+    "Écris trois phrases au Perfekt sur ce que tu as fait hier.",
+    "Exemple : Ich habe gelernt. Ich habe Musik gehört. Wir haben Fußball gespielt. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : le passé composé (passato prossimo)",
+  "d": "Parler du passé avec avere ou essere.",
+  "lessons": [
+   [
+    "Avec avere",
+    "Le passato prossimo se forme avec avere au présent + participe passé : ho mangiato (j'ai mangé), hai parlato, ha finito. Participes réguliers : -are → -ato, -ere → -uto, -ire → -ito.",
+    [
+     [
+      "« Ho mangiato » signifie :",
+      [
+       "J'ai mangé",
+       "Je mange",
+       "Je mangerai"
+      ],
+      0,
+      "ho + mangiato."
+     ],
+     [
+      "Participe de « parlare » :",
+      [
+       "parlato",
+       "parlito",
+       "parluto"
+      ],
+      0,
+      "-are donne -ato."
+     ]
+    ]
+   ],
+   [
+    "Avec essere",
+    "Les verbes de mouvement et de changement d'état prennent essere et le participe s'accorde avec le sujet : Sono andato (masc.), sono andata (fém.), siamo arrivati.",
+    [
+     [
+      "« Sono andata » est dit par :",
+      [
+       "Une femme",
+       "Un homme",
+       "Un groupe d'hommes"
+      ],
+      0,
+      "andata : féminin."
+     ],
+     [
+      "Quel auxiliaire pour « andare » ?",
+      [
+       "essere",
+       "avere",
+       "aucun"
+      ],
+      0,
+      "Verbe de mouvement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Passato prossimo",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Complète : Ieri ___ finito il lavoro.",
+     [
+      "ho",
+      "sono",
+      "hanno"
+     ],
+     0,
+     "avere pour finire."
+    ],
+    [
+     "« Siamo arrivati » signifie :",
+     [
+      "Nous sommes arrivés",
+      "Nous arrivons",
+      "Nous arriverons"
+     ],
+     0,
+     "essere + participe accordé."
+    ]
+   ],
+   [
+    "Écris trois phrases au passato prossimo sur ta journée d'hier.",
+    "Exemple : Ho studiato. Ho mangiato una pizza. Sono andato a casa. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : le passé composé (pretérito perfecto)",
+  "d": "Parler du passé récent avec haber + participe.",
+  "lessons": [
+   [
+    "Formation",
+    "Le pretérito perfecto se forme avec haber au présent + participe passé : he hablado (j'ai parlé), has comido, ha vivido, hemos estudiado. Participes : -ar → -ado, -er/-ir → -ido.",
+    [
+     [
+      "« He hablado » signifie :",
+      [
+       "J'ai parlé",
+       "Je parle",
+       "Je parlerai"
+      ],
+      0,
+      "he + hablado."
+     ],
+     [
+      "Participe de « comer » :",
+      [
+       "comido",
+       "comado",
+       "comiendo"
+      ],
+      0,
+      "-er donne -ido."
+     ]
+    ]
+   ],
+   [
+    "Emploi",
+    "On l'emploie pour une action récente ou liée au présent : Hoy he estudiado mucho. Marqueurs : hoy, esta semana, ya, todavía no.",
+    [
+     [
+      "Complète : Hoy ___ estudiado.",
+      [
+       "he",
+       "hemos",
+       "has"
+      ],
+      0,
+      "Avec yo : he."
+     ],
+     [
+      "« Hemos vivido » signifie :",
+      [
+       "Nous avons vécu",
+       "Nous vivons",
+       "Ils vivent"
+      ],
+      0,
+      "hemos : nous avons."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Pretérito perfecto",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Participe de « vivir » :",
+     [
+      "vivido",
+      "vivado",
+      "viviendo"
+     ],
+     0,
+     "-ir donne -ido."
+    ],
+    [
+     "Complète : Ellos ___ llegado.",
+     [
+      "han",
+      "ha",
+      "hemos"
+     ],
+     0,
+     "ellos han."
+    ]
+   ],
+   [
+    "Écris trois phrases en espagnol pour raconter ce que tu as fait aujourd'hui.",
+    "Exemple : Hoy he estudiado. He comido con mi familia. He hablado con un amigo. Barème : 2 points par phrase correcte."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "المواطنة العالمية وحقوق الإنسان الدولية",
+  "d": "الإعلان العالمي لحقوق الإنسان والمواطنة العالمية.",
+  "lessons": [
+   [
+    "الإعلان العالمي",
+    "صدر الإعلان العالمي لحقوق الإنسان سنة 1948 عن الأمم المتحدة، ونصّ على أن جميع الناس يولدون أحرارًا ومتساوين في الكرامة والحقوق. وهو مرجع لدساتير كثير من الدول.",
+    [
+     [
+      "صدر الإعلان العالمي لحقوق الإنسان سنة:",
+      [
+       "1948",
+       "1789",
+       "2000"
+      ],
+      0,
+      "عن الأمم المتحدة."
+     ],
+     [
+      "ينص الإعلان على أن الناس:",
+      [
+       "أحرار ومتساوون في الكرامة",
+       "طبقات مختلفة",
+       "لا حقوق لهم"
+      ],
+      0,
+      "المادة الأولى."
+     ]
+    ]
+   ],
+   [
+    "المواطنة العالمية",
+    "المواطنة العالمية شعور بالمسؤولية تجاه قضايا الإنسانية: السلم والبيئة والفقر. ويتجسد بالتضامن واحترام التنوع الثقافي والمشاركة في الدفاع عن حقوق الإنسان.",
+    [
+     [
+      "المواطنة العالمية تعني:",
+      [
+       "مسؤولية تجاه قضايا الإنسانية",
+       "الانغلاق",
+       "إلغاء الوطن"
+      ],
+      0,
+      "لا تتعارض مع حب الوطن."
+     ],
+     [
+      "من صورها:",
+      [
+       "احترام التنوع والتضامن",
+       "التمييز",
+       "الإقصاء"
+      ],
+      0,
+      "قيم مشتركة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المواطنة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "حماية البيئة قضية:",
+     [
+      "إنسانية مشتركة",
+      "محلية فقط",
+      "لا تهم أحدًا"
+     ],
+     0,
+     "تخص الجميع."
+    ],
+    [
+     "الإعلان العالمي يُعتبر:",
+     [
+      "مرجعًا للحقوق",
+      "قانونًا خاصًّا بدولة",
+      "كتابًا مدرسيًّا فقط"
+     ],
+     0,
+     "أساس لمواثيق لاحقة."
+    ]
+   ],
+   [
+    "اذكر قضيتين تتطلبان تضامنًا عالميًّا مع تفسير.",
+    "تغير المناخ (يخص الكوكب كله)، الفقر والجوع (يتطلب مساعدة دولية). التنقيط: ثلاث درجات لكل قضية مع الشرح."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "الأخلاق المهنية والأمانة في العمل",
+  "d": "الأمانة والإتقان والمسؤولية المهنية.",
+  "lessons": [
+   [
+    "الأمانة المهنية",
+    "العمل أمانة، فمن تولى وظيفة وجب عليه أداؤها بصدق وعدم استغلالها لمصلحة شخصية. قال النبي ﷺ: «إن الله يحب إذا عمل أحدكم عملًا أن يتقنه».",
+    [
+     [
+      "العمل في الإسلام:",
+      [
+       "أمانة",
+       "عبء",
+       "لا قيمة له"
+      ],
+      0,
+      "يُحاسَب عليه."
+     ],
+     [
+      "يحب الله من يعمل:",
+      [
+       "بإتقان",
+       "بتهاون",
+       "بغش"
+      ],
+      0,
+      "كما في الحديث."
+     ]
+    ]
+   ],
+   [
+    "مظاهرها",
+    "من مظاهر الأخلاق المهنية احترام المواعيد وكتمان أسرار العمل ورفض الرشوة والتعاون مع الزملاء وتحمل المسؤولية.",
+    [
+     [
+      "رفض الرشوة من:",
+      [
+       "الأخلاق المهنية",
+       "الضعف",
+       "عدم التعاون"
+      ],
+      0,
+      "يحفظ النزاهة."
+     ],
+     [
+      "احترام المواعيد:",
+      [
+       "من الأمانة",
+       "غير مهم",
+       "ثانوي"
+      ],
+      0,
+      "يحفظ حقوق الآخرين."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "العمل",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "موظف يستغل منصبه لمصلحته الخاصة:",
+     [
+      "أخلّ بالأمانة",
+      "التزم بالأمانة",
+      "فعل خيرًا"
+     ],
+     0,
+     "فساد."
+    ],
+    [
+     "إتقان العمل يعني:",
+     [
+      "أداءه على أحسن وجه",
+      "إنجازه بسرعة فقط",
+      "تأجيله"
+     ],
+     0,
+     "جودة وصدق."
+    ]
+   ],
+   [
+    "اذكر ثلاث صفات للعامل الأمين مع مثال على إحداها.",
+    "الإتقان، النزاهة، احترام المواعيد. مثال: تسليم العمل في وقته دون غش. التنقيط: الصفات (4)، المثال (2)."
+   ]
+  ]
  }
 ]
