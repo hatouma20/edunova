@@ -110727,5 +110727,1006 @@
     "موقف معلل ومثال. التنقيط: الموقف (3)، المثال (3)."
    ]
   ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "النثر العربي القديم: الرسائل والمقامات",
+  "d": "التعرف على فنون النثر الفني.",
+  "lessons": [
+   [
+    "الرسائل",
+    "من فنون النثر القديم الرسالة، وهي كلام يوجه إلى شخص أو جماعة، منها الإخوانية والديوانية. ومن أعلامها عبد الحميد الكاتب وابن المقفع. وتتميز بالسجع والإيجاز والبلاغة.",
+    [
+     [
+      "الرسالة الديوانية تصدر عن:",
+      [
+       "الدواوين الرسمية",
+       "الأصدقاء فقط",
+       "الأطفال"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "من أعلام الرسائل:",
+      [
+       "عبد الحميد الكاتب",
+       "عنترة",
+       "طرفة"
+      ],
+      0,
+      "علم."
+     ]
+    ]
+   ],
+   [
+    "المقامة",
+    "المقامة حكاية قصيرة بأسلوب مسجوع تدور حول راوٍ وبطل محتال، وهدفها التعليم والتسلية. أبدع فيها بديع الزمان الهمذاني والحريري.",
+    [
+     [
+      "المقامة حكاية:",
+      [
+       "قصيرة مسجوعة",
+       "طويلة غير مسجوعة",
+       "علمية بحتة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "اشتهر بالمقامات:",
+      [
+       "بديع الزمان الهمذاني",
+       "المتنبي",
+       "ابن زيدون"
+      ],
+      0,
+      "علم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "السجع هو:",
+     [
+      "توافق الفواصل في الحرف الأخير",
+      "تغيير الوزن",
+      "حذف الكلمات"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "بطل المقامة غالبًا:",
+     [
+      "محتال ظريف",
+      "ملك",
+      "جندي"
+     ],
+     0,
+     "خصائص."
+    ]
+   ],
+   [
+    "قارن بين الرسالة والمقامة في الغرض والأسلوب.",
+    "غرض وأسلوب لكل منهما. التنقيط: كل عنصر (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les probabilités : événements et dénombrement",
+  "d": "Calculer des probabilités par dénombrement.",
+  "lessons": [
+   [
+    "Équiprobabilité",
+    "Dans une expérience équiprobable, P(A) = nombre de cas favorables ÷ nombre de cas possibles. Pour un dé équilibré, P(pair) = 3/6 = 1/2. P(A) + P(non A) = 1.",
+    [
+     [
+      "Dé équilibré : P(6) =",
+      [
+       "1/6",
+       "1/2",
+       "6"
+      ],
+      0,
+      "Un cas sur six."
+     ],
+     [
+      "P(A) = 0,3 : P(non A) =",
+      [
+       "0,7",
+       "0,3",
+       "1,3"
+      ],
+      0,
+      "⁦1 − 0,3⁩."
+     ]
+    ]
+   ],
+   [
+    "Dénombrement",
+    "On dénombre à l'aide d'arbres et de tableaux. Avec 3 pantalons et 4 chemises on peut former 3 × 4 = 12 tenues. Le nombre de façons d'ordonner 3 objets est 3 × 2 × 1 = 6.",
+    [
+     [
+      "3 pantalons et 4 chemises : tenues =",
+      [
+       "12",
+       "7",
+       "34"
+      ],
+      0,
+      "⁦3 × 4⁩."
+     ],
+     [
+      "Ordres possibles de 3 objets :",
+      [
+       "6",
+       "3",
+       "9"
+      ],
+      0,
+      "⁦3 × 2 × 1⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Une carte d'un jeu de 52 : P(as) =",
+     [
+      "4/52",
+      "1/52",
+      "13/52"
+     ],
+     0,
+     "4 as."
+    ],
+    [
+     "Un événement impossible a pour probabilité :",
+     [
+      "0",
+      "1",
+      "0,5"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "On lance deux dés équilibrés. Calcule la probabilité que la somme soit 7.",
+    "6/36 = 1/6. Barème : cas possibles (2), cas favorables (2), résultat (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les circuits électriques en régime continu",
+  "d": "Étudier lois des nœuds et des mailles.",
+  "lessons": [
+   [
+    "Loi des nœuds",
+    "La somme des intensités qui arrivent à un nœud est égale à la somme des intensités qui en partent. Si 3 A et 2 A arrivent, 5 A repartent. En série, l'intensité est la même ; en dérivation, elle se partage.",
+    [
+     [
+      "Arrivent 3 A et 2 A : repartent :",
+      [
+       "5 A",
+       "1 A",
+       "6 A"
+      ],
+      0,
+      "⁦3 + 2⁩."
+     ],
+     [
+      "En série l'intensité est :",
+      [
+       "la même partout",
+       "doublée",
+       "nulle"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Loi des mailles",
+    "Dans une maille, la somme algébrique des tensions est nulle. Pour deux résistances en série sous 12 V, U₁ + U₂ = 12 V. Résistance équivalente : en série R = R₁ + R₂, en dérivation 1/R = 1/R₁ + 1/R₂.",
+    [
+     [
+      "R₁ = 10 Ω et R₂ = 20 Ω en série : R =",
+      [
+       "30 Ω",
+       "6,7 Ω",
+       "200 Ω"
+      ],
+      0,
+      "⁦10 + 20⁩."
+     ],
+     [
+      "Deux résistances de 10 Ω en dérivation :",
+      [
+       "5 Ω",
+       "20 Ω",
+       "10 Ω"
+      ],
+      0,
+      "⁦10 ÷ 2⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "U = 12 V sur R = 4 Ω : I =",
+     [
+      "3 A",
+      "48 A",
+      "8 A"
+     ],
+     0,
+     "⁦12 ÷ 4⁩."
+    ],
+    [
+     "En dérivation la tension est :",
+     [
+      "la même sur chaque branche",
+      "divisée",
+      "nulle"
+     ],
+     0,
+     "Propriété."
+    ]
+   ],
+   [
+    "Deux résistances de 6 Ω et 3 Ω en dérivation sous 12 V : calcule la résistance équivalente et l'intensité totale.",
+    "R = 2 Ω ; I = 6 A. Barème : R (3), I (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le biographique et les écritures du moi",
+  "d": "Lire un texte autobiographique.",
+  "lessons": [
+   [
+    "L'autobiographie et les mémoires",
+    "L'autobiographie (Rousseau, Les Confessions) raconte la vie de l'auteur par lui-même. Les mémoires évoquent des événements publics. Le pacte autobiographique engage l'auteur à dire la vérité sur sa vie.",
+    [
+     [
+      "Le pacte autobiographique :",
+      [
+       "l'auteur promet de dire vrai",
+       "l'auteur invente tout",
+       "le narrateur est un animal"
+      ],
+      0,
+      "Notion."
+     ],
+     [
+      "Rousseau a écrit :",
+      [
+       "Les Confessions",
+       "Germinal",
+       "Le Cid"
+      ],
+      0,
+      "Œuvre."
+     ]
+    ]
+   ],
+   [
+    "Analyser",
+    "On étudie le rapport entre auteur, narrateur et personnage, les temps (passé composé, imparfait), les marques de subjectivité et l'effet recherché : justification, témoignage, introspection.",
+    [
+     [
+      "L'autobiographie suppose l'identité entre :",
+      [
+       "auteur, narrateur et personnage",
+       "auteur et lecteur",
+       "personnage et éditeur"
+      ],
+      0,
+      "Pacte."
+     ],
+     [
+      "Une marque de subjectivité :",
+      [
+       "« je me souviens »",
+       "une date",
+       "un chiffre"
+      ],
+      0,
+      "Indice."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Les mémoires évoquent surtout :",
+     [
+      "des événements publics",
+      "des secrets d'enfance",
+      "des recettes"
+     ],
+     0,
+     "Différence."
+    ],
+    [
+     "L'introspection est :",
+     [
+      "l'examen de soi",
+      "un voyage",
+      "une loi"
+     ],
+     0,
+     "Définition."
+    ]
+   ],
+   [
+    "Rédige un court texte autobiographique (10 lignes) évoquant un souvenir marquant avec marques de subjectivité.",
+    "Je, passé, émotions. Barème : narration (3), subjectivité (2), langue (1)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "La mécanique du solide : travail et énergie",
+  "d": "Appliquer le théorème de l'énergie cinétique.",
+  "lessons": [
+   [
+    "Énergie cinétique",
+    "L'énergie cinétique E_c = ½ m v². Pour m = 2 kg et v = 3 m/s, E_c = 9 J. Le théorème de l'énergie cinétique : la variation de E_c est égale au travail des forces appliquées.",
+    [
+     [
+      "m = 2 kg, v = 3 m/s : E_c =",
+      [
+       "9 J",
+       "6 J",
+       "18 J"
+      ],
+      0,
+      "⁦½ × 2 × 9⁩."
+     ],
+     [
+      "Si la vitesse double, E_c :",
+      [
+       "est multipliée par 4",
+       "double",
+       "ne change pas"
+      ],
+      0,
+      "v²."
+     ]
+    ]
+   ],
+   [
+    "Énergie potentielle",
+    "L'énergie potentielle de pesanteur E_p = m g h. Pour m = 5 kg, g = 10 N/kg et h = 2 m : E_p = 100 J. Sans frottement, E_c + E_p reste constante (énergie mécanique).",
+    [
+     [
+      "E_p : m = 5 kg, h = 2 m (g = 10) :",
+      [
+       "100 J",
+       "10 J",
+       "50 J"
+      ],
+      0,
+      "⁦5 × 10 × 2⁩."
+     ],
+     [
+      "Sans frottement, l'énergie mécanique :",
+      [
+       "se conserve",
+       "disparaît",
+       "augmente"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un objet de 1 kg tombe de 5 m (g = 10) : v² =",
+     [
+      "100",
+      "50",
+      "10"
+     ],
+     0,
+     "⁦2 × 10 × 5⁩."
+    ],
+    [
+     "L'unité de l'énergie est :",
+     [
+      "le joule",
+      "le watt",
+      "le newton"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Une bille de 0,2 kg est lâchée d'une hauteur de 1,8 m. Calcule sa vitesse à l'arrivée (g = 10).",
+    "v = √(2 g h) = 6 m/s. Barème : conservation (3), calcul (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "ar",
+  "t": "الاتصال العصبي: السيالة والمشبك",
+  "d": "فهم انتقال المعلومة بين العصبونات.",
+  "lessons": [
+   [
+    "السيالة العصبية",
+    "العصبون خلية عصبية، تنتقل فيها المعلومة على شكل سيالة كهربائية على طول المحور. ويبقى غشاء العصبون مستقطبًا في الراحة، وعند التنبيه يحدث نزع استقطاب سريع ثم عودة إلى الحالة الأولى.",
+    [
+     [
+      "السيالة العصبية:",
+      [
+       "إشارة كهربائية",
+       "غذاء",
+       "هرمون"
+      ],
+      0,
+      "طبيعة."
+     ],
+     [
+      "المحور العصبي ينقل:",
+      [
+       "السيالة",
+       "الدم",
+       "الهواء"
+      ],
+      0,
+      "وظيفة."
+     ]
+    ]
+   ],
+   [
+    "المشبك",
+    "المشبك منطقة اتصال بين عصبونين؛ تنتقل فيه المعلومة كيميائيًا بواسطة وسيط كيميائي (كالأسيتيل كولين) يحرر من الجزء قبل المشبكي ويثبت على مستقبلات الجزء بعد المشبكي.",
+    [
+     [
+      "الانتقال في المشبك:",
+      [
+       "كيميائي",
+       "كهربائي فقط",
+       "ميكانيكي"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "الوسيط الكيميائي يثبت على:",
+      [
+       "المستقبلات",
+       "العظام",
+       "الجلد"
+      ],
+      0,
+      "آلية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بعض المخدرات تؤثر في:",
+     [
+      "المشابك",
+      "العظام",
+      "الجلد فقط"
+     ],
+     0,
+     "خطر."
+    ],
+    [
+     "الجهاز العصبي ينظم:",
+     [
+      "الاستجابات",
+      "الغذاء فقط",
+      "اللون"
+     ],
+     0,
+     "دور."
+    ]
+   ],
+   [
+    "اشرح بخطوات انتقال المعلومة من عصبون إلى آخر عبر المشبك.",
+    "تحرير وسيط، انتشار، تثبيت، نزع استقطاب. التنقيط: كل خطوة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s3",
+  "g": "fr",
+  "t": "La programmation orientée objet : classes et objets",
+  "d": "Modéliser avec des classes.",
+  "lessons": [
+   [
+    "Classes et objets",
+    "Une classe décrit un modèle avec des attributs (données) et des méthodes (actions). Un objet est une instance de la classe. Exemple : la classe Voiture a un attribut couleur et une méthode demarrer().",
+    [
+     [
+      "Un objet est :",
+      [
+       "une instance d'une classe",
+       "un type de fichier",
+       "un câble"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Une méthode est :",
+      [
+       "une action d'un objet",
+       "un attribut",
+       "une variable globale"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Encapsulation et héritage",
+    "L'encapsulation cache les détails internes et expose une interface. L'héritage permet à une classe fille (Camion) de reprendre les attributs et méthodes d'une classe mère (Véhicule) et d'en ajouter.",
+    [
+     [
+      "L'héritage permet :",
+      [
+       "de réutiliser le code d'une classe mère",
+       "de supprimer la classe",
+       "d'effacer les objets"
+      ],
+      0,
+      "Avantage."
+     ],
+     [
+      "L'encapsulation :",
+      [
+       "protège les données internes",
+       "supprime les méthodes",
+       "rend tout public"
+      ],
+      0,
+      "Principe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "class Chien: ... définit :",
+     [
+      "une classe",
+      "un objet",
+      "une boucle"
+     ],
+     0,
+     "Syntaxe."
+    ],
+    [
+     "Le constructeur :",
+     [
+      "initialise un objet",
+      "détruit un objet",
+      "affiche un objet"
+     ],
+     0,
+     "Rôle."
+    ]
+   ],
+   [
+    "Écris en Python une classe Compte avec un attribut solde et des méthodes deposer et retirer.",
+    "Classe, attribut, deux méthodes. Barème : 2 points par élément."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les moteurs et les actionneurs : choix selon le besoin",
+  "d": "Dimensionner un actionneur.",
+  "lessons": [
+   [
+    "Types d'actionneurs",
+    "Les actionneurs transforment l'énergie : moteur à courant continu, moteur pas à pas, servomoteur, vérin pneumatique, vérin électrique. Le choix dépend de l'effort, de la vitesse, de la précision et du coût.",
+    [
+     [
+      "Un servomoteur offre :",
+      [
+       "un positionnement précis",
+       "une vitesse infinie",
+       "aucune commande"
+      ],
+      0,
+      "Atout."
+     ],
+     [
+      "Un vérin produit :",
+      [
+       "un mouvement linéaire",
+       "un son",
+       "de la lumière"
+      ],
+      0,
+      "Fonction."
+     ]
+    ]
+   ],
+   [
+    "Dimensionnement",
+    "On calcule le couple ou la force nécessaire et la puissance : P = C × ω. Pour un couple de 2 N·m à 50 rad/s, P = 100 W. On ajoute une marge de sécurité et on vérifie le rendement.",
+    [
+     [
+      "C = 2 N·m, ω = 50 rad/s : P =",
+      [
+       "100 W",
+       "52 W",
+       "25 W"
+      ],
+      0,
+      "⁦2 × 50⁩."
+     ],
+     [
+      "On prévoit :",
+      [
+       "une marge de sécurité",
+       "aucune marge",
+       "une marge négative"
+      ],
+      0,
+      "Pratique."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le moteur pas à pas avance par :",
+     [
+      "pas successifs",
+      "vibrations",
+      "chaleur"
+     ],
+     0,
+     "Principe."
+    ],
+    [
+     "La puissance mécanique s'exprime en :",
+     [
+      "watts",
+      "newtons",
+      "volts"
+     ],
+     0,
+     "Unité."
+    ]
+   ],
+   [
+    "Choisis un actionneur pour ouvrir un portail léger et justifie par trois critères.",
+    "Actionneur, trois critères. Barème : choix (2), critères (4)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "الصراع العربي الإسرائيلي: الجذور والمحطات",
+  "d": "فهم القضية الفلسطينية تاريخيًا.",
+  "lessons": [
+   [
+    "الجذور",
+    "ارتبط الصراع بوعد بلفور سنة ⁦1917⁩ والانتداب البريطاني على فلسطين وهجرة اليهود المنظمة، ثم قرار التقسيم سنة ⁦1947⁩ والنكبة سنة ⁦1948⁩ التي شُرد فيها ملايين الفلسطينيين.",
+    [
+     [
+      "وعد بلفور صدر سنة:",
+      [
+       "1917",
+       "1948",
+       "1967"
+      ],
+      0,
+      "تاريخ."
+     ],
+     [
+      "النكبة وقعت سنة:",
+      [
+       "1948",
+       "1917",
+       "2000"
+      ],
+      0,
+      "تاريخ."
+     ]
+    ]
+   ],
+   [
+    "محطات",
+    "تلت النكبة حرب ⁦1967⁩ واحتلال بقية فلسطين، ثم حرب أكتوبر ⁦1973⁩، ومفاوضات واتفاقيات وانتفاضات. وتظل قضية اللاجئين والقدس والمستوطنات من أبرز القضايا العالقة، ويطالب الفلسطينيون بدولة مستقلة وفق قرارات الشرعية الدولية.",
+    [
+     [
+      "من القضايا العالقة:",
+      [
+       "اللاجئون والقدس",
+       "المناخ",
+       "الرياضة"
+      ],
+      0,
+      "قضية."
+     ],
+     [
+      "يطالب الفلسطينيون بـ:",
+      [
+       "دولة مستقلة",
+       "التبعية",
+       "التشتت"
+      ],
+      0,
+      "مطلب."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الانتداب هو:",
+     [
+      "إدارة دولة لإقليم بتفويض دولي",
+      "استقلال تام",
+      "تحالف"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "الشرعية الدولية تقوم على:",
+     [
+      "قرارات الأمم المتحدة",
+      "قرارات فردية",
+      "الصدفة"
+     ],
+     0,
+     "مرجع."
+    ]
+   ],
+   [
+    "لخص أهم محطات القضية الفلسطينية من 1917 إلى 1967.",
+    "أربع محطات مرتبة. التنقيط: كل محطة (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "الإيمان والعمل: العقيدة والسلوك",
+  "d": "ربط العقيدة بالأخلاق.",
+  "lessons": [
+   [
+    "أركان الإيمان",
+    "أركان الإيمان ستة: الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره. والإيمان تصديق بالقلب وإقرار باللسان وعمل بالجوارح، يزيد بالطاعة وينقص بالمعصية.",
+    [
+     [
+      "عدد أركان الإيمان:",
+      [
+       "ستة",
+       "خمسة",
+       "ثلاثة"
+      ],
+      0,
+      "أركان."
+     ],
+     [
+      "الإيمان يزيد بـ:",
+      [
+       "الطاعة",
+       "المعصية",
+       "الغفلة"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ],
+   [
+    "أثر الإيمان في السلوك",
+    "يورث الإيمان الصدق والأمانة والرحمة والصبر، ويحمي من الظلم والغش. ومن آثاره الطمأنينة والتوكل والرضا والعمل الصالح. والإيمان بلا عمل ناقص.",
+    [
+     [
+      "من آثار الإيمان:",
+      [
+       "الصدق والطمأنينة",
+       "الغش",
+       "الظلم"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "الإيمان بلا عمل:",
+      [
+       "ناقص",
+       "كامل",
+       "ممنوع"
+      ],
+      0,
+      "حكم."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإيمان باليوم الآخر يدفع إلى:",
+     [
+      "المحاسبة والعمل الصالح",
+      "اللهو",
+      "الغش"
+     ],
+     0,
+     "أثر."
+    ],
+    [
+     "التوكل يعني:",
+     [
+      "الأخذ بالأسباب مع الاعتماد على الله",
+      "ترك العمل",
+      "الاتكال"
+     ],
+     0,
+     "معنى."
+    ]
+   ],
+   [
+    "اشرح كيف يؤثر ركنان من أركان الإيمان في سلوك المسلم اليومي.",
+    "ركنان وأثر. التنقيط: كل ركن (3)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "العمل والآلة والتقنية",
+  "d": "التفكير في أثر التقنية على الإنسان.",
+  "lessons": [
+   [
+    "معنى العمل",
+    "العمل نشاط يحول به الإنسان الطبيعة ليلبي حاجاته، وبه يحقق ذاته ويُكوّن علاقات. رأى هيغل أن العمل يحرر الإنسان، ورأى ماركس أنه قد يصير اغترابًا حين يفقد العامل سيطرته على إنتاجه.",
+    [
+     [
+      "العمل نشاط:",
+      [
+       "يحول الطبيعة لتلبية الحاجات",
+       "يلغي الحاجات",
+       "يضر الإنسان فقط"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "ماركس تحدث عن:",
+      [
+       "الاغتراب",
+       "الحدس",
+       "الخيال"
+      ],
+      0,
+      "مفهوم."
+     ]
+    ]
+   ],
+   [
+    "التقنية",
+    "التقنية وسائل الإنسان لتحقيق أهدافه. سهلت الحياة وزادت الإنتاج لكنها قد تهدد البيئة وتقلص فرص العمل وتخلق تبعية. والسؤال: هل نتحكم في التقنية أم تتحكم فينا؟",
+    [
+     [
+      "من آثار التقنية:",
+      [
+       "زيادة الإنتاج",
+       "إلغاء الحاجات",
+       "اختفاء العمل دائمًا"
+      ],
+      0,
+      "أثر."
+     ],
+     [
+      "خطر محتمل للتقنية:",
+      [
+       "تهديد البيئة",
+       "إنتاج الهواء",
+       "إيقاف العلم"
+      ],
+      0,
+      "نقد."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الاغتراب في العمل يعني:",
+     [
+      "فقدان السيطرة على الإنتاج",
+      "الشعور بالانتماء",
+      "النجاح"
+     ],
+     0,
+     "شرح."
+    ],
+    [
+     "المسؤولية الأخلاقية للمبتكر:",
+     [
+      "تأمل نتائج اختراعه",
+      "تجاهلها",
+      "لا علاقة"
+     ],
+     0,
+     "فكرة."
+    ]
+   ],
+   [
+    "ناقش: هل تحرر التقنية الإنسان أم تستعبده؟",
+    "موقف معلل ومثال. التنقيط: الموقف (3)، المثال (3)."
+   ]
+  ]
  }
 ]
