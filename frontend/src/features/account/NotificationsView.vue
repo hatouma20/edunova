@@ -30,7 +30,7 @@ const message = (n: Notification) =>
   <StateBlock :loading="loading" :error="error" :empty="!data?.length" :empty-text="t('notifications.empty')">
     <ul class="flex flex-col gap-2">
       <li v-for="item in data" :key="item.id" class="card flex items-start gap-3 p-4" :class="{ 'border-brand-300 bg-brand-50': !item.read }">
-        <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-white text-brand-700 shadow-sm"><AppIcon name="bell" class="size-5" /></span>
+        <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-surface text-brand-700 shadow-sm"><AppIcon name="bell" class="size-5" /></span>
         <p class="pt-1" dir="auto">{{ message(item) }}</p>
       </li>
     </ul>

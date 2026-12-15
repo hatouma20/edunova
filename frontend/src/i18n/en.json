@@ -23,7 +23,8 @@
     "reports": "Reports",
     "menu": "Menu",
     "dashboard": "Dashboard",
-    "unread": "{count} unread"
+    "unread": "{count} unread",
+    "darkMode": "Dark mode"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",

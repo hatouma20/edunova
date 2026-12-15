@@ -6,6 +6,7 @@ import { api } from '../api/client'
 import type { Role } from '../api/types'
 import AppIcon from '../components/AppIcon.vue'
 import LanguageSwitcher from '../components/LanguageSwitcher.vue'
+import ThemeSwitcher from '../components/ThemeSwitcher.vue'
 import UserAvatar from '../components/UserAvatar.vue'
 import { LEVEL_CODES } from '../features/levels/levels'
 import ApiStatus from '../features/system/ApiStatus.vue'
@@ -78,7 +79,7 @@ async function logout() {
 <template>
   <div class="flex min-h-screen flex-col bg-slate-50 text-slate-900" @keydown.esc="closeWithEscape">
     <a href="#content" class="sr-only focus:not-sr-only focus:p-2">{{ t('nav.skip') }}</a>
-    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white lg:bg-white/95 lg:backdrop-blur print:hidden">
+    <header class="sticky top-0 z-30 border-b border-slate-200 bg-surface lg:bg-surface/95 lg:backdrop-blur print:hidden">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5">
         <RouterLink to="/" class="flex items-center gap-2 text-xl font-extrabold text-brand-700 lg:order-1">
           <span aria-hidden="true" class="grid size-9 place-items-center rounded-xl bg-brand-600 text-white">E</span>
@@ -107,6 +108,7 @@ async function logout() {
               </p>
             </div>
             <LanguageSwitcher />
+            <ThemeSwitcher />
             <template v-if="!auth.user">
               <RouterLink to="/login" class="btn-light">{{ t('nav.login') }}</RouterLink>
               <RouterLink to="/register" class="btn min-h-10 px-4 py-1.5 text-sm">{{ t('nav.register') }}</RouterLink>
@@ -131,7 +133,7 @@ async function logout() {
     <main id="content" class="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:py-10">
       <RouterView :key="$route.fullPath" />
     </main>
-    <footer class="border-t border-slate-200 bg-white print:hidden">
+    <footer class="border-t border-slate-200 bg-surface print:hidden">
       <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3">
         <div>
           <p class="text-lg font-extrabold text-brand-700">EduNova</p>
@@ -141,7 +143,7 @@ async function logout() {
           <p class="text-sm font-bold">{{ t('home.levelsTitle') }}</p>
           <ul class="mt-3 flex flex-wrap gap-2 text-sm">
             <li v-for="code in LEVEL_CODES" :key="code">
-              <RouterLink :to="`/levels/${code}`" class="inline-flex min-h-9 items-center rounded-full border border-slate-200 bg-white px-3 hover:border-brand-600">{{ t(`badge.${code}`) }}</RouterLink>
+              <RouterLink :to="`/levels/${code}`" class="inline-flex min-h-9 items-center rounded-full border border-slate-200 bg-surface px-3 hover:border-brand-600">{{ t(`badge.${code}`) }}</RouterLink>
             </li>
           </ul>
         </div>
