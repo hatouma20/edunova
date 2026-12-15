@@ -11282,5 +11282,733 @@
     "n = int(input()) ; if n % 2 == 0: print('pair') else: print('impair'). Barème : lecture (2), test (2), affichage (2)."
    ]
   ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les bases de données : tables et requêtes",
+  "d": "Tables, champs, clé primaire et requête SELECT.",
+  "lessons": [
+   [
+    "Tables et champs",
+    "Une base de données organise l'information en tables. Une table est formée de champs (colonnes) et d'enregistrements (lignes). La clé primaire identifie chaque enregistrement de façon unique.",
+    [
+     [
+      "Un enregistrement correspond à :",
+      [
+       "Une ligne de la table",
+       "Une colonne",
+       "La base entière"
+      ],
+      0,
+      "Chaque ligne décrit un élément."
+     ],
+     [
+      "La clé primaire permet de :",
+      [
+       "Identifier un enregistrement de façon unique",
+       "Effacer la table",
+       "Trier les colonnes"
+      ],
+      0,
+      "Elle ne peut pas être dupliquée."
+     ]
+    ]
+   ],
+   [
+    "La requête SELECT",
+    "SELECT nom FROM eleves WHERE age > 16 ; renvoie les noms des élèves de plus de 16 ans. SELECT * renvoie tous les champs. ORDER BY trie le résultat.",
+    [
+     [
+      "Que renvoie « SELECT * FROM eleves » ?",
+      [
+       "Tous les champs de tous les enregistrements",
+       "Seulement le premier nom",
+       "Le nombre de tables"
+      ],
+      0,
+      "* signifie tous les champs."
+     ],
+     [
+      "WHERE sert à :",
+      [
+       "Filtrer les enregistrements",
+       "Supprimer la table",
+       "Nommer la base"
+      ],
+      0,
+      "Il pose une condition."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Base de données",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Dans une table « eleves(id, nom, age) », « nom » est :",
+     [
+      "Un champ",
+      "Une base",
+      "Un enregistrement"
+     ],
+     0,
+     "C'est une colonne."
+    ],
+    [
+     "Quelle requête affiche les noms triés ?",
+     [
+      "SELECT nom FROM eleves ORDER BY nom",
+      "DELETE nom",
+      "TRIER nom"
+     ],
+     0,
+     "ORDER BY trie."
+    ]
+   ],
+   [
+    "Écris une requête qui affiche le nom des élèves dont l'âge est supérieur à 15, puis explique chaque mot-clé.",
+    "SELECT nom FROM eleves WHERE age > 15 ; SELECT choisit les champs, FROM la table, WHERE la condition. Barème : requête (3), explication (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le langage HTML : structure d'une page",
+  "d": "Balises de base et structure d'une page web.",
+  "lessons": [
+   [
+    "Structure d'une page",
+    "Une page HTML contient <html>, <head> avec <title>, et <body> pour le contenu visible. Les titres utilisent <h1> à <h6>, les paragraphes <p>.",
+    [
+     [
+      "Le contenu visible d'une page se place dans :",
+      [
+       "<body>",
+       "<head>",
+       "<title>"
+      ],
+      0,
+      "body contient la page affichée."
+     ],
+     [
+      "La balise de titre principal est :",
+      [
+       "<h1>",
+       "<p>",
+       "<li>"
+      ],
+      0,
+      "h1 est le titre le plus important."
+     ]
+    ]
+   ],
+   [
+    "Liens, images et listes",
+    "Un lien : <a href=\"page.html\">texte</a>. Une image : <img src=\"photo.jpg\" alt=\"description\">. Une liste à puces : <ul><li>élément</li></ul>.",
+    [
+     [
+      "L'attribut qui donne l'adresse d'un lien est :",
+      [
+       "href",
+       "src",
+       "alt"
+      ],
+      0,
+      "href = destination."
+     ],
+     [
+      "L'attribut « alt » d'une image :",
+      [
+       "Décrit l'image en texte",
+       "Donne sa taille",
+       "La supprime"
+      ],
+      0,
+      "Utile pour l'accessibilité."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "HTML",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Quelle balise crée un paragraphe ?",
+     [
+      "<p>",
+      "<a>",
+      "<img>"
+     ],
+     0,
+     "p = paragraph."
+    ],
+    [
+     "Une liste à puces utilise :",
+     [
+      "<ul> et <li>",
+      "<h1> et <p>",
+      "<img> et <a>"
+     ],
+     0,
+     "ul contient des li."
+    ]
+   ],
+   [
+    "Écris le code HTML d'une page avec un titre « Mon école », un paragraphe et un lien vers « cours.html ».",
+    "<html><head><title>Mon école</title></head><body><h1>Mon école</h1><p>Bienvenue.</p><a href=\"cours.html\">Cours</a></body></html>. Barème : structure (2), titre et paragraphe (2), lien (2)."
+   ]
+  ]
+ },
+ {
+  "s": "arabic",
+  "l": "s2",
+  "g": "ar",
+  "t": "الطباق والجناس",
+  "d": "المحسنات البديعية: الطباق والجناس.",
+  "lessons": [
+   [
+    "الطباق",
+    "الطباق هو الجمع في الكلام بين الكلمة وضدها، مثل: «الجهل يهدم والعلم يبني»، فيهدم ويبني ضدان. ويفيد توضيح المعنى بإبراز التضاد.",
+    [
+     [
+      "الطباق هو الجمع بين:",
+      [
+       "كلمتين متضادتين",
+       "كلمتين متشابهتين لفظًا",
+       "جملتين متماثلتين"
+      ],
+      0,
+      "هذا تعريفه."
+     ],
+     [
+      "في «الليل والنهار» نجد:",
+      [
+       "طباقًا",
+       "جناسًا",
+       "استعارة"
+      ],
+      0,
+      "ضدان."
+     ]
+    ]
+   ],
+   [
+    "الجناس",
+    "الجناس تشابه لفظين في النطق مع اختلاف المعنى، كقوله تعالى: «وَيَوْمَ تَقُومُ السَّاعَةُ يُقْسِمُ الْمُجْرِمُونَ مَا لَبِثُوا غَيْرَ سَاعَةٍ»، فالساعة الأولى القيامة والثانية مدة من الزمن.",
+    [
+     [
+      "الجناس يكون بين لفظين:",
+      [
+       "متشابهين نطقًا ومختلفين معنى",
+       "متضادين",
+       "متحدين معنى"
+      ],
+      0,
+      "هذا هو الجناس."
+     ],
+     [
+      "الغرض من الجناس:",
+      [
+       "إحداث إيقاع موسيقي ولفت الانتباه",
+       "توضيح الأعداد",
+       "الحذف"
+      ],
+      0,
+      "هو محسّن لفظي."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "المحسنات",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "«يحيي ويميت» يتضمن:",
+     [
+      "طباقًا",
+      "جناسًا تامًّا",
+      "تشبيهًا"
+     ],
+     0,
+     "يحيي ويميت ضدان."
+    ],
+    [
+     "المحسّنات البديعية تُستعمل في الكلام من أجل:",
+     [
+      "تزيينه وتقوية أثره",
+      "حذف المعنى",
+      "إخفاء الفكرة"
+     ],
+     0,
+     "لها غرض جمالي."
+    ]
+   ],
+   [
+    "استخرج الطباق من الجملة: «في الصيف حرّ وفي الشتاء برد»، ثم اشرح فائدته.",
+    "الطباق: الصيف والشتاء، وحرّ وبرد. فائدته إبراز التضاد وتوضيح المعنى. التنقيط: الاستخراج (3)، الفائدة (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les figures de style : comparaison et métaphore",
+  "d": "Reconnaître et distinguer comparaison, métaphore et personnification.",
+  "lessons": [
+   [
+    "Comparaison et métaphore",
+    "La comparaison rapproche deux éléments avec un outil de comparaison (comme, tel, pareil à) : « Il est fort comme un lion. » La métaphore rapproche sans outil : « Cet homme est un lion. »",
+    [
+     [
+      "« Elle est belle comme une fleur » est :",
+      [
+       "Une comparaison",
+       "Une métaphore",
+       "Une antithèse"
+      ],
+      0,
+      "On trouve « comme »."
+     ],
+     [
+      "« Cet enfant est un soleil » est :",
+      [
+       "Une métaphore",
+       "Une comparaison",
+       "Une hyperbole"
+      ],
+      0,
+      "Pas d'outil de comparaison."
+     ]
+    ]
+   ],
+   [
+    "Autres figures",
+    "La personnification donne des traits humains à une chose : « La mer murmure. » L'hyperbole exagère : « Je meurs de faim. » L'antithèse oppose deux idées : « Tu ris, je pleure. »",
+    [
+     [
+      "« Le vent hurle » est :",
+      [
+       "Une personnification",
+       "Une antithèse",
+       "Une comparaison"
+      ],
+      0,
+      "Le vent agit comme un être vivant."
+     ],
+     [
+      "« Un bruit assourdissant de mille tonnerres » relève de :",
+      [
+       "L'hyperbole",
+       "La litote",
+       "L'antithèse"
+      ],
+      0,
+      "Il y a exagération."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Figures de style",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Il est rapide comme l'éclair » est :",
+     [
+      "Une comparaison",
+      "Une métaphore",
+      "Une personnification"
+     ],
+     0,
+     "« comme » est un outil de comparaison."
+    ],
+    [
+     "« Il fait nuit en plein jour » contient :",
+     [
+      "Une antithèse",
+      "Une comparaison",
+      "Une personnification"
+     ],
+     0,
+     "Deux idées opposées."
+    ]
+   ],
+   [
+    "Identifie la figure de style et justifie : (1) « La lune sourit. » (2) « Il pleut des cordes. »",
+    "(1) Personnification : la lune sourit comme une personne. (2) Hyperbole ou métaphore : l'expression exagère l'intensité de la pluie. Barème : 3 points par réponse justifiée."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Le principe d'inertie",
+  "d": "Forces qui se compensent et mouvement rectiligne uniforme.",
+  "lessons": [
+   [
+    "Énoncé",
+    "Principe d'inertie : si les forces appliquées à un solide se compensent, son centre d'inertie est au repos ou animé d'un mouvement rectiligne uniforme (MRU). Réciproquement, un solide au repos ou en MRU est soumis à des forces qui se compensent.",
+    [
+     [
+      "Si les forces se compensent, le solide est :",
+      [
+       "Au repos ou en MRU",
+       "Toujours accéléré",
+       "En mouvement circulaire"
+      ],
+      0,
+      "C'est le principe d'inertie."
+     ],
+     [
+      "Un solide en MRU est soumis à :",
+      [
+       "Des forces qui se compensent",
+       "Une force résultante non nulle",
+       "Aucune masse"
+      ],
+      0,
+      "La réciproque est vraie."
+     ]
+    ]
+   ],
+   [
+    "Exemples",
+    "Une voiture roulant à vitesse constante sur une route droite : la force motrice compense les frottements. Un livre posé sur une table : le poids est compensé par la réaction du support.",
+    [
+     [
+      "Un livre posé sur une table est immobile car :",
+      [
+       "Son poids est compensé par la réaction du support",
+       "Il n'a pas de poids",
+       "La table l'attire"
+      ],
+      0,
+      "Deux forces opposées de même valeur."
+     ],
+     [
+      "Une voiture roule à vitesse constante en ligne droite : la somme des forces est :",
+      [
+       "Nulle",
+       "Dirigée vers l'avant",
+       "Dirigée vers le bas"
+      ],
+      0,
+      "Mouvement rectiligne uniforme."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Inertie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un cycliste freine : sa vitesse diminue. Les forces :",
+     [
+      "Ne se compensent pas",
+      "Se compensent",
+      "Sont nulles"
+     ],
+     0,
+     "La vitesse change."
+    ],
+    [
+     "Un solide pseudo-isolé est :",
+     [
+      "Soumis à des forces qui se compensent",
+      "Toujours en chute",
+      "Sans masse"
+     ],
+     0,
+     "La somme des forces est nulle."
+    ]
+   ],
+   [
+    "Un parachutiste descend à vitesse constante. Que peut-on dire des forces ? Justifie.",
+    "Sa vitesse est constante en ligne droite : le mouvement est rectiligne uniforme, donc son poids est compensé par les forces de frottement de l'air. Barème : principe cité (3), conclusion (3)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s2",
+  "g": "fr",
+  "t": "La régulation de la glycémie",
+  "d": "Rôle de l'insuline et du glucagon.",
+  "lessons": [
+   [
+    "La glycémie",
+    "La glycémie est le taux de glucose dans le sang. Elle reste proche de 1 g/L grâce à une régulation. Après un repas, elle augmente ; entre les repas, elle diminue.",
+    [
+     [
+      "La glycémie normale est proche de :",
+      [
+       "1 g/L",
+       "10 g/L",
+       "0,01 g/L"
+      ],
+      0,
+      "Valeur de référence."
+     ],
+     [
+      "La glycémie mesure :",
+      [
+       "Le taux de glucose dans le sang",
+       "Le taux d'oxygène",
+       "La tension artérielle"
+      ],
+      0,
+      "Gly- = sucre."
+     ]
+    ]
+   ],
+   [
+    "Insuline et glucagon",
+    "Le pancréas sécrète l'insuline, hormone hypoglycémiante qui fait baisser la glycémie en favorisant le stockage du glucose, et le glucagon, hormone hyperglycémiante qui la fait remonter. Le diabète de type 1 résulte d'un manque d'insuline.",
+    [
+     [
+      "L'insuline :",
+      [
+       "Fait baisser la glycémie",
+       "Fait monter la glycémie",
+       "N'agit pas sur le glucose"
+      ],
+      0,
+      "Elle est hypoglycémiante."
+     ],
+     [
+      "Le diabète de type 1 est dû à :",
+      [
+       "Un manque d'insuline",
+       "Un excès de glucagon seulement",
+       "Un manque d'eau"
+      ],
+      0,
+      "Le pancréas produit trop peu d'insuline."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Glycémie",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Après un repas riche en sucre, le pancréas sécrète surtout :",
+     [
+      "De l'insuline",
+      "Du glucagon",
+      "De l'adrénaline"
+     ],
+     0,
+     "Pour faire baisser la glycémie."
+    ],
+    [
+     "Le glucagon est une hormone :",
+     [
+      "Hyperglycémiante",
+      "Hypoglycémiante",
+      "Digestive"
+     ],
+     0,
+     "Elle fait monter la glycémie."
+    ]
+   ],
+   [
+    "Explique comment l'organisme ramène la glycémie à la normale après un repas.",
+    "La glycémie augmente, le pancréas libère de l'insuline qui favorise le stockage du glucose (foie, muscles) et la glycémie redescend vers 1 g/L. Barème : détection (2), insuline (2), retour à la normale (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s2",
+  "g": "fr",
+  "t": "La communication professionnelle",
+  "d": "Courrier, courriel et téléphone en entreprise.",
+  "lessons": [
+   [
+    "Les canaux",
+    "L'entreprise communique par courrier, courriel, téléphone ou en face à face. Le choix dépend de l'urgence, du besoin de trace écrite et du destinataire. Un écrit garde une preuve, un appel est rapide.",
+    [
+     [
+      "Pour conserver une preuve, on choisit :",
+      [
+       "Un écrit",
+       "Un appel seulement",
+       "Un message oral non noté"
+      ],
+      0,
+      "L'écrit se conserve."
+     ],
+     [
+      "Un appel téléphonique est adapté pour :",
+      [
+       "Une demande urgente",
+       "Un contrat à signer",
+       "Une preuve juridique"
+      ],
+      0,
+      "Il est rapide."
+     ]
+    ]
+   ],
+   [
+    "Structure d'un courrier",
+    "Un courrier professionnel contient : l'expéditeur, le destinataire, la date, l'objet, la formule d'appel (Madame, Monsieur), le corps du message, la formule de politesse et la signature.",
+    [
+     [
+      "L'objet d'un courrier :",
+      [
+       "Résume son sujet",
+       "Remplace la signature",
+       "Donne l'adresse de l'expéditeur"
+      ],
+      0,
+      "Il annonce le contenu."
+     ],
+     [
+      "La formule de politesse se place :",
+      [
+       "À la fin du message",
+       "Au début",
+       "Avant la date"
+      ],
+      0,
+      "Elle conclut le courrier."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Communication",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un courriel professionnel doit être :",
+     [
+      "Clair et poli",
+      "Familier et long",
+      "Sans objet"
+     ],
+     0,
+     "Ton adapté."
+    ],
+    [
+     "La date indique :",
+     [
+      "Le jour de rédaction",
+      "Le sujet",
+      "Le destinataire"
+     ],
+     0,
+     "Elle situe le courrier dans le temps."
+    ]
+   ],
+   [
+    "Cite quatre éléments d'un courrier professionnel et explique le rôle de l'objet.",
+    "Exemples : expéditeur, destinataire, date, objet, formule de politesse, signature. L'objet résume le sujet pour le lecteur. Barème : éléments (4), objet (2)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s2",
+  "g": "fr",
+  "t": "L'offre et la demande de services",
+  "d": "Facteurs qui influencent l'offre et la demande dans les services.",
+  "lessons": [
+   [
+    "La demande de services",
+    "La demande de services dépend du prix, du revenu des consommateurs, de leurs goûts et de la saison. La demande de séjours à la plage augmente en été.",
+    [
+     [
+      "Quand le prix d'un service augmente, la demande tend à :",
+      [
+       "Diminuer",
+       "Augmenter toujours",
+       "Rester infinie"
+      ],
+      0,
+      "Loi de la demande."
+     ],
+     [
+      "La demande d'hôtels en bord de mer est plus forte :",
+      [
+       "En été",
+       "En hiver",
+       "La nuit seulement"
+      ],
+      0,
+      "Saisonnalité."
+     ]
+    ]
+   ],
+   [
+    "L'offre et la qualité",
+    "L'offre dépend des coûts, de la capacité d'accueil et de la qualité proposée. Un service ne se stocke pas : une chambre d'hôtel vide une nuit est perdue. La qualité fidélise les clients.",
+    [
+     [
+      "Un service est :",
+      [
+       "Non stockable",
+       "Toujours stockable",
+       "Toujours gratuit"
+      ],
+      0,
+      "Il se consomme au moment de sa production."
+     ],
+     [
+      "La qualité du service permet de :",
+      [
+       "Fidéliser les clients",
+       "Réduire la demande",
+       "Supprimer la concurrence"
+      ],
+      0,
+      "Elle améliore la satisfaction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Services",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un hôtelier baisse les prix hors saison pour :",
+     [
+      "Stimuler la demande",
+      "Réduire la qualité",
+      "Fermer l'hôtel"
+     ],
+     0,
+     "Il attire plus de clients."
+    ],
+    [
+     "Le revenu des ménages augmente : la demande de services de loisirs :",
+     [
+      "Tend à augmenter",
+      "Tend à baisser",
+      "Devient nulle"
+     ],
+     0,
+     "Plus de pouvoir d'achat."
+    ]
+   ],
+   [
+    "Explique deux facteurs qui font varier la demande de services touristiques.",
+    "Le prix (si le prix baisse, la demande augmente) et la saison (plus de touristes en été). Barème : facteur et explication, 3 points chacun."
+   ]
+  ]
  }
 ]
