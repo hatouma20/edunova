@@ -66980,5 +66980,1188 @@
     "نظافة، ترتيب، عدم الكتابة على الجدران. التنقيط: عادة (2)."
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "b8",
+  "g": "ar",
+  "t": "القوى ذات الأس الصحيح الطبيعي",
+  "d": "حساب القوى وخصائصها.",
+  "lessons": [
+   [
+    "تعريف القوة",
+    "العدد ⁦a³⁩ يعني ⁦a × a × a⁩. مثلًا ⁦2³⁩ يساوي 8 و⁦10²⁩ يساوي 100. العدد الصغير المكتوب أعلى يسمى الأس.",
+    [
+     [
+      "⁦2³⁩ يساوي:",
+      [
+       "8",
+       "6",
+       "9"
+      ],
+      0,
+      "⁦2 × 2 × 2⁩."
+     ],
+     [
+      "⁦10²⁩ يساوي:",
+      [
+       "100",
+       "20",
+       "12"
+      ],
+      0,
+      "⁦10 × 10⁩."
+     ]
+    ]
+   ],
+   [
+    "خصائص",
+    "عند ضرب قوتين لهما نفس الأساس نجمع الأسين: ⁦a² × a³ = a⁵⁩. وعند القسمة نطرح الأسين. وأي عدد غير منعدم أسه صفر يساوي 1.",
+    [
+     [
+      "⁦3² × 3³⁩ يساوي:",
+      [
+       "⁦3⁵⁩",
+       "⁦3⁶⁩",
+       "⁦9⁵⁩"
+      ],
+      0,
+      "جمع الأسين."
+     ],
+     [
+      "⁦5⁰⁩ يساوي:",
+      [
+       "1",
+       "0",
+       "5"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "القوى",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "⁦2⁴⁩ يساوي:",
+     [
+      "16",
+      "8",
+      "24"
+     ],
+     0,
+     "⁦2 × 2 × 2 × 2⁩."
+    ],
+    [
+     "⁦10³⁩ يساوي:",
+     [
+      "1000",
+      "30",
+      "100"
+     ],
+     0,
+     "ثلاثة أصفار."
+    ]
+   ],
+   [
+    "احسب ⁦2³ × 2²⁩ و⁦3³⁩ واكتب الخطوات.",
+    "⁦2⁵⁩ يساوي 32 و⁦3³⁩ يساوي 27. التنقيط: كل حساب (3)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "b8",
+  "g": "ar",
+  "t": "انتقال الحرارة: التوصيل والحمل والإشعاع",
+  "d": "طرق انتقال الحرارة.",
+  "lessons": [
+   [
+    "التوصيل والحمل",
+    "ينتقل التسخين في المعادن بالتوصيل، وفي السوائل والغازات بالحمل حيث يصعد الدافئ ويهبط البارد. لهذا نضع المدفأة منخفضة والمكيف مرتفعًا.",
+    [
+     [
+      "انتقال الحرارة في المعدن:",
+      [
+       "توصيل",
+       "حمل",
+       "إشعاع"
+      ],
+      0,
+      "نوع."
+     ],
+     [
+      "في السوائل:",
+      [
+       "حمل",
+       "توصيل فقط",
+       "لا ينتقل"
+      ],
+      0,
+      "نوع."
+     ]
+    ]
+   ],
+   [
+    "الإشعاع",
+    "الإشعاع انتقال للحرارة دون وسط، كحرارة الشمس التي تصلنا عبر الفراغ. الأسطح الداكنة تمتص الإشعاع أكثر من الفاتحة.",
+    [
+     [
+      "حرارة الشمس تصلنا بـ:",
+      [
+       "الإشعاع",
+       "التوصيل",
+       "الحمل"
+      ],
+      0,
+      "فراغ."
+     ],
+     [
+      "الأسطح الداكنة:",
+      [
+       "تمتص أكثر",
+       "تعكس كل شيء",
+       "لا تتأثر"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "عازل حراري جيد:",
+     [
+      "الصوف",
+      "النحاس",
+      "الحديد"
+     ],
+     0,
+     "عازل."
+    ],
+    [
+     "نلبس في الصيف ألوانًا:",
+     [
+      "فاتحة",
+      "داكنة",
+      "سوداء"
+     ],
+     0,
+     "امتصاص."
+    ]
+   ],
+   [
+    "اشرح لماذا يسخن الماء كله في القدر عند التسخين من الأسفل.",
+    "ماء ساخن يصعد وبارد يهبط (تيارات الحمل). التنقيط: الفكرة (3)، المصطلح (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s1",
+  "g": "fr",
+  "t": "Les registres littéraires",
+  "d": "Reconnaître le comique, le tragique, le lyrique et le pathétique.",
+  "lessons": [
+   [
+    "Les registres",
+    "Le registre est le ton d'un texte. Comique : il fait rire. Tragique : le destin écrase le héros. Lyrique : il exprime des sentiments personnels. Pathétique : il suscite la pitié. Épique : il célèbre des exploits.",
+    [
+     [
+      "Un texte qui fait rire est :",
+      [
+       "comique",
+       "tragique",
+       "épique"
+      ],
+      0,
+      "registre."
+     ],
+     [
+      "Un poème d'amour est :",
+      [
+       "lyrique",
+       "comique",
+       "pathétique"
+      ],
+      0,
+      "sentiments."
+     ]
+    ]
+   ],
+   [
+    "Repérer le registre",
+    "On cherche le lexique (joie, mort, héros), les figures de style (hyperbole, exclamation), le rythme et les procédés. Un même texte peut mêler plusieurs registres.",
+    [
+     [
+      "Des exclamations nombreuses indiquent souvent :",
+      [
+       "une émotion forte",
+       "un texte neutre",
+       "un résumé"
+      ],
+      0,
+      "indice."
+     ],
+     [
+      "Un registre épique utilise :",
+      [
+       "l'hyperbole",
+       "la litote seulement",
+       "le silence"
+      ],
+      0,
+      "procédé."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le pathétique suscite :",
+     [
+      "la pitié",
+      "le rire",
+      "la peur du destin"
+     ],
+     0,
+     "effet."
+    ],
+    [
+     "Un registre est :",
+     [
+      "le ton d'un texte",
+      "la longueur",
+      "le titre"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "Indique le registre de : « Quelle douleur ! Il pleure seul sur la tombe de sa mère. » et justifie.",
+    "Pathétique : lexique de la douleur, exclamation. Barème : registre (2), justification (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s1",
+  "g": "en",
+  "t": "Present perfect and past simple",
+  "d": "Choose the right tense.",
+  "lessons": [
+   [
+    "Present perfect",
+    "We use the present perfect for experiences and recent results: I have visited Rome. She has lost her keys. Form: have/has + past participle. Time words: ever, never, already, yet, just.",
+    [
+     [
+      "I ... never been to Spain.",
+      [
+       "have",
+       "has",
+       "had been"
+      ],
+      0,
+      "have + participle."
+     ],
+     [
+      "Time word often used:",
+      [
+       "already",
+       "yesterday",
+       "last year"
+      ],
+      0,
+      "present perfect."
+     ]
+    ]
+   ],
+   [
+    "Past simple",
+    "We use the past simple for finished actions at a definite time: I visited Rome in 2019. He lost his keys yesterday. Time words: yesterday, last week, ago.",
+    [
+     [
+      "I ... to Paris last year.",
+      [
+       "went",
+       "have gone",
+       "go"
+      ],
+      0,
+      "finished time."
+     ],
+     [
+      "\"Two days ago\" goes with:",
+      [
+       "past simple",
+       "present perfect",
+       "future"
+      ],
+      0,
+      "definite time."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "She ... her homework already.",
+     [
+      "has done",
+      "did",
+      "does"
+     ],
+     0,
+     "already."
+    ],
+    [
+     "We ... the film last night.",
+     [
+      "watched",
+      "have watched",
+      "watch"
+     ],
+     0,
+     "finished time."
+    ]
+   ],
+   [
+    "Write two sentences with the present perfect and two with the past simple about your life.",
+    "Correct tenses and time words. Marking: each sentence (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s2",
+  "g": "fr",
+  "t": "Les forces et le principe d'inertie",
+  "d": "Représenter des forces et appliquer l'inertie.",
+  "lessons": [
+   [
+    "Les forces",
+    "Une force se représente par un vecteur : point d'application, direction, sens, intensité (en newtons). Exemples : le poids P = m g (verticale, vers le bas), la réaction du support, les frottements.",
+    [
+     [
+      "Une force se mesure en :",
+      [
+       "newtons",
+       "joules",
+       "watts"
+      ],
+      0,
+      "unité."
+     ],
+     [
+      "Le poids d'un objet de 2 kg (g = 10) :",
+      [
+       "20 N",
+       "2 N",
+       "12 N"
+      ],
+      0,
+      "⁦m g⁩."
+     ]
+    ]
+   ],
+   [
+    "Principe d'inertie",
+    "Si les forces appliquées à un solide se compensent, il est au repos ou en mouvement rectiligne uniforme. Si elles ne se compensent pas, son mouvement change.",
+    [
+     [
+      "Forces qui se compensent :",
+      [
+       "repos ou MRU",
+       "accélération",
+       "chute"
+      ],
+      0,
+      "inertie."
+     ],
+     [
+      "Un objet immobile sur une table :",
+      [
+       "poids et réaction se compensent",
+       "n'a pas de poids",
+       "est en chute"
+      ],
+      0,
+      "équilibre."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le poids est dirigé :",
+     [
+      "vers le bas",
+      "vers le haut",
+      "horizontalement"
+     ],
+     0,
+     "verticale."
+    ],
+    [
+     "L'intensité d'une force :",
+     [
+      "se mesure au dynamomètre",
+      "au thermomètre",
+      "à la balance de cuisine"
+     ],
+     0,
+     "instrument."
+    ]
+   ],
+   [
+    "Un livre de 0,5 kg est posé sur une table (g = 10). Calcule son poids et donne la réaction du support.",
+    "P = 5 N ; réaction 5 N vers le haut. Barème : poids (3), réaction (3)."
+   ]
+  ]
+ },
+ {
+  "s": "computer_science",
+  "l": "s2",
+  "g": "fr",
+  "t": "Python : les boucles et les listes",
+  "d": "Répéter des instructions et manipuler des listes.",
+  "lessons": [
+   [
+    "Les boucles",
+    "La boucle for répète un nombre connu de fois : for i in range(5): print(i). La boucle while répète tant qu'une condition est vraie : while n > 0: n = n − 1.",
+    [
+     [
+      "range(3) donne :",
+      [
+       "0, 1, 2",
+       "1, 2, 3",
+       "3 seulement"
+      ],
+      0,
+      "départ à 0."
+     ],
+     [
+      "while s'arrête quand :",
+      [
+       "la condition est fausse",
+       "l'ordinateur chauffe",
+       "jamais"
+      ],
+      0,
+      "condition."
+     ]
+    ]
+   ],
+   [
+    "Les listes",
+    "Une liste contient plusieurs valeurs : notes = [12, 15, 9]. On accède à un élément par son indice (notes[0] vaut 12). On parcourt une liste avec for.",
+    [
+     [
+      "notes[1] vaut :",
+      [
+       "15",
+       "12",
+       "9"
+      ],
+      0,
+      "indice 1."
+     ],
+     [
+      "Pour parcourir une liste on utilise :",
+      [
+       "for",
+       "if seulement",
+       "def"
+      ],
+      0,
+      "boucle."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "len(notes) donne :",
+     [
+      "le nombre d'éléments",
+      "la somme",
+      "le maximum"
+     ],
+     0,
+     "longueur."
+    ],
+    [
+     "Le premier indice est :",
+     [
+      "0",
+      "1",
+      "−1"
+     ],
+     0,
+     "convention."
+    ]
+   ],
+   [
+    "Écris en Python une boucle qui affiche les carrés des nombres de 1 à 5.",
+    "for i in range(1, 6): print(i * i). Barème : range (2), print (2), indentation (2)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les limites et la continuité d'une fonction",
+  "d": "Calculer des limites simples et interpréter la continuité.",
+  "lessons": [
+   [
+    "Limites usuelles",
+    "En +∞, 1/x tend vers 0 ; x² tend vers +∞. Pour un polynôme, la limite en l'infini est celle de son terme de plus haut degré. Si la limite d'un quotient donne une forme indéterminée, on factorise.",
+    [
+     [
+      "Limite de 1/x en +∞ :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "usuelle."
+     ],
+     [
+      "Limite de 3x² − x en +∞ :",
+      [
+       "+∞",
+       "0",
+       "−∞"
+      ],
+      0,
+      "terme dominant."
+     ]
+    ]
+   ],
+   [
+    "Continuité",
+    "Une fonction est continue en a si sa limite en a est f(a). Les polynômes, la racine carrée et la valeur absolue sont continus sur leur ensemble de définition. Le théorème des valeurs intermédiaires garantit une solution de f(x) = 0 si f change de signe sur un intervalle.",
+    [
+     [
+      "Un polynôme est :",
+      [
+       "continu sur ℝ",
+       "discontinu partout",
+       "défini en un point"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "f continue, f(0) < 0 et f(1) > 0 donne :",
+      [
+       "une solution dans [0 ; 1]",
+       "aucune solution",
+       "deux solutions exactement"
+      ],
+      0,
+      "TVI."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Limite en 0 de x² + 1 :",
+     [
+      "1",
+      "0",
+      "+∞"
+     ],
+     0,
+     "substitution."
+    ],
+    [
+     "Limite de 1/x² en +∞ :",
+     [
+      "0",
+      "+∞",
+      "1"
+     ],
+     0,
+     "usuelle."
+    ]
+   ],
+   [
+    "Calcule la limite en +∞ de (2x² + 1) ÷ (x² − 3).",
+    "On divise par x² : la limite vaut 2. Barème : méthode (3), résultat (3)."
+   ]
+  ]
+ },
+ {
+  "s": "french",
+  "l": "s3",
+  "g": "fr",
+  "t": "Écrire un article de presse argumenté",
+  "d": "Rédiger un article d'opinion.",
+  "lessons": [
+   [
+    "La structure",
+    "L'article d'opinion comprend un titre accrocheur, un chapeau, une introduction qui pose le problème, un développement organisé en arguments et une conclusion qui ouvre la réflexion.",
+    [
+     [
+      "Le chapeau est :",
+      [
+       "un court résumé",
+       "une photo",
+       "la conclusion"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Le titre doit être :",
+      [
+       "accrocheur",
+       "illisible",
+       "très long"
+      ],
+      0,
+      "qualité."
+     ]
+    ]
+   ],
+   [
+    "Le style",
+    "On emploie un ton clair, des exemples vérifiables, des connecteurs et des phrases variées. On cite des chiffres ou des témoignages pour appuyer les idées.",
+    [
+     [
+      "Pour appuyer une idée on cite :",
+      [
+       "des chiffres",
+       "des rumeurs",
+       "des blagues"
+      ],
+      0,
+      "preuve."
+     ],
+     [
+      "Un connecteur de conclusion :",
+      [
+       "en somme",
+       "d'abord",
+       "alors que"
+      ],
+      0,
+      "organisation."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'introduction :",
+     [
+      "pose le problème",
+      "résume tout",
+      "ne dit rien"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "Un article d'opinion :",
+     [
+      "défend un point de vue",
+      "raconte une histoire",
+      "décrit une recette"
+     ],
+     0,
+     "but."
+    ]
+   ],
+   [
+    "Rédige le titre, le chapeau et l'introduction d'un article sur l'usage du téléphone en classe.",
+    "Titre, chapeau de deux lignes, introduction posant la question. Barème : titre (1), chapeau (2), introduction (3)."
+   ]
+  ]
+ },
+ {
+  "s": "english",
+  "l": "s3",
+  "g": "en",
+  "t": "Writing a formal letter and an email",
+  "d": "Write formal messages with the right layout.",
+  "lessons": [
+   [
+    "Layout and phrases",
+    "A formal letter has your address, the date, the greeting (Dear Sir or Madam / Dear Mr Smith), the body, and the closing (Yours faithfully / Yours sincerely). Use polite phrases: I am writing to... I would be grateful if...",
+    [
+     [
+      "Greeting to a stranger:",
+      [
+       "Dear Sir or Madam",
+       "Hi mate",
+       "Hey"
+      ],
+      0,
+      "formal."
+     ],
+     [
+      "Closing after \"Dear Sir or Madam\":",
+      [
+       "Yours faithfully",
+       "Yours sincerely",
+       "Bye"
+      ],
+      0,
+      "convention."
+     ]
+    ]
+   ],
+   [
+    "Purpose and tone",
+    "State the reason clearly: I am writing to apply for the job / to complain about / to ask for information. Avoid contractions and slang. End with a polite request: I look forward to hearing from you.",
+    [
+     [
+      "Formal style avoids:",
+      [
+       "slang and contractions",
+       "polite words",
+       "full sentences"
+      ],
+      0,
+      "register."
+     ],
+     [
+      "A polite ending:",
+      [
+       "I look forward to hearing from you",
+       "Write me back now",
+       "See ya"
+      ],
+      0,
+      "formal."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Practice",
+   "Answer using the lesson.",
+   [
+    [
+     "\"I am writing to ...\" introduces:",
+     [
+      "the purpose",
+      "the date",
+      "the signature"
+     ],
+     0,
+     "function."
+    ],
+    [
+     "\"Yours sincerely\" is used with:",
+     [
+      "a name",
+      "no name",
+      "a slogan"
+     ],
+     0,
+     "convention."
+    ]
+   ],
+   [
+    "Write the opening and closing of a formal email asking about a summer English course.",
+    "Greeting, purpose, request, closing. Marking: layout (2), purpose (2), tone (2)."
+   ]
+  ]
+ },
+ {
+  "s": "philosophy",
+  "l": "s3",
+  "g": "ar",
+  "t": "الوعي والإدراك",
+  "d": "ما الوعي وكيف نفهم العالم؟",
+  "lessons": [
+   [
+    "الوعي",
+    "الوعي معرفة الإنسان بذاته وبما حوله. نقول وعى الشيء أي أدركه. يتميز به الإنسان بقدرته على التفكير في أفعاله ومراجعتها.",
+    [
+     [
+      "الوعي هو:",
+      [
+       "معرفة الذات والمحيط",
+       "النوم",
+       "الغفلة"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "يتميز الإنسان بـ:",
+      [
+       "مراجعة أفعاله",
+       "الحركة فقط",
+       "الأكل"
+      ],
+      0,
+      "خاصية."
+     ]
+    ]
+   ],
+   [
+    "الإدراك والحواس",
+    "الإدراك تنظيم المعلومات القادمة من الحواس لفهم الأشياء. الحواس قد تخدعنا كالسراب، فنحتاج إلى العقل لتصحيحها.",
+    [
+     [
+      "قد تخدعنا:",
+      [
+       "الحواس",
+       "الأعداد دائمًا",
+       "العقل في كل شيء"
+      ],
+      0,
+      "ملاحظة."
+     ],
+     [
+      "نصحح خطأ الحواس بـ:",
+      [
+       "العقل والتجربة",
+       "الصدفة",
+       "التخمين"
+      ],
+      0,
+      "تصحيح."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الإدراك:",
+     [
+      "تنظيم معلومات الحواس",
+      "نسيان",
+      "حلم"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "السراب مثال على:",
+     [
+      "خداع الحواس",
+      "دقة الحواس",
+      "الذاكرة"
+     ],
+     0,
+     "مثال."
+    ]
+   ],
+   [
+    "اشرح بمثال كيف يصحح العقل ما تخدعنا به الحواس.",
+    "عصا تبدو مكسورة في الماء ثم نتحقق بالتجربة. التنقيط: الفكرة (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "history_geography",
+  "l": "s3",
+  "g": "ar",
+  "t": "حركات التحرر في إفريقيا والعالم الثالث",
+  "d": "نهاية الاستعمار المباشر.",
+  "lessons": [
+   [
+    "التحرر",
+    "بعد الحرب العالمية الثانية تنامى الوعي الوطني في آسيا وإفريقيا. نالت دول كثيرة استقلالها بين الخمسينيات والستينيات، بعضها بالمفاوضات وبعضها بالكفاح المسلح.",
+    [
+     [
+      "أغلب الاستقلالات كانت في:",
+      [
+       "الخمسينيات والستينيات",
+       "القرن الثامن",
+       "القرن الحادي والعشرين"
+      ],
+      0,
+      "فترة."
+     ],
+     [
+      "من طرق التحرر:",
+      [
+       "المفاوضات والكفاح",
+       "الاستسلام",
+       "الهجرة فقط"
+      ],
+      0,
+      "طرق."
+     ]
+    ]
+   ],
+   [
+    "التحديات",
+    "واجهت الدول المستقلة تحديات: التبعية الاقتصادية والفقر والحدود الموروثة وضعف المؤسسات. ظهرت حركة عدم الانحياز لتفادي الصراع بين الكتلتين.",
+    [
+     [
+      "حركة عدم الانحياز:",
+      [
+       "تتجنب الانضمام لكتلة",
+       "تنحاز لكتلة واحدة",
+       "حلف عسكري"
+      ],
+      0,
+      "مفهوم."
+     ],
+     [
+      "من تحديات الاستقلال:",
+      [
+       "التبعية الاقتصادية",
+       "الأمن التام",
+       "الثراء الفوري"
+      ],
+      0,
+      "عائق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "بعد الاستقلال احتاجت الدول إلى:",
+     [
+      "بناء مؤسسات",
+      "إلغاء الدولة",
+      "الاستعمار"
+     ],
+     0,
+     "مهمة."
+    ],
+    [
+     "الكتلتان:",
+     [
+      "الغربية والشرقية",
+      "الشمالية والجنوبية",
+      "العربية والفارسية"
+     ],
+     0,
+     "حرب باردة."
+    ]
+   ],
+   [
+    "اذكر سببين لنجاح حركات التحرر وتحديين واجهتهما الدول المستقلة.",
+    "الوعي الوطني، إضعاف الاستعمار بعد الحرب؛ الفقر، التبعية. التنقيط: كل عنصر (1,5)."
+   ]
+  ]
+ },
+ {
+  "s": "life_sciences",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le neurone et le potentiel d'action",
+  "d": "Comprendre le message nerveux.",
+  "lessons": [
+   [
+    "Le neurone",
+    "Un neurone comprend un corps cellulaire, des dendrites qui reçoivent les messages et un axone qui les transmet. L'axone est parfois entouré de myéline qui accélère la conduction.",
+    [
+     [
+      "Les dendrites :",
+      [
+       "reçoivent le message",
+       "stockent l'ADN",
+       "fabriquent le sang"
+      ],
+      0,
+      "fonction."
+     ],
+     [
+      "L'axone :",
+      [
+       "transmet le message",
+       "digère",
+       "respire"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ],
+   [
+    "Le message nerveux",
+    "Un stimulus assez fort déclenche un potentiel d'action : une inversion brève et locale de la polarité de la membrane qui se propage le long de l'axone. Le message est codé par la fréquence des potentiels.",
+    [
+     [
+      "Un potentiel d'action est :",
+      [
+       "une inversion brève de polarité",
+       "une division cellulaire",
+       "une hormone"
+      ],
+      0,
+      "définition."
+     ],
+     [
+      "Le message est codé par :",
+      [
+       "la fréquence des potentiels",
+       "la couleur",
+       "la taille du neurone"
+      ],
+      0,
+      "codage."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "La myéline :",
+     [
+      "accélère la conduction",
+      "bloque tout",
+      "détruit l'axone"
+     ],
+     0,
+     "rôle."
+    ],
+    [
+     "Un stimulus trop faible :",
+     [
+      "ne déclenche pas de potentiel",
+      "déclenche toujours un potentiel",
+      "tue le neurone"
+     ],
+     0,
+     "seuil."
+    ]
+   ],
+   [
+    "Décris le trajet d'un message nerveux dans un neurone, des dendrites à l'extrémité de l'axone.",
+    "Réception, corps cellulaire, potentiel d'action le long de l'axone. Barème : étapes (4), vocabulaire (2)."
+   ]
+  ]
+ },
+ {
+  "s": "physics",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les ondes mécaniques progressives",
+  "d": "Célérité, période et longueur d'onde.",
+  "lessons": [
+   [
+    "Définition",
+    "Une onde mécanique progressive transporte de l'énergie sans transport de matière, dans un milieu matériel. Elle peut être transversale (corde) ou longitudinale (son). Elle se propage avec une célérité v.",
+    [
+     [
+      "Une onde transporte :",
+      [
+       "de l'énergie",
+       "de la matière",
+       "des électrons"
+      ],
+      0,
+      "propriété."
+     ],
+     [
+      "Le son est une onde :",
+      [
+       "longitudinale",
+       "transversale",
+       "électrique"
+      ],
+      0,
+      "type."
+     ]
+    ]
+   ],
+   [
+    "Grandeurs",
+    "La période T est la durée d'un motif, la fréquence f = 1/T en hertz (Hz), la longueur d'onde λ = v T. Si v = 340 m/s et f = 170 Hz alors λ = 2 m.",
+    [
+     [
+      "f = 1/T pour T = 0,01 s :",
+      [
+       "100 Hz",
+       "0,01 Hz",
+       "10 Hz"
+      ],
+      0,
+      "⁦1 ÷ 0,01⁩."
+     ],
+     [
+      "λ = v T : v = 340 m/s, T = 0,01 s :",
+      [
+       "3,4 m",
+       "34 m",
+       "0,34 m"
+      ],
+      0,
+      "⁦340 × 0,01⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "L'unité de la fréquence :",
+     [
+      "hertz",
+      "mètre",
+      "seconde"
+     ],
+     0,
+     "SI."
+    ],
+    [
+     "Une onde a besoin d'un milieu s'il est :",
+     [
+      "mécanique",
+      "lumineux",
+      "radio"
+     ],
+     0,
+     "milieu matériel."
+    ]
+   ],
+   [
+    "Une onde de fréquence 50 Hz se propage à 10 m/s sur une corde. Calcule sa période et sa longueur d'onde.",
+    "T = 0,02 s ; λ = 0,2 m. Barème : T (3), λ (3)."
+   ]
+  ]
  }
 ]
