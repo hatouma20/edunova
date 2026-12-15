@@ -40,11 +40,20 @@ def test_the_teacher_dashboard_counts_courses_students_and_copies_to_grade(
     assert (before["courses_published"], before["students"], before["lessons"]) == (1, 1, 1)
     assert (before["assessments_open"], before["copies_to_grade"]) == (1, 0)
     assert after["copies_to_grade"] == 1
+    assert after["grading"] == [
+        {
+            "assessment_id": room.id,
+            "title": "Contrôle des fractions",
+            "course_title": after["top_courses"][0]["title"],
+            "copies": 1,
+        }
+    ]
     assert after["top_courses"][0]["students"] == 1
     student_id = room.teacher.get(f"{room.manage}/submissions").json()[0]["student_id"]
     url = f"{room.manage}/submissions/{student_id}/grade"
     assert room.teacher.post(url, json={"points": {"1": 2}}).status_code == 200
-    assert room.teacher.get("/api/v1/dashboard/teacher").json()["copies_to_grade"] == 0
+    done = room.teacher.get("/api/v1/dashboard/teacher").json()
+    assert done["copies_to_grade"] == 0 and done["grading"] == []
 
 
 def test_a_teacher_only_sees_their_own_figures(signup: Signup, admin: TestClient) -> None:

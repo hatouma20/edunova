@@ -37,6 +37,13 @@ class CourseLine(BaseModel):
     students: int
 
 
+class GradingLine(BaseModel):
+    assessment_id: uuid.UUID
+    title: str
+    course_title: str
+    copies: int
+
+
 class TeacherDashboard(BaseModel):
     profile_status: str | None
     courses_published: int
@@ -52,6 +59,7 @@ class TeacherDashboard(BaseModel):
     reviews: int
     next_sessions: list[BookingOut]
     top_courses: list[CourseLine]
+    grading: list[GradingLine]
 
 
 class RecentUser(BaseModel):
@@ -109,12 +117,33 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
 
     to_grade = 0
     open_assessments = 0
-    for assessment in db.scalars(select(Assessment).where(Assessment.course_id.in_(my_courses))):
+    queue: list[GradingLine] = []
+    rows_a = db.execute(
+        select(Assessment, Course.title)
+        .join(Course, Course.id == Assessment.course_id)
+        .where(Assessment.course_id.in_(my_courses))
+        .order_by(Assessment.due_at)
+    ).all()
+    for assessment, course_title in rows_a:
         if assessment.status == "published" and assessment.due_at > now:
             open_assessments += 1
-        for copy in db.scalars(select(Submission).where(Submission.assessment_id == assessment.id)):
-            if copy.submitted_at is not None and assessments.mark_of(assessment, copy) is None:
-                to_grade += 1
+        waiting = sum(
+            1
+            for copy in db.scalars(
+                select(Submission).where(Submission.assessment_id == assessment.id)
+            )
+            if copy.submitted_at is not None and assessments.mark_of(assessment, copy) is None
+        )
+        to_grade += waiting
+        if waiting:
+            queue.append(
+                GradingLine(
+                    assessment_id=assessment.id,
+                    title=assessment.title,
+                    course_title=course_title,
+                    copies=waiting,
+                )
+            )
 
     ratings = db.execute(
         select(func.avg(Review.rating), func.count())
@@ -149,6 +178,7 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
         rating=round(float(ratings[0]), 1) if ratings[0] is not None else None,
         reviews=ratings[1],
         next_sessions=upcoming[:4],
+        grading=queue[:5],
         top_courses=[
             CourseLine(
                 id=course.id,

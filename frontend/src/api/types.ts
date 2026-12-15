@@ -198,6 +198,13 @@ export interface TeacherCourseLine {
   students: number
 }
 
+export interface GradingLine {
+  assessment_id: string
+  title: string
+  course_title: string
+  copies: number
+}
+
 export interface TeacherDashboard {
   profile_status: 'pending' | 'approved' | 'rejected' | null
   courses_published: number
@@ -213,6 +220,7 @@ export interface TeacherDashboard {
   reviews: number
   next_sessions: Booking[]
   top_courses: TeacherCourseLine[]
+  grading: GradingLine[]
 }
 
 export interface AdminDashboard {

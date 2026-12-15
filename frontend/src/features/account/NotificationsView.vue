@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
+import AppIcon from '../../components/AppIcon.vue'
+import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useFormat, useLoad } from '../../lib/use'
 
@@ -24,10 +26,13 @@ const message = (n: Notification) =>
 </script>
 
 <template>
-  <h1 class="title">{{ t('nav.notifications') }}</h1>
+  <PageHeader :title="t('nav.notifications')" />
   <StateBlock :loading="loading" :error="error" :empty="!data?.length" :empty-text="t('notifications.empty')">
     <ul class="flex flex-col gap-2">
-      <li v-for="item in data" :key="item.id" class="card" :class="{ 'bg-brand-50': !item.read }">{{ message(item) }}</li>
+      <li v-for="item in data" :key="item.id" class="card flex items-start gap-3 p-4" :class="{ 'border-brand-300 bg-brand-50': !item.read }">
+        <span class="grid size-9 shrink-0 place-items-center rounded-xl bg-white text-brand-700 shadow-sm"><AppIcon name="bell" class="size-5" /></span>
+        <p class="pt-1" dir="auto">{{ message(item) }}</p>
+      </li>
     </ul>
   </StateBlock>
 </template>
