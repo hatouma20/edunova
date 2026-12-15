@@ -77387,5 +77387,1370 @@
     "Montre l'intérieur ; hachures et plan de coupe en trait mixte fin. Barème : usage (3), reconnaissance (3)."
    ]
   ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "المجتمع المدني والعمل الجمعياتي",
+  "d": "دور الجمعيات في الحياة العامة.",
+  "lessons": [
+   [
+    "الجمعيات",
+    "الجمعية تنظيم مدني تطوعي يجمع أشخاصًا حول هدف مشترك لا يستهدف الربح. من مجالاتها: البيئة والثقافة والتضامن والدفاع عن الحقوق. تنظمها قوانين تضمن حرية التأسيس.",
+    [
+     [
+      "الجمعية تنظيم:",
+      [
+       "تطوعي لا يستهدف الربح",
+       "تجاري فقط",
+       "حكومي فقط"
+      ],
+      0,
+      "تعريف."
+     ],
+     [
+      "من مجالاتها:",
+      [
+       "البيئة والثقافة",
+       "الأرباح التجارية",
+       "الجباية"
+      ],
+      0,
+      "نشاط."
+     ]
+    ]
+   ],
+   [
+    "دورها",
+    "تراقب الجمعيات السياسات العمومية وتقدم خدمات وتنشر الوعي وتشرك الشباب. وتحتاج إلى الشفافية في التمويل والحوكمة حتى تحافظ على ثقة الناس.",
+    [
+     [
+      "تحافظ الجمعية على الثقة بـ:",
+      [
+       "الشفافية",
+       "الغموض",
+       "السرية التامة"
+      ],
+      0,
+      "شرط."
+     ],
+     [
+      "من أدوارها:",
+      [
+       "نشر الوعي",
+       "إغلاق المدارس",
+       "رفع الأسعار"
+      ],
+      0,
+      "دور."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التطوع يعني:",
+     [
+      "العمل دون مقابل",
+      "العمل بأجر",
+      "الإكراه"
+     ],
+     0,
+     "تعريف."
+    ],
+    [
+     "المجتمع المدني يعزز:",
+     [
+      "المشاركة",
+      "العزلة",
+      "الاستبداد"
+     ],
+     0,
+     "أثر."
+    ]
+   ],
+   [
+    "اقترح تأسيس جمعية في مدرستك: هدفها وثلاثة أنشطتها.",
+    "هدف واضح وثلاثة أنشطة مناسبة. التنقيط: الهدف (2)، الأنشطة (4)."
+   ]
+  ]
+ },
+ {
+  "s": "economics",
+  "l": "s3",
+  "g": "fr",
+  "t": "L'offre, la demande et la formation des prix",
+  "d": "Comprendre l'équilibre du marché.",
+  "lessons": [
+   [
+    "Offre et demande",
+    "La demande diminue quand le prix augmente ; l'offre augmente quand le prix augmente. Le prix d'équilibre est celui pour lequel l'offre égale la demande.",
+    [
+     [
+      "Si le prix monte, la demande :",
+      [
+       "diminue",
+       "augmente",
+       "reste égale"
+      ],
+      0,
+      "loi."
+     ],
+     [
+      "À l'équilibre :",
+      [
+       "offre = demande",
+       "offre > demande",
+       "demande = 0"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Déséquilibres",
+    "Si le prix est supérieur à l'équilibre, l'offre dépasse la demande (excédent) et le prix baisse. S'il est inférieur, la demande dépasse l'offre (pénurie) et le prix monte.",
+    [
+     [
+      "Excédent d'offre :",
+      [
+       "le prix baisse",
+       "le prix monte",
+       "la demande disparaît"
+      ],
+      0,
+      "ajustement."
+     ],
+     [
+      "Pénurie :",
+      [
+       "le prix monte",
+       "le prix baisse",
+       "l'offre double"
+      ],
+      0,
+      "ajustement."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Offre 100 et demande 120 :",
+     [
+      "pénurie",
+      "excédent",
+      "équilibre"
+     ],
+     0,
+     "⁦120 − 100⁩."
+    ],
+    [
+     "Un bien rare est généralement :",
+     [
+      "plus cher",
+      "gratuit",
+      "moins demandé"
+     ],
+     0,
+     "marché."
+    ]
+   ],
+   [
+    "Explique ce qui arrive au prix des tomates en cas de forte récolte.",
+    "Offre en hausse, excédent, baisse du prix. Barème : cause (2), mécanisme (2), conclusion (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s3",
+  "g": "fr",
+  "t": "Allemand : le temps libre et les loisirs",
+  "d": "Parler de ses loisirs.",
+  "lessons": [
+   [
+    "Les loisirs",
+    "Ich spiele Fußball (je joue au football). Ich lese gern (j'aime lire). Er hört Musik (il écoute de la musique). Wir gehen ins Kino (nous allons au cinéma). « gern » exprime qu'on aime faire quelque chose.",
+    [
+     [
+      "« Fußball » veut dire :",
+      [
+       "football",
+       "cinéma",
+       "musique"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« Ich lese gern » :",
+      [
+       "j'aime lire",
+       "je vais lire",
+       "je lis demain"
+      ],
+      0,
+      "gern."
+     ]
+    ]
+   ],
+   [
+    "Poser des questions",
+    "Was machst du in deiner Freizeit ? (Que fais-tu pendant ton temps libre ?) Ich schwimme und male. Hast du ein Hobby ? Ja, ich spiele Gitarre.",
+    [
+     [
+      "« Freizeit » :",
+      [
+       "temps libre",
+       "école",
+       "famille"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« Hast du ein Hobby ? » :",
+      [
+       "as-tu un loisir ?",
+       "où habites-tu ?",
+       "quel âge as-tu ?"
+      ],
+      0,
+      "question."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« Wir gehen ins Kino » :",
+     [
+      "nous allons au cinéma",
+      "nous mangeons",
+      "nous dormons"
+     ],
+     0,
+     "phrase."
+    ],
+    [
+     "« schwimmen » :",
+     [
+      "nager",
+      "danser",
+      "courir"
+     ],
+     0,
+     "verbe."
+    ]
+   ],
+   [
+    "Écris trois phrases en allemand sur tes loisirs.",
+    "Ex. : Ich spiele Fußball. Ich lese gern. Ich höre Musik. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s3",
+  "g": "ar",
+  "t": "العمل والكسب الحلال",
+  "d": "قيمة العمل وضوابط الكسب.",
+  "lessons": [
+   [
+    "قيمة العمل",
+    "حث الإسلام على العمل: «وقل اعملوا فسيرى الله عملكم». قال النبي ﷺ: «ما أكل أحد طعامًا قط خيرًا من أن يأكل من عمل يده». والعمل عبادة إذا أُتقن وصدقت النية.",
+    [
+     [
+      "العمل في الإسلام:",
+      [
+       "عبادة إذا أُتقن",
+       "عيب",
+       "اختياري بلا قيمة"
+      ],
+      0,
+      "مكانة."
+     ],
+     [
+      "خير الطعام:",
+      [
+       "من عمل اليد",
+       "من الاتكال",
+       "من الغش"
+      ],
+      0,
+      "حديث."
+     ]
+    ]
+   ],
+   [
+    "الكسب الحلال",
+    "يجب أن يكون الكسب حلالًا: بالصدق والأمانة، بلا غش ولا ربا ولا رشوة ولا احتكار. ويؤدي العامل حقوق الآخرين.",
+    [
+     [
+      "من الكسب المحرم:",
+      [
+       "الرشوة",
+       "التجارة الصادقة",
+       "الصناعة"
+      ],
+      0,
+      "حكم."
+     ],
+     [
+      "التاجر الأمين:",
+      [
+       "لا يغش",
+       "يحتكر",
+       "يرابي"
+      ],
+      0,
+      "خلق."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "إتقان العمل:",
+     [
+      "مطلوب",
+      "غير مهم",
+      "منهي عنه"
+     ],
+     0,
+     "قيمة."
+    ],
+    [
+     "الاحتكار:",
+     [
+      "محرم",
+      "مباح",
+      "واجب"
+     ],
+     0,
+     "حكم."
+    ]
+   ],
+   [
+    "اشرح لماذا يعد الإتقان في العمل عبادة.",
+    "لأنه امتثال لأمر الله بالإحسان ويفيد الناس. التنقيط: الفكرة (3)، الدليل (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s3",
+  "g": "fr",
+  "t": "Italien : le tempo libero et les hobby",
+  "d": "Parler de ses loisirs.",
+  "lessons": [
+   [
+    "Les loisirs",
+    "Mi piace giocare a calcio (j'aime jouer au football). Leggo libri (je lis des livres). Ascolto musica (j'écoute de la musique). Vado al cinema (je vais au cinéma).",
+    [
+     [
+      "« Mi piace » veut dire :",
+      [
+       "j'aime",
+       "je vais",
+       "je suis"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« la musica » :",
+      [
+       "la musique",
+       "le cinéma",
+       "le football"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Poser des questions",
+    "Che cosa fai nel tempo libero ? (Que fais-tu pendant ton temps libre ?) Suono la chitarra. Hai un hobby ? Sì, nuoto ogni giorno.",
+    [
+     [
+      "« il tempo libero » :",
+      [
+       "le temps libre",
+       "le travail",
+       "la ville"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« nuoto » :",
+      [
+       "je nage",
+       "je cours",
+       "je dors"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« ogni giorno » :",
+     [
+      "chaque jour",
+      "chaque nuit",
+      "jamais"
+     ],
+     0,
+     "expression."
+    ],
+    [
+     "« suono la chitarra » :",
+     [
+      "je joue de la guitare",
+      "je mange",
+      "je chante seulement"
+     ],
+     0,
+     "phrase."
+    ]
+   ],
+   [
+    "Écris trois phrases en italien sur tes loisirs.",
+    "Ex. : Mi piace il calcio. Leggo un libro. Ascolto musica. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "management",
+  "l": "s3",
+  "g": "fr",
+  "t": "Le financement de l'entreprise : sources et coûts",
+  "d": "Comparer capitaux propres et dettes.",
+  "lessons": [
+   [
+    "Sources de financement",
+    "Une entreprise se finance par capitaux propres (capital, réserves) ou par dettes (emprunts bancaires, crédit fournisseur). Les dettes coûtent des intérêts ; les capitaux propres donnent droit aux dividendes.",
+    [
+     [
+      "Les dettes coûtent :",
+      [
+       "des intérêts",
+       "des dividendes seulement",
+       "rien"
+      ],
+      0,
+      "coût."
+     ],
+     [
+      "Les capitaux propres comprennent :",
+      [
+       "le capital et les réserves",
+       "les emprunts",
+       "les factures"
+      ],
+      0,
+      "définition."
+     ]
+    ]
+   ],
+   [
+    "Choisir",
+    "On compare le coût, la durée, le risque et la perte éventuelle d'indépendance. Un emprunt à 8 % sur 10 000 coûte 800 d'intérêts par an. Un bon financement équilibre risque et coût.",
+    [
+     [
+      "Intérêts de 10 000 à 8 % par an :",
+      [
+       "800",
+       "80",
+       "8000"
+      ],
+      0,
+      "⁦10 000 × 0,08⁩."
+     ],
+     [
+      "Trop de dettes augmentent :",
+      [
+       "le risque",
+       "l'indépendance",
+       "la trésorerie sans limite"
+      ],
+      0,
+      "risque."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un apport des associés :",
+     [
+      "capital",
+      "emprunt",
+      "créance"
+     ],
+     0,
+     "nature."
+    ],
+    [
+     "Le crédit fournisseur est :",
+     [
+      "une dette à court terme",
+      "un capital",
+      "un bénéfice"
+     ],
+     0,
+     "nature."
+    ]
+   ],
+   [
+    "Une entreprise emprunte 20 000 dinars à 9 %. Calcule les intérêts annuels et dis si l'emprunt est risqué.",
+    "1 800 dinars par an ; dépend de la capacité de remboursement. Barème : calcul (3), analyse (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s3",
+  "g": "fr",
+  "t": "Espagnol : el tiempo libre y los pasatiempos",
+  "d": "Parler de ses loisirs.",
+  "lessons": [
+   [
+    "Les loisirs",
+    "Me gusta jugar al fútbol (j'aime jouer au football). Leo libros (je lis des livres). Escucho música (j'écoute de la musique). Voy al cine (je vais au cinéma).",
+    [
+     [
+      "« me gusta » :",
+      [
+       "j'aime",
+       "je vais",
+       "je suis"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« el cine » :",
+      [
+       "le cinéma",
+       "le livre",
+       "la musique"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ],
+   [
+    "Poser des questions",
+    "¿Qué haces en tu tiempo libre ? (Que fais-tu pendant ton temps libre ?) Toco la guitarra. ¿Tienes un pasatiempo ? Sí, nado todos los días.",
+    [
+     [
+      "« el tiempo libre » :",
+      [
+       "le temps libre",
+       "le travail",
+       "la ville"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« todos los días » :",
+      [
+       "tous les jours",
+       "jamais",
+       "parfois"
+      ],
+      0,
+      "expression."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Exercices",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« nado » :",
+     [
+      "je nage",
+      "je cours",
+      "je mange"
+     ],
+     0,
+     "verbe."
+    ],
+    [
+     "« toco la guitarra » :",
+     [
+      "je joue de la guitare",
+      "je regarde",
+      "je chante"
+     ],
+     0,
+     "phrase."
+    ]
+   ],
+   [
+    "Écris trois phrases en espagnol sur tes loisirs.",
+    "Ex. : Me gusta el fútbol. Leo un libro. Escucho música. Barème : phrase (2)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s3",
+  "g": "fr",
+  "t": "Les moteurs électriques : courant continu et asynchrone",
+  "d": "Distinguer les moteurs et leurs usages.",
+  "lessons": [
+   [
+    "Le moteur à courant continu",
+    "Le moteur à courant continu convertit l'énergie électrique en énergie mécanique : un rotor bobiné tourne dans le champ d'un stator à aimants. Sa vitesse dépend de la tension d'alimentation.",
+    [
+     [
+      "Un moteur convertit :",
+      [
+       "électrique en mécanique",
+       "mécanique en électrique",
+       "chaleur en lumière"
+      ],
+      0,
+      "fonction."
+     ],
+     [
+      "La vitesse varie avec :",
+      [
+       "la tension",
+       "la couleur",
+       "la masse du moteur seulement"
+      ],
+      0,
+      "relation."
+     ]
+    ]
+   ],
+   [
+    "Le moteur asynchrone",
+    "Le moteur asynchrone triphasé est robuste et peu coûteux : il est très utilisé dans l'industrie. Son rotor tourne un peu moins vite que le champ tournant (glissement). On varie sa vitesse avec un variateur.",
+    [
+     [
+      "Le moteur asynchrone est :",
+      [
+       "robuste et peu coûteux",
+       "très fragile",
+       "sans champ"
+      ],
+      0,
+      "avantage."
+     ],
+     [
+      "La vitesse se règle avec :",
+      [
+       "un variateur",
+       "une pile",
+       "un fusible seulement"
+      ],
+      0,
+      "commande."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Le rendement d'un moteur :",
+     [
+      "Pmécanique ÷ Pélectrique",
+      "Pélectrique ÷ Pmécanique",
+      "U × I"
+     ],
+     0,
+     "définition."
+    ],
+    [
+     "Un inverseur de sens permet :",
+     [
+      "de changer le sens de rotation",
+      "de supprimer le courant",
+      "de refroidir"
+     ],
+     0,
+     "usage."
+    ]
+   ],
+   [
+    "Compare un moteur à courant continu et un moteur asynchrone (alimentation, usage, coût).",
+    "CC : réglage simple, petites machines ; asynchrone : industrie, robuste. Barème : critères (2 chacun)."
+   ]
+  ]
+ },
+ {
+  "s": "civic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "الديمقراطية التشاركية والحوكمة المحلية",
+  "d": "مشاركة المواطنين في القرار المحلي.",
+  "lessons": [
+   [
+    "اللامركزية",
+    "اللامركزية توزيع الصلاحيات بين الدولة والجماعات المحلية (البلديات والجهات). تقرّب القرار من المواطن وتحسن الخدمات.",
+    [
+     [
+      "اللامركزية تقرب القرار من:",
+      [
+       "المواطن",
+       "العاصمة فقط",
+       "الأجنبي"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "من الجماعات المحلية:",
+      [
+       "البلديات",
+       "الوزارات",
+       "السفارات"
+      ],
+      0,
+      "مثال."
+     ]
+    ]
+   ],
+   [
+    "المشاركة",
+    "يشارك المواطن في الميزانية التشاركية والاستشارات العمومية والجلسات المفتوحة. ويتطلب ذلك شفافية وحق النفاذ إلى المعلومة.",
+    [
+     [
+      "حق النفاذ إلى المعلومة:",
+      [
+       "يعزز الشفافية",
+       "يضعفها",
+       "ممنوع"
+      ],
+      0,
+      "حق."
+     ],
+     [
+      "الميزانية التشاركية:",
+      [
+       "يقترح فيها المواطنون أولويات",
+       "تحددها جهة واحدة سرًا",
+       "تلغى"
+      ],
+      0,
+      "تعريف."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "الحوكمة الرشيدة تقوم على:",
+     [
+      "الشفافية والمحاسبة",
+      "السرية",
+      "الإقصاء"
+     ],
+     0,
+     "مبدأ."
+    ],
+    [
+     "الديمقراطية التشاركية تكمل:",
+     [
+      "الديمقراطية التمثيلية",
+      "الاستبداد",
+      "الفوضى"
+     ],
+     0,
+     "علاقة."
+    ]
+   ],
+   [
+    "اقترح ثلاث طرق ليشارك المواطنون في قرارات بلديتهم.",
+    "الجلسات المفتوحة، الميزانية التشاركية، المنصات الرقمية. التنقيط: طريقة (2)."
+   ]
+  ]
+ },
+ {
+  "s": "german",
+  "l": "s4",
+  "g": "fr",
+  "t": "Allemand : la formation et les études",
+  "d": "Parler de ses études et de ses projets.",
+  "lessons": [
+   [
+    "Les études",
+    "die Schule (école), die Universität (université), das Abitur (baccalauréat), studieren (faire des études), lernen (apprendre). Ich mache nächstes Jahr mein Abitur.",
+    [
+     [
+      "« das Abitur » :",
+      [
+       "le baccalauréat",
+       "l'école primaire",
+       "le métier"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« studieren » :",
+      [
+       "faire des études",
+       "voyager",
+       "cuisiner"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Les projets",
+    "Nach dem Abitur möchte ich Medizin studieren. Ich brauche gute Noten. Meine Eltern unterstützen mich. « nach » = après ; « brauchen » = avoir besoin de.",
+    [
+     [
+      "« nach dem Abitur » :",
+      [
+       "après le bac",
+       "avant le bac",
+       "pendant le bac"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« gute Noten » :",
+      [
+       "de bonnes notes",
+       "de mauvais amis",
+       "une bonne voiture"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« möchte » :",
+     [
+      "je voudrais",
+      "je dois",
+      "je fais"
+     ],
+     0,
+     "verbe modal."
+    ],
+    [
+     "« die Eltern » :",
+     [
+      "les parents",
+      "les amis",
+      "les professeurs"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en allemand sur tes projets d'études.",
+    "Ex. : Nach dem Abitur möchte ich Informatik studieren. Ich brauche gute Noten. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "italian",
+  "l": "s4",
+  "g": "fr",
+  "t": "Italien : gli studi e il futuro",
+  "d": "Parler de ses études et de ses projets.",
+  "lessons": [
+   [
+    "Les études",
+    "la scuola (école), l'università (université), la maturità (baccalauréat), studiare (étudier), imparare (apprendre). Quest'anno faccio la maturità.",
+    [
+     [
+      "« la maturità » :",
+      [
+       "le baccalauréat",
+       "l'école primaire",
+       "le métier"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« studiare » :",
+      [
+       "étudier",
+       "voyager",
+       "cuisiner"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Les projets",
+    "Dopo la maturità vorrei studiare medicina. Ho bisogno di buoni voti. I miei genitori mi aiutano. « dopo » = après ; « avere bisogno di » = avoir besoin de.",
+    [
+     [
+      "« dopo la maturità » :",
+      [
+       "après le bac",
+       "avant le bac",
+       "pendant le bac"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« buoni voti » :",
+      [
+       "de bonnes notes",
+       "de mauvais amis",
+       "une bonne voiture"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« vorrei » :",
+     [
+      "je voudrais",
+      "je dois",
+      "je fais"
+     ],
+     0,
+     "verbe."
+    ],
+    [
+     "« i genitori » :",
+     [
+      "les parents",
+      "les amis",
+      "les professeurs"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en italien sur tes projets d'études.",
+    "Ex. : Dopo la maturità vorrei studiare informatica. Ho bisogno di buoni voti. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "spanish",
+  "l": "s4",
+  "g": "fr",
+  "t": "Espagnol : los estudios y el futuro",
+  "d": "Parler de ses études et de ses projets.",
+  "lessons": [
+   [
+    "Les études",
+    "el colegio (école), la universidad (université), el bachillerato (baccalauréat), estudiar (étudier), aprender (apprendre). Este año hago el bachillerato.",
+    [
+     [
+      "« el bachillerato » :",
+      [
+       "le baccalauréat",
+       "l'école primaire",
+       "le métier"
+      ],
+      0,
+      "vocabulaire."
+     ],
+     [
+      "« aprender » :",
+      [
+       "apprendre",
+       "voyager",
+       "cuisiner"
+      ],
+      0,
+      "verbe."
+     ]
+    ]
+   ],
+   [
+    "Les projets",
+    "Después del bachillerato quiero estudiar medicina. Necesito buenas notas. Mis padres me apoyan. « después de » = après ; « necesitar » = avoir besoin de.",
+    [
+     [
+      "« después del bachillerato » :",
+      [
+       "après le bac",
+       "avant le bac",
+       "pendant le bac"
+      ],
+      0,
+      "expression."
+     ],
+     [
+      "« buenas notas » :",
+      [
+       "de bonnes notes",
+       "de mauvais amis",
+       "une bonne voiture"
+      ],
+      0,
+      "vocabulaire."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "« quiero » :",
+     [
+      "je veux",
+      "je dois",
+      "je vois"
+     ],
+     0,
+     "verbe."
+    ],
+    [
+     "« los padres » :",
+     [
+      "les parents",
+      "les amis",
+      "les professeurs"
+     ],
+     0,
+     "vocabulaire."
+    ]
+   ],
+   [
+    "Écris deux phrases en espagnol sur tes projets d'études.",
+    "Ex. : Después del bachillerato quiero estudiar informática. Necesito buenas notas. Barème : phrase (3)."
+   ]
+  ]
+ },
+ {
+  "s": "islamic_education",
+  "l": "s4",
+  "g": "ar",
+  "t": "الإسلام والعلاقات الدولية: السلم والتعايش",
+  "d": "مبادئ التعامل مع الآخر.",
+  "lessons": [
+   [
+    "مبدأ التعارف",
+    "خلق الله الناس شعوبًا وقبائل ليتعارفوا: «وجعلناكم شعوبًا وقبائل لتعارفوا». فالأصل في العلاقات بين الناس السلم والتعاون والعدل واحترام الاختلاف.",
+    [
+     [
+      "غاية الاختلاف بين الشعوب:",
+      [
+       "التعارف",
+       "التنازع",
+       "الكراهية"
+      ],
+      0,
+      "مبدأ."
+     ],
+     [
+      "الأصل في العلاقات:",
+      [
+       "السلم",
+       "الحرب",
+       "القطيعة"
+      ],
+      0,
+      "قاعدة."
+     ]
+    ]
+   ],
+   [
+    "العهود والعدل",
+    "يوفي المسلمون بالعهود ولا يظلمون أحدًا ولو خالفهم في الدين: «ولا يجرمنكم شنآن قوم على ألا تعدلوا». ويتعاونون مع غيرهم على الخير ودفع الظلم.",
+    [
+     [
+      "نوفي:",
+      [
+       "بالعهود",
+       "بالأحقاد",
+       "بالأوهام"
+      ],
+      0,
+      "التزام."
+     ],
+     [
+      "العدل مع المخالف:",
+      [
+       "واجب",
+       "ممنوع",
+       "اختياري تمامًا"
+      ],
+      0,
+      "مبدأ."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "مراجعة",
+   "أجب مستندًا إلى الدرس.",
+   [
+    [
+     "التعاون مع غير المسلمين على الخير:",
+     [
+      "جائز ومطلوب",
+      "محرم",
+      "غير مفيد"
+     ],
+     0,
+     "حكم."
+    ],
+    [
+     "الظلم:",
+     [
+      "مرفوض مطلقًا",
+      "جائز مع الخصوم",
+      "مباح أحيانًا"
+     ],
+     0,
+     "قاعدة."
+    ]
+   ],
+   [
+    "اشرح كيف يعزز مبدأ «لتعارفوا» السلم العالمي.",
+    "المعرفة المتبادلة تزيل الجهل والكراهية وتبني التعاون. التنقيط: الفكرة (3)، المثال (3)."
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les probabilités : lois usuelles et espérance",
+  "d": "Calculer une espérance et une variance.",
+  "lessons": [
+   [
+    "Loi d'une variable aléatoire",
+    "Une variable aléatoire X prend des valeurs xᵢ avec des probabilités pᵢ (somme égale à 1). L'espérance E(X) = Σ xᵢ pᵢ. La variance V(X) = E(X²) − E(X)².",
+    [
+     [
+      "X vaut 0 ou 10 avec p = 0,5 : E(X) =",
+      [
+       "5",
+       "10",
+       "0"
+      ],
+      0,
+      "⁦10 × 0,5⁩."
+     ],
+     [
+      "La somme des pᵢ est :",
+      [
+       "1",
+       "0",
+       "100"
+      ],
+      0,
+      "propriété."
+     ]
+    ]
+   ],
+   [
+    "Loi binomiale",
+    "Pour n épreuves indépendantes de probabilité de succès p, X ~ B(n ; p) : P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ ; E(X) = n p ; V(X) = n p (1 − p).",
+    [
+     [
+      "B(10 ; 0,3) : E(X) =",
+      [
+       "3",
+       "7",
+       "10"
+      ],
+      0,
+      "⁦10 × 0,3⁩."
+     ],
+     [
+      "B(2 ; 0,5) : P(X = 1) =",
+      [
+       "0,5",
+       "0,25",
+       "1"
+      ],
+      0,
+      "⁦2 × 0,5 × 0,5⁩."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "Un dé équilibré : E(X) =",
+     [
+      "3,5",
+      "3",
+      "6"
+     ],
+     0,
+     "⁦(1+…+6) ÷ 6⁩."
+    ],
+    [
+     "Épreuves indépendantes :",
+     [
+      "ne s'influencent pas",
+      "s'influencent toujours",
+      "sont identiques"
+     ],
+     0,
+     "définition."
+    ]
+   ],
+   [
+    "On lance 4 fois une pièce équilibrée. Calcule P(X = 2) où X est le nombre de piles.",
+    "C(4, 2) × 0,5⁴ = 6 × 0,0625 = 0,375. Barème : loi (2), calcul (4)."
+   ]
+  ]
+ },
+ {
+  "s": "technology",
+  "l": "s4",
+  "g": "fr",
+  "t": "Les réseaux industriels et la supervision",
+  "d": "Superviser un système automatisé.",
+  "lessons": [
+   [
+    "Les réseaux industriels",
+    "Les automates communiquent par des réseaux industriels (Profibus, Modbus, Ethernet industriel). Ils échangent des données entre capteurs, automates et postes de supervision.",
+    [
+     [
+      "Un réseau industriel sert à :",
+      [
+       "échanger des données",
+       "refroidir les machines",
+       "fabriquer l'acier"
+      ],
+      0,
+      "rôle."
+     ],
+     [
+      "Un exemple de réseau :",
+      [
+       "Modbus",
+       "Tricot",
+       "Cableway"
+      ],
+      0,
+      "exemple."
+     ]
+    ]
+   ],
+   [
+    "La supervision",
+    "La supervision affiche l'état du système, enregistre les données et gère les alarmes à distance via un écran (SCADA). Elle améliore la maintenance et la sécurité.",
+    [
+     [
+      "La supervision permet :",
+      [
+       "de suivre le système à distance",
+       "de construire le moteur",
+       "de supprimer les capteurs"
+      ],
+      0,
+      "rôle."
+     ],
+     [
+      "Une alarme signale :",
+      [
+       "un défaut",
+       "la fin du travail seulement",
+       "une pause"
+      ],
+      0,
+      "fonction."
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Révision",
+   "Réponds en t'appuyant sur le cours.",
+   [
+    [
+     "SCADA est un système de :",
+     [
+      "supervision",
+      "peinture",
+      "stockage de farine"
+     ],
+     0,
+     "sigle."
+    ],
+    [
+     "Les données de production servent à :",
+     [
+      "optimiser",
+      "ignorer les pannes",
+      "arrêter l'usine"
+     ],
+     0,
+     "intérêt."
+    ]
+   ],
+   [
+    "Explique l'intérêt de superviser une chaîne d'embouteillage et donne deux informations affichées.",
+    "Suivi en temps réel ; cadence, alarmes. Barème : intérêt (3), informations (3)."
+   ]
+  ]
  }
 ]
