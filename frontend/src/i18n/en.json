@@ -24,7 +24,8 @@
     "menu": "Menu",
     "dashboard": "Dashboard",
     "unread": "{count} unread",
-    "darkMode": "Dark mode"
+    "darkMode": "Dark mode",
+    "audit": "Activity log"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -595,6 +596,37 @@
       "newWeek": "New accounts (7 days)",
       "lessons": "Lessons",
       "recent": "Latest accounts"
+    }
+  },
+  "audit": {
+    "intro": "The latest sensitive actions, newest first. IP addresses are not shown.",
+    "empty": "No activity recorded.",
+    "by": "by {name}",
+    "on": "on {name}",
+    "system": "by the system",
+    "actions": {
+      "admin_created": "Administrator account created",
+      "admin_password_reset": "Temporary password given",
+      "admin_course_blocked": "Course taken down",
+      "admin_course_unblocked": "Course restored",
+      "admin_report_dismissed": "Report dismissed",
+      "admin_profile_approved": "Teacher profile approved",
+      "admin_profile_rejected": "Teacher profile declined",
+      "admin_user_enabled": "Account re-enabled",
+      "admin_user_suspended": "Account suspended",
+      "cli_password_reset": "Password replaced from the command line",
+      "family_child_created": "Child account created",
+      "family_child_data_exported": "A child's data exported",
+      "family_child_password_reset": "A child's password changed",
+      "user_account_deleted": "Account deleted",
+      "user_data_exported": "Personal data exported",
+      "user_email_changed": "E-mail address changed",
+      "user_email_verified": "E-mail address confirmed",
+      "user_login": "Sign-in",
+      "user_password_changed": "Password changed",
+      "user_password_reset": "Password reset",
+      "user_password_reset_requested": "Reset requested",
+      "user_registered": "Sign-up"
     }
   }
 }
