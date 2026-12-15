@@ -20,7 +20,9 @@
     "teacherCourses": "My courses",
     "assessments": "Homework and exams",
     "games": "Games",
-    "reports": "Reports"
+    "reports": "Reports",
+    "menu": "Menu",
+    "dashboard": "Dashboard"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -297,7 +299,25 @@
     "review": "Read and correct every lesson before publishing.",
     "files": "PDF files",
     "addFile": "Add a PDF (5 MB maximum, 3 per lesson)",
-    "saveFirst": "To attach a PDF, save the lesson, then click its title."
+    "saveFirst": "To attach a PDF, save the lesson, then click its title.",
+    "subtitle": "Pick a course, read the lessons and test yourself with quizzes.",
+    "lessonCount": "{n} lesson | {n} lessons",
+    "startCourse": "Start the course",
+    "locked": "Enrol in the course to read its lessons.",
+    "lessonOf": "Lesson {n} of {total}",
+    "previousLesson": "Previous lesson",
+    "nextLesson": "Next lesson",
+    "questionN": "Question {n}",
+    "correctChoice": "Correct answer",
+    "yourChoice": "Your answer",
+    "resetFilters": "Clear filters",
+    "courseCount": "{n} course | {n} courses",
+    "searchMine": "Search my courses",
+    "noMatch": "No course matches your search.",
+    "showMore": "Show more",
+    "newCourse": "New course",
+    "myCourses": "My courses",
+    "information": "Course details"
   },
   "assessments": {
     "answerPreview": "Preview of your answer",
@@ -479,5 +499,25 @@
   "footer": {
     "about": "The platform for pupils, parents and teachers in Tunisia. Starter courses are reviewed by a teacher before publication.",
     "links": "Explore"
+  },
+  "dashboard": {
+    "hello": "Hello, {name}",
+    "intro": "Here is where you stand.",
+    "points": "Points",
+    "lessonsDone": "Lessons done",
+    "coursesFollowed": "Courses followed",
+    "continue": "Pick up where you left off",
+    "seeAll": "See all",
+    "noCourses": "You are not following any course yet. Pick one to start.",
+    "chooseCourse": "Choose a course",
+    "finished": "Finished",
+    "review": "Review",
+    "resume": "Resume",
+    "todo": "Due soon",
+    "noTodo": "Nothing due right now.",
+    "nextSession": "Next session",
+    "noSession": "No session planned.",
+    "findTeacher": "Find a teacher",
+    "start": "Start"
   }
 }

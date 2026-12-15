@@ -4,7 +4,11 @@ import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { Teacher } from '../../api/types'
+import AppIcon from '../../components/AppIcon.vue'
+import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import UserAvatar from '../../components/UserAvatar.vue'
+import { subjectStyle } from '../../lib/subjects'
 import { useFormat, useLoad } from '../../lib/use'
 import { useCatalog } from '../../stores/catalog'
 
@@ -37,7 +41,7 @@ function go(next: number) {
 </script>
 
 <template>
-  <h1 class="title">{{ t('nav.teachers') }}</h1>
+  <PageHeader :title="t('nav.teachers')" />
   <form class="card mb-6 grid gap-3 sm:grid-cols-3" @submit.prevent="go(1)">
     <label v-for="[key, group] in ([['subject', 'subjects'], ['level', 'levels'], ['governorate', 'governorates']] as const)" :key="key" class="field">
       {{ t(`teachers.${key}`) }}
@@ -68,16 +72,27 @@ function go(next: number) {
   </form>
 
   <StateBlock :loading="loading" :error="error" :empty="!data?.items.length" :empty-text="t('teachers.noResults')">
-    <ul class="grid gap-4 sm:grid-cols-2">
-      <li v-for="teacher in data!.items" :key="teacher.id" class="card">
-        <img v-if="teacher.photo_url" :src="teacher.photo_url" :alt="teacher.full_name" loading="lazy" class="mb-2 h-16 w-16 rounded-full object-cover" />
-        <RouterLink :to="`/teachers/${teacher.id}`" class="text-lg font-semibold text-brand-700">
-          {{ teacher.full_name }}
-        </RouterLink>
-        <p>{{ teacher.headline }}</p>
-        <p class="mt-2 text-sm text-slate-500">{{ teacher.subjects.map((s) => label('subjects', s)).join(' · ') }}</p>
-        <p class="mt-2 font-medium">{{ price(teacher.price_millimes) }} {{ t('teachers.perHour') }}</p>
-        <p v-if="teacher.rating" class="text-sm">★ {{ teacher.rating }} ({{ teacher.review_count }})</p>
+    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <li v-for="teacher in data!.items" :key="teacher.id" class="card card-link relative flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <UserAvatar :name="teacher.full_name" :src="teacher.photo_url" :alt="teacher.full_name" />
+          <div class="min-w-0">
+            <RouterLink :to="`/teachers/${teacher.id}`" class="block truncate text-lg font-bold text-slate-900 after:absolute after:inset-0 hover:text-brand-700">
+              {{ teacher.full_name }}
+            </RouterLink>
+            <p v-if="teacher.rating" class="text-sm text-slate-600"><span class="text-amber-500" aria-hidden="true">★</span> {{ teacher.rating }} ({{ teacher.review_count }})</p>
+          </div>
+        </div>
+        <p class="line-clamp-2 text-slate-700">{{ teacher.headline }}</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span v-for="subject in teacher.subjects" :key="subject" class="pill" :class="subjectStyle(subject).tint">
+            <AppIcon :name="subjectStyle(subject).icon" class="size-3.5" />{{ label('subjects', subject) }}
+          </span>
+        </div>
+        <p class="mt-auto flex items-center justify-between gap-2 border-t border-slate-100 pt-3">
+          <span class="font-bold text-slate-900">{{ price(teacher.price_millimes) }} <span class="text-sm font-normal text-slate-600">{{ t('teachers.perHour') }}</span></span>
+          <span class="pill pill-neutral">{{ t(`teachers.${teacher.mode}`) }}</span>
+        </p>
       </li>
     </ul>
     <div class="mt-4 flex justify-center gap-2">

@@ -20,7 +20,9 @@
     "teacherCourses": "Mes cours",
     "assessments": "Devoirs et examens",
     "games": "Jeux",
-    "reports": "Signalements"
+    "reports": "Signalements",
+    "menu": "Menu",
+    "dashboard": "Tableau de bord"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
@@ -297,7 +299,25 @@
     "review": "Relisez et corrigez chaque leçon avant de publier.",
     "files": "Fichiers PDF",
     "addFile": "Ajouter un PDF (5 Mo maximum, 3 par leçon)",
-    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre."
+    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre.",
+    "subtitle": "Choisissez un cours, lisez les leçons et testez-vous avec les quiz.",
+    "lessonCount": "{n} leçon | {n} leçons",
+    "startCourse": "Commencer le cours",
+    "locked": "Inscrivez-vous au cours pour lire ses leçons.",
+    "lessonOf": "Leçon {n} sur {total}",
+    "previousLesson": "Leçon précédente",
+    "nextLesson": "Leçon suivante",
+    "questionN": "Question {n}",
+    "correctChoice": "Bonne réponse",
+    "yourChoice": "Votre réponse",
+    "resetFilters": "Effacer les filtres",
+    "courseCount": "{n} cours | {n} cours",
+    "searchMine": "Rechercher dans mes cours",
+    "noMatch": "Aucun cours ne correspond à votre recherche.",
+    "showMore": "Afficher plus",
+    "newCourse": "Nouveau cours",
+    "myCourses": "Mes cours",
+    "information": "Informations du cours"
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",
@@ -479,5 +499,25 @@
   "footer": {
     "about": "La plateforme des élèves, des parents et des enseignants en Tunisie. Les cours de départ sont relus par un enseignant avant publication.",
     "links": "Explorer"
+  },
+  "dashboard": {
+    "hello": "Bonjour, {name}",
+    "intro": "Voici où vous en êtes dans votre travail.",
+    "points": "Points",
+    "lessonsDone": "Leçons terminées",
+    "coursesFollowed": "Cours suivis",
+    "continue": "Reprendre où vous en étiez",
+    "seeAll": "Tout voir",
+    "noCourses": "Vous ne suivez aucun cours pour le moment. Choisissez-en un pour commencer.",
+    "chooseCourse": "Choisir un cours",
+    "finished": "Terminé",
+    "review": "Revoir",
+    "resume": "Reprendre",
+    "todo": "À rendre bientôt",
+    "noTodo": "Rien à rendre pour le moment.",
+    "nextSession": "Prochaine séance",
+    "noSession": "Aucune séance prévue.",
+    "findTeacher": "Trouver un enseignant",
+    "start": "Commencer"
   }
 }

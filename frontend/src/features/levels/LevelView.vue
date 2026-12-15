@@ -6,6 +6,7 @@ import { api } from '../../api/client'
 import type { Course } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import { subjectStyle } from '../../lib/subjects'
 import { useLoad } from '../../lib/use'
 import { useCatalog } from '../../stores/catalog'
 import { LEVEL_CODES } from './levels'
@@ -58,7 +59,7 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
       v-for="item in LEVEL_CODES"
       :key="item"
       :to="`/levels/${item}`"
-      class="whitespace-nowrap rounded-full border border-slate-200 px-4 py-1.5 text-sm font-semibold text-slate-600 hover:border-brand-600"
+      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
       exact-active-class="border-brand-600 bg-brand-600 text-white"
     >
       {{ t(`badge.${item}`) }}
@@ -70,7 +71,7 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
       v-for="item in ['', ...data.program.tracks]"
       :key="item"
       :to="item ? { query: { track: item } } : { query: {} }"
-      class="whitespace-nowrap rounded-full border border-slate-200 px-4 py-1.5 text-sm font-semibold text-slate-600 hover:border-brand-600"
+      class="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-600 hover:border-brand-600 pointer-coarse:min-h-11"
       :class="{ 'border-brand-600 bg-brand-600 text-white': item === track }"
       :aria-current="item === track ? 'true' : undefined"
     >
@@ -80,14 +81,14 @@ const direction = (language: string) => (language === 'ar' ? 'rtl' : 'ltr')
 
   <StateBlock :loading="loading && !data" :error="error">
     <ul class="mt-4 grid gap-4 md:grid-cols-2">
-      <li v-for="subject in subjects" :key="subject.code" class="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+      <li v-for="subject in subjects" :key="subject.code" class="card flex flex-col gap-3">
         <h2 class="flex items-center gap-2 text-lg font-bold">
-          <span class="text-brand-600"><AppIcon name="book" /></span>
+          <span class="grid size-10 place-items-center rounded-xl" :class="subjectStyle(subject.code).tint"><AppIcon :name="subjectStyle(subject.code).icon" class="size-5" /></span>
           {{ label('subjects', subject.code) }}
         </h2>
         <ul v-if="subject.published.length" class="flex flex-col gap-2">
           <li v-for="course in subject.published" :key="course.id">
-            <RouterLink :to="`/courses/${course.id}`" class="font-semibold text-brand-700 underline" dir="auto">{{ course.title }}</RouterLink>
+            <RouterLink :to="`/courses/${course.id}`" class="font-semibold text-brand-700 hover:underline" dir="auto">{{ course.title }}</RouterLink>
             <span class="text-sm text-slate-500"> · {{ course.teacher_name }}</span>
           </li>
         </ul>

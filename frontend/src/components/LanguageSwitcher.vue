@@ -19,7 +19,7 @@ function choose(next: Locale) {
       type="button"
       :lang="code"
       :aria-pressed="locale === code"
-      class="rounded px-2 py-1 text-sm font-medium text-slate-600 hover:bg-slate-100 aria-pressed:bg-brand-600 aria-pressed:text-white"
+      class="inline-flex min-h-9 min-w-9 items-center justify-center rounded-lg px-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 pointer-coarse:min-h-11 pointer-coarse:min-w-11 aria-pressed:bg-brand-600 aria-pressed:text-white"
       @click="choose(code)"
     >
       {{ labels[code] }}

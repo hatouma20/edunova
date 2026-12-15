@@ -6,6 +6,7 @@ import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import { useAction } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
+import AuthShell from './AuthShell.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
@@ -23,7 +24,8 @@ async function submit() {
 </script>
 
 <template>
-  <form class="mx-auto flex max-w-sm flex-col gap-4" @submit.prevent="submit">
+  <AuthShell>
+  <form class="flex flex-col gap-4" @submit.prevent="submit">
     <h1 class="title mb-0">{{ t('auth.resetTitle') }}</h1>
     <template v-if="done">
       <p role="status" class="rounded-lg bg-emerald-50 p-3">{{ t('auth.passwordChanged') }}</p>
@@ -40,4 +42,5 @@ async function submit() {
       <RouterLink to="/forgot-password" class="text-sm text-brand-700 underline">{{ t('auth.newLink') }}</RouterLink>
     </template>
   </form>
+  </AuthShell>
 </template>

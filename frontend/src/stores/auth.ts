@@ -5,7 +5,7 @@ import type { Role, Session, User } from '../api/types'
 
 export const homeOf: Record<Role, string> = {
   teacher: '/teacher/profile',
-  student: '/bookings',
+  student: '/dashboard',
   parent: '/children',
   admin: '/admin/profiles',
   super_admin: '/admin/profiles',
