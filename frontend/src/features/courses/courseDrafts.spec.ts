@@ -21,6 +21,7 @@ async function open(ai = { enabled: true, ready: true }, extra: Record<string, u
     'POST /teacher/courses/c1/import': proposed,
     'POST /teacher/courses/c1/outline-draft': { lessons: proposed.lessons, dropped: 1 },
     'POST /teacher/courses/c1/lessons': { id: 'l1', title: 'x' },
+    'POST /teacher/lessons/l1/attachments': { id: 'a1', filename: 'cours.pdf', size: 8 },
     ...extra,
   })
   const { wrapper } = await visit('/teacher/courses/c1')
@@ -101,5 +102,40 @@ describe('adding lessons from a document or the assistant', () => {
 
     expect(calls.some((call) => call.key === 'POST /teacher/courses/c1/import')).toBe(false)
     expect(wrapper.text()).toContain('too large')
+  })
+
+  it('attaches the original file to the first lesson, unless the teacher unticks it', async () => {
+    const { wrapper, calls } = await open()
+    await choose(wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
+
+    await wrapper.get('[data-test="add-drafts"]').trigger('click')
+    await settle()
+
+    const sent = calls.filter((call) => call.key === 'POST /teacher/lessons/l1/attachments')
+    expect(sent).toHaveLength(1)
+    expect(sent[0]!.url).toContain('filename=cours.pdf')
+
+    const again = await open()
+    await choose(again.wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
+    await again.wrapper.get('[data-test="attach-original"]').setValue(false)
+    await again.wrapper.get('[data-test="add-drafts"]').trigger('click')
+    await settle()
+    expect(again.calls.filter((call) => call.key.includes('/attachments'))).toHaveLength(0)
+  })
+
+  it('does not offer the original when it is an old .doc or too big', async () => {
+    const { wrapper } = await open()
+    await choose(wrapper, new File(['x'], 'cours.doc', { type: 'application/msword' }))
+    expect(wrapper.find('[data-test="attach-original"]').exists()).toBe(false)
+  })
+
+  it('previews the formatting of an imported lesson', async () => {
+    const { wrapper } = await open(undefined, {
+      'POST /teacher/courses/c1/import': { lessons: [{ title: 'Fractions', content: 'Intro\n\n- one\n- two\n\n**bold**' }], truncated: false },
+    })
+    await choose(wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
+    const preview = wrapper.get('[data-test="draft-preview"]')
+    expect(preview.findAll('li')).toHaveLength(2)
+    expect(preview.get('strong').text()).toBe('bold')
   })
 })

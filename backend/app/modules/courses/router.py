@@ -104,21 +104,28 @@ def child_enrolled(db: Db, course_id: uuid.UUID, user: User) -> bool:
     return db.scalar(query.limit(1)) is not None
 
 
-def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
-    """Élève inscrit ou son parent, auteur ou administrateur. Sinon la leçon « n'existe pas »."""
-    lesson = db.get(Lesson, lesson_id)
-    course = db.get(Course, lesson.course_id) if lesson else None
-    if lesson is None or course is None:
+def readable_course(db: Db, user: User, course_id: uuid.UUID) -> Course:
+    """Élève inscrit ou son parent, auteur ou administrateur. Sinon le cours « n'existe pas »."""
+    course = db.get(Course, course_id)
+    if course is None:
         raise NOT_FOUND
     if course.teacher_id == user.id or user.role in ADMIN_ROLES:
-        return lesson
+        return course
     teacher = db.get(User, course.teacher_id)
     available = course.status == "published" and teacher is not None and teacher.is_active
     if available and (
         service.is_enrolled(db, course.id, user.id) or child_enrolled(db, course.id, user)
     ):
-        return lesson
+        return course
     raise NOT_FOUND
+
+
+def readable_lesson(db: Db, user: User, lesson_id: uuid.UUID) -> Lesson:
+    lesson = db.get(Lesson, lesson_id)
+    if lesson is None:
+        raise NOT_FOUND
+    readable_course(db, user, lesson.course_id)
+    return lesson
 
 
 @router.get("/lessons/{lesson_id}")

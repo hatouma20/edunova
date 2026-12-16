@@ -3,10 +3,14 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import RichText from '../../components/RichText.vue'
+import { hasMarkup } from '../../lib/richtext'
 import { useAction } from '../../lib/use'
 
 /** Même limite que le serveur, pour refuser avant l'envoi. */
 const MAX_SIZE = 10 * 1024 * 1024
+/** Limite des fichiers joints à une leçon. */
+const MAX_ATTACHMENT = 5 * 1024 * 1024
 
 /** `ai` : état de l'assistant local ; l'import d'un document marche sans lui. */
 const props = defineProps<{ courseId: string; ai?: { enabled: boolean; ready: boolean } }>()
@@ -20,6 +24,13 @@ const drafts = ref<Draft[]>([])
 const source = ref<'import' | 'ai'>('import')
 const notice = ref({ truncated: false, dropped: 0 })
 const added = ref(0)
+// Le fichier importé, joint tel quel à la première leçon (PDF et .docx seulement).
+const original = ref<File | null>(null)
+const attachOriginal = ref(true)
+const canAttach = computed(() => {
+  const file = original.value
+  return source.value === 'import' && !!file && file.size <= MAX_ATTACHMENT && /\.(pdf|docx)$/i.test(file.name)
+})
 const form = ref({ description: '', lessons: 3 })
 const base = computed(() => `/teacher/courses/${props.courseId}`)
 const kept = computed(() => drafts.value.filter((item) => item.keep))
@@ -41,6 +52,7 @@ async function pick(event: Event) {
     await action.run(async () => {
       const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `${base.value}/import`, file)
       show(draft.lessons, 'import', draft)
+      original.value = file
     })
   }
   input.value = '' // permet de rechoisir le même fichier après une erreur
@@ -56,12 +68,21 @@ async function generate() {
 /** Les leçons relues sont ajoutées une à une, dans l'ordre ; rien n'est publié. */
 async function addAll() {
   const items = kept.value
+  let first = ''
   const ok = await action.run(async () => {
     for (const item of items) {
-      await api('POST', `${base.value}/lessons`, { title: item.title, content: item.content, video_url: null, questions: [] })
+      const lesson = await api<{ id: string }>('POST', `${base.value}/lessons`, { title: item.title, content: item.content, video_url: null, questions: [] })
+      first ||= lesson.id
       item.keep = false // une leçon déjà ajoutée ne sera pas envoyée deux fois si la suite échoue
     }
   })
+  const file = original.value
+  if (ok && first && file && attachOriginal.value && canAttach.value) {
+    // Un échec ici ne perd rien : les leçons sont déjà ajoutées, le fichier se joint aussi à la main.
+    await action.run(async () => {
+      await api('POST', `/teacher/lessons/${first}/attachments?filename=${encodeURIComponent(file.name)}`, file)
+    })
+  }
   if (items.some((item) => !item.keep)) emit('added')
   if (ok) {
     added.value = items.length
@@ -123,8 +144,13 @@ async function addAll() {
             {{ t('courses.quick.lessonContent') }}
             <textarea v-model="item.content" class="input" rows="6" maxlength="20000" dir="auto" />
           </label>
+          <div v-if="hasMarkup(item.content)" class="mt-2 rounded-lg bg-slate-50 p-3" data-test="draft-preview">
+            <span class="mb-2 block text-xs text-slate-500">{{ t('courses.quick.preview') }}</span>
+            <RichText :text="item.content" :course-id="courseId" small />
+          </div>
         </li>
       </ol>
+      <label v-if="canAttach" class="flex items-center gap-2 text-sm"><input v-model="attachOriginal" type="checkbox" class="size-4" data-test="attach-original" /> {{ t('courses.quick.attachOriginal') }}</label>
       <div class="flex flex-wrap gap-2">
         <button type="button" class="btn" :disabled="!kept.length || action.busy.value" data-test="add-drafts" @click="addAll">{{ t('courses.quick.add', { count: kept.length }) }}</button>
         <button type="button" class="btn-light" @click="drafts = []">{{ t('courses.quick.discard') }}</button>

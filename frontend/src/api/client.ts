@@ -1,5 +1,7 @@
 let csrfToken = ''
 
+const DOCX = 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+
 export function setCsrfToken(token: string): void {
   csrfToken = token
 }
@@ -18,7 +20,7 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
   const headers: Record<string, string> = {}
   // Un fichier part tel quel, le reste en JSON.
   const file = body instanceof Blob ? body : undefined
-  if (file) headers['Content-Type'] = file.type || 'application/pdf'
+  if (file) headers['Content-Type'] = file.type || ('name' in file && String(file.name).endsWith('.docx') ? DOCX : 'application/pdf')
   else if (body !== undefined) headers['Content-Type'] = 'application/json'
   if (method !== 'GET' && csrfToken) headers['X-CSRF-Token'] = csrfToken
   let response: Response

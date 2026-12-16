@@ -60,6 +60,21 @@ class Lesson(Base):
     )
 
 
+class LessonImage(Base):
+    """Image d'une leçon (issue d'un import), gardée en base pour suivre les sauvegardes."""
+
+    __tablename__ = "lesson_images"
+
+    id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
+    course_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("courses.id", ondelete="CASCADE"), index=True
+    )
+    content_type: Mapped[str] = mapped_column(String(20))
+    size: Mapped[int]
+    data: Mapped[bytes] = mapped_column(LargeBinary, deferred=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
 class Attachment(Base):
     """PDF joint à une leçon, gardé en base pour suivre les sauvegardes."""
 

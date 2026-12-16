@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import MathPreview from '../../components/MathPreview.vue'
+import RichText from '../../components/RichText.vue'
+import { hasMarkup } from '../../lib/richtext'
 import { useAction } from '../../lib/use'
 
 export interface LessonData {
@@ -14,7 +16,8 @@ export interface LessonData {
 }
 
 /** `draftFor` : cours pour lequel l'assistant local peut proposer des questions. */
-const props = defineProps<{ lesson?: LessonData; draftFor?: string }>()
+/** `courseId` : cours de la leçon, pour afficher ses images dans l'aperçu. */
+const props = defineProps<{ lesson?: LessonData; draftFor?: string; courseId?: string }>()
 const emit = defineEmits<{ save: [body: LessonData] }>()
 const { t } = useI18n()
 const drafting = useAction()
@@ -30,6 +33,9 @@ const form = reactive({
   video_url: props.lesson?.video_url ?? '',
   questions: (props.lesson?.questions ?? []).map(toFields),
 })
+
+/** Un aperçu n'est utile que si le texte contient du balisage. */
+const formatted = computed(() => hasMarkup(form.content))
 
 const add = () => form.questions.push({ prompt: '', choices: '', answer: 1, explanation: '' })
 
@@ -62,7 +68,12 @@ function save() {
   <form class="flex flex-col gap-3" data-test="lesson-form" @submit.prevent="save">
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
     <label class="field">{{ t('courses.content') }}<textarea v-model="form.content" class="input" dir="auto" rows="8" required maxlength="20000" /></label>
-    <MathPreview :text="form.content" />
+    <p class="muted text-xs">{{ t('courses.formatHint') }}</p>
+    <div v-if="formatted" class="rounded-lg bg-slate-50 p-3" data-test="format-preview">
+      <span class="mb-2 block text-xs text-slate-500">{{ t('courses.quick.preview') }}</span>
+      <RichText :text="form.content" :course-id="courseId" small />
+    </div>
+    <MathPreview v-else :text="form.content" />
     <label class="field">{{ t('profile.videoUrl') }}<input v-model="form.video_url" type="url" pattern="https://.*" class="input" /></label>
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }}</legend>

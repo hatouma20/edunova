@@ -100,7 +100,7 @@ async function remove() {
       <CourseDrafts :course-id="id" :ai="assistant.data.value ?? undefined" @added="reload" />
 
       <h3 class="mb-2 mt-6 text-lg font-bold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
-      <LessonForm :key="formKey" :lesson="editing?.data" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? id : undefined" @save="saveLesson" />
+      <LessonForm :key="formKey" :course-id="id" :lesson="editing?.data" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? id : undefined" @save="saveLesson" />
       <p v-if="assistant.data.value?.enabled && !assistant.data.value.ready" role="status" class="muted mt-2">{{ t('assistant.starting') }}</p>
       <LessonFiles v-if="editing" :key="editing.id" :files="editing.data.attachments" :upload-to="editing.id" />
       <p v-else class="mt-2 text-sm text-slate-500">{{ t('courses.saveFirst') }}</p>

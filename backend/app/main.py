@@ -16,6 +16,7 @@ from app.modules.booking.router import router as booking_router
 from app.modules.catalog.router import router as catalog_router
 from app.modules.courses.attachments import router as attachments_router
 from app.modules.courses.certificates import router as certificates_router
+from app.modules.courses.images import router as images_router
 from app.modules.courses.import_router import router as import_router
 from app.modules.courses.library_router import router as library_router
 from app.modules.courses.router import router as courses_router
@@ -56,6 +57,7 @@ ROUTERS = (
     library_router,
     attachments_router,
     import_router,
+    images_router,
     certificates_router,
     assessments_router,
     teacher_assessments_router,
