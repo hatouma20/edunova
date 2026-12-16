@@ -187,29 +187,29 @@ async function logout() {
 
 <template>
   <!-- Une seule arborescence pour les deux états : la page affichée ne doit pas être recréée à la connexion ni à la déconnexion. -->
-  <div class="min-h-screen text-slate-900" :class="shell ? 'app-bg lg:ps-52' : 'flex flex-col bg-[#e9effe]'" @keydown.esc="closeWithEscape">
+  <div class="min-h-screen text-slate-900" :class="shell ? 'app-bg lg:ps-60' : 'flex flex-col bg-[#e9effe]'" @keydown.esc="closeWithEscape">
     <a href="#content" class="sr-only focus:not-sr-only focus:p-2">{{ t('nav.skip') }}</a>
 
     <template v-if="shell">
       <div v-if="open" class="fixed inset-0 z-30 bg-slate-950/50 lg:hidden" aria-hidden="true" @click="open = false" />
       <aside
         id="site-menu"
-        class="fixed inset-y-0 start-0 z-40 flex w-56 flex-col bg-[radial-gradient(320px_220px_at_30%_0%,rgb(67_56_202/0.55),transparent_70%),linear-gradient(180deg,#0b1a63_0%,#0a1552_55%,#0b1b66_100%)] text-white shadow-lift transition-transform duration-200 lg:visible lg:w-52 lg:translate-x-0 lg:shadow-none lg:rtl:translate-x-0 print:hidden"
+        class="fixed inset-y-0 start-0 z-40 flex w-56 flex-col bg-[radial-gradient(320px_220px_at_30%_0%,rgb(67_56_202/0.55),transparent_70%),linear-gradient(180deg,#0b1a63_0%,#0a1552_55%,#0b1b66_100%)] text-white shadow-lift transition-transform duration-200 lg:visible lg:w-60 lg:translate-x-0 lg:shadow-none lg:rtl:translate-x-0 print:hidden"
         :class="open ? 'translate-x-0' : 'invisible -translate-x-full rtl:translate-x-full'"
       >
-        <RouterLink to="/" class="flex shrink-0 flex-col items-center px-4 pb-4 pt-5 text-center">
-          <BrandMark class="size-14 drop-shadow-[0_6px_14px_rgba(59,130,246,0.55)]" />
-          <span class="mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight">EduNova</span>
+        <RouterLink to="/" class="flex shrink-0 flex-col items-center px-4 pb-4 pt-5 text-center [@media(max-height:700px)]:pb-1 [@media(max-height:700px)]:pt-2.5">
+          <BrandMark class="size-14 [@media(max-height:700px)]:size-9 drop-shadow-[0_6px_14px_rgba(59,130,246,0.55)]" />
+          <span class="mt-1 text-[1.7rem] font-extrabold leading-tight tracking-tight [@media(max-height:700px)]:mt-0 [@media(max-height:700px)]:text-xl">EduNova</span>
           <span class="text-xs font-medium text-white/85">{{ space }}</span>
         </RouterLink>
         <button type="button" class="absolute end-3 top-3 grid size-10 place-items-center rounded-xl text-white/70 hover:bg-white/10 hover:text-white lg:hidden" :aria-label="t('nav.menu')" @click="closeWithEscape">
           <AppIcon name="close" class="size-5" />
         </button>
-        <nav :aria-label="t('nav.main')" class="flex flex-1 flex-col gap-1 overflow-y-auto px-3 py-2">
+        <nav :aria-label="t('nav.main')" class="flex flex-1 flex-col gap-1 overflow-y-auto px-3 py-2 [@media(max-height:700px)]:gap-0.5 [@media(max-height:700px)]:py-1">
           <template v-for="[to, key] in links" :key="to">
             <RouterLink
               :to="to!"
-              class="group flex min-h-11 items-center gap-3 rounded-xl px-3 text-[0.9rem] font-medium text-white/90 transition hover:bg-white/10"
+              class="group flex min-h-11 [@media(max-height:700px)]:min-h-9 items-center gap-3 rounded-xl px-3 text-[0.88rem] font-medium text-white/90 transition hover:bg-white/10"
               active-class=""
               exact-active-class=""
               :class="isCurrent(to!) ? 'bg-gradient-to-r from-[#2f6bff] to-[#1f4fe0] text-white shadow-[0_0_22px_rgba(59,130,246,0.55)] ring-1 ring-white/25' : ''"
@@ -221,13 +221,13 @@ async function logout() {
             </RouterLink>
           </template>
         </nav>
-        <div v-if="isParent" class="mx-3 mb-3 shrink-0 rounded-2xl bg-gradient-to-br from-[#3b3fd1] to-[#5b3fd1] p-3 text-center shadow-lg ring-1 ring-white/20">
+        <div v-if="isParent" class="mx-3 mb-3 hidden shrink-0 rounded-2xl [@media(min-height:960px)]:block bg-gradient-to-br from-[#3b3fd1] to-[#5b3fd1] p-3 text-center shadow-lg ring-1 ring-white/20">
           <span class="mx-auto mb-1 grid size-9 place-items-center rounded-full bg-amber-300/90 text-[#0b1a63]"><AppIcon name="family" class="size-5" /></span>
           <p class="text-sm font-extrabold">{{ t('shell.familyTitle') }}</p>
           <p class="mt-0.5 text-[0.7rem] leading-snug text-white/80">{{ t('shell.familyText') }}</p>
           <RouterLink to="/about" class="mt-2 inline-flex min-h-8 items-center rounded-lg bg-[#0b1a63]/80 px-3 text-[0.72rem] font-semibold hover:bg-[#0b1a63]">{{ t('shell.familyMore') }}</RouterLink>
         </div>
-        <div class="shrink-0 px-3 pb-4 pt-2">
+        <div class="shrink-0 px-3 pb-4 pt-2 [@media(max-height:700px)]:pb-2">
           <div v-if="card && auth.user" class="flex items-center gap-2.5 rounded-xl bg-white/5 px-2.5 py-2 ring-1 ring-white/10">
             <UserAvatar :name="auth.user.full_name" size="sm" />
             <span class="min-w-0 flex-1 leading-tight">
