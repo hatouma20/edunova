@@ -8,54 +8,146 @@
   "d": "Forme algébrique, conjugué, module : les bases du chapitre phare de la section Mathématiques.",
   "lessons": [
    [
-    "La forme algébrique",
-    "Un nombre complexe s'écrit z = a + bi, où a et b sont des réels et i² = −1. Le réel a est la partie réelle, le réel b la partie imaginaire. Le conjugué de z est a − bi.",
+    "Forme algébrique",
+    "## Définition\n$z = a + ib$ avec $i^2 = -1$. Le conjugué est $\\bar{z} = a - ib$ ; $z\\bar{z} = a^2 + b^2$.\n## Exemple\n$\\frac{1}{1 + i} = \\frac{1 - i}{2}$.",
     [
      [
-      "i² vaut :",
+      "i² =",
       [
        "−1",
        "1",
        "i"
       ],
       0,
-      "C'est la définition de i."
+      "Définition."
      ],
      [
-      "Le conjugué de 3 + 2i est :",
+      "(1 + i)(1 − i) =",
       [
-       "3 − 2i",
-       "−3 + 2i",
-       "2 + 3i"
+       "2",
+       "0",
+       "1"
       ],
       0,
-      "On change le signe de la partie imaginaire."
+      "1 − i² = 2."
+     ],
+     [
+      "Conjugué de 2 − 3i :",
+      [
+       "2 + 3i",
+       "−2 + 3i",
+       "−2 − 3i"
+      ],
+      0,
+      "Signe de la partie imaginaire."
      ]
     ]
    ],
    [
-    "Module d'un nombre complexe",
-    "Le module de z = a + bi est |z| = √(a² + b²) : c'est la distance de l'origine au point d'affixe z. Le module de 3 + 4i est 5.",
+    "Module et argument",
+    "## Module\n$|z| = \\sqrt{a^2 + b^2}$.\n## Argument\n$\\theta$ tel que $\\cos\\theta = \\frac{a}{|z|}$ et $\\sin\\theta = \\frac{b}{|z|}$.\n## Exemple\n$z = \\sqrt{3} + i$ : $|z| = 2$, $\\theta = \\frac{\\pi}{6}$.",
     [
      [
-      "Le module de 3 + 4i est :",
+      "|√3 + i| =",
       [
-       "5",
-       "7",
-       "25"
+       "2",
+       "4",
+       "√3"
       ],
       0,
-      "√(9 + 16) = 5."
+      "√(3 + 1)."
      ],
      [
-      "|z| = 0 équivaut à :",
+      "Argument de i :",
       [
-       "z = 0",
-       "z = 1",
-       "z = i"
+       "π/2",
+       "0",
+       "π"
       ],
       0,
-      "Seul le nombre nul a un module nul."
+      "Point (0 ; 1)."
+     ],
+     [
+      "|z₁ z₂| =",
+      [
+       "|z₁||z₂|",
+       "|z₁| + |z₂|",
+       "|z₁| − |z₂|"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Forme trigonométrique et exponentielle",
+    "## Écritures\n$z = r(\\cos\\theta + i\\sin\\theta) = re^{i\\theta}$.\n## Exemple\n$1 + i = \\sqrt{2}e^{i\\pi/4}$.\n## Produit\n$r_1e^{i\\theta_1} \\times r_2e^{i\\theta_2} = r_1r_2e^{i(\\theta_1 + \\theta_2)}$.",
+    [
+     [
+      "1 + i = ",
+      [
+       "√2 e^(iπ/4)",
+       "e^(iπ/4)",
+       "2e^(iπ/2)"
+      ],
+      0,
+      "r = √2, θ = π/4."
+     ],
+     [
+      "e^(iπ) =",
+      [
+       "−1",
+       "1",
+       "i"
+      ],
+      0,
+      "cos π + i sin π."
+     ],
+     [
+      "Les arguments d'un produit :",
+      [
+       "s'additionnent",
+       "se multiplient",
+       "se soustraient"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Équations du second degré et Moivre",
+    "## Second degré\nSi $\\Delta < 0$, $az^2 + bz + c = 0$ a deux solutions complexes conjuguées $\\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$.\n## Exemple\n$z^2 + z + 1 = 0$ : $\\Delta = -3$, $z = \\frac{-1 \\pm i\\sqrt{3}}{2}$.\n## Moivre\n$(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$.",
+    [
+     [
+      "z² + 1 = 0 :",
+      [
+       "z = i ou z = −i",
+       "z = 1",
+       "aucune solution"
+      ],
+      0,
+      "i² = −1."
+     ],
+     [
+      "Δ < 0 : les solutions sont :",
+      [
+       "deux complexes conjuguées",
+       "réelles",
+       "inexistantes"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "z² + z + 1 = 0 : Δ =",
+      [
+       "−3",
+       "3",
+       "0"
+      ],
+      0,
+      "1 − 4."
      ]
     ]
    ]
@@ -561,53 +653,145 @@
   "lessons": [
    [
     "Les suites arithmétiques",
-    "Une suite est arithmétique de raison r si chaque terme s'obtient en ajoutant r au précédent : u(n+1) = u(n) + r. Le terme général est u(n) = u(0) + n × r.",
+    "## Définition\n$u_{n+1} = u_n + r$ ; $u_n = u_0 + nr$.\n## Somme\n$u_0 + \\dots + u_n = (n + 1)\\frac{u_0 + u_n}{2}$.\n## Exemple\n$u_0 = 2$, $r = 3$ : $u_{10} = 32$.",
     [
      [
-      "Suite arithmétique avec u(0) = 3 et r = 2 : u(5) vaut",
+      "u₀ = 2, r = 3. u₁₀ =",
       [
-       "13",
-       "11",
-       "15"
+       "32",
+       "23",
+       "30"
       ],
       0,
-      "3 + 5 × 2 = 13."
+      "2 + 30."
      ],
      [
-      "Si la différence u(n+1) − u(n) est constante, la suite est :",
+      "1 + 2 + … + 10 =",
       [
-       "arithmétique",
-       "géométrique",
-       "impossible à classer"
+       "55",
+       "50",
+       "100"
       ],
       0,
-      "Cette différence est la raison."
+      "10 × 11/2."
+     ],
+     [
+      "Suite arithmétique de raison −2 :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "r < 0."
      ]
     ]
    ],
    [
     "Les suites géométriques",
-    "Une suite est géométrique de raison q si chaque terme s'obtient en multipliant le précédent par q : u(n+1) = q × u(n). Le terme général est u(n) = u(0) × q^n.",
+    "## Définition\n$u_{n+1} = q\\,u_n$ ; $u_n = u_0 q^n$.\n## Somme\n$u_0 + \\dots + u_n = u_0\\frac{1 - q^{n+1}}{1 - q}$.\n## Exemple\n$u_0 = 1$, $q = 2$ : $u_5 = 32$ ; somme de 6 termes $= 63$.",
     [
      [
-      "Suite géométrique avec u(0) = 2 et q = 3 : u(3) vaut",
+      "u₀ = 1, q = 2. u₅ =",
       [
-       "54",
-       "18",
-       "8"
+       "32",
+       "10",
+       "25"
       ],
       0,
-      "2 × 3 × 3 × 3 = 54."
+      "2⁵."
      ],
      [
-      "Avec u(0) > 0 et une raison q = 1/2, les termes :",
+      "1 + 2 + 4 + 8 + 16 + 32 =",
       [
-       "décroissent",
-       "croissent",
-       "restent égaux"
+       "63",
+       "62",
+       "64"
       ],
       0,
-      "On multiplie par un nombre plus petit que 1."
+      "(1 − 64)/(1 − 2)."
+     ],
+     [
+      "q = 1/2 : la suite est :",
+      [
+       "décroissante (si u₀ > 0)",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "Termes divisés par 2."
+     ]
+    ]
+   ],
+   [
+    "Reconnaître une suite",
+    "## Méthode\n- Différence $u_{n+1} - u_n$ constante : arithmétique.\n- Quotient $\\frac{u_{n+1}}{u_n}$ constant : géométrique.\n## Exemple\n$u_n = 3n + 1$ est arithmétique de raison 3 ; $u_n = 2 \\times 3^n$ est géométrique de raison 3.",
+    [
+     [
+      "u_n = 3n + 1 est :",
+      [
+       "arithmétique de raison 3",
+       "géométrique de raison 3",
+       "constante"
+      ],
+      0,
+      "Différence 3."
+     ],
+     [
+      "u_n = 2 × 3ⁿ est :",
+      [
+       "géométrique de raison 3",
+       "arithmétique de raison 3",
+       "arithmétique de raison 2"
+      ],
+      0,
+      "Quotient 3."
+     ],
+     [
+      "Pour tester une suite géométrique on calcule :",
+      [
+       "le quotient de deux termes consécutifs",
+       "la différence",
+       "la somme"
+      ],
+      0,
+      "Quotient constant."
+     ]
+    ]
+   ],
+   [
+    "Problèmes",
+    "## Placement\nUn capital de 1000 D augmente de 5 % par an : suite géométrique de raison $1{,}05$ ; après 10 ans : $1000 \\times 1{,}05^{10} \\approx 1629$ D.\n## Loyer\nUn loyer augmente de 20 D par an : suite arithmétique.",
+    [
+     [
+      "Hausse de 5 % par an : raison :",
+      [
+       "1,05",
+       "0,05",
+       "5"
+      ],
+      0,
+      "Coefficient multiplicateur."
+     ],
+     [
+      "Hausse de 20 D par an : suite :",
+      [
+       "arithmétique",
+       "géométrique",
+       "constante"
+      ],
+      0,
+      "Ajout constant."
+     ],
+     [
+      "Capital 1000 D à 5 % pendant 1 an :",
+      [
+       "1050 D",
+       "1005 D",
+       "1500 D"
+      ],
+      0,
+      "1000 × 1,05."
      ]
     ]
    ]
@@ -1481,53 +1665,145 @@
   "lessons": [
    [
     "Probabilité conditionnelle",
-    "La probabilité de A sachant B est P(A | B) = P(A ∩ B) / P(B), avec P(B) ≠ 0.",
+    "## Définition\n$P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ pour $P(A) > 0$.\n## Exemple\nDans une classe, $P(A) = 0{,}5$ (fille) et $P(A \\cap B) = 0{,}2$ (fille et délégué) : $P_A(B) = 0{,}4$.",
     [
      [
-      "P(A ∩ B) = 0,2 et P(B) = 0,5 : P(A | B) vaut",
+      "P(A) = 0,5 ; P(A∩B) = 0,2 : P_A(B) =",
       [
        "0,4",
        "0,1",
-       "2,5"
+       "0,7"
       ],
       0,
-      "0,2 / 0,5 = 0,4."
+      "0,2/0,5."
      ],
      [
-      "Dans P(A | B), l'événement que l'on suppose réalisé est :",
+      "P(A ∩ B) = :",
       [
-       "B",
-       "A",
-       "A ∩ B"
+       "P(A) × P_A(B)",
+       "P(A) + P(B)",
+       "P(A) − P(B)"
       ],
       0,
-      "On se place dans le cas où B a lieu."
+      "Formule des probabilités composées."
+     ],
+     [
+      "P_A(B) se lit :",
+      [
+       "probabilité de B sachant A",
+       "probabilité de A sachant B",
+       "A et B"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
-    "Indépendance et probabilités totales",
-    "A et B sont indépendants si P(A ∩ B) = P(A) × P(B). Si B1 et B2 forment une partition, P(A) = P(A | B1) × P(B1) + P(A | B2) × P(B2).",
+    "Arbre pondéré et formule des probabilités totales",
+    "## Arbre\nLes probabilités des branches issues d'un même nœud ont pour somme 1. On multiplie le long d'un chemin.\n## Formule\n$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$.\n## Exemple\n$P(A) = 0{,}3$, $P_A(B) = 0{,}8$, $P_{\\bar{A}}(B) = 0{,}1$ : $P(B) = 0{,}24 + 0{,}07 = 0{,}31$.",
     [
      [
-      "A et B indépendants avec P(A) = 0,5 et P(B) = 0,4 : P(A ∩ B) vaut",
+      "0,3 × 0,8 + 0,7 × 0,1 =",
       [
-       "0,2",
-       "0,9",
-       "0,1"
+       "0,31",
+       "0,24",
+       "0,38"
       ],
       0,
-      "0,5 × 0,4."
+      "0,24 + 0,07."
      ],
      [
-      "Si A et B sont indépendants et P(B) > 0, alors :",
+      "Les branches d'un même nœud ont pour somme :",
       [
-       "P(A | B) = P(A)",
-       "P(A | B) = 1",
-       "P(A ∩ B) = 0"
+       "1",
+       "0",
+       "2"
       ],
       0,
-      "Savoir B ne change pas la probabilité de A."
+      "Cas complets."
+     ],
+     [
+      "Sur un chemin de l'arbre on :",
+      [
+       "multiplie les probabilités",
+       "additionne",
+       "soustrait"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Indépendance",
+    "## Définition\n$A$ et $B$ sont indépendants si $P(A \\cap B) = P(A)P(B)$, ou de façon équivalente $P_A(B) = P(B)$.\n## Exemple\nDeux lancers de pièce : $P(\\text{Pile puis Pile}) = \\frac{1}{4}$.",
+    [
+     [
+      "A, B indépendants ⇒ P(A∩B) =",
+      [
+       "P(A) P(B)",
+       "P(A) + P(B)",
+       "P(A) − P(B)"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Deux lancers de pièce : P(Pile, Pile) =",
+      [
+       "1/4",
+       "1/2",
+       "1"
+      ],
+      0,
+      "(1/2)²."
+     ],
+     [
+      "A, B indépendants ⇒ P_A(B) =",
+      [
+       "P(B)",
+       "P(A)",
+       "0"
+      ],
+      0,
+      "Savoir A n'apporte rien."
+     ]
+    ]
+   ],
+   [
+    "Formule de Bayes",
+    "## Formule\n$P_B(A) = \\frac{P(A)P_A(B)}{P(B)}$.\n## Exemple\nAvec les données précédentes : $P_B(A) = \\frac{0{,}24}{0{,}31} \\approx 0{,}77$.\n## Utilité\nOn retourne un conditionnement (cause ↔ effet).",
+    [
+     [
+      "P_B(A) =",
+      [
+       "P(A)P_A(B)/P(B)",
+       "P(A) + P(B)",
+       "P(B)/P(A)"
+      ],
+      0,
+      "Bayes."
+     ],
+     [
+      "0,24 / 0,31 ≈",
+      [
+       "0,77",
+       "0,24",
+       "1,3"
+      ],
+      0,
+      "Division."
+     ],
+     [
+      "Bayes permet de :",
+      [
+       "inverser un conditionnement",
+       "calculer l'espérance",
+       "tracer une courbe"
+      ],
+      0,
+      "Utilité."
      ]
     ]
    ]
@@ -2032,54 +2308,146 @@
   "d": "Cosinus, sinus et valeurs usuelles.",
   "lessons": [
    [
-    "Cosinus et sinus",
-    "Sur le cercle trigonométrique, de rayon 1, le point associé à l'angle x a pour coordonnées (cos x, sin x). Pour tout x, cos² x + sin² x = 1.",
+    "Le cercle trigonométrique",
+    "## Définition\nLe cercle trigonométrique est le cercle de centre $O$ et de rayon 1, orienté dans le sens direct (anti-horaire).\n## Point repéré\nPour un réel $\\theta$, le point $M$ du cercle a pour coordonnées $(\\cos\\theta ; \\sin\\theta)$.",
     [
      [
-      "cos² x + sin² x vaut :",
+      "Rayon du cercle trigonométrique :",
       [
        "1",
-       "0",
-       "2"
+       "2",
+       "π"
       ],
       0,
-      "Le point est à distance 1 de l'origine."
+      "Par définition."
      ],
      [
-      "cos 0 vaut :",
+      "Coordonnées de M(θ) :",
+      [
+       "(cos θ ; sin θ)",
+       "(sin θ ; cos θ)",
+       "(θ ; 1)"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Sens direct :",
+      [
+       "anti-horaire",
+       "horaire",
+       "vertical"
+      ],
+      0,
+      "Convention."
+     ]
+    ]
+   ],
+   [
+    "Cosinus et sinus",
+    "## Propriétés\n$-1 \\le \\cos x \\le 1$ ; $-1 \\le \\sin x \\le 1$ ; périodiques de période $2\\pi$.\n## Parité\n$\\cos(-x) = \\cos x$ (paire) ; $\\sin(-x) = -\\sin x$ (impaire).",
+    [
+     [
+      "cos(−x) =",
+      [
+       "cos x",
+       "−cos x",
+       "sin x"
+      ],
+      0,
+      "Fonction paire."
+     ],
+     [
+      "sin(−x) =",
+      [
+       "−sin x",
+       "sin x",
+       "cos x"
+      ],
+      0,
+      "Fonction impaire."
+     ],
+     [
+      "Période de cos :",
+      [
+       "2π",
+       "π",
+       "1"
+      ],
+      0,
+      "Un tour complet."
+     ]
+    ]
+   ],
+   [
+    "Valeurs usuelles",
+    "## Tableau\n| Angle | 0 | π/6 | π/4 | π/3 | π/2 |\n| cos | 1 | √3/2 | √2/2 | 1/2 | 0 |\n| sin | 0 | 1/2 | √2/2 | √3/2 | 1 |\n## Remarque\nLes valeurs de cos se lisent en sens inverse de celles de sin.",
+    [
+     [
+      "cos(π/3) =",
+      [
+       "1/2",
+       "√3/2",
+       "√2/2"
+      ],
+      0,
+      "Valeur usuelle."
+     ],
+     [
+      "sin(π/2) =",
       [
        "1",
        "0",
        "−1"
       ],
       0,
-      "Le point est (1, 0)."
+      "Haut du cercle."
+     ],
+     [
+      "cos(π/2) =",
+      [
+       "0",
+       "1",
+       "−1"
+      ],
+      0,
+      "Point (0 ; 1)."
      ]
     ]
    ],
    [
-    "Valeurs usuelles",
-    "cos(π/3) = 1/2 ; sin(π/6) = 1/2 ; cos(π/2) = 0 ; sin(π/2) = 1 ; cos π = −1.",
+    "Angles associés",
+    "## Relations\n$\\cos(\\pi - x) = -\\cos x$ ; $\\sin(\\pi - x) = \\sin x$.\n$\\cos(\\pi + x) = -\\cos x$ ; $\\sin(\\pi + x) = -\\sin x$.\n$\\cos\\left(\\frac{\\pi}{2} - x\\right) = \\sin x$.\n## Exemple\n$\\cos\\frac{2\\pi}{3} = -\\cos\\frac{\\pi}{3} = -\\frac{1}{2}$.",
     [
      [
-      "sin(π/2) vaut :",
+      "cos(π − x) =",
       [
-       "1",
-       "0",
-       "1/2"
+       "−cos x",
+       "cos x",
+       "sin x"
       ],
       0,
-      "Le point est (0, 1)."
+      "Symétrie."
      ],
      [
-      "cos π vaut :",
+      "sin(π − x) =",
       [
-       "−1",
-       "1",
-       "0"
+       "sin x",
+       "−sin x",
+       "cos x"
       ],
       0,
-      "Le point est (−1, 0)."
+      "Symétrie d'axe vertical."
+     ],
+     [
+      "cos(2π/3) =",
+      [
+       "−1/2",
+       "1/2",
+       "−√3/2"
+      ],
+      0,
+      "−cos(π/3)."
      ]
     ]
    ]
