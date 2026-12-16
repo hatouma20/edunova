@@ -1,6 +1,8 @@
 @import 'tailwindcss';
 
 @theme {
+  /* Grands écrans : l'en-tête reprend sa maquette complète à partir de 1700 px. */
+  --breakpoint-3xl: 106.25rem;
   /* Marque : indigo. Les teintes 600/700/900 existaient déjà et ne changent pas. */
   --color-brand-50: #eef2ff;
   --color-brand-100: #e0e7ff;
