@@ -15,6 +15,7 @@ from app.core.errors import ApiError
 from app.core.pdf import pdf_response
 from app.modules.catalog.data import CODES
 from app.modules.courses.attachments import safe_filename
+from app.modules.resources.cover import first_page_jpeg
 from app.modules.resources.models import Resource
 from app.modules.teachers.models import TeacherProfile
 from app.modules.users import service
@@ -279,6 +280,25 @@ def download(resource_id: uuid.UUID, user: CurrentUser, db: Db, view: bool = Fal
     if resource.kind == "video" or resource.data is None:
         raise NOT_FOUND
     return pdf_response(resource.data, resource.filename or "document.pdf", view=view)
+
+
+@router.get("/resources/{resource_id}/cover", response_class=Response)
+def cover(resource_id: uuid.UUID, user: CurrentUser, db: Db) -> Response:
+    """Première page du PDF, créée à la première demande puis gardée (les anciens livres aussi)."""
+    resource, _ = visible(db, user, resource_id)
+    if resource.kind == "video" or resource.data is None:
+        raise NOT_FOUND
+    if not resource.cover_done:
+        resource.cover = first_page_jpeg(resource.data)
+        resource.cover_done = True
+        db.commit()
+    if resource.cover is None:
+        raise NOT_FOUND
+    return Response(
+        resource.cover,
+        media_type="image/jpeg",
+        headers={"Cache-Control": "private, max-age=3600", "X-Content-Type-Options": "nosniff"},
+    )
 
 
 @router.delete("/resources/{resource_id}", status_code=204)

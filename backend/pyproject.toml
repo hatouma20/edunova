@@ -12,6 +12,7 @@ dependencies = [
   "alembic",
   "psycopg[binary]>=3",
   "pillow",
+  "pypdfium2",
 ]
 
 [project.optional-dependencies]
@@ -47,3 +48,8 @@ python_version = "3.13"
 strict = true
 plugins = ["pydantic.mypy"]
 files = ["app"]
+
+[[tool.mypy.overrides]]
+# pypdfium2 ne fournit pas de types.
+module = ["pypdfium2", "pypdfium2.*"]
+ignore_missing_imports = true

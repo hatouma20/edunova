@@ -1,9 +1,11 @@
 """Niveau de l'élève et bibliothèque publique."""
 
+import io
 from datetime import date, timedelta
 
 from fastapi.testclient import TestClient
 from httpx2 import Response
+from PIL import Image
 
 from tests.conftest import PASSWORD, Signup
 from tests.helpers import approved_teacher, child_of
@@ -35,6 +37,13 @@ def publish(
         content=PDF,
         headers={"Content-Type": "application/pdf"},
     )
+
+
+def real_pdf() -> bytes:
+    page = Image.new("RGB", (300, 400), "white")
+    out = io.BytesIO()
+    page.save(out, "PDF")
+    return out.getvalue()
 
 
 def video(user: TestClient, title: str = "Les équations en vidéo", level: str = "b8") -> Response:
@@ -213,3 +222,37 @@ def test_registering_with_a_level_keeps_it_for_students_only(signup: Signup) -> 
     parent = signup("parent", "parent@example.com", level="b9")
     assert parent.get("/api/v1/auth/me").json()["user"]["level"] is None
     assert PASSWORD
+
+
+def test_the_cover_is_the_first_page_of_the_pdf(signup: Signup, admin: TestClient) -> None:
+    reply = admin.post(
+        "/api/v1/resources/files",
+        params={
+            "kind": "book",
+            "title": "Manuel",
+            "subject": "math",
+            "level": "b8",
+            "filename": "m.pdf",
+        },
+        content=real_pdf(),
+        headers={"Content-Type": "application/pdf"},
+    )
+    url = f"/api/v1/resources/{reply.json()['id']}/cover"
+    cover = admin.get(url)
+    assert cover.status_code == 200 and cover.headers["content-type"] == "image/jpeg"
+    image = Image.open(io.BytesIO(cover.content))
+    assert image.format == "JPEG" and image.width == 480
+    # Même règle d'accès que le fichier : une autre classe ne le voit pas.
+    assert student_with_level(signup, "b9").get(url).status_code == 404
+    assert student_with_level(signup, "b8", "autre@example.com").get(url).status_code == 200
+
+
+def test_a_pdf_that_cannot_be_drawn_has_no_cover(admin: TestClient) -> None:
+    resource_id = publish(admin, "Illisible", "b8", "book").json()["id"]
+    for _ in range(2):  # le second essai ne recalcule rien : même réponse
+        assert admin.get(f"/api/v1/resources/{resource_id}/cover").status_code == 404
+
+
+def test_videos_have_no_cover(admin: TestClient) -> None:
+    resource_id = video(admin).json()["id"]
+    assert admin.get(f"/api/v1/resources/{resource_id}/cover").status_code == 404

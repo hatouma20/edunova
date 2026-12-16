@@ -35,6 +35,10 @@ describe('library', () => {
     const read = wrapper.get('a[href="/api/v1/resources/r1/file?view=true"]')
     expect(read.attributes('target')).toBe('_blank')
     expect(read.attributes('download')).toBeUndefined()
+    // La couverture est la première page du PDF ; sans elle (erreur), la couverture générique reste.
+    const cover = wrapper.get('img[src="/api/v1/resources/r1/cover"]')
+    await cover.trigger('error')
+    expect(wrapper.find('img[src="/api/v1/resources/r1/cover"]').exists()).toBe(false)
   })
 
   it('asks a student without a class to pick one, then saves it', async () => {

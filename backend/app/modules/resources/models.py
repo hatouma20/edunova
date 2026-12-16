@@ -43,5 +43,7 @@ class Resource(Base):
         ForeignKey("users.id", ondelete="CASCADE"), index=True
     )
     # Masqué par l'administration : invisible pour les élèves, conservé pour l'auteur.
+    cover: Mapped[bytes | None] = mapped_column(LargeBinary, deferred=True)
+    cover_done: Mapped[bool] = mapped_column(Boolean, default=False, server_default=false())
     hidden: Mapped[bool] = mapped_column(Boolean, default=False, server_default=false())
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
