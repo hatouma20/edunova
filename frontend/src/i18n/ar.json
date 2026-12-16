@@ -39,7 +39,9 @@
     "activities": "النشاط",
     "followUp": "المتابعة الدراسية",
     "coursesActivities": "الدورات والأنشطة",
-    "helpSupport": "المساعدة والدعم"
+    "helpSupport": "المساعدة والدعم",
+    "myProfile": "ملفي",
+    "mySessions": "حصصي"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -49,7 +51,9 @@
     "searchShort": "بحث…",
     "familyTitle": "EduNova Family",
     "familyText": "ابقَ على اطلاع بنجاح طفلك",
-    "familyMore": "اعرف المزيد"
+    "familyMore": "اعرف المزيد",
+    "teacherSpace": "Learn · Teach · Inspire",
+    "searchTeacher": "ابحث عن تلميذ أو دورة أو مورد…"
   },
   "home": {
     "title": "EduNova: النجاح من السابعة أساسي إلى الباكالوريا",
@@ -718,7 +722,17 @@
       "details": "عرض الحصص",
       "contents": "محتوياتي",
       "shelf": "مكتبتي",
-      "monthSessions": "{count} حصة هذا الشهر"
+      "monthSessions": "{count} حصة هذا الشهر",
+      "lead": "علّم وألهم وأرشد تلاميذك نحو التميز!",
+      "kpiCourses": "دوراتي",
+      "kpiPupils": "تلاميذي",
+      "kpiGrade": "الأوراق",
+      "kpiRating": "التقييمات",
+      "sessionWith": "حصة مع {name}",
+      "viewSession": "عرض الحصة",
+      "assistantAsk": "أنشئ اختبارًا بالمساعد",
+      "today": "اليوم",
+      "pupilsAll": "عرض الكل"
     },
     "parent": {
       "intro": "متابعة أبنائك في لمحة.",

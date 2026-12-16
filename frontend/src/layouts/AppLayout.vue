@@ -52,7 +52,7 @@ const admin = [
   ['/help', 'support'],
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
+  teacher: [['/dashboard', 'dashboard'], ['/teacher/courses', 'teacherCourses'], ['/bookings', 'mySessions'], ['/library', 'library'], ['/teacher/slots', 'slots'], ['/teacher/profile', 'myProfile'], ['/account', 'settings']],
   student: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
   parent: [['/dashboard', 'dashboard'], ['/children', 'children'], ['/my/courses', 'followUp'], ['/courses', 'coursesActivities'], ['/my/assessments', 'assessments'], ['/library', 'library'], ['/teachers', 'teachers'], ['/bookings', 'meetings'], ['/games', 'games'], ['/account', 'settings'], ['/help', 'helpSupport']],
   admin,
@@ -81,6 +81,8 @@ const ICONS: Record<string, IconName> = {
   followUp: 'trend',
   coursesActivities: 'book',
   helpSupport: 'support',
+  myProfile: 'user',
+  mySessions: 'calendar',
   tutors: 'teacher',
   students: 'family',
   content: 'book',
@@ -118,6 +120,8 @@ const publicLinks: readonly (readonly [string, string, IconName])[] = [
 const query = ref('')
 const isAdmin = computed(() => auth.user?.role === 'admin' || auth.user?.role === 'super_admin')
 /** Maquettes administrateur et parent : carte du compte en bas du menu, déconnexion en icône dans la barre du haut. */
+/** Maquette enseignant : la barre du haut flotte sur la photo du bandeau, qui commence tout en haut de la page. */
+const overlay = computed(() => auth.user?.role === 'teacher' && route.path === '/dashboard')
 const isParent = computed(() => auth.user?.role === 'parent')
 const card = computed(() => isAdmin.value || auth.user?.role === 'parent')
 function search() {
@@ -131,6 +135,7 @@ const space = computed(() => {
   const role = auth.user?.role
   if (role === 'admin' || role === 'super_admin') return t('shell.adminSpace')
   if (role === 'parent') return t('shell.parentSpace')
+  if (role === 'teacher') return t('shell.teacherSpace')
   return t('home.tagline')
 })
 /** Connecté, on voit la coque (barre latérale) partout sauf sur l'accueil public, qui garde l'en-tête de la maquette. */
@@ -216,14 +221,14 @@ async function logout() {
       </aside>
     </template>
 
-    <div :class="shell ? 'flex min-h-screen flex-col' : 'contents'">
-      <header v-if="shell && auth.user" class="sticky top-0 z-20 flex h-[4.25rem] items-center gap-3 topbar px-4 print:hidden sm:px-7">
+    <div :class="shell ? 'relative flex min-h-screen flex-col' : 'contents'">
+      <header v-if="shell && auth.user" class="z-20 flex h-[4.25rem] items-center gap-3 px-4 print:hidden sm:px-7" :class="overlay ? 'absolute inset-x-0 top-0' : 'topbar sticky top-0'">
         <button ref="burger" type="button" class="btn-light size-11 p-0 lg:hidden" :aria-label="t('nav.menu')" :aria-expanded="open" aria-controls="site-menu" data-test="menu" @click="open = !open">
           <AppIcon :name="open ? 'close' : 'menu'" />
         </button>
         <div role="search" class="relative hidden min-w-0 max-w-[29rem] flex-1 sm:block">
           <AppIcon name="search" class="pointer-events-none absolute z-10 start-4 top-1/2 size-5 -translate-y-1/2 text-brand-800" />
-          <input v-model="query" type="text" enterkeyhint="search" data-test="shell-search" maxlength="80" class="h-11 w-full rounded-xl border-0 bg-surface/80 ps-12 pe-4 text-sm text-slate-900 shadow-sm ring-1 ring-slate-200/70 backdrop-blur placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : t('shell.search')" :aria-label="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : t('shell.search')" @keydown.enter.prevent="search" />
+          <input v-model="query" type="text" enterkeyhint="search" data-test="shell-search" maxlength="80" class="h-11 w-full rounded-xl border-0 bg-surface/80 ps-12 pe-4 text-sm text-slate-900 shadow-sm ring-1 ring-slate-200/70 backdrop-blur placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : auth.user?.role === 'teacher' ? t('shell.searchTeacher') : t('shell.search')" :aria-label="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : auth.user?.role === 'teacher' ? t('shell.searchTeacher') : t('shell.search')" @keydown.enter.prevent="search" />
         </div>
         <div class="ms-auto flex items-center gap-2.5">
           <LanguageMenu />
@@ -282,7 +287,7 @@ async function logout() {
         </div>
       </header>
 
-      <main id="content" class="mx-auto w-full flex-1" :class="wide ? '' : fluid ? 'px-4 pb-8 pt-2 sm:px-7' : 'max-w-6xl px-4 py-6 sm:px-8 sm:py-8'">
+      <main id="content" class="mx-auto w-full flex-1" :class="wide ? '' : fluid ? (overlay ? 'px-4 pb-8 sm:px-7' : 'px-4 pb-8 pt-2 sm:px-7') : 'max-w-6xl px-4 py-6 sm:px-8 sm:py-8'">
         <RouterView :key="$route.fullPath" />
       </main>
 

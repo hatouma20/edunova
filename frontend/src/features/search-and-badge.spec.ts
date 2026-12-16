@@ -30,6 +30,7 @@ describe('unread notifications badge', () => {
     fakeApi({ 'GET /auth/me': session('teacher'), 'GET /notifications': { items: [], unread: 0 } })
     const { wrapper } = await visit('/teacher/slots')
 
-    expect(wrapper.find('a[href="/notifications"]').text()).toBe('Notifications')
+    expect(wrapper.find('a[href="/notifications"]').text()).toBe('')
+    expect(wrapper.find('a[href="/notifications"]').attributes('aria-label')).toBe('Notifications')
   })
 })

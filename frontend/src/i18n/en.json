@@ -39,7 +39,9 @@
     "activities": "Activity",
     "followUp": "School progress",
     "coursesActivities": "Courses & Activities",
-    "helpSupport": "Help & Support"
+    "helpSupport": "Help & Support",
+    "myProfile": "My profile",
+    "mySessions": "My sessions"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -49,7 +51,9 @@
     "searchShort": "Search…",
     "familyTitle": "EduNova Family",
     "familyText": "Stay connected with your child’s success",
-    "familyMore": "Learn more"
+    "familyMore": "Learn more",
+    "teacherSpace": "Learn · Teach · Inspire",
+    "searchTeacher": "Search a student, a course, a resource…"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -718,7 +722,17 @@
       "details": "See sessions",
       "contents": "My content",
       "shelf": "My library",
-      "monthSessions": "{count} session(s) this month"
+      "monthSessions": "{count} session(s) this month",
+      "lead": "Teach, inspire and guide your students towards excellence!",
+      "kpiCourses": "My courses",
+      "kpiPupils": "My students",
+      "kpiGrade": "Papers",
+      "kpiRating": "Reviews",
+      "sessionWith": "Session with {name}",
+      "viewSession": "View the session",
+      "assistantAsk": "Create a quiz with the assistant",
+      "today": "Today",
+      "pupilsAll": "See all"
     },
     "parent": {
       "intro": "Your children's progress at a glance.",
