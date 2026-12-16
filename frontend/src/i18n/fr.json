@@ -45,7 +45,11 @@
     "adminSpace": "Admin Panel",
     "parentSpace": "Espace parent",
     "search": "Rechercher un cours, un enseignant, une ressource…",
-    "searchAdmin": "Rechercher un utilisateur, un cours…"
+    "searchAdmin": "Rechercher un utilisateur, un cours…",
+    "searchShort": "Rechercher…",
+    "familyTitle": "EduNova Family",
+    "familyText": "Restez connecté avec la réussite de votre enfant",
+    "familyMore": "En savoir plus"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
@@ -739,7 +743,18 @@
       "more": "Voir plus",
       "planning": "Voir planning",
       "all": "Voir tout",
-      "noActivity": "Aucune activité pour le moment."
+      "noActivity": "Aucune activité pour le moment.",
+      "greatTitle": "Très bien !",
+      "greatText": "Continuez comme ça !",
+      "goodTitle": "Bien !",
+      "goodText": "Encore un petit effort.",
+      "startTitle": "C’est un bon début !",
+      "startText": "Chaque leçon compte.",
+      "zeroTitle": "C’est parti !",
+      "zeroText": "Commencez un premier cours.",
+      "achievements": "Voir ses réussites",
+      "sessionWith": "Séance avec {name}",
+      "open": "Détails"
     },
     "admin": {
       "trend": "Nouveaux comptes · 14 jours",

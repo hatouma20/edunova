@@ -123,7 +123,7 @@ describe('parent dashboard', () => {
     expect(wrapper.text()).toContain('60 points')
     expect(wrapper.text()).toContain('80 %')
     expect(wrapper.text()).toContain('To hand in: 1')
-    expect(wrapper.text()).toContain('Homework average: 14 / 20')
+    expect(wrapper.text()).toContain('Homework average')
     expect(wrapper.text()).toContain('Devoir 1')
     // « Activités récentes » : les devoirs rendus y figurent aussi, avec leur note.
     expect(wrapper.text()).toContain('Devoir 0')

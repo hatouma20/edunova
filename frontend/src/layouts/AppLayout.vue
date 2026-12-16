@@ -118,6 +118,7 @@ const publicLinks: readonly (readonly [string, string, IconName])[] = [
 const query = ref('')
 const isAdmin = computed(() => auth.user?.role === 'admin' || auth.user?.role === 'super_admin')
 /** Maquettes administrateur et parent : carte du compte en bas du menu, déconnexion en icône dans la barre du haut. */
+const isParent = computed(() => auth.user?.role === 'parent')
 const card = computed(() => isAdmin.value || auth.user?.role === 'parent')
 function search() {
   const q = query.value.trim()
@@ -192,6 +193,12 @@ async function logout() {
             </RouterLink>
           </template>
         </nav>
+        <div v-if="isParent" class="mx-3 mb-3 shrink-0 rounded-2xl bg-gradient-to-br from-[#3b3fd1] to-[#5b3fd1] p-3 text-center shadow-lg ring-1 ring-white/20">
+          <span class="mx-auto mb-1 grid size-9 place-items-center rounded-full bg-amber-300/90 text-[#0b1a63]"><AppIcon name="family" class="size-5" /></span>
+          <p class="text-sm font-extrabold">{{ t('shell.familyTitle') }}</p>
+          <p class="mt-0.5 text-[0.7rem] leading-snug text-white/80">{{ t('shell.familyText') }}</p>
+          <RouterLink to="/about" class="mt-2 inline-flex min-h-8 items-center rounded-lg bg-[#0b1a63]/80 px-3 text-[0.72rem] font-semibold hover:bg-[#0b1a63]">{{ t('shell.familyMore') }}</RouterLink>
+        </div>
         <div class="shrink-0 px-3 pb-4 pt-2">
           <div v-if="card && auth.user" class="flex items-center gap-2.5 rounded-xl bg-white/5 px-2.5 py-2 ring-1 ring-white/10">
             <UserAvatar :name="auth.user.full_name" size="sm" />
@@ -216,7 +223,7 @@ async function logout() {
         </button>
         <div role="search" class="relative hidden min-w-0 max-w-[29rem] flex-1 sm:block">
           <AppIcon name="search" class="pointer-events-none absolute z-10 start-4 top-1/2 size-5 -translate-y-1/2 text-brand-800" />
-          <input v-model="query" type="text" enterkeyhint="search" data-test="shell-search" maxlength="80" class="h-11 w-full rounded-xl border-0 bg-surface/80 ps-12 pe-4 text-sm text-slate-900 shadow-sm ring-1 ring-slate-200/70 backdrop-blur placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="isAdmin ? t('shell.searchAdmin') : t('shell.search')" :aria-label="isAdmin ? t('shell.searchAdmin') : t('shell.search')" @keydown.enter.prevent="search" />
+          <input v-model="query" type="text" enterkeyhint="search" data-test="shell-search" maxlength="80" class="h-11 w-full rounded-xl border-0 bg-surface/80 ps-12 pe-4 text-sm text-slate-900 shadow-sm ring-1 ring-slate-200/70 backdrop-blur placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : t('shell.search')" :aria-label="isAdmin ? t('shell.searchAdmin') : isParent ? t('shell.searchShort') : t('shell.search')" @keydown.enter.prevent="search" />
         </div>
         <div class="ms-auto flex items-center gap-2.5">
           <LanguageMenu />

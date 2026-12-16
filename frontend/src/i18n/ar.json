@@ -45,7 +45,11 @@
     "adminSpace": "لوحة الإدارة",
     "parentSpace": "فضاء الولي",
     "search": "ابحث عن درس أو مدرّس أو مورد…",
-    "searchAdmin": "ابحث عن مستخدم أو درس…"
+    "searchAdmin": "ابحث عن مستخدم أو درس…",
+    "searchShort": "بحث…",
+    "familyTitle": "EduNova Family",
+    "familyText": "ابقَ على اطلاع بنجاح طفلك",
+    "familyMore": "اعرف المزيد"
   },
   "home": {
     "title": "EduNova: النجاح من السابعة أساسي إلى الباكالوريا",
@@ -739,7 +743,18 @@
       "more": "عرض المزيد",
       "planning": "عرض الجدول",
       "all": "عرض الكل",
-      "noActivity": "لا يوجد نشاط بعد."
+      "noActivity": "لا يوجد نشاط بعد.",
+      "greatTitle": "ممتاز!",
+      "greatText": "واصل هكذا!",
+      "goodTitle": "جيد!",
+      "goodText": "بقي القليل من الجهد.",
+      "startTitle": "بداية جيدة!",
+      "startText": "كل درس مهم.",
+      "zeroTitle": "هيا نبدأ!",
+      "zeroText": "ابدأ أول دورة.",
+      "achievements": "عرض إنجازاته",
+      "sessionWith": "حصة مع {name}",
+      "open": "التفاصيل"
     },
     "admin": {
       "trend": "الحسابات الجديدة · 14 يومًا",

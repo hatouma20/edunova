@@ -45,7 +45,11 @@
     "adminSpace": "Admin panel",
     "parentSpace": "Parent space",
     "search": "Search a course, a teacher, a resource…",
-    "searchAdmin": "Search a user, a course…"
+    "searchAdmin": "Search a user, a course…",
+    "searchShort": "Search…",
+    "familyTitle": "EduNova Family",
+    "familyText": "Stay connected with your child’s success",
+    "familyMore": "Learn more"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -739,7 +743,18 @@
       "more": "See more",
       "planning": "See schedule",
       "all": "See all",
-      "noActivity": "No activity yet."
+      "noActivity": "No activity yet.",
+      "greatTitle": "Very good!",
+      "greatText": "Keep it up!",
+      "goodTitle": "Good!",
+      "goodText": "Just a little more effort.",
+      "startTitle": "A good start!",
+      "startText": "Every lesson counts.",
+      "zeroTitle": "Let’s go!",
+      "zeroText": "Start a first course.",
+      "achievements": "See achievements",
+      "sessionWith": "Session with {name}",
+      "open": "Details"
     },
     "admin": {
       "trend": "New accounts · 14 days",
