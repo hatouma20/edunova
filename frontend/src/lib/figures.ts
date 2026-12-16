@@ -226,6 +226,7 @@ function thales(q: Params): Shape[] {
 function numberline(q: Params): Shape[] {
   const from = Math.round(num(q.get('from'), -5))
   const to = Math.max(from + 2, Math.round(num(q.get('to'), 5)))
+  const step = to - from > 12 ? 5 : 1
   const x = (value: number): number => 30 + ((value - from) / (to - from)) * 260
   const y = 115
   const shapes: Shape[] = [
@@ -234,7 +235,8 @@ function numberline(q: Params): Shape[] {
     { t: 'poly', pts: [[14, y], [23, y - 5], [23, y + 5]], fill: INK },
   ]
   for (let v = from; v <= to; v += 1) {
-    shapes.push({ t: 'line', a: [x(v), y - 6], b: [x(v), y + 6] }, text([x(v), y + 24], String(v).replace('-', '−'), { size: 12, bold: v === 0 }))
+    shapes.push({ t: 'line', a: [x(v), y - 6], b: [x(v), y + 6] })
+    if (v % step === 0) shapes.push(text([x(v), y + 24], String(v).replace('-', '−'), { size: 12, bold: v === 0 }))
   }
   for (const item of list(q.get('pts'))) {
     const [value, label] = item.split(':')

@@ -133,3 +133,23 @@ def test_mixing_keeps_the_right_answer_and_spreads_its_position() -> None:
         for sample_question in lesson["questions"]
     }
     assert positions >= {0, 1, 2}
+
+
+FIGURES = {
+    "triangle", "right-triangle", "trig", "rectangle", "square", "parallelogram", "circle", "angle",
+    "parallels", "thales", "numberline", "graph", "barchart", "symmetry",
+}
+
+
+def test_every_figure_call_in_a_lesson_is_well_formed() -> None:
+    """Une figure mal écrite s'afficherait comme du texte : on l'empêche dès le chargement."""
+    call = re.compile(r"^!\[[^\]]*\]\(fig:([a-z-]+)(\?[^()]*)?\)$")
+    found = 0
+    for sample in SAMPLES:
+        for lesson in sample["lessons"]:
+            for line in lesson["content"].split("\n"):
+                if line.lstrip().startswith("!["):
+                    match = call.match(line.strip())
+                    assert match and match.group(1) in FIGURES, line
+                    found += 1
+    assert found > 20

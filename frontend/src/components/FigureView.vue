@@ -25,6 +25,6 @@ const points = (pts: [number, number][]): string => pts.map((p) => `${p[0]},${p[
         <text v-else :x="shape.at[0]" :y="shape.at[1]" :text-anchor="shape.anchor ?? 'middle'" :font-size="shape.size ?? 14" :font-weight="shape.bold ? 700 : 500" :fill="shape.color ?? '#334155'">{{ shape.text }}</text>
       </template>
     </svg>
-    <figcaption v-if="alt" class="mt-1 text-center text-sm text-slate-500">{{ alt }}</figcaption>
+    <figcaption v-if="alt" dir="auto" class="mt-1 text-center text-sm text-slate-500">{{ alt }}</figcaption>
   </figure>
 </template>
