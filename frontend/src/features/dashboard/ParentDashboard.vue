@@ -205,6 +205,9 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
               <RouterLink to="/bookings" class="inline-flex min-h-8 shrink-0 items-center rounded-lg bg-[#3b3fd1] px-3 text-xs font-semibold text-white hover:brightness-110">{{ t('dashboard.parent.open') }}</RouterLink>
             </li>
           </ul>
+          <p class="px-5 pb-3 pt-2">
+            <RouterLink to="/teachers" class="inline-flex min-h-9 items-center gap-2 text-sm font-semibold text-[#3b3fd1] hover:underline" data-test="request-session"><AppIcon name="calendar" class="size-4" />{{ t('dashboard.parent.requestSession') }}</RouterLink>
+          </p>
         </DashPanel>
       </div>
 

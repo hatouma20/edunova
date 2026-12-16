@@ -828,7 +828,8 @@
       "zeroText": "ابدأ أول دورة.",
       "achievements": "عرض إنجازاته",
       "sessionWith": "حصة مع {name}",
-      "open": "التفاصيل"
+      "open": "التفاصيل",
+      "requestSession": "طلب حصة"
     },
     "admin": {
       "trend": "الحسابات الجديدة · 14 يومًا",

@@ -828,7 +828,8 @@
       "zeroText": "Commencez un premier cours.",
       "achievements": "Voir ses réussites",
       "sessionWith": "Séance avec {name}",
-      "open": "Détails"
+      "open": "Détails",
+      "requestSession": "Demander une séance"
     },
     "admin": {
       "trend": "Nouveaux comptes · 14 jours",

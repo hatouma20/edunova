@@ -128,6 +128,10 @@ describe('parent dashboard', () => {
     // « Activités récentes » : les devoirs rendus y figurent aussi, avec leur note.
     expect(wrapper.text()).toContain('Devoir 0')
     expect(wrapper.text()).toContain('14 / 20')
+    // Le lien vers les enseignants, d'où l'on envoie une demande de séance.
+    const link = wrapper.get('[data-test="request-session"]')
+    expect(link.attributes('href')).toBe('/teachers')
+    expect(link.text()).toBe('Request a session')
   })
 
   it('switches between children and recommends the library of the child level', async () => {

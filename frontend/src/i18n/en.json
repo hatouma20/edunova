@@ -828,7 +828,8 @@
       "zeroText": "Start a first course.",
       "achievements": "See achievements",
       "sessionWith": "Session with {name}",
-      "open": "Details"
+      "open": "Details",
+      "requestSession": "Request a session"
     },
     "admin": {
       "trend": "New accounts · 14 days",
