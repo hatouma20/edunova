@@ -9,6 +9,7 @@ import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
+import CourseDrafts from './CourseDrafts.vue'
 import CourseForm from './CourseForm.vue'
 import LessonFiles from './LessonFiles.vue'
 import LessonForm, { type LessonData } from './LessonForm.vue'
@@ -96,6 +97,8 @@ async function remove() {
           <button type="button" class="btn-light" @click="act('DELETE', `/teacher/lessons/${lesson.id}`)">{{ t('courses.delete') }}</button>
         </li>
       </ol>
+      <CourseDrafts :course-id="id" :ai="assistant.data.value ?? undefined" @added="reload" />
+
       <h3 class="mb-2 mt-6 text-lg font-bold">{{ editing ? editing.data.title : t('courses.addLesson') }}</h3>
       <LessonForm :key="formKey" :lesson="editing?.data" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? id : undefined" @save="saveLesson" />
       <p v-if="assistant.data.value?.enabled && !assistant.data.value.ready" role="status" class="muted mt-2">{{ t('assistant.starting') }}</p>

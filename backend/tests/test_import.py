@@ -1,0 +1,219 @@
+"""Import d'un PDF ou d'un document Word : des leçons proposées, jamais enregistrées seules."""
+
+import io
+import subprocess
+import zipfile
+from typing import Any
+
+import pytest
+from fastapi.testclient import TestClient
+
+from app.modules.courses import importer
+from tests.conftest import Signup
+from tests.helpers import approved_teacher
+from tests.test_courses import COURSE
+
+FRACTIONS = (
+    "Une fraction représente une partie d'un tout. "
+    "Le dénominateur dit en combien de parts on coupe."
+)
+EQUATIONS = (
+    "Une équation est une égalité avec une inconnue. On isole l'inconnue en gardant l'équilibre."
+)
+
+
+def pdf(lines: list[str]) -> bytes:
+    stream = (
+        "BT /F1 12 Tf 72 720 Td 16 TL\n" + "\n".join(f"({line}) Tj T*" for line in lines) + "\nET"
+    )
+    objects = [
+        "<</Type/Catalog/Pages 2 0 R>>",
+        "<</Type/Pages/Kids[3 0 R]/Count 1>>",
+        "<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]/Contents 4 0 R"
+        "/Resources<</Font<</F1 5 0 R>>>>>>",
+        f"<</Length {len(stream)}>>\nstream\n{stream}\nendstream",
+        "<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>",
+    ]
+    out = "%PDF-1.4\n" + "".join(
+        f"{i + 1} 0 obj\n{body}\nendobj\n" for i, body in enumerate(objects)
+    )
+    return (out + "trailer\n<</Root 1 0 R/Size 6>>\n%%EOF\n").encode("latin-1")
+
+
+def docx(paragraphs: list[tuple[str, str | None]]) -> bytes:
+    ns = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+    body = ""
+    for text, style in paragraphs:
+        props = f'<w:pPr><w:pStyle w:val="{style}"/></w:pPr>' if style else ""
+        body += f"<w:p>{props}<w:r><w:t>{text}</w:t></w:r></w:p>"
+    xml = f'<?xml version="1.0"?><w:document xmlns:w="{ns}"><w:body>{body}</w:body></w:document>'
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as archive:
+        archive.writestr("word/document.xml", xml)
+    return out.getvalue()
+
+
+def send(teacher: TestClient, course_id: str, data: bytes) -> Any:
+    return teacher.post(f"/api/v1/teacher/courses/{course_id}/import", content=data)
+
+
+@pytest.fixture
+def owner(signup: Signup, admin: TestClient) -> tuple[TestClient, str]:
+    teacher, _ = approved_teacher(signup, admin)
+    return teacher, str(teacher.post("/api/v1/teacher/courses", json=COURSE).json()["id"])
+
+
+def test_a_word_document_is_split_at_its_headings(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    data = docx(
+        [
+            ("Les fractions", "Heading1"),
+            (FRACTIONS, None),
+            ("Les équations", "Heading1"),
+            (EQUATIONS, None),
+        ]
+    )
+
+    response = send(teacher, course_id, data)
+
+    assert response.status_code == 200
+    assert response.json() == {
+        "lessons": [
+            {"title": "Les fractions", "content": FRACTIONS},
+            {"title": "Les équations", "content": EQUATIONS},
+        ],
+        "truncated": False,
+    }
+    # Rien n'est enregistré : c'est l'enseignant qui ajoutera les leçons.
+    assert teacher.get("/api/v1/teacher/courses").json()[0]["lessons"] == []
+
+
+def test_a_pdf_is_read_and_split_at_its_numbered_titles(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    # Police standard sans accents : le texte du fichier d'essai reste en ASCII.
+    plain = "Le denominateur dit en combien de parts on coupe le tout."
+    data = pdf(
+        [
+            "Chapitre 1 Les fractions",
+            plain,
+            "Chapitre 2 Les equations",
+            "On isole l'inconnue des deux cotes.",
+        ]
+    )
+
+    response = send(teacher, course_id, data)
+
+    lessons = response.json()["lessons"]
+    assert [lesson["title"] for lesson in lessons] == [
+        "Chapitre 1 Les fractions",
+        "Chapitre 2 Les equations",
+    ]
+    assert lessons[0]["content"] == plain
+
+
+def test_text_without_titles_becomes_one_lesson(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+
+    lessons = send(teacher, course_id, docx([(FRACTIONS, None), (EQUATIONS, None)])).json()[
+        "lessons"
+    ]
+
+    assert len(lessons) == 1
+    assert EQUATIONS in lessons[0]["content"]
+
+
+def test_a_long_text_is_cut_into_several_lessons(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    paragraphs = [(f"Paragraphe {i}. " + "Texte de cours. " * 120, None) for i in range(12)]
+
+    lessons = send(teacher, course_id, docx(paragraphs)).json()["lessons"]
+
+    assert len(lessons) > 1
+    assert all(len(lesson["content"]) <= importer.LESSON_LIMIT for lesson in lessons)
+
+
+def test_the_format_comes_from_the_content_not_the_name(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+
+    for data in (b"just some text", b"", b"MZ\x90\x00" + b"0" * 100):
+        response = send(teacher, course_id, data)
+        assert (response.status_code, response.json()["error"]["code"]) == (
+            415,
+            "import_unsupported",
+        )
+    broken = send(teacher, course_id, b"%PDF-1.4 not really a pdf")
+    assert (broken.status_code, broken.json()["error"]["code"]) == (422, "import_unreadable")
+    empty = send(teacher, course_id, docx([]))
+    assert (empty.status_code, empty.json()["error"]["code"]) == (422, "import_empty")
+
+
+def test_a_document_that_is_too_big_is_refused(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+
+    response = send(teacher, course_id, b"%PDF-" + b"0" * (importer.MAX_SIZE + 1))
+
+    assert (response.status_code, response.json()["error"]["code"]) == (413, "file_too_large")
+
+
+def test_a_zip_that_unpacks_to_too_much_is_refused(
+    owner: tuple[TestClient, str], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    teacher, course_id = owner
+    monkeypatch.setattr(importer, "MAX_DOCX_UNPACKED", 100)
+
+    response = send(teacher, course_id, docx([("Les fractions", "Heading1")] * 3))
+
+    assert (response.status_code, response.json()["error"]["code"]) == (413, "file_too_large")
+
+
+def test_an_old_doc_goes_through_antiword(
+    owner: tuple[TestClient, str], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    teacher, course_id = owner
+    ole = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" + b"0" * 64
+    seen: list[list[str]] = []
+
+    def fake_run(command: list[str], **_: object) -> subprocess.CompletedProcess[bytes]:
+        seen.append(command)
+        text = (
+            f"Chapitre 1 Les fractions\n\n{FRACTIONS}\n\nChapitre 2 Les equations\n\n{EQUATIONS}\n"
+        )
+        return subprocess.CompletedProcess(command, 0, text.encode(), b"")
+
+    monkeypatch.setattr(importer.shutil, "which", lambda _: "/usr/bin/antiword")
+    monkeypatch.setattr(importer.subprocess, "run", fake_run)
+
+    lessons = send(teacher, course_id, ole).json()["lessons"]
+
+    assert [lesson["title"] for lesson in lessons] == [
+        "Chapitre 1 Les fractions",
+        "Chapitre 2 Les equations",
+    ]
+    assert seen[0][0] == "/usr/bin/antiword"
+
+
+def test_an_old_doc_without_the_tool_or_that_fails_is_reported(
+    owner: tuple[TestClient, str], monkeypatch: pytest.MonkeyPatch
+) -> None:
+    teacher, course_id = owner
+    ole = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" + b"0" * 64
+
+    monkeypatch.setattr(importer.shutil, "which", lambda _: None)
+    assert send(teacher, course_id, ole).json()["error"]["code"] == "import_doc_unavailable"
+
+    def timeout(command: list[str], **_: object) -> None:
+        raise subprocess.TimeoutExpired(command, 20)
+
+    monkeypatch.setattr(importer.shutil, "which", lambda _: "/usr/bin/antiword")
+    monkeypatch.setattr(importer.subprocess, "run", timeout)
+    assert send(teacher, course_id, ole).json()["error"]["code"] == "import_unreadable"
+
+
+def test_only_the_author_may_import(signup: Signup, admin: TestClient) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = str(teacher.post("/api/v1/teacher/courses", json=COURSE).json()["id"])
+    intruder, _ = approved_teacher(signup, admin, "other@example.com")
+    data = docx([(FRACTIONS, None)])
+
+    assert send(intruder, course_id, data).status_code == 404
+    assert send(signup("student"), course_id, data).status_code == 403

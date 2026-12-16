@@ -1,6 +1,8 @@
 FROM python:3.13-slim AS base
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+# antiword lit les anciens documents .doc de l'import de cours (voir courses/importer.py)
+RUN apt-get update && apt-get install -y --no-install-recommends antiword && rm -rf /var/lib/apt/lists/*
 # requirements.lock fige les versions (voir docs/INSTALLATION.md)
 COPY pyproject.toml requirements.lock* ./
 COPY app ./app

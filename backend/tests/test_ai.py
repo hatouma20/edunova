@@ -307,3 +307,74 @@ def test_the_teacher_can_tell_when_the_model_is_ready(
     teacher, _ = approved_teacher(signup, admin)
 
     assert teacher.get("/api/v1/teacher/ai").json() == {"enabled": True, "ready": True}
+
+
+OUTLINE = {
+    "lessons": [
+        {"title": "Les fractions", "content": "Une fraction représente une partie d'un tout. " * 3},
+        {
+            "title": "Comparer",
+            "content": "Pour comparer deux fractions, on les met au même dénominateur.",
+        },
+        {"title": "x", "content": "trop court"},
+    ]
+}
+
+
+def ask_outline(teacher: TestClient, course_id: str, **body: Any) -> Any:
+    payload = {
+        "description": "Un cours sur les fractions pour débutants, avec des exemples.",
+        **body,
+    }
+    return teacher.post(f"/api/v1/teacher/courses/{course_id}/outline-draft", json=payload)
+
+
+def test_the_teacher_gets_a_course_outline_that_is_not_saved(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = draft_course(teacher)
+    model.reply = json.dumps(OUTLINE)
+
+    response = ask_outline(teacher, course_id, lessons=3)
+
+    assert response.status_code == 200
+    assert [lesson["title"] for lesson in response.json()["lessons"]] == [
+        "Les fractions",
+        "Comparer",
+    ]
+    assert response.json()["dropped"] == 1  # une leçon inexploitable a été écartée
+    sent = model.requests[0]
+    assert "3 short lessons" in sent["messages"][0]["content"]
+    assert "fractions" in sent["messages"][1]["content"]
+    assert teacher.get("/api/v1/teacher/courses").json()[0]["lessons"] == []
+
+
+def test_the_outline_needs_a_real_description_and_a_usable_answer(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = draft_course(teacher)
+
+    assert ask_outline(teacher, course_id, description="court").status_code == 422
+    assert ask_outline(teacher, course_id, lessons=9).status_code == 422
+    model.reply = json.dumps({"lessons": [OUTLINE["lessons"][2]]})
+    response = ask_outline(teacher, course_id)
+    assert (response.status_code, response.json()["error"]["code"]) == (502, "ai_unusable")
+
+
+def test_only_the_approved_author_may_ask_for_an_outline(
+    signup: Signup, admin: TestClient, model: FakeModel
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    course_id = draft_course(teacher)
+    intruder, _ = approved_teacher(signup, admin, "other@example.com")
+    newcomer = signup("teacher", "new@example.com")
+
+    assert ask_outline(intruder, course_id).status_code == 404
+    assert ask_outline(signup("student"), course_id).status_code == 403
+    assert (
+        ask_outline(newcomer, draft_course(newcomer)).json()["error"]["code"]
+        == "profile_not_approved"
+    )
+    assert model.requests == []
