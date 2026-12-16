@@ -8,9 +8,10 @@ import AppIcon from '../../components/AppIcon.vue'
 import RingProgress from '../../components/charts/RingProgress.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import UserAvatar from '../../components/UserAvatar.vue'
+import { thumbOf } from '../../lib/subjectThumb'
 import { useFormat, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
-import ResourceCard from '../resources/ResourceCard.vue'
+import ResourceRow from '../resources/ResourceRow.vue'
 import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
 import DateBadge from './DateBadge.vue'
@@ -57,12 +58,6 @@ const cards = computed(() =>
     }
   }),
 )
-const todo = computed(() =>
-  (assessments.data.value ?? [])
-    .filter(pending)
-    .sort((a, b) => a.due_at.localeCompare(b.due_at))
-    .slice(0, 5),
-)
 const sessions = computed(() =>
   (bookings.data.value ?? [])
     .filter((item) => item.status !== 'cancelled' && new Date(item.starts_at) > new Date())
@@ -85,11 +80,25 @@ const followedCourses = computed(() =>
     .sort((a, b) => b.completed / Math.max(b.lessons, 1) - a.completed / Math.max(a.lessons, 1))
     .slice(0, 3),
 )
+/** Les derniers devoirs et examens, rendus ou non, du plus récent au plus ancien. */
+const recent = computed(() =>
+  (assessments.data.value ?? [])
+    .filter((item) => item.student_id === current.value?.child.id)
+    .sort((a, b) => b.due_at.localeCompare(a.due_at))
+    .slice(0, 3),
+)
+/** Avancement de chaque cours suivi, pour les barres à côté de l'anneau. */
+const bars = computed(() =>
+  (courses.data.value ?? [])
+    .filter((item) => item.student_id === current.value?.child.id)
+    .slice(0, 5)
+    .map((item) => ({ id: item.course_id, title: item.title, percent: Math.round((item.completed / Math.max(item.lessons, 1)) * 100) })),
+)
 const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0] ?? '')
 </script>
 
 <template>
-  <DashHero flip :title="`${t('dashboard.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.parent.intro')">
+  <DashHero flip :title="`${t('dashboard.helloPlain', { name: firstName })} 👋`" :subtitle="t('dashboard.parent.lead')">
     <template #art>
       <img :src="HERO" alt="" class="size-full object-cover object-top [mask-image:linear-gradient(to_right,black_70%,transparent)] rtl:[mask-image:linear-gradient(to_left,black_70%,transparent)]" />
     </template>
@@ -109,68 +118,67 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
       <RouterLink to="/children" class="btn">{{ t('children.add') }}</RouterLink>
     </div>
     <template v-else-if="current">
-      <ul class="mb-5 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <ul class="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <SoftStat icon="trend" tone="bg-emerald-100 text-emerald-700" :value="current.average === null ? '–' : current.average" :unit="current.average === null ? '' : ' %'" :label="t('dashboard.parent.quizAverage')" />
         <SoftStat icon="book" tone="bg-brand-50 text-brand-700" :value="current.followed" :label="t('dashboard.coursesFollowed')" :hint="`${current.done} / ${current.lessons} ${t('dashboard.lessonsDone').toLowerCase()}`" />
         <SoftStat icon="check" tone="bg-sky-100 text-sky-800" :value="current.handed" :label="t('dashboard.parent.handed')" :hint="current.due ? t('dashboard.parent.due', { count: current.due }) : undefined" to="/my/assessments" />
         <SoftStat icon="star" tone="bg-amber-100 text-amber-700" :value="current.mark === null ? '–' : current.mark" :unit="current.mark === null ? '' : ' / 20'" :label="t('dashboard.parent.markLabel')" :hint="`${current.points} ${t('dashboard.points').toLowerCase()}`" />
       </ul>
 
-      <div class="mb-5 grid gap-5 lg:grid-cols-5">
-        <DashPanel :title="t('dashboard.parent.progressOf', { name: childFirst })" class="lg:col-span-3">
-          <div class="flex flex-wrap items-center gap-6">
-            <RingProgress :value="current.done" :max="current.lessons" :label="t('dashboard.lessonsDone')" :size="132" />
-            <dl class="grid min-w-0 flex-1 grid-cols-3 divide-x divide-slate-100 rounded-xl bg-slate-50 py-3 text-center rtl:divide-x-reverse">
-              <div>
-                <dt class="muted">{{ t('dashboard.coursesFollowed') }}</dt>
-                <dd class="text-xl font-extrabold" dir="ltr">{{ current.followed }}</dd>
+      <div class="mb-4 grid gap-4 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.parent.progressOf', { name: childFirst })" to="/my/courses" :more="t('dashboard.parent.details')" class="lg:col-span-3">
+          <div class="flex flex-wrap items-center gap-5">
+            <RingProgress :value="current.done" :max="current.lessons" :label="t('dashboard.lessonsDone')" :size="120" />
+            <div class="min-w-0 flex-1">
+              <p class="text-lg font-extrabold" dir="ltr">{{ current.done }} / {{ current.lessons }}</p>
+              <p class="muted">{{ t('dashboard.lessonsDone') }}</p>
+              <p class="mt-2 text-sm font-semibold">{{ t('dashboard.parent.quizAverage') }} : <span dir="ltr">{{ current.average === null ? '–' : `${current.average} %` }}</span></p>
+              <div class="mt-2 flex flex-wrap gap-2">
+                <span class="pill" :class="current.due ? 'pill-warn' : 'pill-neutral'">{{ t('dashboard.parent.due', { count: current.due }) }}</span>
+                <span v-if="current.missed" class="pill pill-danger">{{ t('dashboard.parent.missed', { count: current.missed }) }}</span>
+                <span v-if="current.mark !== null" class="pill pill-success">{{ t('dashboard.parent.mark', { mark: current.mark }) }}</span>
               </div>
-              <div>
-                <dt class="muted">{{ t('dashboard.lessonsDone') }}</dt>
-                <dd class="text-xl font-extrabold" dir="ltr">{{ current.done }}<span class="text-base font-semibold text-slate-500"> / {{ current.lessons }}</span></dd>
-              </div>
-              <div>
-                <dt class="muted">{{ t('dashboard.parent.quizAverage') }}</dt>
-                <dd class="text-xl font-extrabold" dir="ltr">{{ current.average === null ? '–' : `${current.average} %` }}</dd>
-              </div>
-            </dl>
-          </div>
-          <div class="mt-4 flex flex-wrap gap-2">
-            <span class="pill" :class="current.due ? 'pill-warn' : 'pill-neutral'">{{ t('dashboard.parent.due', { count: current.due }) }}</span>
-            <span v-if="current.missed" class="pill pill-danger">{{ t('dashboard.parent.missed', { count: current.missed }) }}</span>
-            <span v-if="current.mark !== null" class="pill pill-success">{{ t('dashboard.parent.mark', { mark: current.mark }) }}</span>
+            </div>
+            <ul v-if="bars.length" class="flex h-24 items-end gap-2" role="img" :aria-label="t('dashboard.coursesFollowed')">
+              <li v-for="bar in bars" :key="bar.id" :title="`${bar.title} : ${bar.percent} %`" class="flex h-full w-4 items-end rounded-md bg-brand-50">
+                <span class="block w-full rounded-md bg-gradient-to-t from-brand-600 to-violet-400" :style="{ height: `${Math.max(bar.percent, 6)}%` }" />
+              </li>
+            </ul>
           </div>
         </DashPanel>
 
-        <DashPanel :title="t('dashboard.todo')" to="/my/assessments" class="lg:col-span-2" flush>
-          <DashEmpty v-if="!todo.length" icon="check" :text="t('dashboard.noTodo')" />
+        <DashPanel :title="t('dashboard.parent.recent')" to="/my/assessments" :more="t('dashboard.parent.all')" class="lg:col-span-2" flush>
+          <DashEmpty v-if="!recent.length" icon="check" :text="t('dashboard.parent.noActivity')" />
           <ul v-else class="divide-y divide-slate-100">
-            <li v-for="item in todo" :key="`${item.id}-${item.student_id}`" class="flex items-center gap-3 px-5 py-3">
-              <span class="grid size-9 shrink-0 place-items-center rounded-lg bg-amber-100 text-amber-700"><AppIcon name="exam" class="size-4" /></span>
+            <li v-for="item in recent" :key="`${item.id}-${item.student_id}`" class="flex items-center gap-3 px-5 py-2.5">
+              <span class="grid size-8 shrink-0 place-items-center rounded-lg" :class="item.status === 'graded' ? 'bg-emerald-100 text-emerald-700' : 'bg-amber-100 text-amber-700'"><AppIcon :name="item.status === 'graded' ? 'check' : 'exam'" class="size-4" /></span>
               <div class="min-w-0">
-                <p class="truncate text-sm font-semibold" dir="auto">{{ item.title }}</p>
-                <p class="muted truncate" dir="auto">{{ item.student_name }} · {{ t('assessments.dueAt', { date: date(item.due_at) }) }}</p>
+                <p class="truncate text-[0.8rem] font-semibold" dir="auto">{{ t(`assessments.${item.kind}`) }} : {{ item.title }}</p>
+                <p class="muted truncate" dir="auto">{{ t(`assessments.status_${item.status}`) }}<template v-if="item.mark !== null"> · {{ item.mark }} / 20</template> · {{ date(item.due_at) }}</p>
               </div>
             </li>
           </ul>
         </DashPanel>
       </div>
 
-      <div class="mb-5 grid gap-5 lg:grid-cols-5">
-        <DashPanel :title="t('dashboard.parent.favourites', { name: childFirst })" to="/my/courses" class="lg:col-span-3">
+      <div class="mb-4 grid gap-4 lg:grid-cols-5">
+        <DashPanel :title="t('dashboard.parent.favourites', { name: childFirst })" to="/my/courses" :more="t('dashboard.parent.more')" class="lg:col-span-3">
           <DashEmpty v-if="!followedCourses.length" icon="book" :text="t('dashboard.noCourses')" />
           <ul v-else class="grid grid-cols-1 gap-3 sm:grid-cols-3">
             <li v-for="item in followedCourses" :key="item.course_id">
-              <RouterLink :to="`/courses/${item.course_id}`" class="flex h-full flex-col gap-3 rounded-2xl border border-slate-200 bg-surface p-3 transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
-                <span class="grid h-16 place-items-center rounded-xl bg-gradient-to-br from-brand-700 to-violet-500 text-white"><AppIcon name="book" class="size-7" /></span>
-                <span class="line-clamp-2 text-sm font-bold" dir="auto">{{ item.title }}</span>
-                <span class="mt-auto"><span class="block h-1.5 overflow-hidden rounded-full bg-slate-100"><span class="block h-full rounded-full bg-emerald-500" :style="{ width: `${Math.round((item.completed / Math.max(item.lessons, 1)) * 100)}%` }" /></span><span class="muted mt-1 block" dir="ltr">{{ item.completed }} / {{ item.lessons }}</span></span>
+              <RouterLink :to="`/courses/${item.course_id}`" class="block h-full overflow-hidden rounded-2xl border border-slate-200 bg-surface shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
+                <img :src="thumbOf(item.subject)" alt="" loading="lazy" class="h-20 w-full object-cover" />
+                <span class="block p-2.5">
+                  <span class="line-clamp-1 text-[0.8rem] font-bold" dir="auto">{{ item.title }}</span>
+                  <span class="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-slate-100"><span class="block h-full rounded-full bg-emerald-500" :style="{ width: `${Math.round((item.completed / Math.max(item.lessons, 1)) * 100)}%` }" /></span>
+                  <span class="muted mt-1 block" dir="ltr">{{ item.completed }} / {{ item.lessons }}</span>
+                </span>
               </RouterLink>
             </li>
           </ul>
         </DashPanel>
 
-        <DashPanel :title="t('dashboard.parent.calendar')" to="/bookings" class="lg:col-span-2" flush>
+        <DashPanel :title="t('dashboard.parent.calendar')" to="/bookings" :more="t('dashboard.parent.planning')" class="lg:col-span-2" flush>
           <DashEmpty v-if="!sessions.length" icon="calendar" :text="t('dashboard.noSession')">
             <RouterLink to="/teachers" class="btn-light">{{ t('dashboard.findTeacher') }}</RouterLink>
           </DashEmpty>
@@ -187,7 +195,7 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
         </DashPanel>
       </div>
 
-      <div class="grid gap-5 lg:grid-cols-5">
+      <div class="grid gap-4 lg:grid-cols-5">
         <section class="relative isolate flex flex-col justify-center gap-3 overflow-hidden rounded-3xl bg-gradient-to-r from-[#c7d2fe] via-[#ddd6fe] to-[#fde7b0] p-6 text-[#0f172a] shadow-card lg:col-span-3">
           <span class="absolute -end-2 top-1/2 -translate-y-1/2 text-8xl opacity-90" aria-hidden="true">🏆</span>
           <h2 class="text-xl font-extrabold">{{ t('dashboard.parent.encourage', { name: childFirst }) }}</h2>
@@ -195,10 +203,10 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
           <RouterLink to="/children" class="inline-flex min-h-10 w-fit items-center rounded-xl bg-[#1e2a6b] px-4 text-sm font-semibold text-white shadow-md transition hover:brightness-125">{{ t('dashboard.parent.seeProgress') }}</RouterLink>
         </section>
 
-        <DashPanel :title="t('dashboard.parent.recommended')" to="/library" class="lg:col-span-2">
+        <DashPanel :title="t('dashboard.parent.recommended')" to="/library" :more="t('dashboard.parent.all')" class="lg:col-span-2">
           <DashEmpty v-if="!library.data.value?.items.length" icon="inbox" :text="t('dashboard.parent.noResource')" />
-          <ul v-else class="grid gap-3">
-            <li v-for="item in library.data.value.items.slice(0, 2)" :key="item.id"><ResourceCard :item="item" /></li>
+          <ul v-else class="divide-y divide-slate-100">
+            <li v-for="item in library.data.value.items.slice(0, 3)" :key="item.id"><ResourceRow :item="item" /></li>
           </ul>
         </DashPanel>
       </div>

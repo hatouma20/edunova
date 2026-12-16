@@ -93,6 +93,7 @@ def test_quizzes_are_corrected_and_the_best_score_is_kept(
     assert good["corrections"][1] == {"correct": True, "answer": 1, "explanation": "8 / 4."}
     mine = student.get("/api/v1/my/courses").json()[0]
     assert (mine["completed"], mine["lessons"], mine["average"]) == (1, 1, 100)
+    assert mine["subject"] == "math"  # sert à choisir la vignette du cours
     report = teacher.get(f"/api/v1/teacher/courses/{course_id}/students").json()
     assert report[0]["average"] == 100
 

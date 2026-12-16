@@ -20,7 +20,7 @@ describe('parents and personal data', () => {
       'GET /auth/me': session('parent'),
       'GET /catalog': catalog,
       'GET /courses/c1': course,
-      'GET /my/courses': [{ course_id: 'c1', title: 'Fractions', student_id: 'k1', student_name: 'Yassine', lessons: 1, completed: 0, average: null }],
+      'GET /my/courses': [{ course_id: 'c1', title: 'Fractions', subject: 'math', student_id: 'k1', student_name: 'Yassine', lessons: 1, completed: 0, average: null }],
       'GET /family/children': [child],
     })
     const { wrapper } = await visit('/courses/c1')

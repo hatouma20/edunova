@@ -112,6 +112,7 @@ export interface Course {
 export interface Progress {
   course_id: string
   title: string
+  subject: string
   student_id: string
   student_name: string
   lessons: number

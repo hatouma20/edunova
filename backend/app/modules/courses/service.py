@@ -60,6 +60,7 @@ def progress(db: Session, *filters: ColumnElement[bool]) -> list[Progress]:
         select(
             Course.id,
             Course.title,
+            Course.subject,
             User.id,
             User.full_name,
             lessons,
@@ -82,13 +83,14 @@ def progress(db: Session, *filters: ColumnElement[bool]) -> list[Progress]:
         Progress(
             course_id=course_id,
             title=title,
+            subject=subject,
             student_id=student_id,
             student_name=name,
             lessons=total,
             completed=done,
             average=None if average is None else round(float(average)),
         )
-        for course_id, title, student_id, name, total, done, average in rows
+        for course_id, title, subject, student_id, name, total, done, average in rows
     ]
 
 

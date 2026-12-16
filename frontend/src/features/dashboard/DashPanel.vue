@@ -14,7 +14,7 @@ const id = useId()
   <section :aria-labelledby="id" class="card flex flex-col p-0">
     <div class="flex items-center justify-between gap-3 px-5 pb-3 pt-5">
       <h2 :id="id" class="flex items-center gap-2 text-base font-bold"><AppIcon v-if="icon" :name="icon" class="size-5 text-brand-600" />{{ title }}</h2>
-      <RouterLink v-if="to" :to="to" class="text-sm font-semibold text-brand-700 hover:underline">{{ more ?? t('dashboard.seeAll') }}</RouterLink>
+      <RouterLink v-if="to" :to="to" class="shrink-0 whitespace-nowrap text-sm font-semibold text-brand-700 hover:underline">{{ more ?? t('dashboard.seeAll') }}</RouterLink>
       <slot name="aside" />
     </div>
     <div class="flex-1" :class="flush ? 'pb-2' : 'px-5 pb-5'"><slot /></div>

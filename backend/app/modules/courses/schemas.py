@@ -137,6 +137,7 @@ class ResultOut(BaseModel):
 class Progress(BaseModel):
     course_id: uuid.UUID
     title: str
+    subject: str
     student_id: uuid.UUID
     student_name: str
     lessons: int
