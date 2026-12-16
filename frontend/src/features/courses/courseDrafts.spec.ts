@@ -138,4 +138,15 @@ describe('adding lessons from a document or the assistant', () => {
     expect(preview.findAll('li')).toHaveLength(2)
     expect(preview.get('strong').text()).toBe('bold')
   })
+
+  it('keeps the PDF layout by default and lets the teacher ask for the text instead', async () => {
+    const { wrapper, calls } = await open()
+    await choose(wrapper, new File(['%PDF-1.4'], 'Le cours.pdf', { type: 'application/pdf' }))
+    expect(calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=pages&name=Le%20cours.pdf')
+
+    const again = await open()
+    await again.wrapper.get('[data-test="pdf-mode"] input[value="text"]').setValue(true)
+    await choose(again.wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
+    expect(again.calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=text')
+  })
 })

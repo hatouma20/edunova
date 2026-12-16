@@ -42,6 +42,9 @@ MAX_IMAGE_BYTES = 1_500_000  # taille d'une image une fois ré-encodée
 MAX_IMAGE_SIDE = 1600
 MIN_IMAGE_SIDE = 48  # en dessous : puce, filet, icône
 MAX_IMAGE_PAGES = 120
+MAX_PAGE_IMAGES = 60  # pages gardées en image (mode « mise en page »)
+PAGES_PER_LESSON = 10
+PAGE_WIDTH = 1100
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
@@ -97,6 +100,16 @@ class Pictures:
         self.items.append(encoded)
         self.known[key] = len(self.items) - 1
         return len(self.items) - 1
+
+
+def jpeg(image: Image.Image) -> Picture | None:
+    """JPEG sous la taille limite, en baissant la qualité si besoin."""
+    for quality in (80, 65, 50):
+        out = io.BytesIO()
+        image.save(out, "JPEG", quality=quality)
+        if out.tell() <= MAX_IMAGE_BYTES:
+            return Picture(out.getvalue(), "image/jpeg")
+    return None
 
 
 def encode_image(source: bytes) -> Picture | None:
@@ -235,6 +248,34 @@ def from_pdf(data: bytes) -> Document:
             if len(texts) < 3 or pages_with[i] < 3:
                 lines += [f"![](img:{i})", ""]
     return Document(plain_blocks(lines), pictures.items)
+
+
+def pdf_pages(data: bytes) -> tuple[Document, bool]:
+    """Chaque page du PDF devient une image : formules, schémas et mise en page restent exacts.
+
+    Pour les cours dont le texte ne s'extrait pas (maths, schémas dessinés). Le drapeau dit que
+    le document a plus de pages que la limite."""
+    try:
+        document = pypdfium2.PdfDocument(data)
+    except (pypdfium2.PdfiumError, ValueError) as error:
+        raise unreadable() from error
+    pictures: list[Picture] = []
+    blocks: list[Block] = []
+    try:
+        total = len(document)
+        for index in range(min(total, MAX_PAGE_IMAGES)):
+            page = document[index]
+            scale = min(2.5, PAGE_WIDTH / (page.get_width() or 595))
+            picture = jpeg(page.render(scale=scale).to_pil().convert("RGB"))
+            if picture is None:
+                raise unreadable()
+            pictures.append(picture)
+            blocks.append(picture_block(index, f"{index + 1}/{total}"))
+    except (pypdfium2.PdfiumError, ValueError, OSError, MemoryError) as error:
+        raise unreadable() from error
+    finally:
+        document.close()
+    return Document(blocks, pictures), total > MAX_PAGE_IMAGES
 
 
 def on(properties: ElementTree.Element | None, tag: str) -> bool:
@@ -469,6 +510,15 @@ def chunks(text: str, title: str) -> list[tuple[str, str]]:
         parts.append(current)
     return [
         (title if i == 0 else f"{title} ({i + 1})", part.strip()) for i, part in enumerate(parts)
+    ]
+
+
+def page_lessons(blocks: list[Block], title: str) -> list[tuple[str, str]]:
+    """Les pages en image, par leçons de quelques pages ; une seule leçon si le cours est court."""
+    groups = [blocks[i : i + PAGES_PER_LESSON] for i in range(0, len(blocks), PAGES_PER_LESSON)]
+    return [
+        (title if len(groups) == 1 else f"{title} ({n})", "\n\n".join(b.text for b in group))
+        for n, group in enumerate(groups, start=1)
     ]
 
 

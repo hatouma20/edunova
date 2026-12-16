@@ -29,7 +29,7 @@ const source = (id: string) => `/api/v1/courses/${props.courseId}/images/${id}`
           </tbody>
         </table>
       </div>
-      <img v-else-if="block.kind === 'img' && courseId" :src="source(block.id)" :alt="block.alt" loading="lazy" class="max-h-[32rem] max-w-full self-center rounded-xl border border-slate-200 object-contain" />
+      <img v-else-if="block.kind === 'img' && courseId" :src="source(block.id)" :alt="block.alt" loading="lazy" class="h-auto max-w-full self-center rounded-xl border border-slate-200" />
     </template>
   </div>
 </template>
