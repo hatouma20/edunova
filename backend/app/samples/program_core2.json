@@ -557,53 +557,145 @@
   "lessons": [
    [
     "Définition et représentation",
-    "Une fonction affine s'écrit f(x) = a x + b. Sa représentation graphique est une droite ; a est le coefficient directeur et b l'ordonnée à l'origine.",
+    "## Définition\nUne fonction affine s'écrit $f(x) = ax + b$. Sa courbe est une droite ; $b = f(0)$.\n## Cas particuliers\n$b = 0$ : fonction linéaire. $a = 0$ : fonction constante.\n## Tracer\nIl suffit de deux points.",
     [
      [
-      "f(x) = 2x + 1 : f(3) vaut",
+      "f(x) = 3x − 2. f(0) =",
       [
-       "7",
-       "6",
-       "5"
+       "−2",
+       "3",
+       "0"
       ],
       0,
-      "2 × 3 + 1 = 7."
+      "b = f(0)."
      ],
      [
-      "L'ordonnée à l'origine de f(x) = 2x + 1 est :",
+      "La courbe de x ↦ ax + b est :",
       [
-       "1",
-       "2",
-       "3"
+       "une droite",
+       "une parabole",
+       "une hyperbole"
       ],
       0,
-      "C'est la valeur de f(0)."
+      "Fonction affine."
+     ],
+     [
+      "f(x) = 5x est :",
+      [
+       "linéaire",
+       "constante",
+       "non affine"
+      ],
+      0,
+      "b = 0."
      ]
     ]
    ],
    [
     "Sens de variation",
-    "Si a > 0, f est croissante ; si a < 0, elle est décroissante ; si a = 0, elle est constante.",
+    "## Règle\n- $a > 0$ : $f$ est **croissante**.\n- $a < 0$ : $f$ est **décroissante**.\n- $a = 0$ : $f$ est constante.\n## Exemple\n$f(x) = -2x + 5$ est décroissante.",
     [
      [
-      "f(x) = −3x + 2 est :",
+      "f(x) = −3x + 1 est :",
       [
        "décroissante",
        "croissante",
        "constante"
       ],
       0,
-      "Le coefficient directeur −3 est négatif."
+      "a < 0."
      ],
      [
-      "Une droite horizontale correspond à :",
+      "f(x) = 0,5x + 2 est :",
       [
-       "a = 0",
-       "a = 1",
-       "b = 0"
+       "croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "La fonction est constante."
+      "a > 0."
+     ],
+     [
+      "Si a = 0 la fonction est :",
+      [
+       "constante",
+       "croissante",
+       "décroissante"
+      ],
+      0,
+      "f(x) = b."
+     ]
+    ]
+   ],
+   [
+    "Déterminer une fonction affine",
+    "## Avec deux valeurs\nSi $f(1) = 3$ et $f(3) = 7$, alors $a = \\frac{7 - 3}{3 - 1} = 2$ et $b = 3 - 2 = 1$ : $f(x) = 2x + 1$.\n## Lecture graphique\n$a$ est la pente, $b$ l'ordonnée à l'origine.",
+    [
+     [
+      "f(0) = 1 et f(2) = 5. f(x) =",
+      [
+       "2x + 1",
+       "x + 1",
+       "2x + 5"
+      ],
+      0,
+      "a = 2, b = 1."
+     ],
+     [
+      "f(1) = 4 et f(2) = 6. a =",
+      [
+       "2",
+       "4",
+       "6"
+      ],
+      0,
+      "(6 − 4)/(2 − 1)."
+     ],
+     [
+      "Sur le graphique, b est :",
+      [
+       "l'ordonnée à l'origine",
+       "la pente",
+       "l'abscisse du point"
+      ],
+      0,
+      "Intersection avec l'axe des ordonnées."
+     ]
+    ]
+   ],
+   [
+    "Signe de ax + b",
+    "## Méthode\nLa solution de $ax + b = 0$ est $x = -\\frac{b}{a}$.\n- Si $a > 0$ : négatif avant la racine, positif après.\n- Si $a < 0$ : positif avant, négatif après.\n## Exemple\n$2x - 6 = 0$ pour $x = 3$ : négatif avant 3, positif après.",
+    [
+     [
+      "2x − 6 s'annule en :",
+      [
+       "3",
+       "−3",
+       "6"
+      ],
+      0,
+      "x = 6/2."
+     ],
+     [
+      "2x − 6 > 0 pour :",
+      [
+       "x > 3",
+       "x < 3",
+       "x > 6"
+      ],
+      0,
+      "a > 0."
+     ],
+     [
+      "−x + 4 ≥ 0 pour :",
+      [
+       "x ≤ 4",
+       "x ≥ 4",
+       "x ≤ −4"
+      ],
+      0,
+      "a < 0."
      ]
     ]
    ]
@@ -648,53 +740,145 @@
   "lessons": [
    [
     "Définition d'un vecteur",
-    "Un vecteur AB se définit par sa direction, son sens et sa norme, qui est la longueur AB. Deux vecteurs sont égaux s'ils ont la même direction, le même sens et la même norme.",
+    "## Caractéristiques\nUn vecteur $\\overrightarrow{AB}$ a une **direction**, un **sens** et une **norme** (longueur $AB$).\n## Égalité\nDeux vecteurs sont égaux s'ils ont même direction, même sens et même norme.",
     [
      [
-      "ABCD est un parallélogramme : les vecteurs AB et DC sont",
+      "Un vecteur est défini par :",
       [
-       "égaux",
-       "opposés",
-       "orthogonaux"
+       "direction, sens, norme",
+       "un point seulement",
+       "une longueur seulement"
       ],
       0,
-      "Mêmes direction, sens et norme."
+      "Trois caractéristiques."
      ],
      [
-      "La norme du vecteur AB est :",
+      "AB et BA sont :",
       [
-       "la longueur AB",
-       "l'angle en A",
-       "le milieu de [AB]"
+       "opposés",
+       "égaux",
+       "colinéaires de même sens"
       ],
       0,
-      "C'est la distance entre A et B."
+      "Même direction, sens contraire."
+     ],
+     [
+      "La norme de AB est :",
+      [
+       "la longueur AB",
+       "l'angle",
+       "l'aire"
+      ],
+      0,
+      "Distance."
      ]
     ]
    ],
    [
     "Somme et relation de Chasles",
-    "Relation de Chasles : AB + BC = AC. Le vecteur opposé de AB est BA.",
+    "## Chasles\n$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.\n## Parallélogramme\n$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ si $ABCD$ est un parallélogramme.\n## Exemple\n$\\overrightarrow{AB} + \\overrightarrow{BA} = \\vec{0}$.",
     [
      [
-      "AB + BC est égal à :",
+      "AB + BC =",
       [
        "AC",
        "AB",
-       "BA"
+       "BC"
       ],
       0,
-      "On enchaîne les déplacements."
+      "Chasles."
      ],
      [
-      "Le vecteur opposé de AB est :",
+      "AB + BA =",
       [
-       "BA",
+       "le vecteur nul",
        "AB",
-       "AA"
+       "2AB"
       ],
       0,
-      "Sens contraire."
+      "Opposés."
+     ],
+     [
+      "ABCD parallélogramme : AB + AD =",
+      [
+       "AC",
+       "BD",
+       "CA"
+      ],
+      0,
+      "Diagonale."
+     ]
+    ]
+   ],
+   [
+    "Multiplication par un réel et colinéarité",
+    "## Produit\n$k\\vec{u}$ a la même direction que $\\vec{u}$ ; même sens si $k > 0$, sens contraire si $k < 0$.\n## Colinéarité\n$\\vec{u}$ et $\\vec{v}$ sont colinéaires s'il existe $k$ tel que $\\vec{v} = k\\vec{u}$.",
+    [
+     [
+      "2u et u sont :",
+      [
+       "colinéaires de même sens",
+       "colinéaires de sens contraire",
+       "non colinéaires"
+      ],
+      0,
+      "k = 2 > 0."
+     ],
+     [
+      "−3u et u sont :",
+      [
+       "colinéaires de sens contraire",
+       "de même sens",
+       "égaux"
+      ],
+      0,
+      "k < 0."
+     ],
+     [
+      "v = ku signifie que u et v sont :",
+      [
+       "colinéaires",
+       "orthogonaux",
+       "égaux"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Coordonnées",
+    "## Dans un repère\n$\\overrightarrow{AB}(x_B - x_A ; y_B - y_A)$.\n## Norme\n$\\|\\vec{u}\\| = \\sqrt{x^2 + y^2}$ pour $\\vec{u}(x ; y)$.\n## Exemple\n$\\vec{u}(3 ; 4)$ : norme 5.",
+    [
+     [
+      "Norme de (3 ; 4) :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "√(9 + 16)."
+     ],
+     [
+      "A(1 ; 1), B(4 ; 5). AB =",
+      [
+       "(3 ; 4)",
+       "(5 ; 6)",
+       "(−3 ; −4)"
+      ],
+      0,
+      "B − A."
+     ],
+     [
+      "Norme de (0 ; 5) :",
+      [
+       "5",
+       "0",
+       "25"
+      ],
+      0,
+      "√25."
      ]
     ]
    ]
