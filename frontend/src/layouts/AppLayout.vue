@@ -254,9 +254,10 @@ async function logout() {
           </RouterLink>
           <nav :aria-label="t('footer.links')" class="flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.8rem] text-white/95 xl:me-auto xl:ms-24">
             <RouterLink to="/about" class="hover:underline">{{ t('nav.about') }}</RouterLink>
-            <RouterLink to="/courses" class="border-s border-white/30 ps-5 hover:underline">{{ t('nav.courses') }}</RouterLink>
-            <RouterLink to="/teachers" class="border-s border-white/30 ps-5 hover:underline">{{ t('nav.tutors') }}</RouterLink>
-            <RouterLink to="/games" class="border-s border-white/30 ps-5 hover:underline">{{ t('nav.gamesAi') }}</RouterLink>
+            <RouterLink to="/help" class="border-s border-white/30 ps-5 hover:underline">{{ t('footer.help') }}</RouterLink>
+            <RouterLink to="/contact" class="border-s border-white/30 ps-5 hover:underline">{{ t('footer.contact') }}</RouterLink>
+            <RouterLink to="/terms" class="border-s border-white/30 ps-5 hover:underline">{{ t('footer.terms') }}</RouterLink>
+            <RouterLink to="/privacy" class="border-s border-white/30 ps-5 hover:underline">{{ t('footer.privacy') }}</RouterLink>
           </nav>
           <p class="text-[0.8rem] text-white/95">{{ t('home.together') }} <span aria-hidden="true" class="text-rose-400">♥</span></p>
         </div>

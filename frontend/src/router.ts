@@ -8,6 +8,8 @@ declare module 'vue-router' {
   interface RouteMeta {
     auth?: boolean
     roles?: Role[]
+    /** Page d'information du pied de page (aide, contact, conditions, confidentialité). */
+    info?: 'help' | 'contact' | 'terms' | 'privacy'
   }
 }
 
@@ -17,6 +19,10 @@ const signedIn = (roles?: Role[]) => ({ auth: true, roles })
 const pages: RouteRecordRaw[] = [
   { path: '', component: () => import('./features/home/HomeView.vue') },
   { path: 'about', component: () => import('./features/home/AboutView.vue') },
+  { path: 'help', component: () => import('./features/home/InfoView.vue'), meta: { info: 'help' } },
+  { path: 'contact', component: () => import('./features/home/InfoView.vue'), meta: { info: 'contact' } },
+  { path: 'terms', component: () => import('./features/home/InfoView.vue'), meta: { info: 'terms' } },
+  { path: 'privacy', component: () => import('./features/home/InfoView.vue'), meta: { info: 'privacy' } },
   {
     path: 'dashboard',
     component: () => import('./features/dashboard/DashboardView.vue'),
