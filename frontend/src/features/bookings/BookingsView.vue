@@ -7,6 +7,7 @@ import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useLoad } from '../../lib/use'
 import BookingCard from './BookingCard.vue'
+import SessionRequests from './SessionRequests.vue'
 
 const { t } = useI18n()
 const { data, error, loading, reload } = useLoad(() => api<Booking[]>('GET', '/bookings'))
@@ -31,6 +32,7 @@ const shown = computed(() => groups.value[tab.value])
 
 <template>
   <PageHeader :title="t('nav.bookings')" />
+  <SessionRequests />
   <StateBlock :loading="loading && !data" :error="error" :empty="!data?.length" :empty-text="t('bookings.empty')">
     <div class="mb-4 flex flex-wrap gap-2" role="group" :aria-label="t('nav.bookings')">
       <button v-for="item in tabs" :key="item" type="button" class="btn-light" :aria-pressed="tab === item" :class="tab === item ? 'border-brand-600 bg-brand-50 text-brand-800' : ''" @click="tab = item">

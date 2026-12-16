@@ -5,16 +5,18 @@ import AppIcon from '../../components/AppIcon.vue'
 import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useFormat, useLoad } from '../../lib/use'
+import { useCatalog } from '../../stores/catalog'
 
 interface Notification {
   id: number
   type: string
-  params: { at?: string; student?: string; title?: string }
+  params: { at?: string; student?: string; title?: string; subject?: string; teacher?: string }
   read: boolean
 }
 
 const { t } = useI18n()
 const { date } = useFormat()
+const { label } = useCatalog()
 const { data, error, loading } = useLoad(async () => {
   const list = await api<{ items: Notification[]; unread: number }>('GET', '/notifications')
   if (list.unread) await api('POST', '/notifications/read')
@@ -22,7 +24,7 @@ const { data, error, loading } = useLoad(async () => {
 })
 
 const message = (n: Notification) =>
-  t(`notifications.${n.type}`, { ...n.params, at: n.params.at ? date(n.params.at) : '' })
+  t(`notifications.${n.type}`, { ...n.params, at: n.params.at ? date(n.params.at) : '', subject: n.params.subject ? label('subjects', n.params.subject) : '' })
 </script>
 
 <template>

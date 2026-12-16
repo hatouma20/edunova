@@ -253,7 +253,11 @@
     "import_unsupported": "Unsupported format: choose a PDF or a Word document.",
     "import_unreadable": "This document could not be read. Check that it is not damaged or protected.",
     "import_empty": "No readable text in this document (a scanned PDF has no text).",
-    "import_doc_unavailable": "Old .doc files are not supported here: save it as .docx or PDF."
+    "import_doc_unavailable": "Old .doc files are not supported here: save it as .docx or PDF.",
+    "already_requested": "A request to this teacher is already waiting for this child.",
+    "too_many_requests": "Too many requests are waiting for an answer. Withdraw one or wait for a reply.",
+    "invalid_subject": "This teacher does not teach this subject.",
+    "request_closed": "This request has already been answered."
   },
   "teachers": {
     "track": "Track",
@@ -283,7 +287,13 @@
     "addChildFirst": "Add a child first.",
     "loginToBook": "Sign in as a parent or student to book.",
     "askParent": "To book, ask a parent.",
-    "places": "{count} place(s) left"
+    "places": "{count} place(s) left",
+    "requestTitle": "No slot suits you?",
+    "requestHint": "Write to the teacher: if they accept, they will open a slot you can book.",
+    "requestSubject": "Subject",
+    "requestMessage": "Message (optional)",
+    "requestSend": "Send a session request",
+    "requestSent": "Request sent. The teacher will answer through a notification."
   },
   "languages": {
     "ar": "Arabic",
@@ -375,7 +385,10 @@
     "content_reported": "A lesson was reported: “{title}”.",
     "course_blocked": "The administration took down your course “{title}”.",
     "course_unblocked": "Your course “{title}” can be published again.",
-    "course_removed": "The course “{title}” is no longer available: its teacher’s account was deleted."
+    "course_removed": "The course “{title}” is no longer available: its teacher’s account was deleted.",
+    "session_requested": "{student} asks for a {subject} session.",
+    "request_accepted": "{teacher} accepted your session request: check their slots to book.",
+    "request_declined": "{teacher} cannot follow up on your session request."
   },
   "courses": {
     "title": "Title",
@@ -1002,5 +1015,19 @@
       "h6": "Minors",
       "p6": "A minor's account is created by their parent, who can follow their progress. Reviews left by students are published without an author's name."
     }
+  },
+  "requests": {
+    "title": "Session requests",
+    "pending": "Waiting",
+    "accepted": "Accepted",
+    "declined": "Declined",
+    "cancelled": "Withdrawn",
+    "from": "For {student}",
+    "to": "To {teacher}",
+    "accept": "Accept",
+    "decline": "Decline",
+    "cancel": "Withdraw the request",
+    "acceptedHint": "Open a slot in “My time slots” so the family can book it.",
+    "acceptedFamily": "The teacher accepted: check their slots to book."
   }
 }
