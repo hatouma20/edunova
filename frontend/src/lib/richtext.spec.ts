@@ -1,4 +1,4 @@
-import { mount } from '@vue/test-utils'
+import { flushPromises, mount } from '@vue/test-utils'
 import { describe, expect, it } from 'vitest'
 import RichText from '../components/RichText.vue'
 import { hasMarkup, parseInline, parseRich } from './richtext'
@@ -43,5 +43,27 @@ describe('rich lesson text', () => {
 
   it('draws no image without a course', () => {
     expect(mount(RichText, { props: { text: `![](img:${ID})` } }).find('img').exists()).toBe(false)
+  })
+
+  it('reads formulas inline and in display, but not prices', () => {
+    const inline = parseInline('Soit $\\frac{a}{b}$ et $x*y$ puis *italique*')
+    expect(inline.map((piece) => piece.kind)).toEqual(['text', 'math', 'text', 'math', 'text', 'italic'])
+    expect(inline[1]).toEqual({ kind: 'math', text: '\\frac{a}{b}' })
+    expect(inline[3]).toEqual({ kind: 'math', text: 'x*y' }) // pas d'italique dans une formule
+    expect(parseInline('Il coûte 5$ ou 6$').every((piece) => piece.kind === 'text')).toBe(true)
+    expect(parseRich('$$AB=CD$$')).toEqual([{ kind: 'equation', latex: 'AB=CD' }])
+    expect(hasMarkup('Soit $x$')).toBe(true)
+    expect(hasMarkup('5 $ et 6 $')).toBe(false)
+  })
+
+  it('draws formulas with KaTeX as MathML and never as HTML or links', async () => {
+    const wrapper = mount(RichText, { props: { courseId: 'c1', text: 'Soit $\\frac{a}{b}$.\n\n$$\\href{javascript:alert(1)}{x}$$' } })
+    await flushPromises()
+    await new Promise((resolve) => setTimeout(resolve, 50))
+
+    expect(wrapper.find('[data-test="formula"] math').exists()).toBe(true)
+    expect(wrapper.find('[data-test="equation"] math').exists()).toBe(true)
+    expect(wrapper.find('a').exists()).toBe(false) // trust désactivé : pas de lien
+    expect(wrapper.find('[href]').exists()).toBe(false)
   })
 })

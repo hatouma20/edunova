@@ -11,6 +11,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "katex": "^0.19.1",
     "pinia": "^4.1.0",
     "vue": "^3.5.47",
     "vue-i18n": "^11.5.0",
