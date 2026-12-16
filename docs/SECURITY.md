@@ -56,6 +56,10 @@
 - Devoirs : l'assistant propose aussi des questions de devoir (choix et questions ouvertes avec corrigé
   tiré du cours), jamais enregistrées sans l'enseignant. L'état « modèle prêt » est interrogé avant
   d'afficher le bouton (le chargement dure environ une minute).
+- Plan de cours : l'enseignant décrit son cours (20 à 2 000 caractères) et l'assistant propose 1 à 5
+  leçons. Contrairement au quiz, rien ne permet de vérifier les faits dans un texte : le brouillon est
+  annoncé comme généré par une IA, relu et corrigé avant d'être ajouté, jamais enregistré seul. Seuls la
+  description et le titre du cours sont transmis au modèle.
 - Mesure : `python -m app.modules.ai.evaluation [nombre] [graine]` tire des leçons réelles, interroge le
   modèle et indique le taux de questions gardées (`EVAL_SHOW=1` affiche les écartées, `EVAL_DUMP` /
   `EVAL_REPLAY` rejouent un jugement sans modèle). Mesures du 2026-12-15 sur 9 leçons (graine 2),
@@ -65,6 +69,20 @@
   donné moins bien (22 sur 28 avec le juge actuel) et n'a pas été retenue. Remesurer après tout
   changement de modèle ou de consigne.
 - Aucun élève ne dialogue avec le modèle.
+
+## Import de documents (PDF, Word)
+- L'enseignant propriétaire du cours envoie un PDF, un .docx ou un ancien .doc (10 Mo au plus) ; le
+  serveur en tire du texte découpé en leçons proposées. Rien n'est enregistré avant la relecture.
+- Le format est reconnu à l'**en-tête du fichier**, pas à son nom ni à son type annoncé. Taille bornée
+  pendant la lecture du corps (et 10 Mo côté nginx pour cette seule route).
+- PDF : texte lu par pdfium (300 pages au plus). .docx : seul `word/document.xml` est lu avec l'analyseur
+  XML standard (la taille décompressée est bornée à 60 Mo contre les archives piégées). Aucun code, macro
+  ni lien du document n'est exécuté ni suivi.
+- Ancien .doc : lu par `antiword`, programme ancien écrit en C, donc le plus exposé : lancé sans shell,
+  sur un fichier temporaire créé par le serveur, avec 20 s et 512 Mo de mémoire au plus, sous
+  l'utilisateur non privilégié du conteneur. Si ce risque est jugé trop grand, retirer le paquet du
+  Dockerfile : l'import répond alors « .doc non pris en charge » et reste ouvert au .docx et au PDF.
+- Un PDF scanné n'a pas de texte : l'import le dit (aucune reconnaissance de caractères).
 
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.

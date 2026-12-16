@@ -38,7 +38,7 @@ async function remove(id: string) {
 </script>
 
 <template>
-  <section v-if="list.length || uploadTo" class="mt-4 flex flex-col gap-2">
+  <section v-if="list.length || uploadTo" class="mt-4 flex flex-col gap-2" data-test="lesson-files">
     <h2 class="font-semibold">{{ t('courses.files') }}</h2>
     <ul v-if="list.length" class="flex flex-col gap-2">
       <li v-for="file in list" :key="file.id" class="card flex flex-wrap items-center justify-between gap-2">

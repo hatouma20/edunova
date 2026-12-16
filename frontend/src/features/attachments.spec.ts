@@ -35,7 +35,7 @@ function editorRoutes(upload: unknown) {
 }
 
 async function choose(wrapper: Awaited<ReturnType<typeof visit>>['wrapper'], chosen: File) {
-  const input = wrapper.get('input[type="file"]')
+  const input = wrapper.get('[data-test="lesson-files"] input[type="file"]')
   Object.defineProperty(input.element, 'files', { value: [chosen], configurable: true })
   await input.trigger('change')
   await settle()

@@ -2,7 +2,7 @@ import uuid
 from typing import Annotated
 
 from fastapi import APIRouter, Request
-from pydantic import BaseModel, StringConstraints
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.core.errors import ApiError
 from app.modules.ai import orchestrator
@@ -27,6 +27,18 @@ class Draft(BaseModel):
 
 class HomeworkDraft(BaseModel):
     questions: list[ItemIn]
+    dropped: int = 0
+
+
+class OutlineAsk(BaseModel):
+    description: Annotated[
+        str, StringConstraints(strip_whitespace=True, min_length=20, max_length=2000)
+    ]
+    lessons: Annotated[int, Field(ge=1, le=5)] = 3
+
+
+class OutlineDraft(BaseModel):
+    lessons: list[orchestrator.OutlineLesson]
     dropped: int = 0
 
 
@@ -78,3 +90,27 @@ def homework_draft(
         settings.ai_url, settings.ai_timeout_seconds, title, lessons, language, level
     )
     return HomeworkDraft(questions=questions, dropped=dropped)
+
+
+@router.post("/courses/{course_id}/outline-draft")
+def outline_draft(
+    course_id: uuid.UUID, body: OutlineAsk, request: Request, teacher: Teacher, db: Db
+) -> OutlineDraft:
+    """Propose des leçons à partir d'une description ; rien n'est enregistré."""
+    course = own_course(db, teacher, course_id)
+    profile = db.get(TeacherProfile, teacher.id)
+    if not profile or profile.status != "approved":
+        raise ApiError(403, "profile_not_approved", "Your profile must be approved first")
+    title, language, level = course.title, course.language, course.level
+    db.close()  # la génération dure des minutes : ne pas garder de connexion à la base
+    settings = request.app.state.settings
+    lessons, dropped = orchestrator.outline_draft(
+        settings.ai_url,
+        settings.ai_timeout_seconds,
+        title,
+        body.description,
+        body.lessons,
+        language,
+        level,
+    )
+    return OutlineDraft(lessons=lessons, dropped=dropped)
