@@ -30,7 +30,13 @@
     "home": "Home",
     "tutors": "Teachers",
     "gamesAi": "Games & AI",
-    "about": "About"
+    "about": "About",
+    "students": "Students",
+    "content": "Courses & Content",
+    "settings": "Settings",
+    "support": "Support",
+    "meetings": "Meetings",
+    "activities": "Activity"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -753,6 +759,11 @@
       "pupils": "{n} student | {n} students",
       "lessonsCount": "{n} lesson | {n} lessons",
       "bubble": "An innovative and secure education platform",
+      "hello": "Hello {name}",
+      "growth": "Platform growth",
+      "overview": "Here is an overview of your EduNova platform",
+      "days": "14 days",
+      "more": "See more",
       "newAccounts": "New accounts",
       "quickProfiles": "Approve a teacher",
       "quickPublish": "Publish a course",
