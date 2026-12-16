@@ -18,13 +18,13 @@ def mcq(prompt: str, choices: list[str], answer: int, explanation: str) -> dict[
     return {"type": "choice", **q(prompt, choices, answer, explanation), "points": 2}
 
 
-def written(prompt: str, guidance: str) -> dict[str, Any]:
-    """Réponse rédigée d'un devoir ; `guidance` sert de barème à l'enseignant."""
+def written(prompt: str, guidance: str, points: int = 6) -> dict[str, Any]:
+    """Réponse rédigée d'un devoir ; `guidance` est le corrigé (barème pour l'enseignant)."""
     return {
         "type": "text",
         "prompt": prompt,
         "choices": [],
         "answer": None,
         "explanation": guidance,
-        "points": 6,
+        "points": points,
     }

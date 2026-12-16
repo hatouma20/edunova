@@ -65,16 +65,34 @@ def test_every_starter_course_is_valid_content() -> None:
                 assert len(set(question.choices)) == len(question.choices), question.prompt
 
         homework = AssessmentIn(kind="homework", due_at=due, **sample["homework"])
-        assert {item.type for item in homework.questions} == {"choice", "text"}
+        kinds = {item.type for item in homework.questions}
+        assert kinds in ({"choice", "text"}, {"text"})
         # Un barème ou un corrigé accompagne chaque question.
         assert all(item.explanation for item in homework.questions)
+        if kinds == {"text"}:
+            check_written_series(homework.questions, minimum=4)
         if "exam" in sample:
             exam = AssessmentIn(kind="exam", due_at=due, **sample["exam"])
-            assert len(exam.questions) >= 20
-            assert {item.type for item in exam.questions} == {"choice", "text"}
             assert all(item.explanation for item in exam.questions)
+            if {item.type for item in exam.questions} == {"text"}:
+                check_written_series(exam.questions, minimum=6)
+                assert sum(item.points for item in exam.questions) == 20
+            else:
+                assert len(exam.questions) >= 20
+                assert {item.type for item in exam.questions} == {"choice", "text"}
             for item in exam.questions:
                 assert len(set(item.choices)) == len(item.choices), item.prompt
+
+
+def check_written_series(items: list, minimum: int) -> None:
+    """Série ou examen de type pilote : exercices rédigés, corrigé détaillé qui cite le théorème."""
+    assert len(items) >= minimum
+    for item in items:
+        assert item.type == "text"
+        assert len(item.prompt) > 120, item.prompt
+        assert len(item.explanation) > 280, item.prompt
+        # Le corrigé donne l'énoncé du théorème ou de la propriété utilisée.
+        assert any(mark in item.explanation for mark in ("مبرهن", "الخاصي", "القاعد", "القواعد", "التعريف", "التعاريف", "المتطابق", "Théorème", "Propriété")), item.prompt
 
 
 def test_each_loaded_course_comes_with_a_draft_homework(
@@ -152,4 +170,11 @@ def test_every_figure_call_in_a_lesson_is_well_formed() -> None:
                     match = call.match(line.strip())
                     assert match and match.group(1) in FIGURES, line
                     found += 1
+        # Les énoncés et corrigés de devoirs et d'examens se lisent avec le même rendu.
+        for key in ("homework", "exam"):
+            for item in sample.get(key, {}).get("questions", []):
+                for line in (item["prompt"] + "\n" + item["explanation"]).split("\n"):
+                    if line.lstrip().startswith("!["):
+                        match = call.match(line.strip())
+                        assert match and match.group(1) in FIGURES, line
     assert found > 20

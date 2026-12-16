@@ -4,6 +4,8 @@ Un cours : s (matière), l (niveau), f (filière, facultatif), g (langue), t (ti
 lessons : [titre, contenu, [question…]],
 homework : [titre, consigne, [question…], [question rédigée, barème]],
 exam (facultatif) : [titre, consigne, minutes, [question…], [[question rédigée, barème]…]].
+Série d'exercices rédigés (sans QCM) : la dernière liste contient [énoncé, corrigé, points] pour chaque exercice ;
+le devoir peut alors s'écrire [titre, consigne, [], [[énoncé, corrigé, points]…]].
 Une question : [énoncé, [choix…], indice de la bonne réponse, explication].
 """
 
@@ -26,6 +28,13 @@ def mixed(item: list[Any]) -> list[Any]:
     order = list(range(len(choices)))
     random.Random(prompt).shuffle(order)  # noqa: S311 (ordre d'affichage, rien de secret)
     return [prompt, [choices[i] for i in order], order.index(answer), explanation]
+
+
+def texts(items: list[Any]) -> list[dict[str, Any]]:
+    """Questions rédigées : [énoncé, corrigé] (6 points) ou une liste de [énoncé, corrigé, points]."""
+    if items and isinstance(items[0], list):
+        return [written(*item) for item in items]
+    return [written(*items)]
 
 
 def expand(course: dict[str, Any]) -> dict[str, Any]:
@@ -60,7 +69,7 @@ def expand(course: dict[str, Any]) -> dict[str, Any]:
         "homework": {
             "title": title,
             "instructions": instructions,
-            "questions": [mcq(*mixed(item)) for item in choices] + [written(*text)],
+            "questions": [mcq(*mixed(item)) for item in choices] + texts(text),
         },
         **exam,
     }
