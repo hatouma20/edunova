@@ -477,7 +477,12 @@
       "added": "{count} leçon(s) ajoutée(s) au cours.",
       "aiOff": "L'assistant IA n'est pas disponible sur ce serveur : l'import de document reste possible.",
       "attachOriginal": "Joindre aussi le fichier d'origine à la première leçon (mise en page exacte, 5 Mo maximum)",
-      "preview": "Aperçu de la mise en forme"
+      "preview": "Aperçu de la mise en forme",
+      "pdfMode": "Pour un PDF :",
+      "mode_pages": "Garder la mise en page",
+      "mode_pages_hint": "chaque page devient une image, identique au PDF (recommandé pour les formules et les schémas ; 60 pages au plus)",
+      "mode_text": "Extraire le texte",
+      "mode_text_hint": "leçons modifiables, mais formules et schémas dessinés sont perdus"
     },
     "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau."
   },

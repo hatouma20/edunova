@@ -10,7 +10,7 @@ from fastapi.testclient import TestClient
 from PIL import Image
 from sqlalchemy import text
 
-from app.modules.courses import attachments
+from app.modules.courses import attachments, importer
 from tests.conftest import Signup
 from tests.helpers import approved_teacher
 from tests.test_courses import COURSE, LESSON
@@ -287,3 +287,61 @@ def test_a_word_file_with_code_or_a_wrong_type_is_refused(owner: tuple[TestClien
     )
     assert attach(teacher, lesson_id, b"%PDF-1.7\n", attachments.DOCX, "a.docx").status_code == 415
     assert attach(teacher, lesson_id, b"MZ", "application/x-msdownload", "a.exe").status_code == 415
+
+
+def test_a_pdf_can_be_kept_page_by_page_as_images(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+
+    response = teacher.post(
+        f"{URL}/{course_id}/import",
+        params={"mode": "pages", "name": "الدّرس 3 - المثلّثات المتقايسة.pdf"},
+        content=pdf_with_image(),
+    )
+
+    assert response.status_code == 200
+    lessons = response.json()["lessons"]
+    assert [lesson["title"] for lesson in lessons] == ["الدّرس 3 - المثلّثات المتقايسة"]
+    reference = re.fullmatch(r"!\[1/1\]\(img:([0-9a-f-]{36})\)", lessons[0]["content"])
+    assert reference is not None  # une page, une image, aucun texte lu
+    image = teacher.get(f"/api/v1/courses/{course_id}/images/{reference.group(1)}")
+    assert image.headers["content-type"] == "image/jpeg"
+    page = Image.open(io.BytesIO(image.content))
+    assert page.size[0] == 1100  # la page entière, à la largeur d'affichage
+
+
+def test_long_pdfs_are_cut_into_lessons_and_a_missing_name_gets_a_title(
+    monkeypatch: pytest.MonkeyPatch, owner: tuple[TestClient, str]
+) -> None:
+    teacher, course_id = owner
+    monkeypatch.setattr(importer, "PAGES_PER_LESSON", 1)
+    data = pdf_two_pages()
+
+    lessons = teacher.post(
+        f"{URL}/{course_id}/import", params={"mode": "pages"}, content=data
+    ).json()["lessons"]
+
+    assert [lesson["title"] for lesson in lessons] == ["Cours (1)", "Cours (2)"]
+
+
+def test_the_pages_mode_leaves_word_files_and_bad_modes_alone(
+    owner: tuple[TestClient, str],
+) -> None:
+    teacher, course_id = owner
+    url = f"{URL}/{course_id}/import"
+
+    word_file = teacher.post(url, params={"mode": "pages"}, content=rich_document())
+    assert "**le tout**" in word_file.json()["lessons"][0]["content"]  # lu comme d'habitude
+    assert teacher.post(url, params={"mode": "nope"}, content=b"x").status_code == 422
+    broken = teacher.post(url, params={"mode": "pages"}, content=b"%PDF-1.4 nothing")
+    assert broken.json()["error"]["code"] == "import_unreadable"
+
+
+def pdf_two_pages() -> bytes:
+    objects = [
+        "<</Type/Catalog/Pages 2 0 R>>",
+        "<</Type/Pages/Kids[3 0 R 4 0 R]/Count 2>>",
+        "<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]>>",
+        "<</Type/Page/Parent 2 0 R/MediaBox[0 0 612 792]>>",
+    ]
+    out = "%PDF-1.4\n" + "".join(f"{i + 1} 0 obj\n{b}\nendobj\n" for i, b in enumerate(objects))
+    return (out + "trailer\n<</Root 1 0 R/Size 5>>\n%%EOF\n").encode("latin-1")

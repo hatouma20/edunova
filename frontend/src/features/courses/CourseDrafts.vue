@@ -27,6 +27,8 @@ const added = ref(0)
 // Le fichier importé, joint tel quel à la première leçon (PDF et .docx seulement).
 const original = ref<File | null>(null)
 const attachOriginal = ref(true)
+// PDF : `pages` garde la mise en page (formules, schémas) ; `text` extrait un texte modifiable.
+const pdfMode = ref<'pages' | 'text'>('pages')
 const canAttach = computed(() => {
   const file = original.value
   return source.value === 'import' && !!file && file.size <= MAX_ATTACHMENT && /\.(pdf|docx)$/i.test(file.name)
@@ -50,7 +52,7 @@ async function pick(event: Event) {
   if (file.size > MAX_SIZE) action.error.value = 'file_too_large'
   else {
     await action.run(async () => {
-      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `${base.value}/import`, file)
+      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `${base.value}/import?mode=${pdfMode.value}&name=${encodeURIComponent(file.name)}`, file)
       show(draft.lessons, 'import', draft)
       original.value = file
     })
@@ -102,6 +104,13 @@ async function addAll() {
 
     <div v-if="mode === 'import'" class="flex flex-col gap-2">
       <p class="muted">{{ t('courses.quick.importHint') }}</p>
+      <fieldset class="flex flex-col gap-1.5 text-sm" data-test="pdf-mode">
+        <legend class="mb-1 font-semibold">{{ t('courses.quick.pdfMode') }}</legend>
+        <label v-for="option in (['pages', 'text'] as const)" :key="option" class="flex items-start gap-2">
+          <input v-model="pdfMode" type="radio" name="pdf-mode" :value="option" class="mt-1 size-4" />
+          <span><strong>{{ t(`courses.quick.mode_${option}`) }}</strong> — {{ t(`courses.quick.mode_${option}_hint`) }}</span>
+        </label>
+      </fieldset>
       <label class="btn-light w-fit cursor-pointer">
         {{ t('courses.quick.choose') }}
         <input type="file" accept=".pdf,.docx,.doc,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword" class="sr-only" data-test="import-file" :disabled="action.busy.value" @change="pick" />

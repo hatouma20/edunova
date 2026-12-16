@@ -2,7 +2,7 @@
 
 import re
 import uuid
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import APIRouter, Depends, Request
 from pydantic import BaseModel
@@ -27,6 +27,13 @@ class ImportDraft(BaseModel):
     truncated: bool = False
 
 
+def course_title(name: str) -> str:
+    """Le nom du fichier, sans dossier ni extension, devient le titre de la leçon."""
+    stem = re.sub(r"\.[A-Za-z0-9]{1,5}$", "", name.replace("\\", "/").rsplit("/", 1)[-1])
+    title = " ".join("".join(c for c in stem if c.isprintable()).split())[:140]
+    return title if len(title) >= 3 else "Cours"
+
+
 async def document_body(request: Request) -> bytes:
     """Lit le corps brut et s'arrête dès que la taille maximale est dépassée."""
     data = bytearray()
@@ -43,13 +50,20 @@ def import_document(
     teacher: Teacher,  # avant le corps : un inconnu ne doit rien pouvoir envoyer
     data: Annotated[bytes, Depends(document_body)],
     db: Db,
+    mode: Literal["text", "pages"] = "text",
+    name: str = "",
 ) -> ImportDraft:
     course = own_course(db, teacher, course_id)
     language = course.language
     db.close()  # la lecture peut durer : ne pas garder de connexion à la base
-    document = importer.read(data)
-    blocks = document.blocks
-    lessons, truncated = importer.to_lessons(blocks, language) if blocks else ([], False)
+    if mode == "pages" and data.startswith(b"%PDF-") and len(data) <= importer.MAX_SIZE:
+        # Mise en page exacte : une image par page, sans lire le texte.
+        document, truncated = importer.pdf_pages(data)
+        lessons = importer.page_lessons(document.blocks, course_title(name))
+    else:
+        document = importer.read(data)
+        blocks = document.blocks
+        lessons, truncated = importer.to_lessons(blocks, language) if blocks else ([], False)
     if not lessons:
         raise ApiError(422, "import_empty", "No readable text was found in this document")
     # Seules les images des leçons gardées sont enregistrées.

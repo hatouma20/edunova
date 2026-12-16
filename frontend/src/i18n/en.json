@@ -477,7 +477,12 @@
       "added": "{count} lesson(s) added to the course.",
       "aiOff": "The AI assistant is not available on this server: document import still works.",
       "attachOriginal": "Also attach the original file to the first lesson (exact layout, 5 MB maximum)",
-      "preview": "Formatting preview"
+      "preview": "Formatting preview",
+      "pdfMode": "For a PDF:",
+      "mode_pages": "Keep the layout",
+      "mode_pages_hint": "each page becomes an image, identical to the PDF (recommended for formulas and diagrams; 60 pages at most)",
+      "mode_text": "Extract the text",
+      "mode_text_hint": "editable lessons, but drawn formulas and diagrams are lost"
     },
     "formatHint": "Formatting: ## heading, **bold**, *italic*, - list, 1. numbered list, {'|'} a {'|'} b {'|'} for a table."
   },
