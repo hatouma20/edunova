@@ -93,6 +93,8 @@ const publicLinks: readonly (readonly [string, string, IconName])[] = [
 ]
 const query = ref('')
 const isAdmin = computed(() => auth.user?.role === 'admin' || auth.user?.role === 'super_admin')
+/** Maquettes administrateur et parent : carte du compte en bas du menu, déconnexion en icône dans la barre du haut. */
+const card = computed(() => isAdmin.value || auth.user?.role === 'parent')
 function search() {
   const q = query.value.trim()
   // L'administrateur cherche des comptes ; les autres cherchent dans le catalogue.
@@ -165,7 +167,15 @@ async function logout() {
           </template>
         </nav>
         <div class="shrink-0 px-3 pb-4 pt-2">
-          <button type="button" data-test="logout" class="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-[0.9rem] font-medium text-white/90 transition hover:bg-white/10" @click="logout">
+          <div v-if="card && auth.user" class="flex items-center gap-2.5 rounded-xl bg-white/5 px-2.5 py-2 ring-1 ring-white/10">
+            <UserAvatar :name="auth.user.full_name" size="sm" />
+            <span class="min-w-0 flex-1 leading-tight">
+              <span class="block truncate text-xs font-bold" dir="auto">{{ auth.user.full_name }}</span>
+              <span class="block truncate text-[0.7rem] text-white/70">{{ t(`roles.${auth.user.role}`) }}</span>
+            </span>
+            <RouterLink to="/account" class="grid size-8 shrink-0 place-items-center rounded-lg text-white/70 hover:bg-white/10 hover:text-white" :aria-label="t('nav.account')"><AppIcon name="cog" class="size-4" /></RouterLink>
+          </div>
+          <button v-else type="button" data-test="logout" class="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-[0.9rem] font-medium text-white/90 transition hover:bg-white/10" @click="logout">
             <AppIcon name="logout" class="size-5" />
             {{ t('nav.logout') }}
           </button>
@@ -174,7 +184,7 @@ async function logout() {
     </template>
 
     <div :class="shell ? 'flex min-h-screen flex-col' : 'contents'">
-      <header v-if="shell && auth.user" class="sticky top-0 z-20 flex h-[4.25rem] items-center gap-3 px-4 print:hidden sm:px-7">
+      <header v-if="shell && auth.user" class="sticky top-0 z-20 flex h-[4.25rem] items-center gap-3 topbar px-4 print:hidden sm:px-7">
         <button ref="burger" type="button" class="btn-light size-11 p-0 lg:hidden" :aria-label="t('nav.menu')" :aria-expanded="open" aria-controls="site-menu" data-test="menu" @click="open = !open">
           <AppIcon :name="open ? 'close' : 'menu'" />
         </button>
@@ -189,7 +199,10 @@ async function logout() {
             <AppIcon name="bell" class="size-5" />
             <span v-if="unread" class="absolute -end-1.5 -top-1.5 grid min-w-5 place-items-center rounded-full bg-rose-500 px-1 text-[0.7rem] font-bold leading-5 text-white ring-2 ring-white" dir="ltr">{{ unread }}</span>
           </RouterLink>
-          <RouterLink to="/account" class="flex items-center gap-3 rounded-xl py-1 ps-1 pe-2 hover:bg-surface/60">
+          <button v-if="card" type="button" data-test="logout" class="grid size-11 place-items-center rounded-xl text-slate-700 hover:bg-surface/70" :aria-label="t('nav.logout')" :title="t('nav.logout')" @click="logout">
+            <AppIcon name="logout" class="size-5" />
+          </button>
+          <RouterLink v-else to="/account" class="flex items-center gap-3 rounded-xl py-1 ps-1 pe-2 hover:bg-surface/60">
             <UserAvatar :name="auth.user.full_name" size="sm" />
             <span class="hidden min-w-0 leading-tight md:block">
               <span class="block max-w-40 truncate text-sm font-bold">{{ auth.user.full_name }}</span>

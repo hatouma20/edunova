@@ -219,6 +219,7 @@ export interface Rewards {
 export interface TeacherCourseLine {
   id: string
   title: string
+  subject: string
   status: string
   blocked: boolean
   lessons: number

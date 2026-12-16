@@ -751,7 +751,17 @@
       "week": "this week",
       "toValidate": "to review",
       "pupils": "{n} student | {n} students",
-      "lessonsCount": "{n} lesson | {n} lessons"
+      "lessonsCount": "{n} lesson | {n} lessons",
+      "bubble": "An innovative and secure education platform",
+      "newAccounts": "New accounts",
+      "quickProfiles": "Approve a teacher",
+      "quickPublish": "Publish a course",
+      "quickUsers": "Manage users",
+      "quickReports": "View reports",
+      "quickSettings": "Settings",
+      "quickSupport": "Support",
+      "seeAll": "See all",
+      "students": "students"
     }
   },
   "audit": {
