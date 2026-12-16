@@ -923,53 +923,145 @@
   "lessons": [
    [
     "Limites en l'infini",
-    "Quand x tend vers +∞, la limite de 1/x est 0 et celle de x² est +∞. La limite d'un polynôme en +∞ est celle de son terme de plus haut degré.",
+    "## Rappels\n$\\lim_{x \\to \\pm\\infty} \\frac{1}{x} = 0$ ; polynôme : terme dominant ; fraction : rapport des termes dominants.\n## Exemple\n$\\lim_{x \\to +\\infty} \\frac{3x + 1}{x - 2} = 3$.",
     [
      [
-      "La limite de 1/x en +∞ est :",
+      "lim (3x + 1)/(x − 2) en +∞ :",
+      [
+       "3",
+       "1",
+       "+∞"
+      ],
+      0,
+      "Rapport des coefficients."
+     ],
+     [
+      "lim (x + 5)/x² en +∞ :",
       [
        "0",
+       "1",
+       "+∞"
+      ],
+      0,
+      "Degré du numérateur plus petit."
+     ],
+     [
+      "lim (x² + 1)/x en +∞ :",
+      [
        "+∞",
+       "0",
        "1"
       ],
       0,
-      "1/x devient aussi petit qu'on veut."
-     ],
-     [
-      "La limite de 3x² − 5x en +∞ est :",
-      [
-       "+∞",
-       "0",
-       "−∞"
-      ],
-      0,
-      "Seul 3x² compte."
+      "Degré du numérateur plus grand."
      ]
     ]
    ],
    [
-    "Asymptotes",
-    "Si la limite de f en a est infinie, la droite x = a est asymptote verticale. Si la limite de f en +∞ vaut ℓ, la droite y = ℓ est asymptote horizontale.",
+    "Asymptote horizontale",
+    "## Définition\nSi $\\lim_{x \\to +\\infty} f(x) = L$ (ou en $-\\infty$), la droite $y = L$ est une **asymptote horizontale**.\n## Exemple\n$f(x) = \\frac{3x + 1}{x - 2}$ : asymptote $y = 3$.",
     [
      [
-      "f(x) = 1/x a pour asymptote horizontale, en +∞, la droite :",
+      "lim f = 3 en +∞ ⇒",
+      [
+       "asymptote y = 3",
+       "asymptote x = 3",
+       "pas d'asymptote"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "f(x) = 1/x a pour asymptote horizontale :",
       [
        "y = 0",
        "x = 0",
        "y = 1"
       ],
       0,
-      "La limite est 0."
+      "lim 1/x = 0."
      ],
      [
-      "f(x) = 1/(x − 2) a pour asymptote verticale la droite :",
+      "Une asymptote horizontale est de la forme :",
+      [
+       "y = L",
+       "x = a",
+       "y = x"
+      ],
+      0,
+      "Droite horizontale."
+     ]
+    ]
+   ],
+   [
+    "Asymptote verticale",
+    "## Définition\nSi $\\lim_{x \\to a} f(x) = \\pm\\infty$, la droite $x = a$ est une **asymptote verticale**.\n## Exemple\n$f(x) = \\frac{1}{x - 2}$ : asymptote verticale $x = 2$.\n## Position\nOn étudie les limites à gauche et à droite de $a$.",
+    [
+     [
+      "lim f = +∞ en a ⇒",
+      [
+       "asymptote x = a",
+       "asymptote y = a",
+       "pas d'asymptote"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "f(x) = 1/(x − 2) a pour asymptote verticale :",
       [
        "x = 2",
        "y = 2",
        "x = −2"
       ],
       0,
-      "Le dénominateur s'annule en 2."
+      "Dénominateur nul."
+     ],
+     [
+      "Une asymptote verticale est de la forme :",
+      [
+       "x = a",
+       "y = L",
+       "y = x"
+      ],
+      0,
+      "Droite verticale."
+     ]
+    ]
+   ],
+   [
+    "Asymptote oblique",
+    "## Définition\nSi $\\lim_{x \\to +\\infty} \\left(f(x) - (ax + b)\\right) = 0$, la droite $y = ax + b$ est une **asymptote oblique**.\n## Exemple\n$f(x) = x + 1 + \\frac{1}{x}$ : asymptote $y = x + 1$.",
+    [
+     [
+      "f(x) = x + 1 + 1/x. Asymptote oblique :",
+      [
+       "y = x + 1",
+       "y = x",
+       "y = 1"
+      ],
+      0,
+      "Le reste 1/x tend vers 0."
+     ],
+     [
+      "Pour une asymptote oblique on étudie :",
+      [
+       "f(x) − (ax + b)",
+       "f'(x)",
+       "f(0)"
+      ],
+      0,
+      "Limite nulle."
+     ],
+     [
+      "Une asymptote oblique a pour équation :",
+      [
+       "y = ax + b",
+       "x = a",
+       "y = L"
+      ],
+      0,
+      "Droite de pente a."
      ]
     ]
    ]
@@ -1013,54 +1105,146 @@
   "d": "Primitive d'une fonction, calcul d'intégrale et aire sous une courbe.",
   "lessons": [
    [
-    "Les primitives",
-    "F est une primitive de f si F'(x) = f(x). Une primitive de x est x²/2, une primitive de x² est x³/3 ; deux primitives d'une même fonction diffèrent d'une constante.",
+    "Primitives",
+    "## Définition\n$F$ est une primitive de $f$ si $F' = f$. Deux primitives diffèrent d'une constante.\n## Exemples\nPrimitive de $x^2$ : $\\frac{x^3}{3}$ ; de $e^x$ : $e^x$ ; de $\\frac{1}{x}$ : $\\ln x$ ($x > 0$).",
     [
      [
-      "Une primitive de f(x) = 2x est :",
+      "Primitive de 3x² :",
       [
-       "x²",
-       "2",
-       "x"
+       "x³",
+       "6x",
+       "x²"
       ],
       0,
-      "La dérivée de x² est 2x."
+      "(x³)' = 3x²."
      ],
      [
-      "Deux primitives d'une même fonction diffèrent :",
+      "Primitive de 1/x (x > 0) :",
       [
-       "d'une constante",
-       "d'un facteur 2",
-       "d'un signe seulement"
+       "ln x",
+       "x",
+       "1/x²"
       ],
       0,
-      "La dérivée d'une constante est nulle."
+      "Dérivée de ln."
+     ],
+     [
+      "Deux primitives de f diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur",
+       "de f"
+      ],
+      0,
+      "Propriété."
      ]
     ]
    ],
    [
-    "L'intégrale",
-    "Si F est une primitive de f, l'intégrale de a à b de f(x) dx vaut F(b) − F(a). Pour une fonction positive, c'est l'aire sous la courbe.",
+    "Intégrale et propriétés",
+    "## Définition\n$\\int_a^b f(x)\\,dx = F(b) - F(a)$.\n## Propriétés\nLinéarité ; Chasles ; $\\int_a^b f = -\\int_b^a f$ ; si $f \\ge 0$ alors $\\int_a^b f \\ge 0$.\n## Exemple\n$\\int_1^e \\frac{1}{x}\\,dx = \\ln e - \\ln 1 = 1$.",
     [
      [
-      "L'intégrale de 0 à 2 de x dx vaut :",
+      "∫₁ᵉ (1/x) dx =",
       [
-       "2",
-       "4",
-       "1"
+       "1",
+       "0",
+       "e"
       ],
       0,
-      "[x²/2] de 0 à 2 : 2 − 0."
+      "ln e − ln 1."
      ],
      [
-      "L'intégrale de 1 à 3 de 1 dx vaut :",
+      "∫₀¹ eˣ dx =",
       [
-       "2",
-       "3",
+       "e − 1",
+       "e",
        "1"
       ],
       0,
-      "F(x) = x : 3 − 1."
+      "[eˣ] de 0 à 1."
+     ],
+     [
+      "∫ᵇₐ f = :",
+      [
+       "−∫ₐᵇ f",
+       "∫ₐᵇ f",
+       "0"
+      ],
+      0,
+      "Bornes échangées."
+     ]
+    ]
+   ],
+   [
+    "Aires",
+    "## Aire sous une courbe\nSi $f \\ge 0$, l'aire sous $\\mathcal{C}_f$ entre $a$ et $b$ vaut $\\int_a^b f$.\n## Aire entre deux courbes\nSi $f \\ge g$ : $A = \\int_a^b (f - g)$.\n## Exemple\nEntre $y = x$ et $y = x^2$ sur $[0 ; 1]$ : $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+    [
+     [
+      "Aire entre y = x et y = x² sur [0 ; 1] :",
+      [
+       "1/6",
+       "1/2",
+       "1/3"
+      ],
+      0,
+      "1/2 − 1/3."
+     ],
+     [
+      "Aire entre deux courbes (f ≥ g) :",
+      [
+       "∫(f − g)",
+       "∫(f + g)",
+       "∫f × ∫g"
+      ],
+      0,
+      "Différence."
+     ],
+     [
+      "Les aires se mesurent en :",
+      [
+       "unités d'aire",
+       "unités de longueur",
+       "degrés"
+      ],
+      0,
+      "Unité du repère."
+     ]
+    ]
+   ],
+   [
+    "Intégration par parties",
+    "## Formule\n$\\int_a^b u(x)v'(x)\\,dx = [u v]_a^b - \\int_a^b u'(x)v(x)\\,dx$.\n## Exemple\n$\\int_0^1 xe^x\\,dx$ : $u = x$, $v' = e^x$. Résultat : $[xe^x]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$.",
+    [
+     [
+      "∫₀¹ x eˣ dx =",
+      [
+       "1",
+       "e",
+       "e − 1"
+      ],
+      0,
+      "e − (e − 1)."
+     ],
+     [
+      "Dans ∫ x eˣ dx on choisit u =",
+      [
+       "x",
+       "eˣ",
+       "1"
+      ],
+      0,
+      "u' = 1 simplifie."
+     ],
+     [
+      "L'IPP transforme ∫uv' en :",
+      [
+       "[uv] − ∫u'v",
+       "[uv] + ∫u'v",
+       "∫u × ∫v'"
+      ],
+      0,
+      "Formule."
      ]
     ]
    ]

@@ -9569,54 +9569,146 @@
   "d": "Calculer un produit scalaire et reconnaître l'orthogonalité.",
   "lessons": [
    [
-    "Définitions",
-    "Pour deux vecteurs u et v, u·v = ‖u‖ × ‖v‖ × cos θ où θ est l'angle entre eux. En coordonnées, si u(x ; y) et v(x' ; y'), alors u·v = xx' + yy'.",
+    "Définition",
+    "## Définition\n$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\|\\|\\vec{v}\\|\\cos\\theta$ où $\\theta$ est l'angle entre les deux vecteurs.\n## Cas particuliers\n$\\vec{u} \\cdot \\vec{u} = \\|\\vec{u}\\|^2$ ; si l'un est nul, le produit est nul.\n## Exemple\n$\\|\\vec{u}\\| = 2$, $\\|\\vec{v}\\| = 3$, $\\theta = 60^\\circ$ : $\\vec{u} \\cdot \\vec{v} = 3$.",
     [
      [
-      "Pour u(2 ; 3) et v(4 ; −1), u·v vaut :",
+      "u·u =",
       [
-       "5",
-       "11",
-       "−5"
+       "‖u‖²",
+       "‖u‖",
+       "0"
       ],
       0,
-      "8 − 3 = 5."
+      "Angle nul."
      ],
      [
-      "u·v dépend de :",
+      "‖u‖ = 2, ‖v‖ = 3, angle 60° : u·v =",
       [
-       "Des normes et de l'angle",
-       "Seulement de la direction de u",
-       "Seulement de v"
+       "3",
+       "6",
+       "5"
       ],
       0,
-      "Définition par le cosinus."
+      "2 × 3 × 1/2."
+     ],
+     [
+      "Le produit scalaire est :",
+      [
+       "un nombre",
+       "un vecteur",
+       "un angle"
+      ],
+      0,
+      "Résultat réel."
+     ]
+    ]
+   ],
+   [
+    "Expression analytique",
+    "## Formule\nDans un repère orthonormé, $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ : $\\vec{u} \\cdot \\vec{v} = xx' + yy'$.\n## Exemple\n$\\vec{u}(1 ; 2)$, $\\vec{v}(3 ; -1)$ : $3 - 2 = 1$.\n## Norme\n$\\|\\vec{u}\\| = \\sqrt{x^2 + y^2}$.",
+    [
+     [
+      "(1 ; 2)·(3 ; −1) =",
+      [
+       "1",
+       "5",
+       "−1"
+      ],
+      0,
+      "3 − 2."
+     ],
+     [
+      "(2 ; 0)·(0 ; 5) =",
+      [
+       "0",
+       "10",
+       "7"
+      ],
+      0,
+      "0 + 0."
+     ],
+     [
+      "Norme de (3 ; 4) :",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "√(9 + 16)."
      ]
     ]
    ],
    [
     "Orthogonalité",
-    "Deux vecteurs non nuls sont orthogonaux si et seulement si leur produit scalaire est nul. Exemple : u(3 ; 2) et v(−2 ; 3) : u·v = −6 + 6 = 0.",
+    "## Critère\n$\\vec{u}$ et $\\vec{v}$ sont **orthogonaux** si et seulement si $\\vec{u} \\cdot \\vec{v} = 0$.\n## Exemple\n$(2 ; 3)$ et $(-3 ; 2)$ : $-6 + 6 = 0$, orthogonaux.\n## Droites\nDeux droites sont perpendiculaires si leurs vecteurs directeurs sont orthogonaux.",
     [
      [
-      "u(1 ; 2) et v(−2 ; 1) sont :",
+      "(2 ; 3) et (−3 ; 2) sont :",
       [
-       "Orthogonaux",
-       "Colinéaires",
-       "Égaux"
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
       ],
       0,
-      "−2 + 2 = 0."
+      "Produit nul."
      ],
      [
-      "Si u·v = 0 et u, v non nuls, alors l'angle vaut :",
+      "u·v = 0 ⇔ u et v sont :",
       [
-       "90°",
-       "0°",
-       "180°"
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
       ],
       0,
-      "cos θ = 0."
+      "Critère."
+     ],
+     [
+      "(1 ; 1) et (1 ; −1) :",
+      [
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
+      ],
+      0,
+      "1 − 1 = 0."
+     ]
+    ]
+   ],
+   [
+    "Applications : Al-Kashi et distances",
+    "## Al-Kashi\nDans un triangle $ABC$ : $a^2 = b^2 + c^2 - 2bc\\cos A$.\n## Exemple\n$b = 3$, $c = 4$, $A = 90^\\circ$ : $a^2 = 9 + 16 = 25$, $a = 5$ (Pythagore).\n## Identité\n$\\|\\vec{u} + \\vec{v}\\|^2 = \\|\\vec{u}\\|^2 + 2\\vec{u} \\cdot \\vec{v} + \\|\\vec{v}\\|^2$.",
+    [
+     [
+      "b = 3, c = 4, A = 90° : a =",
+      [
+       "5",
+       "7",
+       "1"
+      ],
+      0,
+      "Pythagore."
+     ],
+     [
+      "Al-Kashi généralise :",
+      [
+       "Pythagore",
+       "Thalès",
+       "Chasles"
+      ],
+      0,
+      "Pour un angle quelconque."
+     ],
+     [
+      "‖u + v‖² =",
+      [
+       "‖u‖² + 2u·v + ‖v‖²",
+       "‖u‖² + ‖v‖²",
+       "‖u‖² − ‖v‖²"
+      ],
+      0,
+      "Identité remarquable."
      ]
     ]
    ]
@@ -9660,54 +9752,146 @@
   "d": "Résoudre y' = ay et y' = ay + b.",
   "lessons": [
    [
-    "L'équation y' = ay",
-    "Les solutions de y' = ay (a réel) sont y(x) = C e^(ax). Avec la condition y(0) = y₀, on obtient C = y₀. Exemple : y' = −2y et y(0) = 3 donne y = 3 e^(−2x).",
+    "Équation y' = ay",
+    "## Solutions\nLes solutions de $y' = ay$ sont les fonctions $y(x) = Ce^{ax}$, $C \\in \\mathbb{R}$.\n## Condition initiale\nSi $y(0) = y_0$, alors $C = y_0$ et la solution est unique.\n## Exemple\n$y' = 2y$, $y(0) = 3$ : $y = 3e^{2x}$.",
     [
      [
-      "Solutions de y' = 3y :",
+      "y' = 2y, y(0) = 3 : y =",
       [
-       "y = C e^(3x)",
-       "y = C e^(x/3)",
-       "y = 3x + C"
+       "3e^(2x)",
+       "2e^(3x)",
+       "3e^x"
       ],
       0,
-      "y = C e^(ax) avec a = 3."
+      "C e^(ax) avec C = 3."
      ],
      [
-      "y' = −2y avec y(0) = 3 : la solution est :",
+      "Solutions de y' = ay :",
       [
-       "3 e^(−2x)",
-       "−2 e^(3x)",
-       "3 e^(2x)"
+       "C e^(ax)",
+       "C + ax",
+       "a e^x"
       ],
       0,
-      "C = 3 et a = −2."
+      "Théorème."
+     ],
+     [
+      "La condition initiale détermine :",
+      [
+       "la constante C",
+       "le paramètre a",
+       "la dérivée"
+      ],
+      0,
+      "y(0) = C."
      ]
     ]
    ],
    [
-    "L'équation y' = ay + b",
-    "Si a ≠ 0, la solution constante est −b/a, donc y(x) = C e^(ax) − b/a. Exemple : y' = 2y + 4 a pour solution y = C e^(2x) − 2.",
+    "Équation y' = ay + b",
+    "## Solutions\nPour $a \\neq 0$, les solutions de $y' = ay + b$ sont $y(x) = Ce^{ax} - \\frac{b}{a}$.\n## Exemple\n$y' = 2y + 4$, $y(0) = 1$ : $y = Ce^{2x} - 2$ avec $C - 2 = 1$ donc $C = 3$ et $y = 3e^{2x} - 2$.",
     [
      [
-      "Solution constante de y' = 2y + 4 :",
+      "y' = 2y + 4. Solution constante :",
       [
        "−2",
        "2",
        "4"
       ],
       0,
-      "2y + 4 = 0 donne y = −2."
+      "0 = 2y + 4."
      ],
      [
-      "Solutions de y' = 2y + 4 :",
+      "y' = 2y + 4, y(0) = 1. C =",
       [
-       "y = C e^(2x) − 2",
-       "y = C e^(−2x) + 2",
-       "y = 2x + 4"
+       "3",
+       "1",
+       "−2"
       ],
       0,
-      "On ajoute la solution constante."
+      "C − 2 = 1."
+     ],
+     [
+      "Solution générale de y' = ay + b (a ≠ 0) :",
+      [
+       "C e^(ax) − b/a",
+       "C e^(ax) + b",
+       "C e^(ax) + a/b"
+      ],
+      0,
+      "Solution constante −b/a."
+     ]
+    ]
+   ],
+   [
+    "Modélisation : croissance exponentielle",
+    "## Principe\nQuand la vitesse de variation est proportionnelle à la quantité, $y' = ky$ et $y = y_0 e^{kt}$.\n## Exemple\nUne population de 1000 individus avec $k = 0{,}05$ par an : $y(t) = 1000e^{0{,}05t}$ ; après 10 ans, $\\approx 1649$.",
+    [
+     [
+      "y' = ky donne y(t) =",
+      [
+       "y₀ e^(kt)",
+       "y₀ + kt",
+       "y₀ k t"
+      ],
+      0,
+      "Modèle exponentiel."
+     ],
+     [
+      "k > 0 : le phénomène est en :",
+      [
+       "croissance",
+       "décroissance",
+       "stabilité"
+      ],
+      0,
+      "Exponentielle croissante."
+     ],
+     [
+      "k < 0 : le phénomène est en :",
+      [
+       "décroissance",
+       "croissance",
+       "oscillation"
+      ],
+      0,
+      "Exponentielle décroissante."
+     ]
+    ]
+   ],
+   [
+    "Décroissance radioactive et refroidissement",
+    "## Désintégration\n$N(t) = N_0 e^{-\\lambda t}$ ; la demi-vie $T$ vérifie $e^{-\\lambda T} = \\frac{1}{2}$ soit $T = \\frac{\\ln 2}{\\lambda}$.\n## Refroidissement\nLa température $\\theta$ vérifie $\\theta' = -k(\\theta - \\theta_{ext})$.",
+    [
+     [
+      "Demi-vie T =",
+      [
+       "ln 2 / λ",
+       "λ ln 2",
+       "1/λ"
+      ],
+      0,
+      "e^(−λT) = 1/2."
+     ],
+     [
+      "N(t) = N₀ e^(−λt) est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "λ > 0."
+     ],
+     [
+      "θ' = −k(θ − θext) tend vers :",
+      [
+       "la température extérieure",
+       "zéro",
+       "l'infini"
+      ],
+      0,
+      "Équilibre."
      ]
     ]
    ]
@@ -13852,53 +14036,145 @@
   "lessons": [
    [
     "Principe",
-    "Pour démontrer qu'une propriété P(n) est vraie pour tout n ≥ n₀ : initialisation (P(n₀) est vraie), hérédité (si P(n) est vraie alors P(n+1) est vraie), conclusion (P(n) est vraie pour tout n ≥ n₀).",
+    "## Trois étapes\n1. **Initialisation** : la propriété est vraie pour $n_0$.\n2. **Hérédité** : si elle est vraie pour $n$, elle est vraie pour $n + 1$.\n3. **Conclusion** : elle est vraie pour tout $n \\ge n_0$.\n## Image\nLe domino : le premier tombe, et chaque domino fait tomber le suivant.",
     [
      [
-      "L'initialisation consiste à :",
+      "Étape 1 d'une récurrence :",
       [
-       "Vérifier la propriété au premier rang",
-       "Démontrer l'hérédité",
-       "Conclure"
+       "initialisation",
+       "hérédité",
+       "conclusion"
       ],
       0,
-      "On commence par n₀."
+      "Premier rang."
      ],
      [
-      "L'hérédité consiste à montrer que :",
+      "L'hérédité consiste à montrer :",
       [
-       "P(n) vraie implique P(n+1) vraie",
-       "P(n) est fausse",
-       "n est pair"
+       "P(n) ⇒ P(n + 1)",
+       "P(0)",
+       "P(n) pour tout n"
       ],
       0,
-      "On passe d'un rang au suivant."
+      "Étape 2."
+     ],
+     [
+      "Sans initialisation la récurrence est :",
+      [
+       "invalide",
+       "valide",
+       "inutile mais vraie"
+      ],
+      0,
+      "Il faut le premier domino."
      ]
     ]
    ],
    [
-    "Exemple",
-    "Montrons que 1 + 2 + ... + n = n(n+1)/2. Pour n = 1 : 1 = 1×2/2, vrai. Si 1 + ... + n = n(n+1)/2, alors 1 + ... + n + (n+1) = n(n+1)/2 + (n+1) = (n+1)(n+2)/2 : la propriété est vraie au rang n+1.",
+    "Exemple : somme des entiers",
+    "## Propriété\n$1 + 2 + \\dots + n = \\frac{n(n + 1)}{2}$.\n## Démonstration\nInitialisation : $n = 1$ : $1 = \\frac{1 \\times 2}{2}$. Hérédité : si vraie pour $n$, alors $1 + \\dots + n + (n + 1) = \\frac{n(n + 1)}{2} + (n + 1) = \\frac{(n + 1)(n + 2)}{2}$.",
     [
      [
-      "Pour n = 3, 1 + 2 + 3 vaut :",
+      "1 + 2 + … + 10 =",
       [
-       "6",
-       "3",
-       "9"
+       "55",
+       "50",
+       "110"
       ],
       0,
-      "3×4/2 = 6."
+      "10 × 11/2."
      ],
      [
-      "Dans l'hérédité, on utilise :",
+      "Étape clé de l'hérédité :",
       [
-       "L'hypothèse de récurrence",
-       "Seulement l'initialisation",
-       "Aucune hypothèse"
+       "ajouter n + 1 des deux côtés",
+       "calculer n = 100",
+       "diviser par n"
       ],
       0,
-      "On suppose P(n) vraie."
+      "On passe de n à n + 1."
+     ],
+     [
+      "1 + … + 4 =",
+      [
+       "10",
+       "4",
+       "20"
+      ],
+      0,
+      "4 × 5/2."
+     ]
+    ]
+   ],
+   [
+    "Exemple : inégalité",
+    "## Propriété\n$2^n > n$ pour tout $n \\ge 0$.\n## Démonstration\nInitialisation : $2^0 = 1 > 0$. Hérédité : $2^{n+1} = 2 \\times 2^n > 2n \\ge n + 1$ pour $n \\ge 1$ (le cas $n = 0$ se vérifie directement).",
+    [
+     [
+      "2ⁿ > n est vraie pour :",
+      [
+       "tout n ≥ 0",
+       "n pair",
+       "n ≥ 10"
+      ],
+      0,
+      "Démontré par récurrence."
+     ],
+     [
+      "2⁵ =",
+      [
+       "32",
+       "10",
+       "25"
+      ],
+      0,
+      "2 × 2 × 2 × 2 × 2."
+     ],
+     [
+      "Une récurrence prouve une propriété pour :",
+      [
+       "tous les entiers à partir du rang initial",
+       "un seul entier",
+       "les réels"
+      ],
+      0,
+      "Conclusion."
+     ]
+    ]
+   ],
+   [
+    "Suites définies par récurrence",
+    "## Exemple\n$u_0 = 1$ et $u_{n+1} = 2u_n$ : on montre par récurrence que $u_n = 2^n$.\nInitialisation : $u_0 = 1 = 2^0$. Hérédité : $u_{n+1} = 2 \\times 2^n = 2^{n+1}$.\n## Intérêt\nOn passe de la formule de récurrence à une formule explicite.",
+    [
+     [
+      "u₀ = 1, u_(n+1) = 2 u_n. u₅ =",
+      [
+       "32",
+       "10",
+       "25"
+      ],
+      0,
+      "2⁵."
+     ],
+     [
+      "Formule explicite de cette suite :",
+      [
+       "2ⁿ",
+       "n + 1",
+       "2n"
+      ],
+      0,
+      "Démontrée."
+     ],
+     [
+      "Hérédité ici : u_(n+1) =",
+      [
+       "2 × 2ⁿ = 2ⁿ⁺¹",
+       "2n + 1",
+       "n + 1"
+      ],
+      0,
+      "On applique la formule."
      ]
     ]
    ]
@@ -13943,54 +14219,146 @@
   "d": "Limites en l'infini, en un point et asymptotes d'une courbe.",
   "lessons": [
    [
-    "Asymptote horizontale",
-    "Si lim f(x) = l quand x tend vers +∞, la droite y = l est asymptote horizontale à la courbe. Exemple : lim 1/x = 0 en +∞, donc y = 0 est asymptote de la courbe de 1/x.",
+    "Limites en l'infini",
+    "## Rappels\n$\\lim_{x \\to \\pm\\infty} \\frac{1}{x} = 0$ ; polynôme : terme dominant ; fraction : rapport des termes dominants.\n## Exemple\n$\\lim_{x \\to +\\infty} \\frac{3x + 1}{x - 2} = 3$.",
     [
      [
-      "Si lim f(x) = 2 en +∞, la courbe admet :",
+      "lim (3x + 1)/(x − 2) en +∞ :",
       [
-       "Une asymptote horizontale y = 2",
-       "Une asymptote verticale x = 2",
-       "Aucune asymptote"
+       "3",
+       "1",
+       "+∞"
       ],
       0,
-      "Limite finie en l'infini."
+      "Rapport des coefficients."
      ],
      [
-      "lim 1/x quand x tend vers +∞ vaut :",
+      "lim (x + 5)/x² en +∞ :",
       [
        "0",
+       "1",
+       "+∞"
+      ],
+      0,
+      "Degré du numérateur plus petit."
+     ],
+     [
+      "lim (x² + 1)/x en +∞ :",
+      [
        "+∞",
+       "0",
        "1"
       ],
       0,
-      "Le quotient devient très petit."
+      "Degré du numérateur plus grand."
+     ]
+    ]
+   ],
+   [
+    "Asymptote horizontale",
+    "## Définition\nSi $\\lim_{x \\to +\\infty} f(x) = L$ (ou en $-\\infty$), la droite $y = L$ est une **asymptote horizontale**.\n## Exemple\n$f(x) = \\frac{3x + 1}{x - 2}$ : asymptote $y = 3$.",
+    [
+     [
+      "lim f = 3 en +∞ ⇒",
+      [
+       "asymptote y = 3",
+       "asymptote x = 3",
+       "pas d'asymptote"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "f(x) = 1/x a pour asymptote horizontale :",
+      [
+       "y = 0",
+       "x = 0",
+       "y = 1"
+      ],
+      0,
+      "lim 1/x = 0."
+     ],
+     [
+      "Une asymptote horizontale est de la forme :",
+      [
+       "y = L",
+       "x = a",
+       "y = x"
+      ],
+      0,
+      "Droite horizontale."
      ]
     ]
    ],
    [
     "Asymptote verticale",
-    "Si lim f(x) = ±∞ quand x tend vers a, la droite x = a est asymptote verticale. Pour f(x) = (2x + 1) ÷ (x − 1) : limite 2 en ±∞ donc y = 2 asymptote horizontale ; le dénominateur s'annule en 1 donc x = 1 asymptote verticale.",
+    "## Définition\nSi $\\lim_{x \\to a} f(x) = \\pm\\infty$, la droite $x = a$ est une **asymptote verticale**.\n## Exemple\n$f(x) = \\frac{1}{x - 2}$ : asymptote verticale $x = 2$.\n## Position\nOn étudie les limites à gauche et à droite de $a$.",
     [
      [
-      "f(x) = (2x + 1) ÷ (x − 1) a pour asymptote verticale :",
+      "lim f = +∞ en a ⇒",
       [
-       "x = 1",
+       "asymptote x = a",
+       "asymptote y = a",
+       "pas d'asymptote"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "f(x) = 1/(x − 2) a pour asymptote verticale :",
+      [
        "x = 2",
+       "y = 2",
+       "x = −2"
+      ],
+      0,
+      "Dénominateur nul."
+     ],
+     [
+      "Une asymptote verticale est de la forme :",
+      [
+       "x = a",
+       "y = L",
+       "y = x"
+      ],
+      0,
+      "Droite verticale."
+     ]
+    ]
+   ],
+   [
+    "Asymptote oblique",
+    "## Définition\nSi $\\lim_{x \\to +\\infty} \\left(f(x) - (ax + b)\\right) = 0$, la droite $y = ax + b$ est une **asymptote oblique**.\n## Exemple\n$f(x) = x + 1 + \\frac{1}{x}$ : asymptote $y = x + 1$.",
+    [
+     [
+      "f(x) = x + 1 + 1/x. Asymptote oblique :",
+      [
+       "y = x + 1",
+       "y = x",
        "y = 1"
       ],
       0,
-      "Le dénominateur s'annule en 1."
+      "Le reste 1/x tend vers 0."
      ],
      [
-      "La limite de f en +∞ est :",
+      "Pour une asymptote oblique on étudie :",
       [
-       "2",
-       "1",
-       "+∞"
+       "f(x) − (ax + b)",
+       "f'(x)",
+       "f(0)"
       ],
       0,
-      "On compare les termes de plus haut degré : 2x ÷ x."
+      "Limite nulle."
+     ],
+     [
+      "Une asymptote oblique a pour équation :",
+      [
+       "y = ax + b",
+       "x = a",
+       "y = L"
+      ],
+      0,
+      "Droite de pente a."
      ]
     ]
    ]
@@ -14947,54 +15315,146 @@
   "d": "Calculer une intégrale avec une primitive et interpréter l'aire.",
   "lessons": [
    [
-    "Calcul d'une intégrale",
-    "Si F est une primitive de f, alors l'intégrale de a à b de f(x)dx vaut F(b) − F(a). Pour f(x) = x : F(x) = x²/2, donc l'intégrale de 0 à 2 vaut 2²/2 − 0 = 2. Pour f(x) = 3x² : F(x) = x³, intégrale de 0 à 2 : 8.",
+    "Primitives",
+    "## Définition\n$F$ est une primitive de $f$ si $F' = f$. Deux primitives diffèrent d'une constante.\n## Exemples\nPrimitive de $x^2$ : $\\frac{x^3}{3}$ ; de $e^x$ : $e^x$ ; de $\\frac{1}{x}$ : $\\ln x$ ($x > 0$).",
     [
      [
-      "L'intégrale de 0 à 2 de f(x) = x vaut :",
-      [
-       "2",
-       "4",
-       "1"
-      ],
-      0,
-      "F(2) − F(0) = 2."
-     ],
-     [
-      "Une primitive de f(x) = 3x² est :",
+      "Primitive de 3x² :",
       [
        "x³",
        "6x",
        "x²"
       ],
       0,
-      "On dérive x³ pour retrouver 3x²."
+      "(x³)' = 3x²."
+     ],
+     [
+      "Primitive de 1/x (x > 0) :",
+      [
+       "ln x",
+       "x",
+       "1/x²"
+      ],
+      0,
+      "Dérivée de ln."
+     ],
+     [
+      "Deux primitives de f diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur",
+       "de f"
+      ],
+      0,
+      "Propriété."
      ]
     ]
    ],
    [
-    "Interprétation géométrique",
-    "Si f ≥ 0 sur [a ; b], l'intégrale de a à b de f est l'aire (en unités d'aire) du domaine délimité par la courbe, l'axe des abscisses et les droites x = a et x = b. Exemple : l'aire sous y = 2x entre 0 et 3 est 9.",
+    "Intégrale et propriétés",
+    "## Définition\n$\\int_a^b f(x)\\,dx = F(b) - F(a)$.\n## Propriétés\nLinéarité ; Chasles ; $\\int_a^b f = -\\int_b^a f$ ; si $f \\ge 0$ alors $\\int_a^b f \\ge 0$.\n## Exemple\n$\\int_1^e \\frac{1}{x}\\,dx = \\ln e - \\ln 1 = 1$.",
     [
      [
-      "L'aire sous y = 2x entre 0 et 3 vaut :",
+      "∫₁ᵉ (1/x) dx =",
       [
-       "9",
-       "6",
-       "3"
+       "1",
+       "0",
+       "e"
       ],
       0,
-      "F(x) = x², donc 3² − 0 = 9."
+      "ln e − ln 1."
      ],
      [
-      "L'intégrale d'une fonction positive représente :",
+      "∫₀¹ eˣ dx =",
       [
-       "Une aire",
-       "Une pente",
-       "Un périmètre"
+       "e − 1",
+       "e",
+       "1"
       ],
       0,
-      "Aire sous la courbe."
+      "[eˣ] de 0 à 1."
+     ],
+     [
+      "∫ᵇₐ f = :",
+      [
+       "−∫ₐᵇ f",
+       "∫ₐᵇ f",
+       "0"
+      ],
+      0,
+      "Bornes échangées."
+     ]
+    ]
+   ],
+   [
+    "Aires",
+    "## Aire sous une courbe\nSi $f \\ge 0$, l'aire sous $\\mathcal{C}_f$ entre $a$ et $b$ vaut $\\int_a^b f$.\n## Aire entre deux courbes\nSi $f \\ge g$ : $A = \\int_a^b (f - g)$.\n## Exemple\nEntre $y = x$ et $y = x^2$ sur $[0 ; 1]$ : $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+    [
+     [
+      "Aire entre y = x et y = x² sur [0 ; 1] :",
+      [
+       "1/6",
+       "1/2",
+       "1/3"
+      ],
+      0,
+      "1/2 − 1/3."
+     ],
+     [
+      "Aire entre deux courbes (f ≥ g) :",
+      [
+       "∫(f − g)",
+       "∫(f + g)",
+       "∫f × ∫g"
+      ],
+      0,
+      "Différence."
+     ],
+     [
+      "Les aires se mesurent en :",
+      [
+       "unités d'aire",
+       "unités de longueur",
+       "degrés"
+      ],
+      0,
+      "Unité du repère."
+     ]
+    ]
+   ],
+   [
+    "Intégration par parties",
+    "## Formule\n$\\int_a^b u(x)v'(x)\\,dx = [u v]_a^b - \\int_a^b u'(x)v(x)\\,dx$.\n## Exemple\n$\\int_0^1 xe^x\\,dx$ : $u = x$, $v' = e^x$. Résultat : $[xe^x]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$.",
+    [
+     [
+      "∫₀¹ x eˣ dx =",
+      [
+       "1",
+       "e",
+       "e − 1"
+      ],
+      0,
+      "e − (e − 1)."
+     ],
+     [
+      "Dans ∫ x eˣ dx on choisit u =",
+      [
+       "x",
+       "eˣ",
+       "1"
+      ],
+      0,
+      "u' = 1 simplifie."
+     ],
+     [
+      "L'IPP transforme ∫uv' en :",
+      [
+       "[uv] − ∫u'v",
+       "[uv] + ∫u'v",
+       "∫u × ∫v'"
+      ],
+      0,
+      "Formule."
      ]
     ]
    ]
@@ -35622,54 +36082,146 @@
   "d": "Étudier les variations d'une fonction par sa dérivée.",
   "lessons": [
    [
-    "Signe de la dérivée",
-    "Si f'(x) > 0 sur un intervalle, f est croissante ; si f'(x) < 0, f est décroissante. Exemple : f(x) = x² − 4x : f'(x) = 2x − 4 s'annule en x = 2.",
+    "Dérivées usuelles",
+    "## Formules\n$(x^n)' = nx^{n-1}$ ; $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$ ; $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$.\n## Opérations\n$(u + v)' = u' + v'$ ; $(uv)' = u'v + uv'$ ; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.\n## Exemple\n$f(x) = x^3 - 3x$ : $f'(x) = 3x^2 - 3$.",
     [
      [
-      "Si f'(x) > 0, f est :",
+      "Dérivée de x³ − 3x :",
       [
-       "Croissante",
-       "Décroissante",
-       "Constante"
+       "3x² − 3",
+       "3x² − 3x",
+       "x² − 3"
       ],
       0,
-      "règle."
+      "Terme à terme."
      ],
      [
-      "f(x) = x² − 4x : f'(x) =",
+      "(uv)' =",
       [
-       "2x − 4",
-       "x − 4",
-       "2x"
+       "u'v + uv'",
+       "u'v'",
+       "u'v − uv'"
       ],
       0,
-      "dérivée."
+      "Dérivée d'un produit."
+     ],
+     [
+      "Dérivée de 1/x :",
+      [
+       "−1/x²",
+       "1/x²",
+       "−1/x"
+      ],
+      0,
+      "Formule usuelle."
      ]
     ]
    ],
    [
-    "Tableau de variations",
-    "f'(x) = 2x − 4 est négative avant 2 et positive après : f décroît puis croît, et admet un minimum en x = 2 de valeur ⁦f(2) = 4 − 8 = −4⁩.",
+    "Signe de la dérivée",
+    "## Théorème\n- $f' > 0$ sur $I$ : $f$ croissante.\n- $f' < 0$ sur $I$ : $f$ décroissante.\n## Méthode\nOn étudie le signe de $f'(x)$ (racines, tableau de signes).\n## Exemple\n$f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$ : positif si $x < -1$ ou $x > 1$.",
     [
      [
-      "Le minimum de x² − 4x vaut :",
+      "f' > 0 sur I ⇒ f est :",
       [
-       "−4",
-       "4",
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "3x² − 3 s'annule en :",
+      [
+       "−1 et 1",
+       "0",
+       "3"
+      ],
+      0,
+      "x² = 1."
+     ],
+     [
+      "3x² − 3 < 0 pour :",
+      [
+       "−1 < x < 1",
+       "x < −1",
+       "x > 1"
+      ],
+      0,
+      "Entre les racines."
+     ]
+    ]
+   ],
+   [
+    "Tableau de variations et extremums",
+    "## Tableau\nPour $f(x) = x^3 - 3x$ : $f$ croît sur $]-\\infty ; -1]$, décroît sur $[-1 ; 1]$, croît sur $[1 ; +\\infty[$.\n## Extremums locaux\nMaximum local $f(-1) = 2$ ; minimum local $f(1) = -2$.\n## Règle\nUn extremum local apparaît où $f'$ s'annule en changeant de signe.",
+    [
+     [
+      "Maximum local de x³ − 3x :",
+      [
+       "2",
+       "−2",
        "0"
       ],
       0,
-      "f(2)."
+      "f(−1) = −1 + 3."
      ],
      [
-      "Un extremum apparaît quand f' :",
+      "Minimum local de x³ − 3x :",
       [
-       "Change de signe",
-       "Est toujours positive",
-       "Est infinie"
+       "−2",
+       "2",
+       "0"
       ],
       0,
-      "changement de variation."
+      "f(1) = 1 − 3."
+     ],
+     [
+      "f' s'annule sans changer de signe :",
+      [
+       "pas d'extremum",
+       "un maximum",
+       "un minimum"
+      ],
+      0,
+      "Point d'inflexion à tangente horizontale."
+     ]
+    ]
+   ],
+   [
+    "Tangente",
+    "## Équation\nLa tangente en $a$ : $y = f'(a)(x - a) + f(a)$.\n## Exemple\n$f(x) = x^2$ en $a = 2$ : $f'(2) = 4$, $f(2) = 4$ donc $y = 4x - 4$.\n## Utilisation\nElle donne la meilleure approximation affine de $f$ près de $a$.",
+    [
+     [
+      "Tangente à x² en 2 :",
+      [
+       "y = 4x − 4",
+       "y = 2x",
+       "y = 4x + 4"
+      ],
+      0,
+      "4(x − 2) + 4."
+     ],
+     [
+      "Pente de la tangente en a :",
+      [
+       "f'(a)",
+       "f(a)",
+       "a"
+      ],
+      0,
+      "Nombre dérivé."
+     ],
+     [
+      "Tangente horizontale quand :",
+      [
+       "f'(a) = 0",
+       "f(a) = 0",
+       "a = 0"
+      ],
+      0,
+      "Pente nulle."
      ]
     ]
    ]
@@ -37170,8 +37722,18 @@
   "lessons": [
    [
     "Définition et propriétés",
-    "La fonction exponentielle est notée exp(x) ou eˣ. Elle est strictement positive, croissante et vérifie e^(a+b) = eᵃ × eᵇ et e⁰ = 1. Sa dérivée est elle-même : (eˣ)' = eˣ.",
+    "## Définition\nLa fonction exponentielle est l'unique fonction dérivable sur $\\mathbb{R}$ telle que $f' = f$ et $f(0) = 1$. On la note $\\exp$ ou $e^x$.\n## Propriétés\n$e^{a + b} = e^a e^b$ ; $e^{-a} = \\frac{1}{e^a}$ ; $e^x > 0$ pour tout $x$ ; $(e^x)' = e^x$.",
     [
+     [
+      "(eˣ)' =",
+      [
+       "eˣ",
+       "x",
+       "1"
+      ],
+      0,
+      "Propriété fondamentale."
+     ],
      [
       "e⁰ =",
       [
@@ -37180,43 +37742,125 @@
        "e"
       ],
       0,
-      "propriété."
+      "f(0) = 1."
      ],
      [
-      "(eˣ)' =",
+      "eˣ est :",
       [
-       "eˣ",
-       "x eˣ",
-       "1"
+       "toujours positive",
+       "parfois négative",
+       "nulle en 0"
       ],
       0,
-      "elle est sa propre dérivée."
+      "Propriété."
      ]
     ]
    ],
    [
-    "Limites et équations",
-    "lim eˣ = +∞ en +∞ et lim eˣ = 0 en −∞. On résout eˣ = a (a > 0) par x = ln(a). Exemple : eˣ = 1 donne x = 0.",
+    "Limites et variations",
+    "## Limites\n$\\lim_{x \\to +\\infty} e^x = +\\infty$ ; $\\lim_{x \\to -\\infty} e^x = 0$ ; $\\lim_{x \\to +\\infty} \\frac{e^x}{x} = +\\infty$ ; $\\lim_{x \\to -\\infty} x e^x = 0$.\n## Variations\nComme $(e^x)' = e^x > 0$, $\\exp$ est strictement croissante sur $\\mathbb{R}$.",
     [
      [
       "lim eˣ quand x → −∞ :",
       [
        "0",
-       "+∞",
+       "−∞",
        "1"
       ],
       0,
-      "tend vers 0."
+      "Asymptote y = 0."
      ],
      [
-      "Solution de eˣ = e :",
+      "exp est :",
       [
-       "1",
-       "0",
-       "e"
+       "strictement croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "ln(e) = 1."
+      "Dérivée positive."
+     ],
+     [
+      "lim eˣ/x quand x → +∞ :",
+      [
+       "+∞",
+       "0",
+       "1"
+      ],
+      0,
+      "L'exponentielle l'emporte."
+     ]
+    ]
+   ],
+   [
+    "Équations et inéquations",
+    "## Règles\n$e^a = e^b \\iff a = b$ ; $e^a < e^b \\iff a < b$ ; $e^x = k \\iff x = \\ln k$ ($k > 0$).\n## Exemple\n$e^{2x} - 3e^x + 2 = 0$ : avec $X = e^x$, $X^2 - 3X + 2 = 0$ donne $X = 1$ ou $X = 2$, soit $x = 0$ ou $x = \\ln 2$.",
+    [
+     [
+      "X² − 3X + 2 = 0 pour X =",
+      [
+       "1 ou 2",
+       "−1 ou −2",
+       "3 ou 2"
+      ],
+      0,
+      "Racines."
+     ],
+     [
+      "eˣ = 2 ⇒",
+      [
+       "x = ln 2",
+       "x = 2",
+       "x = e²"
+      ],
+      0,
+      "Définition de ln."
+     ],
+     [
+      "eˣ = −1 :",
+      [
+       "n'a pas de solution",
+       "a une solution",
+       "a deux solutions"
+      ],
+      0,
+      "exp > 0."
+     ]
+    ]
+   ],
+   [
+    "Dérivées composées",
+    "## Formule\n$(e^{u})' = u' e^{u}$.\n## Exemples\n$(e^{2x})' = 2e^{2x}$ ; $(e^{-x})' = -e^{-x}$ ; $(x e^x)' = (x + 1)e^x$.",
+    [
+     [
+      "(e^(2x))' =",
+      [
+       "2e^(2x)",
+       "e^(2x)",
+       "2x e^(2x)"
+      ],
+      0,
+      "u' e^u."
+     ],
+     [
+      "(e^(−x))' =",
+      [
+       "−e^(−x)",
+       "e^(−x)",
+       "e^x"
+      ],
+      0,
+      "u' = −1."
+     ],
+     [
+      "(x eˣ)' =",
+      [
+       "(x + 1) eˣ",
+       "x eˣ",
+       "eˣ"
+      ],
+      0,
+      "Dérivée d'un produit."
      ]
     ]
    ]
@@ -37626,53 +38270,145 @@
   "lessons": [
    [
     "Divisibilité",
-    "a divise b s'il existe un entier k tel que b = k × a. La division euclidienne de a par b donne a = b q + r avec 0 ≤ r < b. Exemple : 17 = 5 × 3 + 2.",
+    "## Définition\n$a$ divise $b$ ($a \\mid b$) s'il existe $k$ entier tel que $b = ka$.\n## Propriétés\nSi $a \\mid b$ et $a \\mid c$ alors $a \\mid (b + c)$.\n## Exemple\n$6 \\mid 18$ car $18 = 3 \\times 6$.",
     [
      [
-      "Reste de 17 divisé par 5 :",
+      "6 divise :",
       [
-       "2",
-       "3",
-       "5"
+       "18",
+       "20",
+       "25"
       ],
       0,
-      "⁦17 = 5 × 3 + 2⁩."
+      "18 = 3 × 6."
      ],
      [
-      "Le reste r vérifie :",
+      "a | b et a | c ⇒",
+      [
+       "a | (b + c)",
+       "a = b",
+       "b = c"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "Les diviseurs de 12 :",
+      [
+       "1, 2, 3, 4, 6, 12",
+       "2, 4, 6",
+       "1, 12"
+      ],
+      0,
+      "Liste."
+     ]
+    ]
+   ],
+   [
+    "Division euclidienne et PGCD",
+    "## Division euclidienne\n$a = bq + r$ avec $0 \\le r < b$.\n## PGCD\nAlgorithme d'Euclide : $\\text{PGCD}(a ; b) = \\text{PGCD}(b ; r)$.\n## Exemple\n$\\text{PGCD}(48 ; 18)$ : $48 = 2 \\times 18 + 12$ ; $18 = 1 \\times 12 + 6$ ; $12 = 2 \\times 6$ : PGCD = 6.",
+    [
+     [
+      "PGCD(48 ; 18) =",
+      [
+       "6",
+       "12",
+       "18"
+      ],
+      0,
+      "Euclide."
+     ],
+     [
+      "Dans a = bq + r :",
       [
        "0 ≤ r < b",
        "r > b",
        "r = b"
       ],
       0,
-      "condition."
+      "Condition."
+     ],
+     [
+      "PGCD(a ; b) =",
+      [
+       "PGCD(b ; r)",
+       "PGCD(r ; a)",
+       "a − b"
+      ],
+      0,
+      "Propriété."
      ]
     ]
    ],
    [
     "Congruences",
-    "On écrit a ≡ b (mod n) si a − b est un multiple de n. Exemple : 17 ≡ 2 (mod 5). Les congruences se combinent : si a ≡ b et c ≡ d alors a + c ≡ b + d et a c ≡ b d (mod n).",
+    "## Définition\n$a \\equiv b\\ [n]$ si $n \\mid (a - b)$.\n## Calculs\nCompatibles avec $+$ et $\\times$.\n## Exemple\n$7^2 = 49 \\equiv 1\\ [8]$ donc $7^{100} \\equiv 1\\ [8]$.",
     [
      [
-      "17 ≡ ? (mod 5)",
+      "7² mod 8 :",
+      [
+       "1",
+       "7",
+       "0"
+      ],
+      0,
+      "49 = 6 × 8 + 1."
+     ],
+     [
+      "a ≡ b [n] ⇔",
+      [
+       "n | (a − b)",
+       "a = b",
+       "n | (a + b)"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "17 ≡ ? [5]",
       [
        "2",
        "3",
        "7"
       ],
       0,
-      "reste."
-     ],
+      "17 = 3 × 5 + 2."
+     ]
+    ]
+   ],
+   [
+    "Théorèmes de Bézout et de Gauss",
+    "## Bézout\n$a$ et $b$ sont premiers entre eux si et seulement si il existe $u, v$ entiers tels que $au + bv = 1$.\n## Gauss\nSi $a \\mid bc$ et $\\text{PGCD}(a ; b) = 1$ alors $a \\mid c$.\n## Exemple\n$3 \\times 2 + 5 \\times (-1) = 1$ donc 3 et 5 sont premiers entre eux.",
+    [
      [
-      "Si a ≡ 3 et b ≡ 4 (mod 5) alors a + b ≡ :",
+      "3 u + 5 v = 1 possible ⇒ 3 et 5 sont :",
       [
-       "2",
-       "7",
-       "1"
+       "premiers entre eux",
+       "égaux",
+       "multiples"
       ],
       0,
-      "⁦3 + 4 = 7 ≡ 2⁩."
+      "Bézout."
+     ],
+     [
+      "Gauss : a | bc et PGCD(a, b) = 1 ⇒",
+      [
+       "a | c",
+       "a | b",
+       "a = c"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "Deux nombres premiers entre eux ont PGCD :",
+      [
+       "1",
+       "0",
+       "égal à l'un"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ]
@@ -37717,8 +38453,44 @@
   "d": "Combinaisons, arrangements et loi binomiale.",
   "lessons": [
    [
-    "Dénombrer",
-    "Le nombre de façons de choisir k éléments parmi n sans ordre est C(n, k) = n! ÷ (k! (n − k)!). Exemple : C(5, 2) = ⁦5 × 4 ÷ 2 = 10⁩. Un arrangement tient compte de l'ordre.",
+    "Dénombrement : principes de base",
+    "## Principe multiplicatif\nSi on enchaîne des choix de $n_1, n_2, \\dots$ possibilités, le total est $n_1 \\times n_2 \\times \\dots$.\n## Arrangements et permutations\nPermutations de $n$ objets : $n!$. Arrangements de $p$ parmi $n$ : $\\frac{n!}{(n - p)!}$.",
+    [
+     [
+      "Permutations de 4 objets :",
+      [
+       "24",
+       "16",
+       "12"
+      ],
+      0,
+      "4! = 24."
+     ],
+     [
+      "3 pantalons et 4 chemises : tenues :",
+      [
+       "12",
+       "7",
+       "34"
+      ],
+      0,
+      "3 × 4."
+     ],
+     [
+      "5! =",
+      [
+       "120",
+       "25",
+       "60"
+      ],
+      0,
+      "5 × 4 × 3 × 2 × 1."
+     ]
+    ]
+   ],
+   [
+    "Combinaisons",
+    "## Définition\nLe nombre de façons de choisir $p$ éléments parmi $n$ sans ordre : $\\binom{n}{p} = \\frac{n!}{p!(n - p)!}$.\n## Exemples\n$\\binom{5}{2} = 10$ ; $\\binom{n}{0} = 1$ ; $\\binom{n}{p} = \\binom{n}{n - p}$.",
     [
      [
       "C(5, 2) =",
@@ -37728,43 +38500,99 @@
        "5"
       ],
       0,
-      "⁦5 × 4 ÷ 2⁩."
+      "5!/(2! 3!)."
      ],
      [
-      "Choisir 2 élèves parmi 6 sans ordre :",
+      "C(n, 0) =",
       [
-       "15",
-       "30",
-       "12"
+       "1",
+       "0",
+       "n"
       ],
       0,
-      "⁦6 × 5 ÷ 2⁩."
+      "Une seule façon."
+     ],
+     [
+      "C(6, 4) = C(6, ?)",
+      [
+       "2",
+       "3",
+       "4"
+      ],
+      0,
+      "Symétrie."
      ]
     ]
    ],
    [
     "Loi binomiale",
-    "Si on répète n fois, de manière indépendante, une épreuve de Bernoulli de succès p, le nombre de succès suit B(n, p) : P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ. Espérance E(X) = n p.",
+    "## Formule\n$P(X = k) = \\binom{n}{k}p^k(1 - p)^{n-k}$.\n## Exemple\nOn lance 3 fois une pièce : $P(X = 2) = \\binom{3}{2}\\left(\\frac{1}{2}\\right)^3 = \\frac{3}{8}$.",
     [
      [
-      "E(X) pour B(10 ; 0,3) :",
+      "P(X = 2) pour 3 lancers de pièce :",
       [
-       "3",
-       "7",
-       "0,3"
+       "3/8",
+       "1/4",
+       "1/2"
       ],
       0,
-      "⁦10 × 0,3⁩."
+      "3 × 1/8."
      ],
      [
-      "Une pièce lancée 4 fois, P(2 faces) =",
+      "E(X) = :",
       [
-       "6/16",
-       "2/16",
-       "4/16"
+       "np",
+       "n + p",
+       "p/n"
       ],
       0,
-      "⁦C(4,2)/16 = 6/16⁩."
+      "Espérance binomiale."
+     ],
+     [
+      "n = 3 : P(X = 3) pour une pièce équilibrée :",
+      [
+       "1/8",
+       "1/2",
+       "3/8"
+      ],
+      0,
+      "(1/2)³."
+     ]
+    ]
+   ],
+   [
+    "Calculs de probabilités",
+    "## Méthode\nOn identifie $n$, $p$, puis on utilise $P(X = k)$ ; $P(X \\ge 1) = 1 - P(X = 0)$.\n## Exemple\n$n = 4$, $p = 0{,}5$ : $P(X \\ge 1) = 1 - 0{,}5^4 = \\frac{15}{16}$.",
+    [
+     [
+      "n = 4, p = 0,5 : P(X ≥ 1) =",
+      [
+       "15/16",
+       "1/16",
+       "1/2"
+      ],
+      0,
+      "1 − (1/2)⁴."
+     ],
+     [
+      "P(X ≥ 1) = :",
+      [
+       "1 − P(X = 0)",
+       "P(X = 1)",
+       "P(X = 0)"
+      ],
+      0,
+      "Événement contraire."
+     ],
+     [
+      "Étape préalable :",
+      [
+       "identifier n et p",
+       "tracer",
+       "dériver"
+      ],
+      0,
+      "Modèle binomial."
      ]
     ]
    ]
@@ -39279,54 +40107,146 @@
   "d": "Méthode d'étude complète d'une fonction rationnelle.",
   "lessons": [
    [
-    "Domaine et parité",
-    "Le domaine est l'ensemble des x où f est définie : pour f(x) = 1 ÷ (x − 2), x ≠ 2. f est paire si f(−x) = f(x) (courbe symétrique par rapport à l'axe des ordonnées) et impaire si f(−x) = −f(x).",
+    "Domaine de définition et parité",
+    "## Domaine\nOn exclut les valeurs qui annulent un dénominateur ou rendent une racine négative.\n## Parité\n$f$ est **paire** si $f(-x) = f(x)$ (axe des ordonnées), **impaire** si $f(-x) = -f(x)$ (centre O).\n## Exemple\n$f(x) = x^2$ est paire ; $x^3$ est impaire.",
     [
      [
-      "Domaine de 1 ÷ (x − 2) :",
+      "Domaine de 1/(x − 3) :",
       [
-       "ℝ privé de 2",
+       "ℝ \\ {3}",
        "ℝ",
-       "ℝ privé de 0"
+       "[3 ; +∞["
       ],
       0,
-      "dénominateur ≠ 0."
+      "Dénominateur nul en 3."
      ],
      [
-      "f(x) = x² est :",
+      "x² est :",
       [
-       "Paire",
-       "Impaire",
-       "Ni l'une ni l'autre"
+       "paire",
+       "impaire",
+       "ni l'une ni l'autre"
       ],
       0,
       "f(−x) = f(x)."
+     ],
+     [
+      "x³ est :",
+      [
+       "impaire",
+       "paire",
+       "ni l'une ni l'autre"
+      ],
+      0,
+      "f(−x) = −f(x)."
      ]
     ]
    ],
    [
-    "Asymptotes",
-    "Si lim f(x) = ∞ quand x → a, la droite x = a est asymptote verticale. Si lim f(x) = b quand x → ∞, la droite y = b est asymptote horizontale. Pour f(x) = 1 ÷ (x − 2) : x = 2 et y = 0.",
+    "Limites et asymptotes",
+    "## Méthode\nOn calcule les limites aux bornes du domaine ; on en déduit les asymptotes horizontales, verticales et obliques.\n## Exemple\n$f(x) = \\frac{x^2}{x - 1}$ : asymptote verticale $x = 1$ ; $f(x) = x + 1 + \\frac{1}{x - 1}$ donc asymptote oblique $y = x + 1$.",
     [
      [
-      "Asymptote horizontale de 1 ÷ x :",
+      "x²/(x − 1) a pour asymptote verticale :",
       [
-       "y = 0",
-       "x = 0",
-       "y = 1"
-      ],
-      0,
-      "limite 0."
-     ],
-     [
-      "Asymptote verticale de 1 ÷ (x − 2) :",
-      [
-       "x = 2",
-       "y = 2",
+       "x = 1",
+       "y = 1",
        "x = 0"
       ],
       0,
-      "dénominateur nul."
+      "Dénominateur nul."
+     ],
+     [
+      "x²/(x − 1) a pour asymptote oblique :",
+      [
+       "y = x + 1",
+       "y = x",
+       "y = 1"
+      ],
+      0,
+      "Division euclidienne."
+     ],
+     [
+      "Les limites se calculent :",
+      [
+       "aux bornes du domaine",
+       "seulement en 0",
+       "jamais"
+      ],
+      0,
+      "Pour trouver les asymptotes."
+     ]
+    ]
+   ],
+   [
+    "Variations",
+    "## Méthode\nOn calcule $f'(x)$, on étudie son signe, on dresse le tableau de variations.\n## Exemple\n$f(x) = x + \\frac{1}{x}$ sur $]0 ; +\\infty[$ : $f'(x) = 1 - \\frac{1}{x^2}$ s'annule en 1 ; $f$ décroît sur $]0 ; 1]$ puis croît, minimum $f(1) = 2$.",
+    [
+     [
+      "Minimum de x + 1/x sur ]0 ; +∞[ :",
+      [
+       "2",
+       "1",
+       "0"
+      ],
+      0,
+      "f(1) = 2."
+     ],
+     [
+      "f'(x) = 1 − 1/x² s'annule en :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "x² = 1, x > 0."
+     ],
+     [
+      "Après le minimum, f est :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "f' > 0."
+     ]
+    ]
+   ],
+   [
+    "Tableau et courbe",
+    "## Étapes\n1. Domaine.\n2. Parité (réduction de l'étude).\n3. Limites et asymptotes.\n4. Dérivée et variations.\n5. Tableau de valeurs et tracé.\n## Contrôle\nLa courbe doit respecter asymptotes et extremums.",
+    [
+     [
+      "Avant de tracer on détermine :",
+      [
+       "le domaine et les limites",
+       "la couleur",
+       "la moyenne"
+      ],
+      0,
+      "Étapes d'une étude."
+     ],
+     [
+      "Si f est paire, on étudie sur :",
+      [
+       "[0 ; +∞[ puis on complète par symétrie",
+       "tout ℝ séparément",
+       "aucun intervalle"
+      ],
+      0,
+      "Réduction du domaine d'étude."
+     ],
+     [
+      "Le tableau de variations résume :",
+      [
+       "le signe de f' et les variations de f",
+       "les valeurs de f seulement",
+       "les limites seulement"
+      ],
+      0,
+      "Synthèse."
      ]
     ]
    ]
@@ -39372,53 +40292,145 @@
   "lessons": [
    [
     "Le nombre i",
-    "i est défini par i² = −1. Un complexe s'écrit z = a + b i (a partie réelle, b partie imaginaire). Addition : (1 + 2i) + (3 − i) = 4 + i.",
+    "## Définition\nOn introduit un nombre $i$ tel que $i^2 = -1$.\n## Puissances\n$i^3 = -i$, $i^4 = 1$ ; elles se répètent par cycle de 4.\n## Exemple\n$i^{10} = i^{8} \\times i^2 = -1$.",
     [
      [
       "i² =",
       [
        "−1",
        "1",
-       "0"
+       "i"
       ],
       0,
-      "définition."
+      "Définition."
      ],
      [
-      "(1 + 2i) + (3 − i) =",
+      "i³ =",
       [
-       "4 + i",
-       "4 + 3i",
-       "2 + i"
+       "−i",
+       "i",
+       "1"
       ],
       0,
-      "partie réelle et imaginaire."
+      "i² × i."
+     ],
+     [
+      "i⁴ =",
+      [
+       "1",
+       "−1",
+       "i"
+      ],
+      0,
+      "(i²)²."
      ]
     ]
    ],
    [
-    "Produit et conjugué",
-    "(a + bi)(c + di) = (ac − bd) + (ad + bc)i. Le conjugué de z = a + bi est z̄ = a − bi et z × z̄ = a² + b². Exemple : (1 + i)(1 − i) = 2.",
+    "Forme algébrique",
+    "## Écriture\nTout complexe s'écrit $z = a + ib$ ; $a = \\text{Re}(z)$ et $b = \\text{Im}(z)$.\n## Égalité\nDeux complexes sont égaux si leurs parties réelles et imaginaires sont égales.\n## Exemple\n$z = 3 - 2i$ : $\\text{Re} = 3$, $\\text{Im} = -2$.",
     [
+     [
+      "Partie imaginaire de 3 − 2i :",
+      [
+       "−2",
+       "2",
+       "3"
+      ],
+      0,
+      "Coefficient de i."
+     ],
+     [
+      "Partie réelle de 5 + 4i :",
+      [
+       "5",
+       "4",
+       "9"
+      ],
+      0,
+      "Terme sans i."
+     ],
+     [
+      "z = a + ib avec b = 0 est :",
+      [
+       "un réel",
+       "un imaginaire pur",
+       "nul toujours"
+      ],
+      0,
+      "Pas de partie imaginaire."
+     ]
+    ]
+   ],
+   [
+    "Opérations",
+    "## Somme et produit\n$(a + ib) + (c + id) = (a + c) + i(b + d)$ ; $(a + ib)(c + id) = (ac - bd) + i(ad + bc)$.\n## Exemple\n$(1 + 2i)(3 - i) = 3 - i + 6i - 2i^2 = 5 + 5i$.",
+    [
+     [
+      "(1 + 2i)(3 − i) =",
+      [
+       "5 + 5i",
+       "3 − 2i",
+       "5 − 5i"
+      ],
+      0,
+      "3 − i + 6i + 2."
+     ],
+     [
+      "(2 + i) + (1 − 3i) =",
+      [
+       "3 − 2i",
+       "3 + 4i",
+       "1 − 2i"
+      ],
+      0,
+      "On additionne."
+     ],
+     [
+      "i × i =",
+      [
+       "−1",
+       "1",
+       "2i"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Conjugué et quotient",
+    "## Conjugué\n$\\overline{a + ib} = a - ib$ ; $z\\bar{z} = a^2 + b^2$ (réel positif).\n## Quotient\n$\\frac{1}{1 + i} = \\frac{1 - i}{(1 + i)(1 - i)} = \\frac{1 - i}{2}$.\n## Équation\n$z^2 + 1 = 0$ a pour solutions $i$ et $-i$.",
+    [
+     [
+      "Conjugué de 3 + 2i :",
+      [
+       "3 − 2i",
+       "−3 + 2i",
+       "−3 − 2i"
+      ],
+      0,
+      "On change le signe de la partie imaginaire."
+     ],
      [
       "(1 + i)(1 − i) =",
       [
        "2",
        "0",
-       "1"
+       "1 + 2i"
       ],
       0,
-      "1² + 1²."
+      "1 − i² = 2."
      ],
      [
-      "Conjugué de 3 + 4i :",
+      "z² + 1 = 0 a pour solutions :",
       [
-       "3 − 4i",
-       "−3 + 4i",
-       "4 + 3i"
+       "i et −i",
+       "1 et −1",
+       "aucune"
       ],
       0,
-      "change le signe."
+      "i² = −1."
      ]
     ]
    ]
@@ -41762,54 +42774,146 @@
   "d": "Fiche de révision et questions types.",
   "lessons": [
    [
-    "Limites et dérivées",
-    "Formes indéterminées : on factorise ou on utilise les croissances comparées. Dérivées usuelles : (xⁿ)' = n xⁿ⁻¹, (eˣ)' = eˣ, (ln x)' = 1 ÷ x, (u v)' = u' v + u v'.",
+    "Limites usuelles",
+    "## Rappels\n$\\lim_{x \\to +\\infty} x^n = +\\infty$ ; $\\lim \\frac{1}{x} = 0$ ; $\\lim_{x \\to +\\infty} e^x = +\\infty$ ; $\\lim_{x \\to +\\infty} \\ln x = +\\infty$.\n## Croissances comparées\n$\\frac{e^x}{x^n} \\to +\\infty$ ; $\\frac{\\ln x}{x^n} \\to 0$.",
     [
      [
-      "(x⁵)' =",
+      "lim eˣ/x² en +∞ :",
+      [
+       "+∞",
+       "0",
+       "1"
+      ],
+      0,
+      "L'exponentielle domine."
+     ],
+     [
+      "lim (ln x)/x en +∞ :",
+      [
+       "0",
+       "+∞",
+       "1"
+      ],
+      0,
+      "x domine."
+     ],
+     [
+      "lim x² en −∞ :",
+      [
+       "+∞",
+       "−∞",
+       "0"
+      ],
+      0,
+      "Carré positif."
+     ]
+    ]
+   ],
+   [
+    "Formes indéterminées",
+    "## Types\n$\\infty - \\infty$, $\\frac{\\infty}{\\infty}$, $0 \\times \\infty$, $\\frac{0}{0}$.\n## Méthodes\nFactoriser par le terme dominant, multiplier par le conjugué, simplifier.\n## Exemple\n$\\lim_{x \\to +\\infty} (x^2 - x) = \\lim x^2(1 - \\frac{1}{x}) = +\\infty$.",
+    [
+     [
+      "∞ − ∞ est :",
+      [
+       "une forme indéterminée",
+       "égal à 0",
+       "égal à ∞"
+      ],
+      0,
+      "Il faut lever l'indétermination."
+     ],
+     [
+      "Pour lever une indétermination en +∞ :",
+      [
+       "on factorise par le terme dominant",
+       "on remplace par 0",
+       "on dérive"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "lim (x² − x) en +∞ :",
+      [
+       "+∞",
+       "0",
+       "−∞"
+      ],
+      0,
+      "x²(1 − 1/x)."
+     ]
+    ]
+   ],
+   [
+    "Dérivées usuelles et opérations",
+    "## Tableau\n$(x^n)' = nx^{n-1}$ ; $(e^x)' = e^x$ ; $(\\ln x)' = \\frac{1}{x}$.\n## Opérations\n$(uv)' = u'v + uv'$ ; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$ ; $(f \\circ u)' = u' \\times f'(u)$.",
+    [
+     [
+      "Dérivée de x ln x :",
+      [
+       "ln x + 1",
+       "1/x",
+       "ln x"
+      ],
+      0,
+      "(u v)' = u'v + u v'."
+     ],
+     [
+      "Dérivée de ln(2x) :",
+      [
+       "1/x",
+       "2/x",
+       "1/(2x)"
+      ],
+      0,
+      "u'/u = 2/(2x)."
+     ],
+     [
+      "Dérivée de x⁵ :",
       [
        "5x⁴",
        "x⁴",
        "5x⁵"
       ],
       0,
-      "règle de puissance."
-     ],
-     [
-      "(ln x)' =",
-      [
-       "1/x",
-       "x",
-       "ln x"
-      ],
-      0,
-      "usuelle."
+      "n xⁿ⁻¹."
      ]
     ]
    ],
    [
-    "Primitives et intégrales",
-    "Une primitive de f est F avec F' = f. ∫ de a à b de f = F(b) − F(a). Exemple : ∫ de 0 à 1 de 2x dx = 1 car F(x) = x².",
+    "Primitives usuelles",
+    "## Tableau\n$\\int x^n = \\frac{x^{n+1}}{n+1}$ ; $\\int \\frac{1}{x} = \\ln x$ ; $\\int e^x = e^x$ ; $\\int u'e^u = e^u$.\n## Vérification\nOn contrôle une primitive en la dérivant.",
     [
      [
-      "Une primitive de 2x :",
+      "Primitive de eˣ :",
       [
-       "x²",
-       "2",
-       "x"
+       "eˣ",
+       "x eˣ",
+       "eˣ⁺¹"
       ],
       0,
-      "dérive en 2x."
+      "Elle est sa propre dérivée."
      ],
      [
-      "∫ de 0 à 2 de x dx =",
+      "Primitive de 1/x sur ]0 ; +∞[ :",
       [
-       "2",
-       "4",
-       "1"
+       "ln x",
+       "x",
+       "1/x²"
       ],
       0,
-      "⁦2²/2⁩."
+      "(ln x)' = 1/x."
+     ],
+     [
+      "Primitive de x² :",
+      [
+       "x³/3",
+       "2x",
+       "x³"
+      ],
+      0,
+      "Dérivée x²."
      ]
     ]
    ]
@@ -53968,36 +55072,46 @@
   "lessons": [
    [
     "Limite finie et infinie",
-    "Une suite converge vers L si ses termes se rapprochent de L : u(n) = 1 ÷ n tend vers 0. Elle diverge si sa limite est infinie ou n'existe pas : u(n) = n tend vers +∞.",
+    "## Définitions\nUne suite tend vers $\\ell$ si ses termes se rapprochent aussi près qu'on veut de $\\ell$ à partir d'un certain rang. Elle tend vers $+\\infty$ si elle dépasse tout nombre.\n## Exemples\n$\\lim \\frac{1}{n} = 0$ ; $\\lim n^2 = +\\infty$.",
     [
      [
-      "lim 1 ÷ n quand n → +∞ :",
+      "lim 1/n =",
       [
        "0",
-       "+∞",
-       "1"
+       "1",
+       "+∞"
       ],
       0,
-      "tend vers 0."
+      "Terme qui s'annule."
      ],
      [
-      "u(n) = n² : limite :",
+      "lim n² =",
       [
        "+∞",
        "0",
        "1"
       ],
       0,
-      "croît."
+      "Dépasse tout nombre."
+     ],
+     [
+      "Une suite convergente a pour limite :",
+      [
+       "un réel",
+       "+∞",
+       "−∞"
+      ],
+      0,
+      "Limite finie."
      ]
     ]
    ],
    [
     "Suites géométriques",
-    "u(n) = u₀ × qⁿ : si |q| < 1, u(n) → 0 ; si q > 1 et u₀ > 0, u(n) → +∞. Exemple : u(n) = 2 × (1/2)ⁿ tend vers 0.",
+    "## Définition\n$u_{n+1} = q\\,u_n$ ; $u_n = u_0 q^n$.\n## Limite\n$|q| < 1$ : $q^n \\to 0$ ; $q > 1$ : $q^n \\to +\\infty$.\n## Exemple\n$u_n = 3 \\times 0{,}5^n \\to 0$.",
     [
      [
-      "q = 1/2 : u(n) tend vers :",
+      "lim 0,5ⁿ =",
       [
        "0",
        "+∞",
@@ -54007,14 +55121,96 @@
       "|q| < 1."
      ],
      [
-      "q = 3, u₀ = 1 : u(n) tend vers :",
+      "lim 2ⁿ =",
       [
        "+∞",
        "0",
-       "3"
+       "2"
       ],
       0,
       "q > 1."
+     ],
+     [
+      "u₀ = 3, q = 2. u₃ =",
+      [
+       "24",
+       "9",
+       "18"
+      ],
+      0,
+      "3 × 8."
+     ]
+    ]
+   ],
+   [
+    "Somme de termes géométriques",
+    "## Formule\n$1 + q + q^2 + \\dots + q^n = \\frac{1 - q^{n+1}}{1 - q}$ pour $q \\neq 1$.\n## Exemple\n$1 + 2 + 4 + 8 = \\frac{1 - 2^4}{1 - 2} = 15$.\n## Limite\nSi $|q| < 1$ la somme tend vers $\\frac{1}{1 - q}$.",
+    [
+     [
+      "1 + 2 + 4 + 8 =",
+      [
+       "15",
+       "16",
+       "14"
+      ],
+      0,
+      "(1 − 16)/(1 − 2)."
+     ],
+     [
+      "1 + 1/2 + 1/4 + … tend vers :",
+      [
+       "2",
+       "1",
+       "+∞"
+      ],
+      0,
+      "1/(1 − 1/2)."
+     ],
+     [
+      "La formule exige :",
+      [
+       "q ≠ 1",
+       "q = 1",
+       "q < 0"
+      ],
+      0,
+      "Sinon dénominateur nul."
+     ]
+    ]
+   ],
+   [
+    "Théorèmes de comparaison",
+    "## Gendarmes\nSi $u_n \\le v_n \\le w_n$ et $u_n, w_n \\to \\ell$, alors $v_n \\to \\ell$.\n## Minoration\nSi $u_n \\ge v_n$ et $v_n \\to +\\infty$, alors $u_n \\to +\\infty$.\n## Exemple\n$\\frac{\\sin n}{n}$ est encadrée par $-\\frac{1}{n}$ et $\\frac{1}{n}$ : limite 0.",
+    [
+     [
+      "lim sin(n)/n =",
+      [
+       "0",
+       "1",
+       "+∞"
+      ],
+      0,
+      "Gendarmes."
+     ],
+     [
+      "u ≥ v et v → +∞ ⇒ u →",
+      [
+       "+∞",
+       "0",
+       "−∞"
+      ],
+      0,
+      "Minoration."
+     ],
+     [
+      "Théorème des gendarmes : un encadrement par deux suites de même :",
+      [
+       "limite",
+       "signe",
+       "raison"
+      ],
+      0,
+      "Conclusion."
      ]
     ]
    ]
@@ -55514,54 +56710,146 @@
   "d": "Modéliser une évolution par y' = a y + b.",
   "lessons": [
    [
-    "y' = a y + b",
-    "Les solutions de y' = a y + b (a ≠ 0) sont y = C e^(a x) − b ÷ a. La constante C se détermine par une condition initiale. Exemple : y' = 2y, y(0) = 3 donne y = 3 e^(2x).",
+    "Équation y' = ay",
+    "## Solutions\nLes solutions de $y' = ay$ sont les fonctions $y(x) = Ce^{ax}$, $C \\in \\mathbb{R}$.\n## Condition initiale\nSi $y(0) = y_0$, alors $C = y_0$ et la solution est unique.\n## Exemple\n$y' = 2y$, $y(0) = 3$ : $y = 3e^{2x}$.",
     [
      [
       "y' = 2y, y(0) = 3 : y =",
       [
-       "3 e^(2x)",
-       "2 e^(3x)",
-       "e^(2x)"
+       "3e^(2x)",
+       "2e^(3x)",
+       "3e^x"
       ],
       0,
-      "C = 3."
+      "C e^(ax) avec C = 3."
      ],
      [
-      "La constante C est donnée par :",
+      "Solutions de y' = ay :",
       [
-       "La condition initiale",
-       "Le hasard",
-       "La dérivée seconde"
+       "C e^(ax)",
+       "C + ax",
+       "a e^x"
       ],
       0,
-      "détermination."
+      "Théorème."
+     ],
+     [
+      "La condition initiale détermine :",
+      [
+       "la constante C",
+       "le paramètre a",
+       "la dérivée"
+      ],
+      0,
+      "y(0) = C."
      ]
     ]
    ],
    [
-    "Modèles d'évolution",
-    "La décroissance radioactive y' = −λ y a pour solution y = y₀ e^(−λ t). La demi-vie est le temps où y est divisé par 2 : t = ln 2 ÷ λ.",
+    "Équation y' = ay + b",
+    "## Solutions\nPour $a \\neq 0$, les solutions de $y' = ay + b$ sont $y(x) = Ce^{ax} - \\frac{b}{a}$.\n## Exemple\n$y' = 2y + 4$, $y(0) = 1$ : $y = Ce^{2x} - 2$ avec $C - 2 = 1$ donc $C = 3$ et $y = 3e^{2x} - 2$.",
     [
      [
-      "Décroissance radioactive :",
+      "y' = 2y + 4. Solution constante :",
       [
-       "y = y₀ e^(−λ t)",
-       "y = y₀ + λ t",
-       "y = y₀ λ t"
+       "−2",
+       "2",
+       "4"
       ],
       0,
-      "exponentielle."
+      "0 = 2y + 4."
      ],
      [
-      "La demi-vie :",
+      "y' = 2y + 4, y(0) = 1. C =",
       [
-       "Temps pour diviser par 2",
-       "Temps pour doubler",
-       "Temps pour tout éliminer"
+       "3",
+       "1",
+       "−2"
       ],
       0,
-      "définition."
+      "C − 2 = 1."
+     ],
+     [
+      "Solution générale de y' = ay + b (a ≠ 0) :",
+      [
+       "C e^(ax) − b/a",
+       "C e^(ax) + b",
+       "C e^(ax) + a/b"
+      ],
+      0,
+      "Solution constante −b/a."
+     ]
+    ]
+   ],
+   [
+    "Modélisation : croissance exponentielle",
+    "## Principe\nQuand la vitesse de variation est proportionnelle à la quantité, $y' = ky$ et $y = y_0 e^{kt}$.\n## Exemple\nUne population de 1000 individus avec $k = 0{,}05$ par an : $y(t) = 1000e^{0{,}05t}$ ; après 10 ans, $\\approx 1649$.",
+    [
+     [
+      "y' = ky donne y(t) =",
+      [
+       "y₀ e^(kt)",
+       "y₀ + kt",
+       "y₀ k t"
+      ],
+      0,
+      "Modèle exponentiel."
+     ],
+     [
+      "k > 0 : le phénomène est en :",
+      [
+       "croissance",
+       "décroissance",
+       "stabilité"
+      ],
+      0,
+      "Exponentielle croissante."
+     ],
+     [
+      "k < 0 : le phénomène est en :",
+      [
+       "décroissance",
+       "croissance",
+       "oscillation"
+      ],
+      0,
+      "Exponentielle décroissante."
+     ]
+    ]
+   ],
+   [
+    "Décroissance radioactive et refroidissement",
+    "## Désintégration\n$N(t) = N_0 e^{-\\lambda t}$ ; la demi-vie $T$ vérifie $e^{-\\lambda T} = \\frac{1}{2}$ soit $T = \\frac{\\ln 2}{\\lambda}$.\n## Refroidissement\nLa température $\\theta$ vérifie $\\theta' = -k(\\theta - \\theta_{ext})$.",
+    [
+     [
+      "Demi-vie T =",
+      [
+       "ln 2 / λ",
+       "λ ln 2",
+       "1/λ"
+      ],
+      0,
+      "e^(−λT) = 1/2."
+     ],
+     [
+      "N(t) = N₀ e^(−λt) est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "λ > 0."
+     ],
+     [
+      "θ' = −k(θ − θext) tend vers :",
+      [
+       "la température extérieure",
+       "zéro",
+       "l'infini"
+      ],
+      0,
+      "Équilibre."
      ]
     ]
    ]
@@ -58292,73 +59580,145 @@
   "lessons": [
    [
     "Dérivées usuelles",
-    "(xⁿ)' = n xⁿ⁻¹ ; (√x)' = 1 ÷ (2√x) ; (1/x)' = −1/x² ; (u + v)' = u' + v' ; (u v)' = u' v + u v' ; (u/v)' = (u' v − u v') ÷ v². La tangente en a : y = f'(a)(x − a) + f(a).",
+    "## Formules\n$(x^n)' = nx^{n-1}$ ; $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$ ; $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$.\n## Opérations\n$(u + v)' = u' + v'$ ; $(uv)' = u'v + uv'$ ; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.\n## Exemple\n$f(x) = x^3 - 3x$ : $f'(x) = 3x^2 - 3$.",
     [
      [
-      "(x³)' =",
+      "Dérivée de x³ − 3x :",
       [
-       "3x²",
-       "x²",
-       "3x³"
+       "3x² − 3",
+       "3x² − 3x",
+       "x² − 3"
       ],
       0,
-      "règle."
+      "Terme à terme."
      ],
      [
-      "(1/x)' =",
+      "(uv)' =",
+      [
+       "u'v + uv'",
+       "u'v'",
+       "u'v − uv'"
+      ],
+      0,
+      "Dérivée d'un produit."
+     ],
+     [
+      "Dérivée de 1/x :",
       [
        "−1/x²",
        "1/x²",
-       "ln x"
+       "−1/x"
       ],
       0,
-      "usuelle."
-     ],
-     [
-      "Tangente à f(x) = x² en 1 : pente :",
-      [
-       "2",
-       "1",
-       "0"
-      ],
-      0,
-      "f'(1) = 2."
+      "Formule usuelle."
      ]
     ]
    ],
    [
-    "Variations et extremums",
-    "On calcule f', on étudie son signe, on dresse le tableau de variations, on cherche les extremums et on trace. Un extremum local apparaît quand f' s'annule en changeant de signe.",
+    "Signe de la dérivée",
+    "## Théorème\n- $f' > 0$ sur $I$ : $f$ croissante.\n- $f' < 0$ sur $I$ : $f$ décroissante.\n## Méthode\nOn étudie le signe de $f'(x)$ (racines, tableau de signes).\n## Exemple\n$f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$ : positif si $x < -1$ ou $x > 1$.",
     [
      [
-      "f'(x) > 0 sur I donne :",
+      "f' > 0 sur I ⇒ f est :",
       [
-       "f croissante",
-       "f décroissante",
-       "f constante"
+       "croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "règle."
+      "Théorème."
      ],
      [
-      "f(x) = x² − 2x : f' s'annule en :",
+      "3x² − 3 s'annule en :",
       [
-       "1",
+       "−1 et 1",
        "0",
-       "2"
+       "3"
       ],
       0,
-      "⁦2x − 2 = 0⁩."
+      "x² = 1."
      ],
      [
-      "Le minimum de x² − 2x vaut :",
+      "3x² − 3 < 0 pour :",
       [
-       "−1",
-       "0",
-       "1"
+       "−1 < x < 1",
+       "x < −1",
+       "x > 1"
       ],
       0,
-      "f(1) = 1 − 2."
+      "Entre les racines."
+     ]
+    ]
+   ],
+   [
+    "Tableau de variations et extremums",
+    "## Tableau\nPour $f(x) = x^3 - 3x$ : $f$ croît sur $]-\\infty ; -1]$, décroît sur $[-1 ; 1]$, croît sur $[1 ; +\\infty[$.\n## Extremums locaux\nMaximum local $f(-1) = 2$ ; minimum local $f(1) = -2$.\n## Règle\nUn extremum local apparaît où $f'$ s'annule en changeant de signe.",
+    [
+     [
+      "Maximum local de x³ − 3x :",
+      [
+       "2",
+       "−2",
+       "0"
+      ],
+      0,
+      "f(−1) = −1 + 3."
+     ],
+     [
+      "Minimum local de x³ − 3x :",
+      [
+       "−2",
+       "2",
+       "0"
+      ],
+      0,
+      "f(1) = 1 − 3."
+     ],
+     [
+      "f' s'annule sans changer de signe :",
+      [
+       "pas d'extremum",
+       "un maximum",
+       "un minimum"
+      ],
+      0,
+      "Point d'inflexion à tangente horizontale."
+     ]
+    ]
+   ],
+   [
+    "Tangente",
+    "## Équation\nLa tangente en $a$ : $y = f'(a)(x - a) + f(a)$.\n## Exemple\n$f(x) = x^2$ en $a = 2$ : $f'(2) = 4$, $f(2) = 4$ donc $y = 4x - 4$.\n## Utilisation\nElle donne la meilleure approximation affine de $f$ près de $a$.",
+    [
+     [
+      "Tangente à x² en 2 :",
+      [
+       "y = 4x − 4",
+       "y = 2x",
+       "y = 4x + 4"
+      ],
+      0,
+      "4(x − 2) + 4."
+     ],
+     [
+      "Pente de la tangente en a :",
+      [
+       "f'(a)",
+       "f(a)",
+       "a"
+      ],
+      0,
+      "Nombre dérivé."
+     ],
+     [
+      "Tangente horizontale quand :",
+      [
+       "f'(a) = 0",
+       "f(a) = 0",
+       "a = 0"
+      ],
+      0,
+      "Pente nulle."
      ]
     ]
    ]
@@ -72740,53 +74100,145 @@
   "lessons": [
    [
     "Limites usuelles",
-    "En +∞, 1/x tend vers 0 ; x² tend vers +∞. Pour un polynôme, la limite en l'infini est celle de son terme de plus haut degré. Si la limite d'un quotient donne une forme indéterminée, on factorise.",
+    "## En l'infini\n$\\lim_{x \\to +\\infty} x^n = +\\infty$ ; $\\lim_{x \\to +\\infty} \\frac{1}{x} = 0$ ; $\\lim_{x \\to +\\infty} \\sqrt{x} = +\\infty$.\n## En 0\n$\\lim_{x \\to 0^+} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0^-} \\frac{1}{x} = -\\infty$.",
     [
      [
-      "Limite de 1/x en +∞ :",
+      "lim 1/x quand x → +∞ :",
       [
        "0",
        "+∞",
        "1"
       ],
       0,
-      "usuelle."
+      "Le quotient s'annule."
      ],
      [
-      "Limite de 3x² − x en +∞ :",
+      "lim x² quand x → −∞ :",
       [
        "+∞",
-       "0",
-       "−∞"
+       "−∞",
+       "0"
       ],
       0,
-      "terme dominant."
+      "Carré positif."
+     ],
+     [
+      "lim 1/x quand x → 0⁺ :",
+      [
+       "+∞",
+       "−∞",
+       "0"
+      ],
+      0,
+      "Dénominateur positif proche de 0."
+     ]
+    ]
+   ],
+   [
+    "Calcul de limites",
+    "## Polynôme\nEn l'infini la limite est celle du terme de plus haut degré : $\\lim_{x \\to +\\infty}(3x^2 - 5x) = +\\infty$.\n## Fraction rationnelle\nRapport des termes de plus haut degré : $\\lim \\frac{2x^2 + 1}{x^2 - 3} = 2$.\n## Forme indéterminée\n$\\frac{x^2 - 1}{x - 1}$ en 1 : on simplifie en $x + 1$, la limite est 2.",
+    [
+     [
+      "lim (2x² + 1)/(x² − 3) en +∞ :",
+      [
+       "2",
+       "0",
+       "+∞"
+      ],
+      0,
+      "Termes de plus haut degré."
+     ],
+     [
+      "lim (x² − 1)/(x − 1) en 1 :",
+      [
+       "2",
+       "0",
+       "1"
+      ],
+      0,
+      "x + 1 → 2."
+     ],
+     [
+      "lim (3x² − 5x) en +∞ :",
+      [
+       "+∞",
+       "−∞",
+       "3"
+      ],
+      0,
+      "Terme dominant."
      ]
     ]
    ],
    [
     "Continuité",
-    "Une fonction est continue en a si sa limite en a est f(a). Les polynômes, la racine carrée et la valeur absolue sont continus sur leur ensemble de définition. Le théorème des valeurs intermédiaires garantit une solution de f(x) = 0 si f change de signe sur un intervalle.",
+    "## Définition\n$f$ est continue en $a$ si $\\lim_{x \\to a} f(x) = f(a)$.\n## Théorème\nLes fonctions polynômes, rationnelles (sur leur domaine), racine carrée, sinus et cosinus sont continues.\n## Graphiquement\nLa courbe se trace sans lever le crayon.",
     [
+     [
+      "f continue en a ⇔",
+      [
+       "lim f(x) = f(a)",
+       "f(a) = 0",
+       "f'(a) = 0"
+      ],
+      0,
+      "Définition."
+     ],
      [
       "Un polynôme est :",
       [
        "continu sur ℝ",
-       "discontinu partout",
-       "défini en un point"
+       "continu seulement sur ℝ⁺",
+       "jamais continu"
       ],
       0,
-      "propriété."
+      "Propriété."
      ],
      [
-      "f continue, f(0) < 0 et f(1) > 0 donne :",
+      "1/x est continue sur :",
       [
-       "une solution dans [0 ; 1]",
-       "aucune solution",
-       "deux solutions exactement"
+       "ℝ*",
+       "ℝ",
+       "[0 ; +∞["
+      ],
+      0,
+      "Domaine de définition."
+     ]
+    ]
+   ],
+   [
+    "Théorème des valeurs intermédiaires",
+    "## Énoncé\nSi $f$ est continue sur $[a ; b]$ et $k$ est compris entre $f(a)$ et $f(b)$, alors l'équation $f(x) = k$ admet au moins une solution dans $[a ; b]$.\n## Exemple\n$f(x) = x^3 + x - 1$ : $f(0) = -1 < 0$ et $f(1) = 1 > 0$, donc $f(x) = 0$ a une solution dans $]0 ; 1[$.",
+    [
+     [
+      "f(0) = −1, f(1) = 1, f continue : f s'annule :",
+      [
+       "au moins une fois dans ]0 ; 1[",
+       "jamais",
+       "exactement deux fois"
       ],
       0,
       "TVI."
+     ],
+     [
+      "Le TVI exige que f soit :",
+      [
+       "continue",
+       "dérivable seulement",
+       "croissante"
+      ],
+      0,
+      "Hypothèse."
+     ],
+     [
+      "Si f est strictement monotone, la solution est :",
+      [
+       "unique",
+       "double",
+       "inexistante"
+      ],
+      0,
+      "Bijection."
      ]
     ]
    ]
@@ -75018,54 +76470,146 @@
   "d": "Étudier une suite et démontrer par récurrence.",
   "lessons": [
    [
-    "Suites arithmétiques et géométriques",
-    "Suite arithmétique : uₙ₊₁ = uₙ + r, uₙ = u₀ + n r. Suite géométrique : uₙ₊₁ = q uₙ, uₙ = u₀ qⁿ. Une suite géométrique de raison |q| < 1 converge vers 0.",
+    "Suites numériques",
+    "## Définitions\nUne suite est définie explicitement ($u_n = f(n)$) ou par récurrence ($u_{n+1} = f(u_n)$).\n## Sens de variation\n$u_{n+1} - u_n > 0$ : croissante.\n## Exemple\n$u_n = n^2$ est croissante.",
     [
      [
-      "u₀ = 2, r = 3 : u₄ =",
+      "u_(n+1) − u_n > 0 :",
       [
-       "14",
-       "11",
-       "20"
+       "croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "⁦2 + 4 × 3⁩."
+      "Définition."
      ],
      [
-      "u₀ = 3, q = 2 : u₃ =",
+      "u_n = n² pour n = 3 :",
       [
-       "24",
-       "18",
-       "9"
+       "9",
+       "6",
+       "3"
       ],
       0,
-      "⁦3 × 2³⁩."
+      "3²."
+     ],
+     [
+      "u₀ = 1, u_(n+1) = 2u_n. u₃ =",
+      [
+       "8",
+       "6",
+       "4"
+      ],
+      0,
+      "1, 2, 4, 8."
      ]
     ]
    ],
    [
-    "La récurrence",
-    "Pour démontrer P(n) pour tout n ≥ n₀ : initialisation (P(n₀) est vraie), hérédité (si P(n) est vraie alors P(n+1) est vraie), conclusion.",
+    "Suites arithmétiques et géométriques",
+    "## Arithmétique\n$u_n = u_0 + nr$.\n## Géométrique\n$u_n = u_0 q^n$.\n## Sommes\n$1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$ ; $1 + q + \\dots + q^n = \\frac{1 - q^{n+1}}{1 - q}$.",
     [
      [
-      "Première étape :",
+      "1 + 2 + … + 20 =",
       [
-       "l'initialisation",
-       "la conclusion",
-       "l'hérédité"
+       "210",
+       "200",
+       "420"
       ],
       0,
-      "ordre."
+      "20 × 21/2."
      ],
      [
-      "L'hérédité suppose :",
+      "1 + 2 + 4 + 8 =",
       [
-       "P(n) vraie",
-       "P(n) fausse",
-       "rien"
+       "15",
+       "16",
+       "14"
       ],
       0,
-      "hypothèse."
+      "(1 − 16)/(1 − 2)."
+     ],
+     [
+      "u₀ = 5, r = 2 : u₄ =",
+      [
+       "13",
+       "10",
+       "40"
+      ],
+      0,
+      "5 + 8."
+     ]
+    ]
+   ],
+   [
+    "Raisonnement par récurrence",
+    "## Principe\nInitialisation, hérédité, conclusion.\n## Exemple\n$u_0 = 1$, $u_{n+1} = 2u_n + 1$. On montre $u_n = 2^{n+1} - 1$ : $u_0 = 1$ ; si $u_n = 2^{n+1} - 1$ alors $u_{n+1} = 2(2^{n+1} - 1) + 1 = 2^{n+2} - 1$.",
+    [
+     [
+      "u₀ = 1, u_(n+1) = 2u_n + 1. u₂ =",
+      [
+       "7",
+       "5",
+       "4"
+      ],
+      0,
+      "1, 3, 7."
+     ],
+     [
+      "2^(n+1) − 1 pour n = 2 :",
+      [
+       "7",
+       "5",
+       "8"
+      ],
+      0,
+      "8 − 1."
+     ],
+     [
+      "L'hérédité prouve :",
+      [
+       "P(n) ⇒ P(n + 1)",
+       "P(0)",
+       "P(n) toujours"
+      ],
+      0,
+      "Étape 2."
+     ]
+    ]
+   ],
+   [
+    "Convergence",
+    "## Théorèmes\nUne suite croissante majorée converge ; une suite décroissante minorée converge.\n## Exemple\n$u_n = 1 - \\frac{1}{n}$ est croissante et majorée par 1 : elle converge vers 1.",
+    [
+     [
+      "Suite croissante et majorée :",
+      [
+       "converge",
+       "diverge",
+       "est constante"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "lim (1 − 1/n) =",
+      [
+       "1",
+       "0",
+       "+∞"
+      ],
+      0,
+      "1/n → 0."
+     ],
+     [
+      "Suite géométrique de raison 1/2 converge vers :",
+      [
+       "0",
+       "1/2",
+       "1"
+      ],
+      0,
+      "(1/2)ⁿ → 0."
      ]
     ]
    ]
@@ -75110,9 +76654,55 @@
   "d": "Dresser le tableau de variations de fonctions usuelles.",
   "lessons": [
    [
-    "Propriétés",
-    "exp est strictement croissante sur ℝ, exp(a + b) = exp(a) exp(b), (exp x)' = exp x. ln est définie sur ]0 ; +∞[, ln(ab) = ln a + ln b, (ln x)' = 1/x. ln et exp sont réciproques.",
+    "Limites et variations",
+    "## Limites\n$\\lim_{x \\to +\\infty} e^x = +\\infty$ ; $\\lim_{x \\to -\\infty} e^x = 0$ ; $\\lim_{x \\to +\\infty} \\frac{e^x}{x} = +\\infty$ ; $\\lim_{x \\to -\\infty} x e^x = 0$.\n## Variations\nComme $(e^x)' = e^x > 0$, $\\exp$ est strictement croissante sur $\\mathbb{R}$.",
     [
+     [
+      "lim eˣ quand x → −∞ :",
+      [
+       "0",
+       "−∞",
+       "1"
+      ],
+      0,
+      "Asymptote y = 0."
+     ],
+     [
+      "exp est :",
+      [
+       "strictement croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "Dérivée positive."
+     ],
+     [
+      "lim eˣ/x quand x → +∞ :",
+      [
+       "+∞",
+       "0",
+       "1"
+      ],
+      0,
+      "L'exponentielle l'emporte."
+     ]
+    ]
+   ],
+   [
+    "Logarithme népérien",
+    "## Définition\n$\\ln$ est la réciproque de $\\exp$, définie sur $]0 ; +\\infty[$. $\\ln(e^x) = x$ ; $e^{\\ln x} = x$.\n## Propriétés\n$\\ln(ab) = \\ln a + \\ln b$ ; $\\ln\\frac{a}{b} = \\ln a - \\ln b$ ; $\\ln a^n = n\\ln a$ ; $(\\ln x)' = \\frac{1}{x}$.",
+    [
+     [
+      "ln(ab) =",
+      [
+       "ln a + ln b",
+       "ln a × ln b",
+       "ln a − ln b"
+      ],
+      0,
+      "Propriété."
+     ],
      [
       "(ln x)' =",
       [
@@ -75121,43 +76711,89 @@
        "ln x"
       ],
       0,
-      "dérivée."
+      "Dérivée."
      ],
      [
-      "ln(1) =",
+      "Domaine de ln :",
+      [
+       "]0 ; +∞[",
+       "ℝ",
+       "[0 ; +∞["
+      ],
+      0,
+      "Argument strictement positif."
+     ]
+    ]
+   ],
+   [
+    "Limites de ln",
+    "## Résultats\n$\\lim_{x \\to +\\infty} \\ln x = +\\infty$ ; $\\lim_{x \\to 0^+} \\ln x = -\\infty$ ; $\\lim_{x \\to +\\infty} \\frac{\\ln x}{x} = 0$ ; $\\lim_{x \\to 0^+} x\\ln x = 0$.\n## Variations\n$\\ln$ est croissante, avec $\\ln 1 = 0$ et $\\ln e = 1$.",
+    [
+     [
+      "lim ln x quand x → 0⁺ :",
+      [
+       "−∞",
+       "0",
+       "+∞"
+      ],
+      0,
+      "Asymptote verticale x = 0."
+     ],
+     [
+      "lim (ln x)/x en +∞ :",
+      [
+       "0",
+       "1",
+       "+∞"
+      ],
+      0,
+      "x l'emporte."
+     ],
+     [
+      "ln 1 =",
       [
        "0",
        "1",
        "e"
       ],
       0,
-      "valeur."
+      "e⁰ = 1."
      ]
     ]
    ],
    [
-    "Étude de fonction",
-    "Pour f(x) = x e^(−x) : f'(x) = (1 − x) e^(−x), positive avant 1 et négative après : maximum f(1) = 1/e. Limite en +∞ : 0 (croissances comparées).",
+    "Étude d'une fonction mixte",
+    "## Méthode\nPour $f(x) = x - \\ln x$ sur $]0 ; +\\infty[$ : $f'(x) = 1 - \\frac{1}{x} = \\frac{x - 1}{x}$. Minimum en $x = 1$ : $f(1) = 1$.\n## Conclusion\n$x - \\ln x \\ge 1$ pour tout $x > 0$.",
     [
      [
-      "f(x) = x e^(−x) a son maximum en :",
+      "f(x) = x − ln x. f'(x) =",
+      [
+       "(x − 1)/x",
+       "1 + 1/x",
+       "x − 1"
+      ],
+      0,
+      "1 − 1/x."
+     ],
+     [
+      "Minimum de x − ln x :",
+      [
+       "1",
+       "0",
+       "e"
+      ],
+      0,
+      "f(1) = 1 − 0."
+     ],
+     [
+      "f(x) = x − ln x atteint son minimum en :",
       [
        "x = 1",
        "x = 0",
-       "x = 2"
+       "x = e"
       ],
       0,
       "f' s'annule."
-     ],
-     [
-      "Limite de x e^(−x) en +∞ :",
-      [
-       "0",
-       "+∞",
-       "1"
-      ],
-      0,
-      "croissances comparées."
      ]
     ]
    ]
@@ -75202,34 +76838,8 @@
   "d": "Passer de la forme algébrique à la forme trigonométrique.",
   "lessons": [
    [
-    "Module et argument",
-    "Pour z = a + ib, le module |z| = √(a² + b²) et l'argument θ vérifie cos θ = a/|z|, sin θ = b/|z|. Alors z = |z|(cos θ + i sin θ).",
-    [
-     [
-      "Module de 3 + 4i :",
-      [
-       "5",
-       "7",
-       "25"
-      ],
-      0,
-      "⁦√(9 + 16)⁩."
-     ],
-     [
-      "Argument de 1 (réel positif) :",
-      [
-       "0",
-       "π/2",
-       "π"
-      ],
-      0,
-      "sur l'axe réel."
-     ]
-    ]
-   ],
-   [
-    "Opérations",
-    "Le module d'un produit est le produit des modules ; l'argument d'un produit est la somme des arguments. Pour z̄ = a − ib on a z z̄ = |z|².",
+    "Forme algébrique",
+    "## Définition\n$z = a + ib$ avec $i^2 = -1$. Le conjugué est $\\bar{z} = a - ib$ ; $z\\bar{z} = a^2 + b^2$.\n## Exemple\n$\\frac{1}{1 + i} = \\frac{1 - i}{2}$.",
     [
      [
       "i² =",
@@ -75239,17 +76849,135 @@
        "i"
       ],
       0,
-      "définition."
+      "Définition."
      ],
      [
       "(1 + i)(1 − i) =",
       [
        "2",
        "0",
-       "1 + i"
+       "1"
       ],
       0,
-      "⁦1 − i²⁩."
+      "1 − i² = 2."
+     ],
+     [
+      "Conjugué de 2 − 3i :",
+      [
+       "2 + 3i",
+       "−2 + 3i",
+       "−2 − 3i"
+      ],
+      0,
+      "Signe de la partie imaginaire."
+     ]
+    ]
+   ],
+   [
+    "Module et argument",
+    "## Module\n$|z| = \\sqrt{a^2 + b^2}$.\n## Argument\n$\\theta$ tel que $\\cos\\theta = \\frac{a}{|z|}$ et $\\sin\\theta = \\frac{b}{|z|}$.\n## Exemple\n$z = \\sqrt{3} + i$ : $|z| = 2$, $\\theta = \\frac{\\pi}{6}$.",
+    [
+     [
+      "|√3 + i| =",
+      [
+       "2",
+       "4",
+       "√3"
+      ],
+      0,
+      "√(3 + 1)."
+     ],
+     [
+      "Argument de i :",
+      [
+       "π/2",
+       "0",
+       "π"
+      ],
+      0,
+      "Point (0 ; 1)."
+     ],
+     [
+      "|z₁ z₂| =",
+      [
+       "|z₁||z₂|",
+       "|z₁| + |z₂|",
+       "|z₁| − |z₂|"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Forme trigonométrique et exponentielle",
+    "## Écritures\n$z = r(\\cos\\theta + i\\sin\\theta) = re^{i\\theta}$.\n## Exemple\n$1 + i = \\sqrt{2}e^{i\\pi/4}$.\n## Produit\n$r_1e^{i\\theta_1} \\times r_2e^{i\\theta_2} = r_1r_2e^{i(\\theta_1 + \\theta_2)}$.",
+    [
+     [
+      "1 + i = ",
+      [
+       "√2 e^(iπ/4)",
+       "e^(iπ/4)",
+       "2e^(iπ/2)"
+      ],
+      0,
+      "r = √2, θ = π/4."
+     ],
+     [
+      "e^(iπ) =",
+      [
+       "−1",
+       "1",
+       "i"
+      ],
+      0,
+      "cos π + i sin π."
+     ],
+     [
+      "Les arguments d'un produit :",
+      [
+       "s'additionnent",
+       "se multiplient",
+       "se soustraient"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Équations du second degré et Moivre",
+    "## Second degré\nSi $\\Delta < 0$, $az^2 + bz + c = 0$ a deux solutions complexes conjuguées $\\frac{-b \\pm i\\sqrt{-\\Delta}}{2a}$.\n## Exemple\n$z^2 + z + 1 = 0$ : $\\Delta = -3$, $z = \\frac{-1 \\pm i\\sqrt{3}}{2}$.\n## Moivre\n$(\\cos\\theta + i\\sin\\theta)^n = \\cos n\\theta + i\\sin n\\theta$.",
+    [
+     [
+      "z² + 1 = 0 :",
+      [
+       "z = i ou z = −i",
+       "z = 1",
+       "aucune solution"
+      ],
+      0,
+      "i² = −1."
+     ],
+     [
+      "Δ < 0 : les solutions sont :",
+      [
+       "deux complexes conjuguées",
+       "réelles",
+       "inexistantes"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "z² + z + 1 = 0 : Δ =",
+      [
+       "−3",
+       "3",
+       "0"
+      ],
+      0,
+      "1 − 4."
      ]
     ]
    ]
@@ -75294,54 +77022,146 @@
   "d": "Calculer des intégrales avec des primitives.",
   "lessons": [
    [
-    "Primitives usuelles",
-    "Primitive de xⁿ : xⁿ⁺¹/(n+1) ; de 1/x : ln|x| ; de eˣ : eˣ ; de cos x : sin x. L'intégrale ∫ₐᵇ f(x) dx = F(b) − F(a).",
+    "Primitives",
+    "## Définition\n$F$ est une primitive de $f$ si $F' = f$. Deux primitives diffèrent d'une constante.\n## Exemples\nPrimitive de $x^2$ : $\\frac{x^3}{3}$ ; de $e^x$ : $e^x$ ; de $\\frac{1}{x}$ : $\\ln x$ ($x > 0$).",
     [
      [
-      "Une primitive de 2x :",
+      "Primitive de 3x² :",
       [
-       "x²",
-       "2",
-       "x"
+       "x³",
+       "6x",
+       "x²"
       ],
       0,
-      "dérivée."
+      "(x³)' = 3x²."
      ],
      [
-      "∫₀¹ 2x dx =",
+      "Primitive de 1/x (x > 0) :",
       [
-       "1",
-       "2",
-       "0"
+       "ln x",
+       "x",
+       "1/x²"
       ],
       0,
-      "⁦1² − 0²⁩."
+      "Dérivée de ln."
+     ],
+     [
+      "Deux primitives de f diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur",
+       "de f"
+      ],
+      0,
+      "Propriété."
      ]
     ]
    ],
    [
-    "Aire et valeur moyenne",
-    "Pour f positive, l'aire sous la courbe entre a et b vaut ∫ₐᵇ f. La valeur moyenne est (1/(b − a)) ∫ₐᵇ f(x) dx.",
+    "Intégrale et propriétés",
+    "## Définition\n$\\int_a^b f(x)\\,dx = F(b) - F(a)$.\n## Propriétés\nLinéarité ; Chasles ; $\\int_a^b f = -\\int_b^a f$ ; si $f \\ge 0$ alors $\\int_a^b f \\ge 0$.\n## Exemple\n$\\int_1^e \\frac{1}{x}\\,dx = \\ln e - \\ln 1 = 1$.",
     [
      [
-      "Aire sous y = x entre 0 et 2 :",
+      "∫₁ᵉ (1/x) dx =",
       [
-       "2",
-       "4",
+       "1",
+       "0",
+       "e"
+      ],
+      0,
+      "ln e − ln 1."
+     ],
+     [
+      "∫₀¹ eˣ dx =",
+      [
+       "e − 1",
+       "e",
        "1"
       ],
       0,
-      "⁦2²/2⁩."
+      "[eˣ] de 0 à 1."
      ],
      [
-      "Valeur moyenne de f(x) = 2 sur [0 ; 3] :",
+      "∫ᵇₐ f = :",
       [
-       "2",
-       "6",
-       "3"
+       "−∫ₐᵇ f",
+       "∫ₐᵇ f",
+       "0"
       ],
       0,
-      "constante."
+      "Bornes échangées."
+     ]
+    ]
+   ],
+   [
+    "Aires",
+    "## Aire sous une courbe\nSi $f \\ge 0$, l'aire sous $\\mathcal{C}_f$ entre $a$ et $b$ vaut $\\int_a^b f$.\n## Aire entre deux courbes\nSi $f \\ge g$ : $A = \\int_a^b (f - g)$.\n## Exemple\nEntre $y = x$ et $y = x^2$ sur $[0 ; 1]$ : $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+    [
+     [
+      "Aire entre y = x et y = x² sur [0 ; 1] :",
+      [
+       "1/6",
+       "1/2",
+       "1/3"
+      ],
+      0,
+      "1/2 − 1/3."
+     ],
+     [
+      "Aire entre deux courbes (f ≥ g) :",
+      [
+       "∫(f − g)",
+       "∫(f + g)",
+       "∫f × ∫g"
+      ],
+      0,
+      "Différence."
+     ],
+     [
+      "Les aires se mesurent en :",
+      [
+       "unités d'aire",
+       "unités de longueur",
+       "degrés"
+      ],
+      0,
+      "Unité du repère."
+     ]
+    ]
+   ],
+   [
+    "Intégration par parties",
+    "## Formule\n$\\int_a^b u(x)v'(x)\\,dx = [u v]_a^b - \\int_a^b u'(x)v(x)\\,dx$.\n## Exemple\n$\\int_0^1 xe^x\\,dx$ : $u = x$, $v' = e^x$. Résultat : $[xe^x]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$.",
+    [
+     [
+      "∫₀¹ x eˣ dx =",
+      [
+       "1",
+       "e",
+       "e − 1"
+      ],
+      0,
+      "e − (e − 1)."
+     ],
+     [
+      "Dans ∫ x eˣ dx on choisit u =",
+      [
+       "x",
+       "eˣ",
+       "1"
+      ],
+      0,
+      "u' = 1 simplifie."
+     ],
+     [
+      "L'IPP transforme ∫uv' en :",
+      [
+       "[uv] − ∫u'v",
+       "[uv] + ∫u'v",
+       "∫u × ∫v'"
+      ],
+      0,
+      "Formule."
      ]
     ]
    ]
@@ -75386,54 +77206,146 @@
   "d": "Appliquer les suites à l'épargne et aux emprunts.",
   "lessons": [
    [
-    "Intérêts composés",
-    "Un capital C placé à t % par an devient C(1 + t/100)ⁿ après n années. Les capitaux successifs forment une suite géométrique de raison 1 + t/100.",
+    "Suite géométrique",
+    "## Définition\n$u_{n+1} = q\\,u_n$ ; $u_n = u_0 q^n$.\n## Somme\n$u_0 + \\dots + u_n = u_0\\frac{1 - q^{n+1}}{1 - q}$.",
     [
      [
-      "Raison pour un taux de 5 % :",
+      "u₀ = 2, q = 3 : u₃ =",
       [
-       "1,05",
-       "0,05",
-       "5"
+       "54",
+       "18",
+       "27"
       ],
       0,
-      "⁦1 + 5/100⁩."
+      "2 × 27."
      ],
      [
-      "1000 à 10 % après 1 an :",
+      "2 + 6 + 18 =",
       [
-       "1100",
-       "1010",
-       "1001"
+       "26",
+       "24",
+       "28"
       ],
       0,
-      "⁦1000 × 1,1⁩."
+      "Somme."
+     ],
+     [
+      "u_n = u₀ qⁿ est :",
+      [
+       "géométrique",
+       "arithmétique",
+       "constante"
+      ],
+      0,
+      "Forme."
      ]
     ]
    ],
    [
-    "Applications",
-    "Pour trouver le nombre d'années pour doubler un capital, on résout (1 + t/100)ⁿ = 2. Pour un emprunt, les annuités constantes remboursent capital et intérêts.",
+    "Intérêts composés",
+    "## Principe\nLes intérêts de chaque année sont ajoutés au capital. Capital $C_0$, taux $t$ : $C_n = C_0(1 + t)^n$.\n## Exemple\n1000 D à 5 % pendant 10 ans : $1000 \\times 1{,}05^{10} \\approx 1629$ D.",
     [
      [
-      "1000 à 10 % après 2 ans :",
+      "1000 D à 10 % pendant 2 ans :",
       [
-       "1210",
-       "1200",
-       "1100"
+       "1210 D",
+       "1200 D",
+       "1100 D"
       ],
       0,
-      "⁦1000 × 1,1²⁩."
+      "1000 × 1,1²."
+     ],
+     [
+      "Formule : Cₙ =",
+      [
+       "C₀(1 + t)ⁿ",
+       "C₀ + nt",
+       "C₀ n t"
+      ],
+      0,
+      "Intérêts composés."
      ],
      [
       "Les intérêts composés produisent :",
       [
        "des intérêts sur les intérêts",
-       "toujours le même gain",
-       "une perte"
+       "une croissance linéaire",
+       "aucune croissance"
       ],
       0,
-      "principe."
+      "Principe."
+     ]
+    ]
+   ],
+   [
+    "Intérêts simples et comparaison",
+    "## Intérêts simples\nLes intérêts sont calculés sur le capital initial : $C_n = C_0(1 + nt)$ (suite arithmétique).\n## Comparaison\n1000 D à 5 % sur 10 ans : simples 1500 D ; composés ≈ 1629 D.",
+    [
+     [
+      "Intérêts simples 1000 D, 5 %, 10 ans :",
+      [
+       "1500 D",
+       "1629 D",
+       "1050 D"
+      ],
+      0,
+      "1000(1 + 0,5)."
+     ],
+     [
+      "Les intérêts simples forment une suite :",
+      [
+       "arithmétique",
+       "géométrique",
+       "aucune"
+      ],
+      0,
+      "Ajout constant."
+     ],
+     [
+      "Sur longue durée, c'est plus avantageux :",
+      [
+       "composé",
+       "simple",
+       "identique"
+      ],
+      0,
+      "Croissance exponentielle."
+     ]
+    ]
+   ],
+   [
+    "Durée et annuités",
+    "## Durée\nOn résout $C_0(1 + t)^n = C$ : $n = \\frac{\\ln(C/C_0)}{\\ln(1 + t)}$.\n## Exemple\nPour doubler à 5 % : $n = \\frac{\\ln 2}{\\ln 1{,}05} \\approx 14{,}2$ ans.\n## Annuités\nVersements réguliers : somme de termes géométriques.",
+    [
+     [
+      "Pour doubler à 5 % (ans) :",
+      [
+       "environ 14",
+       "10",
+       "20"
+      ],
+      0,
+      "ln 2/ln 1,05."
+     ],
+     [
+      "La durée se calcule avec :",
+      [
+       "le logarithme",
+       "la racine",
+       "la dérivée"
+      ],
+      0,
+      "Équation exponentielle."
+     ],
+     [
+      "Versements réguliers :",
+      [
+       "somme géométrique",
+       "somme arithmétique",
+       "limite"
+      ],
+      0,
+      "Formule."
      ]
     ]
    ]
@@ -75478,9 +77390,55 @@
   "d": "Étudier une fonction économique.",
   "lessons": [
    [
-    "Coût, recette, bénéfice",
-    "Le coût total C(q), la recette R(q) = p q et le bénéfice B(q) = R(q) − C(q). Le seuil de rentabilité est la quantité q pour laquelle B(q) = 0.",
+    "Coût total et coût moyen",
+    "## Définitions\nLe coût total $C(q)$ comprend des coûts fixes et variables. Le coût moyen est $C_M(q) = \\frac{C(q)}{q}$.\n## Exemple\n$C(q) = q^2 + 10q + 100$ : $C_M(q) = q + 10 + \\frac{100}{q}$.",
     [
+     [
+      "C(q) = q² + 10q + 100, coût fixe :",
+      [
+       "100",
+       "10",
+       "0"
+      ],
+      0,
+      "C(0)."
+     ],
+     [
+      "Coût moyen C_M(q) = :",
+      [
+       "C(q)/q",
+       "C(q) × q",
+       "C(q) − q"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "C(10) = 100 + 100 + 100 =",
+      [
+       "300",
+       "200",
+       "100"
+      ],
+      0,
+      "Calcul."
+     ]
+    ]
+   ],
+   [
+    "Recette et bénéfice",
+    "## Recette\n$R(q) = p \\times q$ pour un prix unitaire $p$.\n## Bénéfice\n$B(q) = R(q) - C(q)$.\n## Seuil de rentabilité\nLa quantité pour laquelle $B(q) = 0$.",
+    [
+     [
+      "Prix 50, q = 10 : R =",
+      [
+       "500",
+       "60",
+       "40"
+      ],
+      0,
+      "50 × 10."
+     ],
      [
       "B(q) =",
       [
@@ -75489,43 +77447,89 @@
        "C(q) − R(q)"
       ],
       0,
-      "définition."
+      "Définition."
      ],
      [
-      "R(q) pour p = 5 et q = 10 :",
+      "Seuil de rentabilité :",
       [
-       "50",
-       "15",
-       "5"
+       "B(q) = 0",
+       "R(q) = 0",
+       "C(q) = 0"
       ],
       0,
-      "⁦5 × 10⁩."
+      "Ni gain ni perte."
      ]
     ]
    ],
    [
-    "Maximiser le bénéfice",
-    "On dérive B(q), on cherche où B'(q) = 0 et on vérifie que c'est un maximum. Exemple : B(q) = −q² + 8q − 7, B'(q) = −2q + 8 s'annule en q = 4, B(4) = 9.",
+    "Optimisation du bénéfice",
+    "## Méthode\nOn dérive $B$ ; le bénéfice est maximal là où $B' = 0$ (avec $B'' < 0$).\n## Exemple\n$B(q) = -q^2 + 40q - 100$ : $B'(q) = -2q + 40$ ; maximum en $q = 20$ avec $B(20) = 300$.",
     [
      [
-      "B(q) = −q² + 8q − 7 : B'(q) =",
+      "B' = −2q + 40 s'annule en :",
       [
-       "−2q + 8",
-       "−q + 8",
-       "2q + 8"
+       "20",
+       "40",
+       "10"
       ],
       0,
-      "dérivée."
+      "q = 20."
      ],
      [
-      "Maximum atteint en :",
+      "Bénéfice maximal :",
       [
-       "q = 4",
-       "q = 8",
-       "q = 0"
+       "300",
+       "100",
+       "400"
       ],
       0,
-      "B' = 0."
+      "B(20)."
+     ],
+     [
+      "Pour un maximum on vérifie :",
+      [
+       "B'' < 0",
+       "B'' > 0",
+       "B = 0"
+      ],
+      0,
+      "Concavité."
+     ]
+    ]
+   ],
+   [
+    "Coût marginal",
+    "## Définition\nLe coût marginal est la dérivée du coût : $C_m(q) = C'(q)$. Il estime le coût de la production d'une unité supplémentaire.\n## Exemple\n$C(q) = q^2 + 10q + 100$ : $C_m(q) = 2q + 10$.",
+    [
+     [
+      "Coût marginal de q² + 10q + 100 :",
+      [
+       "2q + 10",
+       "q + 10",
+       "2q"
+      ],
+      0,
+      "Dérivée."
+     ],
+     [
+      "Le coût marginal estime :",
+      [
+       "le coût d'une unité de plus",
+       "le coût fixe",
+       "la recette"
+      ],
+      0,
+      "Interprétation."
+     ],
+     [
+      "Recette marginale de R = 50q :",
+      [
+       "50",
+       "50q",
+       "0"
+      ],
+      0,
+      "Dérivée."
      ]
     ]
    ]
@@ -75570,54 +77574,146 @@
   "d": "Convertir les nombres entre bases et utiliser la divisibilité.",
   "lessons": [
    [
-    "Bases de numération",
-    "En base 2 les chiffres sont 0 et 1 : 1011₂ = 8 + 2 + 1 = 11. Pour passer de la base 10 à la base 2 on divise successivement par 2 et on lit les restes de bas en haut.",
+    "Écriture en base 10 et en base 2",
+    "## Base 10\n$345 = 3 \\times 10^2 + 4 \\times 10 + 5$.\n## Base 2\nChaque chiffre (0 ou 1) multiplie une puissance de 2 : $1011_2 = 8 + 2 + 1 = 11$.",
     [
      [
-      "1010₂ vaut :",
+      "1011 en base 2 vaut :",
       [
-       "10",
-       "12",
-       "8"
+       "11",
+       "13",
+       "9"
       ],
       0,
-      "⁦8 + 2⁩."
+      "8 + 0 + 2 + 1."
      ],
      [
-      "13 en base 2 :",
+      "101 en base 2 vaut :",
+      [
+       "5",
+       "6",
+       "4"
+      ],
+      0,
+      "4 + 1."
+     ],
+     [
+      "Les chiffres de la base 2 :",
+      [
+       "0 et 1",
+       "0 à 9",
+       "0 à 2"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Changement de base",
+    "## Décimal vers binaire\nDivisions successives par 2, restes lus de bas en haut.\n## Exemple\n13 : 13 = 6×2 + 1 ; 6 = 3×2 + 0 ; 3 = 1×2 + 1 ; 1 = 0×2 + 1 : $13 = 1101_2$.",
+    [
+     [
+      "13 en binaire :",
       [
        "1101",
        "1011",
        "1110"
       ],
       0,
-      "⁦8 + 4 + 1⁩."
+      "Divisions."
+     ],
+     [
+      "10 en binaire :",
+      [
+       "1010",
+       "1001",
+       "1100"
+      ],
+      0,
+      "8 + 2."
+     ],
+     [
+      "Les restes se lisent :",
+      [
+       "de bas en haut",
+       "de haut en bas",
+       "au hasard"
+      ],
+      0,
+      "Méthode."
      ]
     ]
    ],
    [
     "Divisibilité",
-    "a divise b s'il existe k tel que b = a k. Critères : 2 (dernier chiffre pair), 3 (somme des chiffres divisible par 3), 5 (finit par 0 ou 5), 9 (somme des chiffres divisible par 9).",
+    "## Critères\n- Par 2 : dernier chiffre pair.\n- Par 3 ou 9 : somme des chiffres divisible par 3 ou 9.\n- Par 5 : finit par 0 ou 5.\n- Par 10 : finit par 0.",
     [
      [
-      "Un multiple de 3 :",
+      "123 est divisible par 3 :",
       [
-       "123",
-       "124",
-       "125"
+       "oui (1 + 2 + 3 = 6)",
+       "non",
+       "ça dépend"
       ],
       0,
-      "somme 6."
+      "Critère."
      ],
      [
-      "Un multiple de 9 :",
+      "En binaire, un nombre est pair si :",
       [
-       "729",
-       "730",
-       "731"
+       "il finit par 0",
+       "il finit par 1",
+       "il commence par 1"
       ],
       0,
-      "somme 18."
+      "Parité."
+     ],
+     [
+      "Divisible par 5 si :",
+      [
+       "finit par 0 ou 5",
+       "finit par 5 seulement",
+       "somme multiple de 5"
+      ],
+      0,
+      "Critère."
+     ]
+    ]
+   ],
+   [
+    "Applications informatiques",
+    "## Octets\nUn octet contient 8 bits : $2^8 = 256$ valeurs.\n## Hexadécimal\nBase 16 avec chiffres 0–9 et A–F ; A = 10, F = 15. $\\text{FF}_{16} = 255$.",
+    [
+     [
+      "Valeurs d'un octet :",
+      [
+       "256",
+       "255",
+       "128"
+      ],
+      0,
+      "2⁸."
+     ],
+     [
+      "F en hexadécimal :",
+      [
+       "15",
+       "16",
+       "10"
+      ],
+      0,
+      "Chiffre."
+     ],
+     [
+      "FF₁₆ =",
+      [
+       "255",
+       "256",
+       "15"
+      ],
+      0,
+      "15 × 16 + 15."
      ]
     ]
    ]
@@ -76399,53 +78495,145 @@
   "lessons": [
    [
     "Définition",
-    "u·v = ‖u‖ ‖v‖ cos θ. En coordonnées, u(a ; b) et v(c ; d) : u·v = a c + b d. Deux vecteurs sont orthogonaux si et seulement si u·v = 0.",
+    "## Définition\n$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\|\\|\\vec{v}\\|\\cos\\theta$ où $\\theta$ est l'angle entre les deux vecteurs.\n## Cas particuliers\n$\\vec{u} \\cdot \\vec{u} = \\|\\vec{u}\\|^2$ ; si l'un est nul, le produit est nul.\n## Exemple\n$\\|\\vec{u}\\| = 2$, $\\|\\vec{v}\\| = 3$, $\\theta = 60^\\circ$ : $\\vec{u} \\cdot \\vec{v} = 3$.",
     [
      [
-      "(2 ; 3)·(1 ; 4) =",
+      "u·u =",
       [
-       "14",
-       "11",
-       "10"
+       "‖u‖²",
+       "‖u‖",
+       "0"
       ],
       0,
-      "⁦2 × 1 + 3 × 4⁩."
+      "Angle nul."
      ],
      [
-      "(1 ; 2)·(2 ; −1) =",
+      "‖u‖ = 2, ‖v‖ = 3, angle 60° : u·v =",
       [
-       "0",
-       "4",
-       "−4"
+       "3",
+       "6",
+       "5"
       ],
       0,
-      "⁦2 − 2⁩."
+      "2 × 3 × 1/2."
+     ],
+     [
+      "Le produit scalaire est :",
+      [
+       "un nombre",
+       "un vecteur",
+       "un angle"
+      ],
+      0,
+      "Résultat réel."
      ]
     ]
    ],
    [
-    "Applications",
-    "Le produit scalaire sert à calculer des angles (cos θ = u·v ÷ (‖u‖ ‖v‖)), à vérifier une orthogonalité et à calculer des longueurs : ‖u‖² = u·u.",
+    "Expression analytique",
+    "## Formule\nDans un repère orthonormé, $\\vec{u}(x ; y)$ et $\\vec{v}(x' ; y')$ : $\\vec{u} \\cdot \\vec{v} = xx' + yy'$.\n## Exemple\n$\\vec{u}(1 ; 2)$, $\\vec{v}(3 ; -1)$ : $3 - 2 = 1$.\n## Norme\n$\\|\\vec{u}\\| = \\sqrt{x^2 + y^2}$.",
     [
      [
-      "u·v = 0 signifie :",
+      "(1 ; 2)·(3 ; −1) =",
       [
-       "u et v orthogonaux",
-       "u = v",
-       "u parallèle à v"
+       "1",
+       "5",
+       "−1"
       ],
       0,
-      "propriété."
+      "3 − 2."
      ],
      [
-      "‖(3 ; 4)‖ =",
+      "(2 ; 0)·(0 ; 5) =",
+      [
+       "0",
+       "10",
+       "7"
+      ],
+      0,
+      "0 + 0."
+     ],
+     [
+      "Norme de (3 ; 4) :",
       [
        "5",
        "7",
        "25"
       ],
       0,
-      "⁦√(9 + 16)⁩."
+      "√(9 + 16)."
+     ]
+    ]
+   ],
+   [
+    "Orthogonalité",
+    "## Critère\n$\\vec{u}$ et $\\vec{v}$ sont **orthogonaux** si et seulement si $\\vec{u} \\cdot \\vec{v} = 0$.\n## Exemple\n$(2 ; 3)$ et $(-3 ; 2)$ : $-6 + 6 = 0$, orthogonaux.\n## Droites\nDeux droites sont perpendiculaires si leurs vecteurs directeurs sont orthogonaux.",
+    [
+     [
+      "(2 ; 3) et (−3 ; 2) sont :",
+      [
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
+      ],
+      0,
+      "Produit nul."
+     ],
+     [
+      "u·v = 0 ⇔ u et v sont :",
+      [
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
+      ],
+      0,
+      "Critère."
+     ],
+     [
+      "(1 ; 1) et (1 ; −1) :",
+      [
+       "orthogonaux",
+       "colinéaires",
+       "égaux"
+      ],
+      0,
+      "1 − 1 = 0."
+     ]
+    ]
+   ],
+   [
+    "Applications : Al-Kashi et distances",
+    "## Al-Kashi\nDans un triangle $ABC$ : $a^2 = b^2 + c^2 - 2bc\\cos A$.\n## Exemple\n$b = 3$, $c = 4$, $A = 90^\\circ$ : $a^2 = 9 + 16 = 25$, $a = 5$ (Pythagore).\n## Identité\n$\\|\\vec{u} + \\vec{v}\\|^2 = \\|\\vec{u}\\|^2 + 2\\vec{u} \\cdot \\vec{v} + \\|\\vec{v}\\|^2$.",
+    [
+     [
+      "b = 3, c = 4, A = 90° : a =",
+      [
+       "5",
+       "7",
+       "1"
+      ],
+      0,
+      "Pythagore."
+     ],
+     [
+      "Al-Kashi généralise :",
+      [
+       "Pythagore",
+       "Thalès",
+       "Chasles"
+      ],
+      0,
+      "Pour un angle quelconque."
+     ],
+     [
+      "‖u + v‖² =",
+      [
+       "‖u‖² + 2u·v + ‖v‖²",
+       "‖u‖² + ‖v‖²",
+       "‖u‖² − ‖v‖²"
+      ],
+      0,
+      "Identité remarquable."
      ]
     ]
    ]
@@ -76491,53 +78679,145 @@
   "lessons": [
    [
     "Les isométries",
-    "Une isométrie conserve les distances. Les principales : translation (vecteur), symétrie axiale (axe), symétrie centrale (centre), rotation (centre et angle). Elles conservent aussi les angles et les aires.",
+    "## Définition\nUne **isométrie** est une transformation du plan qui conserve les distances.\n## Exemples\nTranslation, rotation, symétrie axiale, symétrie centrale.\n## Propriétés\nElles conservent aussi les angles, l'alignement et les aires.",
     [
      [
       "Une isométrie conserve :",
       [
        "les distances",
-       "la couleur seulement",
-       "le sens des vecteurs toujours"
+       "les couleurs",
+       "les nombres seulement"
       ],
       0,
-      "définition."
+      "Définition."
      ],
      [
-      "Une symétrie centrale est une rotation d'angle :",
+      "Une isométrie conserve aussi :",
       [
-       "180°",
-       "90°",
-       "45°"
+       "les angles",
+       "la position",
+       "l'orientation toujours"
       ],
       0,
-      "demi-tour."
+      "Propriété."
+     ],
+     [
+      "Une homothétie de rapport 2 est :",
+      [
+       "pas une isométrie",
+       "une isométrie",
+       "une translation"
+      ],
+      0,
+      "Elle double les longueurs."
      ]
     ]
    ],
    [
-    "Image d'un point",
-    "Dans un repère, la translation de vecteur (a ; b) envoie M(x ; y) sur M'(x + a ; y + b). La symétrie par rapport à l'origine envoie M(x ; y) sur M'(−x ; −y).",
+    "Translation",
+    "## Définition\nLa translation de vecteur $\\vec{u}$ associe à $M$ le point $M'$ tel que $\\overrightarrow{MM'} = \\vec{u}$.\n## Coordonnées\n$M(x ; y)$ a pour image $M'(x + a ; y + b)$ si $\\vec{u}(a ; b)$.\n## Exemple\n$M(1 ; 2)$ et $\\vec{u}(3 ; 1)$ : $M'(4 ; 3)$.",
     [
      [
-      "Translation (2 ; 1) : image de (1 ; 1) :",
+      "M(1 ; 2), u(3 ; 1) : M' =",
       [
+       "(4 ; 3)",
        "(3 ; 2)",
-       "(2 ; 1)",
-       "(−1 ; 0)"
+       "(2 ; 3)"
       ],
       0,
-      "⁦1 + 2, 1 + 1⁩."
+      "On additionne."
      ],
      [
-      "Symétrie centrale en O : image de (3 ; −2) :",
+      "Translation : MM' = u est :",
       [
-       "(−3 ; 2)",
-       "(3 ; 2)",
-       "(−3 ; −2)"
+       "un vecteur fixe",
+       "un angle",
+       "une longueur seule"
       ],
       0,
-      "signes opposés."
+      "Définition."
+     ],
+     [
+      "L'image d'une droite par translation est :",
+      [
+       "une droite parallèle",
+       "un point",
+       "une courbe"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Symétries",
+    "## Symétrie axiale\nLa droite $(d)$ est la médiatrice de $[MM']$.\n## Symétrie centrale\nLe point $O$ est le milieu de $[MM']$.\n## Exemple\nSymétrie centrale de centre $O(0 ; 0)$ : $M(2 ; 3)$ a pour image $M'(-2 ; -3)$.",
+    [
+     [
+      "Symétrie centrale de centre O : M(2 ; 3) → ",
+      [
+       "(−2 ; −3)",
+       "(2 ; −3)",
+       "(3 ; 2)"
+      ],
+      0,
+      "O milieu de MM'."
+     ],
+     [
+      "Symétrie axiale : (d) est :",
+      [
+       "la médiatrice de [MM']",
+       "parallèle à (MM')",
+       "confondue avec M"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Symétrie par rapport à l'axe des abscisses : (x ; y) →",
+      [
+       "(x ; −y)",
+       "(−x ; y)",
+       "(−x ; −y)"
+      ],
+      0,
+      "Seule l'ordonnée change."
+     ]
+    ]
+   ],
+   [
+    "Rotation",
+    "## Définition\nLa rotation de centre $O$ et d'angle $\\theta$ envoie $M$ sur $M'$ avec $OM' = OM$ et $(\\overrightarrow{OM}, \\overrightarrow{OM'}) = \\theta$.\n## Exemple\nRotation de centre O et d'angle $90^\\circ$ : $(1 ; 0) \\mapsto (0 ; 1)$.\n## Composition\nLa composée de deux symétries axiales d'axes sécants est une rotation.",
+    [
+     [
+      "Rotation de 90° autour de O : (1 ; 0) →",
+      [
+       "(0 ; 1)",
+       "(−1 ; 0)",
+       "(0 ; −1)"
+      ],
+      0,
+      "Quart de tour direct."
+     ],
+     [
+      "Une rotation conserve :",
+      [
+       "les distances",
+       "les directions",
+       "les positions"
+      ],
+      0,
+      "Isométrie."
+     ],
+     [
+      "Rotation de 180° :",
+      [
+       "symétrie centrale",
+       "translation",
+       "symétrie axiale"
+      ],
+      0,
+      "Demi-tour."
      ]
     ]
    ]
@@ -76766,54 +79046,146 @@
   "d": "Calculer une dérivée et étudier une fonction.",
   "lessons": [
    [
-    "Dérivées",
-    "(xⁿ)' = n xⁿ⁻¹ ; (u + v)' = u' + v' ; (k u)' = k u'. La tangente en a a pour équation y = f'(a)(x − a) + f(a).",
+    "Dérivées usuelles",
+    "## Formules\n$(x^n)' = nx^{n-1}$ ; $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$ ; $\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^2}$.\n## Opérations\n$(u + v)' = u' + v'$ ; $(uv)' = u'v + uv'$ ; $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$.\n## Exemple\n$f(x) = x^3 - 3x$ : $f'(x) = 3x^2 - 3$.",
     [
      [
-      "(x³ − 2x)' =",
+      "Dérivée de x³ − 3x :",
       [
-       "3x² − 2",
-       "3x² − 2x",
-       "x² − 2"
+       "3x² − 3",
+       "3x² − 3x",
+       "x² − 3"
       ],
       0,
-      "règles."
+      "Terme à terme."
      ],
      [
-      "f(x) = x² : tangente en 1 de pente :",
+      "(uv)' =",
       [
-       "2",
-       "1",
-       "0"
+       "u'v + uv'",
+       "u'v'",
+       "u'v − uv'"
       ],
       0,
-      "f'(1) = 2."
+      "Dérivée d'un produit."
+     ],
+     [
+      "Dérivée de 1/x :",
+      [
+       "−1/x²",
+       "1/x²",
+       "−1/x"
+      ],
+      0,
+      "Formule usuelle."
      ]
     ]
    ],
    [
-    "Variations",
-    "f' > 0 : f croissante ; f' < 0 : f décroissante. Pour f(x) = x² − 4x, f'(x) = 2x − 4 s'annule en 2 : minimum f(2) = −4.",
+    "Signe de la dérivée",
+    "## Théorème\n- $f' > 0$ sur $I$ : $f$ croissante.\n- $f' < 0$ sur $I$ : $f$ décroissante.\n## Méthode\nOn étudie le signe de $f'(x)$ (racines, tableau de signes).\n## Exemple\n$f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$ : positif si $x < -1$ ou $x > 1$.",
     [
      [
-      "Minimum de x² − 4x :",
+      "f' > 0 sur I ⇒ f est :",
       [
-       "−4",
-       "0",
-       "4"
+       "croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "⁦4 − 8⁩."
+      "Théorème."
      ],
      [
-      "f'(x) = 2x − 4 est négative pour :",
+      "3x² − 3 s'annule en :",
       [
-       "x < 2",
-       "x > 2",
-       "x = 0 seulement"
+       "−1 et 1",
+       "0",
+       "3"
       ],
       0,
-      "signe."
+      "x² = 1."
+     ],
+     [
+      "3x² − 3 < 0 pour :",
+      [
+       "−1 < x < 1",
+       "x < −1",
+       "x > 1"
+      ],
+      0,
+      "Entre les racines."
+     ]
+    ]
+   ],
+   [
+    "Tableau de variations et extremums",
+    "## Tableau\nPour $f(x) = x^3 - 3x$ : $f$ croît sur $]-\\infty ; -1]$, décroît sur $[-1 ; 1]$, croît sur $[1 ; +\\infty[$.\n## Extremums locaux\nMaximum local $f(-1) = 2$ ; minimum local $f(1) = -2$.\n## Règle\nUn extremum local apparaît où $f'$ s'annule en changeant de signe.",
+    [
+     [
+      "Maximum local de x³ − 3x :",
+      [
+       "2",
+       "−2",
+       "0"
+      ],
+      0,
+      "f(−1) = −1 + 3."
+     ],
+     [
+      "Minimum local de x³ − 3x :",
+      [
+       "−2",
+       "2",
+       "0"
+      ],
+      0,
+      "f(1) = 1 − 3."
+     ],
+     [
+      "f' s'annule sans changer de signe :",
+      [
+       "pas d'extremum",
+       "un maximum",
+       "un minimum"
+      ],
+      0,
+      "Point d'inflexion à tangente horizontale."
+     ]
+    ]
+   ],
+   [
+    "Tangente",
+    "## Équation\nLa tangente en $a$ : $y = f'(a)(x - a) + f(a)$.\n## Exemple\n$f(x) = x^2$ en $a = 2$ : $f'(2) = 4$, $f(2) = 4$ donc $y = 4x - 4$.\n## Utilisation\nElle donne la meilleure approximation affine de $f$ près de $a$.",
+    [
+     [
+      "Tangente à x² en 2 :",
+      [
+       "y = 4x − 4",
+       "y = 2x",
+       "y = 4x + 4"
+      ],
+      0,
+      "4(x − 2) + 4."
+     ],
+     [
+      "Pente de la tangente en a :",
+      [
+       "f'(a)",
+       "f(a)",
+       "a"
+      ],
+      0,
+      "Nombre dérivé."
+     ],
+     [
+      "Tangente horizontale quand :",
+      [
+       "f'(a) = 0",
+       "f(a) = 0",
+       "a = 0"
+      ],
+      0,
+      "Pente nulle."
      ]
     ]
    ]
@@ -76951,53 +79323,145 @@
   "lessons": [
    [
     "Taux d'évolution",
-    "Le taux d'évolution = (valeur finale − valeur initiale) ÷ valeur initiale. De 80 à 100, le taux vaut ⁦20 ÷ 80⁩ = 0,25 soit 25 %. Le coefficient multiplicateur CM = 1 + t.",
+    "## Définition\n$t = \\frac{V_f - V_i}{V_i}$.\n## Coefficient multiplicateur\n$CM = 1 + t$. Hausse de 15 % : $CM = 1{,}15$ ; baisse de 15 % : $CM = 0{,}85$.\n## Exemple\nDe 80 à 92 : $t = \\frac{12}{80} = 15\\ \\%$.",
     [
      [
-      "De 50 à 60 : taux :",
+      "De 80 à 92 : taux :",
       [
-       "20 %",
-       "10 %",
-       "16 %"
+       "+15 %",
+       "+12 %",
+       "+85 %"
       ],
       0,
-      "⁦10 ÷ 50⁩."
+      "12/80."
      ],
      [
-      "Augmentation de 10 % : CM :",
+      "CM d'une baisse de 20 % :",
       [
-       "1,1",
-       "0,1",
-       "10"
+       "0,8",
+       "0,2",
+       "1,2"
       ],
       0,
-      "⁦1 + 0,1⁩."
+      "1 − 0,2."
+     ],
+     [
+      "Valeur initiale 200, +10 % : final :",
+      [
+       "220",
+       "210",
+       "20"
+      ],
+      0,
+      "200 × 1,1."
      ]
     ]
    ],
    [
     "Évolutions successives",
-    "Pour deux évolutions successives on multiplie les coefficients : +10 % puis +10 % donne 1,1 × 1,1 = 1,21, soit +21 %, et non +20 %. Un indice base 100 compare une valeur à une référence.",
+    "## Règle\nLes coefficients multiplicateurs se **multiplient**.\n## Exemple\n+20 % puis −20 % : $1{,}2 \\times 0{,}8 = 0{,}96$, soit −4 % globalement.\n## Taux moyen\nPour $n$ évolutions de CM global $CM_g$ : $CM = CM_g^{1/n}$.",
     [
      [
-      "+10 % puis −10 % donne :",
+      "+20 % puis −20 % :",
       [
-       "−1 %",
+       "−4 %",
        "0 %",
-       "+1 %"
+       "+4 %"
       ],
       0,
-      "⁦1,1 × 0,9 = 0,99⁩."
+      "0,96."
      ],
      [
-      "Indice base 100 : de 100 à 130 :",
+      "+10 % deux fois :",
       [
-       "+30 %",
-       "+13 %",
-       "+100 %"
+       "+21 %",
+       "+20 %",
+       "+22 %"
       ],
       0,
-      "indice."
+      "1,1²."
+     ],
+     [
+      "On combine des évolutions en :",
+      [
+       "multipliant les CM",
+       "additionnant les taux",
+       "soustrayant"
+      ],
+      0,
+      "Composition."
+     ]
+    ]
+   ],
+   [
+    "Évolution réciproque",
+    "## Définition\nL'évolution qui ramène à la valeur initiale a pour coefficient $\\frac{1}{CM}$.\n## Exemple\nAprès +25 % (CM 1,25) le retour demande $\\frac{1}{1{,}25} = 0{,}8$, soit −20 %.",
+    [
+     [
+      "Réciproque de +25 % :",
+      [
+       "−20 %",
+       "−25 %",
+       "+20 %"
+      ],
+      0,
+      "1/1,25 = 0,8."
+     ],
+     [
+      "Réciproque de −50 % :",
+      [
+       "+100 %",
+       "+50 %",
+       "−100 %"
+      ],
+      0,
+      "1/0,5 = 2."
+     ],
+     [
+      "CM réciproque d'un CM de 2 :",
+      [
+       "0,5",
+       "2",
+       "−2"
+      ],
+      0,
+      "1/2."
+     ]
+    ]
+   ],
+   [
+    "Indices",
+    "## Indice base 100\nPour une série $V_t$ de référence $V_0$ : $I_t = \\frac{V_t}{V_0} \\times 100$.\n## Exemple\nPrix de 50 D à 60 D : indice 120, soit +20 %.\n## Comparaison\nLe rapport de deux indices donne le CM entre deux dates.",
+    [
+     [
+      "De 50 D à 60 D : indice :",
+      [
+       "120",
+       "110",
+       "60"
+      ],
+      0,
+      "60/50 × 100."
+     ],
+     [
+      "Indice 120 correspond à :",
+      [
+       "+20 %",
+       "+120 %",
+       "−20 %"
+      ],
+      0,
+      "120 − 100."
+     ],
+     [
+      "Indice de la période de base :",
+      [
+       "100",
+       "0",
+       "1"
+      ],
+      0,
+      "Par définition."
      ]
     ]
    ]
@@ -77135,53 +79599,145 @@
   "lessons": [
    [
     "Les connecteurs",
-    "Non, et, ou, implication. La proposition « p et q » est vraie si p et q sont vraies. « p ou q » est vraie si l'une au moins est vraie. « non p » inverse la valeur de p.",
+    "## Les connecteurs\n- Négation $\\neg P$.\n- Conjonction $P \\land Q$ (et).\n- Disjonction $P \\lor Q$ (ou).\n- Implication $P \\Rightarrow Q$.\n- Équivalence $P \\Leftrightarrow Q$.\n## Exemple\n« Il pleut et il fait froid » : $P \\land Q$.",
     [
      [
-      "« Vrai et faux » est :",
+      "P ∧ Q est vrai si :",
       [
-       "faux",
-       "vrai",
-       "indéterminé"
+       "P et Q sont vrais",
+       "P est vrai",
+       "Q est vrai"
       ],
       0,
-      "table."
+      "Conjonction."
      ],
      [
-      "« Vrai ou faux » est :",
+      "P ∨ Q est faux si :",
       [
-       "vrai",
-       "faux",
-       "indéterminé"
+       "P et Q sont faux",
+       "P est faux",
+       "Q est faux"
       ],
       0,
-      "table."
+      "Disjonction."
+     ],
+     [
+      "¬P signifie :",
+      [
+       "non P",
+       "P et Q",
+       "P ou Q"
+      ],
+      0,
+      "Négation."
      ]
     ]
    ],
    [
     "Tables de vérité",
-    "Une table de vérité donne la valeur d'une expression pour toutes les valeurs possibles de ses variables. Pour deux variables il y a 4 lignes ; pour trois, 8 lignes.",
+    "## Implication\n$P \\Rightarrow Q$ est fausse uniquement quand $P$ est vraie et $Q$ fausse.\n## Nombre de lignes\nPour $n$ variables : $2^n$ lignes.\n## Exemple\nFaux ⇒ n'importe quoi est vrai.",
     [
+     [
+      "P ⇒ Q est fausse quand :",
+      [
+       "P vrai et Q faux",
+       "P faux",
+       "Q vrai"
+      ],
+      0,
+      "Seul cas faux."
+     ],
      [
       "Lignes pour 3 variables :",
       [
        "8",
        "6",
-       "9"
+       "3"
       ],
       0,
-      "⁦2³⁩."
+      "2³."
      ],
      [
-      "« non (p et q) » est équivalent à :",
+      "Faux ⇒ Q est :",
       [
-       "non p ou non q",
-       "p et q",
-       "non p et non q"
+       "vrai",
+       "faux",
+       "indéterminé"
+      ],
+      0,
+      "Implication."
+     ]
+    ]
+   ],
+   [
+    "Équivalences utiles",
+    "## Lois de De Morgan\n$\\neg(P \\land Q) \\equiv \\neg P \\lor \\neg Q$ et $\\neg(P \\lor Q) \\equiv \\neg P \\land \\neg Q$.\n## Contraposée\n$P \\Rightarrow Q$ équivaut à $\\neg Q \\Rightarrow \\neg P$.",
+    [
+     [
+      "¬(P ∧ Q) ≡",
+      [
+       "¬P ∨ ¬Q",
+       "¬P ∧ ¬Q",
+       "P ∨ Q"
       ],
       0,
       "De Morgan."
+     ],
+     [
+      "La contraposée de P ⇒ Q :",
+      [
+       "¬Q ⇒ ¬P",
+       "Q ⇒ P",
+       "¬P ⇒ ¬Q"
+      ],
+      0,
+      "Équivalente."
+     ],
+     [
+      "¬(P ∨ Q) ≡",
+      [
+       "¬P ∧ ¬Q",
+       "¬P ∨ ¬Q",
+       "P ∧ Q"
+      ],
+      0,
+      "De Morgan."
+     ]
+    ]
+   ],
+   [
+    "Raisonnements",
+    "## Types\n- **Par l'absurde** : on suppose le contraire et on obtient une contradiction.\n- **Par contraposée.**\n- **Par disjonction de cas.**\n## Contre-exemple\nUn seul contre-exemple suffit à réfuter « pour tout $x$ ».",
+    [
+     [
+      "Pour réfuter « tout x vérifie P » il suffit de :",
+      [
+       "un contre-exemple",
+       "mille exemples",
+       "aucun exemple"
+      ],
+      0,
+      "Réfutation."
+     ],
+     [
+      "Raisonner par l'absurde, c'est :",
+      [
+       "supposer le contraire",
+       "vérifier un exemple",
+       "deviner"
+      ],
+      0,
+      "Contradiction."
+     ],
+     [
+      "Une démonstration par cas :",
+      [
+       "envisage tous les cas possibles",
+       "choisit un cas",
+       "ignore des cas"
+      ],
+      0,
+      "Disjonction."
      ]
     ]
    ]
@@ -84611,54 +87167,146 @@
   "d": "Calculer une espérance et une variance.",
   "lessons": [
    [
-    "Loi d'une variable aléatoire",
-    "Une variable aléatoire X prend des valeurs xᵢ avec des probabilités pᵢ (somme égale à 1). L'espérance E(X) = Σ xᵢ pᵢ. La variance V(X) = E(X²) − E(X)².",
+    "Variable aléatoire et espérance",
+    "## Définition\nUne variable aléatoire $X$ associe un nombre à chaque issue. Son espérance est $E(X) = \\sum x_i p_i$.\n## Exemple\nDé équilibré : $E(X) = \\frac{1 + 2 + \\dots + 6}{6} = 3{,}5$.\n## Variance\n$V(X) = E(X^2) - E(X)^2$ ; $\\sigma = \\sqrt{V(X)}$.",
     [
      [
-      "X vaut 0 ou 10 avec p = 0,5 : E(X) =",
+      "Espérance d'un dé équilibré :",
       [
-       "5",
-       "10",
-       "0"
+       "3,5",
+       "3",
+       "4"
       ],
       0,
-      "⁦10 × 0,5⁩."
+      "21/6."
      ],
      [
-      "La somme des pᵢ est :",
+      "E(X) = :",
       [
-       "1",
-       "0",
-       "100"
+       "somme des xᵢ pᵢ",
+       "somme des pᵢ",
+       "xmax"
       ],
       0,
-      "propriété."
+      "Définition."
+     ],
+     [
+      "L'écart type est :",
+      [
+       "√V(X)",
+       "V(X)²",
+       "E(X)"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
     "Loi binomiale",
-    "Pour n épreuves indépendantes de probabilité de succès p, X ~ B(n ; p) : P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ ; E(X) = n p ; V(X) = n p (1 − p).",
+    "## Définition\n$n$ épreuves de Bernoulli indépendantes de probabilité de succès $p$ : $P(X = k) = \\binom{n}{k}p^k(1 - p)^{n-k}$.\n## Paramètres\n$E(X) = np$ ; $V(X) = np(1 - p)$.\n## Exemple\nPile ou face, 10 lancers : $E(X) = 5$.",
     [
      [
-      "B(10 ; 0,3) : E(X) =",
+      "E(X) pour B(10 ; 0,5) :",
       [
-       "3",
-       "7",
+       "5",
+       "10",
+       "2,5"
+      ],
+      0,
+      "np."
+     ],
+     [
+      "V(X) pour B(10 ; 0,5) :",
+      [
+       "2,5",
+       "5",
        "10"
       ],
       0,
-      "⁦10 × 0,3⁩."
+      "np(1 − p)."
      ],
      [
-      "B(2 ; 0,5) : P(X = 1) =",
+      "P(X = 0) pour B(2 ; 0,5) :",
       [
-       "0,5",
        "0,25",
-       "1"
+       "0,5",
+       "0"
       ],
       0,
-      "⁦2 × 0,5 × 0,5⁩."
+      "0,5²."
+     ]
+    ]
+   ],
+   [
+    "Loi normale",
+    "## Courbe en cloche\nLa loi normale $N(\\mu ; \\sigma^2)$ a une densité symétrique autour de $\\mu$.\n## Règle des écarts types\nEnviron 68 % des valeurs sont dans $[\\mu - \\sigma ; \\mu + \\sigma]$ et 95 % dans $[\\mu - 2\\sigma ; \\mu + 2\\sigma]$.\n## Centrage et réduction\n$Z = \\frac{X - \\mu}{\\sigma}$ suit $N(0 ; 1)$.",
+    [
+     [
+      "Valeurs dans [μ − 2σ ; μ + 2σ] :",
+      [
+       "environ 95 %",
+       "environ 68 %",
+       "environ 50 %"
+      ],
+      0,
+      "Règle des écarts types."
+     ],
+     [
+      "Z = (X − μ)/σ suit :",
+      [
+       "N(0 ; 1)",
+       "N(μ ; σ)",
+       "une loi binomiale"
+      ],
+      0,
+      "Centrage-réduction."
+     ],
+     [
+      "La courbe de la loi normale est symétrique par rapport à :",
+      [
+       "μ",
+       "σ",
+       "0 toujours"
+      ],
+      0,
+      "Axe x = μ."
+     ]
+    ]
+   ],
+   [
+    "Choisir le bon modèle",
+    "## Résumé\n- Nombre de succès parmi $n$ essais indépendants : loi binomiale.\n- Mesure continue symétrique (taille, erreur de mesure) : loi normale.\n## Approximation\nPour $n$ grand, la loi binomiale se rapproche d'une loi normale de même espérance et variance.",
+    [
+     [
+      "Nombre de pièces défectueuses sur 100 :",
+      [
+       "loi binomiale",
+       "loi normale",
+       "loi uniforme"
+      ],
+      0,
+      "Succès/échec répétés."
+     ],
+     [
+      "La taille d'adultes suit souvent :",
+      [
+       "une loi normale",
+       "une loi binomiale",
+       "aucune loi"
+      ],
+      0,
+      "Courbe en cloche."
+     ],
+     [
+      "Pour n grand la binomiale se rapproche d'une loi :",
+      [
+       "normale",
+       "uniforme",
+       "constante"
+      ],
+      0,
+      "Théorème de Moivre-Laplace."
      ]
     ]
    ]
@@ -84794,54 +87442,146 @@
   "d": "Entraînement chronométré : fonction, intégrale et probabilités.",
   "lessons": [
    [
-    "Partie analyse",
-    "Sujet : soit f(x) = (x − 1) e^x. 1) Calculer f'(x). 2) Dresser le tableau de variations. 3) Calculer l'intégrale de f entre 0 et 1. Rappel : (u v)' = u' v + u v'. Pense à la méthode d'intégration par parties.",
+    "Exercice d'analyse : fonction exponentielle",
+    "## Énoncé\n$f(x) = (x - 1)e^x$. Calculer $f'$, dresser le tableau de variations.\n## Corrigé\n$f'(x) = e^x + (x - 1)e^x = xe^x$. $f' < 0$ si $x < 0$, $f' > 0$ si $x > 0$. Minimum $f(0) = -1$.",
     [
      [
-      "f'(x) pour f(x) = (x − 1) e^x :",
+      "f(x) = (x − 1)eˣ. f'(x) =",
       [
-       "x e^x",
-       "(x − 1) e^x",
-       "e^x"
+       "x eˣ",
+       "(x − 1)eˣ",
+       "eˣ"
       ],
       0,
-      "⁦e^x + (x − 1) e^x⁩."
+      "eˣ + (x − 1)eˣ."
      ],
      [
-      "f' s'annule en :",
+      "Minimum de f :",
       [
-       "x = 0",
-       "x = 1",
-       "x = −1"
+       "−1",
+       "0",
+       "1"
       ],
       0,
-      "⁦x e^x = 0⁩."
+      "f(0) = −1."
+     ],
+     [
+      "f est décroissante sur :",
+      [
+       "]−∞ ; 0]",
+       "[0 ; +∞[",
+       "ℝ"
+      ],
+      0,
+      "f' < 0 si x < 0."
      ]
     ]
    ],
    [
-    "Partie probabilités",
-    "Sujet : une urne contient 3 boules rouges et 2 vertes. On tire deux boules sans remise. 1) Probabilité de deux rouges. 2) Loi du nombre de rouges. Rappel : P(R1 puis R2) = 3/5 × 2/4.",
+    "Exercice d'analyse : intégrale",
+    "## Énoncé\nCalculer $\\int_0^1 xe^x\\,dx$ et interpréter.\n## Corrigé\nIPP : $[xe^x]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$.\nLe résultat est l'aire sous la courbe de $xe^x$ sur $[0 ; 1]$ (fonction positive).",
     [
      [
-      "P(deux rouges) :",
+      "∫₀¹ x eˣ dx =",
       [
-       "3/10",
-       "9/25",
-       "1/2"
+       "1",
+       "e",
+       "e − 1"
       ],
       0,
-      "⁦3/5 × 2/4 = 6/20⁩."
+      "IPP."
      ],
      [
-      "Nombre de rouges possibles :",
+      "Pourquoi c'est une aire :",
       [
-       "0, 1 ou 2",
-       "1 ou 2 seulement",
-       "3 seulement"
+       "x eˣ ≥ 0 sur [0 ; 1]",
+       "eˣ > 1",
+       "x < 0"
       ],
       0,
-      "deux tirages."
+      "Positivité."
+     ],
+     [
+      "La méthode utilisée :",
+      [
+       "intégration par parties",
+       "changement de variable",
+       "récurrence"
+      ],
+      0,
+      "Produit."
+     ]
+    ]
+   ],
+   [
+    "Exercice de probabilités",
+    "## Énoncé\nUne urne contient 3 boules rouges et 2 vertes. On tire 2 boules avec remise. Probabilité d'obtenir exactement 1 rouge.\n## Corrigé\n$X$ suit $B(2 ; 0{,}6)$ : $P(X = 1) = 2 \\times 0{,}6 \\times 0{,}4 = 0{,}48$.",
+    [
+     [
+      "P(X = 1) pour B(2 ; 0,6) :",
+      [
+       "0,48",
+       "0,36",
+       "0,6"
+      ],
+      0,
+      "2 × 0,6 × 0,4."
+     ],
+     [
+      "Probabilité de tirer une rouge :",
+      [
+       "0,6",
+       "0,4",
+       "0,5"
+      ],
+      0,
+      "3/5."
+     ],
+     [
+      "Avec remise, les tirages sont :",
+      [
+       "indépendants",
+       "dépendants",
+       "impossibles"
+      ],
+      0,
+      "Remise."
+     ]
+    ]
+   ],
+   [
+    "Conseils de rédaction",
+    "## Méthode\n- Lire tout le sujet avant de commencer.\n- Justifier chaque résultat (théorème, calcul).\n- Encadrer les résultats finaux.\n- Vérifier les ordres de grandeur.\n## Gestion du temps\nRépartir le temps selon le barème de chaque partie.",
+    [
+     [
+      "Il faut justifier :",
+      [
+       "chaque résultat",
+       "uniquement le final",
+       "rien"
+      ],
+      0,
+      "Exigence du jury."
+     ],
+     [
+      "Avant de commencer on :",
+      [
+       "lit tout le sujet",
+       "écrit directement",
+       "ignore le barème"
+      ],
+      0,
+      "Méthode."
+     ],
+     [
+      "Le temps se répartit selon :",
+      [
+       "le barème",
+       "la fatigue",
+       "le hasard"
+      ],
+      0,
+      "Conseil."
      ]
     ]
    ]
@@ -85070,54 +87810,146 @@
   "d": "Entraînement chronométré.",
   "lessons": [
    [
-    "Suites et intérêts",
-    "Sujet : on place 5000 dinars à 4 % par an à intérêts composés. 1) Donner le capital après n années. 2) Calculer le capital après 3 ans. Rappel : Cₙ = C₀ (1,04)ⁿ.",
+    "Exercice de fonctions économiques",
+    "## Énoncé\nCoût $C(q) = q^2 + 10q + 100$, recette $R(q) = 50q$. Calculer le bénéfice.\n## Corrigé\n$B(q) = R(q) - C(q) = -q^2 + 40q - 100$. $B'(q) = -2q + 40$ s'annule en $q = 20$ : $B(20) = 300$.",
     [
      [
-      "Capital après 1 an :",
+      "B(q) = 50q − (q² + 10q + 100) =",
       [
-       "5200",
-       "5400",
-       "5040"
+       "−q² + 40q − 100",
+       "q² + 40q",
+       "−q² + 60q + 100"
       ],
       0,
-      "⁦5000 × 1,04⁩."
+      "Différence."
      ],
      [
-      "Nature de la suite des capitaux :",
+      "Bénéfice maximal en :",
+      [
+       "q = 20",
+       "q = 40",
+       "q = 10"
+      ],
+      0,
+      "B' = 0."
+     ],
+     [
+      "B(20) =",
+      [
+       "300",
+       "100",
+       "400"
+      ],
+      0,
+      "−400 + 800 − 100."
+     ]
+    ]
+   ],
+   [
+    "Exercice d'évolutions et suites",
+    "## Énoncé\nUne entreprise a un chiffre d'affaires de 100 000 D en 2020, avec +5 % par an.\n## Corrigé\n$u_n = 100000 \\times 1{,}05^n$. En 2025 ($n = 5$) : $\\approx 127628$ D.",
+    [
+     [
+      "Raison de la suite :",
+      [
+       "1,05",
+       "5",
+       "0,05"
+      ],
+      0,
+      "Coefficient multiplicateur."
+     ],
+     [
+      "Nature de la suite :",
       [
        "géométrique",
        "arithmétique",
        "constante"
       ],
       0,
-      "raison 1,04."
+      "Multiplication."
+     ],
+     [
+      "1,05² =",
+      [
+       "1,1025",
+       "1,1",
+       "1,05"
+      ],
+      0,
+      "Calcul."
      ]
     ]
    ],
    [
-    "Fonction de coût",
-    "Sujet : C(q) = q² − 4q + 10 est le coût en milliers de dinars pour q centaines d'unités. 1) Calculer C'(q). 2) Trouver q qui minimise le coût. Rappel : C'(q) = 0.",
+    "Exercice de statistiques",
+    "## Énoncé\nOn dispose de $(x_i ; y_i)$ pour six années. Donner l'équation de la droite d'ajustement et prévoir.\n## Corrigé\nOn calcule le point moyen, puis la droite $y = ax + b$ par moindres carrés et on remplace $x$ par la valeur demandée.",
     [
      [
-      "C'(q) :",
+      "La droite d'ajustement passe par :",
       [
-       "2q − 4",
-       "q − 4",
-       "2q"
+       "le point moyen",
+       "l'origine",
+       "le dernier point"
       ],
       0,
-      "dérivée."
+      "Propriété."
      ],
      [
-      "Quantité qui minimise le coût :",
+      "On prévoit en :",
       [
-       "q = 2",
-       "q = 4",
-       "q = 0"
+       "remplaçant x dans y = ax + b",
+       "dérivant",
+       "intégrant"
       ],
       0,
-      "⁦2q − 4 = 0⁩."
+      "Utilisation."
+     ],
+     [
+      "Les moindres carrés minimisent :",
+      [
+       "la somme des carrés des écarts",
+       "le nombre de points",
+       "la moyenne"
+      ],
+      0,
+      "Critère."
+     ]
+    ]
+   ],
+   [
+    "Conseils de rédaction",
+    "## Méthode\n- Indiquer les unités (dinars, tonnes).\n- Interpréter les résultats dans le contexte économique.\n- Arrondir selon la consigne.\n## Exemple\n« Le bénéfice maximal est de 300 D pour 20 unités produites. »",
+    [
+     [
+      "Un résultat économique doit comporter :",
+      [
+       "une unité",
+       "aucune unité",
+       "une dérivée"
+      ],
+      0,
+      "Contexte."
+     ],
+     [
+      "On interprète :",
+      [
+       "dans le contexte",
+       "sans phrase",
+       "uniquement en formule"
+      ],
+      0,
+      "Exigence."
+     ],
+     [
+      "Arrondir :",
+      [
+       "selon la consigne",
+       "à l'entier toujours",
+       "jamais"
+      ],
+      0,
+      "Précision."
      ]
     ]
    ]
@@ -93269,54 +96101,146 @@
   "d": "Utiliser les formules et résoudre cos x = a.",
   "lessons": [
    [
-    "Formules",
-    "cos² x + sin² x = 1 ; cos(a + b) = cos a cos b − sin a sin b ; sin(a + b) = sin a cos b + cos a sin b ; cos 2x = cos² x − sin² x. Valeurs : cos 0 = 1, cos π/3 = 1/2, cos π/2 = 0.",
+    "Radians et valeurs usuelles",
+    "## Radian\n$\\pi$ radians $= 180^\\circ$. Ainsi $90^\\circ = \\frac{\\pi}{2}$, $60^\\circ = \\frac{\\pi}{3}$, $45^\\circ = \\frac{\\pi}{4}$, $30^\\circ = \\frac{\\pi}{6}$.\n## Valeurs\n$\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$, $\\sin\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$, $\\sin\\frac{\\pi}{3} = \\frac{\\sqrt{3}}{2}$.\n## Relation fondamentale\n$\\cos^2 x + \\sin^2 x = 1$.",
     [
      [
-      "cos² x + sin² x =",
+      "60° en radians :",
+      [
+       "π/3",
+       "π/6",
+       "π/2"
+      ],
+      0,
+      "60 × π/180."
+     ],
+     [
+      "sin(π/6) =",
+      [
+       "1/2",
+       "√3/2",
+       "√2/2"
+      ],
+      0,
+      "Valeur usuelle."
+     ],
+     [
+      "cos²x + sin²x =",
       [
        "1",
        "0",
        "2"
       ],
       0,
-      "identité."
-     ],
-     [
-      "cos π/3 =",
-      [
-       "1/2",
-       "√3/2",
-       "0"
-      ],
-      0,
-      "valeur."
+      "Relation fondamentale."
      ]
     ]
    ],
    [
-    "Équations",
-    "cos x = 1/2 a pour solutions x = π/3 + 2kπ ou x = −π/3 + 2kπ (k entier). sin x = 0 a pour solutions x = kπ. On repère les points sur le cercle trigonométrique.",
+    "Formules d'addition",
+    "## Formules\n$\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$ ; $\\cos(a - b) = \\cos a\\cos b + \\sin a\\sin b$.\n$\\sin(a + b) = \\sin a\\cos b + \\cos a\\sin b$ ; $\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$.\n## Exemple\n$\\cos\\frac{\\pi}{2} = \\cos\\left(\\frac{\\pi}{3} + \\frac{\\pi}{6}\\right) = \\frac{1}{2}\\cdot\\frac{\\sqrt{3}}{2} - \\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{2} = 0$.",
     [
      [
-      "sin x = 0 pour :",
+      "cos(a + b) =",
       [
-       "x = kπ",
-       "x = π/2",
-       "x = 2k"
+       "cos a cos b − sin a sin b",
+       "cos a cos b + sin a sin b",
+       "sin a cos b + cos a sin b"
       ],
       0,
-      "solutions."
+      "Formule d'addition."
      ],
      [
-      "cos x = 1 pour :",
+      "sin(a + b) =",
       [
-       "x = 2kπ",
-       "x = π",
-       "x = π/2"
+       "sin a cos b + cos a sin b",
+       "sin a sin b + cos a cos b",
+       "cos a cos b − sin a sin b"
       ],
       0,
-      "cercle."
+      "Formule d'addition."
+     ],
+     [
+      "cos(a − b) =",
+      [
+       "cos a cos b + sin a sin b",
+       "cos a cos b − sin a sin b",
+       "sin a cos b"
+      ],
+      0,
+      "Signe opposé à cos(a + b)."
+     ]
+    ]
+   ],
+   [
+    "Formules de duplication",
+    "## Formules\n$\\sin 2a = 2\\sin a\\cos a$.\n$\\cos 2a = \\cos^2 a - \\sin^2 a = 2\\cos^2 a - 1 = 1 - 2\\sin^2 a$.\n## Exemple\n$\\cos\\frac{\\pi}{4}$ : $\\cos\\frac{\\pi}{2} = 2\\cos^2\\frac{\\pi}{4} - 1 = 0$ donc $\\cos\\frac{\\pi}{4} = \\frac{\\sqrt{2}}{2}$.",
+    [
+     [
+      "sin 2a =",
+      [
+       "2 sin a cos a",
+       "sin²a",
+       "2 sin a"
+      ],
+      0,
+      "Formule de duplication."
+     ],
+     [
+      "cos 2a =",
+      [
+       "2cos²a − 1",
+       "2cos a",
+       "cos²a + 1"
+      ],
+      0,
+      "Forme usuelle."
+     ],
+     [
+      "cos 0 =",
+      [
+       "1",
+       "0",
+       "−1"
+      ],
+      0,
+      "Point (1 ; 0)."
+     ]
+    ]
+   ],
+   [
+    "Équations trigonométriques",
+    "## Cosinus\n$\\cos x = \\cos a \\iff x = a + 2k\\pi$ ou $x = -a + 2k\\pi$.\n## Sinus\n$\\sin x = \\sin a \\iff x = a + 2k\\pi$ ou $x = \\pi - a + 2k\\pi$.\n## Exemple\n$\\sin x = \\frac{1}{2}$ : $x = \\frac{\\pi}{6} + 2k\\pi$ ou $x = \\frac{5\\pi}{6} + 2k\\pi$.",
+    [
+     [
+      "sin x = 1/2 pour x =",
+      [
+       "π/6 + 2kπ ou 5π/6 + 2kπ",
+       "π/3 + 2kπ",
+       "π/2 + 2kπ"
+      ],
+      0,
+      "Deux familles."
+     ],
+     [
+      "cos x = cos a ⇔",
+      [
+       "x = ±a + 2kπ",
+       "x = a + kπ",
+       "x = π − a"
+      ],
+      0,
+      "Cosinus pair."
+     ],
+     [
+      "Les solutions d'une équation trigonométrique sont :",
+      [
+       "en nombre infini",
+       "toujours uniques",
+       "toujours deux"
+      ],
+      0,
+      "Périodicité."
      ]
     ]
    ]
@@ -94544,53 +97468,145 @@
   "lessons": [
    [
     "Probabilité conditionnelle",
-    "La probabilité de A sachant B est P(A|B) = P(A∩B) ÷ P(B), avec P(B) > 0. Exemple : P(B) = 0,5 et P(A∩B) = 0,2 donnent P(A|B) = 0,4.",
+    "## Définition\n$P_A(B) = \\frac{P(A \\cap B)}{P(A)}$ pour $P(A) > 0$.\n## Exemple\nDans une classe, $P(A) = 0{,}5$ (fille) et $P(A \\cap B) = 0{,}2$ (fille et délégué) : $P_A(B) = 0{,}4$.",
     [
      [
-      "P(A∩B) = 0,3 et P(B) = 0,6 : P(A|B) =",
+      "P(A) = 0,5 ; P(A∩B) = 0,2 : P_A(B) =",
       [
-       "0,5",
-       "0,18",
-       "2"
+       "0,4",
+       "0,1",
+       "0,7"
       ],
       0,
-      "⁦0,3 ÷ 0,6⁩."
+      "0,2/0,5."
      ],
      [
-      "La condition nécessaire est :",
+      "P(A ∩ B) = :",
       [
-       "P(B) > 0",
-       "P(A) = 1",
-       "A = B"
+       "P(A) × P_A(B)",
+       "P(A) + P(B)",
+       "P(A) − P(B)"
       ],
       0,
-      "On divise par P(B)."
+      "Formule des probabilités composées."
+     ],
+     [
+      "P_A(B) se lit :",
+      [
+       "probabilité de B sachant A",
+       "probabilité de A sachant B",
+       "A et B"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
-    "Indépendance et formule des probabilités totales",
-    "A et B sont indépendants si P(A∩B) = P(A) × P(B). Formule des probabilités totales : P(A) = P(A|B)P(B) + P(A|B̄)P(B̄).",
+    "Arbre pondéré et formule des probabilités totales",
+    "## Arbre\nLes probabilités des branches issues d'un même nœud ont pour somme 1. On multiplie le long d'un chemin.\n## Formule\n$P(B) = P(A)P_A(B) + P(\\bar{A})P_{\\bar{A}}(B)$.\n## Exemple\n$P(A) = 0{,}3$, $P_A(B) = 0{,}8$, $P_{\\bar{A}}(B) = 0{,}1$ : $P(B) = 0{,}24 + 0{,}07 = 0{,}31$.",
     [
      [
-      "P(A) = 0,5 et P(B) = 0,4 indépendants : P(A∩B) =",
+      "0,3 × 0,8 + 0,7 × 0,1 =",
       [
-       "0,2",
-       "0,9",
-       "0,1"
+       "0,31",
+       "0,24",
+       "0,38"
       ],
       0,
-      "⁦0,5 × 0,4⁩."
+      "0,24 + 0,07."
      ],
      [
-      "Les probabilités totales servent à :",
+      "Les branches d'un même nœud ont pour somme :",
       [
-       "calculer P(A) en partitionnant",
-       "résoudre une équation du second degré",
-       "dériver"
+       "1",
+       "0",
+       "2"
       ],
       0,
-      "Partition de l'univers."
+      "Cas complets."
+     ],
+     [
+      "Sur un chemin de l'arbre on :",
+      [
+       "multiplie les probabilités",
+       "additionne",
+       "soustrait"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Indépendance",
+    "## Définition\n$A$ et $B$ sont indépendants si $P(A \\cap B) = P(A)P(B)$, ou de façon équivalente $P_A(B) = P(B)$.\n## Exemple\nDeux lancers de pièce : $P(\\text{Pile puis Pile}) = \\frac{1}{4}$.",
+    [
+     [
+      "A, B indépendants ⇒ P(A∩B) =",
+      [
+       "P(A) P(B)",
+       "P(A) + P(B)",
+       "P(A) − P(B)"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "Deux lancers de pièce : P(Pile, Pile) =",
+      [
+       "1/4",
+       "1/2",
+       "1"
+      ],
+      0,
+      "(1/2)²."
+     ],
+     [
+      "A, B indépendants ⇒ P_A(B) =",
+      [
+       "P(B)",
+       "P(A)",
+       "0"
+      ],
+      0,
+      "Savoir A n'apporte rien."
+     ]
+    ]
+   ],
+   [
+    "Formule de Bayes",
+    "## Formule\n$P_B(A) = \\frac{P(A)P_A(B)}{P(B)}$.\n## Exemple\nAvec les données précédentes : $P_B(A) = \\frac{0{,}24}{0{,}31} \\approx 0{,}77$.\n## Utilité\nOn retourne un conditionnement (cause ↔ effet).",
+    [
+     [
+      "P_B(A) =",
+      [
+       "P(A)P_A(B)/P(B)",
+       "P(A) + P(B)",
+       "P(B)/P(A)"
+      ],
+      0,
+      "Bayes."
+     ],
+     [
+      "0,24 / 0,31 ≈",
+      [
+       "0,77",
+       "0,24",
+       "1,3"
+      ],
+      0,
+      "Division."
+     ],
+     [
+      "Bayes permet de :",
+      [
+       "inverser un conditionnement",
+       "calculer l'espérance",
+       "tracer une courbe"
+      ],
+      0,
+      "Utilité."
      ]
     ]
    ]
@@ -98098,54 +101114,146 @@
   "d": "Mener l'étude complète d'une fonction.",
   "lessons": [
    [
-    "Limites et asymptotes",
-    "Si lim f(x) = L quand x tend vers l'infini, la droite y = L est asymptote horizontale. Si lim f(x) = ±∞ en a, la droite x = a est asymptote verticale. Pour f(x) = 1/(x − 2), x = 2 est asymptote verticale et y = 0 horizontale.",
+    "Domaine de définition et parité",
+    "## Domaine\nOn exclut les valeurs qui annulent un dénominateur ou rendent une racine négative.\n## Parité\n$f$ est **paire** si $f(-x) = f(x)$ (axe des ordonnées), **impaire** si $f(-x) = -f(x)$ (centre O).\n## Exemple\n$f(x) = x^2$ est paire ; $x^3$ est impaire.",
     [
      [
-      "f(x) = 1/(x − 2) a pour asymptote verticale :",
+      "Domaine de 1/(x − 3) :",
       [
-       "x = 2",
-       "x = 0",
-       "y = 2"
+       "ℝ \\ {3}",
+       "ℝ",
+       "[3 ; +∞["
       ],
       0,
-      "Dénominateur nul en 2."
+      "Dénominateur nul en 3."
      ],
      [
-      "Asymptote horizontale de 1/(x − 2) :",
+      "x² est :",
       [
-       "y = 0",
-       "y = 2",
-       "x = 0"
+       "paire",
+       "impaire",
+       "ni l'une ni l'autre"
       ],
       0,
-      "Limite 0 à l'infini."
+      "f(−x) = f(x)."
+     ],
+     [
+      "x³ est :",
+      [
+       "impaire",
+       "paire",
+       "ni l'une ni l'autre"
+      ],
+      0,
+      "f(−x) = −f(x)."
      ]
     ]
    ],
    [
-    "Variations et tableau",
-    "On calcule f ′(x), on étudie son signe, on dresse le tableau de variations puis on trace la courbe. Pour f(x) = x² − 4x : f ′(x) = 2x − 4 s'annule en 2, f décroît avant et croît après, minimum f(2) = −4.",
+    "Limites et asymptotes",
+    "## Méthode\nOn calcule les limites aux bornes du domaine ; on en déduit les asymptotes horizontales, verticales et obliques.\n## Exemple\n$f(x) = \\frac{x^2}{x - 1}$ : asymptote verticale $x = 1$ ; $f(x) = x + 1 + \\frac{1}{x - 1}$ donc asymptote oblique $y = x + 1$.",
     [
      [
-      "f(x) = x² − 4x : f ′(x) =",
+      "x²/(x − 1) a pour asymptote verticale :",
       [
-       "2x − 4",
-       "x − 4",
-       "2x"
+       "x = 1",
+       "y = 1",
+       "x = 0"
       ],
       0,
-      "Dérivée."
+      "Dénominateur nul."
      ],
      [
-      "f(2) =",
+      "x²/(x − 1) a pour asymptote oblique :",
       [
-       "−4",
-       "0",
-       "4"
+       "y = x + 1",
+       "y = x",
+       "y = 1"
       ],
       0,
-      "⁦4 − 8⁩."
+      "Division euclidienne."
+     ],
+     [
+      "Les limites se calculent :",
+      [
+       "aux bornes du domaine",
+       "seulement en 0",
+       "jamais"
+      ],
+      0,
+      "Pour trouver les asymptotes."
+     ]
+    ]
+   ],
+   [
+    "Variations",
+    "## Méthode\nOn calcule $f'(x)$, on étudie son signe, on dresse le tableau de variations.\n## Exemple\n$f(x) = x + \\frac{1}{x}$ sur $]0 ; +\\infty[$ : $f'(x) = 1 - \\frac{1}{x^2}$ s'annule en 1 ; $f$ décroît sur $]0 ; 1]$ puis croît, minimum $f(1) = 2$.",
+    [
+     [
+      "Minimum de x + 1/x sur ]0 ; +∞[ :",
+      [
+       "2",
+       "1",
+       "0"
+      ],
+      0,
+      "f(1) = 2."
+     ],
+     [
+      "f'(x) = 1 − 1/x² s'annule en :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "x² = 1, x > 0."
+     ],
+     [
+      "Après le minimum, f est :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "f' > 0."
+     ]
+    ]
+   ],
+   [
+    "Tableau et courbe",
+    "## Étapes\n1. Domaine.\n2. Parité (réduction de l'étude).\n3. Limites et asymptotes.\n4. Dérivée et variations.\n5. Tableau de valeurs et tracé.\n## Contrôle\nLa courbe doit respecter asymptotes et extremums.",
+    [
+     [
+      "Avant de tracer on détermine :",
+      [
+       "le domaine et les limites",
+       "la couleur",
+       "la moyenne"
+      ],
+      0,
+      "Étapes d'une étude."
+     ],
+     [
+      "Si f est paire, on étudie sur :",
+      [
+       "[0 ; +∞[ puis on complète par symétrie",
+       "tout ℝ séparément",
+       "aucun intervalle"
+      ],
+      0,
+      "Réduction du domaine d'étude."
+     ],
+     [
+      "Le tableau de variations résume :",
+      [
+       "le signe de f' et les variations de f",
+       "les valeurs de f seulement",
+       "les limites seulement"
+      ],
+      0,
+      "Synthèse."
      ]
     ]
    ]
@@ -98743,53 +101851,145 @@
   "lessons": [
    [
     "Les congruences",
-    "Deux entiers a et b sont congrus modulo n s'ils ont le même reste dans la division par n : 17 ≡ 2 (mod 5) car 17 = 3 × 5 + 2. Les congruences se somment et se multiplient.",
+    "## Définition\n$a \\equiv b\\ [n]$ si $a - b$ est divisible par $n$, c'est-à-dire si $a$ et $b$ ont le même reste dans la division par $n$.\n## Exemples\n$17 \\equiv 2\\ [5]$ ; $-1 \\equiv 4\\ [5]$.",
     [
      [
-      "17 modulo 5 =",
+      "17 mod 5 :",
       [
        "2",
        "3",
        "12"
       ],
       0,
-      "⁦17 − 15⁩."
+      "17 = 3 × 5 + 2."
      ],
      [
-      "26 ≡ ? (mod 7)",
+      "23 ≡ ? [7]",
       [
-       "5",
+       "2",
        "3",
-       "4"
+       "16"
       ],
       0,
-      "⁦26 − 21⁩."
+      "23 = 3 × 7 + 2."
+     ],
+     [
+      "a ≡ b [n] ⇔",
+      [
+       "n divise a − b",
+       "a = b",
+       "n divise a + b"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
-    "Applications",
-    "Le dernier chiffre d'un code ISBN ou d'un numéro de carte se calcule par modulo pour détecter les erreurs. Le chiffrement de César décale les lettres de k rangs modulo 26.",
+    "Calculs avec les congruences",
+    "## Compatibilité\nSi $a \\equiv b\\ [n]$ et $c \\equiv d\\ [n]$ alors $a + c \\equiv b + d$ et $ac \\equiv bd$.\n## Exemple\n$7^2 = 49 \\equiv 1\\ [8]$ donc $7^{100} \\equiv 1\\ [8]$.",
     [
      [
-      "Le chiffrement de César travaille modulo :",
+      "7² mod 8 :",
       [
-       "26",
-       "10",
-       "100"
+       "1",
+       "7",
+       "49"
       ],
       0,
-      "26 lettres."
+      "49 = 6 × 8 + 1."
      ],
      [
-      "Le contrôle d'erreur utilise :",
+      "7¹⁰⁰ mod 8 :",
       [
-       "un reste de division",
-       "une couleur",
-       "un son"
+       "1",
+       "7",
+       "0"
       ],
       0,
-      "Clé de contrôle."
+      "(7²)⁵⁰."
+     ],
+     [
+      "Les congruences sont compatibles avec :",
+      [
+       "l'addition et la multiplication",
+       "la division seulement",
+       "aucune opération"
+      ],
+      0,
+      "Propriétés."
+     ]
+    ]
+   ],
+   [
+    "Applications : critères de divisibilité",
+    "## Divisibilité par 9\nUn entier est congru à la somme de ses chiffres modulo 9. $1234 \\equiv 1 + 2 + 3 + 4 = 10 \\equiv 1\\ [9]$.\n## Parité\n$n$ est pair si $n \\equiv 0\\ [2]$.",
+    [
+     [
+      "1234 mod 9 :",
+      [
+       "1",
+       "0",
+       "4"
+      ],
+      0,
+      "Somme des chiffres 10."
+     ],
+     [
+      "Un entier est divisible par 3 si la somme de ses chiffres :",
+      [
+       "est divisible par 3",
+       "est paire",
+       "est 9"
+      ],
+      0,
+      "Critère."
+     ],
+     [
+      "n ≡ 1 [2] signifie :",
+      [
+       "n est impair",
+       "n est pair",
+       "n est premier"
+      ],
+      0,
+      "Reste 1."
+     ]
+    ]
+   ],
+   [
+    "Applications au codage",
+    "## Code de César\nOn décale chaque lettre de $k$ rangs : $y \\equiv x + k\\ [26]$.\n## Exemple\nAvec $k = 3$, A (0) devient D (3) et Y (24) devient B (1) car $27 \\equiv 1\\ [26]$.\n## Clé de contrôle\nUne clé de contrôle (ISBN, RIB) se calcule par congruence pour détecter les erreurs de saisie.",
+    [
+     [
+      "César k = 3 : A devient :",
+      [
+       "D",
+       "C",
+       "B"
+      ],
+      0,
+      "0 + 3."
+     ],
+     [
+      "Y (24) avec k = 3 devient :",
+      [
+       "B",
+       "A",
+       "Z"
+      ],
+      0,
+      "27 ≡ 1 [26]."
+     ],
+     [
+      "Une clé de contrôle sert à :",
+      [
+       "détecter les erreurs de saisie",
+       "chiffrer entièrement",
+       "compter"
+      ],
+      0,
+      "Vérification."
      ]
     ]
    ]
@@ -98927,53 +102127,145 @@
   "lessons": [
    [
     "Forme algébrique et module",
-    "Un complexe z = a + ib a pour module |z| = √(a² + b²). En électricité, l'impédance d'un circuit est un nombre complexe Z = R + jX. Avec R = 3 et X = 4, |Z| = 5.",
+    "## Notation\nEn électricité on note $j$ le nombre tel que $j^2 = -1$ (pour ne pas confondre avec l'intensité $i$).\n## Impédance\n$Z = R + jX$ où $R$ est la résistance et $X$ la réactance.\n## Module\n$|Z| = \\sqrt{R^2 + X^2}$ : $Z = 3 + 4j$ donne $|Z| = 5\\ \\Omega$.",
     [
      [
-      "|3 + 4i| =",
+      "|3 + 4j| =",
       [
        "5",
        "7",
        "25"
       ],
       0,
-      "⁦√(9 + 16)⁩."
+      "√(9 + 16)."
      ],
      [
-      "En électricité on note l'unité imaginaire :",
+      "j² =",
       [
-       "j",
-       "k",
-       "m"
+       "−1",
+       "1",
+       "j"
       ],
       0,
-      "Convention pour éviter i."
+      "Même définition que i."
+     ],
+     [
+      "La partie réelle de Z est :",
+      [
+       "la résistance R",
+       "la réactance X",
+       "le module"
+      ],
+      0,
+      "Z = R + jX."
      ]
     ]
    ],
    [
     "Opérations",
-    "On additionne les parties réelles et imaginaires : (2 + 3i) + (1 − i) = 3 + 2i. Pour multiplier, on développe en utilisant i² = −1. Le produit (1 + i)(1 − i) = 2.",
+    "## Impédances en série\nElles s'additionnent : $Z = Z_1 + Z_2$.\n## Exemple\n$Z_1 = 3 + 4j$ et $Z_2 = 1 - 2j$ : $Z = 4 + 2j$.\n## Loi d'Ohm\n$U = Z \\times I$.",
     [
      [
-      "(2 + 3i) + (1 − i) =",
+      "(3 + 4j) + (1 − 2j) =",
       [
-       "3 + 2i",
-       "3 + 4i",
-       "1 + 2i"
+       "4 + 2j",
+       "4 + 6j",
+       "2 + 6j"
       ],
       0,
-      "Parties à parties."
+      "On additionne."
      ],
      [
-      "i² =",
+      "Loi d'Ohm complexe :",
       [
-       "−1",
-       "1",
-       "0"
+       "U = Z × I",
+       "U = Z + I",
+       "U = I/Z"
       ],
       0,
-      "Définition."
+      "Généralisation."
+     ],
+     [
+      "En série, les impédances :",
+      [
+       "s'additionnent",
+       "se multiplient",
+       "se soustraient"
+      ],
+      0,
+      "Règle."
+     ]
+    ]
+   ],
+   [
+    "Module et argument d'une impédance",
+    "## Module\n$|Z|$ donne le rapport des valeurs efficaces $\\frac{U}{I}$.\n## Argument\n$\\varphi = \\arg Z$ est le déphasage entre tension et intensité.\n## Exemple\n$Z = 1 + j$ : $|Z| = \\sqrt{2}$, $\\varphi = \\frac{\\pi}{4}$.",
+    [
+     [
+      "Argument de 1 + j :",
+      [
+       "π/4",
+       "π/2",
+       "π/3"
+      ],
+      0,
+      "Parties réelle et imaginaire égales."
+     ],
+     [
+      "L'argument de Z représente :",
+      [
+       "le déphasage",
+       "la résistance",
+       "la fréquence"
+      ],
+      0,
+      "Interprétation physique."
+     ],
+     [
+      "|Z| = U/I désigne :",
+      [
+       "le rapport des valeurs efficaces",
+       "la puissance",
+       "l'énergie"
+      ],
+      0,
+      "Loi d'Ohm."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "## Résistance et bobine\nUne résistance a pour impédance $R$ ; une bobine $jL\\omega$ ; un condensateur $\\frac{1}{jC\\omega}$.\n## Exemple\n$R = 4\\ \\Omega$ en série avec une bobine de réactance $3\\ \\Omega$ : $Z = 4 + 3j$, $|Z| = 5\\ \\Omega$.",
+    [
+     [
+      "R = 4 Ω en série avec X = 3 Ω. |Z| :",
+      [
+       "5 Ω",
+       "7 Ω",
+       "25 Ω"
+      ],
+      0,
+      "√(16 + 9)."
+     ],
+     [
+      "Impédance d'une bobine :",
+      [
+       "jLω",
+       "R",
+       "1/(jCω)"
+      ],
+      0,
+      "Réactance inductive."
+     ],
+     [
+      "Impédance d'une résistance pure :",
+      [
+       "R (réelle)",
+       "jR",
+       "R²"
+      ],
+      0,
+      "Pas de partie imaginaire."
      ]
     ]
    ]
@@ -99295,24 +102587,34 @@
   "lessons": [
    [
     "Nuage de points et point moyen",
-    "Pour deux variables x et y, on trace le nuage de points et on calcule le point moyen G(x̄ ; ȳ). Si x = 1, 2, 3 et y = 2, 4, 6, alors G(2 ; 4). Les points sont alignés.",
+    "## Nuage\nOn représente chaque couple $(x_i ; y_i)$ par un point.\n## Point moyen\n$G(\\bar{x} ; \\bar{y})$.\n## Exemple\n$x : 1, 2, 3, 4$ et $y : 3, 5, 7, 9$ : $G(2{,}5 ; 6)$.",
     [
      [
-      "x = 1, 2, 3 : x̄ =",
+      "x : 1, 2, 3, 4. x̄ =",
       [
+       "2,5",
        "2",
-       "3",
-       "6"
+       "10"
       ],
       0,
-      "⁦(1 + 2 + 3) ÷ 3⁩."
+      "10/4."
      ],
      [
-      "Le point moyen G a pour coordonnées :",
+      "y : 3, 5, 7, 9. ȳ =",
       [
-       "(x̄ ; ȳ)",
-       "(x ; y)",
-       "(0 ; 0)"
+       "6",
+       "5",
+       "24"
+      ],
+      0,
+      "24/4."
+     ],
+     [
+      "Le point moyen est :",
+      [
+       "G(x̄ ; ȳ)",
+       "(0 ; 0)",
+       "le premier point"
       ],
       0,
       "Définition."
@@ -99321,27 +102623,109 @@
    ],
    [
     "Droite d'ajustement",
-    "La droite des moindres carrés y = ax + b passe par G. Elle permet de prévoir une valeur : si y = 2x, pour x = 5 on estime y = 10. Le coefficient de corrélation proche de 1 indique une bonne liaison.",
+    "## Idée\nQuand le nuage est allongé, on le résume par une droite $y = ax + b$ passant par $G$.\n## Exemple\nPour les données précédentes, $y = 2x + 1$ : $6 = 2 \\times 2{,}5 + 1$.\n## Méthode des moindres carrés\nLa droite qui minimise la somme des carrés des écarts verticaux.",
     [
      [
-      "Pour y = 2x, x = 5 :",
+      "G(2,5 ; 6) sur y = 2x + 1 :",
       [
-       "10",
-       "7",
-       "25"
+       "oui (5 + 1 = 6)",
+       "non",
+       "on ne peut pas savoir"
       ],
       0,
-      "⁦2 × 5⁩."
+      "Vérification."
      ],
      [
-      "Une corrélation proche de 1 signifie :",
+      "Les moindres carrés minimisent :",
       [
-       "une forte liaison",
-       "aucune liaison",
+       "la somme des carrés des écarts",
+       "la moyenne",
+       "le nombre de points"
+      ],
+      0,
+      "Critère."
+     ],
+     [
+      "La droite d'ajustement passe par :",
+      [
+       "le point moyen",
+       "l'origine toujours",
+       "le premier point"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Prévisions",
+    "## Interpolation et extrapolation\nOn utilise la droite pour estimer $y$ pour un $x$ donné : à l'intérieur des données (interpolation) ou au-delà (extrapolation, plus risquée).\n## Exemple\n$y = 2x + 1$ pour $x = 5$ : $y = 11$.",
+    [
+     [
+      "y = 2x + 1. Pour x = 5 :",
+      [
+       "11",
+       "10",
+       "12"
+      ],
+      0,
+      "2 × 5 + 1."
+     ],
+     [
+      "L'extrapolation est :",
+      [
+       "plus risquée",
+       "toujours exacte",
+       "impossible"
+      ],
+      0,
+      "Hors des données."
+     ],
+     [
+      "Pour estimer y à partir de x on utilise :",
+      [
+       "la droite d'ajustement",
+       "la médiane",
+       "le mode"
+      ],
+      0,
+      "Modèle affine."
+     ]
+    ]
+   ],
+   [
+    "Coefficient de corrélation",
+    "## Définition\nLe coefficient $r$ est compris entre $-1$ et $1$. Plus $|r|$ est proche de 1, plus l'ajustement affine est pertinent.\n## Lecture\n$r > 0$ : corrélation positive ; $r < 0$ : négative.",
+    [
+     [
+      "Valeurs possibles de r :",
+      [
+       "entre −1 et 1",
+       "entre 0 et 10",
+       "tout réel"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "|r| proche de 1 indique :",
+      [
+       "un bon ajustement affine",
+       "aucun lien",
        "une erreur"
       ],
       0,
-      "Qualité de l'ajustement."
+      "Alignement des points."
+     ],
+     [
+      "r < 0 signifie :",
+      [
+       "y diminue quand x augmente",
+       "y augmente avec x",
+       "pas de lien"
+      ],
+      0,
+      "Corrélation négative."
      ]
     ]
    ]
@@ -104121,54 +107505,146 @@
   "d": "Calculer une intégrale par primitive.",
   "lessons": [
    [
-    "Primitives et intégrale",
-    "Si F est une primitive de f, l'intégrale de a à b de f vaut F(b) − F(a). Pour f(x) = 2x, F(x) = x² et l'intégrale de 0 à 3 vaut 9 − 0 = 9.",
+    "Primitives",
+    "## Définition\n$F$ est une primitive de $f$ si $F' = f$. Deux primitives diffèrent d'une constante.\n## Usuelles\n$\\int x^n = \\frac{x^{n+1}}{n+1}$ ($n \\neq -1$) ; $\\int \\frac{1}{x} = \\ln|x|$ ; $\\int e^x = e^x$.\n## Exemple\nUne primitive de $2x + 1$ est $x^2 + x$.",
     [
      [
-      "Une primitive de 2x est :",
+      "Primitive de 2x + 1 :",
       [
-       "x²",
+       "x² + x",
        "2",
-       "x"
+       "x² + 1"
       ],
       0,
-      "Dérivée = 2x."
+      "(x² + x)' = 2x + 1."
      ],
      [
-      "∫ de 0 à 3 de 2x dx =",
+      "Primitive de x² :",
       [
-       "9",
-       "6",
-       "3"
+       "x³/3",
+       "2x",
+       "x³"
       ],
       0,
-      "⁦9 − 0⁩."
+      "(x³/3)' = x²."
+     ],
+     [
+      "Deux primitives d'une même fonction diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur",
+       "d'un signe"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "L'intégrale",
+    "## Définition\n$\\int_a^b f(x)\\,dx = F(b) - F(a)$ où $F$ est une primitive de $f$.\n## Exemple\n$\\int_0^2 (2x + 1)\\,dx = [x^2 + x]_0^2 = 6$.\n## Propriétés\nLinéarité ; relation de Chasles $\\int_a^c = \\int_a^b + \\int_b^c$.",
+    [
+     [
+      "∫₀² (2x + 1) dx =",
+      [
+       "6",
+       "4",
+       "2"
+      ],
+      0,
+      "F(2) − F(0) = 6."
+     ],
+     [
+      "∫₀¹ x² dx =",
+      [
+       "1/3",
+       "1",
+       "1/2"
+      ],
+      0,
+      "[x³/3] de 0 à 1."
+     ],
+     [
+      "∫ₐᵃ f(x) dx =",
+      [
+       "0",
+       "1",
+       "f(a)"
+      ],
+      0,
+      "Bornes égales."
      ]
     ]
    ],
    [
     "Aire sous une courbe",
-    "Pour f positive sur [a ; b], l'aire entre la courbe et l'axe des abscisses vaut l'intégrale de f. Pour f(x) = x sur [0 ; 4], l'aire est 8.",
+    "## Aire\nSi $f \\ge 0$ sur $[a ; b]$, l'aire du domaine sous la courbe, entre les droites $x = a$ et $x = b$, vaut $\\int_a^b f(x)\\,dx$ (en unités d'aire).\n## Exemple\nAire sous $y = x$ de 0 à 2 : $\\left[\\frac{x^2}{2}\\right]_0^2 = 2$.",
     [
      [
-      "Aire de f(x) = x sur [0 ; 4] :",
+      "Aire sous y = x de 0 à 2 :",
       [
-       "8",
+       "2",
        "4",
-       "16"
+       "1"
       ],
       0,
-      "⁦16 ÷ 2⁩."
+      "[x²/2] de 0 à 2."
      ],
      [
-      "L'intégrale mesure :",
+      "L'intégrale représente une aire si :",
       [
-       "une aire algébrique",
-       "une pente",
-       "un angle"
+       "f ≥ 0",
+       "f ≤ 0",
+       "f est impaire"
       ],
       0,
-      "Interprétation."
+      "Positivité."
+     ],
+     [
+      "Si f ≤ 0, l'aire vaut :",
+      [
+       "−∫ f",
+       "∫ f",
+       "0"
+      ],
+      0,
+      "Signe opposé."
+     ]
+    ]
+   ],
+   [
+    "Valeur moyenne",
+    "## Définition\nLa valeur moyenne de $f$ sur $[a ; b]$ est $\\frac{1}{b - a}\\int_a^b f(x)\\,dx$.\n## Exemple\n$f(x) = x$ sur $[0 ; 2]$ : $\\frac{1}{2} \\times 2 = 1$.\n## Interprétation\nHauteur du rectangle de même aire.",
+    [
+     [
+      "Valeur moyenne de x sur [0 ; 2] :",
+      [
+       "1",
+       "2",
+       "0,5"
+      ],
+      0,
+      "(1/2) × 2."
+     ],
+     [
+      "Valeur moyenne d'une constante k :",
+      [
+       "k",
+       "0",
+       "2k"
+      ],
+      0,
+      "Rectangle."
+     ],
+     [
+      "Formule : 1/(b − a) × :",
+      [
+       "l'intégrale de a à b",
+       "la dérivée",
+       "la primitive en a"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ]
@@ -105213,54 +108689,146 @@
   "d": "Utiliser les lois usuelles.",
   "lessons": [
    [
-    "La loi binomiale",
-    "Une épreuve de Bernoulli a deux issues. Répétée n fois de manière indépendante, avec probabilité de succès p, elle donne la loi binomiale B(n ; p) d'espérance n × p. Pour n = 10 et p = 0,3, E = 3.",
+    "Variable aléatoire et espérance",
+    "## Définition\nUne variable aléatoire $X$ associe un nombre à chaque issue. Son espérance est $E(X) = \\sum x_i p_i$.\n## Exemple\nDé équilibré : $E(X) = \\frac{1 + 2 + \\dots + 6}{6} = 3{,}5$.\n## Variance\n$V(X) = E(X^2) - E(X)^2$ ; $\\sigma = \\sqrt{V(X)}$.",
     [
      [
-      "B(10 ; 0,3) : E =",
+      "Espérance d'un dé équilibré :",
       [
+       "3,5",
        "3",
-       "7",
-       "0,3"
+       "4"
       ],
       0,
-      "⁦10 × 0,3⁩."
+      "21/6."
      ],
      [
-      "La loi binomiale suppose :",
+      "E(X) = :",
       [
-       "des épreuves indépendantes",
-       "des épreuves liées",
-       "une seule épreuve"
+       "somme des xᵢ pᵢ",
+       "somme des pᵢ",
+       "xmax"
       ],
       0,
-      "Condition."
+      "Définition."
+     ],
+     [
+      "L'écart type est :",
+      [
+       "√V(X)",
+       "V(X)²",
+       "E(X)"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
-    "La loi normale",
-    "La loi normale N(μ ; σ²) a une courbe en cloche symétrique autour de μ. Environ 68 % des valeurs sont dans [μ − σ ; μ + σ] et 95 % dans [μ − 2σ ; μ + 2σ].",
+    "Loi binomiale",
+    "## Définition\n$n$ épreuves de Bernoulli indépendantes de probabilité de succès $p$ : $P(X = k) = \\binom{n}{k}p^k(1 - p)^{n-k}$.\n## Paramètres\n$E(X) = np$ ; $V(X) = np(1 - p)$.\n## Exemple\nPile ou face, 10 lancers : $E(X) = 5$.",
     [
      [
-      "Intervalle contenant ~95 % :",
+      "E(X) pour B(10 ; 0,5) :",
       [
-       "[μ − 2σ ; μ + 2σ]",
-       "[μ − σ ; μ + σ]",
-       "[0 ; μ]"
+       "5",
+       "10",
+       "2,5"
       ],
       0,
-      "Règle."
+      "np."
      ],
      [
-      "La courbe normale est :",
+      "V(X) pour B(10 ; 0,5) :",
       [
-       "symétrique en cloche",
-       "croissante",
-       "linéaire"
+       "2,5",
+       "5",
+       "10"
       ],
       0,
-      "Forme."
+      "np(1 − p)."
+     ],
+     [
+      "P(X = 0) pour B(2 ; 0,5) :",
+      [
+       "0,25",
+       "0,5",
+       "0"
+      ],
+      0,
+      "0,5²."
+     ]
+    ]
+   ],
+   [
+    "Loi normale",
+    "## Courbe en cloche\nLa loi normale $N(\\mu ; \\sigma^2)$ a une densité symétrique autour de $\\mu$.\n## Règle des écarts types\nEnviron 68 % des valeurs sont dans $[\\mu - \\sigma ; \\mu + \\sigma]$ et 95 % dans $[\\mu - 2\\sigma ; \\mu + 2\\sigma]$.\n## Centrage et réduction\n$Z = \\frac{X - \\mu}{\\sigma}$ suit $N(0 ; 1)$.",
+    [
+     [
+      "Valeurs dans [μ − 2σ ; μ + 2σ] :",
+      [
+       "environ 95 %",
+       "environ 68 %",
+       "environ 50 %"
+      ],
+      0,
+      "Règle des écarts types."
+     ],
+     [
+      "Z = (X − μ)/σ suit :",
+      [
+       "N(0 ; 1)",
+       "N(μ ; σ)",
+       "une loi binomiale"
+      ],
+      0,
+      "Centrage-réduction."
+     ],
+     [
+      "La courbe de la loi normale est symétrique par rapport à :",
+      [
+       "μ",
+       "σ",
+       "0 toujours"
+      ],
+      0,
+      "Axe x = μ."
+     ]
+    ]
+   ],
+   [
+    "Choisir le bon modèle",
+    "## Résumé\n- Nombre de succès parmi $n$ essais indépendants : loi binomiale.\n- Mesure continue symétrique (taille, erreur de mesure) : loi normale.\n## Approximation\nPour $n$ grand, la loi binomiale se rapproche d'une loi normale de même espérance et variance.",
+    [
+     [
+      "Nombre de pièces défectueuses sur 100 :",
+      [
+       "loi binomiale",
+       "loi normale",
+       "loi uniforme"
+      ],
+      0,
+      "Succès/échec répétés."
+     ],
+     [
+      "La taille d'adultes suit souvent :",
+      [
+       "une loi normale",
+       "une loi binomiale",
+       "aucune loi"
+      ],
+      0,
+      "Courbe en cloche."
+     ],
+     [
+      "Pour n grand la binomiale se rapproche d'une loi :",
+      [
+       "normale",
+       "uniforme",
+       "constante"
+      ],
+      0,
+      "Théorème de Moivre-Laplace."
      ]
     ]
    ]
@@ -109689,54 +113257,146 @@
   "d": "Démontrer une propriété par récurrence.",
   "lessons": [
    [
-    "Le principe",
-    "Pour montrer P(n) pour tout n ≥ n₀ : initialisation (P(n₀) vraie), hérédité (si P(n) alors P(n + 1)), conclusion. Exemple : 1 + 2 + … + n = n(n + 1) ÷ 2.",
+    "Suites numériques",
+    "## Définitions\nUne suite est définie explicitement ($u_n = f(n)$) ou par récurrence ($u_{n+1} = f(u_n)$).\n## Sens de variation\n$u_{n+1} - u_n > 0$ : croissante.\n## Exemple\n$u_n = n^2$ est croissante.",
     [
      [
-      "Les étapes d'une récurrence :",
+      "u_(n+1) − u_n > 0 :",
       [
-       "initialisation, hérédité, conclusion",
-       "intuition seule",
-       "hasard"
+       "croissante",
+       "décroissante",
+       "constante"
       ],
       0,
-      "Méthode."
+      "Définition."
      ],
      [
-      "Pour n = 3, 1 + 2 + 3 =",
+      "u_n = n² pour n = 3 :",
       [
+       "9",
        "6",
-       "5",
-       "9"
+       "3"
       ],
       0,
-      "⁦3 × 4 ÷ 2⁩."
+      "3²."
+     ],
+     [
+      "u₀ = 1, u_(n+1) = 2u_n. u₃ =",
+      [
+       "8",
+       "6",
+       "4"
+      ],
+      0,
+      "1, 2, 4, 8."
      ]
     ]
    ],
    [
-    "Application aux suites",
-    "Pour uₙ₊₁ = 2uₙ + 1 avec u₀ = 1, on démontre par récurrence que uₙ = 2ⁿ⁺¹ − 1. Initialisation : u₀ = 1 = 2¹ − 1. Hérédité : uₙ₊₁ = 2(2ⁿ⁺¹ − 1) + 1 = 2ⁿ⁺² − 1.",
+    "Suites arithmétiques et géométriques",
+    "## Arithmétique\n$u_n = u_0 + nr$.\n## Géométrique\n$u_n = u_0 q^n$.\n## Sommes\n$1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$ ; $1 + q + \\dots + q^n = \\frac{1 - q^{n+1}}{1 - q}$.",
     [
      [
-      "u₁ = 2 × 1 + 1 =",
+      "1 + 2 + … + 20 =",
       [
-       "3",
-       "2",
+       "210",
+       "200",
+       "420"
+      ],
+      0,
+      "20 × 21/2."
+     ],
+     [
+      "1 + 2 + 4 + 8 =",
+      [
+       "15",
+       "16",
+       "14"
+      ],
+      0,
+      "(1 − 16)/(1 − 2)."
+     ],
+     [
+      "u₀ = 5, r = 2 : u₄ =",
+      [
+       "13",
+       "10",
+       "40"
+      ],
+      0,
+      "5 + 8."
+     ]
+    ]
+   ],
+   [
+    "Raisonnement par récurrence",
+    "## Principe\nInitialisation, hérédité, conclusion.\n## Exemple\n$u_0 = 1$, $u_{n+1} = 2u_n + 1$. On montre $u_n = 2^{n+1} - 1$ : $u_0 = 1$ ; si $u_n = 2^{n+1} - 1$ alors $u_{n+1} = 2(2^{n+1} - 1) + 1 = 2^{n+2} - 1$.",
+    [
+     [
+      "u₀ = 1, u_(n+1) = 2u_n + 1. u₂ =",
+      [
+       "7",
+       "5",
        "4"
       ],
       0,
-      "⁦2 + 1⁩."
+      "1, 3, 7."
      ],
      [
-      "2² − 1 vaut :",
+      "2^(n+1) − 1 pour n = 2 :",
       [
-       "3",
-       "4",
-       "5"
+       "7",
+       "5",
+       "8"
       ],
       0,
-      "Cohérent avec u₁."
+      "8 − 1."
+     ],
+     [
+      "L'hérédité prouve :",
+      [
+       "P(n) ⇒ P(n + 1)",
+       "P(0)",
+       "P(n) toujours"
+      ],
+      0,
+      "Étape 2."
+     ]
+    ]
+   ],
+   [
+    "Convergence",
+    "## Théorèmes\nUne suite croissante majorée converge ; une suite décroissante minorée converge.\n## Exemple\n$u_n = 1 - \\frac{1}{n}$ est croissante et majorée par 1 : elle converge vers 1.",
+    [
+     [
+      "Suite croissante et majorée :",
+      [
+       "converge",
+       "diverge",
+       "est constante"
+      ],
+      0,
+      "Théorème."
+     ],
+     [
+      "lim (1 − 1/n) =",
+      [
+       "1",
+       "0",
+       "+∞"
+      ],
+      0,
+      "1/n → 0."
+     ],
+     [
+      "Suite géométrique de raison 1/2 converge vers :",
+      [
+       "0",
+       "1/2",
+       "1"
+      ],
+      0,
+      "(1/2)ⁿ → 0."
      ]
     ]
    ]
@@ -109781,54 +113441,146 @@
   "d": "Résoudre une équation différentielle simple.",
   "lessons": [
    [
-    "La solution générale",
-    "L'équation y′ = a y a pour solutions y(x) = C × e^(a x), où C est une constante. Pour y′ = 2y avec y(0) = 3, on trouve y = 3e^(2x). Ces équations modélisent la croissance ou la décroissance exponentielle.",
+    "Équation y' = ay",
+    "## Solutions\nLes solutions de $y' = ay$ sont les fonctions $y(x) = Ce^{ax}$, $C \\in \\mathbb{R}$.\n## Condition initiale\nSi $y(0) = y_0$, alors $C = y_0$ et la solution est unique.\n## Exemple\n$y' = 2y$, $y(0) = 3$ : $y = 3e^{2x}$.",
     [
      [
-      "y′ = 3y : y =",
+      "y' = 2y, y(0) = 3 : y =",
       [
-       "C e^(3x)",
-       "C + 3x",
-       "C x³"
+       "3e^(2x)",
+       "2e^(3x)",
+       "3e^x"
       ],
       0,
-      "Formule."
+      "C e^(ax) avec C = 3."
      ],
      [
-      "y′ = 2y, y(0) = 3 : C =",
+      "Solutions de y' = ay :",
       [
-       "3",
-       "2",
-       "0"
+       "C e^(ax)",
+       "C + ax",
+       "a e^x"
       ],
       0,
-      "⁦y(0) = C⁩."
+      "Théorème."
+     ],
+     [
+      "La condition initiale détermine :",
+      [
+       "la constante C",
+       "le paramètre a",
+       "la dérivée"
+      ],
+      0,
+      "y(0) = C."
      ]
     ]
    ],
    [
-    "Applications",
-    "La désintégration radioactive et la décharge d'un condensateur suivent y′ = −k y (k > 0), donc y = y₀ e^(−k t). La quantité décroît de façon exponentielle vers 0.",
+    "Équation y' = ay + b",
+    "## Solutions\nPour $a \\neq 0$, les solutions de $y' = ay + b$ sont $y(x) = Ce^{ax} - \\frac{b}{a}$.\n## Exemple\n$y' = 2y + 4$, $y(0) = 1$ : $y = Ce^{2x} - 2$ avec $C - 2 = 1$ donc $C = 3$ et $y = 3e^{2x} - 2$.",
     [
      [
-      "y′ = −k y avec k > 0 : y est :",
+      "y' = 2y + 4. Solution constante :",
+      [
+       "−2",
+       "2",
+       "4"
+      ],
+      0,
+      "0 = 2y + 4."
+     ],
+     [
+      "y' = 2y + 4, y(0) = 1. C =",
+      [
+       "3",
+       "1",
+       "−2"
+      ],
+      0,
+      "C − 2 = 1."
+     ],
+     [
+      "Solution générale de y' = ay + b (a ≠ 0) :",
+      [
+       "C e^(ax) − b/a",
+       "C e^(ax) + b",
+       "C e^(ax) + a/b"
+      ],
+      0,
+      "Solution constante −b/a."
+     ]
+    ]
+   ],
+   [
+    "Modélisation : croissance exponentielle",
+    "## Principe\nQuand la vitesse de variation est proportionnelle à la quantité, $y' = ky$ et $y = y_0 e^{kt}$.\n## Exemple\nUne population de 1000 individus avec $k = 0{,}05$ par an : $y(t) = 1000e^{0{,}05t}$ ; après 10 ans, $\\approx 1649$.",
+    [
+     [
+      "y' = ky donne y(t) =",
+      [
+       "y₀ e^(kt)",
+       "y₀ + kt",
+       "y₀ k t"
+      ],
+      0,
+      "Modèle exponentiel."
+     ],
+     [
+      "k > 0 : le phénomène est en :",
+      [
+       "croissance",
+       "décroissance",
+       "stabilité"
+      ],
+      0,
+      "Exponentielle croissante."
+     ],
+     [
+      "k < 0 : le phénomène est en :",
+      [
+       "décroissance",
+       "croissance",
+       "oscillation"
+      ],
+      0,
+      "Exponentielle décroissante."
+     ]
+    ]
+   ],
+   [
+    "Décroissance radioactive et refroidissement",
+    "## Désintégration\n$N(t) = N_0 e^{-\\lambda t}$ ; la demi-vie $T$ vérifie $e^{-\\lambda T} = \\frac{1}{2}$ soit $T = \\frac{\\ln 2}{\\lambda}$.\n## Refroidissement\nLa température $\\theta$ vérifie $\\theta' = -k(\\theta - \\theta_{ext})$.",
+    [
+     [
+      "Demi-vie T =",
+      [
+       "ln 2 / λ",
+       "λ ln 2",
+       "1/λ"
+      ],
+      0,
+      "e^(−λT) = 1/2."
+     ],
+     [
+      "N(t) = N₀ e^(−λt) est :",
       [
        "décroissante",
        "croissante",
        "constante"
       ],
       0,
-      "Signe de a."
+      "λ > 0."
      ],
      [
-      "La limite quand t tend vers l'infini est :",
+      "θ' = −k(θ − θext) tend vers :",
       [
-       "0",
-       "y₀",
+       "la température extérieure",
+       "zéro",
        "l'infini"
       ],
       0,
-      "Décroissance."
+      "Équilibre."
      ]
     ]
    ]
@@ -113884,7 +117636,7 @@
   "lessons": [
    [
     "Module et argument",
-    "Pour z = a + ib, le module |z| = √(a² + b²) et l'argument θ vérifie cos θ = a ÷ |z| et sin θ = b ÷ |z|. Pour z = 1 + i, |z| = √2 et θ = π/4. Forme trigonométrique : z = |z|(cos θ + i sin θ).",
+    "## Module\n$|z| = \\sqrt{a^2 + b^2}$ pour $z = a + ib$.\n## Argument\nUn argument $\\theta$ vérifie $\\cos\\theta = \\frac{a}{|z|}$ et $\\sin\\theta = \\frac{b}{|z|}$.\n## Exemple\n$z = 1 + i$ : $|z| = \\sqrt{2}$, $\\theta = \\frac{\\pi}{4}$.",
     [
      [
       "|1 + i| =",
@@ -113894,43 +117646,135 @@
        "1"
       ],
       0,
-      "⁦√(1 + 1)⁩."
+      "√(1 + 1)."
      ],
      [
       "Argument de 1 + i :",
       [
        "π/4",
        "π/2",
-       "0"
+       "π/3"
       ],
       0,
-      "Bissectrice."
+      "cos θ = sin θ."
+     ],
+     [
+      "|3 + 4i| =",
+      [
+       "5",
+       "7",
+       "25"
+      ],
+      0,
+      "√(9 + 16)."
      ]
     ]
    ],
    [
-    "Produit et puissance",
-    "Le produit de deux complexes multiplie les modules et additionne les arguments. La formule de Moivre : (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ). Pour z = i, i² = −1.",
+    "Forme trigonométrique",
+    "## Écriture\n$z = r(\\cos\\theta + i\\sin\\theta)$ avec $r = |z|$.\n## Exemple\n$1 + i = \\sqrt{2}\\left(\\cos\\frac{\\pi}{4} + i\\sin\\frac{\\pi}{4}\\right)$.\n## Passage\nOn retrouve $a = r\\cos\\theta$ et $b = r\\sin\\theta$.",
     [
      [
-      "Arg(z₁z₂) =",
+      "Forme trigonométrique de i :",
+      [
+       "cos π/2 + i sin π/2",
+       "cos 0 + i sin 0",
+       "cos π + i sin π"
+      ],
+      0,
+      "|i| = 1, θ = π/2."
+     ],
+     [
+      "z = 2(cos 0 + i sin 0) =",
+      [
+       "2",
+       "2i",
+       "−2"
+      ],
+      0,
+      "cos 0 = 1."
+     ],
+     [
+      "r = |z| est :",
+      [
+       "le module",
+       "l'argument",
+       "la partie réelle"
+      ],
+      0,
+      "Définition."
+     ]
+    ]
+   ],
+   [
+    "Produit et quotient",
+    "## Règles\nLes modules se multiplient (ou se divisent) ; les arguments s'additionnent (ou se soustraient).\n## Exemple\n$(1 + i)^2$ : module $2$, argument $\\frac{\\pi}{2}$ donc $2i$.",
+    [
+     [
+      "arg(z₁z₂) =",
       [
        "arg z₁ + arg z₂",
        "arg z₁ × arg z₂",
        "arg z₁ − arg z₂"
       ],
       0,
-      "Propriété."
+      "Les arguments s'additionnent."
+     ],
+     [
+      "(1 + i)² =",
+      [
+       "2i",
+       "2",
+       "1 + 2i"
+      ],
+      0,
+      "1 + 2i − 1."
      ],
      [
       "|z₁z₂| =",
       [
-       "|z₁| × |z₂|",
+       "|z₁||z₂|",
        "|z₁| + |z₂|",
-       "0"
+       "|z₁| − |z₂|"
       ],
       0,
-      "Propriété."
+      "Les modules se multiplient."
+     ]
+    ]
+   ],
+   [
+    "Puissances : formule de Moivre",
+    "## Formule\n$\\left(\\cos\\theta + i\\sin\\theta\\right)^n = \\cos n\\theta + i\\sin n\\theta$.\n## Conséquence\n$z^n = r^n(\\cos n\\theta + i\\sin n\\theta)$.\n## Exemple\n$(1 + i)^4 = 4\\left(\\cos\\pi + i\\sin\\pi\\right) = -4$.",
+    [
+     [
+      "(1 + i)⁴ =",
+      [
+       "−4",
+       "4",
+       "4i"
+      ],
+      0,
+      "(2i)² = −4."
+     ],
+     [
+      "Pour z^n le module devient :",
+      [
+       "rⁿ",
+       "n r",
+       "r/n"
+      ],
+      0,
+      "Puissance du module."
+     ],
+     [
+      "Pour z^n l'argument devient :",
+      [
+       "nθ",
+       "θ/n",
+       "θ + n"
+      ],
+      0,
+      "Multiplication."
      ]
     ]
    ]
@@ -115066,54 +118910,146 @@
   "d": "Interpréter translations, rotations et homothéties.",
   "lessons": [
    [
-    "Translations et homothéties",
-    "La translation de vecteur d'affixe b envoie z sur z + b. L'homothétie de centre O et de rapport k envoie z sur k z. Pour k = 2, le point d'affixe 1 + i devient 2 + 2i.",
+    "Affixe et représentation",
+    "## Affixe\nLe point $M(x ; y)$ a pour affixe $z = x + iy$ ; le vecteur $\\overrightarrow{AB}$ a pour affixe $z_B - z_A$.\n## Distance\n$AB = |z_B - z_A|$.",
     [
      [
-      "Translation de vecteur 3 : z = 1 + i devient :",
+      "A d'affixe 1 et B d'affixe 4 + 4i : AB =",
       [
-       "4 + i",
-       "3 + 3i",
-       "1 + 4i"
+       "5",
+       "7",
+       "25"
       ],
       0,
-      "⁦z + 3⁩."
+      "|3 + 4i|."
      ],
      [
-      "Homothétie de rapport 2 : 3 devient :",
+      "Affixe de AB :",
       [
-       "6",
-       "5",
-       "1,5"
+       "z_B − z_A",
+       "z_A − z_B",
+       "z_A + z_B"
       ],
       0,
-      "⁦2 × 3⁩."
+      "Définition."
+     ],
+     [
+      "L'affixe du point (2 ; 3) :",
+      [
+       "2 + 3i",
+       "3 + 2i",
+       "5i"
+      ],
+      0,
+      "x + iy."
      ]
     ]
    ],
    [
-    "Rotations",
-    "La rotation de centre O et d'angle θ envoie z sur z × e^(iθ). Pour θ = π/2, z devient i z. Ainsi, le point d'affixe 1 devient i et le point d'affixe i devient −1.",
+    "Translation et homothétie",
+    "## Translation de vecteur d'affixe $b$\n$z' = z + b$.\n## Homothétie de centre $O$ et de rapport $k$\n$z' = kz$.\n## Exemple\nTranslation $z' = z + 1 + 2i$ : $M(0)$ a pour image $1 + 2i$.",
     [
      [
-      "Rotation d'angle π/2 : 1 devient :",
+      "z' = z + 1 + 2i envoie 0 sur :",
+      [
+       "1 + 2i",
+       "2 + i",
+       "0"
+      ],
+      0,
+      "z = 0."
+     ],
+     [
+      "Homothétie de rapport 2 centre O : z' =",
+      [
+       "2z",
+       "z + 2",
+       "z/2"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "L'image d'un cercle par une homothétie est :",
+      [
+       "un cercle",
+       "une droite",
+       "un point"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Rotation",
+    "## Rotation de centre $O$ et d'angle $\\theta$\n$z' = e^{i\\theta}z$.\n## Exemple\nRotation d'angle $\\frac{\\pi}{2}$ : $z' = iz$ ; le point $1$ a pour image $i$.\n## Centre quelconque\n$z' - \\omega = e^{i\\theta}(z - \\omega)$.",
+    [
+     [
+      "Rotation de π/2 centre O : z' =",
+      [
+       "i z",
+       "−z",
+       "z + i"
+      ],
+      0,
+      "e^(iπ/2) = i."
+     ],
+     [
+      "Image de 1 par la rotation de π/2 :",
       [
        "i",
        "−1",
        "−i"
       ],
       0,
-      "⁦i × 1⁩."
+      "i × 1."
      ],
      [
-      "Rotation d'angle π/2 : i devient :",
+      "Rotation de π : z' =",
       [
-       "−1",
-       "1",
-       "i"
+       "−z",
+       "z",
+       "i z"
       ],
       0,
-      "⁦i × i⁩."
+      "e^(iπ) = −1."
+     ]
+    ]
+   ],
+   [
+    "Ensembles de points",
+    "## Cercle\n$|z - \\omega| = r$ : cercle de centre $\\omega$ et de rayon $r$.\n## Médiatrice\n$|z - a| = |z - b|$ : médiatrice de $[AB]$.\n## Exemple\n$|z - i| = 2$ : cercle de centre $i$ et de rayon 2.",
+    [
+     [
+      "|z − i| = 2 :",
+      [
+       "cercle de centre i, rayon 2",
+       "droite",
+       "demi-plan"
+      ],
+      0,
+      "Définition."
+     ],
+     [
+      "|z − a| = |z − b| :",
+      [
+       "médiatrice de [AB]",
+       "cercle",
+       "segment"
+      ],
+      0,
+      "Équidistance."
+     ],
+     [
+      "|z| = 1 est :",
+      [
+       "le cercle unité",
+       "l'axe réel",
+       "le point 1"
+      ],
+      0,
+      "Rayon 1."
      ]
     ]
    ]
@@ -123268,54 +127204,146 @@
   "d": "Calculer termes et sommes.",
   "lessons": [
    [
-    "Suite arithmétique",
-    "Une suite arithmétique a une différence constante r : uₙ₊₁ = uₙ + r et uₙ = u₀ + n r. Pour u₀ = 3 et r = 2, u₅ = 13. La somme de n + 1 premiers termes est (n + 1)(u₀ + uₙ) ÷ 2.",
+    "Les suites arithmétiques",
+    "## Définition\n$u_{n+1} = u_n + r$ ; $u_n = u_0 + nr$.\n## Somme\n$u_0 + \\dots + u_n = (n + 1)\\frac{u_0 + u_n}{2}$.\n## Exemple\n$u_0 = 2$, $r = 3$ : $u_{10} = 32$.",
     [
      [
-      "u₀ = 3, r = 2 : u₅ =",
+      "u₀ = 2, r = 3. u₁₀ =",
       [
-       "13",
-       "10",
-       "16"
+       "32",
+       "23",
+       "30"
       ],
       0,
-      "⁦3 + 5 × 2⁩."
+      "2 + 30."
      ],
      [
-      "Une suite arithmétique a :",
+      "1 + 2 + … + 10 =",
       [
-       "une différence constante",
-       "un rapport constant",
-       "aucun lien"
+       "55",
+       "50",
+       "100"
       ],
       0,
-      "Définition."
+      "10 × 11/2."
+     ],
+     [
+      "Suite arithmétique de raison −2 :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "r < 0."
      ]
     ]
    ],
    [
-    "Suite géométrique",
-    "Une suite géométrique a une raison q constante : uₙ₊₁ = q uₙ et uₙ = u₀ qⁿ. Pour u₀ = 2 et q = 3, u₃ = 54. Si |q| < 1, la suite tend vers 0.",
+    "Les suites géométriques",
+    "## Définition\n$u_{n+1} = q\\,u_n$ ; $u_n = u_0 q^n$.\n## Somme\n$u_0 + \\dots + u_n = u_0\\frac{1 - q^{n+1}}{1 - q}$.\n## Exemple\n$u_0 = 1$, $q = 2$ : $u_5 = 32$ ; somme de 6 termes $= 63$.",
     [
      [
-      "u₀ = 2, q = 3 : u₃ =",
+      "u₀ = 1, q = 2. u₅ =",
       [
-       "54",
-       "18",
-       "11"
+       "32",
+       "10",
+       "25"
       ],
       0,
-      "⁦2 × 27⁩."
+      "2⁵."
      ],
      [
-      "Si 0 < q < 1, la suite :",
+      "1 + 2 + 4 + 8 + 16 + 32 =",
       [
-       "décroît vers 0",
-       "croît vers l'infini",
-       "est constante"
+       "63",
+       "62",
+       "64"
       ],
       0,
-      "Limite."
+      "(1 − 64)/(1 − 2)."
+     ],
+     [
+      "q = 1/2 : la suite est :",
+      [
+       "décroissante (si u₀ > 0)",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "Termes divisés par 2."
+     ]
+    ]
+   ],
+   [
+    "Reconnaître une suite",
+    "## Méthode\n- Différence $u_{n+1} - u_n$ constante : arithmétique.\n- Quotient $\\frac{u_{n+1}}{u_n}$ constant : géométrique.\n## Exemple\n$u_n = 3n + 1$ est arithmétique de raison 3 ; $u_n = 2 \\times 3^n$ est géométrique de raison 3.",
+    [
+     [
+      "u_n = 3n + 1 est :",
+      [
+       "arithmétique de raison 3",
+       "géométrique de raison 3",
+       "constante"
+      ],
+      0,
+      "Différence 3."
+     ],
+     [
+      "u_n = 2 × 3ⁿ est :",
+      [
+       "géométrique de raison 3",
+       "arithmétique de raison 3",
+       "arithmétique de raison 2"
+      ],
+      0,
+      "Quotient 3."
+     ],
+     [
+      "Pour tester une suite géométrique on calcule :",
+      [
+       "le quotient de deux termes consécutifs",
+       "la différence",
+       "la somme"
+      ],
+      0,
+      "Quotient constant."
+     ]
+    ]
+   ],
+   [
+    "Problèmes",
+    "## Placement\nUn capital de 1000 D augmente de 5 % par an : suite géométrique de raison $1{,}05$ ; après 10 ans : $1000 \\times 1{,}05^{10} \\approx 1629$ D.\n## Loyer\nUn loyer augmente de 20 D par an : suite arithmétique.",
+    [
+     [
+      "Hausse de 5 % par an : raison :",
+      [
+       "1,05",
+       "0,05",
+       "5"
+      ],
+      0,
+      "Coefficient multiplicateur."
+     ],
+     [
+      "Hausse de 20 D par an : suite :",
+      [
+       "arithmétique",
+       "géométrique",
+       "constante"
+      ],
+      0,
+      "Ajout constant."
+     ],
+     [
+      "Capital 1000 D à 5 % pendant 1 an :",
+      [
+       "1050 D",
+       "1005 D",
+       "1500 D"
+      ],
+      0,
+      "1000 × 1,05."
      ]
     ]
    ]
@@ -123913,34 +127941,100 @@
   "lessons": [
    [
     "Exponentielle",
-    "La fonction exp est définie sur ℝ, strictement positive, croissante, avec exp(0) = 1. On a exp(a + b) = exp(a) × exp(b). Elle est sa propre dérivée.",
+    "## Propriétés\n$\\exp$ est définie sur $\\mathbb{R}$, strictement positive, égale à sa dérivée : $(e^x)' = e^x$.\n$e^{a + b} = e^a e^b$ ; $e^{-a} = \\frac{1}{e^a}$ ; $e^0 = 1$.\n## Limites\n$\\lim_{x \\to +\\infty} e^x = +\\infty$ ; $\\lim_{x \\to -\\infty} e^x = 0$.",
     [
      [
-      "exp(0) =",
+      "(eˣ)' =",
+      [
+       "eˣ",
+       "x eˣ⁻¹",
+       "1"
+      ],
+      0,
+      "Propriété fondamentale."
+     ],
+     [
+      "e⁰ =",
       [
        "1",
        "0",
        "e"
       ],
       0,
-      "Valeur."
+      "Convention."
      ],
      [
-      "exp(x) > 0 pour :",
+      "eˣ est toujours :",
       [
-       "tout x réel",
-       "x > 0 seulement",
-       "x < 0 seulement"
+       "strictement positive",
+       "négative",
+       "nulle"
       ],
       0,
-      "Signe."
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Équations et inéquations avec exp",
+    "## Rappels\n$e^x = e^y \\iff x = y$ ; $e^x < e^y \\iff x < y$.\n## Exemple\n$e^{2x} = e^{x + 3}$ donne $x = 3$.\n$e^x = 5$ donne $x = \\ln 5$.",
+    [
+     [
+      "e^(2x) = e^(x + 3) ⇒",
+      [
+       "x = 3",
+       "x = 1",
+       "x = 0"
+      ],
+      0,
+      "2x = x + 3."
+     ],
+     [
+      "eˣ = 5 ⇒",
+      [
+       "x = ln 5",
+       "x = 5",
+       "x = e⁵"
+      ],
+      0,
+      "Définition de ln."
+     ],
+     [
+      "eˣ > 1 ⇔",
+      [
+       "x > 0",
+       "x < 0",
+       "x > 1"
+      ],
+      0,
+      "e⁰ = 1."
      ]
     ]
    ],
    [
     "Logarithme népérien",
-    "ln est la fonction réciproque de exp, définie sur ]0 ; +∞[. ln(1) = 0 ; ln(a b) = ln a + ln b ; ln(a/b) = ln a − ln b. Pour résoudre eˣ = 5, x = ln 5.",
+    "## Définition\n$\\ln$ est la fonction réciproque de $\\exp$ : $\\ln(e^x) = x$ et $e^{\\ln x} = x$ pour $x > 0$.\n## Propriétés\n$\\ln(ab) = \\ln a + \\ln b$ ; $\\ln\\frac{a}{b} = \\ln a - \\ln b$ ; $\\ln a^n = n\\ln a$.\n## Valeurs\n$\\ln 1 = 0$ ; $\\ln e = 1$.",
     [
+     [
+      "ln(ab) =",
+      [
+       "ln a + ln b",
+       "ln a × ln b",
+       "ln a − ln b"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "ln e =",
+      [
+       "1",
+       "0",
+       "e"
+      ],
+      0,
+      "Réciproque."
+     ],
      [
       "ln(1) =",
       [
@@ -123949,14 +128043,40 @@
        "e"
       ],
       0,
-      "Valeur."
+      "e⁰ = 1."
+     ]
+    ]
+   ],
+   [
+    "Étude de ln",
+    "## Propriétés\n$\\ln$ est définie sur $]0 ; +\\infty[$, croissante, de dérivée $\\frac{1}{x}$.\n## Limites\n$\\lim_{x \\to +\\infty} \\ln x = +\\infty$ ; $\\lim_{x \\to 0^+} \\ln x = -\\infty$ ; $\\lim \\frac{\\ln x}{x} = 0$.\n## Équation\n$\\ln x = 2 \\iff x = e^2$.",
+    [
+     [
+      "Domaine de ln :",
+      [
+       "]0 ; +∞[",
+       "ℝ",
+       "[0 ; +∞["
+      ],
+      0,
+      "Positifs stricts."
      ],
      [
-      "eˣ = 5 donne :",
+      "(ln x)' =",
       [
-       "x = ln 5",
-       "x = 5 e",
-       "x = 5"
+       "1/x",
+       "x",
+       "ln x"
+      ],
+      0,
+      "Propriété."
+     ],
+     [
+      "ln x = 2 ⇒",
+      [
+       "x = e²",
+       "x = 2e",
+       "x = ln 2"
       ],
       0,
       "Réciproque."
@@ -126828,54 +130948,146 @@
   "d": "Modéliser une croissance ou une décroissance.",
   "lessons": [
    [
-    "Croissance exponentielle",
-    "Une grandeur qui augmente de p % par période suit une suite géométrique de raison 1 + p/100. Un capital de 1 000 D à 5 % par an vaut 1 000 × 1,05ⁿ après n ans : après 2 ans, 1 102,50 D.",
+    "Équation y' = ay",
+    "## Solutions\nLes solutions de $y' = ay$ sont les fonctions $y(x) = Ce^{ax}$, $C \\in \\mathbb{R}$.\n## Condition initiale\nSi $y(0) = y_0$, alors $C = y_0$ et la solution est unique.\n## Exemple\n$y' = 2y$, $y(0) = 3$ : $y = 3e^{2x}$.",
     [
      [
-      "1 000 × 1,05² =",
+      "y' = 2y, y(0) = 3 : y =",
       [
-       "1 102,5",
-       "1 100",
-       "1 050"
+       "3e^(2x)",
+       "2e^(3x)",
+       "3e^x"
       ],
       0,
-      "⁦1000 × 1,1025⁩."
+      "C e^(ax) avec C = 3."
      ],
      [
-      "La raison d'une hausse de 5 % :",
+      "Solutions de y' = ay :",
       [
-       "1,05",
-       "0,95",
-       "5"
+       "C e^(ax)",
+       "C + ax",
+       "a e^x"
       ],
       0,
-      "⁦1 + 0,05⁩."
+      "Théorème."
+     ],
+     [
+      "La condition initiale détermine :",
+      [
+       "la constante C",
+       "le paramètre a",
+       "la dérivée"
+      ],
+      0,
+      "y(0) = C."
      ]
     ]
    ],
    [
-    "Décroissance",
-    "Une baisse de p % par période multiplie par 1 − p/100. Une demi-vie T signifie N(t) = N₀ × (1/2)^(t/T). Après deux demi-vies, il reste un quart.",
+    "Équation y' = ay + b",
+    "## Solutions\nPour $a \\neq 0$, les solutions de $y' = ay + b$ sont $y(x) = Ce^{ax} - \\frac{b}{a}$.\n## Exemple\n$y' = 2y + 4$, $y(0) = 1$ : $y = Ce^{2x} - 2$ avec $C - 2 = 1$ donc $C = 3$ et $y = 3e^{2x} - 2$.",
     [
      [
-      "Baisse de 10 % : raison =",
+      "y' = 2y + 4. Solution constante :",
       [
-       "0,9",
-       "1,1",
-       "10"
+       "−2",
+       "2",
+       "4"
       ],
       0,
-      "⁦1 − 0,1⁩."
+      "0 = 2y + 4."
      ],
      [
-      "Après deux demi-vies il reste :",
+      "y' = 2y + 4, y(0) = 1. C =",
       [
-       "un quart",
-       "la moitié",
-       "tout"
+       "3",
+       "1",
+       "−2"
       ],
       0,
-      "⁦½ × ½⁩."
+      "C − 2 = 1."
+     ],
+     [
+      "Solution générale de y' = ay + b (a ≠ 0) :",
+      [
+       "C e^(ax) − b/a",
+       "C e^(ax) + b",
+       "C e^(ax) + a/b"
+      ],
+      0,
+      "Solution constante −b/a."
+     ]
+    ]
+   ],
+   [
+    "Modélisation : croissance exponentielle",
+    "## Principe\nQuand la vitesse de variation est proportionnelle à la quantité, $y' = ky$ et $y = y_0 e^{kt}$.\n## Exemple\nUne population de 1000 individus avec $k = 0{,}05$ par an : $y(t) = 1000e^{0{,}05t}$ ; après 10 ans, $\\approx 1649$.",
+    [
+     [
+      "y' = ky donne y(t) =",
+      [
+       "y₀ e^(kt)",
+       "y₀ + kt",
+       "y₀ k t"
+      ],
+      0,
+      "Modèle exponentiel."
+     ],
+     [
+      "k > 0 : le phénomène est en :",
+      [
+       "croissance",
+       "décroissance",
+       "stabilité"
+      ],
+      0,
+      "Exponentielle croissante."
+     ],
+     [
+      "k < 0 : le phénomène est en :",
+      [
+       "décroissance",
+       "croissance",
+       "oscillation"
+      ],
+      0,
+      "Exponentielle décroissante."
+     ]
+    ]
+   ],
+   [
+    "Décroissance radioactive et refroidissement",
+    "## Désintégration\n$N(t) = N_0 e^{-\\lambda t}$ ; la demi-vie $T$ vérifie $e^{-\\lambda T} = \\frac{1}{2}$ soit $T = \\frac{\\ln 2}{\\lambda}$.\n## Refroidissement\nLa température $\\theta$ vérifie $\\theta' = -k(\\theta - \\theta_{ext})$.",
+    [
+     [
+      "Demi-vie T =",
+      [
+       "ln 2 / λ",
+       "λ ln 2",
+       "1/λ"
+      ],
+      0,
+      "e^(−λT) = 1/2."
+     ],
+     [
+      "N(t) = N₀ e^(−λt) est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "λ > 0."
+     ],
+     [
+      "θ' = −k(θ − θext) tend vers :",
+      [
+       "la température extérieure",
+       "zéro",
+       "l'infini"
+      ],
+      0,
+      "Équilibre."
      ]
     ]
    ]
@@ -129926,54 +134138,146 @@
   "d": "Calculer des limites et étudier la continuité.",
   "lessons": [
    [
-    "Calcul de limites",
-    "On calcule des limites par opérations : lim (x² + 1) en +∞ vaut +∞ ; lim 1/x en +∞ vaut 0 ; lim (3x + 2) quand x tend vers 1 vaut 5. Les formes indéterminées demandent de factoriser ou de simplifier.",
+    "Limites usuelles",
+    "## En l'infini\n$\\lim_{x \\to +\\infty} x^n = +\\infty$ ; $\\lim_{x \\to +\\infty} \\frac{1}{x} = 0$ ; $\\lim_{x \\to +\\infty} \\sqrt{x} = +\\infty$.\n## En 0\n$\\lim_{x \\to 0^+} \\frac{1}{x} = +\\infty$ et $\\lim_{x \\to 0^-} \\frac{1}{x} = -\\infty$.",
     [
      [
-      "lim (3x + 2), x → 1 :",
-      [
-       "5",
-       "3",
-       "2"
-      ],
-      0,
-      "⁦3 + 2⁩."
-     ],
-     [
-      "lim 1/x, x → +∞ :",
+      "lim 1/x quand x → +∞ :",
       [
        "0",
-       "1",
+       "+∞",
+       "1"
+      ],
+      0,
+      "Le quotient s'annule."
+     ],
+     [
+      "lim x² quand x → −∞ :",
+      [
+       "+∞",
+       "−∞",
+       "0"
+      ],
+      0,
+      "Carré positif."
+     ],
+     [
+      "lim 1/x quand x → 0⁺ :",
+      [
+       "+∞",
+       "−∞",
+       "0"
+      ],
+      0,
+      "Dénominateur positif proche de 0."
+     ]
+    ]
+   ],
+   [
+    "Calcul de limites",
+    "## Polynôme\nEn l'infini la limite est celle du terme de plus haut degré : $\\lim_{x \\to +\\infty}(3x^2 - 5x) = +\\infty$.\n## Fraction rationnelle\nRapport des termes de plus haut degré : $\\lim \\frac{2x^2 + 1}{x^2 - 3} = 2$.\n## Forme indéterminée\n$\\frac{x^2 - 1}{x - 1}$ en 1 : on simplifie en $x + 1$, la limite est 2.",
+    [
+     [
+      "lim (2x² + 1)/(x² − 3) en +∞ :",
+      [
+       "2",
+       "0",
        "+∞"
       ],
       0,
-      "Limite usuelle."
+      "Termes de plus haut degré."
+     ],
+     [
+      "lim (x² − 1)/(x − 1) en 1 :",
+      [
+       "2",
+       "0",
+       "1"
+      ],
+      0,
+      "x + 1 → 2."
+     ],
+     [
+      "lim (3x² − 5x) en +∞ :",
+      [
+       "+∞",
+       "−∞",
+       "3"
+      ],
+      0,
+      "Terme dominant."
      ]
     ]
    ],
    [
     "Continuité",
-    "Une fonction est continue en a si lim f(x) = f(a) quand x tend vers a. Les polynômes, exp et sin sont continues sur ℝ. Théorème des valeurs intermédiaires : si f est continue sur [a ; b] et k est entre f(a) et f(b), l'équation f(x) = k a au moins une solution.",
+    "## Définition\n$f$ est continue en $a$ si $\\lim_{x \\to a} f(x) = f(a)$.\n## Théorème\nLes fonctions polynômes, rationnelles (sur leur domaine), racine carrée, sinus et cosinus sont continues.\n## Graphiquement\nLa courbe se trace sans lever le crayon.",
     [
+     [
+      "f continue en a ⇔",
+      [
+       "lim f(x) = f(a)",
+       "f(a) = 0",
+       "f'(a) = 0"
+      ],
+      0,
+      "Définition."
+     ],
      [
       "Un polynôme est :",
       [
        "continu sur ℝ",
-       "discontinu en 0",
-       "non défini"
+       "continu seulement sur ℝ⁺",
+       "jamais continu"
       ],
       0,
       "Propriété."
      ],
      [
-      "Le TVI assure :",
+      "1/x est continue sur :",
       [
-       "l'existence d'une solution",
-       "l'unicité toujours",
-       "aucune solution"
+       "ℝ*",
+       "ℝ",
+       "[0 ; +∞["
       ],
       0,
-      "Théorème."
+      "Domaine de définition."
+     ]
+    ]
+   ],
+   [
+    "Théorème des valeurs intermédiaires",
+    "## Énoncé\nSi $f$ est continue sur $[a ; b]$ et $k$ est compris entre $f(a)$ et $f(b)$, alors l'équation $f(x) = k$ admet au moins une solution dans $[a ; b]$.\n## Exemple\n$f(x) = x^3 + x - 1$ : $f(0) = -1 < 0$ et $f(1) = 1 > 0$, donc $f(x) = 0$ a une solution dans $]0 ; 1[$.",
+    [
+     [
+      "f(0) = −1, f(1) = 1, f continue : f s'annule :",
+      [
+       "au moins une fois dans ]0 ; 1[",
+       "jamais",
+       "exactement deux fois"
+      ],
+      0,
+      "TVI."
+     ],
+     [
+      "Le TVI exige que f soit :",
+      [
+       "continue",
+       "dérivable seulement",
+       "croissante"
+      ],
+      0,
+      "Hypothèse."
+     ],
+     [
+      "Si f est strictement monotone, la solution est :",
+      [
+       "unique",
+       "double",
+       "inexistante"
+      ],
+      0,
+      "Bijection."
      ]
     ]
    ]
@@ -130836,25 +135140,35 @@
   "d": "Calculer des intégrales et des aires.",
   "lessons": [
    [
-    "Primitives usuelles",
-    "Primitives : x ↦ xⁿ donne xⁿ⁺¹/(n + 1) ; eˣ donne eˣ ; 1/x donne ln x. L'intégrale de 1 à 2 de 3x² dx = 2³ − 1³ = 7. La linéarité permet de découper les sommes.",
+    "Primitives",
+    "## Définition\n$F$ est une primitive de $f$ si $F' = f$. Deux primitives diffèrent d'une constante.\n## Exemples\nPrimitive de $x^2$ : $\\frac{x^3}{3}$ ; de $e^x$ : $e^x$ ; de $\\frac{1}{x}$ : $\\ln x$ ($x > 0$).",
     [
      [
-      "∫ de 0 à 2 de x dx =",
+      "Primitive de 3x² :",
       [
-       "2",
-       "4",
-       "1"
+       "x³",
+       "6x",
+       "x²"
       ],
       0,
-      "⁦2² ÷ 2⁩."
+      "(x³)' = 3x²."
      ],
      [
-      "Une primitive de eˣ est :",
+      "Primitive de 1/x (x > 0) :",
       [
-       "eˣ",
-       "x eˣ",
-       "1"
+       "ln x",
+       "x",
+       "1/x²"
+      ],
+      0,
+      "Dérivée de ln."
+     ],
+     [
+      "Deux primitives de f diffèrent :",
+      [
+       "d'une constante",
+       "d'un facteur",
+       "de f"
       ],
       0,
       "Propriété."
@@ -130862,28 +135176,110 @@
     ]
    ],
    [
-    "Aire entre deux courbes",
-    "L'aire entre deux courbes f ≥ g sur [a ; b] vaut l'intégrale de (f − g). Pour f(x) = x et g(x) = x² sur [0 ; 1] : ∫ (x − x²) dx = 1/2 − 1/3 = 1/6.",
+    "Intégrale et propriétés",
+    "## Définition\n$\\int_a^b f(x)\\,dx = F(b) - F(a)$.\n## Propriétés\nLinéarité ; Chasles ; $\\int_a^b f = -\\int_b^a f$ ; si $f \\ge 0$ alors $\\int_a^b f \\ge 0$.\n## Exemple\n$\\int_1^e \\frac{1}{x}\\,dx = \\ln e - \\ln 1 = 1$.",
     [
      [
-      "∫ de 0 à 1 de (x − x²) dx =",
+      "∫₁ᵉ (1/x) dx =",
+      [
+       "1",
+       "0",
+       "e"
+      ],
+      0,
+      "ln e − ln 1."
+     ],
+     [
+      "∫₀¹ eˣ dx =",
+      [
+       "e − 1",
+       "e",
+       "1"
+      ],
+      0,
+      "[eˣ] de 0 à 1."
+     ],
+     [
+      "∫ᵇₐ f = :",
+      [
+       "−∫ₐᵇ f",
+       "∫ₐᵇ f",
+       "0"
+      ],
+      0,
+      "Bornes échangées."
+     ]
+    ]
+   ],
+   [
+    "Aires",
+    "## Aire sous une courbe\nSi $f \\ge 0$, l'aire sous $\\mathcal{C}_f$ entre $a$ et $b$ vaut $\\int_a^b f$.\n## Aire entre deux courbes\nSi $f \\ge g$ : $A = \\int_a^b (f - g)$.\n## Exemple\nEntre $y = x$ et $y = x^2$ sur $[0 ; 1]$ : $\\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$.",
+    [
+     [
+      "Aire entre y = x et y = x² sur [0 ; 1] :",
       [
        "1/6",
        "1/2",
        "1/3"
       ],
       0,
-      "⁦1/2 − 1/3⁩."
+      "1/2 − 1/3."
      ],
      [
-      "Pour l'aire entre deux courbes on intègre :",
+      "Aire entre deux courbes (f ≥ g) :",
       [
-       "la différence",
-       "la somme",
-       "le produit"
+       "∫(f − g)",
+       "∫(f + g)",
+       "∫f × ∫g"
       ],
       0,
-      "Principe."
+      "Différence."
+     ],
+     [
+      "Les aires se mesurent en :",
+      [
+       "unités d'aire",
+       "unités de longueur",
+       "degrés"
+      ],
+      0,
+      "Unité du repère."
+     ]
+    ]
+   ],
+   [
+    "Intégration par parties",
+    "## Formule\n$\\int_a^b u(x)v'(x)\\,dx = [u v]_a^b - \\int_a^b u'(x)v(x)\\,dx$.\n## Exemple\n$\\int_0^1 xe^x\\,dx$ : $u = x$, $v' = e^x$. Résultat : $[xe^x]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$.",
+    [
+     [
+      "∫₀¹ x eˣ dx =",
+      [
+       "1",
+       "e",
+       "e − 1"
+      ],
+      0,
+      "e − (e − 1)."
+     ],
+     [
+      "Dans ∫ x eˣ dx on choisit u =",
+      [
+       "x",
+       "eˣ",
+       "1"
+      ],
+      0,
+      "u' = 1 simplifie."
+     ],
+     [
+      "L'IPP transforme ∫uv' en :",
+      [
+       "[uv] − ∫u'v",
+       "[uv] + ∫u'v",
+       "∫u × ∫v'"
+      ],
+      0,
+      "Formule."
      ]
     ]
    ]
