@@ -65,3 +65,61 @@ describe('online lesson links', () => {
     expect(wrapper.find('[data-test="meeting-form"]').exists()).toBe(false)
   })
 })
+
+describe('automatic video room', () => {
+  it('shows the teacher the generated link to copy, open or renew', async () => {
+    const written: string[] = []
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (text: string) => void written.push(text) }, configurable: true })
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /bookings': [lesson({ meeting_url: 'https://meet.jit.si/EduNova-abc123' })],
+      'POST /teacher/slots/sl1/meeting/generate': { id: 'sl1' },
+    })
+    const { wrapper } = await visit('/bookings')
+
+    const box = wrapper.get('[data-test="meeting-link"]')
+    expect((box.get('[data-test="meeting-url"]').element as HTMLInputElement).value).toBe('https://meet.jit.si/EduNova-abc123')
+    await box.get('[data-test="copy-link"]').trigger('click')
+    await settle()
+    expect(written).toEqual(['https://meet.jit.si/EduNova-abc123'])
+    expect(box.text()).toContain('Link copied')
+
+    await box.get('[data-test="renew-link"]').trigger('click')
+    await settle()
+    expect(calls.some((call) => call.key === 'POST /teacher/slots/sl1/meeting/generate')).toBe(true)
+  })
+
+  it('shows the link on the availability page for online slots only', async () => {
+    const slot = { remaining: 1, capacity: 1, starts_at: new Date(Date.now() + 30 * hour).toISOString(), ends_at: new Date(Date.now() + 31 * hour).toISOString() }
+    fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /teacher/slots': [
+        { id: 'a', mode: 'online', meeting_url: 'https://meet.jit.si/EduNova-a', ...slot },
+        { id: 'b', mode: 'in_person', meeting_url: null, ...slot },
+      ],
+    })
+    const { wrapper } = await visit('/teacher/slots')
+
+    expect(wrapper.findAll('[data-test="meeting-link"]')).toHaveLength(1)
+  })
+
+  it('does not show the teacher link box to a student', async () => {
+    fakeApi({ 'GET /auth/me': session('student', { birth_date: '2000-01-01' }), 'GET /bookings': [lesson({ meeting_url: 'https://meet.jit.si/EduNova-abc123' })] })
+    const { wrapper } = await visit('/bookings')
+
+    expect(wrapper.find('[data-test="meeting-link"]').exists()).toBe(false)
+    expect(wrapper.find('[data-test="join-meeting"]').exists()).toBe(true)
+  })
+})
+
+describe('slot without a room', () => {
+  it('lets the teacher create one', async () => {
+    const calls = fakeApi({ 'GET /auth/me': session('teacher'), 'GET /bookings': [lesson()], 'POST /teacher/slots/sl1/meeting/generate': { id: 'sl1' } })
+    const { wrapper } = await visit('/bookings')
+
+    await wrapper.get('[data-test="create-link"]').trigger('click')
+    await settle()
+
+    expect(calls.some((call) => call.key === 'POST /teacher/slots/sl1/meeting/generate')).toBe(true)
+  })
+})

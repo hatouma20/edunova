@@ -15,6 +15,9 @@ class Settings(BaseSettings):
     # Toujours vrai en production (HTTPS) ; le développement en HTTP le désactive.
     cookie_secure: bool = True
     session_ttl_hours: int = 72
+    # Salles de visio créées automatiquement pour les séances en ligne (Jitsi). Une instance
+    # hébergée par vos soins se règle ici : MEETING_BASE_URL=https://visio.exemple.tn
+    meeting_base_url: str = "https://meet.jit.si"
     # En dessous de cet âge, le compte est créé par un parent.
     adult_age: int = 18
     login_max_attempts: int = 5

@@ -79,6 +79,7 @@ export interface Slot {
   capacity: number
   remaining: number
   mode: string
+  meeting_url?: string | null
 }
 
 export interface SessionRequest {

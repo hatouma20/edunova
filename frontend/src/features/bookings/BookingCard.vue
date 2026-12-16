@@ -5,6 +5,7 @@ import { api } from '../../api/client'
 import type { Booking, Slot } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import MeetingLink from './MeetingLink.vue'
 import { useAction, useFormat } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
 
@@ -65,9 +66,10 @@ async function showSlots() {
         <AppIcon name="play" class="size-4" />{{ t('bookings.watchRecording') }}
       </a>
     </div>
+    <MeetingLink v-if="isTeacher && online && !finished" :url="booking.meeting_url" :slot-id="booking.slot_id" renewable @changed="emit('changed')" />
     <form v-if="isTeacher && online" class="flex flex-col gap-2 rounded-xl bg-slate-50 p-3" data-test="meeting-form" @submit.prevent="saveLinks">
       <label v-if="!finished" class="field">
-        {{ t('bookings.meetingLink') }}
+        {{ t('bookings.otherTool') }}
         <input v-model="links.meeting" type="url" pattern="https://.*" maxlength="300" class="input" placeholder="https://" dir="ltr" />
       </label>
       <label v-if="started" class="field">
