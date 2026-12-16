@@ -38,12 +38,18 @@ const common = [
 ]
 const admin = [
   ['/dashboard', 'dashboard'],
-  ['/library', 'library'],
-  ['/admin/profiles', 'reviewProfiles'],
   ['/admin/users', 'users'],
+  ['/admin/users?role=teacher', 'tutors'],
+  ['/admin/users?role=student', 'students'],
+  ['/courses', 'content'],
+  ['/library', 'library'],
+  ['/bookings', 'meetings'],
+  ['/games', 'gamesAi'],
+  ['/admin/audit', 'activities'],
+  ['/admin/profiles', 'reviewProfiles'],
   ['/admin/reports', 'reports'],
-  ['/admin/audit', 'audit'],
-  ...common,
+  ['/account', 'settings'],
+  ['/help', 'support'],
 ]
 const menus: Record<Role, string[][]> = {
   teacher: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
@@ -72,6 +78,21 @@ const ICONS: Record<string, IconName> = {
   users: 'family',
   reports: 'flag',
   audit: 'list',
+  tutors: 'teacher',
+  students: 'family',
+  content: 'book',
+  settings: 'cog',
+  support: 'support',
+  meetings: 'calendar',
+  activities: 'list',
+  gamesAi: 'gamepad',
+}
+/** Entrée active du menu : le chemin, et le filtre `role` quand l'entrée en porte un (Enseignants, Élèves). */
+function isCurrent(to: string) {
+  const [path, search] = to.split('?')
+  if (route.path !== path && !route.path.startsWith(`${path}/`)) return false
+  const wanted = new URLSearchParams(search ?? '').get('role')
+  return wanted ? route.query.role === wanted : !(path === '/admin/users' && route.query.role)
 }
 const links = computed(() =>
   auth.user
@@ -158,7 +179,9 @@ async function logout() {
             <RouterLink
               :to="to!"
               class="group flex min-h-11 items-center gap-3 rounded-xl px-3 text-[0.9rem] font-medium text-white/90 transition hover:bg-white/10"
-              active-class="bg-gradient-to-r! from-[#2f6bff]! to-[#1f4fe0]! text-white! shadow-[0_0_22px_rgba(59,130,246,0.55)] ring-1 ring-white/25"
+              active-class=""
+              exact-active-class=""
+              :class="isCurrent(to!) ? 'bg-gradient-to-r from-[#2f6bff] to-[#1f4fe0] text-white shadow-[0_0_22px_rgba(59,130,246,0.55)] ring-1 ring-white/25' : ''"
             >
               <AppIcon :name="ICONS[key!] ?? 'arrow'" class="size-5 shrink-0" />
               <span class="min-w-0 flex-1 truncate">{{ t(`nav.${key}`) }}</span>

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { User } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
@@ -12,7 +13,8 @@ import { useAuthStore } from '../../stores/auth'
 
 const { t } = useI18n()
 const page = ref(1)
-const role = ref('')
+const initial = String(useRoute().query.role ?? '')
+const role = ref(['student', 'parent', 'teacher', 'admin', 'super_admin'].includes(initial) ? initial : '')
 const query = ref('')
 const search = ref('')
 const roles = ['', 'student', 'parent', 'teacher', 'admin', 'super_admin']

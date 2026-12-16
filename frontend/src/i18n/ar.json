@@ -30,7 +30,13 @@
     "home": "الرئيسية",
     "tutors": "الأساتذة",
     "gamesAi": "ألعاب وذكاء",
-    "about": "من نحن"
+    "about": "من نحن",
+    "students": "التلاميذ",
+    "content": "الدورات والمحتوى",
+    "settings": "الإعدادات",
+    "support": "الدعم",
+    "meetings": "الاجتماعات",
+    "activities": "النشاط"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -753,6 +759,11 @@
       "pupils": "{n} تلميذ | {n} تلاميذ",
       "lessonsCount": "{n} حصة | {n} حصص",
       "bubble": "منصة تعليمية مبتكرة وآمنة",
+      "hello": "مرحبًا {name}",
+      "growth": "نمو المنصة",
+      "overview": "نظرة عامة على منصة إدواونوفا",
+      "days": "14 يومًا",
+      "more": "عرض المزيد",
       "newAccounts": "حسابات جديدة",
       "quickProfiles": "قبول معلّم",
       "quickPublish": "نشر دورة",
