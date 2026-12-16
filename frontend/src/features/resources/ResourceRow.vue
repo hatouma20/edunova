@@ -20,6 +20,6 @@ const TONES: Record<string, string> = { document: 'bg-rose-100 text-rose-800', b
       <p class="muted truncate">{{ t(`resources.kind${item.kind === 'video' ? 'Video' : item.kind === 'book' ? 'Book' : 'Document'}`) }}<template v-if="item.size"> · {{ formatKilobytes(item.size, locale) }}</template></p>
     </div>
     <a v-if="item.kind === 'video'" :href="item.url!" target="_blank" rel="noopener noreferrer" class="grid size-9 shrink-0 place-items-center rounded-lg text-brand-700 hover:bg-brand-50" :aria-label="t('resources.watch')"><AppIcon name="play" class="size-5" /></a>
-    <a v-else :href="`/api/v1/resources/${item.id}/file`" download class="grid size-9 shrink-0 place-items-center rounded-lg text-brand-700 hover:bg-brand-50" :aria-label="t('resources.download')"><AppIcon name="download" class="size-5" /></a>
+    <a v-else :href="`/api/v1/resources/${item.id}/file?view=true`" target="_blank" rel="noopener" class="grid size-9 shrink-0 place-items-center rounded-lg text-brand-700 hover:bg-brand-50" :aria-label="t('resources.read')"><AppIcon name="book" class="size-5" /></a>
   </div>
 </template>

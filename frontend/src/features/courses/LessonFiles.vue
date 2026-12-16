@@ -42,8 +42,11 @@ async function remove(id: string) {
     <h2 class="font-semibold">{{ t('courses.files') }}</h2>
     <ul v-if="list.length" class="flex flex-col gap-2">
       <li v-for="file in list" :key="file.id" class="card flex flex-wrap items-center justify-between gap-2">
-        <a :href="`/api/v1/attachments/${file.id}`" download class="break-all text-brand-700 underline" dir="auto">{{ file.filename }}</a>
-        <span class="text-sm text-slate-500">{{ formatKilobytes(file.size, locale) }}</span>
+        <a :href="`/api/v1/attachments/${file.id}?view=true`" target="_blank" rel="noopener" class="break-all text-brand-700 underline" dir="auto">{{ file.filename }}</a>
+        <span class="flex items-center gap-3 text-sm text-slate-500">
+          {{ formatKilobytes(file.size, locale) }}
+          <a :href="`/api/v1/attachments/${file.id}`" download class="text-brand-700 underline">{{ t('resources.download') }}</a>
+        </span>
         <button v-if="uploadTo" type="button" data-test="remove-file" class="btn-light" :disabled="action.busy.value" @click="remove(file.id)">
           {{ t('courses.delete') }}
         </button>

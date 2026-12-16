@@ -6,13 +6,13 @@ Tout compte connecté peut lire. Un élève qui a choisi sa classe ne voit que c
 import uuid
 from datetime import datetime
 from typing import Annotated, Literal
-from urllib.parse import quote
 
 from fastapi import APIRouter, Depends, Query, Request, Response
 from pydantic import AfterValidator, BaseModel, HttpUrl, StringConstraints
 from sqlalchemy import ColumnElement, func, or_, select
 
 from app.core.errors import ApiError
+from app.core.pdf import pdf_response
 from app.modules.catalog.data import CODES
 from app.modules.courses.attachments import safe_filename
 from app.modules.resources.models import Resource
@@ -274,22 +274,11 @@ def visible(db: Db, user: User, resource_id: uuid.UUID) -> tuple[Resource, User]
 
 
 @router.get("/resources/{resource_id}/file", response_class=Response)
-def download(resource_id: uuid.UUID, user: CurrentUser, db: Db) -> Response:
+def download(resource_id: uuid.UUID, user: CurrentUser, db: Db, view: bool = False) -> Response:
     resource, _ = visible(db, user, resource_id)
     if resource.kind == "video" or resource.data is None:
         raise NOT_FOUND
-    name = resource.filename or "document.pdf"
-    return Response(
-        resource.data,
-        media_type="application/pdf",
-        headers={
-            "Content-Disposition": (
-                f"attachment; filename=\"document.pdf\"; filename*=UTF-8''{quote(name, safe='')}"
-            ),
-            "Cache-Control": "private, no-store",
-            "X-Content-Type-Options": "nosniff",
-        },
-    )
+    return pdf_response(resource.data, resource.filename or "document.pdf", view=view)
 
 
 @router.delete("/resources/{resource_id}", status_code=204)

@@ -119,6 +119,11 @@ def test_a_pdf_is_downloaded_only_by_those_who_may_see_it(
     reply = right.get(url)
     assert reply.status_code == 200 and reply.content == PDF
     assert reply.headers["content-type"] == "application/pdf"
+    assert reply.headers["content-disposition"].startswith("attachment")
+    # Pour la lecture dans le navigateur, le même fichier est servi « inline ».
+    assert (
+        right.get(url, params={"view": "true"}).headers["content-disposition"].startswith("inline")
+    )
     wrong = student_with_level(signup, "b9", "autre@example.com")
     assert wrong.get(url).status_code == 404
     assert TestClient(right.app).get(url).status_code == 401
