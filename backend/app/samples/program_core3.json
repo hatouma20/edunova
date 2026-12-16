@@ -109964,178 +109964,581 @@
   "d": "Calculer des longueurs avec des droites parallèles.",
   "lessons": [
    [
-    "Énoncé du théorème",
-    "## Hypothèses\nDans un triangle $ABC$, $M$ est sur $[AB]$ et $N$ sur $[AC]$. Si $(MN) \\parallel (BC)$ alors :\n$$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$$\n## Remarque\nLes longueurs correspondantes se trouvent « au même endroit » dans les rapports.",
+    "Rappels : proportionnalité et droites parallèles",
+    "## Pourquoi ce rappel ?\nLe théorème de Thalès repose sur deux idées que tu connais déjà : la **proportionnalité** et le **parallélisme**. Avant de l'utiliser, on vérifie qu'on les maîtrise bien.\n\n## La proportionnalité\nDeux séries de nombres sont **proportionnelles** quand on passe de l'une à l'autre en multipliant toujours par le même nombre, appelé **coefficient de proportionnalité**.\n\n| Longueur sur la carte (cm) | 2 | 5 | 8 |\n| Distance réelle (km) | 10 | 25 | 40 |\n\nIci le coefficient est $5$ : $2 \\times 5 = 10$, $5 \\times 5 = 25$, $8 \\times 5 = 40$.\n\n## Le produit en croix\nDeux fractions égales ont leurs **produits en croix** égaux :\n\n$$\\frac{a}{b} = \\frac{c}{d} \\iff a \\times d = b \\times c \\quad (b \\neq 0,\\ d \\neq 0)$$\n\n**Exemple.** Trouver $x$ dans $\\frac{x}{6} = \\frac{4}{8}$.\n- Produit en croix : $x \\times 8 = 6 \\times 4 = 24$.\n- Donc $x = \\frac{24}{8} = 3$.\n\n## Les droites parallèles et une sécante\nDeux droites sont **parallèles** si elles ne se coupent jamais. Une troisième droite, appelée **sécante**, les coupe et forme des angles remarquables.\n\n![Deux droites parallèles (d₁) et (d₂) coupées par une sécante (Δ)](fig:parallels?hl=3,7)\n\n- Les angles **correspondants** (par exemple $3$ et $7$ sur la figure) sont égaux.\n- Les angles **alternes-internes** (par exemple $3$ et $5$) sont égaux.\n\n## Un rapport de longueurs\nUn **rapport** est le quotient de deux longueurs exprimées dans la même unité. Si $AM = 4$ cm et $AB = 10$ cm, le rapport est $\\frac{AM}{AB} = \\frac{4}{10} = 0{,}4$.\n\n## À retenir\n- Produit en croix : $\\frac{a}{b} = \\frac{c}{d}$ équivaut à $a \\times d = b \\times c$.\n- Des angles correspondants (ou alternes-internes) formés par deux parallèles sont égaux.\n- Un rapport compare deux longueurs de même unité.",
     [
      [
-      "Pour utiliser Thalès, il faut :",
-      [
-       "deux droites parallèles",
-       "un angle droit",
-       "un cercle"
-      ],
-      0,
-      "(MN) // (BC)."
-     ],
-     [
-      "AM/AB = AN/AC = ...",
-      [
-       "MN/BC",
-       "BC/MN",
-       "AB/AN"
-      ],
-      0,
-      "Troisième rapport."
-     ],
-     [
-      "M et N sont placés :",
-      [
-       "sur deux côtés du triangle",
-       "n'importe où",
-       "sur un cercle"
-      ],
-      0,
-      "M sur [AB], N sur [AC]."
-     ]
-    ]
-   ],
-   [
-    "Calculer une longueur",
-    "## Exemple\n$(MN) \\parallel (BC)$, $AM = 2$, $AB = 6$, $AN = 3$. Alors $\\frac{2}{6} = \\frac{3}{AC}$ donc $AC = \\frac{3 \\times 6}{2} = 9$.\n## Autre exemple\n$AB = 10$, $AM = 4$, $BC = 15$ : $MN = \\frac{4 \\times 15}{10} = 6$.",
-    [
-     [
-      "AM = 3, AB = 9, AN = 2 : AC =",
-      [
-       "6",
-       "3",
-       "27"
-      ],
-      0,
-      "3/9 = 2/AC."
-     ],
-     [
-      "AM = 2, AB = 8, BC = 12 : MN =",
+      "Dans x/6 = 4/8, que vaut x ?",
       [
        "3",
-       "48",
+       "12",
+       "4"
+      ],
+      0,
+      "Produit en croix : x × 8 = 6 × 4 = 24, donc x = 24 ÷ 8 = 3."
+     ],
+     [
+      "Deux droites parallèles coupées par une sécante forment des angles correspondants :",
+      [
+       "égaux",
+       "supplémentaires",
+       "toujours droits"
+      ],
+      0,
+      "C'est la propriété des angles correspondants pour des droites parallèles."
+     ],
+     [
+      "Sur une carte, 2 cm représentent 10 km. Combien de km représentent 8 cm ?",
+      [
+       "40 km",
+       "16 km",
+       "80 km"
+      ],
+      0,
+      "Le coefficient est 10 ÷ 2 = 5, donc 8 × 5 = 40 km."
+     ],
+     [
+      "Le rapport de 4 cm à 10 cm vaut :",
+      [
+       "0,4",
+       "2,5",
        "6"
       ],
       0,
-      "2 × 12 ÷ 8."
-     ],
-     [
-      "Dans une configuration de Thalès, les rapports sont :",
-      [
-       "égaux",
-       "inverses",
-       "de somme 1"
-      ],
-      0,
-      "C'est la conclusion du théorème."
+      "4 ÷ 10 = 0,4. On divise toujours les deux longueurs dans le même ordre."
      ]
     ]
    ],
    [
-    "Réciproque de Thalès",
-    "## Énoncé\nSi les points $A, M, B$ et $A, N, C$ sont alignés **dans le même ordre** et si $\\frac{AM}{AB} = \\frac{AN}{AC}$, alors $(MN) \\parallel (BC)$.\n## Exemple\n$AM = 3$, $AB = 9$, $AN = 2$, $AC = 6$ : $\\frac{3}{9} = \\frac{2}{6} = \\frac{1}{3}$, donc les droites sont parallèles.\n## À retenir\nThalès démontre des égalités de rapports ; sa réciproque démontre un parallélisme.",
+    "Le théorème de Thalès",
+    "## Énoncé\nSoit $ABC$ un triangle. Soit $M$ un point de la droite $(AB)$ et $N$ un point de la droite $(AC)$.\n\n**Si** les droites $(MN)$ et $(BC)$ sont **parallèles**, **alors**\n\n$$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$$\n\n![Triangle ABC coupé par la droite (MN) parallèle à (BC)](fig:thales?p=A,B,C,M,N&am=4&mb=6&an=3&nc=4,5)\n\n## Comment lire cette égalité\nOn compare le **petit triangle** $AMN$ au **grand triangle** $ABC$. Dans chaque rapport :\n- au numérateur, on met une longueur du petit triangle ($AM$, $AN$, $MN$) ;\n- au dénominateur, la longueur correspondante du grand triangle ($AB$, $AC$, $BC$), dans le même ordre.\n\nLe sommet commun $A$ apparaît toujours dans les deux premiers rapports.\n\n## Exemple 1 : calculer une longueur\nSur la figure, $(MN) \\parallel (BC)$, $AM = 4$, $AB = 10$ et $AN = 6$. Calculer $AC$.\n\n1. Les droites $(MN)$ et $(BC)$ sont parallèles, donc d'après le théorème de Thalès : $\\frac{AM}{AB} = \\frac{AN}{AC}$.\n2. On remplace : $\\frac{4}{10} = \\frac{6}{AC}$.\n3. Produit en croix : $4 \\times AC = 10 \\times 6 = 60$.\n4. Donc $AC = \\frac{60}{4} = 15$.\n\nSi de plus $BC = 12$, on calcule $MN$ avec $\\frac{AM}{AB} = \\frac{MN}{BC}$ : $\\frac{4}{10} = \\frac{MN}{12}$, donc $MN = \\frac{4 \\times 12}{10} = 4{,}8$.\n\n## Exemple 2 : attention à $MB$ et $AB$\nOn donne $AM = 3$, $MB = 2$ et $AN = 4{,}5$. Calculer $AC$ et $NC$.\n\n- Attention : $MB$ n'est pas $AB$ ! On calcule d'abord $AB = AM + MB = 3 + 2 = 5$.\n- Thalès : $\\frac{AM}{AB} = \\frac{AN}{AC}$ donne $\\frac{3}{5} = \\frac{4{,}5}{AC}$, donc $AC = \\frac{5 \\times 4{,}5}{3} = 7{,}5$.\n- Enfin $NC = AC - AN = 7{,}5 - 4{,}5 = 3$.\n\n## Les erreurs à éviter\n- Mettre $MB$ ou $NC$ au dénominateur à la place de $AB$ ou $AC$.\n- Mélanger les triangles : le numérateur vient du petit triangle, le dénominateur du grand.\n- Appliquer Thalès sans avoir vérifié que les droites sont parallèles.\n\n## Rédaction type\n« Dans le triangle $ABC$, $M$ est un point de $(AB)$, $N$ est un point de $(AC)$ et les droites $(MN)$ et $(BC)$ sont parallèles. D'après le théorème de Thalès, on a $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$. » Ensuite on remplace par les valeurs et on calcule.",
     [
      [
-      "Pour démontrer un parallélisme on utilise :",
+      "Si (MN) // (BC), quel rapport est égal à AM/AB ?",
       [
-       "la réciproque de Thalès",
-       "Thalès",
-       "Pythagore"
+       "AN/AC",
+       "AN/NC",
+       "MB/AB"
       ],
       0,
-      "Réciproque."
+      "Dans Thalès, AM/AB = AN/AC = MN/BC : petit triangle sur grand triangle, dans le même ordre."
      ],
      [
-      "AM/AB = 1/3 et AN/AC = 1/2 : (MN) et (BC) sont :",
+      "(MN) // (BC), AM = 4, AB = 10, AN = 6. Que vaut AC ?",
       [
-       "non parallèles",
-       "parallèles",
-       "perpendiculaires"
+       "15",
+       "24",
+       "7,5"
       ],
       0,
-      "Rapports différents."
+      "4/10 = 6/AC, donc AC = 10 × 6 ÷ 4 = 15."
      ],
      [
-      "La réciproque demande des points :",
+      "AM = 3 et MB = 2, avec M entre A et B. Que vaut AB ?",
+      [
+       "5",
+       "1",
+       "6"
+      ],
+      0,
+      "AB = AM + MB = 3 + 2 = 5. MB n'est pas AB."
+     ],
+     [
+      "Avant d'appliquer le théorème de Thalès, il faut d'abord vérifier que :",
+      [
+       "les droites (MN) et (BC) sont parallèles",
+       "le triangle est rectangle",
+       "le triangle est isocèle"
+      ],
+      0,
+      "Le parallélisme est l'hypothèse indispensable du théorème."
+     ]
+    ]
+   ],
+   [
+    "La réciproque du théorème de Thalès",
+    "## Le problème\nLe théorème de Thalès **suppose** que les droites sont parallèles, puis donne des égalités de rapports. La **réciproque** fait le chemin inverse : à partir d'une égalité de rapports, on **démontre** que deux droites sont parallèles.\n\n## Énoncé de la réciproque\nSoit $ABC$ un triangle, $M$ un point de $(AB)$ et $N$ un point de $(AC)$.\n\n**Si** $\\frac{AM}{AB} = \\frac{AN}{AC}$ **et si** les points $A, M, B$ d'une part, $A, N, C$ d'autre part, sont alignés **dans le même ordre**, **alors** les droites $(MN)$ et $(BC)$ sont parallèles.\n\n![Deux rapports égaux montrent que (MN) est parallèle à (BC)](fig:thales?p=A,B,C,M,N&am=3&an=4,5&t=0.6)\n\n## Exemple 1 : les droites sont parallèles\nOn donne $AM = 3$, $AB = 5$, $AN = 4{,}5$, $AC = 7{,}5$, avec $M \\in [AB]$ et $N \\in [AC]$. Les droites $(MN)$ et $(BC)$ sont-elles parallèles ?\n\n1. On calcule séparément : $\\frac{AM}{AB} = \\frac{3}{5} = 0{,}6$ et $\\frac{AN}{AC} = \\frac{4{,}5}{7{,}5} = 0{,}6$.\n2. Les deux rapports sont égaux.\n3. Les points $A, M, B$ et $A, N, C$ sont alignés dans le même ordre.\n4. D'après la **réciproque** du théorème de Thalès, $(MN) \\parallel (BC)$.\n\n## Exemple 2 : les droites ne sont pas parallèles\nOn donne $AM = 2$, $AB = 6$, $AN = 3$, $AC = 10$. Les droites $(MN)$ et $(BC)$ sont-elles parallèles ?\n\n- $\\frac{AM}{AB} = \\frac{2}{6} = \\frac{1}{3}$ et $\\frac{AN}{AC} = \\frac{3}{10}$.\n- Produits en croix : $2 \\times 10 = 20$ et $6 \\times 3 = 18$. Ils sont différents, donc les rapports sont différents.\n- Si $(MN)$ était parallèle à $(BC)$, le théorème de Thalès donnerait des rapports égaux. Ce n'est pas le cas : $(MN)$ et $(BC)$ **ne sont pas parallèles**.\n\n## Méthode\n1. Calculer les deux rapports $\\frac{AM}{AB}$ et $\\frac{AN}{AC}$ (ou comparer les produits en croix).\n2. S'ils sont **égaux** et que l'ordre des points est le même : utiliser la réciproque, les droites sont parallèles.\n3. S'ils sont **différents** : utiliser le théorème direct pour conclure que les droites ne sont pas parallèles.\n\n## À retenir\n- Réciproque : rapports égaux (même ordre) $\\Rightarrow$ droites parallèles.\n- Pour rédiger, on cite toujours le nom du théorème utilisé.",
+    [
+     [
+      "La réciproque du théorème de Thalès permet de démontrer que :",
+      [
+       "deux droites sont parallèles",
+       "un triangle est rectangle",
+       "deux angles sont égaux"
+      ],
+      0,
+      "Elle part des rapports égaux pour conclure au parallélisme."
+     ],
+     [
+      "AM = 3, AB = 5, AN = 4,5, AC = 7,5. Les rapports AM/AB et AN/AC valent :",
+      [
+       "0,6 et 0,6",
+       "0,6 et 0,5",
+       "1,5 et 1,6"
+      ],
+      0,
+      "3 ÷ 5 = 0,6 et 4,5 ÷ 7,5 = 0,6 : ils sont égaux."
+     ],
+     [
+      "AM = 2, AB = 6, AN = 3, AC = 10. Que peut-on dire de (MN) et (BC) ?",
+      [
+       "elles ne sont pas parallèles",
+       "elles sont parallèles",
+       "elles sont perpendiculaires"
+      ],
+      0,
+      "2/6 ≠ 3/10 (20 ≠ 18 en produits en croix), donc pas de parallélisme."
+     ],
+     [
+      "Pour utiliser la réciproque, il faut aussi que les points soient :",
       [
        "alignés dans le même ordre",
-       "quelconques",
-       "sur un cercle"
+       "tous distincts de A",
+       "milieux des côtés"
       ],
       0,
-      "Condition de la réciproque."
+      "A, M, B et A, N, C doivent apparaître dans le même ordre."
      ]
     ]
    ],
    [
-    "Applications",
-    "## Hauteur d'un arbre\nUn bâton de 1 m a une ombre de 2 m ; l'ombre de l'arbre mesure 12 m. Les rayons du soleil sont parallèles : $\\frac{1}{2} = \\frac{h}{12}$ donc $h = 6$ m.\n## Plan à l'échelle\nSur un plan à l'échelle 1/100, un côté de 5 cm correspond à 500 cm, soit 5 m.",
+    "Applications dans la vie réelle",
+    "## Mesurer ce qu'on ne peut pas atteindre\nLe théorème de Thalès sert à calculer des distances impossibles à mesurer directement : la hauteur d'un arbre, la largeur d'un lac ou d'une rivière, la hauteur d'un immeuble.\n\n## Exemple 1 : la hauteur d'un arbre grâce à son ombre\nUn bâton vertical de $1{,}5$ m projette une ombre de $2$ m. Au même moment, l'arbre projette une ombre de $12$ m. Quelle est la hauteur de l'arbre ?\n\n![Le bâton et son ombre (petit triangle)](fig:right-triangle?p=A,B,C&ab=2 m&ac=1,5 m)\n\n![L'arbre et son ombre (grand triangle)](fig:right-triangle?p=A,B,C&ab=12 m&ac=h)\n\nLes rayons du soleil sont **parallèles** : les deux triangles rectangles ont donc les rapports de leurs côtés égaux (théorème de Thalès).\n\n$$\\frac{h}{1{,}5} = \\frac{12}{2} \\quad\\Rightarrow\\quad h = \\frac{1{,}5 \\times 12}{2} = 9$$\n\nL'arbre mesure **9 mètres**.\n\n## Exemple 2 : la distance à travers un lac\nOn veut connaître la distance $BC$ entre deux points situés de part et d'autre d'un lac. On choisit un point $A$ sur la terre ferme, puis $M$ sur $[AB]$ et $N$ sur $[AC]$ tels que $(MN) \\parallel (BC)$. On mesure $AM = 40$ m, $AB = 100$ m et $MN = 30$ m.\n\n![La longueur BC est inconnue, MN est mesurable](fig:thales?p=A,B,C,M,N&am=40 m&mb=60 m&mn=30 m&bc=? )\n\nPar Thalès : $\\frac{MN}{BC} = \\frac{AM}{AB}$, donc $\\frac{30}{BC} = \\frac{40}{100}$.\n\n$BC = \\frac{30 \\times 100}{40} = 75$ m.\n\n## Méthode pour un problème\n1. **Dessiner** une figure et y noter les données.\n2. **Repérer** les droites parallèles (rayons du soleil, bords d'un mur, cordes tendues).\n3. **Écrire** l'égalité de rapports en citant le théorème.\n4. **Calculer** puis répondre par une phrase avec l'unité.\n\n## À retenir\nQuand deux triangles ont leurs côtés proportionnels grâce à des droites parallèles, on peut calculer une longueur inconnue à partir de longueurs faciles à mesurer.",
     [
      [
-      "Bâton de 1 m, ombre 2 m ; ombre d'un arbre 10 m. Hauteur :",
+      "Un bâton de 2 m a une ombre de 3 m. Au même moment, un arbre a une ombre de 15 m. Sa hauteur est :",
       [
-       "5 m",
-       "20 m",
-       "10 m"
+       "10 m",
+       "7,5 m",
+       "22,5 m"
       ],
       0,
-      "h/10 = 1/2."
+      "2/3 = h/15, donc h = 2 × 15 ÷ 3 = 10 m."
      ],
      [
-      "À l'échelle 1/50, 4 cm sur le plan font en réalité :",
+      "Pourquoi peut-on utiliser Thalès avec les ombres ?",
       [
-       "200 cm",
-       "54 cm",
-       "12,5 cm"
+       "les rayons du soleil sont parallèles",
+       "l'arbre est droit comme un bâton",
+       "les ombres sont égales"
       ],
       0,
-      "4 × 50."
+      "Le parallélisme des rayons crée des triangles aux côtés proportionnels."
      ],
      [
-      "Les rayons du soleil sont considérés comme :",
+      "AM = 40 m, AB = 100 m, MN = 30 m, (MN) // (BC). Que vaut BC ?",
       [
-       "parallèles",
-       "perpendiculaires",
-       "sécants en un point proche"
+       "75 m",
+       "12 m",
+       "133 m"
       ],
       0,
-      "Hypothèse de Thalès."
+      "MN/BC = AM/AB : 30/BC = 40/100, donc BC = 30 × 100 ÷ 40 = 75 m."
+     ],
+     [
+      "La dernière étape de résolution d'un problème est :",
+      [
+       "répondre par une phrase avec l'unité",
+       "effacer la figure",
+       "changer de théorème"
+      ],
+      0,
+      "Une réponse complète donne le résultat et son unité."
+     ]
+    ]
+   ],
+   [
+    "Exercices corrigés",
+    "## Comment utiliser cette série\nCherche chaque exercice **avant** de lire le corrigé. Pour chacun, écris d'abord le théorème utilisé.\n\n## Exercice 1 : calculer des longueurs\n$(MN) \\parallel (BC)$, $AM = 6$, $AB = 9$, $AN = 4$ et $BC = 12$. Calculer $AC$ et $MN$.\n\n![Figure de l'exercice 1](fig:thales?p=A,B,C,M,N&am=6&an=4&bc=12&t=0.67)\n\n**Corrigé.** D'après le théorème de Thalès : $\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$, soit $\\frac{6}{9} = \\frac{4}{AC} = \\frac{MN}{12}$.\n- $AC = \\frac{9 \\times 4}{6} = 6$.\n- $MN = \\frac{6 \\times 12}{9} = 8$.\n\n## Exercice 2 : les deux morceaux d'un côté\n$(MN) \\parallel (BC)$, $AM = 6$, $MB = 4$ et $AN = 9$. Calculer $AC$ puis $NC$.\n\n**Corrigé.** $AB = AM + MB = 10$. Thalès : $\\frac{6}{10} = \\frac{9}{AC}$, donc $AC = \\frac{10 \\times 9}{6} = 15$. Puis $NC = AC - AN = 15 - 9 = 6$.\n\n## Exercice 3 : démontrer un parallélisme\n$AM = 2{,}4$, $AB = 6$, $AN = 3{,}2$, $AC = 8$. Les droites $(MN)$ et $(BC)$ sont-elles parallèles ?\n\n**Corrigé.** $\\frac{AM}{AB} = \\frac{2{,}4}{6} = 0{,}4$ et $\\frac{AN}{AC} = \\frac{3{,}2}{8} = 0{,}4$. Les rapports sont égaux et les points sont alignés dans le même ordre : d'après la réciproque du théorème de Thalès, $(MN) \\parallel (BC)$.\n\n## Exercice 4 : un problème concret\nUn poteau de $1{,}2$ m projette une ombre de $0{,}9$ m. Au même moment, la tour de l'école projette une ombre de $36$ m. Quelle est la hauteur de la tour ?\n\n**Corrigé.** Les rayons du soleil sont parallèles, donc $\\frac{h}{1{,}2} = \\frac{36}{0{,}9}$ et $h = \\frac{1{,}2 \\times 36}{0{,}9} = 48$. La tour mesure $48$ m.\n\n## Exercice 5 : le piège\nOn sait que $AM = 3$, $AB = 8$, $AN = 2$, $AC = 7$. Un élève écrit « donc $\\frac{3}{8} = \\frac{2}{7}$ par Thalès ». A-t-il raison ?\n\n**Corrigé.** Non. Thalès suppose que $(MN) \\parallel (BC)$, ce qui n'est pas donné. De plus $3 \\times 7 = 21 \\neq 16 = 8 \\times 2$ : les rapports ne sont pas égaux, donc $(MN)$ n'est pas parallèle à $(BC)$.\n\n## Exercice 6 : vrai ou faux\n1. « Thalès permet de calculer une longueur si deux droites sont parallèles. » **Vrai.**\n2. « Dans Thalès, on peut mettre $MB$ au dénominateur à la place de $AB$. » **Faux** : le dénominateur est $AB$.\n3. « Si les rapports sont égaux, les droites sont parallèles. » **Vrai** (réciproque), à condition que l'ordre des points soit le même.",
+    [
+     [
+      "(MN) // (BC), AM = 6, AB = 9, AN = 4. Que vaut AC ?",
+      [
+       "6",
+       "2,7",
+       "13,5"
+      ],
+      0,
+      "6/9 = 4/AC, donc AC = 9 × 4 ÷ 6 = 6."
+     ],
+     [
+      "AM = 6, MB = 4, AN = 9, (MN) // (BC). Que vaut NC ?",
+      [
+       "6",
+       "15",
+       "9"
+      ],
+      0,
+      "AB = 10, AC = 10 × 9 ÷ 6 = 15, puis NC = 15 − 9 = 6."
+     ],
+     [
+      "Un poteau de 1,2 m a une ombre de 0,9 m. Une tour a une ombre de 36 m. Sa hauteur est :",
+      [
+       "48 m",
+       "27 m",
+       "43,2 m"
+      ],
+      0,
+      "h/1,2 = 36/0,9, donc h = 1,2 × 36 ÷ 0,9 = 48 m."
+     ],
+     [
+      "Un élève écrit AM/AB = AN/AC sans savoir si (MN) // (BC). Il a :",
+      [
+       "tort, car le parallélisme n'est pas vérifié",
+       "raison, c'est toujours vrai",
+       "raison si le triangle est isocèle"
+      ],
+      0,
+      "Sans parallélisme, aucune égalité de rapports n'est garantie."
      ]
     ]
    ]
   ],
   "homework": [
-   "Révision",
-   "Réponds en t'appuyant sur le cours.",
+   "Série d'exercices : Thalès et sa réciproque",
+   "Dix questions à choix puis un problème rédigé. Écris le théorème utilisé avant chaque calcul.",
    [
     [
-     "Rapport de proportionnalité : AM/AB = 1/2, AB = 10 : AM =",
+     "(MN) // (BC), AM = 2, AB = 5, AN = 4. Que vaut AC ?",
      [
-      "5",
-      "20",
-      "2"
+      "10",
+      "1,6",
+      "6,25"
      ],
      0,
-     "⁦10 ÷ 2⁩."
+     "AM/AB = AN/AC : 2/5 = 4/AC, donc AC = 5 × 4 ÷ 2 = 10."
     ],
     [
-     "Les rapports doivent être :",
+     "(MN) // (BC), AM = 6, AB = 9, BC = 12. Que vaut MN ?",
      [
-      "égaux",
-      "opposés",
-      "nuls"
+      "8",
+      "18",
+      "4,5"
      ],
      0,
-     "Condition."
+     "AM/AB = MN/BC : 6/9 = MN/12, donc MN = 6 × 12 ÷ 9 = 8."
+    ],
+    [
+     "AM = 2, AB = 8, AN = 3, AC = 12. Les droites (MN) et (BC) sont-elles parallèles ?",
+     [
+      "oui",
+      "non",
+      "on ne peut pas savoir"
+     ],
+     0,
+     "2/8 = 1/4 et 3/12 = 1/4 : rapports égaux, donc parallèles (réciproque)."
+    ],
+    [
+     "AM = 3, AB = 7, AN = 4, AC = 9. Les droites (MN) et (BC) sont-elles parallèles ?",
+     [
+      "non",
+      "oui",
+      "seulement si BC = 7"
+     ],
+     0,
+     "3 × 9 = 27 et 7 × 4 = 28 : les produits en croix sont différents."
+    ],
+    [
+     "Une démonstration correcte commence par :",
+     [
+      "Les droites (MN) et (BC) sont parallèles, donc d'après Thalès…",
+      "On sait que AM = 2, donc…",
+      "Il est évident que…"
+     ],
+     0,
+     "On cite l'hypothèse de parallélisme puis le théorème."
+    ],
+    [
+     "Un bâton de 1 m a une ombre de 1,5 m. Un immeuble a une ombre de 30 m. Sa hauteur est :",
+     [
+      "20 m",
+      "45 m",
+      "31,5 m"
+     ],
+     0,
+     "h/1 = 30/1,5, donc h = 20 m."
+    ],
+    [
+     "Dans x/9 = 4/6, la valeur de x est :",
+     [
+      "6",
+      "13,5",
+      "2,67"
+     ],
+     0,
+     "x × 6 = 9 × 4 = 36, donc x = 6."
+    ],
+    [
+     "AM/AB = 0,5 et AC = 14. Que vaut AN, avec (MN) // (BC) ?",
+     [
+      "7",
+      "28",
+      "14,5"
+     ],
+     0,
+     "AN/AC = 0,5, donc AN = 0,5 × 14 = 7."
+    ],
+    [
+     "Le théorème de Thalès permet de :",
+     [
+      "calculer des longueurs avec des droites parallèles",
+      "calculer des angles",
+      "montrer qu'un triangle est équilatéral"
+     ],
+     0,
+     "C'est son rôle : relier des longueurs grâce au parallélisme."
+    ],
+    [
+     "AN = 3 et AC = 8, avec N entre A et C. Que vaut NC ?",
+     [
+      "5",
+      "11",
+      "2,67"
+     ],
+     0,
+     "NC = AC − AN = 8 − 3 = 5."
     ]
    ],
    [
-    "Dans un triangle ABC, M ∈ [AB], N ∈ [AC], (MN) // (BC), AM = 4, AB = 10, AN = 6. Calcule AC.",
-    "AC = 15. Barème : énoncé (2), calcul (3), conclusion (1)."
+    "ABC est un triangle tel que AB = 9, AC = 12 et BC = 15. M ∈ [AB] avec AM = 3 et N ∈ [AC] avec AN = 4. 1) Démontrer que (MN) // (BC). 2) Calculer MN. 3) Montrer que ABC est rectangle en A.",
+    "1) AM/AB = 3/9 = 1/3 et AN/AC = 4/12 = 1/3, mêmes rapports et même ordre : réciproque de Thalès, (MN) // (BC) (3 pts). 2) MN/BC = 1/3, donc MN = 5 (2 pts). 3) AB² + AC² = 81 + 144 = 225 = BC² : réciproque de Pythagore, ABC est rectangle en A (3 pts). Citer les théorèmes : 1 pt."
+   ]
+  ],
+  "exam": [
+   "Examen : le théorème de Thalès",
+   "Vingt-deux questions à choix, puis deux problèmes rédigés. Calculatrice autorisée. Justifie les problèmes en citant les théorèmes.",
+   90,
+   [
+    [
+     "Dans le triangle ABC, M ∈ (AB), N ∈ (AC), (MN) // (BC). Quel rapport est égal à AM/AB ?",
+     [
+      "AN/AC",
+      "AN/NC",
+      "MB/AB"
+     ],
+     0,
+     "Petit triangle sur grand triangle : AM/AB = AN/AC = MN/BC."
+    ],
+    [
+     "(MN) // (BC), AM = 3, AB = 9, AN = 2. Que vaut AC ?",
+     [
+      "6",
+      "4,5",
+      "1,5"
+     ],
+     0,
+     "3/9 = 2/AC, donc AC = 9 × 2 ÷ 3 = 6."
+    ],
+    [
+     "(MN) // (BC), AM = 4, AB = 10, BC = 15. Que vaut MN ?",
+     [
+      "6",
+      "37,5",
+      "9"
+     ],
+     0,
+     "4/10 = MN/15, donc MN = 4 × 15 ÷ 10 = 6."
+    ],
+    [
+     "(MN) // (BC), AM = 2, MB = 6, AN = 1,5. Que vaut AC ?",
+     [
+      "6",
+      "4,5",
+      "3"
+     ],
+     0,
+     "AB = 2 + 6 = 8 ; 2/8 = 1,5/AC, donc AC = 6."
+    ],
+    [
+     "AM = 3, AB = 6, AN = 4, AC = 8. Les droites (MN) et (BC) sont :",
+     [
+      "parallèles",
+      "sécantes non parallèles",
+      "perpendiculaires"
+     ],
+     0,
+     "3/6 = 4/8 = 1/2 : réciproque de Thalès."
+    ],
+    [
+     "AM = 2, AB = 5, AN = 3, AC = 7. Les droites (MN) et (BC) sont :",
+     [
+      "non parallèles",
+      "parallèles",
+      "confondues"
+     ],
+     0,
+     "2/5 = 0,4 et 3/7 ≈ 0,43 : rapports différents."
+    ],
+    [
+     "Pour appliquer le théorème de Thalès, il faut obligatoirement :",
+     [
+      "deux droites parallèles",
+      "un angle droit",
+      "un triangle isocèle"
+     ],
+     0,
+     "L'hypothèse du théorème est le parallélisme de (MN) et (BC)."
+    ],
+    [
+     "MN = 4 cm et BC = 10 cm. Si AB = 15 cm, que vaut AM ?",
+     [
+      "6 cm",
+      "37,5 cm",
+      "9 cm"
+     ],
+     0,
+     "AM/AB = MN/BC = 0,4, donc AM = 0,4 × 15 = 6."
+    ],
+    [
+     "Le rapport de réduction est 1/3 et AB = 12. Que vaut AM ?",
+     [
+      "4",
+      "36",
+      "9"
+     ],
+     0,
+     "AM = AB × 1/3 = 4."
+    ],
+    [
+     "Un bâton de 2 m a une ombre de 3 m. Un arbre a une ombre de 15 m. Sa hauteur est :",
+     [
+      "10 m",
+      "22,5 m",
+      "7,5 m"
+     ],
+     0,
+     "2/3 = h/15, donc h = 10."
+    ],
+    [
+     "De AM/AB = AN/AC on déduit :",
+     [
+      "AM × AC = AB × AN",
+      "AM × AB = AN × AC",
+      "AM + AC = AB + AN"
+     ],
+     0,
+     "Produit en croix : numérateur de l'un × dénominateur de l'autre."
+    ],
+    [
+     "AN = 6 et AC = 10. Que vaut NC ?",
+     [
+      "4",
+      "16",
+      "0,6"
+     ],
+     0,
+     "NC = AC − AN = 4."
+    ],
+    [
+     "AB = 12 et AM = 3. Que vaut MB ?",
+     [
+      "9",
+      "15",
+      "4"
+     ],
+     0,
+     "MB = AB − AM = 9."
+    ],
+    [
+     "Si (MN) // (BC), quelle égalité est FAUSSE en général ?",
+     [
+      "MN/BC = AM/MB",
+      "MN/BC = AM/AB",
+      "AN/AC = MN/BC"
+     ],
+     0,
+     "Le dénominateur est AB, pas MB."
+    ],
+    [
+     "AM = 5, AB = 8, AC = 12,8, (MN) // (BC). Que vaut AN ?",
+     [
+      "8",
+      "20,48",
+      "5"
+     ],
+     0,
+     "AN = 5/8 × 12,8 = 8."
+    ],
+    [
+     "Dans la réciproque de Thalès, les points A, M, B et A, N, C doivent être :",
+     [
+      "alignés dans le même ordre",
+      "les milieux des côtés",
+      "à égale distance de A"
+     ],
+     0,
+     "L'ordre identique sur les deux droites est une condition de la réciproque."
+    ],
+    [
+     "Sur une carte à l'échelle 1/50 000, 4 cm représentent :",
+     [
+      "2 km",
+      "200 m",
+      "20 km"
+     ],
+     0,
+     "4 × 50 000 = 200 000 cm = 2 km."
+    ],
+    [
+     "Dans 3/x = 6/10, la valeur de x est :",
+     [
+      "5",
+      "1,8",
+      "20"
+     ],
+     0,
+     "3 × 10 = 6 × x, donc x = 5."
+    ],
+    [
+     "AM/AB = 0,6 et AB = 20. Que vaut AM ?",
+     [
+      "12",
+      "33,3",
+      "0,03"
+     ],
+     0,
+     "AM = 0,6 × 20 = 12."
+    ],
+    [
+     "Un agrandissement de rapport 2,5 transforme un côté de 4 cm en :",
+     [
+      "10 cm",
+      "6,5 cm",
+      "1,6 cm"
+     ],
+     0,
+     "4 × 2,5 = 10."
+    ],
+    [
+     "AM = 1,5, AB = 4,5, AN = 2, AC = 6. Que peut-on conclure ?",
+     [
+      "(MN) // (BC)",
+      "(MN) n'est pas parallèle à (BC)",
+      "(MN) ⟂ (BC)"
+     ],
+     0,
+     "1,5/4,5 = 1/3 = 2/6 : réciproque de Thalès."
+    ],
+    [
+     "AM = 40 m, AB = 100 m, MN = 30 m, (MN) // (BC). Que vaut BC ?",
+     [
+      "75 m",
+      "12 m",
+      "120 m"
+     ],
+     0,
+     "30/BC = 40/100, donc BC = 75 m."
+    ]
+   ],
+   [
+    [
+     "ABC est un triangle avec AB = 6, AC = 8 et BC = 10. M ∈ [AB] avec AM = 4,5 ; N ∈ [AC] et (MN) // (BC). 1) Calculer AN. 2) Calculer MN. 3) Calculer le périmètre du triangle AMN.",
+     "Thalès : AM/AB = AN/AC = MN/BC = 4,5/6 = 0,75. 1) AN = 0,75 × 8 = 6 (3 pts). 2) MN = 0,75 × 10 = 7,5 (3 pts). 3) Périmètre = 4,5 + 6 + 7,5 = 18 (2 pts). Théorème cité et rédaction : 2 pts."
+    ],
+    [
+     "Un piquet de 1,2 m projette une ombre de 0,9 m. Au même moment, une tour projette une ombre de 36 m. 1) Pourquoi peut-on utiliser le théorème de Thalès ? 2) Calculer la hauteur de la tour. 3) Au même moment, quelle est l'ombre d'un objet de 2 m ?",
+     "1) Les rayons du soleil sont parallèles : on obtient deux triangles aux côtés proportionnels (2 pts). 2) h/1,2 = 36/0,9 donc h = 48 m (3 pts). 3) 1,2/0,9 = 2/x donc x = 1,5 m (3 pts). Phrases de réponse avec unités : 2 pts."
+    ]
    ]
   ]
  },

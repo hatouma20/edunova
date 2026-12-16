@@ -1,8 +1,9 @@
 /**
  * Mise en forme d'une leçon : un balisage simple, lu sans jamais produire de HTML.
  * Titres `## `, listes `- ` et `1. `, tableaux `| a | b |`, `**gras**`, `*italique*`, images
- * `![texte](img:<identifiant>)`, formules `$x^2$` et `$$...$$` (LaTeX, dessinées par KaTeX) ; un texte sans balisage s'affiche comme avant, ligne par ligne.
+ * `![texte](img:<identifiant>)`, figures de géométrie `![texte](fig:triangle?p=A,B,C)`, formules `$x^2$` et `$$...$$` (LaTeX, dessinées par KaTeX) ; un texte sans balisage s'affiche comme avant, ligne par ligne.
  */
+import { isFigure } from './figures'
 import { isolateMath } from './format'
 
 export interface Piece { kind: 'text' | 'bold' | 'italic' | 'math'; text: string }
@@ -12,9 +13,11 @@ export type RichBlock =
   | { kind: 'list'; ordered: boolean; items: Piece[][] }
   | { kind: 'table'; rows: Piece[][][] }
   | { kind: 'img'; id: string; alt: string }
+  | { kind: 'fig'; name: string; query: string; alt: string }
   | { kind: 'equation'; latex: string }
 
 const IMAGE = /^!\[([^\]]*)\]\(img:([0-9a-fA-F-]{36})\)$/
+const FIGURE = /^!\[([^\]]*)\]\(fig:([a-z-]+)(?:\?([^()]*))?\)$/
 const EQUATION = /^\$\$(.+)\$\$$/
 const HEADING = /^(#{1,3}) +(\S.*)$/
 const BULLET = /^- +(\S.*)$/
@@ -65,6 +68,7 @@ export function parseRich(text: string): RichBlock[] {
   for (const raw of lines) {
     const line = raw.trimEnd()
     const image = IMAGE.exec(line.trim())
+    const figure = FIGURE.exec(line.trim())
     const equation = EQUATION.exec(line.trim())
     const heading = HEADING.exec(line)
     const bullet = BULLET.exec(line)
@@ -73,6 +77,9 @@ export function parseRich(text: string): RichBlock[] {
     else if (image) {
       flush()
       blocks.push({ kind: 'img', id: image[2] ?? '', alt: image[1] ?? '' })
+    } else if (figure && isFigure(figure[2] ?? '')) {
+      flush()
+      blocks.push({ kind: 'fig', name: figure[2] ?? '', query: figure[3] ?? '', alt: figure[1] ?? '' })
     } else if (equation) {
       flush()
       blocks.push({ kind: 'equation', latex: equation[1] ?? '' })
