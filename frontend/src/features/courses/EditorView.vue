@@ -2,8 +2,8 @@
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
-import { api } from '../../api/client'
-import type { Assessment, Attachment, Course, Progress } from '../../api/types'
+import { ApiError, api } from '../../api/client'
+import type { Assessment, Attachment, Course, Progress, Teacher } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
@@ -32,6 +32,17 @@ const { data, error, loading, reload } = useLoad(async () => {
   return { course: courses.find((c) => c.id === id)!, students, assessments }
 })
 const action = useAction()
+// Un profil non validé empêche de publier : on l'explique avant que « Publier » échoue.
+// Si l'état du profil est introuvable pour une autre raison, aucun bandeau n'est affiché.
+const profileNotice = useLoad(async () => {
+  try {
+    const { status } = await api<Teacher>('GET', '/teacher/profile')
+    return status === 'approved' ? null : status
+  } catch (caught) {
+    if (caught instanceof ApiError && caught.status === 404) return 'missing'
+    return null
+  }
+})
 // Sans assistant (ou s'il répond mal), l'éditeur reste entièrement utilisable.
 const assistant = useLoad(() => api<{ enabled: boolean; ready: boolean }>('GET', '/teacher/ai'))
 
@@ -81,6 +92,10 @@ async function remove() {
           </button>
           <button v-if="data.course.status === 'draft' && !data.course.blocked_note" class="btn-light min-h-11" @click="remove">{{ t('courses.delete') }}</button>
         </div>
+      </div>
+      <div v-if="profileNotice.data.value && data.course.status === 'draft'" role="status" data-test="profile-notice" class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300 bg-amber-50 p-4">
+        <p class="font-semibold text-amber-900">{{ t(`dashboard.teacher.profile.${profileNotice.data.value}`) }}</p>
+        <RouterLink to="/teacher/profile" class="btn-light">{{ t('dashboard.teacher.profile.open') }}</RouterLink>
       </div>
       <p v-if="data.course.blocked_note" role="alert" class="mb-4 rounded-xl border border-amber-300 bg-amber-50 p-4" dir="auto">
         {{ t('reports.blockedNotice') }} <strong>{{ isolateMath(data.course.blocked_note) }}</strong>
