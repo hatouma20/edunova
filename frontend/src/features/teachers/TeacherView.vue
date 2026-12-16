@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
@@ -20,6 +20,8 @@ const { price, date } = useFormat()
 const id = String(useRoute().params.id)
 const childId = ref('')
 const booked = ref(false)
+const asked = ref(false)
+const request = reactive({ subject: '', message: '' })
 
 const isParent = computed(() => auth.user?.role === 'parent')
 const minor = computed(() => auth.user?.role === 'student' && auth.user.is_minor)
@@ -37,6 +39,21 @@ const { data, error, loading, reload } = useLoad(async () => {
 })
 
 const action = useAction()
+
+/** Pas de créneau qui convient : la famille écrit à l'enseignant, qui ouvrira un créneau s'il accepte. */
+async function ask() {
+  asked.value = false
+  const body = {
+    teacher_id: id,
+    student_id: isParent.value ? childId.value : null,
+    subject: request.subject || data.value!.teacher.subjects[0],
+    message: request.message,
+  }
+  if (await action.run(() => api('POST', '/session-requests', body))) {
+    asked.value = true
+    request.message = ''
+  }
+}
 
 async function book(slot: Slot) {
   booked.value = false
@@ -138,6 +155,22 @@ async function book(slot: Slot) {
               </button>
             </li>
           </ul>
+          <form v-if="canBook" class="card mt-5 flex flex-col gap-3" data-test="request-form" @submit.prevent="ask">
+            <h3 class="font-bold">{{ t('teachers.requestTitle') }}</h3>
+            <p class="muted">{{ t('teachers.requestHint') }}</p>
+            <label v-if="data.teacher.subjects.length > 1" class="field">
+              {{ t('teachers.requestSubject') }}
+              <select v-model="request.subject" class="input">
+                <option v-for="subject in data.teacher.subjects" :key="subject" :value="subject">{{ label('subjects', subject) }}</option>
+              </select>
+            </label>
+            <label class="field">
+              {{ t('teachers.requestMessage') }}
+              <textarea v-model="request.message" class="input" rows="3" maxlength="500" dir="auto" />
+            </label>
+            <button class="btn w-fit" :disabled="action.busy.value">{{ t('teachers.requestSend') }}</button>
+            <p v-if="asked" role="status" class="rounded-xl bg-emerald-50 p-3 font-medium text-emerald-900">{{ t('teachers.requestSent') }}</p>
+          </form>
         </section>
       </div>
     </template>

@@ -81,6 +81,19 @@ export interface Slot {
   mode: string
 }
 
+export interface SessionRequest {
+  id: string
+  status: 'pending' | 'accepted' | 'declined' | 'cancelled'
+  teacher_id: string
+  teacher_name: string
+  student_id: string
+  student_name: string
+  subject: string
+  message: string
+  created_at: string
+  answered_at: string | null
+}
+
 export interface Booking {
   id: string
   status: 'pending' | 'confirmed' | 'cancelled'

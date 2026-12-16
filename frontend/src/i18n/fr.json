@@ -253,7 +253,11 @@
     "import_unsupported": "Format non pris en charge : choisissez un PDF ou un document Word.",
     "import_unreadable": "Ce document n'a pas pu être lu. Vérifiez qu'il n'est pas abîmé ou protégé.",
     "import_empty": "Aucun texte lisible dans ce document (un PDF scanné n'a pas de texte).",
-    "import_doc_unavailable": "Les anciens fichiers .doc ne sont pas pris en charge ici : enregistrez-le en .docx ou en PDF."
+    "import_doc_unavailable": "Les anciens fichiers .doc ne sont pas pris en charge ici : enregistrez-le en .docx ou en PDF.",
+    "already_requested": "Une demande à cet enseignant est déjà en attente pour cet enfant.",
+    "too_many_requests": "Trop de demandes sont en attente de réponse. Retirez-en une ou attendez une réponse.",
+    "invalid_subject": "Cet enseignant n'enseigne pas cette matière.",
+    "request_closed": "Cette demande a déjà reçu une réponse."
   },
   "teachers": {
     "track": "Filière",
@@ -283,7 +287,13 @@
     "addChildFirst": "Ajoutez d’abord un enfant.",
     "loginToBook": "Connectez-vous comme parent ou élève pour réserver.",
     "askParent": "Pour réserver, demande à un parent.",
-    "places": "{count} place(s) libre(s)"
+    "places": "{count} place(s) libre(s)",
+    "requestTitle": "Aucun créneau ne convient ?",
+    "requestHint": "Écrivez à l'enseignant : s'il accepte, il ouvrira un créneau que vous pourrez réserver.",
+    "requestSubject": "Matière",
+    "requestMessage": "Message (facultatif)",
+    "requestSend": "Envoyer une demande de séance",
+    "requestSent": "Demande envoyée. L'enseignant vous répondra par notification."
   },
   "languages": {
     "ar": "Arabe",
@@ -375,7 +385,10 @@
     "content_reported": "Une leçon a été signalée : « {title} ».",
     "course_blocked": "Votre cours « {title} » a été retiré par l’administration.",
     "course_unblocked": "Votre cours « {title} » peut de nouveau être publié.",
-    "course_removed": "Le cours « {title} » n’est plus disponible : le compte de son enseignant a été supprimé."
+    "course_removed": "Le cours « {title} » n’est plus disponible : le compte de son enseignant a été supprimé.",
+    "session_requested": "{student} demande une séance de {subject}.",
+    "request_accepted": "{teacher} a accepté votre demande de séance : consultez ses créneaux pour réserver.",
+    "request_declined": "{teacher} ne peut pas donner suite à votre demande de séance."
   },
   "courses": {
     "title": "Titre",
@@ -1002,5 +1015,19 @@
       "h6": "Mineurs",
       "p6": "Le compte d'un mineur est créé par son parent, qui peut suivre sa progression. Les avis laissés par des élèves sont publiés sans nom d'auteur."
     }
+  },
+  "requests": {
+    "title": "Demandes de séance",
+    "pending": "En attente",
+    "accepted": "Acceptée",
+    "declined": "Refusée",
+    "cancelled": "Retirée",
+    "from": "Pour {student}",
+    "to": "À {teacher}",
+    "accept": "Accepter",
+    "decline": "Refuser",
+    "cancel": "Retirer la demande",
+    "acceptedHint": "Ouvrez un créneau dans « Mes disponibilités » pour que la famille puisse le réserver.",
+    "acceptedFamily": "L'enseignant a accepté : consultez ses créneaux pour réserver."
   }
 }

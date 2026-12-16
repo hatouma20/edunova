@@ -11,6 +11,7 @@ from app.core.ratelimit import RateLimiter
 from app.modules.ai.router import router as ai_router
 from app.modules.assessments.router import router as assessments_router
 from app.modules.assessments.teacher_router import router as teacher_assessments_router
+from app.modules.booking.requests_router import router as requests_router
 from app.modules.booking.router import router as booking_router
 from app.modules.catalog.router import router as catalog_router
 from app.modules.courses.attachments import router as attachments_router
@@ -46,6 +47,7 @@ ROUTERS = (
     teachers_router,
     photos_router,
     booking_router,
+    requests_router,
     notifications_router,
     courses_router,
     teacher_courses_router,
