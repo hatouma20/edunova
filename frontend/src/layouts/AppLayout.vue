@@ -61,7 +61,7 @@ const admin = [
   ['/help', 'support'],
 ]
 const menus: Record<Role, string[][]> = {
-  teacher: [['/dashboard', 'dashboard'], ['/teacher/courses', 'teacherCourses'], ['/bookings', 'mySessions'], ['/library', 'library'], ['/teacher/slots', 'slots'], ['/teacher/profile', 'myProfile'], ['/account', 'settings']],
+  teacher: [['/dashboard', 'dashboard'], ['/teacher/courses', 'teacherCourses'], ['/bookings', 'mySessions'], ['/teacher/students', 'myStudents'], ['/library', 'library'], ['/teacher/slots', 'slots'], ['/teacher/profile', 'myProfile'], ['/account', 'settings']],
   student: [['/dashboard', 'home'], ['/my/courses', 'studentCourses'], ['/courses', 'catalog'], ['/teachers', 'myTeachers'], ['/library', 'library'], ['/games', 'games'], ['/courses?subject=computer_science', 'coding'], ['/my/assessments', 'myHomework'], ['/bookings', 'myMeetings'], ['/account', 'settings'], ['/help', 'helpSupport']],
   parent: [['/dashboard', 'dashboard'], ['/children', 'children'], ['/my/courses', 'followUp'], ['/courses', 'coursesActivities'], ['/my/assessments', 'assessments'], ['/library', 'library'], ['/teachers', 'teachers'], ['/bookings', 'meetings'], ['/games', 'games'], ['/account', 'settings'], ['/help', 'helpSupport']],
   admin,
@@ -92,6 +92,7 @@ const ICONS: Record<string, IconName> = {
   helpSupport: 'support',
   myProfile: 'user',
   mySessions: 'calendar',
+  myStudents: 'family',
   tutors: 'teacher',
   students: 'family',
   content: 'book',

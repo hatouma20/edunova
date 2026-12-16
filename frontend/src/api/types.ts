@@ -247,6 +247,15 @@ export interface GradingLine {
   copies: number
 }
 
+export interface TeacherStudent {
+  id: string
+  full_name: string
+  level: string | null
+  courses: number
+  sessions: number
+  accepted_request: boolean
+}
+
 export interface TeacherDashboard {
   profile_status: 'pending' | 'approved' | 'rejected' | null
   courses_published: number
@@ -254,6 +263,7 @@ export interface TeacherDashboard {
   courses_blocked: number
   lessons: number
   students: number
+  pupils: { id: string; name: string }[]
   copies_to_grade: number
   assessments_open: number
   open_reports: number

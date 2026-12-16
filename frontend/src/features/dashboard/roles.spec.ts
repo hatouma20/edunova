@@ -10,6 +10,7 @@ const teacherStats = {
   courses_blocked: 0,
   lessons: 9,
   students: 14,
+  pupils: [{ id: 's1', name: 'Amal Trabelsi' }],
   copies_to_grade: 3,
   assessments_open: 1,
   open_reports: 0,
@@ -36,6 +37,8 @@ describe('teacher dashboard', () => {
     expect(wrapper.text()).toContain('Amal Trabelsi')
     expect(wrapper.find('a[href="/teacher/courses/c1"]').text()).toBe('Fractions')
     expect(wrapper.text()).toContain('14 students · 4 lessons')
+    expect(wrapper.find('a[href="/teacher/students"]').exists()).toBe(true)
+    expect(wrapper.text()).toContain('Amal Trabelsi')
     expect(wrapper.text()).toContain('4 session(s) this month')
     expect(wrapper.text()).not.toContain('awaiting approval')
     expect(wrapper.findAll('section a[href="/teacher/assessments/a9"]').map((link) => link.text())).toContain('Devoir 7')

@@ -38,12 +38,8 @@ const tabCount = (tab: '' | ResourceKind) => {
   const counts = content.data.value?.counts
   return counts ? (tab ? counts[tab] : counts.document + counts.book + counts.video) : 0
 }
-/** Les élèves qui ont une séance à venir, une fois chacun. */
-const pupils = computed(() => {
-  const seen = new Map<string, string>()
-  for (const booking of stats.data.value?.next_sessions ?? []) seen.set(booking.student_id, booking.student_name)
-  return [...seen].map(([id, name]) => ({ id, name }))
-})
+/** Quelques-uns de ses élèves : inscrits à ses cours, ayant réservé, ou dont la demande a été acceptée. */
+const pupils = computed(() => stats.data.value?.pupils ?? [])
 /** Outils pédagogiques : ceux qui existent ouvrent une page, les autres sont annoncés « bientôt ». */
 const tools: { key: string; icon: IconName; tone: string; to?: string }[] = [
   { key: 'games', icon: 'gamepad', tone: 'bg-[#ece7ff] text-[#5b3fd1]', to: '/games' },
@@ -146,7 +142,7 @@ const others = computed(() => (stats.data.value?.next_sessions ?? []).slice(1, 3
           </template>
         </DashPanel>
 
-        <DashPanel :title="t('dashboard.teacher.pupils')" icon="family">
+        <DashPanel :title="t('dashboard.teacher.pupils')" icon="family" to="/teacher/students" :more="t('dashboard.teacher.pupilsAll')">
           <DashEmpty v-if="!pupils.length" icon="family" :text="t('dashboard.teacher.noPupils')" />
           <ul v-else class="flex flex-wrap justify-around gap-x-3 gap-y-4 pt-3">
             <li v-for="pupil in pupils.slice(0, 4)" :key="pupil.id" class="flex w-20 flex-col items-center gap-1.5 text-center">
