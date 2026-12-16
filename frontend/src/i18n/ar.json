@@ -41,7 +41,13 @@
     "coursesActivities": "الدورات والأنشطة",
     "helpSupport": "المساعدة والدعم",
     "myProfile": "ملفي",
-    "mySessions": "حصصي"
+    "mySessions": "حصصي",
+    "studentCourses": "دروسي",
+    "myTeachers": "أساتذتي",
+    "coding": "البرمجة والتطوير",
+    "myHomework": "واجباتي",
+    "myMeetings": "حصصي",
+    "catalog": "فهرس الدروس"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -53,7 +59,8 @@
     "familyText": "ابقَ على اطلاع بنجاح طفلك",
     "familyMore": "اعرف المزيد",
     "teacherSpace": "Learn · Teach · Inspire",
-    "searchTeacher": "ابحث عن تلميذ أو دورة أو مورد…"
+    "searchTeacher": "ابحث عن تلميذ أو دورة أو مورد…",
+    "studentSpace": "تعلّم · أبدع · ابتكر"
   },
   "home": {
     "title": "EduNova: النجاح من السابعة أساسي إلى الباكالوريا",
@@ -651,7 +658,20 @@
       "rewardsNext": "الوسام القادم: {name}",
       "rewardsAll": "كل الأوسمة",
       "rewardsNone": "اكسب النقاط بنجاحك في الاختبارات.",
-      "all": "الكل"
+      "all": "الكل",
+      "lead": "تعلّم وتقدّم وأنجز مشاريعك!",
+      "liveTitle": "درسي الحالي",
+      "inProgress": "قيد المتابعة",
+      "resumeCourse": "متابعة الدرس",
+      "sessionWith": "حصة مع {name}",
+      "viewSession": "عرض الحصة",
+      "download": "تنزيل",
+      "helpTitle": "تحتاج إلى مساعدة؟",
+      "helpText": "احجز حصة مع أستاذ من مستواك.",
+      "helpCta": "ابحث عن أستاذ",
+      "rewardsEarned": "لقد ربحت {count} شارة!",
+      "rewardsCta": "عرض شاراتي",
+      "noCourseYet": "لا يوجد درس قيد المتابعة."
     },
     "hello": "مرحبًا {name}",
     "helloPlain": "مرحبًا {name}",

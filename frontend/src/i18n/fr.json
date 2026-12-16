@@ -41,7 +41,13 @@
     "coursesActivities": "Cours & Activités",
     "helpSupport": "Aide & Support",
     "myProfile": "Mon profil",
-    "mySessions": "Mes séances"
+    "mySessions": "Mes séances",
+    "studentCourses": "Mes cours",
+    "myTeachers": "Mes enseignants",
+    "coding": "Coding & Dev",
+    "myHomework": "Mes devoirs",
+    "myMeetings": "Mes réunions",
+    "catalog": "Catalogue"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -53,7 +59,8 @@
     "familyText": "Restez connecté avec la réussite de votre enfant",
     "familyMore": "En savoir plus",
     "teacherSpace": "Learn · Teach · Inspire",
-    "searchTeacher": "Rechercher un élève, un cours, une ressource…"
+    "searchTeacher": "Rechercher un élève, un cours, une ressource…",
+    "studentSpace": "Learn · Create · Innovate"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
@@ -651,7 +658,20 @@
       "rewardsNext": "Prochain badge : {name}",
       "rewardsAll": "Tous les badges",
       "rewardsNone": "Gagnez des points en réussissant des quiz.",
-      "all": "Tous"
+      "all": "Tous",
+      "lead": "Apprends, progresse et réalise tes projets !",
+      "liveTitle": "Mon cours du moment",
+      "inProgress": "En cours",
+      "resumeCourse": "Reprendre le cours",
+      "sessionWith": "Séance avec {name}",
+      "viewSession": "Voir la séance",
+      "download": "Télécharger",
+      "helpTitle": "Un coup de pouce ?",
+      "helpText": "Réserve une séance avec un enseignant de ton niveau.",
+      "helpCta": "Trouver un enseignant",
+      "rewardsEarned": "Tu as gagné {count} badge(s) !",
+      "rewardsCta": "Voir mes badges",
+      "noCourseYet": "Aucun cours en cours."
     },
     "hello": "Bonjour, {name}",
     "helloPlain": "Bonjour {name}",

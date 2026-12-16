@@ -30,12 +30,21 @@ async function refreshUnread() {
     unread.value = 0 // la pastille est un confort : une erreur ne doit rien bloquer
   }
 }
-watch(() => [auth.user?.id, route.path], refreshUnread, { immediate: true })
+/** Devoirs encore à rendre (élève) : pastille du menu, relue avec les notifications. */
+const due = ref(0)
+async function refreshDue() {
+  if (auth.user?.role !== 'student') {
+    due.value = 0
+    return
+  }
+  try {
+    due.value = (await api<{ status: string }[]>('GET', '/my/assessments')).filter((item) => item.status === 'todo' || item.status === 'in_progress').length
+  } catch {
+    due.value = 0
+  }
+}
+watch(() => [auth.user?.id, route.path], () => void Promise.all([refreshUnread(), refreshDue()]), { immediate: true })
 
-const common = [
-  ['/notifications', 'notifications'],
-  ['/account', 'account'],
-]
 const admin = [
   ['/dashboard', 'dashboard'],
   ['/admin/users', 'users'],
@@ -53,7 +62,7 @@ const admin = [
 ]
 const menus: Record<Role, string[][]> = {
   teacher: [['/dashboard', 'dashboard'], ['/teacher/courses', 'teacherCourses'], ['/bookings', 'mySessions'], ['/library', 'library'], ['/teacher/slots', 'slots'], ['/teacher/profile', 'myProfile'], ['/account', 'settings']],
-  student: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
+  student: [['/dashboard', 'home'], ['/my/courses', 'studentCourses'], ['/courses', 'catalog'], ['/teachers', 'myTeachers'], ['/library', 'library'], ['/games', 'games'], ['/courses?subject=computer_science', 'coding'], ['/my/assessments', 'myHomework'], ['/bookings', 'myMeetings'], ['/account', 'settings'], ['/help', 'helpSupport']],
   parent: [['/dashboard', 'dashboard'], ['/children', 'children'], ['/my/courses', 'followUp'], ['/courses', 'coursesActivities'], ['/my/assessments', 'assessments'], ['/library', 'library'], ['/teachers', 'teachers'], ['/bookings', 'meetings'], ['/games', 'games'], ['/account', 'settings'], ['/help', 'helpSupport']],
   admin,
   super_admin: admin,
@@ -91,12 +100,23 @@ const ICONS: Record<string, IconName> = {
   meetings: 'calendar',
   activities: 'list',
   gamesAi: 'gamepad',
+  home: 'home',
+  studentCourses: 'trend',
+  catalog: 'book',
+  myTeachers: 'teacher',
+  coding: 'code',
+  myHomework: 'exam',
+  myMeetings: 'calendar',
 }
 /** Entrée active du menu : le chemin, et le filtre `role` quand l'entrée en porte un (Enseignants, Élèves). */
 function isCurrent(to: string) {
   const [path, search] = to.split('?')
   if (route.path !== path && !route.path.startsWith(`${path}/`)) return false
-  const wanted = new URLSearchParams(search ?? '').get('role')
+  const params = new URLSearchParams(search ?? '')
+  const subject = params.get('subject')
+  if (subject) return route.query.subject === subject
+  if (path === '/courses' && route.query.subject) return false
+  const wanted = params.get('role')
   return wanted ? route.query.role === wanted : !(path === '/admin/users' && route.query.role)
 }
 const links = computed(() =>
@@ -121,7 +141,7 @@ const query = ref('')
 const isAdmin = computed(() => auth.user?.role === 'admin' || auth.user?.role === 'super_admin')
 /** Maquettes administrateur et parent : carte du compte en bas du menu, déconnexion en icône dans la barre du haut. */
 /** Maquette enseignant : la barre du haut flotte sur la photo du bandeau, qui commence tout en haut de la page. */
-const overlay = computed(() => auth.user?.role === 'teacher' && route.path === '/dashboard')
+const overlay = computed(() => (auth.user?.role === 'teacher' || auth.user?.role === 'student') && route.path === '/dashboard')
 const isParent = computed(() => auth.user?.role === 'parent')
 const card = computed(() => isAdmin.value || auth.user?.role === 'parent')
 function search() {
@@ -136,6 +156,7 @@ const space = computed(() => {
   if (role === 'admin' || role === 'super_admin') return t('shell.adminSpace')
   if (role === 'parent') return t('shell.parentSpace')
   if (role === 'teacher') return t('shell.teacherSpace')
+  if (role === 'student') return t('shell.studentSpace')
   return t('home.tagline')
 })
 /** Connecté, on voit la coque (barre latérale) partout sauf sur l'accueil public, qui garde l'en-tête de la maquette. */
@@ -194,6 +215,7 @@ async function logout() {
             >
               <AppIcon :name="ICONS[key!] ?? 'arrow'" class="size-5 shrink-0" />
               <span class="min-w-0 flex-1 truncate">{{ t(`nav.${key}`) }}</span>
+              <span v-if="key === 'myHomework' && due" class="grid min-w-5 place-items-center rounded-full bg-rose-500 px-1.5 text-xs font-bold leading-5 text-white" dir="ltr" :aria-label="`${due} ${t('dashboard.todo')}`">{{ due }}</span>
               <span v-if="key === 'notifications' && unread" class="grid min-w-5 place-items-center rounded-full bg-rose-500 px-1.5 text-xs font-bold leading-5 text-white" dir="ltr" :aria-label="t('nav.unread', { count: unread })">{{ unread }}</span>
             </RouterLink>
           </template>
