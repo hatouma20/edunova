@@ -89,6 +89,10 @@
   et sont supprimées à l'import suivant si aucune leçon ne les cite.
 - Texte des leçons : balisage simple (titres, gras, listes, tableaux, images) lu par `parseRich`,
   affiché par Vue sans `v-html` : aucun HTML saisi n'est interprété.
+- Équations Word (OMML) : converties par `omml.py` en LaTeX à partir de formes connues seulement
+  (texte échappé, `$` supprimé, taille et profondeur bornées) ; affichées par KaTeX en MathML avec
+  `trust` désactivé (ni lien, ni HTML, ni image). La CSP (`default-src 'self'`) bloque les attributs
+  `style` en ligne : seules les matrices et `aligned` en utilisent, leur alignement peut s'en ressentir.
 - Fichier d'origine joint : PDF ou .docx sans macro (ni `vbaProject`, ni objet `.bin`) ; un .docx
   se télécharge, il ne s'affiche pas ; un ancien .doc (macros possibles) n'est jamais joint.
 

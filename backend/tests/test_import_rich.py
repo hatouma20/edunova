@@ -18,6 +18,7 @@ from tests.test_import import send
 
 NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 RELS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+MATH = "http://schemas.openxmlformats.org/officeDocument/2006/math"
 DRAWING = "http://schemas.openxmlformats.org/drawingml/2006/main"
 INTRO = "Une fraction représente une partie d'un tout. Elle s'écrit avec deux nombres."
 URL = "/api/v1/teacher/courses"
@@ -36,7 +37,8 @@ def run(text_: str, bold: bool = False, italic: bool = False) -> str:
 
 def word(body: str, media: dict[str, bytes] | None = None) -> bytes:
     xml = (
-        f'<?xml version="1.0"?><w:document xmlns:w="{NS}" xmlns:r="{RELS}" xmlns:a="{DRAWING}">'
+        f'<?xml version="1.0"?><w:document xmlns:w="{NS}" xmlns:r="{RELS}" '
+        f'xmlns:a="{DRAWING}" xmlns:m="{MATH}">'
         f"<w:body>{body}</w:body></w:document>"
     )
     links = "".join(

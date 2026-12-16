@@ -484,7 +484,7 @@
       "mode_text": "Extraire le texte",
       "mode_text_hint": "leçons modifiables, mais formules et schémas dessinés sont perdus"
     },
-    "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau."
+    "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau, $x^2$ pour une formule."
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",

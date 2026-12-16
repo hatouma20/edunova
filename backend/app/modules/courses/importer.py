@@ -26,6 +26,7 @@ import pypdfium2.raw as pdfium_c
 from PIL import Image
 
 from app.core.errors import ApiError
+from app.modules.courses.omml import M, to_latex
 
 MAX_SIZE = 10 * 1024 * 1024
 MAX_PAGES = 300
@@ -368,34 +369,59 @@ class Word:
             return None
         return picture_block(index) if index is not None else None
 
+    def inline(
+        self, node: ElementTree.Element, segments: list[tuple[str, bool, bool]], found: list[Block]
+    ) -> list[str]:
+        """Passages d'un paragraphe dans l'ordre : texte, équations, images. Rend les équations."""
+        maths: list[str] = []
+        for child in node:
+            if child.tag == f"{W}r":
+                properties = child.find(f"{W}rPr")
+                text = ""
+                for part in child.iter():
+                    if part.tag == f"{W}t":
+                        text += part.text or ""
+                    elif part.tag == f"{W}tab":
+                        text += " "
+                    elif part.tag == f"{W}br":
+                        text += "\n"
+                    elif part.tag in (f"{A}blip", f"{V}imagedata"):
+                        picture = self.image(part)
+                        if picture is not None:
+                            found.append(picture)
+                segments.append((esc(clean(text)), on(properties, "b"), on(properties, "i")))
+            elif child.tag in (f"{M}oMath", f"{M}oMathPara"):
+                equations = [child] if child.tag == f"{M}oMath" else child.findall(f"{M}oMath")
+                for equation in equations:
+                    latex = to_latex(equation)
+                    if latex:
+                        maths.append(latex)
+                        segments.append((f"${latex}$", False, False))
+            elif child.tag == f"{W}sdt":
+                content = child.find(f"{W}sdtContent")
+                if content is not None:
+                    maths += self.inline(content, segments, found)
+            elif child.tag in (f"{W}hyperlink", f"{W}smartTag", f"{W}ins", f"{W}fldSimple"):
+                maths += self.inline(child, segments, found)
+        return maths
+
     def paragraph(self, node: ElementTree.Element) -> list[Block]:
         segments: list[tuple[str, bool, bool]] = []
         images: list[Block] = []
-        for run in node.iter(f"{W}r"):
-            properties = run.find(f"{W}rPr")
-            text = ""
-            for part in run.iter():
-                if part.tag == f"{W}t":
-                    text += part.text or ""
-                elif part.tag == f"{W}tab":
-                    text += " "
-                elif part.tag == f"{W}br":
-                    text += "\n"
-                elif part.tag in (f"{A}blip", f"{V}imagedata"):
-                    found = self.image(part)
-                    if found is not None:
-                        images.append(found)
-            segments.append((esc(clean(text)), on(properties, "b"), on(properties, "i")))
+        maths = self.inline(node, segments, images)
         raw = "".join(text for text, _, _ in segments).strip()
         style = node.find(f"{W}pPr/{W}pStyle")
         name = (style.get(f"{W}val") or "") if style is not None else ""
         heading = re.fullmatch(r"(?:heading|titre|title)\s*(\d?)", name, re.IGNORECASE)
+        numbering = node.find(f"{W}pPr/{W}numPr")
         blocks: list[Block] = []
+        only_equations = bool(maths) and raw == "".join(f"${m}$" for m in maths)
         if raw and heading:
             blocks.append(Block(raw, int(heading.group(1) or 1)))
+        elif only_equations and numbering is None:
+            blocks += [Block(f"$${latex}$$") for latex in maths]  # équation seule : en bloc
         elif raw:
             text = marked(segments).strip()
-            numbering = node.find(f"{W}pPr/{W}numPr")
             if numbering is not None:
                 num = numbering.find(f"{W}numId")
                 level = numbering.find(f"{W}ilvl")
@@ -415,11 +441,12 @@ class Word:
         for row in node.iter(f"{W}tr"):
             cells = []
             for cell in row.findall(f"{W}tc"):
-                text = " ".join(
-                    "".join(t.text or "" for t in p.iter(f"{W}t")).strip()
-                    for p in cell.iter(f"{W}p")
-                )
-                cells.append(esc(clean(text)).replace("|", "/").strip())
+                parts: list[str] = []
+                for p in cell.iter(f"{W}p"):
+                    segments: list[tuple[str, bool, bool]] = []
+                    self.inline(p, segments, [])
+                    parts.append("".join(text for text, _, _ in segments).strip())
+                cells.append(" ".join(parts).replace("|", "/").strip())
             if any(cells):
                 rows.append("| " + " | ".join(cells) + " |")
         return [Block("\n".join(rows))] if rows else []

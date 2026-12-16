@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { parseRich } from '../lib/richtext'
+import MathView from './MathView.vue'
 import RichInline from './RichInline.vue'
 
 const props = defineProps<{ text: string; courseId?: string; small?: boolean }>()
@@ -29,6 +30,7 @@ const source = (id: string) => `/api/v1/courses/${props.courseId}/images/${id}`
           </tbody>
         </table>
       </div>
+      <MathView v-else-if="block.kind === 'equation'" :latex="block.latex" display />
       <img v-else-if="block.kind === 'img' && courseId" :src="source(block.id)" :alt="block.alt" loading="lazy" class="h-auto max-w-full self-center rounded-xl border border-slate-200" />
     </template>
   </div>

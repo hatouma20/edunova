@@ -1,28 +1,31 @@
 /**
  * Mise en forme d'une leçon : un balisage simple, lu sans jamais produire de HTML.
  * Titres `## `, listes `- ` et `1. `, tableaux `| a | b |`, `**gras**`, `*italique*`, images
- * `![texte](img:<identifiant>)` ; un texte sans balisage s'affiche comme avant, ligne par ligne.
+ * `![texte](img:<identifiant>)`, formules `$x^2$` et `$$...$$` (LaTeX, dessinées par KaTeX) ; un texte sans balisage s'affiche comme avant, ligne par ligne.
  */
 import { isolateMath } from './format'
 
-export interface Piece { kind: 'text' | 'bold' | 'italic'; text: string }
+export interface Piece { kind: 'text' | 'bold' | 'italic' | 'math'; text: string }
 export type RichBlock =
   | { kind: 'p'; lines: Piece[][] }
   | { kind: 'h'; level: 2 | 3; pieces: Piece[] }
   | { kind: 'list'; ordered: boolean; items: Piece[][] }
   | { kind: 'table'; rows: Piece[][][] }
   | { kind: 'img'; id: string; alt: string }
+  | { kind: 'equation'; latex: string }
 
 const IMAGE = /^!\[([^\]]*)\]\(img:([0-9a-fA-F-]{36})\)$/
+const EQUATION = /^\$\$(.+)\$\$$/
 const HEADING = /^(#{1,3}) +(\S.*)$/
 const BULLET = /^- +(\S.*)$/
 const NUMBERED = /^\d{1,3}\. +(\S.*)$/
 // Un astérisque échappé, du gras, de l'italique ; l'italique ne commence pas au milieu d'un mot,
 // pour que « 3*4 et 5*6 » reste un calcul.
-const INLINE = /\\\*|\*\*(?=\S)(.+?)(?<=\S)\*\*|(?<![\w*\\])\*(?=[^\s*])([^*\n]+?)(?<=[^\s*])\*(?![\w*])/g
+// Une formule `$...$` : ni espace après le premier `$`, ni chiffre après le second (« 5$ et 6$ »).
+const INLINE = /\\\*|\$(?=[^\s$])([^$\n]+?)(?<=[^\s$])\$(?!\d)|\*\*(?=\S)(.+?)(?<=\S)\*\*|(?<![\w*\\])\*(?=[^\s*])([^*\n]+?)(?<=[^\s*])\*(?![\w*])/g
 
 /** Le texte contient-il du balisage (donc un aperçu utile) ? */
-export const hasMarkup = (text: string): boolean => /^(#{1,3} |- |\d+\. |\||!\[)|\*\S/m.test(text)
+export const hasMarkup = (text: string): boolean => /^(#{1,3} |- |\d+\. |\||!\[)|\*\S|\$[^\s$]/m.test(text)
 
 export function parseInline(source: string): Piece[] {
   const pieces: Piece[] = []
@@ -36,8 +39,9 @@ export function parseInline(source: string): Piece[] {
   for (const found of source.matchAll(INLINE)) {
     push('text', source.slice(last, found.index))
     if (found[0] === '\\*') push('text', '*')
-    else if (found[1] !== undefined) push('bold', found[1].replaceAll('\\*', '*'))
-    else push('italic', (found[2] ?? '').replaceAll('\\*', '*'))
+    else if (found[1] !== undefined) pieces.push({ kind: 'math', text: found[1] })
+    else if (found[2] !== undefined) push('bold', found[2].replaceAll('\\*', '*'))
+    else push('italic', (found[3] ?? '').replaceAll('\\*', '*'))
     last = (found.index ?? 0) + found[0].length
   }
   push('text', source.slice(last))
@@ -61,6 +65,7 @@ export function parseRich(text: string): RichBlock[] {
   for (const raw of lines) {
     const line = raw.trimEnd()
     const image = IMAGE.exec(line.trim())
+    const equation = EQUATION.exec(line.trim())
     const heading = HEADING.exec(line)
     const bullet = BULLET.exec(line)
     const numbered = NUMBERED.exec(line)
@@ -68,6 +73,9 @@ export function parseRich(text: string): RichBlock[] {
     else if (image) {
       flush()
       blocks.push({ kind: 'img', id: image[2] ?? '', alt: image[1] ?? '' })
+    } else if (equation) {
+      flush()
+      blocks.push({ kind: 'equation', latex: equation[1] ?? '' })
     } else if (heading) {
       flush()
       blocks.push({ kind: 'h', level: (heading[1]?.length ?? 2) === 3 ? 3 : 2, pieces: parseInline(heading[2] ?? '') })
