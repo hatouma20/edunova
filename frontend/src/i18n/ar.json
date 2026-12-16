@@ -751,7 +751,17 @@
       "week": "هذا الأسبوع",
       "toValidate": "بانتظار المراجعة",
       "pupils": "{n} تلميذ | {n} تلاميذ",
-      "lessonsCount": "{n} حصة | {n} حصص"
+      "lessonsCount": "{n} حصة | {n} حصص",
+      "bubble": "منصة تعليمية مبتكرة وآمنة",
+      "newAccounts": "حسابات جديدة",
+      "quickProfiles": "قبول معلّم",
+      "quickPublish": "نشر دورة",
+      "quickUsers": "إدارة المستخدمين",
+      "quickReports": "عرض التقارير",
+      "quickSettings": "الإعدادات",
+      "quickSupport": "الدعم",
+      "seeAll": "عرض الكل",
+      "students": "تلاميذ"
     }
   },
   "audit": {

@@ -2,9 +2,9 @@
 import { computed } from 'vue'
 
 /** Courbe d'une valeur par jour, sans bibliothèque : un tracé SVG lisible aussi par un lecteur d'écran. */
-const props = defineProps<{ values: number[]; label: string; from?: string; to?: string }>()
+const props = defineProps<{ values: number[]; label: string; from?: string; to?: string; legend?: string }>()
 
-const W = 600
+const W = 760
 const H = 170
 const PAD = { top: 14, right: 12, bottom: 8, left: 30 }
 const top = computed(() => Math.max(4, Math.ceil(Math.max(0, ...props.values) / 4) * 4))
@@ -29,11 +29,19 @@ const line = computed(() => {
 const area = computed(() => (line.value ? `${line.value} L${x(props.values.length - 1)},${H - PAD.bottom} L${x(0)},${H - PAD.bottom} Z` : ''))
 const ticks = computed(() => [0, 1, 2, 3, 4].map((i) => ({ value: (top.value * i) / 4, y: y((top.value * i) / 4) })))
 const last = computed(() => points.value[points.value.length - 1])
+const lastValue = computed(() => props.values[props.values.length - 1] ?? 0)
+/** Bulle au-dessus du dernier point ; calée dans le cadre pour ne pas sortir du tracé. */
+const bubble = computed(() => {
+  const [px, py] = last.value ?? [0, 0]
+  const w = String(lastValue.value).length * 8 + 22
+  return { x: Math.min(px - w / 2, W - PAD.right - w), y: Math.max(py - 34, 2), w }
+})
 const total = computed(() => props.values.reduce((sum, value) => sum + value, 0))
 </script>
 
 <template>
   <figure class="m-0">
+    <p v-if="legend" class="mb-1 flex items-center justify-center gap-2 text-xs font-medium text-slate-600"><span class="size-2.5 rounded-full bg-brand-600" aria-hidden="true" />{{ legend }}</p>
     <svg :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="`${label} : ${total}`" class="h-auto w-full">
       <defs>
         <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
@@ -41,7 +49,7 @@ const total = computed(() => props.values.reduce((sum, value) => sum + value, 0)
           <stop offset="1" stop-color="var(--color-brand-500)" stop-opacity="0" />
         </linearGradient>
       </defs>
-      <g class="text-slate-400" font-size="11">
+      <g class="text-slate-400" font-size="12.5">
         <g v-for="tick in ticks" :key="tick.value">
           <line :x1="PAD.left" :x2="W - PAD.right" :y1="tick.y" :y2="tick.y" class="stroke-slate-200" stroke-dasharray="3 4" />
           <text :x="PAD.left - 8" :y="tick.y + 4" text-anchor="end" fill="currentColor" dir="ltr">{{ tick.value }}</text>
@@ -52,6 +60,10 @@ const total = computed(() => props.values.reduce((sum, value) => sum + value, 0)
       <g v-if="last">
         <circle :cx="last[0]" :cy="last[1]" r="9" class="fill-brand-600/15" />
         <circle :cx="last[0]" :cy="last[1]" r="4.5" class="fill-brand-600 stroke-surface" stroke-width="2" />
+        <g v-if="legend">
+          <rect :x="bubble.x" :y="bubble.y" :width="bubble.w" height="24" rx="7" class="fill-brand-700" />
+          <text :x="bubble.x + bubble.w / 2" :y="bubble.y + 16.5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" dir="ltr">{{ lastValue }}</text>
+        </g>
       </g>
     </svg>
     <figcaption v-if="from || to" class="mt-1 flex justify-between ps-[5%] text-xs text-slate-500">

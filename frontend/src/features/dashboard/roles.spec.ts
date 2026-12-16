@@ -22,7 +22,7 @@ const teacherStats = {
     { id: 'b1', status: 'pending', starts_at: future, ends_at: future, mode: 'online', price_millimes: 0, teacher_id: 't1', teacher_name: 'Moi', student_id: 's1', student_name: 'Amal Trabelsi', reviewed: false },
   ],
   grading: [{ assessment_id: 'a9', title: 'Devoir 7', course_title: 'Fractions', copies: 3 }],
-  top_courses: [{ id: 'c1', title: 'Fractions', status: 'published', blocked: false, lessons: 4, students: 14 }],
+  top_courses: [{ id: 'c1', title: 'Fractions', subject: 'math', status: 'published', blocked: false, lessons: 4, students: 14 }],
   enrollments_14d: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 3],
 }
 
@@ -82,7 +82,7 @@ describe('admin dashboard', () => {
         bookings_pending: 2,
         recent_users: [{ id: 'u1', full_name: 'Sami Ben Ali', role: 'teacher', created_at: future }],
         signups_14d: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 3],
-        top_courses: [{ id: 'c9', title: 'Fractions et décimaux', status: 'published', blocked: false, lessons: 4, students: 12 }],
+        top_courses: [{ id: 'c9', title: 'Fractions et décimaux', subject: 'math', status: 'published', blocked: false, lessons: 4, students: 12 }],
       },
       'GET /admin/audit': { items: [{ id: 1, action: 'admin.profile_approved', actor_name: 'Karim Admin', target_name: 'Sami Ben Ali', created_at: future }], total: 1, page: 1, page_size: 30 },
     })
@@ -94,6 +94,11 @@ describe('admin dashboard', () => {
     expect(wrapper.text()).toContain('Teacher profile approved')
     expect(wrapper.text()).toContain('Fractions et décimaux')
     expect(wrapper.text()).toContain('12 students')
+    // Maquette administrateur : part des élèves au centre, déconnexion en icône, carte du compte dans le menu.
+    expect(wrapper.text()).toContain('68%')
+    expect(wrapper.findAll('[data-test=logout]')).toHaveLength(1)
+    expect(wrapper.find('header [data-test=logout]').exists()).toBe(true)
+    expect(wrapper.find('main a[href="/library/publish"]').exists()).toBe(true)
   })
 })
 

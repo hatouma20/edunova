@@ -200,3 +200,12 @@ html.dark .hero-soft {
   background-image: radial-gradient(520px 300px at 100% 100%, rgb(79 70 229 / 0.35), transparent 70%), linear-gradient(115deg, #1a2147, #242a63);
   color: #f1f5ff;
 }
+
+/* Barre du haut collée : un voile du fond de page pour que le contenu qui défile ne passe pas sous la recherche. */
+.topbar {
+  background-color: rgb(238 242 255 / 0.85);
+  backdrop-filter: blur(10px);
+}
+html.dark .topbar {
+  background-color: rgb(15 23 42 / 0.85);
+}

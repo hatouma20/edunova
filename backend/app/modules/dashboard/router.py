@@ -32,6 +32,7 @@ Admin = Annotated[User, Depends(require_role(*ADMIN_ROLES))]
 class CourseLine(BaseModel):
     id: uuid.UUID
     title: str
+    subject: str
     status: str
     blocked: bool
     lessons: int
@@ -228,6 +229,7 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
             CourseLine(
                 id=course.id,
                 title=course.title,
+                subject=course.subject,
                 status=course.status,
                 blocked=course.blocked_note is not None,
                 lessons=lessons,
@@ -295,6 +297,7 @@ def admin_dashboard(_: Admin, db: Db) -> AdminDashboard:
             CourseLine(
                 id=course.id,
                 title=course.title,
+                subject=course.subject,
                 status=course.status,
                 blocked=False,
                 lessons=count(db, select(Lesson.id).where(Lesson.course_id == course.id)),

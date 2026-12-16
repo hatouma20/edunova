@@ -9,6 +9,7 @@ import UserAvatar from '../../components/UserAvatar.vue'
 import { useLoad } from '../../lib/use'
 import { subjectStyle } from '../../lib/subjects'
 import { homeOf, useAuthStore } from '../../stores/auth'
+import { SUBJECT_THUMBS } from '../../lib/subjectThumb'
 import { useCatalog } from '../../stores/catalog'
 
 /** Illustrations de la maquette, dans le dossier public : Vite les sert telles quelles. */
@@ -16,14 +17,7 @@ const HERO = '/home/hero-full.jpg'
 const GIFT = '/home/gift.jpg'
 const TROPHY = '/home/trophy.jpg'
 const JOIN = '/home/join-full.jpg'
-const THUMBS: Record<string, string> = {
-  math: '/home/c-math.jpg',
-  physics: '/home/c-physics.jpg',
-  french: '/home/c-french.jpg',
-  arabic: '/home/c-french.jpg',
-  english: '/home/c-french.jpg',
-  computer_science: '/home/c-computing.jpg',
-}
+const THUMBS = SUBJECT_THUMBS
 const { t } = useI18n()
 const auth = useAuthStore()
 const { label } = useCatalog()

@@ -751,7 +751,17 @@
       "week": "cette semaine",
       "toValidate": "à valider",
       "pupils": "{n} élève | {n} élèves",
-      "lessonsCount": "{n} leçon | {n} leçons"
+      "lessonsCount": "{n} leçon | {n} leçons",
+      "bubble": "Une plateforme éducative innovante et sécurisée",
+      "newAccounts": "Nouveaux comptes",
+      "quickProfiles": "Valider un enseignant",
+      "quickPublish": "Publier un cours",
+      "quickUsers": "Gérer les utilisateurs",
+      "quickReports": "Voir les rapports",
+      "quickSettings": "Paramètres",
+      "quickSupport": "Support",
+      "seeAll": "Voir toutes",
+      "students": "élèves"
     }
   },
   "audit": {
