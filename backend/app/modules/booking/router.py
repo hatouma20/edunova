@@ -13,6 +13,7 @@ from app.modules.booking.schemas import (
     BookingIn,
     BookingOut,
     LessonReviewIn,
+    MeetingIn,
     RescheduleIn,
     SlotIn,
     SlotOut,
@@ -30,7 +31,7 @@ def adult_age(request: Request) -> int:
     return int(request.app.state.settings.adult_age)
 
 
-def upcoming(db: Db, teacher_id: uuid.UUID) -> list[SlotOut]:
+def upcoming(db: Db, teacher_id: uuid.UUID, own: bool = False) -> list[SlotOut]:
     slots = db.scalars(
         select(TeacherSlot)
         .where(
@@ -41,7 +42,7 @@ def upcoming(db: Db, teacher_id: uuid.UUID) -> list[SlotOut]:
         .order_by(TeacherSlot.starts_at)
         .limit(100)
     )
-    return [service.slot_out(db, slot) for slot in slots]
+    return [service.slot_out(db, slot, own=own) for slot in slots]
 
 
 @router.get("/teachers/{teacher_id}/slots")
@@ -54,7 +55,7 @@ def teacher_availability(teacher_id: uuid.UUID, db: Db) -> list[SlotOut]:
 
 @router.get("/teacher/slots")
 def my_slots(teacher: Teacher, db: Db) -> list[SlotOut]:
-    return upcoming(db, teacher.id)
+    return upcoming(db, teacher.id, own=True)
 
 
 @router.post("/teacher/slots", status_code=201)
@@ -92,6 +93,39 @@ def cancel_slot(slot_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
         family = service.family_of(db, booking.student_id)
         notify(db, family, "booking_cancelled", at=service.iso(slot))
     db.commit()
+
+
+@router.put("/teacher/slots/{slot_id}/meeting")
+def set_meeting(slot_id: uuid.UUID, body: MeetingIn, teacher: Teacher, db: Db) -> SlotOut:
+    """Colle le lien de visio (avant la séance) puis celui de l'enregistrement (après)."""
+    slot = db.scalar(
+        select(TeacherSlot)
+        .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
+        .with_for_update()
+    )
+    if slot is None or slot.cancelled_at:
+        raise service.NOT_FOUND
+    now = datetime.now(UTC)
+    if body.meeting_url and slot.mode != "online":
+        raise ApiError(422, "slot_not_online", "Only an online lesson has a meeting link")
+    if body.meeting_url and slot.ends_at <= now:
+        raise ApiError(409, "lesson_over", "This lesson is over")
+    if body.recording_url and slot.starts_at > now:
+        raise ApiError(409, "recording_too_early", "The recording comes after the lesson")
+    new_meeting = body.meeting_url and body.meeting_url != slot.meeting_url
+    new_recording = body.recording_url and body.recording_url != slot.recording_url
+    slot.meeting_url, slot.recording_url = body.meeting_url, body.recording_url
+    if new_meeting or new_recording:
+        confirmed = db.scalars(
+            select(Booking.student_id).where(
+                Booking.slot_id == slot.id, Booking.status == "confirmed"
+            )
+        ).all()
+        family = {person for student in confirmed for person in service.family_of(db, student)}
+        kind = "meeting_link" if new_meeting else "recording_ready"
+        notify(db, family, kind, at=service.iso(slot))
+    db.commit()
+    return service.slot_out(db, slot, own=True)
 
 
 @router.get("/bookings")

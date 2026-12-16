@@ -2,7 +2,19 @@ import uuid
 from datetime import datetime, timedelta
 from typing import Annotated, Literal
 
-from pydantic import AwareDatetime, BaseModel, Field, StringConstraints, model_validator
+from pydantic import (
+    AwareDatetime,
+    BaseModel,
+    Field,
+    HttpUrl,
+    StringConstraints,
+    TypeAdapter,
+    ValidationError,
+    field_validator,
+    model_validator,
+)
+
+MAX_LINK = 300
 
 
 class SlotIn(BaseModel):
@@ -25,6 +37,29 @@ class SlotOut(BaseModel):
     capacity: int
     remaining: int
     mode: str
+    meeting_url: str | None = None  # seulement dans la liste de l'enseignant
+    recording_url: str | None = None
+
+
+class MeetingIn(BaseModel):
+    """Liens collés par l'enseignant : https seulement, sans identifiants dans l'adresse."""
+
+    meeting_url: str | None = None
+    recording_url: str | None = None
+
+    @field_validator("meeting_url", "recording_url")
+    @classmethod
+    def https_link(cls, value: str | None) -> str | None:
+        value = (value or "").strip()
+        if not value:
+            return None
+        try:
+            url = TypeAdapter(HttpUrl).validate_python(value)
+        except ValidationError as error:
+            raise ValueError("a link must be a valid address") from error
+        if url.scheme != "https" or url.username or url.password or len(value) > MAX_LINK:
+            raise ValueError("a link must be a short https address")
+        return value
 
 
 class BookingIn(BaseModel):
@@ -49,6 +84,8 @@ class BookingOut(BaseModel):
     student_id: uuid.UUID
     student_name: str
     reviewed: bool
+    meeting_url: str | None = None
+    recording_url: str | None = None
 
 
 class LessonReviewIn(BaseModel):
