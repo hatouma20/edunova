@@ -59,7 +59,7 @@ const arrow = 'rtl:rotate-180'
   <div class="pb-[15px]">
     <!-- Bandeau : le fond de la maquette passe derrière l'en-tête ; le texte est à gauche, l'illustration à droite. -->
     <section class="relative isolate overflow-hidden bg-[linear-gradient(100deg,#e4ebff_0%,#dce6fe_40%,#cfddfd_60%)] text-[#0b1b4d] xl:min-h-[24.75rem]">
-      <img :src="HERO" alt="" aria-hidden="true" width="972" height="398" class="pointer-events-none absolute end-0 top-0 -z-10 hidden h-[24.75rem] w-auto max-w-none object-cover object-right [mask-image:linear-gradient(to_right,transparent,black_9%)] lg:block" />
+      <img :src="HERO" alt="" aria-hidden="true" width="972" height="398" class="pointer-events-none absolute end-0 top-0 -z-10 hidden h-[24.75rem] w-auto max-w-none object-cover object-right [--cut:max(0px,calc(1572px_-_100vw))] [mask-image:linear-gradient(to_right,transparent_var(--cut),black_calc(var(--cut)+88px))] rtl:[mask-image:linear-gradient(to_left,transparent_var(--cut),black_calc(var(--cut)+88px))] xl:block" />
       <span aria-hidden="true" class="pointer-events-none absolute start-7 top-28 hidden grid-cols-2 gap-x-3.5 gap-y-3 xl:grid">
         <i v-for="n in 10" :key="n" class="size-2 rounded-full bg-[#3b82f6]" :style="{ opacity: 0.95 - Math.floor((n - 1) / 2) * 0.17 }" />
       </span>

@@ -274,7 +274,7 @@ async function logout() {
         </div>
       </header>
       <header v-else class="z-30 print:hidden" :class="home ? 'absolute inset-x-0 top-0' : 'sticky top-0 border-b border-white/70 bg-[#e4ebff]/90 backdrop-blur'">
-        <div class="mx-auto flex max-w-[1672px] flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 sm:px-6 xl:min-h-[72px] xl:flex-nowrap xl:px-10">
+        <div class="mx-auto flex max-w-[1672px] flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 sm:px-6 xl:min-h-[72px] xl:flex-nowrap xl:px-6 2xl:px-8 3xl:px-10">
           <RouterLink to="/" class="flex shrink-0 items-center gap-2.5">
             <BrandMark light class="size-12 drop-shadow-[0_4px_8px_rgba(31,79,216,0.35)]" />
             <span class="leading-none">
@@ -287,16 +287,18 @@ async function logout() {
           </button>
 
           <div id="site-menu" class="max-h-[calc(100dvh-5rem)] basis-full flex-col gap-3 overflow-y-auto rounded-2xl bg-white/90 p-3 pb-3 xl:contents xl:max-h-none xl:overflow-visible" :class="open ? 'flex' : 'hidden'">
-            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 xl:order-none xl:ms-[6rem] xl:flex-1 xl:flex-row xl:items-center xl:gap-1">
-              <RouterLink v-for="[to, key, icon] in publicLinks" :key="key" :to="to" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-2 text-[0.8rem] font-semibold text-[#0b1b4d] transition hover:bg-white/70" active-class="" :exact-active-class="to === '/' ? 'bg-gradient-to-b! from-[#3b82f6]! to-[#1d4ed8]! text-white! shadow-[0_6px_16px_-4px_rgba(29,78,216,0.7)]' : ''">
+            <nav :aria-label="t('nav.main')" class="order-1 flex flex-col gap-1 xl:order-none xl:ms-4 xl:flex-1 xl:flex-row xl:items-center xl:gap-0.5 2xl:ms-8 3xl:ms-[6rem] 3xl:gap-1">
+              <RouterLink v-for="[to, key, icon] in publicLinks" :key="key" :to="to" class="inline-flex items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-2 text-[0.8rem] font-semibold text-[#0b1b4d] xl:px-2.5 2xl:px-3 3xl:px-3.5 transition hover:bg-white/70" active-class="" :exact-active-class="to === '/' ? 'bg-gradient-to-b! from-[#3b82f6]! to-[#1d4ed8]! text-white! shadow-[0_6px_16px_-4px_rgba(29,78,216,0.7)]' : ''">
                 <AppIcon :name="icon" class="size-[1.1rem] text-[#1f4fd8] [.router-link-exact-active_&]:text-white" />{{ t(`nav.${key}`) }}
               </RouterLink>
             </nav>
             <div class="order-2 flex flex-wrap items-center gap-2 xl:order-none xl:shrink-0 xl:flex-nowrap">
-              <form role="search" class="relative w-full xl:w-[268px]" @submit.prevent="search">
-                <AppIcon name="search" class="pointer-events-none absolute z-10 start-3.5 top-1/2 size-4 -translate-y-1/2 text-[#1f4fd8]" />
-                <input v-model="query" type="search" maxlength="80" class="h-9 w-full rounded-full border-0 bg-white/85 ps-10 pe-3 text-xs text-slate-900 shadow-sm ring-1 ring-white placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="t('home.searchPlaceholder')" :aria-label="t('home.searchPlaceholder')" />
+              <div class="relative w-full xl:h-9 xl:w-9 2xl:w-[232px] 3xl:w-[268px]">
+              <form role="search" class="w-full xl:absolute xl:end-0 xl:top-0 xl:z-10 xl:w-9 xl:transition-[width] xl:focus-within:w-72 2xl:static 2xl:w-full 2xl:focus-within:w-full" @submit.prevent="search">
+                <AppIcon name="search" class="pointer-events-none absolute z-10 start-3.5 top-1/2 size-4 -translate-y-1/2 text-[#1f4fd8] xl:start-2.5 2xl:start-3.5" />
+                <input v-model="query" type="search" maxlength="80" class="h-9 w-full rounded-full border-0 bg-white/85 ps-10 pe-3 text-xs xl:px-0 xl:focus:ps-10 xl:focus:pe-3 2xl:ps-10 2xl:pe-3 text-slate-900 shadow-sm ring-1 ring-white placeholder:text-slate-500 xl:cursor-pointer xl:placeholder-transparent xl:focus:cursor-text xl:focus:placeholder:text-slate-500 2xl:cursor-text 2xl:placeholder:text-slate-500 focus:ring-2 focus:ring-brand-600 focus:outline-none" :placeholder="t('home.searchPlaceholder')" :aria-label="t('home.searchPlaceholder')" />
               </form>
+              </div>
               <LanguageMenu small />
               <template v-if="auth.user">
                 <RouterLink to="/dashboard" class="inline-flex h-9 items-center whitespace-nowrap rounded-full bg-gradient-to-b from-[#1b63f5] to-[#0a3fd6] px-5 text-[0.8rem] font-semibold text-white shadow-md transition hover:brightness-110">{{ t('home.mySpace') }}</RouterLink>
