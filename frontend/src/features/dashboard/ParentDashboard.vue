@@ -8,20 +8,21 @@ import AppIcon from '../../components/AppIcon.vue'
 import RingProgress from '../../components/charts/RingProgress.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import UserAvatar from '../../components/UserAvatar.vue'
-import { thumbOf } from '../../lib/subjectThumb'
+import { subjectStyle } from '../../lib/subjects'
 import { useFormat, useLoad } from '../../lib/use'
+import { useCatalog } from '../../stores/catalog'
 import { useAuthStore } from '../../stores/auth'
 import ResourceRow from '../resources/ResourceRow.vue'
 import DashEmpty from './DashEmpty.vue'
 import DashHero from './DashHero.vue'
-import DateBadge from './DateBadge.vue'
 import DashPanel from './DashPanel.vue'
-import SoftStat from './SoftStat.vue'
+import PastelStat from './PastelStat.vue'
 
 const HERO = '/dash/parent-hero.jpg'
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const auth = useAuthStore()
 const { date } = useFormat()
+const { label } = useCatalog()
 
 const children = useLoad(() => api<User[]>('GET', '/family/children'))
 const courses = useLoad(() => api<Progress[]>('GET', '/my/courses'))
@@ -94,6 +95,17 @@ const bars = computed(() =>
     .slice(0, 5)
     .map((item) => ({ id: item.course_id, title: item.title, percent: Math.round((item.completed / Math.max(item.lessons, 1)) * 100) })),
 )
+/** Mot d'encouragement tiré de l'avancement réel (leçons terminées sur leçons proposées). */
+const praise = computed(() => {
+  const card = current.value
+  const percent = card && card.lessons ? (card.done / card.lessons) * 100 : 0
+  const tier = percent >= 80 ? 'great' : percent >= 40 ? 'good' : percent > 0 ? 'start' : 'zero'
+  return { title: t(`dashboard.parent.${tier}Title`), text: t(`dashboard.parent.${tier}Text`) }
+})
+const weekday = (iso: string) => new Intl.DateTimeFormat(locale.value, { weekday: 'short' }).format(new Date(iso))
+const dayOf = (iso: string) => new Intl.DateTimeFormat(locale.value, { day: 'numeric' }).format(new Date(iso))
+const monthOf = (iso: string) => new Intl.DateTimeFormat(locale.value, { month: 'short' }).format(new Date(iso))
+const hours = (iso: string) => new Intl.DateTimeFormat(locale.value, { hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
 const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0] ?? '')
 </script>
 
@@ -109,7 +121,6 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
         <option v-for="card in cards" :key="card.child.id" :value="card.child.id">{{ card.child.full_name }}</option>
       </select>
     </label>
-    <RouterLink to="/children" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-brand-600 to-violet-600 px-5 py-2 text-sm font-semibold text-white shadow-md transition hover:brightness-110">{{ t('nav.children') }}</RouterLink>
   </DashHero>
 
   <StateBlock :loading="loading" :error="error">
@@ -118,30 +129,29 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
       <RouterLink to="/children" class="btn">{{ t('children.add') }}</RouterLink>
     </div>
     <template v-else-if="current">
-      <ul class="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <SoftStat icon="trend" tone="bg-emerald-100 text-emerald-700" :value="current.average === null ? '–' : current.average" :unit="current.average === null ? '' : ' %'" :label="t('dashboard.parent.quizAverage')" />
-        <SoftStat icon="book" tone="bg-brand-50 text-brand-700" :value="current.followed" :label="t('dashboard.coursesFollowed')" :hint="`${current.done} / ${current.lessons} ${t('dashboard.lessonsDone').toLowerCase()}`" />
-        <SoftStat icon="check" tone="bg-sky-100 text-sky-800" :value="current.handed" :label="t('dashboard.parent.handed')" :hint="current.due ? t('dashboard.parent.due', { count: current.due }) : undefined" to="/my/assessments" />
-        <SoftStat icon="star" tone="bg-amber-100 text-amber-700" :value="current.mark === null ? '–' : current.mark" :unit="current.mark === null ? '' : ' / 20'" :label="t('dashboard.parent.markLabel')" :hint="`${current.points} ${t('dashboard.points').toLowerCase()}`" />
+      <ul class="mb-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <PastelStat icon="trophy" hue="green" :value="current.average === null ? '–' : current.average" :unit="current.average === null ? '' : ' %'" :label="t('dashboard.parent.quizAverage')" />
+        <PastelStat icon="calendar" hue="violet" :value="current.followed" :label="t('dashboard.coursesFollowed')" :hint="`${current.done} / ${current.lessons} ${t('dashboard.lessonsDone').toLowerCase()}`" to="/my/courses" />
+        <PastelStat icon="check" hue="blue" :value="current.handed" :label="t('dashboard.parent.handed')" :hint="current.due ? t('dashboard.parent.due', { count: current.due }) : undefined" to="/my/assessments" />
+        <PastelStat icon="star" hue="amber" :value="current.mark === null ? '–' : current.mark" :unit="current.mark === null ? '' : ' / 20'" :label="t('dashboard.parent.markLabel')" :hint="`${current.points} ${t('dashboard.points').toLowerCase()}`" />
       </ul>
 
       <div class="mb-4 grid gap-4 lg:grid-cols-5">
         <DashPanel :title="t('dashboard.parent.progressOf', { name: childFirst })" to="/my/courses" :more="t('dashboard.parent.details')" class="lg:col-span-3">
           <div class="flex flex-wrap items-center gap-5">
-            <RingProgress :value="current.done" :max="current.lessons" :label="t('dashboard.lessonsDone')" :size="120" />
+            <RingProgress :value="current.done" :max="current.lessons" :label="t('dashboard.lessonsDone')" :size="124" />
             <div class="min-w-0 flex-1">
-              <p class="text-lg font-extrabold" dir="ltr">{{ current.done }} / {{ current.lessons }}</p>
-              <p class="muted">{{ t('dashboard.lessonsDone') }}</p>
-              <p class="mt-2 text-sm font-semibold">{{ t('dashboard.parent.quizAverage') }} : <span dir="ltr">{{ current.average === null ? '–' : `${current.average} %` }}</span></p>
+              <p class="text-lg font-extrabold leading-tight">{{ praise.title }}</p>
+              <p class="muted">{{ praise.text }}</p>
+              <p class="mt-2 text-sm font-semibold"><span dir="ltr">{{ current.done }} / {{ current.lessons }}</span> {{ t('dashboard.lessonsDone').toLowerCase() }}</p>
               <div class="mt-2 flex flex-wrap gap-2">
                 <span class="pill" :class="current.due ? 'pill-warn' : 'pill-neutral'">{{ t('dashboard.parent.due', { count: current.due }) }}</span>
                 <span v-if="current.missed" class="pill pill-danger">{{ t('dashboard.parent.missed', { count: current.missed }) }}</span>
-                <span v-if="current.mark !== null" class="pill pill-success">{{ t('dashboard.parent.mark', { mark: current.mark }) }}</span>
               </div>
             </div>
             <ul v-if="bars.length" class="flex h-24 items-end gap-2" role="img" :aria-label="t('dashboard.coursesFollowed')">
-              <li v-for="bar in bars" :key="bar.id" :title="`${bar.title} : ${bar.percent} %`" class="flex h-full w-4 items-end rounded-md bg-brand-50">
-                <span class="block w-full rounded-md bg-gradient-to-t from-brand-600 to-violet-400" :style="{ height: `${Math.max(bar.percent, 6)}%` }" />
+              <li v-for="bar in bars" :key="bar.id" :title="`${bar.title} : ${bar.percent} %`" class="flex h-full w-5 items-end rounded-md bg-brand-50">
+                <span class="block w-full rounded-md bg-gradient-to-t from-brand-600 to-violet-400" :style="{ height: `${Math.max(bar.percent, 14)}%` }" />
               </li>
             </ul>
           </div>
@@ -164,15 +174,13 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
       <div class="mb-4 grid gap-4 lg:grid-cols-5">
         <DashPanel :title="t('dashboard.parent.favourites', { name: childFirst })" to="/my/courses" :more="t('dashboard.parent.more')" class="lg:col-span-3">
           <DashEmpty v-if="!followedCourses.length" icon="book" :text="t('dashboard.noCourses')" />
-          <ul v-else class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <ul v-else class="grid grid-cols-3 gap-3">
             <li v-for="item in followedCourses" :key="item.course_id">
-              <RouterLink :to="`/courses/${item.course_id}`" class="block h-full overflow-hidden rounded-2xl border border-slate-200 bg-surface shadow-sm transition hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-lift">
-                <img :src="thumbOf(item.subject)" alt="" loading="lazy" class="h-20 w-full object-cover" />
-                <span class="block p-2.5">
-                  <span class="line-clamp-1 text-[0.8rem] font-bold" dir="auto">{{ item.title }}</span>
-                  <span class="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-slate-100"><span class="block h-full rounded-full bg-emerald-500" :style="{ width: `${Math.round((item.completed / Math.max(item.lessons, 1)) * 100)}%` }" /></span>
-                  <span class="muted mt-1 block" dir="ltr">{{ item.completed }} / {{ item.lessons }}</span>
-                </span>
+              <RouterLink :to="`/courses/${item.course_id}`" class="flex h-full flex-col items-center gap-1 text-center transition hover:-translate-y-0.5">
+                <span class="grid h-20 w-full place-items-center rounded-2xl" :class="subjectStyle(item.subject).tint"><AppIcon :name="subjectStyle(item.subject).icon" class="size-10" /></span>
+                <span class="line-clamp-1 w-full text-[0.8rem] font-bold" dir="auto">{{ item.title }}</span>
+                <span class="muted">{{ label('subjects', item.subject) }}</span>
+                <span class="block h-1.5 w-full overflow-hidden rounded-full bg-slate-100"><span class="block h-full rounded-full bg-emerald-500" :style="{ width: `${Math.round((item.completed / Math.max(item.lessons, 1)) * 100)}%` }" /></span>
               </RouterLink>
             </li>
           </ul>
@@ -184,12 +192,17 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
           </DashEmpty>
           <ul v-else class="divide-y divide-slate-100">
             <li v-for="booking in sessions" :key="booking.id" class="flex items-center gap-3 px-5 py-3">
-              <DateBadge :iso="booking.starts_at" />
+              <span class="grid size-14 shrink-0 place-content-center rounded-xl bg-sky-50 text-center text-sky-900 ring-1 ring-sky-100" aria-hidden="true">
+                <span class="text-[0.65rem] font-semibold capitalize leading-none">{{ weekday(booking.starts_at) }}</span>
+                <span class="text-xl font-extrabold leading-tight" dir="ltr">{{ dayOf(booking.starts_at) }}</span>
+                <span class="text-[0.65rem] font-semibold capitalize leading-none">{{ monthOf(booking.starts_at) }}</span>
+              </span>
               <div class="min-w-0 flex-1">
-                <p class="truncate text-sm font-semibold" dir="auto">{{ booking.teacher_name }}</p>
-                <p class="muted truncate" dir="auto">{{ booking.student_name }} · {{ date(booking.starts_at) }}</p>
+                <p class="truncate text-sm font-bold" dir="auto">{{ t('dashboard.parent.sessionWith', { name: booking.teacher_name }) }}</p>
+                <p class="muted truncate" dir="auto">{{ booking.student_name }}</p>
+                <p class="muted" dir="ltr">{{ hours(booking.starts_at) }} – {{ hours(booking.ends_at) }}</p>
               </div>
-              <span class="pill" :class="booking.status === 'confirmed' ? 'pill-success' : 'pill-warn'">{{ t(`bookings.${booking.status}`) }}</span>
+              <RouterLink to="/bookings" class="inline-flex min-h-8 shrink-0 items-center rounded-lg bg-[#3b3fd1] px-3 text-xs font-semibold text-white hover:brightness-110">{{ t('dashboard.parent.open') }}</RouterLink>
             </li>
           </ul>
         </DashPanel>
@@ -197,10 +210,10 @@ const childFirst = computed(() => current.value?.child.full_name.split(/\s+/)[0]
 
       <div class="grid gap-4 lg:grid-cols-5">
         <section class="relative isolate flex flex-col justify-center gap-3 overflow-hidden rounded-3xl bg-gradient-to-r from-[#c7d2fe] via-[#ddd6fe] to-[#fde7b0] p-6 text-[#0f172a] shadow-card lg:col-span-3">
-          <span class="absolute -end-2 top-1/2 -translate-y-1/2 text-8xl opacity-90" aria-hidden="true">🏆</span>
+          <span class="absolute end-4 top-1/2 flex -translate-y-1/2 items-end gap-1 text-7xl" aria-hidden="true"><span>🏆</span><span class="-mb-2 text-6xl">⭐</span></span>
           <h2 class="text-xl font-extrabold">{{ t('dashboard.parent.encourage', { name: childFirst }) }}</h2>
-          <p class="max-w-sm text-sm font-medium opacity-80">{{ t('dashboard.parent.encourageText', { n: current.points }) }}</p>
-          <RouterLink to="/children" class="inline-flex min-h-10 w-fit items-center rounded-xl bg-[#1e2a6b] px-4 text-sm font-semibold text-white shadow-md transition hover:brightness-125">{{ t('dashboard.parent.seeProgress') }}</RouterLink>
+          <p class="max-w-[15rem] text-sm font-medium opacity-80">{{ t('dashboard.parent.encourageText', { n: current.points }) }}</p>
+          <RouterLink to="/children" class="inline-flex min-h-10 w-fit items-center rounded-xl bg-[#1e2a6b] px-4 text-sm font-semibold text-white shadow-md transition hover:brightness-125">{{ t('dashboard.parent.achievements') }}</RouterLink>
         </section>
 
         <DashPanel :title="t('dashboard.parent.recommended')" to="/library" :more="t('dashboard.parent.all')" class="lg:col-span-2">

@@ -8,6 +8,7 @@ import AppIcon, { type IconName } from '../../components/AppIcon.vue'
 import AreaChart from '../../components/charts/AreaChart.vue'
 import DonutChart, { type Slice } from '../../components/charts/DonutChart.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import { ago } from '../../lib/ago'
 import { thumbOf } from '../../lib/subjectThumb'
 import { useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
@@ -25,15 +26,6 @@ interface Entry { id: number; action: string; actor_name: string | null; target_
 const audit = useLoad(() => api<{ items: Entry[] }>('GET', '/admin/audit?page=1'))
 const activity = computed(() => (audit.data.value?.items ?? []).slice(0, 5))
 const actionLabel = (action: string) => (te(`audit.actions.${action.replace(/\./g, '_')}`) ? t(`audit.actions.${action.replace(/\./g, '_')}`) : action)
-/** « Il y a 5 min » : la date exacte n'aide pas à voir ce qui vient de se passer. */
-function ago(iso: string) {
-  const seconds = Math.round((new Date(iso).getTime() - Date.now()) / 1000)
-  const rtf = new Intl.RelativeTimeFormat(locale.value, { numeric: 'auto', style: 'short' })
-  for (const [unit, size] of [['day', 86_400], ['hour', 3_600], ['minute', 60]] as const) {
-    if (Math.abs(seconds) >= size) return rtf.format(Math.trunc(seconds / size), unit)
-  }
-  return rtf.format(0, 'second')
-}
 /** Une icône et une teinte par famille d'action du journal. */
 function kind(action: string): { icon: IconName; tone: string } {
   if (action.startsWith('resource')) return { icon: 'inbox', tone: 'bg-violet-100 text-violet-700' }
@@ -115,7 +107,7 @@ const studentShare = computed(() => `${Math.round(((stats.data.value?.users.stud
             <li v-for="entry in activity" :key="entry.id" class="flex items-center gap-3 px-5 py-2">
               <span class="grid size-7 shrink-0 place-items-center rounded-md" :class="kind(entry.action).tone"><AppIcon :name="kind(entry.action).icon" class="size-4" /></span>
               <span class="min-w-0 flex-1 truncate text-[0.8rem] font-semibold" dir="auto">{{ actionLabel(entry.action) }}<span class="font-normal text-slate-500"> · {{ entry.actor_name ?? t('audit.system') }}<template v-if="entry.target_name"> · {{ entry.target_name }}</template></span></span>
-              <span class="muted shrink-0">{{ ago(entry.created_at) }}</span>
+              <span class="muted shrink-0">{{ ago(entry.created_at, locale) }}</span>
             </li>
           </ul>
           <DashEmpty v-else icon="clock" :text="t('audit.empty')" />
