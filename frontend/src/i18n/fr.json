@@ -36,7 +36,10 @@
     "settings": "Paramètres",
     "support": "Support",
     "meetings": "Réunions",
-    "activities": "Activités"
+    "activities": "Activités",
+    "followUp": "Suivi scolaire",
+    "coursesActivities": "Cours & Activités",
+    "helpSupport": "Aide & Support"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -643,6 +646,7 @@
       "all": "Tous"
     },
     "hello": "Bonjour, {name}",
+    "helloPlain": "Bonjour {name}",
     "intro": "Voici où vous en êtes dans votre travail.",
     "points": "Points",
     "lessonsDone": "Leçons terminées",
@@ -728,7 +732,14 @@
       "encourage": "Encouragez {name} !",
       "encourageText": "Chaque effort compte : {n} points gagnés jusqu'ici.",
       "seeProgress": "Voir ses enfants",
-      "noResource": "Aucune ressource pour son niveau."
+      "noResource": "Aucune ressource pour son niveau.",
+      "lead": "Suivez les progrès de vos enfants en toute simplicité",
+      "details": "Voir détails",
+      "recent": "Activités récentes",
+      "more": "Voir plus",
+      "planning": "Voir planning",
+      "all": "Voir tout",
+      "noActivity": "Aucune activité pour le moment."
     },
     "admin": {
       "trend": "Nouveaux comptes · 14 jours",

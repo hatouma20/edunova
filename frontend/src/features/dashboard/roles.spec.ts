@@ -109,7 +109,7 @@ describe('parent dashboard', () => {
     fakeApi({
       'GET /auth/me': session('parent'),
       'GET /family/children': [child],
-      'GET /my/courses': [{ course_id: 'c1', title: 'Fractions', student_id: 's1', student_name: 'Amal Trabelsi', lessons: 4, completed: 3, average: 80 }],
+      'GET /my/courses': [{ course_id: 'c1', title: 'Fractions', subject: 'math', student_id: 's1', student_name: 'Amal Trabelsi', lessons: 4, completed: 3, average: 80 }],
       'GET /my/rewards': [{ student_id: 's1', student_name: 'Amal Trabelsi', points: 60, badges: [] }],
       'GET /my/assessments': [
         { id: 'a1', kind: 'homework', title: 'Devoir 1', course_title: 'Fractions', due_at: future, student_id: 's1', student_name: 'Amal Trabelsi', status: 'todo', mark: null },
@@ -125,7 +125,9 @@ describe('parent dashboard', () => {
     expect(wrapper.text()).toContain('To hand in: 1')
     expect(wrapper.text()).toContain('Homework average: 14 / 20')
     expect(wrapper.text()).toContain('Devoir 1')
-    expect(wrapper.text()).not.toContain('Devoir 0')
+    // « Activités récentes » : les devoirs rendus y figurent aussi, avec leur note.
+    expect(wrapper.text()).toContain('Devoir 0')
+    expect(wrapper.text()).toContain('14 / 20')
   })
 
   it('switches between children and recommends the library of the child level', async () => {

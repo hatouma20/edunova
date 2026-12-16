@@ -36,7 +36,10 @@
     "settings": "الإعدادات",
     "support": "الدعم",
     "meetings": "الاجتماعات",
-    "activities": "النشاط"
+    "activities": "النشاط",
+    "followUp": "المتابعة الدراسية",
+    "coursesActivities": "الدورات والأنشطة",
+    "helpSupport": "المساعدة والدعم"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -643,6 +646,7 @@
       "all": "الكل"
     },
     "hello": "مرحبًا {name}",
+    "helloPlain": "مرحبًا {name}",
     "intro": "إليك ما بلغته في دراستك.",
     "points": "النقاط",
     "lessonsDone": "دروس منجزة",
@@ -728,7 +732,14 @@
       "encourage": "شجّع {name} !",
       "encourageText": "كل جهد يُحتسب : {n} نقطة حتى الآن.",
       "seeProgress": "عرض أبنائي",
-      "noResource": "لا توجد موارد لمستواه بعد."
+      "noResource": "لا توجد موارد لمستواه بعد.",
+      "lead": "تابعوا تقدم أبنائكم بكل سهولة",
+      "details": "عرض التفاصيل",
+      "recent": "الأنشطة الأخيرة",
+      "more": "عرض المزيد",
+      "planning": "عرض الجدول",
+      "all": "عرض الكل",
+      "noActivity": "لا يوجد نشاط بعد."
     },
     "admin": {
       "trend": "الحسابات الجديدة · 14 يومًا",

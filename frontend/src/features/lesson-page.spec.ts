@@ -95,7 +95,7 @@ describe('lesson page', () => {
 describe('course page', () => {
   it('offers to start at the first lesson, or to resume after the ones already done', async () => {
     const mine = (completed: number) => [
-      { course_id: 'k1', title: 'Numbers', student_id: 's1', student_name: 'Amal', lessons: 3, completed, average: null },
+      { course_id: 'k1', title: 'Numbers', subject: 'math', student_id: 's1', student_name: 'Amal', lessons: 3, completed, average: null },
     ]
     fakeApi({ 'GET /auth/me': session('student'), 'GET /catalog': catalog, 'GET /courses/k1': course, 'GET /my/courses': mine(0) })
     const fresh = await visit('/courses/k1')

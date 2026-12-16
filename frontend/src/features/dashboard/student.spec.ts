@@ -14,8 +14,8 @@ describe('student dashboard', () => {
     fakeApi({
       ...base,
       'GET /my/courses': [
-        { course_id: 'c1', title: 'Fractions', student_id: 's1', student_name: 'Amal', lessons: 4, completed: 4, average: null },
-        { course_id: 'c2', title: 'Equations', student_id: 's1', student_name: 'Amal', lessons: 5, completed: 2, average: 80 },
+        { course_id: 'c1', title: 'Fractions', subject: 'math', student_id: 's1', student_name: 'Amal', lessons: 4, completed: 4, average: null },
+        { course_id: 'c2', title: 'Equations', subject: 'math', student_id: 's1', student_name: 'Amal', lessons: 5, completed: 2, average: 80 },
       ],
       'GET /my/assessments': [],
       'GET /bookings': [],

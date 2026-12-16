@@ -36,7 +36,10 @@
     "settings": "Settings",
     "support": "Support",
     "meetings": "Meetings",
-    "activities": "Activity"
+    "activities": "Activity",
+    "followUp": "School progress",
+    "coursesActivities": "Courses & Activities",
+    "helpSupport": "Help & Support"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -643,6 +646,7 @@
       "all": "All"
     },
     "hello": "Hello, {name}",
+    "helloPlain": "Hello {name}",
     "intro": "Here is where you stand.",
     "points": "Points",
     "lessonsDone": "Lessons done",
@@ -728,7 +732,14 @@
       "encourage": "Encourage {name}!",
       "encourageText": "Every effort counts: {n} points earned so far.",
       "seeProgress": "See your children",
-      "noResource": "No resource for their level yet."
+      "noResource": "No resource for their level yet.",
+      "lead": "Follow your children’s progress with ease",
+      "details": "See details",
+      "recent": "Recent activity",
+      "more": "See more",
+      "planning": "See schedule",
+      "all": "See all",
+      "noActivity": "No activity yet."
     },
     "admin": {
       "trend": "New accounts · 14 days",

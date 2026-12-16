@@ -54,7 +54,7 @@ const admin = [
 const menus: Record<Role, string[][]> = {
   teacher: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/teacher/profile', 'profile'], ['/teacher/courses', 'teacherCourses'], ['/teacher/slots', 'slots'], ['/bookings', 'bookings'], ...common],
   student: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/bookings', 'bookings'], ...common],
-  parent: [['/dashboard', 'dashboard'], ['/library', 'library'], ['/courses', 'courses'], ['/my/assessments', 'assessments'], ['/my/courses', 'myCourses'], ['/games', 'games'], ['/teachers', 'teachers'], ['/children', 'children'], ['/bookings', 'bookings'], ...common],
+  parent: [['/dashboard', 'dashboard'], ['/children', 'children'], ['/my/courses', 'followUp'], ['/courses', 'coursesActivities'], ['/my/assessments', 'assessments'], ['/library', 'library'], ['/teachers', 'teachers'], ['/bookings', 'meetings'], ['/games', 'games'], ['/account', 'settings'], ['/help', 'helpSupport']],
   admin,
   super_admin: admin,
 }
@@ -78,6 +78,9 @@ const ICONS: Record<string, IconName> = {
   users: 'family',
   reports: 'flag',
   audit: 'list',
+  followUp: 'trend',
+  coursesActivities: 'book',
+  helpSupport: 'support',
   tutors: 'teacher',
   students: 'family',
   content: 'book',
