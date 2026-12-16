@@ -6,6 +6,7 @@ import type { Slot } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
+import MeetingLink from '../bookings/MeetingLink.vue'
 import { toTunisIso } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
 
@@ -52,6 +53,7 @@ async function remove(slot: Slot) {
           <span class="pill" :class="slot.remaining ? 'pill-success' : 'pill-warn'">{{ t('teachers.places', { count: slot.remaining }) }}</span>
         </span>
         <button class="btn-light" @click="remove(slot)">{{ t('slots.remove') }}</button>
+        <MeetingLink v-if="slot.mode === 'online'" class="w-full" :url="slot.meeting_url" :slot-id="slot.id" renewable @changed="reload" />
       </li>
     </ul>
   </StateBlock>

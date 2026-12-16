@@ -1,3 +1,4 @@
+import secrets
 import uuid
 from datetime import UTC, datetime
 
@@ -44,6 +45,11 @@ def taken_places(db: Session, slot_id: uuid.UUID) -> int:
         Booking.slot_id == slot_id, Booking.status.in_(ACTIVE_STATUSES)
     )
     return db.scalar(query) or 0
+
+
+def new_meeting_link(base_url: str) -> str:
+    """Une salle de visio neuve : son nom au hasard (80 bits) sert de secret, nul ne le devine."""
+    return f"{base_url.rstrip('/')}/EduNova-{secrets.token_hex(10)}"
 
 
 def slot_out(db: Session, slot: TeacherSlot, *, own: bool = False) -> SlotOut:

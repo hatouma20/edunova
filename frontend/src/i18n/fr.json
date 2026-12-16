@@ -349,8 +349,15 @@
     "watchRecording": "Voir l'enregistrement",
     "meetingLink": "Lien de la visio (Meet, Zoom, Jitsi…)",
     "recordingLink": "Lien de l'enregistrement",
-    "meetingHint": "Créez la réunion dans votre outil de visio puis collez ici son lien (https). L'élève et ses parents le voient dès que la séance est confirmée.",
-    "recordingHint": "Après la séance, collez le lien de l'enregistrement. Enregistrer des mineurs suppose l'accord des familles : ne partagez ce lien qu'ici, avec un accès limité."
+    "meetingHint": "Le lien ci-dessus est créé pour cette séance : l'élève et ses parents le voient dès qu'elle est confirmée. Jitsi peut vous demander de vous connecter pour ouvrir la salle.",
+    "recordingHint": "Après la séance, collez le lien de l'enregistrement. Enregistrer des mineurs suppose l'accord des familles : ne partagez ce lien qu'ici, avec un accès limité.",
+    "ownLink": "Lien de la visio, créé automatiquement : envoyez-le à l'élève ou laissez-le le voir ici",
+    "copyLink": "Copier le lien",
+    "copied": "Lien copié",
+    "openLink": "Ouvrir",
+    "newLink": "Nouveau lien",
+    "otherTool": "Utiliser un autre outil de visio (Zoom, Meet…) : collez son lien ici",
+    "createLink": "Créer le lien"
   },
   "children": {
     "add": "Ajouter un enfant",

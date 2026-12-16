@@ -349,8 +349,15 @@
     "watchRecording": "Watch the recording",
     "meetingLink": "Video call link (Meet, Zoom, Jitsi…)",
     "recordingLink": "Recording link",
-    "meetingHint": "Create the meeting in your video tool and paste its link (https) here. The student and parents see it once the lesson is confirmed.",
-    "recordingHint": "After the lesson, paste the recording link. Recording minors requires the families' agreement: only share this link here, with limited access."
+    "meetingHint": "The link above is created for this lesson: the student and parents see it once it is confirmed. Jitsi may ask you to sign in to open the room.",
+    "recordingHint": "After the lesson, paste the recording link. Recording minors requires the families' agreement: only share this link here, with limited access.",
+    "ownLink": "Video call link, created automatically: send it to the student or let them see it here",
+    "copyLink": "Copy the link",
+    "copied": "Link copied",
+    "openLink": "Open",
+    "newLink": "New link",
+    "otherTool": "Use another video tool (Zoom, Meet…): paste its link here",
+    "createLink": "Create the link"
   },
   "children": {
     "add": "Add a child",

@@ -59,20 +59,22 @@ def my_slots(teacher: Teacher, db: Db) -> list[SlotOut]:
 
 
 @router.post("/teacher/slots", status_code=201)
-def create_slot(body: SlotIn, teacher: Teacher, db: Db) -> SlotOut:
+def create_slot(body: SlotIn, teacher: Teacher, request: Request, db: Db) -> SlotOut:
     profile = db.get(TeacherProfile, teacher.id)
     if not profile or profile.status != "approved":
         raise ApiError(403, "profile_not_approved", "Your profile must be approved first")
     if body.starts_at <= datetime.now(UTC):
         raise ApiError(422, "slot_in_the_past", "A slot must start in the future")
     slot = TeacherSlot(teacher_id=teacher.id, **body.model_dump())
+    if slot.mode == "online":  # la salle est prête dès la création du créneau
+        slot.meeting_url = service.new_meeting_link(request.app.state.settings.meeting_base_url)
     db.add(slot)
     try:
         db.commit()
     except IntegrityError as exc:
         db.rollback()
         raise ApiError(409, "slot_overlap", "This slot overlaps another one") from exc
-    return service.slot_out(db, slot)
+    return service.slot_out(db, slot, own=True)
 
 
 @router.delete("/teacher/slots/{slot_id}", status_code=204)
@@ -128,6 +130,30 @@ def set_meeting(slot_id: uuid.UUID, body: MeetingIn, teacher: Teacher, db: Db) -
     return service.slot_out(db, slot, own=True)
 
 
+@router.post("/teacher/slots/{slot_id}/meeting/generate")
+def generate_meeting(slot_id: uuid.UUID, teacher: Teacher, request: Request, db: Db) -> SlotOut:
+    """Crée une nouvelle salle de visio pour la séance (la précédente n'est plus donnée)."""
+    slot = db.scalar(
+        select(TeacherSlot)
+        .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
+        .with_for_update()
+    )
+    if slot is None or slot.cancelled_at:
+        raise service.NOT_FOUND
+    if slot.mode != "online":
+        raise ApiError(422, "slot_not_online", "Only an online lesson has a meeting link")
+    if slot.ends_at <= datetime.now(UTC):
+        raise ApiError(409, "lesson_over", "This lesson is over")
+    slot.meeting_url = service.new_meeting_link(request.app.state.settings.meeting_base_url)
+    confirmed = db.scalars(
+        select(Booking.student_id).where(Booking.slot_id == slot.id, Booking.status == "confirmed")
+    ).all()
+    family = {person for student in confirmed for person in service.family_of(db, student)}
+    notify(db, family, "meeting_link", at=service.iso(slot))
+    db.commit()
+    return service.slot_out(db, slot, own=True)
+
+
 @router.get("/bookings")
 def my_bookings(user: CurrentUser, db: Db) -> list[BookingOut]:
     return service.list_bookings(db, user)
@@ -142,11 +168,13 @@ def book(body: BookingIn, user: CurrentUser, request: Request, db: Db) -> Bookin
 
 
 @router.post("/bookings/{booking_id}/confirm")
-def confirm(booking_id: uuid.UUID, teacher: Teacher, db: Db) -> BookingOut:
+def confirm(booking_id: uuid.UUID, teacher: Teacher, request: Request, db: Db) -> BookingOut:
     booking, slot = service.own_booking(db, teacher, booking_id)
     if booking.status != "pending" or slot.starts_at <= datetime.now(UTC):
         raise ApiError(409, "not_confirmable", "This booking cannot be confirmed")
     booking.status = "confirmed"
+    if slot.mode == "online" and not slot.meeting_url:  # créneau d'avant les salles automatiques
+        slot.meeting_url = service.new_meeting_link(request.app.state.settings.meeting_base_url)
     notify(db, service.family_of(db, booking.student_id), "booking_confirmed", at=service.iso(slot))
     db.commit()
     return service.list_bookings(db, teacher, booking_id)[0]
