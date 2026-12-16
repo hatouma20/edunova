@@ -9387,53 +9387,145 @@
   "lessons": [
    [
     "Moyenne et médiane",
-    "La moyenne est la somme des valeurs divisée par leur nombre. La médiane partage la série ordonnée en deux groupes de même effectif. Pour 8, 10, 12, 14, 16 : moyenne = 12 et médiane = 12.",
+    "## Moyenne\n$\\bar{x} = \\frac{\\text{somme des valeurs}}{\\text{effectif total}}$.\n## Médiane\nValeur qui sépare la série ordonnée en deux groupes de même effectif.\n## Exemple\n2, 4, 4, 4, 5, 5, 7, 9 : moyenne 5, médiane 4,5.",
     [
      [
-      "Moyenne de 4, 6 et 8 :",
-      [
-       "6",
-       "8",
-       "18"
-      ],
-      0,
-      "(4 + 6 + 8) ÷ 3 = 6."
-     ],
-     [
-      "Médiane de 3, 5, 9 :",
+      "Moyenne de 2, 4, 4, 4, 5, 5, 7, 9 :",
       [
        "5",
-       "3",
-       "9"
+       "4,5",
+       "4"
       ],
       0,
-      "Valeur centrale."
+      "40/8."
+     ],
+     [
+      "Médiane de la série précédente :",
+      [
+       "4,5",
+       "5",
+       "4"
+      ],
+      0,
+      "(4 + 5)/2."
+     ],
+     [
+      "La médiane partage la série en :",
+      [
+       "deux groupes de même effectif",
+       "deux moyennes",
+       "trois parties"
+      ],
+      0,
+      "50 %."
      ]
     ]
    ],
    [
-    "Écart type",
-    "La variance est la moyenne des carrés des écarts à la moyenne ; l'écart type est sa racine carrée. Pour 8, 10, 12, 14, 16 : variance = (16 + 4 + 0 + 4 + 16) ÷ 5 = 8 et écart type ≈ 2,83. Plus il est petit, plus la série est concentrée.",
+    "Variance et écart type",
+    "## Définitions\n$V = \\frac{1}{n}\\sum (x_i - \\bar{x})^2$ et $\\sigma = \\sqrt{V}$.\n## Exemple\nPour 2, 4, 4, 4, 5, 5, 7, 9 de moyenne 5 : $V = 4$ et $\\sigma = 2$.",
     [
      [
-      "L'écart type est :",
+      "σ si la variance vaut 9 :",
       [
-       "La racine carrée de la variance",
-       "La somme des valeurs",
-       "La valeur maximale"
+       "3",
+       "81",
+       "4,5"
       ],
       0,
-      "σ = √V."
+      "√9."
      ],
      [
-      "Un écart type faible signifie que les valeurs sont :",
+      "L'écart type mesure :",
       [
-       "Proches de la moyenne",
-       "Très dispersées",
-       "Toutes différentes"
+       "la dispersion autour de la moyenne",
+       "la médiane",
+       "le mode"
       ],
       0,
-      "La dispersion est faible."
+      "Définition."
+     ],
+     [
+      "Si toutes les valeurs sont égales, σ =",
+      [
+       "0",
+       "1",
+       "la valeur"
+      ],
+      0,
+      "Aucune dispersion."
+     ]
+    ]
+   ],
+   [
+    "Interpréter",
+    "## Lecture\nUn écart type faible : valeurs groupées autour de la moyenne. Un écart type élevé : valeurs dispersées.\n## Comparaison\nDeux séries de même moyenne : la plus homogène a le plus petit écart type.",
+    [
+     [
+      "Écart type 1 et écart type 5, même moyenne. Plus homogène :",
+      [
+       "celle d'écart type 1",
+       "celle d'écart type 5",
+       "les deux"
+      ],
+      0,
+      "Moins dispersée."
+     ],
+     [
+      "Un grand écart type indique :",
+      [
+       "de la dispersion",
+       "de l'homogénéité",
+       "un mode"
+      ],
+      0,
+      "Valeurs éloignées."
+     ],
+     [
+      "σ s'exprime dans :",
+      [
+       "l'unité des données",
+       "un pourcentage",
+       "une unité au carré"
+      ],
+      0,
+      "Racine de la variance."
+     ]
+    ]
+   ],
+   [
+    "Effectifs et tableau",
+    "## Calcul avec un tableau\nOn utilise les effectifs : $\\bar{x} = \\frac{\\sum n_i x_i}{n}$.\n## Exemple\nNotes 10 (×2), 12 (×3), 14 (×5) : $\\frac{20 + 36 + 70}{10} = 12{,}6$.",
+    [
+     [
+      "Notes 10 (×2), 12 (×3), 14 (×5). Moyenne :",
+      [
+       "12,6",
+       "12",
+       "36"
+      ],
+      0,
+      "126 / 10."
+     ],
+     [
+      "Effectif total de ce tableau :",
+      [
+       "10",
+       "3",
+       "5"
+      ],
+      0,
+      "2 + 3 + 5."
+     ],
+     [
+      "Pour la moyenne on pondère par :",
+      [
+       "les effectifs",
+       "les écarts types",
+       "les médianes"
+      ],
+      0,
+      "Chaque valeur compte n_i fois."
      ]
     ]
    ]
@@ -10208,54 +10300,146 @@
   "d": "Résoudre un système de deux équations à deux inconnues.",
   "lessons": [
    [
-    "Méthode par addition",
-    "Pour résoudre x + y = 10 et x − y = 2, on additionne les équations : 2x = 12, donc x = 6. Puis y = 10 − 6 = 4.",
+    "Qu'est-ce qu'un système ?",
+    "## Définition\nUn système de deux équations à deux inconnues est formé de deux égalités à vérifier **simultanément**. Sa solution est un couple $(x ; y)$.\n## Exemple\n$x + y = 7$ et $x - y = 1$ : solution $(4 ; 3)$.",
     [
      [
-      "Si x + y = 10 et x − y = 2, alors x vaut :",
+      "(4 ; 3) est solution de x + y = 7 et x − y = 1 :",
       [
-       "6",
-       "4",
-       "8"
+       "oui",
+       "non",
+       "on ne sait pas"
       ],
       0,
-      "On additionne : 2x = 12."
+      "4 + 3 = 7 et 4 − 3 = 1."
      ],
      [
-      "Dans ce système, y vaut :",
+      "Une solution du système est :",
       [
-       "4",
-       "6",
-       "12"
+       "un couple",
+       "un seul nombre",
+       "une droite"
       ],
       0,
-      "y = 10 − 6."
+      "Deux inconnues."
+     ],
+     [
+      "Il faut vérifier :",
+      [
+       "les deux équations",
+       "une seule",
+       "aucune"
+      ],
+      0,
+      "Simultanément."
      ]
     ]
    ],
    [
     "Méthode par substitution",
-    "Pour y = 2x et x + y = 9, on remplace y : x + 2x = 9, donc x = 3 et y = 6.",
+    "## Principe\nOn exprime une inconnue en fonction de l'autre et on remplace.\n## Exemple\n$x + y = 7$ et $x - y = 1$ : $x = y + 1$, donc $2y + 1 = 7$, $y = 3$, $x = 4$.",
     [
      [
-      "Si y = 2x et x + y = 9, alors x vaut :",
+      "x = y + 1 et x + y = 7 donnent y =",
+      [
+       "3",
+       "4",
+       "6"
+      ],
+      0,
+      "2y + 1 = 7."
+     ],
+     [
+      "x = 2y et x + y = 9 donnent y =",
       [
        "3",
        "6",
        "9"
       ],
       0,
-      "3x = 9."
+      "3y = 9."
      ],
      [
-      "On vérifie la solution :",
+      "La substitution consiste à :",
       [
-       "En remplaçant dans les deux équations",
-       "En ne vérifiant rien",
-       "Seulement la première"
+       "remplacer une inconnue",
+       "additionner",
+       "multiplier tout"
       ],
       0,
-      "Les deux doivent être satisfaites."
+      "Exprimer puis remplacer."
+     ]
+    ]
+   ],
+   [
+    "Méthode par addition",
+    "## Principe\nOn additionne (ou soustrait) les équations pour éliminer une inconnue.\n## Exemple\n$2x + y = 11$ et $x + y = 7$ : en soustrayant, $x = 4$, puis $y = 3$.\n## Astuce\nOn multiplie une équation pour avoir des coefficients opposés.",
+    [
+     [
+      "2x + y = 11 et x + y = 7 : x =",
+      [
+       "4",
+       "3",
+       "7"
+      ],
+      0,
+      "Soustraction."
+     ],
+     [
+      "x + y = 10 et x − y = 2 : x =",
+      [
+       "6",
+       "4",
+       "8"
+      ],
+      0,
+      "2x = 12."
+     ],
+     [
+      "Pour éliminer y dans x + y = 5 et x − y = 1 :",
+      [
+       "on additionne",
+       "on soustrait",
+       "on divise"
+      ],
+      0,
+      "y et −y s'annulent."
+     ]
+    ]
+   ],
+   [
+    "Problèmes et interprétation graphique",
+    "## Graphique\nChaque équation est une droite ; la solution est leur point d'intersection.\n## Problème\n2 cahiers + 3 stylos = 12 D ; 1 cahier + 3 stylos = 9 D : cahier 3 D, stylo 2 D.\n## Cas particuliers\nDroites parallèles : pas de solution. Droites confondues : infinité.",
+    [
+     [
+      "Les deux droites sont parallèles :",
+      [
+       "aucune solution",
+       "une solution",
+       "infinité"
+      ],
+      0,
+      "Pas d'intersection."
+     ],
+     [
+      "Dans l'exemple, un cahier coûte :",
+      [
+       "3 D",
+       "2 D",
+       "9 D"
+      ],
+      0,
+      "12 − 9 = 3."
+     ],
+     [
+      "La solution d'un système est :",
+      [
+       "le point d'intersection",
+       "une pente",
+       "une ordonnée"
+      ],
+      0,
+      "Graphiquement."
      ]
     ]
    ]
@@ -32707,53 +32891,145 @@
   "lessons": [
    [
     "Moyenne et médiane",
-    "La moyenne est la somme des valeurs divisée par leur nombre : pour 4, 6, 8 elle vaut ⁦(4 + 6 + 8) ÷ 3 = 6⁩. La médiane partage la série ordonnée en deux groupes de même effectif.",
+    "## Moyenne\nSomme des valeurs divisée par l'effectif total. Pour 4, 6, 6, 8, 11 : $\\bar{x} = 7$.\n## Médiane\nOn range par ordre croissant : la médiane partage la série en deux groupes de même effectif. Ici : 6.",
     [
      [
-      "Moyenne de 4, 6 et 8 :",
-      [
-       "6",
-       "8",
-       "18"
-      ],
-      0,
-      "18 ÷ 3."
-     ],
-     [
-      "Médiane de 3, 5, 9 :",
+      "Moyenne de 2, 4, 9 :",
       [
        "5",
-       "3",
+       "15",
+       "4"
+      ],
+      0,
+      "15/3."
+     ],
+     [
+      "Médiane de 3, 7, 9 :",
+      [
+       "7",
+       "6",
        "9"
       ],
       0,
-      "valeur centrale."
+      "Valeur du milieu."
+     ],
+     [
+      "Médiane de 2, 4, 6, 10 :",
+      [
+       "5",
+       "6",
+       "4"
+      ],
+      0,
+      "(4 + 6)/2."
      ]
     ]
    ],
    [
     "Étendue et dispersion",
-    "L'étendue est la différence entre la plus grande et la plus petite valeur : pour 3, 5, 9 elle vaut ⁦9 − 3 = 6⁩. Elle mesure la dispersion de la série.",
+    "## Étendue\nPlus grande valeur − plus petite : 11 − 4 = 7.\n## Dispersion\nLa moyenne seule ne suffit pas : 10, 10, 10 et 0, 10, 20 ont la même moyenne mais pas la même dispersion.",
     [
      [
-      "Étendue de 2, 7 et 10 :",
+      "Étendue de 5, 9, 2, 7 :",
       [
-       "8",
-       "10",
-       "5"
+       "7",
+       "9",
+       "2"
       ],
       0,
-      "⁦10 − 2⁩."
+      "9 − 2."
+     ],
+     [
+      "Les séries 10-10-10 et 0-10-20 ont :",
+      [
+       "la même moyenne",
+       "la même étendue",
+       "la même médiane seulement"
+      ],
+      0,
+      "Moyenne 10 pour les deux."
      ],
      [
       "L'étendue mesure :",
       [
-       "La dispersion",
-       "La moyenne",
-       "L'effectif"
+       "la dispersion",
+       "la moyenne",
+       "le mode"
       ],
       0,
-      "écart extrême."
+      "Écart extrême."
+     ]
+    ]
+   ],
+   [
+    "Effectifs et fréquences",
+    "## Définitions\nL'**effectif** est le nombre d'apparitions ; la **fréquence** vaut effectif ÷ effectif total.\n## Exemple\nNotes : 12 (2 fois), 14 (3 fois), 16 (5 fois) : effectif total 10, fréquence de 16 : 0,5.",
+    [
+     [
+      "Effectif total pour 2 + 3 + 5 :",
+      [
+       "10",
+       "5",
+       "3"
+      ],
+      0,
+      "Somme."
+     ],
+     [
+      "Fréquence de 5 sur 10 :",
+      [
+       "0,5",
+       "5",
+       "2"
+      ],
+      0,
+      "5 ÷ 10."
+     ],
+     [
+      "La somme des fréquences vaut :",
+      [
+       "1",
+       "0",
+       "10"
+      ],
+      0,
+      "Totalité."
+     ]
+    ]
+   ],
+   [
+    "Moyenne pondérée",
+    "## Formule\n$\\bar{x} = \\frac{n_1 x_1 + n_2 x_2 + \\dots}{n}$.\n## Exemple\n12 (×2), 14 (×3), 16 (×5) : $\\frac{24 + 42 + 80}{10} = 14{,}6$.",
+    [
+     [
+      "Moyenne de 12 (×2) et 16 (×2) :",
+      [
+       "14",
+       "28",
+       "12"
+      ],
+      0,
+      "(24 + 32)/4."
+     ],
+     [
+      "Pour la moyenne pondérée on multiplie par :",
+      [
+       "les effectifs",
+       "les étendues",
+       "les médianes"
+      ],
+      0,
+      "Coefficients."
+     ],
+     [
+      "10 (×1) et 20 (×3). Moyenne :",
+      [
+       "17,5",
+       "15",
+       "30"
+      ],
+      0,
+      "(10 + 60)/4."
      ]
     ]
    ]
@@ -33890,53 +34166,145 @@
   "lessons": [
    [
     "Définition",
-    "Une suite arithmétique augmente (ou diminue) d'une même quantité r appelée raison : u(n+1) = u(n) + r. Exemple : 3, 7, 11, 15 : raison ⁦7 − 3 = 4⁩.",
+    "## Suite arithmétique\nUne suite $(u_n)$ est arithmétique de **raison** $r$ si $u_{n+1} = u_n + r$ pour tout $n$.\n## Exemple\n$2, 5, 8, 11, \\dots$ : raison 3.",
     [
      [
-      "Raison de 2, 5, 8, 11 :",
+      "2, 5, 8, 11 : raison",
       [
        "3",
        "2",
        "5"
       ],
       0,
-      "⁦5 − 2⁩."
+      "5 − 2."
      ],
      [
-      "Le terme suivant de 3, 7, 11 :",
+      "u₀ = 4 et r = 2. u₁ =",
       [
-       "15",
-       "14",
-       "13"
+       "6",
+       "8",
+       "2"
       ],
       0,
-      "⁦11 + 4⁩."
+      "4 + 2."
+     ],
+     [
+      "Suite arithmétique : la différence entre deux termes consécutifs est :",
+      [
+       "constante",
+       "variable",
+       "nulle"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ],
    [
     "Terme général",
-    "u(n) = u(0) + n × r. Exemple : u(0) = 2, r = 3 : u(10) = ⁦2 + 10 × 3 = 32⁩. La somme des premiers termes se calcule avec n × (premier + dernier) ÷ 2.",
+    "## Formule\n$u_n = u_0 + nr$ (ou $u_n = u_p + (n - p)r$).\n## Exemple\n$u_0 = 3$, $r = 2$ : $u_{10} = 3 + 20 = 23$.",
     [
      [
-      "u(0) = 2, r = 3 : u(5) =",
+      "u₀ = 3, r = 2. u₁₀ =",
       [
-       "17",
-       "15",
-       "10"
+       "23",
+       "20",
+       "32"
       ],
       0,
-      "⁦2 + 5 × 3⁩."
+      "3 + 10 × 2."
      ],
      [
-      "Somme de 1+2+3+4+5 :",
+      "u₀ = 5, r = −1. u₅ =",
       [
-       "15",
+       "0",
        "10",
-       "20"
+       "−5"
       ],
       0,
-      "⁦5 × (1 + 5) ÷ 2⁩."
+      "5 − 5."
+     ],
+     [
+      "u₂ = 7 et r = 3. u₅ =",
+      [
+       "16",
+       "10",
+       "21"
+      ],
+      0,
+      "7 + 3 × 3."
+     ]
+    ]
+   ],
+   [
+    "Sens de variation",
+    "## Règle\n- $r > 0$ : suite croissante.\n- $r < 0$ : suite décroissante.\n- $r = 0$ : suite constante.\n## Exemple\n$u_n = 10 - 3n$ est décroissante.",
+    [
+     [
+      "r = 4 : la suite est :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "r > 0."
+     ],
+     [
+      "u_n = 10 − 3n est :",
+      [
+       "décroissante",
+       "croissante",
+       "constante"
+      ],
+      0,
+      "r = −3."
+     ],
+     [
+      "r = 0 donne :",
+      [
+       "une suite constante",
+       "une suite croissante",
+       "une suite décroissante"
+      ],
+      0,
+      "u_(n+1) = u_n."
+     ]
+    ]
+   ],
+   [
+    "Somme de termes",
+    "## Formule\n$S = u_0 + u_1 + \\dots + u_n = (n + 1)\\frac{u_0 + u_n}{2}$.\n## Exemple\n$1 + 2 + \\dots + 10 = 10 \\times \\frac{1 + 10}{2} = 55$.",
+    [
+     [
+      "1 + 2 + … + 10 =",
+      [
+       "55",
+       "50",
+       "100"
+      ],
+      0,
+      "10 × 11 / 2."
+     ],
+     [
+      "1 + 2 + … + 100 =",
+      [
+       "5050",
+       "5000",
+       "10 000"
+      ],
+      0,
+      "100 × 101 / 2."
+     ],
+     [
+      "Somme de 5 termes de premier 2 et dernier 10 :",
+      [
+       "30",
+       "60",
+       "12"
+      ],
+      0,
+      "5 × (2 + 10)/2."
      ]
     ]
    ]
@@ -40844,53 +41212,145 @@
   "lessons": [
    [
     "Équation réduite",
-    "Une droite non verticale a pour équation y = m x + p où m est la pente et p l'ordonnée à l'origine. La droite passant par (0, 1) de pente 2 est y = 2x + 1.",
+    "## Forme\n$y = mx + p$ avec $m$ le coefficient directeur et $p$ l'ordonnée à l'origine. Droite verticale : $x = c$.\n## Exemple\nPar $(0 ; 1)$ et $(2 ; 5)$ : $m = 2$, $p = 1$, $y = 2x + 1$.",
     [
      [
-      "y = 3x + 1 : pente :",
+      "Droite par (0 ; 1) et (2 ; 5) :",
       [
-       "3",
-       "1",
-       "4"
+       "y = 2x + 1",
+       "y = x + 1",
+       "y = 2x + 5"
       ],
       0,
-      "coefficient de x."
+      "m = 2."
      ],
      [
-      "Ordonnée à l'origine de y = 2x − 5 :",
+      "y = −3x + 2 : coefficient directeur :",
       [
-       "−5",
+       "−3",
        "2",
-       "5"
+       "3"
       ],
       0,
-      "p."
+      "Coefficient de x."
+     ],
+     [
+      "Une droite verticale a pour équation :",
+      [
+       "x = c",
+       "y = c",
+       "y = mx"
+      ],
+      0,
+      "Pas de pente."
      ]
     ]
    ],
    [
-    "Parallèles et perpendiculaires",
-    "Deux droites sont parallèles si elles ont la même pente. Elles sont perpendiculaires si le produit des pentes vaut −1. Exemple : y = 2x + 1 et y = 2x − 3 sont parallèles.",
+    "Droites parallèles",
+    "## Critère\nDeux droites non verticales sont parallèles si elles ont **le même coefficient directeur**.\n## Exemple\n$y = 2x + 1$ et $y = 2x - 3$ sont parallèles.",
     [
      [
-      "Pentes 2 et 2 :",
+      "Parallèle à y = 2x + 5 :",
       [
-       "Parallèles",
-       "Perpendiculaires",
-       "Confondues forcément"
+       "y = 2x − 1",
+       "y = −2x",
+       "y = x/2"
       ],
       0,
-      "même pente."
+      "Même m."
      ],
      [
-      "Pentes 2 et −1/2 :",
+      "y = 3x et y = 3x + 4 :",
       [
-       "Perpendiculaires",
-       "Parallèles",
-       "Sécantes sans angle"
+       "parallèles",
+       "sécantes",
+       "perpendiculaires"
       ],
       0,
-      "⁦2 × (−1/2) = −1⁩."
+      "Même coefficient."
+     ],
+     [
+      "Même coefficient et même ordonnée :",
+      [
+       "droites confondues",
+       "droites parallèles distinctes",
+       "sécantes"
+      ],
+      0,
+      "Mêmes droites."
+     ]
+    ]
+   ],
+   [
+    "Droites perpendiculaires",
+    "## Critère\nDans un repère orthonormé, deux droites de coefficients $m$ et $m'$ sont perpendiculaires si $m m' = -1$.\n## Exemple\n$y = 2x$ et $y = -\\frac{1}{2}x + 1$.",
+    [
+     [
+      "Perpendiculaire à y = 4x :",
+      [
+       "y = −x/4",
+       "y = 4x",
+       "y = −4x"
+      ],
+      0,
+      "4 × (−1/4) = −1."
+     ],
+     [
+      "m = 2, m' = −1/2 : droites :",
+      [
+       "perpendiculaires",
+       "parallèles",
+       "confondues"
+      ],
+      0,
+      "Produit −1."
+     ],
+     [
+      "Le repère doit être :",
+      [
+       "orthonormé",
+       "quelconque",
+       "oblique"
+      ],
+      0,
+      "Pour parler de perpendicularité."
+     ]
+    ]
+   ],
+   [
+    "Intersection de deux droites",
+    "## Méthode\nOn résout le système.\n## Exemple\n$y = 2x + 1$ et $y = -x + 4$ : $x = 1$, $y = 3$, intersection $(1 ; 3)$.\n## Cas parallèles\nPas de solution si parallèles distinctes.",
+    [
+     [
+      "y = 2x + 1 et y = −x + 4 se coupent en :",
+      [
+       "(1 ; 3)",
+       "(3 ; 1)",
+       "(0 ; 1)"
+      ],
+      0,
+      "3x = 3."
+     ],
+     [
+      "Deux droites parallèles distinctes ont :",
+      [
+       "aucun point commun",
+       "un point commun",
+       "une infinité"
+      ],
+      0,
+      "Pas d'intersection."
+     ],
+     [
+      "L'intersection se trouve en résolvant :",
+      [
+       "un système",
+       "une dérivée",
+       "une moyenne"
+      ],
+      0,
+      "Deux équations."
      ]
     ]
    ]
@@ -41120,53 +41580,145 @@
   "lessons": [
    [
     "Pourcentage et variation",
-    "Pour appliquer une hausse de t % on multiplie par 1 + t/100 ; pour une baisse de t %, par 1 − t/100. Exemple : 200 augmenté de 10 % vaut ⁦200 × 1,10 = 220⁩.",
+    "## Pourcentage\n$p\\%$ d'une quantité $= \\text{quantité} \\times \\frac{p}{100}$.\n## Variation\nUne hausse de $t\\%$ multiplie par $1 + \\frac{t}{100}$ ; une baisse de $t\\%$ par $1 - \\frac{t}{100}$.\n## Exemple\nHausse de 20 % : coefficient 1,2.",
     [
      [
-      "200 augmenté de 10 % :",
+      "Coefficient d'une hausse de 20 % :",
       [
-       "220",
-       "210",
-       "202"
+       "1,2",
+       "0,2",
+       "1,02"
       ],
       0,
-      "⁦200 × 1,10⁩."
+      "1 + 0,2."
      ],
      [
-      "Une baisse de 20 % correspond au coefficient :",
+      "Coefficient d'une baisse de 15 % :",
       [
-       "0,8",
-       "1,2",
-       "0,2"
+       "0,85",
+       "0,15",
+       "1,15"
       ],
       0,
-      "⁦1 − 0,2⁩."
+      "1 − 0,15."
+     ],
+     [
+      "20 % de 150 :",
+      [
+       "30",
+       "20",
+       "170"
+      ],
+      0,
+      "150 × 0,2."
+     ]
+    ]
+   ],
+   [
+    "Variations successives",
+    "## Principe\nOn **multiplie** les coefficients.\n## Exemple\nHausse de 20 % puis baisse de 20 % : $1{,}2 \\times 0{,}8 = 0{,}96$, soit une baisse globale de 4 %.\n## Attention\nOn n'additionne pas les pourcentages.",
+    [
+     [
+      "+20 % puis −20 % équivaut à :",
+      [
+       "−4 %",
+       "0 %",
+       "+4 %"
+      ],
+      0,
+      "1,2 × 0,8 = 0,96."
+     ],
+     [
+      "+10 % puis +10 % équivaut à :",
+      [
+       "+21 %",
+       "+20 %",
+       "+10 %"
+      ],
+      0,
+      "1,1² = 1,21."
+     ],
+     [
+      "Pour des variations successives on :",
+      [
+       "multiplie les coefficients",
+       "additionne les pourcentages",
+       "soustrait"
+      ],
+      0,
+      "Composition."
+     ]
+    ]
+   ],
+   [
+    "Calculer un taux d'évolution",
+    "## Formule\n$t = \\frac{\\text{valeur finale} - \\text{valeur initiale}}{\\text{valeur initiale}}$.\n## Exemple\nDe 80 D à 100 D : $\\frac{20}{80} = 0{,}25$, soit +25 %.",
+    [
+     [
+      "De 80 à 100 : taux d'évolution :",
+      [
+       "+25 %",
+       "+20 %",
+       "+125 %"
+      ],
+      0,
+      "20/80."
+     ],
+     [
+      "De 100 à 80 :",
+      [
+       "−20 %",
+       "−25 %",
+       "+20 %"
+      ],
+      0,
+      "−20/100."
+     ],
+     [
+      "Valeur initiale 50, taux +10 % : valeur finale :",
+      [
+       "55",
+       "60",
+       "5"
+      ],
+      0,
+      "50 × 1,1."
      ]
     ]
    ],
    [
     "Intérêts simples",
-    "Un capital C placé au taux t pendant n années rapporte I = C × t × n. Exemple : 1 000 à 5 % pendant 2 ans : I = ⁦1 000 × 0,05 × 2 = 100⁩. Valeur acquise : 1 100.",
+    "## Formule\nCapital $C$, taux annuel $t$, durée $n$ années : intérêts $I = C \\times t \\times n$.\n## Exemple\n1000 D placés à 5 % pendant 3 ans : $I = 1000 \\times 0{,}05 \\times 3 = 150$ D, capital final 1150 D.",
     [
      [
-      "1 000 à 5 % pendant 2 ans : intérêts :",
+      "1000 D à 5 % pendant 3 ans. Intérêts :",
       [
-       "100",
-       "50",
-       "1 100"
+       "150 D",
+       "50 D",
+       "1150 D"
       ],
       0,
-      "⁦1 000 × 0,05 × 2⁩."
+      "1000 × 0,05 × 3."
      ],
      [
-      "Valeur acquise =",
+      "Capital final dans ce cas :",
       [
-       "Capital + intérêts",
-       "Capital − intérêts",
-       "Intérêts seuls"
+       "1150 D",
+       "150 D",
+       "1050 D"
       ],
       0,
-      "somme."
+      "1000 + 150."
+     ],
+     [
+      "Avec intérêts simples, chaque année on gagne :",
+      [
+       "le même montant",
+       "plus que l'année précédente",
+       "moins que l'année précédente"
+      ],
+      0,
+      "Intérêts calculés sur le capital initial."
      ]
     ]
    ]
@@ -50684,53 +51236,145 @@
   "lessons": [
    [
     "Le théorème de Thalès",
-    "Si (BC) // (DE) avec D sur (AB) et E sur (AC), alors AD ÷ AB = AE ÷ AC = DE ÷ BC. Exemple : AD = 2, AB = 6, BC = 9 : DE = ⁦9 × 2 ÷ 6 = 3⁩.",
+    "## Énoncé\nDans un triangle $ABC$, soient $M \\in [AB]$ et $N \\in [AC]$. Si $(MN) \\parallel (BC)$, alors\n$$\\frac{AM}{AB} = \\frac{AN}{AC} = \\frac{MN}{BC}$$\n## Exemple\n$AM = 3$, $AB = 9$, $AN = 2$ : $\\frac{3}{9} = \\frac{2}{AC}$ donc $AC = 6$.",
     [
      [
-      "AD = 2, AB = 6, BC = 9 : DE =",
+      "Pour appliquer Thalès il faut :",
       [
-       "3",
-       "4,5",
-       "6"
+       "deux droites parallèles",
+       "un angle droit",
+       "un cercle"
       ],
       0,
-      "⁦9 × 2 ÷ 6⁩."
+      "(MN) ∥ (BC)."
      ],
      [
-      "Thalès nécessite des droites :",
+      "AM = 2, AB = 8, BC = 12 : MN =",
       [
-       "Parallèles",
-       "Perpendiculaires",
-       "Confondues"
+       "3",
+       "6",
+       "48"
       ],
       0,
-      "hypothèse."
+      "MN = 12 × 2/8."
+     ],
+     [
+      "Les trois rapports de Thalès sont :",
+      [
+       "égaux",
+       "inverses",
+       "de somme 1"
+      ],
+      0,
+      "C'est la conclusion."
+     ]
+    ]
+   ],
+   [
+    "Réciproque de Thalès",
+    "## Énoncé\nSi $A, M, B$ et $A, N, C$ sont alignés **dans le même ordre** et si $\\frac{AM}{AB} = \\frac{AN}{AC}$, alors $(MN) \\parallel (BC)$.\n## Exemple\n$\\frac{3}{9} = \\frac{2}{6} = \\frac{1}{3}$ : les droites sont parallèles.\n## Attention\nOn compare des rapports de longueurs correspondantes ; on ne l'utilise pas pour démontrer un non-parallélisme sans calcul.",
+    [
+     [
+      "Pour démontrer un parallélisme on utilise :",
+      [
+       "la réciproque de Thalès",
+       "Thalès",
+       "Pythagore"
+      ],
+      0,
+      "Elle conclut au parallélisme."
+     ],
+     [
+      "AM/AB = 1/3 et AN/AC = 1/2. Les droites (MN) et (BC) sont :",
+      [
+       "non parallèles",
+       "parallèles",
+       "perpendiculaires"
+      ],
+      0,
+      "Rapports différents."
+     ],
+     [
+      "La réciproque exige des points :",
+      [
+       "alignés dans le même ordre",
+       "quelconques",
+       "cocycliques"
+      ],
+      0,
+      "Condition de l'énoncé."
      ]
     ]
    ],
    [
     "Triangles semblables",
-    "Deux triangles sont semblables si leurs angles sont égaux deux à deux : leurs côtés sont proportionnels. Le rapport de similitude k multiplie les longueurs ; les aires sont multipliées par k².",
+    "## Définition\nDeux triangles sont **semblables** si leurs angles sont égaux deux à deux (ou si leurs côtés sont proportionnels).\n## Rapport\nLe rapport de similitude $k$ multiplie les longueurs ; les aires sont multipliées par $k^2$.\n## Exemple\n$k = 2$ : côtés doublés, aire multipliée par 4.",
     [
      [
-      "Rapport k = 2 : les aires sont multipliées par :",
+      "Deux triangles ont deux angles égaux deux à deux. Ils sont :",
       [
-       "4",
-       "2",
-       "8"
+       "semblables",
+       "égaux",
+       "isocèles"
+      ],
+      0,
+      "Le troisième angle l'est aussi."
+     ],
+     [
+      "Rapport de similitude 3 : les aires sont multipliées par :",
+      [
+       "9",
+       "3",
+       "6"
       ],
       0,
       "k²."
      ],
      [
-      "Triangles semblables :",
+      "Côtés 3, 4, 5 et 6, 8, 10 : le rapport est :",
       [
-       "Mêmes angles",
-       "Mêmes longueurs",
-       "Même couleur"
+       "2",
+       "3",
+       "5"
       ],
       0,
-      "définition."
+      "6/3 = 8/4 = 10/5."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "## Hauteur d'un arbre\nUn bâton de 1 m a une ombre de 2 m, l'ombre de l'arbre est 12 m : $h = 12 \\times \\frac{1}{2} = 6$ m.\n## Partage d'un segment\nOn partage un segment en parts égales avec des parallèles (Thalès).",
+    [
+     [
+      "Bâton 1,5 m, ombre 3 m ; ombre d'un mur 10 m. Hauteur :",
+      [
+       "5 m",
+       "20 m",
+       "15 m"
+      ],
+      0,
+      "10 × 1,5/3."
+     ],
+     [
+      "Pour tracer le tiers d'un segment on utilise :",
+      [
+       "Thalès",
+       "Pythagore",
+       "la médiane"
+      ],
+      0,
+      "Parallèles équidistantes."
+     ],
+     [
+      "Échelle 1/200 : 3 cm sur le plan font :",
+      [
+       "6 m",
+       "60 cm",
+       "600 m"
+      ],
+      0,
+      "3 × 200 = 600 cm."
      ]
     ]
    ]
@@ -51866,54 +52510,146 @@
   "d": "Résoudre inéquations et systèmes de deux équations.",
   "lessons": [
    [
-    "Inéquations",
-    "On résout comme une équation en gardant le sens de l'inégalité, sauf si on multiplie ou divise par un nombre négatif (le sens s'inverse). Exemple : 2x + 3 > 7 donne x > 2.",
+    "Inéquations du premier degré",
+    "## Méthode\nOn résout comme une équation, mais **le sens change** si l'on multiplie ou divise par un nombre négatif.\n## Exemples\n$3x - 4 < 8$ donne $x < 4$ ; $-2x > 6$ donne $x < -3$.",
     [
      [
-      "Résolution de 2x + 3 > 7 :",
+      "3x − 4 < 8 ⇒",
       [
-       "x > 2",
-       "x < 2",
-       "x > 5"
+       "x < 4",
+       "x > 4",
+       "x < 12"
       ],
       0,
-      "⁦7 − 3 = 4, 4 ÷ 2 = 2⁩."
+      "3x < 12."
      ],
      [
-      "Diviser par −2 :",
+      "−2x > 6 ⇒",
       [
-       "Inverse le sens",
-       "Garde le sens",
-       "Supprime l'inégalité"
+       "x < −3",
+       "x > −3",
+       "x > 3"
       ],
       0,
-      "règle."
+      "On divise par −2 et on inverse."
+     ],
+     [
+      "2x + 1 ≥ 7 ⇒",
+      [
+       "x ≥ 3",
+       "x ≤ 3",
+       "x ≥ 4"
+      ],
+      0,
+      "2x ≥ 6."
      ]
     ]
    ],
    [
-    "Systèmes",
-    "Par substitution ou combinaison : x + y = 5 et x − y = 1 : on ajoute : 2x = 6 donc x = 3 et y = 2. On vérifie dans les deux équations.",
+    "Représenter les solutions",
+    "## Intervalles\n$x > 3$ : $]3 ; +\\infty[$ ; $x \\le 2$ : $]-\\infty ; 2]$.\n## Crochets\nOuvert si l'inégalité est stricte, fermé sinon.",
     [
      [
-      "Solution de x + y = 5, x − y = 1 :",
+      "x ≥ 3 s'écrit :",
       [
-       "x = 3, y = 2",
-       "x = 2, y = 3",
-       "x = 4, y = 1"
+       "[3 ; +∞[",
+       "]3 ; +∞[",
+       "]−∞ ; 3]"
       ],
       0,
-      "addition."
+      "Crochet fermé en 3."
      ],
      [
-      "On vérifie en :",
+      "x < 2 s'écrit :",
       [
-       "Remplaçant dans les équations",
-       "Rien",
-       "Multipliant"
+       "]−∞ ; 2[",
+       "]−∞ ; 2]",
+       "]2 ; +∞["
       ],
       0,
-      "contrôle."
+      "Strict."
+     ],
+     [
+      "+∞ est toujours :",
+      [
+       "ouvert",
+       "fermé",
+       "égal à 0"
+      ],
+      0,
+      "Pas un nombre."
+     ]
+    ]
+   ],
+   [
+    "Systèmes d'inéquations",
+    "## Méthode\nOn résout chaque inéquation puis on prend l'**intersection** des solutions.\n## Exemple\n$x > 1$ et $x \\le 4$ : solution $]1 ; 4]$.",
+    [
+     [
+      "x > 1 et x ≤ 4 :",
+      [
+       "]1 ; 4]",
+       "[1 ; 4[",
+       "]4 ; +∞["
+      ],
+      0,
+      "Intersection."
+     ],
+     [
+      "x < 2 et x > 5 :",
+      [
+       "aucune solution",
+       "tous les réels",
+       "[2 ; 5]"
+      ],
+      0,
+      "Intersection vide."
+     ],
+     [
+      "Pour « et » on prend :",
+      [
+       "l'intersection",
+       "la réunion",
+       "le complémentaire"
+      ],
+      0,
+      "Les deux conditions."
+     ]
+    ]
+   ],
+   [
+    "Problèmes",
+    "## Exemple\nUn forfait coûte 20 D plus 2 D par séance. Pour rester sous 50 D : $20 + 2n \\le 50$, donc $n \\le 15$.\n## Rédaction\nOn choisit l'inconnue, on écrit l'inéquation, on résout, on conclut.",
+    [
+     [
+      "20 + 2n ≤ 50 ⇒",
+      [
+       "n ≤ 15",
+       "n ≥ 15",
+       "n ≤ 35"
+      ],
+      0,
+      "2n ≤ 30."
+     ],
+     [
+      "Budget 100 D, article à 8 D : nombre maximal :",
+      [
+       "12",
+       "13",
+       "92"
+      ],
+      0,
+      "100/8 = 12,5."
+     ],
+     [
+      "Pour un nombre d'articles on cherche un entier :",
+      [
+       "naturel",
+       "négatif",
+       "décimal"
+      ],
+      0,
+      "On ne peut pas acheter −2 articles."
      ]
     ]
    ]
@@ -60896,54 +61632,146 @@
   "d": "Étudier la fonction carré, inverse et la valeur absolue.",
   "lessons": [
    [
-    "Fonction carré et inverse",
-    "La fonction carré f(x) = x² est paire, décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[. La fonction inverse f(x) = 1/x est définie sur ℝ privé de 0 et décroissante sur chaque intervalle.",
+    "Fonction carré",
+    "## Définition\n$f(x) = x^2$. Elle est paire ($f(-x) = f(x)$), décroissante sur $]-\\infty ; 0]$ et croissante sur $[0 ; +\\infty[$. Minimum : 0.\n## Courbe\nUne parabole de sommet l'origine.",
     [
      [
-      "Le minimum de f(x) = x² est :",
+      "(−3)² =",
       [
-       "0",
-       "1",
-       "−1"
+       "9",
+       "−9",
+       "6"
       ],
       0,
-      "atteint en 0."
+      "Un carré est positif."
      ],
      [
-      "f(x) = 1/x n'est pas définie en :",
+      "x² est croissante sur :",
+      [
+       "[0 ; +∞[",
+       "]−∞ ; 0]",
+       "ℝ"
+      ],
+      0,
+      "Après le sommet."
+     ],
+     [
+      "Le minimum de x² est :",
       [
        "0",
        "1",
        "−1"
       ],
       0,
-      "division par zéro."
+      "Atteint en 0."
+     ]
+    ]
+   ],
+   [
+    "Fonction inverse",
+    "## Définition\n$f(x) = \\frac{1}{x}$ pour $x \\neq 0$. Elle est impaire et décroissante sur $]-\\infty ; 0[$ et sur $]0 ; +\\infty[$.\n## Courbe\nUne hyperbole.",
+    [
+     [
+      "1/x n'est pas définie en :",
+      [
+       "0",
+       "1",
+       "−1"
+      ],
+      0,
+      "Division par zéro."
+     ],
+     [
+      "1/x est décroissante sur :",
+      [
+       "]0 ; +∞[",
+       "ℝ",
+       "{0}"
+      ],
+      0,
+      "Sur chaque intervalle."
+     ],
+     [
+      "L'inverse de 4 est :",
+      [
+       "1/4",
+       "4",
+       "−4"
+      ],
+      0,
+      "1/x en x = 4."
      ]
     ]
    ],
    [
     "Valeur absolue",
-    "|x| = x si x ≥ 0 et |x| = −x si x < 0. La distance de x à a est |x − a|. |x| = 3 donne x = 3 ou x = −3.",
+    "## Définition\n$|x|$ est la distance de $x$ à 0 : $|x| = x$ si $x \\ge 0$ et $|x| = -x$ si $x < 0$.\n## Exemples\n$|-5| = 5$ ; $|3| = 3$.\n## Distance\n$|a - b|$ est la distance entre $a$ et $b$.",
     [
      [
-      "|−5| =",
+      "|−7| =",
       [
-       "5",
-       "−5",
+       "7",
+       "−7",
        "0"
       ],
       0,
-      "distance à 0."
+      "Distance à 0."
      ],
      [
-      "|x| = 2 donne :",
+      "|3 − 8| =",
       [
-       "x = 2 ou x = −2",
-       "x = 2 seulement",
-       "x = 4"
+       "5",
+       "−5",
+       "11"
       ],
       0,
-      "deux solutions."
+      "Distance entre 3 et 8."
+     ],
+     [
+      "|x| ≥ 0 :",
+      [
+       "toujours",
+       "jamais",
+       "parfois"
+      ],
+      0,
+      "Une distance est positive."
+     ]
+    ]
+   ],
+   [
+    "Équations avec valeur absolue",
+    "## Méthode\n$|x - a| = r$ avec $r > 0$ équivaut à $x = a + r$ ou $x = a - r$.\n## Exemple\n$|x - 2| = 3$ : $x = 5$ ou $x = -1$.\n## Inéquation\n$|x - 2| \\le 3$ équivaut à $-1 \\le x \\le 5$.",
+    [
+     [
+      "|x − 2| = 3 a pour solutions :",
+      [
+       "5 et −1",
+       "5 seulement",
+       "−1 seulement"
+      ],
+      0,
+      "2 ± 3."
+     ],
+     [
+      "|x| = 4 a pour solutions :",
+      [
+       "4 et −4",
+       "4",
+       "0"
+      ],
+      0,
+      "Distance 4 de 0."
+     ],
+     [
+      "|x − 1| ≤ 2 équivaut à :",
+      [
+       "−1 ≤ x ≤ 3",
+       "x ≤ 3",
+       "x ≥ −1"
+      ],
+      0,
+      "1 ± 2."
      ]
     ]
    ]
@@ -60988,53 +61816,145 @@
   "lessons": [
    [
     "Racines et factorisation",
-    "Si a est racine du polynôme P, alors P(x) = (x − a) Q(x). Pour x² − 5x + 6, les racines 2 et 3 donnent (x − 2)(x − 3). On utilise aussi les identités remarquables.",
+    "## Racine\n$a$ est racine de $P$ si $P(a) = 0$.\n## Factorisation\nSi $a$ est racine, $P(x) = (x - a)Q(x)$.\n## Exemple\n$P(x) = x^2 - 5x + 6$ : $P(2) = 0$ donc $P(x) = (x - 2)(x - 3)$.",
     [
      [
-      "Racines de x² − 5x + 6 :",
+      "P(x) = x² − 5x + 6. P(2) =",
       [
-       "2 et 3",
-       "1 et 6",
-       "−2 et −3"
+       "0",
+       "4",
+       "−4"
       ],
       0,
-      "somme 5, produit 6."
+      "4 − 10 + 6."
      ],
      [
-      "x² − 25 se factorise :",
+      "Si P(a) = 0 alors :",
       [
-       "(x − 5)(x + 5)",
-       "(x − 5)²",
-       "(x + 25)(x − 1)"
+       "(x − a) divise P",
+       "(x + a) divise P",
+       "P est constant"
       ],
       0,
-      "identité."
+      "Théorème de factorisation."
+     ],
+     [
+      "x² − 5x + 6 =",
+      [
+       "(x − 2)(x − 3)",
+       "(x + 2)(x + 3)",
+       "(x − 1)(x − 6)"
+      ],
+      0,
+      "Racines 2 et 3."
+     ]
+    ]
+   ],
+   [
+    "Identités remarquables",
+    "## Formules\n$(a + b)^2 = a^2 + 2ab + b^2$ ; $(a - b)^2 = a^2 - 2ab + b^2$ ; $a^2 - b^2 = (a - b)(a + b)$.\n## Exemples\n$x^2 - 9 = (x - 3)(x + 3)$ ; $x^2 + 6x + 9 = (x + 3)^2$.",
+    [
+     [
+      "x² − 16 =",
+      [
+       "(x − 4)(x + 4)",
+       "(x − 4)²",
+       "(x + 4)²"
+      ],
+      0,
+      "Différence de deux carrés."
+     ],
+     [
+      "x² + 6x + 9 =",
+      [
+       "(x + 3)²",
+       "(x + 9)²",
+       "(x − 3)²"
+      ],
+      0,
+      "Carré parfait."
+     ],
+     [
+      "(x − 2)² =",
+      [
+       "x² − 4x + 4",
+       "x² − 4",
+       "x² + 4"
+      ],
+      0,
+      "Développement."
      ]
     ]
    ],
    [
     "Équations produit",
-    "Un produit de facteurs est nul si et seulement si l'un des facteurs est nul. (x − 1)(x + 4) = 0 donne x = 1 ou x = −4. On factorise puis on résout chaque facteur.",
+    "## Propriété\nUn produit de facteurs est nul si et seulement si **l'un des facteurs est nul**.\n## Exemple\n$(x - 2)(x + 5) = 0$ donne $x = 2$ ou $x = -5$.\n## Méthode\nOn factorise puis on applique la propriété.",
     [
      [
-      "(x − 2)(x + 3) = 0 donne :",
+      "(x − 2)(x + 5) = 0 ⇒",
       [
-       "x = 2 ou x = −3",
-       "x = −2 ou x = 3",
-       "x = 6"
+       "x = 2 ou x = −5",
+       "x = −2 ou x = 5",
+       "x = 10"
       ],
       0,
-      "facteurs nuls."
+      "Un facteur nul."
      ],
      [
-      "x² = 4x se résout par :",
+      "x² − 9 = 0 ⇒",
       [
-       "x(x − 4) = 0",
-       "x = 4 seulement",
-       "x = 2"
+       "x = 3 ou x = −3",
+       "x = 9",
+       "x = 0"
       ],
       0,
-      "factoriser."
+      "(x − 3)(x + 3) = 0."
+     ],
+     [
+      "x(x − 4) = 0 ⇒",
+      [
+       "x = 0 ou x = 4",
+       "x = 4",
+       "x = −4"
+      ],
+      0,
+      "Deux facteurs."
+     ]
+    ]
+   ],
+   [
+    "Degré et division",
+    "## Degré\nLe degré d'un polynôme est la plus grande puissance de $x$ : $x^3 - 2x + 1$ est de degré 3.\n## Division\nOn peut diviser un polynôme par $x - a$ si $a$ est racine.\n## Exemple\n$x^3 - 1 = (x - 1)(x^2 + x + 1)$.",
+    [
+     [
+      "Degré de x³ − 2x + 1 :",
+      [
+       "3",
+       "2",
+       "1"
+      ],
+      0,
+      "Plus grande puissance."
+     ],
+     [
+      "x³ − 1 =",
+      [
+       "(x − 1)(x² + x + 1)",
+       "(x − 1)³",
+       "(x + 1)(x² − x + 1)"
+      ],
+      0,
+      "Factorisation connue."
+     ],
+     [
+      "Un polynôme de degré 2 a au plus :",
+      [
+       "2 racines",
+       "3 racines",
+       "1 racine"
+      ],
+      0,
+      "Degré = nombre maximum de racines."
      ]
     ]
    ]
@@ -76673,54 +77593,146 @@
   "d": "Représenter et comparer des fonctions usuelles.",
   "lessons": [
    [
-    "Les fonctions usuelles",
-    "f(x) = a x + b est affine (droite) ; f(x) = x² est une parabole de sommet O ; f(x) = 1/x est une hyperbole définie sur ℝ privé de 0. Le sens de variation se lit sur la courbe.",
+    "Fonctions affines",
+    "## Définition\n$f(x) = ax + b$ ; sa courbe est une droite de pente $a$ et d'ordonnée à l'origine $b$.\n## Variations\n$a > 0$ : croissante ; $a < 0$ : décroissante.",
     [
      [
-      "f(x) = 2x + 1 en x = 3 :",
+      "f(x) = 2x − 3. f(0) =",
       [
-       "7",
-       "6",
-       "5"
+       "−3",
+       "2",
+       "0"
       ],
       0,
-      "⁦2 × 3 + 1⁩."
+      "b = f(0)."
      ],
      [
-      "f(x) = 1/x en x = 2 :",
+      "f(x) = −x + 4 est :",
       [
-       "0,5",
-       "2",
-       "−2"
+       "décroissante",
+       "croissante",
+       "constante"
       ],
       0,
-      "⁦1 ÷ 2⁩."
+      "a < 0."
+     ],
+     [
+      "La courbe d'une fonction affine est :",
+      [
+       "une droite",
+       "une parabole",
+       "une hyperbole"
+      ],
+      0,
+      "Propriété."
      ]
     ]
    ],
    [
-    "Comparer",
-    "Sur [0 ; 1], x² ≤ x ; sur [1 ; +∞[, x² ≥ x. On résout graphiquement une équation f(x) = g(x) en cherchant les intersections des courbes.",
+    "Fonction carré",
+    "## Propriétés\n$f(x) = x^2$ : paire, décroissante sur $]-\\infty ; 0]$, croissante sur $[0 ; +\\infty[$, minimum 0.\n## Courbe\nParabole de sommet O.",
     [
      [
-      "x = 3 : x² et x :",
+      "(−4)² =",
       [
-       "9 > 3",
-       "3 > 9",
-       "égaux"
+       "16",
+       "−16",
+       "8"
       ],
       0,
-      "comparaison."
+      "Positif."
      ],
      [
-      "Pour f(x) = g(x) on cherche :",
+      "Minimum de x² :",
       [
-       "les intersections",
-       "les asymptotes seulement",
-       "les maxima seulement"
+       "0",
+       "1",
+       "−1"
       ],
       0,
-      "méthode."
+      "En 0."
+     ],
+     [
+      "Pour 0 < a < b : a² ... b²",
+      [
+       "<",
+       ">",
+       "="
+      ],
+      0,
+      "Croissante sur [0 ; +∞[."
+     ]
+    ]
+   ],
+   [
+    "Fonction inverse",
+    "## Propriétés\n$f(x) = \\frac{1}{x}$, $x \\neq 0$ : impaire, décroissante sur chaque intervalle $]-\\infty ; 0[$ et $]0 ; +\\infty[$.\n## Courbe\nHyperbole.",
+    [
+     [
+      "1/x en x = 0 :",
+      [
+       "n'existe pas",
+       "vaut 0",
+       "vaut 1"
+      ],
+      0,
+      "Division par zéro."
+     ],
+     [
+      "L'inverse de 1/2 :",
+      [
+       "2",
+       "1/2",
+       "−2"
+      ],
+      0,
+      "1/(1/2)."
+     ],
+     [
+      "0 < a < b ⇒ 1/a ... 1/b",
+      [
+       ">",
+       "<",
+       "="
+      ],
+      0,
+      "Décroissante."
+     ]
+    ]
+   ],
+   [
+    "Comparer des fonctions",
+    "## Méthode\nPour comparer $f$ et $g$ on étudie le signe de $f(x) - g(x)$.\n## Exemple\n$x^2 - x = x(x - 1)$ : positif si $x < 0$ ou $x > 1$.\n## Lecture graphique\nOn compare les positions des courbes.",
+    [
+     [
+      "x² ≥ x pour :",
+      [
+       "x ≤ 0 ou x ≥ 1",
+       "0 ≤ x ≤ 1",
+       "x ≥ 0"
+      ],
+      0,
+      "x(x − 1) ≥ 0."
+     ],
+     [
+      "Pour comparer f et g on étudie :",
+      [
+       "le signe de f − g",
+       "f + g",
+       "f × g"
+      ],
+      0,
+      "Différence."
+     ],
+     [
+      "Sur [0 ; 1], x² ... x",
+      [
+       "≤",
+       "≥",
+       "="
+      ],
+      0,
+      "x(x − 1) ≤ 0."
      ]
     ]
    ]
@@ -76857,54 +77869,146 @@
   "d": "Calculer des fréquences et moyennes.",
   "lessons": [
    [
-    "Fréquences",
-    "La fréquence d'une valeur = effectif ÷ effectif total. Pour 6 élèves sur 30 : fréquence ⁦6 ÷ 30⁩ = 0,2 soit 20 %. La somme des fréquences vaut 1.",
+    "Effectifs et fréquences",
+    "## Définitions\nL'**effectif** est le nombre d'individus ; la **fréquence** est $\\frac{\\text{effectif}}{\\text{effectif total}}$ (souvent en %).\n## Exemple\n12 élèves sur 40 : fréquence 0,3 soit 30 %.",
     [
      [
-      "12 sur 40 : fréquence :",
+      "12 élèves sur 40 :",
       [
-       "0,3",
-       "0,12",
-       "3"
+       "30 %",
+       "12 %",
+       "40 %"
       ],
       0,
-      "⁦12 ÷ 40⁩."
+      "12/40."
      ],
      [
-      "Somme des fréquences :",
+      "La somme des fréquences vaut :",
       [
-       "1",
-       "100",
-       "0"
+       "1 (100 %)",
+       "0",
+       "10"
       ],
       0,
-      "propriété."
+      "Totalité."
+     ],
+     [
+      "Fréquence de 5 sur 25 :",
+      [
+       "20 %",
+       "5 %",
+       "25 %"
+      ],
+      0,
+      "5/25."
      ]
     ]
    ],
    [
     "Moyenne",
-    "La moyenne = somme des valeurs ÷ effectif total. Avec un tableau : somme de (valeur × effectif) ÷ effectif total. Par exemple 10 (2 fois) et 14 (3 fois) donnent ⁦(20 + 42) ÷ 5⁩ = 12,4.",
+    "## Moyenne pondérée\n$\\bar{x} = \\frac{\\sum n_i x_i}{n}$.\n## Exemple\n10 (×2), 12 (×3), 14 (×5) : $\\frac{20 + 36 + 70}{10} = 12{,}6$.",
     [
      [
-      "Moyenne de 8, 10, 12 :",
+      "10 (×2), 12 (×3), 14 (×5). Moyenne :",
       [
-       "10",
-       "30",
-       "12"
+       "12,6",
+       "12",
+       "36"
       ],
       0,
-      "⁦30 ÷ 3⁩."
+      "126/10."
      ],
      [
-      "Moyenne pondérée : 10 (×2) et 16 (×1) :",
+      "Moyenne de 8 (×1) et 12 (×3) :",
       [
-       "12",
-       "13",
-       "26"
+       "11",
+       "10",
+       "20"
       ],
       0,
-      "⁦(20 + 16) ÷ 3⁩."
+      "(8 + 36)/4."
+     ],
+     [
+      "On pondère par :",
+      [
+       "les effectifs",
+       "les fréquences cumulées",
+       "les étendues"
+      ],
+      0,
+      "Chaque valeur compte n_i fois."
+     ]
+    ]
+   ],
+   [
+    "Lecture de graphiques",
+    "## Types\nHistogramme et diagramme en bâtons : effectifs. Diagramme circulaire : parts. Courbe : évolution.\n## Conseils\nOn lit l'échelle et les unités avant d'interpréter.",
+    [
+     [
+      "Pour suivre une évolution on utilise :",
+      [
+       "une courbe",
+       "un diagramme circulaire",
+       "un tableau seulement"
+      ],
+      0,
+      "Temps."
+     ],
+     [
+      "Pour montrer des parts d'un total :",
+      [
+       "un diagramme circulaire",
+       "une courbe",
+       "un nuage de points"
+      ],
+      0,
+      "Secteurs."
+     ],
+     [
+      "Avant d'interpréter un graphique on lit :",
+      [
+       "l'échelle et les unités",
+       "le titre seulement",
+       "rien"
+      ],
+      0,
+      "Pour éviter les erreurs."
+     ]
+    ]
+   ],
+   [
+    "Médiane et quartiles",
+    "## Définitions\nLa médiane partage la série en deux groupes égaux ; $Q_1$ et $Q_3$ partagent en quatre.\n## Exemple\n1, 2, 3, 4, 5, 6, 7, 8 : $Q_1 = 2$, médiane 4,5, $Q_3 = 6$.\n## Écart interquartile\n$Q_3 - Q_1 = 4$.",
+    [
+     [
+      "Écart interquartile pour Q₁ = 2 et Q₃ = 6 :",
+      [
+       "4",
+       "8",
+       "2"
+      ],
+      0,
+      "6 − 2."
+     ],
+     [
+      "Q₁ concerne environ :",
+      [
+       "25 % des valeurs",
+       "50 % des valeurs",
+       "75 % des valeurs"
+      ],
+      0,
+      "Premier quartile."
+     ],
+     [
+      "La médiane est le quartile :",
+      [
+       "2",
+       "1",
+       "3"
+      ],
+      0,
+      "50 %."
      ]
     ]
    ]
@@ -77041,19 +78145,81 @@
   "d": "Additionner en binaire.",
   "lessons": [
    [
-    "Le binaire",
-    "Le système binaire utilise 0 et 1. 101₂ = 4 + 1 = 5. On additionne comme en décimal avec des retenues : 1 + 1 = 10₂.",
+    "Le système binaire",
+    "## Principe\nLe binaire utilise deux chiffres : 0 et 1. Chaque position vaut une puissance de 2 : $\\dots, 8, 4, 2, 1$.\n## Exemple\n$1011_2 = 8 + 2 + 1 = 11$.",
     [
      [
-      "11₂ vaut :",
+      "1011 en base 2 vaut :",
       [
-       "3",
-       "2",
-       "11"
+       "11",
+       "13",
+       "9"
       ],
       0,
-      "⁦2 + 1⁩."
+      "8 + 2 + 1."
      ],
+     [
+      "Chiffres du binaire :",
+      [
+       "0 et 1",
+       "0 à 9",
+       "0 à 7"
+      ],
+      0,
+      "Deux chiffres."
+     ],
+     [
+      "100 en base 2 vaut :",
+      [
+       "4",
+       "100",
+       "2"
+      ],
+      0,
+      "Une seule puissance de 2."
+     ]
+    ]
+   ],
+   [
+    "Conversion décimal vers binaire",
+    "## Méthode\nOn divise par 2 successivement et on lit les restes de bas en haut.\n## Exemple\n13 : 13 = 6×2 + 1 ; 6 = 3×2 + 0 ; 3 = 1×2 + 1 ; 1 = 0×2 + 1 donc $13 = 1101_2$.",
+    [
+     [
+      "13 en binaire :",
+      [
+       "1101",
+       "1011",
+       "1110"
+      ],
+      0,
+      "Divisions successives."
+     ],
+     [
+      "5 en binaire :",
+      [
+       "101",
+       "110",
+       "111"
+      ],
+      0,
+      "4 + 1."
+     ],
+     [
+      "Les restes se lisent :",
+      [
+       "de bas en haut",
+       "de haut en bas",
+       "au hasard"
+      ],
+      0,
+      "Du dernier au premier."
+     ]
+    ]
+   ],
+   [
+    "Addition en binaire",
+    "## Règles\n$0 + 0 = 0$ ; $0 + 1 = 1$ ; $1 + 1 = 10$ (on pose 0 et on retient 1).\n## Exemple\n$101_2 + 11_2 = 1000_2$, soit $5 + 3 = 8$.",
+    [
      [
       "1 + 1 en binaire :",
       [
@@ -77062,33 +78228,63 @@
        "11"
       ],
       0,
-      "retenue."
+      "On pose 0 et on retient 1."
+     ],
+     [
+      "101 + 11 =",
+      [
+       "1000",
+       "110",
+       "1010"
+      ],
+      0,
+      "5 + 3 = 8."
+     ],
+     [
+      "11 + 1 =",
+      [
+       "100",
+       "10",
+       "110"
+      ],
+      0,
+      "3 + 1 = 4."
      ]
     ]
    ],
    [
-    "Opérations",
-    "Addition : 101₂ + 11₂ = 1000₂ (5 + 3 = 8). On convertit pour vérifier. La multiplication par 2 décale les chiffres d'un rang vers la gauche.",
+    "Multiplication et octets",
+    "## Multiplication par 2\nDécaler vers la gauche et ajouter un 0 : $101_2 \\times 10_2 = 1010_2$.\n## Octet\n8 bits permettent 256 valeurs (0 à 255).",
     [
      [
-      "101₂ + 11₂ =",
+      "101 × 10 en binaire :",
       [
-       "1000₂",
-       "110₂",
-       "1010₂"
+       "1010",
+       "110",
+       "1001"
       ],
       0,
-      "⁦5 + 3 = 8⁩."
+      "On décale."
      ],
      [
-      "1000₂ vaut :",
+      "Valeurs possibles sur un octet :",
       [
+       "256",
        "8",
-       "4",
-       "10"
+       "128"
       ],
       0,
-      "puissance de 2."
+      "2⁸."
+     ],
+     [
+      "Plus grand nombre sur 8 bits :",
+      [
+       "255",
+       "256",
+       "128"
+      ],
+      0,
+      "2⁸ − 1."
      ]
     ]
    ]
@@ -81958,54 +83154,146 @@
   "d": "Résoudre une équation et une inéquation du second degré.",
   "lessons": [
    [
-    "Discriminant",
-    "Pour a x² + b x + c = 0, le discriminant Δ = b² − 4ac. Si Δ > 0 il y a deux racines x = (−b ± √Δ) ÷ (2a) ; si Δ = 0 une racine double ; si Δ < 0 aucune racine réelle.",
+    "Le discriminant",
+    "## Définition\nPour $ax^2 + bx + c = 0$ avec $a \\neq 0$, $\\Delta = b^2 - 4ac$.\n- $\\Delta > 0$ : deux racines réelles.\n- $\\Delta = 0$ : une racine double.\n- $\\Delta < 0$ : aucune racine réelle.\n## Exemple\n$x^2 - 4x + 3$ : $\\Delta = 16 - 12 = 4$.",
     [
      [
-      "Δ pour x² − 5x + 6 :",
+      "Δ de x² − 4x + 3 :",
       [
-       "1",
-       "25",
-       "−1"
+       "4",
+       "28",
+       "−4"
       ],
       0,
-      "⁦25 − 24⁩."
+      "16 − 12."
      ],
      [
-      "Δ < 0 signifie :",
+      "Δ > 0 donne :",
       [
-       "pas de racine réelle",
        "deux racines",
-       "une racine"
+       "une racine",
+       "aucune racine"
       ],
       0,
-      "cas."
+      "Deux solutions réelles."
+     ],
+     [
+      "Δ de x² + x + 1 :",
+      [
+       "−3",
+       "3",
+       "1"
+      ],
+      0,
+      "1 − 4."
      ]
     ]
    ],
    [
-    "Signe d'un trinôme",
-    "Si Δ > 0, a x² + b x + c a le signe de a à l'extérieur des racines et le signe contraire entre les racines. Pour x² − 5x + 6 > 0 : x < 2 ou x > 3.",
+    "Calcul des racines",
+    "## Formules\n$x_{1,2} = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}$ si $\\Delta > 0$ ; $x_0 = -\\frac{b}{2a}$ si $\\Delta = 0$.\n## Exemple\n$x^2 - 4x + 3 = 0$ : $x = \\frac{4 \\pm 2}{2}$ donc 1 et 3.",
     [
      [
-      "Racines de x² − 5x + 6 :",
+      "Racines de x² − 4x + 3 :",
       [
-       "2 et 3",
-       "1 et 6",
-       "−2 et −3"
+       "1 et 3",
+       "−1 et −3",
+       "2 et 3"
       ],
       0,
-      "somme 5."
+      "(4 ± 2)/2."
      ],
      [
-      "x² − 5x + 6 < 0 pour :",
+      "Racine double de x² − 6x + 9 :",
       [
-       "2 < x < 3",
-       "x < 2",
+       "3",
+       "−3",
+       "9"
+      ],
+      0,
+      "−b/(2a) = 3."
+     ],
+     [
+      "Racines de x² − 9 :",
+      [
+       "3 et −3",
+       "9",
+       "0"
+      ],
+      0,
+      "x² = 9."
+     ]
+    ]
+   ],
+   [
+    "Forme canonique",
+    "## Écriture\n$ax^2 + bx + c = a\\left(x - \\alpha\\right)^2 + \\beta$ avec $\\alpha = -\\frac{b}{2a}$ et $\\beta = f(\\alpha)$.\n## Exemple\n$x^2 - 4x + 3 = (x - 2)^2 - 1$. Sommet $(2 ; -1)$.\n## Utilité\nLe sommet donne l'extremum.",
+    [
+     [
+      "Forme canonique de x² − 4x + 3 :",
+      [
+       "(x − 2)² − 1",
+       "(x + 2)² − 1",
+       "(x − 2)² + 1"
+      ],
+      0,
+      "α = 2, β = −1."
+     ],
+     [
+      "Sommet de la parabole x² − 4x + 3 :",
+      [
+       "(2 ; −1)",
+       "(−2 ; 1)",
+       "(4 ; 3)"
+      ],
+      0,
+      "(α ; β)."
+     ],
+     [
+      "a > 0 : la parabole est :",
+      [
+       "tournée vers le haut",
+       "tournée vers le bas",
+       "plate"
+      ],
+      0,
+      "Minimum au sommet."
+     ]
+    ]
+   ],
+   [
+    "Signe d'un trinôme et inéquations",
+    "## Règle\nSi $\\Delta > 0$ : signe de $a$ à l'extérieur des racines, signe contraire entre elles.\n## Exemple\n$x^2 - 4x + 3 < 0$ pour $1 < x < 3$.\n## Méthode\nOn trouve les racines puis on dresse le tableau de signes.",
+    [
+     [
+      "x² − 4x + 3 < 0 pour :",
+      [
+       "1 < x < 3",
+       "x < 1",
        "x > 3"
       ],
       0,
-      "entre les racines."
+      "Entre les racines."
+     ],
+     [
+      "x² − 4x + 3 ≥ 0 pour :",
+      [
+       "x ≤ 1 ou x ≥ 3",
+       "1 ≤ x ≤ 3",
+       "x ≥ 0"
+      ],
+      0,
+      "À l'extérieur."
+     ],
+     [
+      "x² + 4 est :",
+      [
+       "toujours positif",
+       "négatif",
+       "nul en 2"
+      ],
+      0,
+      "Δ < 0 et a > 0."
      ]
     ]
    ]
@@ -89613,54 +90901,146 @@
   "d": "Additionner des vecteurs et calculer avec les coordonnées.",
   "lessons": [
    [
-    "Coordonnées",
-    "Dans un repère, le vecteur AB a pour coordonnées (xB − xA ; yB − yA). Si A(1 ; 2) et B(4 ; 6), alors AB(3 ; 4). La norme est ‖AB‖ = √(3² + 4²) = 5.",
+    "Coordonnées d'un vecteur",
+    "## Définition\nLe vecteur $\\overrightarrow{AB}$ a pour abscisse $x_B - x_A$ et pour ordonnée $y_B - y_A$.\n## Exemple\n$A(1 ; 2)$, $B(4 ; 6)$ : $\\overrightarrow{AB}(3 ; 4)$.",
     [
      [
-      "A(1 ; 2), B(4 ; 6) : AB =",
+      "A(1 ; 2), B(4 ; 6). Coordonnées de AB :",
       [
        "(3 ; 4)",
        "(5 ; 8)",
+       "(−3 ; −4)"
+      ],
+      0,
+      "B − A."
+     ],
+     [
+      "Coordonnées de BA si AB(3 ; 4) :",
+      [
+       "(−3 ; −4)",
+       "(3 ; 4)",
        "(4 ; 3)"
       ],
       0,
-      "⁦4 − 1 ; 6 − 2⁩."
+      "Vecteur opposé."
      ],
      [
-      "Norme de (3 ; 4) :",
+      "Deux vecteurs égaux ont :",
       [
-       "5",
-       "7",
-       "25"
+       "mêmes coordonnées",
+       "coordonnées opposées",
+       "même norme seulement"
       ],
       0,
-      "⁦√25⁩."
+      "Égalité coordonnée par coordonnée."
      ]
     ]
    ],
    [
-    "Opérations",
-    "Somme : (a ; b) + (c ; d) = (a + c ; b + d). Produit par un réel k : k(a ; b) = (k a ; k b). Deux vecteurs sont colinéaires si leurs coordonnées sont proportionnelles.",
+    "Somme et multiplication par un réel",
+    "## Opérations\n$\\vec{u}(a ; b) + \\vec{v}(c ; d) = (a + c ; b + d)$ ; $k\\vec{u} = (ka ; kb)$.\n## Exemple\n$\\vec{u}(1 ; 2)$, $\\vec{v}(3 ; -1)$ : $\\vec{u} + \\vec{v} = (4 ; 1)$ et $2\\vec{u} = (2 ; 4)$.",
     [
      [
-      "(1 ; 2) + (3 ; −1) =",
+      "u(1 ; 2) + v(3 ; −1) =",
       [
        "(4 ; 1)",
-       "(2 ; 3)",
-       "(4 ; 3)"
+       "(4 ; 3)",
+       "(2 ; 3)"
       ],
       0,
-      "somme."
+      "On additionne."
      ],
+     [
+      "3 × (2 ; −1) =",
+      [
+       "(6 ; −3)",
+       "(5 ; 2)",
+       "(6 ; −1)"
+      ],
+      0,
+      "Chaque coordonnée × 3."
+     ],
+     [
+      "−u si u(2 ; 5) :",
+      [
+       "(−2 ; −5)",
+       "(2 ; −5)",
+       "(5 ; 2)"
+      ],
+      0,
+      "Opposé."
+     ]
+    ]
+   ],
+   [
+    "Colinéarité",
+    "## Définition\n$\\vec{u}(a ; b)$ et $\\vec{v}(c ; d)$ sont colinéaires si $ad - bc = 0$.\n## Conséquence\nDes vecteurs colinéaires sont parallèles ; si $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires, $A, B, C$ sont alignés.\n## Exemple\n$(2 ; 4)$ et $(1 ; 2)$ : $2 \\times 2 - 4 \\times 1 = 0$.",
+    [
      [
       "(2 ; 4) et (1 ; 2) sont :",
       [
        "colinéaires",
-       "orthogonaux",
+       "non colinéaires",
+       "orthogonaux"
+      ],
+      0,
+      "2×2 − 4×1 = 0."
+     ],
+     [
+      "(1 ; 3) et (2 ; 5) sont :",
+      [
+       "non colinéaires",
+       "colinéaires",
        "égaux"
       ],
       0,
-      "proportionnels."
+      "1×5 − 3×2 = −1."
+     ],
+     [
+      "AB et AC colinéaires ⇒ A, B, C sont :",
+      [
+       "alignés",
+       "en carré",
+       "non alignés"
+      ],
+      0,
+      "Même direction depuis A."
+     ]
+    ]
+   ],
+   [
+    "Milieu et parallélogramme",
+    "## Milieu\n$I$ milieu de $[AB]$ équivaut à $\\overrightarrow{AI} = \\overrightarrow{IB}$.\n## Parallélogramme\n$ABCD$ est un parallélogramme si $\\overrightarrow{AB} = \\overrightarrow{DC}$.\n## Exemple\n$A(0 ; 0)$, $B(3 ; 1)$, $C(4 ; 4)$ : $D = (1 ; 3)$.",
+    [
+     [
+      "ABCD est un parallélogramme ⇔",
+      [
+       "AB = DC (vecteurs)",
+       "AB = CD (longueurs seulement)",
+       "AB ⟂ BC"
+      ],
+      0,
+      "Égalité vectorielle."
+     ],
+     [
+      "A(0 ; 0), B(3 ; 1), C(4 ; 4). D :",
+      [
+       "(1 ; 3)",
+       "(7 ; 5)",
+       "(3 ; 4)"
+      ],
+      0,
+      "D = A + C − B."
+     ],
+     [
+      "I milieu de [AB] ⇒",
+      [
+       "AI = IB (vecteurs)",
+       "AI = 2 IB",
+       "AI ⟂ IB"
+      ],
+      0,
+      "Définition."
      ]
     ]
    ]
@@ -90615,53 +91995,145 @@
   "lessons": [
    [
     "Définitions",
-    "Une suite (uₙ) associe à chaque entier n un réel uₙ. Elle peut être définie par une formule explicite uₙ = f(n), par exemple uₙ = 2n + 1, ou par récurrence uₙ₊₁ = uₙ + 3 avec u₀ donné.",
+    "## Suite\nUne suite est une fonction définie sur $\\mathbb{N}$ : $n \\mapsto u_n$.\n## Deux modes de définition\n- **Explicite** : $u_n = 2n + 1$.\n- **Par récurrence** : $u_0 = 1$ et $u_{n+1} = 2u_n$.",
     [
      [
-      "uₙ = 2n + 1 : u₃ =",
+      "u_n = 2n + 1. u₃ =",
       [
        "7",
        "6",
-       "5"
+       "9"
       ],
       0,
-      "⁦2 × 3 + 1⁩."
+      "2 × 3 + 1."
      ],
      [
-      "u₀ = 1, uₙ₊₁ = uₙ + 3 : u₂ =",
+      "u₀ = 1 et u_(n+1) = 2u_n. u₃ =",
       [
-       "7",
-       "4",
-       "5"
+       "8",
+       "6",
+       "4"
       ],
       0,
-      "⁦1 + 3 + 3⁩."
+      "1, 2, 4, 8."
+     ],
+     [
+      "Une suite est définie sur :",
+      [
+       "les entiers naturels",
+       "les réels",
+       "les décimaux"
+      ],
+      0,
+      "Indice n entier."
+     ]
+    ]
+   ],
+   [
+    "Calcul de termes",
+    "## Explicite\nOn remplace $n$ : $u_n = n^2 - 1$ donne $u_4 = 15$.\n## Récurrence\nOn calcule de proche en proche : $u_{n+1} = u_n + 3$ avec $u_0 = 2$ donne 2, 5, 8, 11.",
+    [
+     [
+      "u_n = n² − 1. u₄ =",
+      [
+       "15",
+       "16",
+       "3"
+      ],
+      0,
+      "16 − 1."
+     ],
+     [
+      "u₀ = 2, u_(n+1) = u_n + 3. u₃ =",
+      [
+       "11",
+       "8",
+       "14"
+      ],
+      0,
+      "2, 5, 8, 11."
+     ],
+     [
+      "Pour calculer u₅ par récurrence on a besoin de :",
+      [
+       "u₄",
+       "u₆",
+       "u₀ seulement"
+      ],
+      0,
+      "Terme précédent."
      ]
     ]
    ],
    [
     "Sens de variation",
-    "Une suite est croissante si uₙ₊₁ − uₙ ≥ 0 pour tout n, décroissante si ≤ 0. Pour uₙ = 3n − 2 : uₙ₊₁ − uₙ = 3 > 0, donc la suite est croissante.",
+    "## Méthode\nOn étudie le signe de $u_{n+1} - u_n$.\n- Positif : croissante.\n- Négatif : décroissante.\n## Exemple\n$u_n = n^2$ : $u_{n+1} - u_n = 2n + 1 > 0$, donc croissante.",
     [
      [
-      "uₙ = 3n − 2 est :",
+      "u_(n+1) − u_n > 0 pour tout n :",
       [
        "croissante",
        "décroissante",
        "constante"
       ],
       0,
-      "différence 3."
+      "Définition."
      ],
      [
-      "uₙ = 5 − 2n est :",
+      "u_n = −2n : u_(n+1) − u_n =",
       [
-       "décroissante",
-       "croissante",
-       "constante"
+       "−2",
+       "2",
+       "0"
       ],
       0,
-      "différence −2."
+      "Décroissante."
+     ],
+     [
+      "u_n = 5 : la suite est :",
+      [
+       "constante",
+       "croissante",
+       "décroissante"
+      ],
+      0,
+      "Différence nulle."
+     ]
+    ]
+   ],
+   [
+    "Représentation graphique",
+    "## Nuage de points\nOn représente une suite par des points isolés $(n ; u_n)$.\n## Lecture\nPoints qui montent : croissante ; points qui descendent : décroissante.\n## Remarque\nOn ne relie pas les points.",
+    [
+     [
+      "La représentation d'une suite est :",
+      [
+       "un nuage de points",
+       "une courbe continue",
+       "une droite toujours"
+      ],
+      0,
+      "Points isolés."
+     ],
+     [
+      "Points de plus en plus hauts :",
+      [
+       "suite croissante",
+       "suite décroissante",
+       "suite constante"
+      ],
+      0,
+      "Lecture graphique."
+     ],
+     [
+      "Le point (3 ; u₃) a pour abscisse :",
+      [
+       "3",
+       "u₃",
+       "0"
+      ],
+      0,
+      "L'indice."
      ]
     ]
    ]
@@ -97547,36 +99019,10 @@
   "lessons": [
    [
     "Variables booléennes",
-    "Une variable booléenne vaut 0 ou 1. Les opérations de base sont ET (a·b), OU (a+b) et NON (ā). a·b vaut 1 seulement si a et b valent 1. a+b vaut 0 seulement si a et b valent 0.",
+    "## Définition\nUne variable booléenne vaut 0 (faux) ou 1 (vrai).\n## Opérations\n- NON : $\\bar{a}$ inverse la valeur.\n- ET : $a \\cdot b$ vaut 1 si $a$ et $b$ valent 1.\n- OU : $a + b$ vaut 1 si $a$ ou $b$ vaut 1.",
     [
      [
-      "1 ET 0 =",
-      [
-       "0",
-       "1",
-       "2"
-      ],
-      0,
-      "ET exige les deux."
-     ],
-     [
-      "1 OU 0 =",
-      [
-       "1",
-       "0",
-       "2"
-      ],
-      0,
-      "OU exige un seul."
-     ]
-    ]
-   ],
-   [
-    "Portes logiques",
-    "Une porte logique réalise une opération booléenne : porte ET, OU, NON, NAND, NOR. Les tables de vérité listent la sortie pour chaque combinaison d'entrées. La porte NON inverse l'entrée.",
-    [
-     [
-      "NON 1 =",
+      "NON 1 vaut :",
       [
        "0",
        "1",
@@ -97586,14 +99032,132 @@
       "Inversion."
      ],
      [
-      "Une table de vérité à 2 entrées a :",
+      "1 ET 0 vaut :",
       [
-       "4 lignes",
-       "2 lignes",
-       "8 lignes"
+       "0",
+       "1",
+       "2"
       ],
       0,
-      "⁦2 × 2⁩."
+      "Il faut deux 1."
+     ],
+     [
+      "1 OU 0 vaut :",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "Un seul 1 suffit."
+     ]
+    ]
+   ],
+   [
+    "Tables de vérité",
+    "## ET\n| a | b | a ET b |\n| 0 | 0 | 0 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |\n## Nombre de lignes\nPour $n$ variables : $2^n$ lignes.",
+    [
+     [
+      "Lignes de la table de 3 variables :",
+      [
+       "8",
+       "6",
+       "3"
+      ],
+      0,
+      "2³."
+     ],
+     [
+      "a ET b = 1 seulement si :",
+      [
+       "a = b = 1",
+       "a = 1",
+       "b = 1"
+      ],
+      0,
+      "Les deux à 1."
+     ],
+     [
+      "a OU b = 0 seulement si :",
+      [
+       "a = b = 0",
+       "a = 0",
+       "b = 0"
+      ],
+      0,
+      "Les deux à 0."
+     ]
+    ]
+   ],
+   [
+    "Portes logiques",
+    "## Portes\nPorte **ET**, porte **OU**, porte **NON**, et leurs composées **NAND** (NON-ET) et **NOR** (NON-OU).\n## Usage\nLes circuits numériques combinent ces portes.\n## Exemple\nNAND(1, 1) = 0.",
+    [
+     [
+      "NAND(1 ; 1) =",
+      [
+       "0",
+       "1",
+       "2"
+      ],
+      0,
+      "Négation de ET."
+     ],
+     [
+      "NOR(0 ; 0) =",
+      [
+       "1",
+       "0",
+       "2"
+      ],
+      0,
+      "Négation de OU."
+     ],
+     [
+      "Une porte NON possède :",
+      [
+       "une entrée",
+       "deux entrées",
+       "trois entrées"
+      ],
+      0,
+      "Inverseur."
+     ]
+    ]
+   ],
+   [
+    "Lois de De Morgan",
+    "## Lois\n$\\overline{a \\cdot b} = \\bar{a} + \\bar{b}$ et $\\overline{a + b} = \\bar{a} \\cdot \\bar{b}$.\n## Utilité\nSimplifier des expressions logiques et des circuits.",
+    [
+     [
+      "NON(a ET b) =",
+      [
+       "(NON a) OU (NON b)",
+       "(NON a) ET (NON b)",
+       "a OU b"
+      ],
+      0,
+      "De Morgan."
+     ],
+     [
+      "NON(a OU b) =",
+      [
+       "(NON a) ET (NON b)",
+       "(NON a) OU (NON b)",
+       "a ET b"
+      ],
+      0,
+      "De Morgan."
+     ],
+     [
+      "Les lois de De Morgan servent à :",
+      [
+       "simplifier une expression",
+       "calculer une moyenne",
+       "dériver"
+      ],
+      0,
+      "Équivalences logiques."
      ]
     ]
    ]
@@ -100281,53 +101845,145 @@
   "lessons": [
    [
     "Fonctions usuelles",
-    "La fonction carré x ↦ x² est décroissante sur ]−∞ ; 0] puis croissante sur [0 ; +∞[. La fonction inverse x ↦ 1/x est décroissante sur chaque intervalle où elle est définie. La racine carrée est croissante sur [0 ; +∞[.",
+    "## Liste\n- Affine : $x \\mapsto ax + b$.\n- Carré : $x \\mapsto x^2$.\n- Cube : $x \\mapsto x^3$.\n- Inverse : $x \\mapsto \\frac{1}{x}$.\n- Racine carrée : $x \\mapsto \\sqrt{x}$ sur $[0 ; +\\infty[$.",
     [
      [
-      "x ↦ x² a pour minimum :",
+      "Domaine de √x :",
       [
+       "[0 ; +∞[",
+       "ℝ",
+       "]0 ; +∞[ seulement"
+      ],
+      0,
+      "Un nombre négatif n'a pas de racine réelle."
+     ],
+     [
+      "x³ est :",
+      [
+       "croissante sur ℝ",
+       "décroissante",
+       "paire"
+      ],
+      0,
+      "Toujours croissante."
+     ],
+     [
+      "La courbe de 1/x est :",
+      [
+       "une hyperbole",
+       "une parabole",
+       "une droite"
+      ],
+      0,
+      "Fonction inverse."
+     ]
+    ]
+   ],
+   [
+    "Variations",
+    "## Définitions\n$f$ est croissante sur $I$ si $a < b$ implique $f(a) \\le f(b)$ ; décroissante si $f(a) \\ge f(b)$.\n## Tableau\nOn résume les variations par un tableau avec des flèches.\n## Exemple\n$x^2$ : flèche descendante puis montante, minimum 0 en 0.",
+    [
+     [
+      "x² sur [0 ; 3] :",
+      [
+       "croissante",
+       "décroissante",
+       "constante"
+      ],
+      0,
+      "Après le sommet."
+     ],
+     [
+      "√x est :",
+      [
+       "croissante",
+       "décroissante",
+       "paire"
+      ],
+      0,
+      "Toujours croissante."
+     ],
+     [
+      "Un tableau de variations résume :",
+      [
+       "le sens de variation",
+       "la dérivée seule",
+       "le signe seul"
+      ],
+      0,
+      "Flèches montantes et descendantes."
+     ]
+    ]
+   ],
+   [
+    "Comparer des images",
+    "## Méthode\nPour comparer $f(a)$ et $f(b)$ on utilise le sens de variation.\n## Exemple\n$2 < 3$ et $x^2$ croissante sur $[0 ; +\\infty[$ donc $2^2 < 3^2$.\n## Avec l'inverse\n$0 < 2 < 4$ donc $\\frac{1}{2} > \\frac{1}{4}$.",
+    [
+     [
+      "0 < a < b ⇒ a² ... b²",
+      [
+       "<",
+       ">",
+       "="
+      ],
+      0,
+      "Carré croissant."
+     ],
+     [
+      "0 < a < b ⇒ 1/a ... 1/b",
+      [
+       ">",
+       "<",
+       "="
+      ],
+      0,
+      "Inverse décroissante."
+     ],
+     [
+      "a < b < 0 ⇒ a² ... b²",
+      [
+       ">",
+       "<",
+       "="
+      ],
+      0,
+      "Carré décroissant sur ℝ⁻."
+     ]
+    ]
+   ],
+   [
+    "Extremums",
+    "## Définition\n$f$ admet un **minimum** $m$ si $f(x) \\ge m$ pour tout $x$ de l'intervalle.\n## Exemples\n- $x^2$ a pour minimum 0.\n- $-x^2 + 4$ a pour maximum 4.\n## Lecture graphique\nOn lit le point le plus bas ou le plus haut de la courbe.",
+    [
+     [
+      "Maximum de −x² + 4 :",
+      [
+       "4",
        "0",
+       "−4"
+      ],
+      0,
+      "En x = 0."
+     ],
+     [
+      "Minimum de x² + 1 :",
+      [
        "1",
+       "0",
        "−1"
       ],
       0,
       "En x = 0."
      ],
      [
-      "x ↦ √x est définie sur :",
+      "Un extremum est un :",
       [
-       "[0 ; +∞[",
-       "ℝ",
-       "]−∞ ; 0]"
+       "minimum ou maximum",
+       "zéro",
+       "antécédent"
       ],
       0,
-      "Positifs."
-     ]
-    ]
-   ],
-   [
-    "Comparaison",
-    "Sur [0 ; +∞[, si a < b alors a² < b². Pour les nombres de signes opposés on étudie séparément. Exemple : 2² = 4 < 3² = 9, mais (−3)² > (−2)².",
-    [
-     [
-      "3² =",
-      [
-       "9",
-       "6",
-       "12"
-      ],
-      0,
-      "⁦3 × 3⁩."
-     ],
-     [
-      "(−3)² vs (−2)² :",
-      [
-       "(−3)² est plus grand",
-       "égaux",
-       "(−2)² plus grand"
-      ],
-      0,
-      "⁦9 > 4⁩."
+      "Valeur extrême."
      ]
     ]
    ]
@@ -101282,53 +102938,145 @@
   "lessons": [
    [
     "Le discriminant",
-    "Pour ax² + bx + c = 0, Δ = b² − 4ac. Si Δ > 0 il y a deux solutions, si Δ = 0 une, si Δ < 0 aucune réelle. Pour x² − 5x + 6 = 0, Δ = 25 − 24 = 1, donc x = 2 ou x = 3.",
+    "## Définition\nPour $ax^2 + bx + c = 0$ avec $a \\neq 0$, $\\Delta = b^2 - 4ac$.\n- $\\Delta > 0$ : deux racines réelles.\n- $\\Delta = 0$ : une racine double.\n- $\\Delta < 0$ : aucune racine réelle.\n## Exemple\n$x^2 - 4x + 3$ : $\\Delta = 16 - 12 = 4$.",
     [
      [
-      "x² − 5x + 6 = 0 : Δ =",
+      "Δ de x² − 4x + 3 :",
       [
-       "1",
-       "49",
-       "−1"
+       "4",
+       "28",
+       "−4"
       ],
       0,
-      "⁦25 − 24⁩."
+      "16 − 12."
      ],
      [
-      "Si Δ < 0, il y a :",
+      "Δ > 0 donne :",
       [
-       "aucune solution réelle",
-       "deux solutions",
-       "une solution"
+       "deux racines",
+       "une racine",
+       "aucune racine"
       ],
       0,
-      "Cas."
+      "Deux solutions réelles."
+     ],
+     [
+      "Δ de x² + x + 1 :",
+      [
+       "−3",
+       "3",
+       "1"
+      ],
+      0,
+      "1 − 4."
+     ]
+    ]
+   ],
+   [
+    "Calcul des racines",
+    "## Formules\n$x_{1,2} = \\frac{-b \\pm \\sqrt{\\Delta}}{2a}$ si $\\Delta > 0$ ; $x_0 = -\\frac{b}{2a}$ si $\\Delta = 0$.\n## Exemple\n$x^2 - 4x + 3 = 0$ : $x = \\frac{4 \\pm 2}{2}$ donc 1 et 3.",
+    [
+     [
+      "Racines de x² − 4x + 3 :",
+      [
+       "1 et 3",
+       "−1 et −3",
+       "2 et 3"
+      ],
+      0,
+      "(4 ± 2)/2."
+     ],
+     [
+      "Racine double de x² − 6x + 9 :",
+      [
+       "3",
+       "−3",
+       "9"
+      ],
+      0,
+      "−b/(2a) = 3."
+     ],
+     [
+      "Racines de x² − 9 :",
+      [
+       "3 et −3",
+       "9",
+       "0"
+      ],
+      0,
+      "x² = 9."
      ]
     ]
    ],
    [
     "Forme canonique",
-    "On écrit ax² + bx + c = a[(x + b/2a)² − Δ/4a²]. Elle donne le sommet de la parabole. Pour x² − 4x + 3, la forme canonique est (x − 2)² − 1 : le sommet est (2 ; −1).",
+    "## Écriture\n$ax^2 + bx + c = a\\left(x - \\alpha\\right)^2 + \\beta$ avec $\\alpha = -\\frac{b}{2a}$ et $\\beta = f(\\alpha)$.\n## Exemple\n$x^2 - 4x + 3 = (x - 2)^2 - 1$. Sommet $(2 ; -1)$.\n## Utilité\nLe sommet donne l'extremum.",
     [
      [
-      "x² − 4x + 3 = (x − 2)² − ?",
+      "Forme canonique de x² − 4x + 3 :",
       [
-       "1",
-       "3",
-       "4"
+       "(x − 2)² − 1",
+       "(x + 2)² − 1",
+       "(x − 2)² + 1"
       ],
       0,
-      "⁦4 − 3⁩."
+      "α = 2, β = −1."
      ],
      [
-      "Le sommet de y = (x − 2)² − 1 :",
+      "Sommet de la parabole x² − 4x + 3 :",
       [
        "(2 ; −1)",
        "(−2 ; 1)",
-       "(1 ; 2)"
+       "(4 ; 3)"
       ],
       0,
-      "Lecture directe."
+      "(α ; β)."
+     ],
+     [
+      "a > 0 : la parabole est :",
+      [
+       "tournée vers le haut",
+       "tournée vers le bas",
+       "plate"
+      ],
+      0,
+      "Minimum au sommet."
+     ]
+    ]
+   ],
+   [
+    "Signe d'un trinôme et inéquations",
+    "## Règle\nSi $\\Delta > 0$ : signe de $a$ à l'extérieur des racines, signe contraire entre elles.\n## Exemple\n$x^2 - 4x + 3 < 0$ pour $1 < x < 3$.\n## Méthode\nOn trouve les racines puis on dresse le tableau de signes.",
+    [
+     [
+      "x² − 4x + 3 < 0 pour :",
+      [
+       "1 < x < 3",
+       "x < 1",
+       "x > 3"
+      ],
+      0,
+      "Entre les racines."
+     ],
+     [
+      "x² − 4x + 3 ≥ 0 pour :",
+      [
+       "x ≤ 1 ou x ≥ 3",
+       "1 ≤ x ≤ 3",
+       "x ≥ 0"
+      ],
+      0,
+      "À l'extérieur."
+     ],
+     [
+      "x² + 4 est :",
+      [
+       "toujours positif",
+       "négatif",
+       "nul en 2"
+      ],
+      0,
+      "Δ < 0 et a > 0."
      ]
     ]
    ]
@@ -107206,53 +108954,145 @@
   "lessons": [
    [
     "Les vecteurs",
-    "Un vecteur est défini par une direction, un sens et une norme. Avec A(1 ; 2) et B(4 ; 6), AB a pour coordonnées (3 ; 4) et sa norme est 5. Deux vecteurs égaux ont mêmes coordonnées.",
+    "## Définition\nUn vecteur a une direction, un sens et une norme. $\\overrightarrow{AB} = \\overrightarrow{CD}$ si $ABDC$ est un parallélogramme.\n## Somme\nChasles : $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$.",
     [
      [
-      "A(1 ; 2), B(4 ; 6) : AB =",
+      "AB + BC =",
       [
-       "(3 ; 4)",
-       "(5 ; 8)",
-       "(−3 ; −4)"
+       "AC",
+       "AB",
+       "CB"
       ],
       0,
-      "⁦4 − 1 ; 6 − 2⁩."
+      "Chasles."
      ],
      [
-      "La norme de (3 ; 4) est :",
+      "ABDC parallélogramme ⇒",
       [
-       "5",
-       "7",
-       "25"
+       "AB = CD (vecteurs)",
+       "AB = AC",
+       "AB ⟂ CD"
       ],
       0,
-      "⁦√(9 + 16)⁩."
+      "Définition."
+     ],
+     [
+      "Le vecteur nul a pour norme :",
+      [
+       "0",
+       "1",
+       "∞"
+      ],
+      0,
+      "Aucune longueur."
+     ]
+    ]
+   ],
+   [
+    "Coordonnées et opérations",
+    "## Coordonnées\n$\\overrightarrow{AB}(x_B - x_A ; y_B - y_A)$.\n## Opérations\nSomme : on additionne les coordonnées ; $k\\vec{u}(ka ; kb)$.",
+    [
+     [
+      "A(1 ; 2), B(5 ; 3). AB =",
+      [
+       "(4 ; 1)",
+       "(6 ; 5)",
+       "(−4 ; −1)"
+      ],
+      0,
+      "B − A."
+     ],
+     [
+      "2 × (3 ; −1) =",
+      [
+       "(6 ; −2)",
+       "(5 ; 1)",
+       "(6 ; −1)"
+      ],
+      0,
+      "Chaque coordonnée × 2."
+     ],
+     [
+      "(1 ; 2) + (3 ; 4) =",
+      [
+       "(4 ; 6)",
+       "(3 ; 8)",
+       "(2 ; 2)"
+      ],
+      0,
+      "On additionne."
      ]
     ]
    ],
    [
     "Colinéarité",
-    "Deux vecteurs (a ; b) et (c ; d) sont colinéaires si a × d = b × c. Les points A, B, C sont alignés si AB et AC sont colinéaires. (2 ; 4) et (1 ; 2) sont colinéaires.",
+    "## Critère\n$\\vec{u}(a ; b)$ et $\\vec{v}(c ; d)$ sont colinéaires si $ad - bc = 0$.\n## Exemple\n$(2 ; 3)$ et $(4 ; 6)$ : $12 - 12 = 0$, colinéaires.",
     [
      [
-      "(2 ; 4) et (1 ; 2) sont :",
+      "(2 ; 3) et (4 ; 6) sont :",
       [
        "colinéaires",
-       "orthogonaux",
+       "non colinéaires",
        "égaux"
       ],
       0,
-      "⁦2 × 2 = 4 × 1⁩."
+      "2×6 − 3×4 = 0."
      ],
      [
-      "A, B, C alignés signifie :",
+      "(1 ; 2) et (3 ; 7) sont :",
       [
-       "AB et AC colinéaires",
-       "AB = AC",
-       "AB ⟂ AC"
+       "non colinéaires",
+       "colinéaires",
+       "opposés"
       ],
       0,
-      "Caractérisation."
+      "7 − 6 = 1."
+     ],
+     [
+      "Si AB et AC sont colinéaires alors A, B, C sont :",
+      [
+       "alignés",
+       "non alignés",
+       "sur un cercle"
+      ],
+      0,
+      "Même direction depuis A."
+     ]
+    ]
+   ],
+   [
+    "Applications",
+    "## Parallélisme\n$(AB) \\parallel (CD)$ si $\\overrightarrow{AB}$ et $\\overrightarrow{CD}$ sont colinéaires.\n## Alignement\nOn montre que $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires.\n## Exemple\n$A(0 ; 0)$, $B(1 ; 2)$, $C(3 ; 6)$ sont alignés.",
+    [
+     [
+      "A(0 ; 0), B(1 ; 2), C(3 ; 6) sont :",
+      [
+       "alignés",
+       "non alignés",
+       "formant un carré"
+      ],
+      0,
+      "AC = 3 AB."
+     ],
+     [
+      "Pour montrer (AB) // (CD) on montre que AB et CD sont :",
+      [
+       "colinéaires",
+       "égaux en norme",
+       "orthogonaux"
+      ],
+      0,
+      "Même direction."
+     ],
+     [
+      "Pour montrer l'alignement on utilise :",
+      [
+       "la colinéarité",
+       "la moyenne",
+       "la médiane"
+      ],
+      0,
+      "Même direction."
      ]
     ]
    ]
@@ -107389,54 +109229,146 @@
   "d": "Calculer variations et intérêts.",
   "lessons": [
    [
-    "Pourcentages",
-    "Calculer p % d'un nombre N : N × p ÷ 100. Une hausse de 20 % multiplie par 1,2 ; une baisse de 20 % multiplie par 0,8. 20 % de 150 = 30.",
+    "Pourcentage et variation",
+    "## Pourcentage\n$p\\%$ d'une quantité $= \\text{quantité} \\times \\frac{p}{100}$.\n## Variation\nUne hausse de $t\\%$ multiplie par $1 + \\frac{t}{100}$ ; une baisse de $t\\%$ par $1 - \\frac{t}{100}$.\n## Exemple\nHausse de 20 % : coefficient 1,2.",
     [
      [
-      "10 % de 250 =",
+      "Coefficient d'une hausse de 20 % :",
       [
-       "25",
-       "10",
-       "2,5"
+       "1,2",
+       "0,2",
+       "1,02"
       ],
       0,
-      "⁦250 ÷ 10⁩."
+      "1 + 0,2."
      ],
      [
-      "Hausse de 50 % de 40 :",
+      "Coefficient d'une baisse de 15 % :",
       [
-       "60",
-       "20",
-       "45"
+       "0,85",
+       "0,15",
+       "1,15"
       ],
       0,
-      "⁦40 × 1,5⁩."
+      "1 − 0,15."
+     ],
+     [
+      "20 % de 150 :",
+      [
+       "30",
+       "20",
+       "170"
+      ],
+      0,
+      "150 × 0,2."
+     ]
+    ]
+   ],
+   [
+    "Variations successives",
+    "## Principe\nOn **multiplie** les coefficients.\n## Exemple\nHausse de 20 % puis baisse de 20 % : $1{,}2 \\times 0{,}8 = 0{,}96$, soit une baisse globale de 4 %.\n## Attention\nOn n'additionne pas les pourcentages.",
+    [
+     [
+      "+20 % puis −20 % équivaut à :",
+      [
+       "−4 %",
+       "0 %",
+       "+4 %"
+      ],
+      0,
+      "1,2 × 0,8 = 0,96."
+     ],
+     [
+      "+10 % puis +10 % équivaut à :",
+      [
+       "+21 %",
+       "+20 %",
+       "+10 %"
+      ],
+      0,
+      "1,1² = 1,21."
+     ],
+     [
+      "Pour des variations successives on :",
+      [
+       "multiplie les coefficients",
+       "additionne les pourcentages",
+       "soustrait"
+      ],
+      0,
+      "Composition."
+     ]
+    ]
+   ],
+   [
+    "Calculer un taux d'évolution",
+    "## Formule\n$t = \\frac{\\text{valeur finale} - \\text{valeur initiale}}{\\text{valeur initiale}}$.\n## Exemple\nDe 80 D à 100 D : $\\frac{20}{80} = 0{,}25$, soit +25 %.",
+    [
+     [
+      "De 80 à 100 : taux d'évolution :",
+      [
+       "+25 %",
+       "+20 %",
+       "+125 %"
+      ],
+      0,
+      "20/80."
+     ],
+     [
+      "De 100 à 80 :",
+      [
+       "−20 %",
+       "−25 %",
+       "+20 %"
+      ],
+      0,
+      "−20/100."
+     ],
+     [
+      "Valeur initiale 50, taux +10 % : valeur finale :",
+      [
+       "55",
+       "60",
+       "5"
+      ],
+      0,
+      "50 × 1,1."
      ]
     ]
    ],
    [
     "Intérêts simples",
-    "L'intérêt simple I = C × t × n ÷ 100, avec C le capital, t le taux et n le nombre d'années. Un capital de 1 000 dinars à 5 % pendant 2 ans rapporte 100 dinars.",
+    "## Formule\nCapital $C$, taux annuel $t$, durée $n$ années : intérêts $I = C \\times t \\times n$.\n## Exemple\n1000 D placés à 5 % pendant 3 ans : $I = 1000 \\times 0{,}05 \\times 3 = 150$ D, capital final 1150 D.",
     [
      [
-      "C = 2 000, t = 4 %, n = 1 : I =",
+      "1000 D à 5 % pendant 3 ans. Intérêts :",
       [
-       "80",
-       "800",
-       "40"
+       "150 D",
+       "50 D",
+       "1150 D"
       ],
       0,
-      "⁦2000 × 4 ÷ 100⁩."
+      "1000 × 0,05 × 3."
      ],
      [
-      "Le capital final est :",
+      "Capital final dans ce cas :",
       [
-       "capital + intérêts",
-       "capital − intérêts",
-       "intérêts seulement"
+       "1150 D",
+       "150 D",
+       "1050 D"
       ],
       0,
-      "Définition."
+      "1000 + 150."
+     ],
+     [
+      "Avec intérêts simples, chaque année on gagne :",
+      [
+       "le même montant",
+       "plus que l'année précédente",
+       "moins que l'année précédente"
+      ],
+      0,
+      "Intérêts calculés sur le capital initial."
      ]
     ]
    ]
@@ -110403,53 +112335,145 @@
   "lessons": [
    [
     "Résolution",
-    "Pour x² − 3x + 2 = 0, Δ = 9 − 8 = 1, donc x = 1 ou x = 2. Le trinôme x² − 3x + 2 = (x − 1)(x − 2). Il est négatif entre les racines et positif à l'extérieur.",
+    "## Discriminant\nPour $ax^2 + bx + c = 0$ : $\\Delta = b^2 - 4ac$.\n- $\\Delta > 0$ : deux racines $\\frac{-b \\pm \\sqrt{\\Delta}}{2a}$.\n- $\\Delta = 0$ : une racine double $-\\frac{b}{2a}$.\n- $\\Delta < 0$ : pas de racine réelle.\n## Exemple\n$x^2 - 5x + 6 = 0$ : $\\Delta = 1$, racines 2 et 3.",
     [
      [
-      "x² − 3x + 2 = 0 a pour racines :",
+      "x² − 5x + 6 = 0 a pour racines :",
       [
-       "1 et 2",
-       "−1 et −2",
-       "0 et 3"
+       "2 et 3",
+       "−2 et −3",
+       "1 et 6"
       ],
       0,
-      "⁦(x − 1)(x − 2)⁩."
+      "Δ = 1."
      ],
      [
-      "Entre les racines le trinôme est :",
+      "Δ < 0 signifie :",
       [
-       "négatif",
-       "positif",
-       "nul"
+       "pas de racine réelle",
+       "deux racines",
+       "racine double"
       ],
       0,
-      "a > 0."
+      "Pas de solution réelle."
+     ],
+     [
+      "Δ de x² + 2x + 1 :",
+      [
+       "0",
+       "4",
+       "−4"
+      ],
+      0,
+      "4 − 4 = 0."
      ]
     ]
    ],
    [
-    "Inéquations",
-    "Pour résoudre x² − 3x + 2 < 0, on cherche les racines puis le signe : la solution est ]1 ; 2[. Pour x² − 4 ≥ 0 la solution est ]−∞ ; −2] ∪ [2 ; +∞[.",
+    "Factorisation et forme canonique",
+    "## Factorisation\nSi $x_1, x_2$ sont les racines : $ax^2 + bx + c = a(x - x_1)(x - x_2)$.\n## Forme canonique\n$a(x - \\alpha)^2 + \\beta$ avec $\\alpha = -\\frac{b}{2a}$.\n## Exemple\n$x^2 - 5x + 6 = (x - 2)(x - 3)$.",
     [
      [
-      "x² − 3x + 2 < 0 :",
+      "x² − 5x + 6 =",
       [
-       "]1 ; 2[",
-       "]−∞ ; 1[",
-       "]2 ; +∞["
+       "(x − 2)(x − 3)",
+       "(x + 2)(x + 3)",
+       "(x − 1)(x − 6)"
+      ],
+      0,
+      "Racines 2 et 3."
+     ],
+     [
+      "x² + 2x + 1 =",
+      [
+       "(x + 1)²",
+       "(x − 1)²",
+       "x(x + 2)"
+      ],
+      0,
+      "Identité remarquable."
+     ],
+     [
+      "α dans la forme canonique vaut :",
+      [
+       "−b/(2a)",
+       "b/(2a)",
+       "Δ"
+      ],
+      0,
+      "Abscisse du sommet."
+     ]
+    ]
+   ],
+   [
+    "Signe d'un trinôme",
+    "## Règle\nSi $\\Delta > 0$ : signe de $a$ à l'extérieur des racines, signe contraire entre elles. Si $\\Delta \\le 0$ : signe de $a$ partout (sauf racine double).\n## Exemple\n$x^2 - 5x + 6 > 0$ pour $x < 2$ ou $x > 3$.",
+    [
+     [
+      "x² − 5x + 6 < 0 pour :",
+      [
+       "2 < x < 3",
+       "x < 2",
+       "x > 3"
       ],
       0,
       "Entre les racines."
      ],
      [
-      "x² − 4 ≥ 0 pour :",
+      "x² + 1 est :",
       [
-       "|x| ≥ 2",
-       "|x| ≤ 2",
-       "x = 0"
+       "toujours positif",
+       "négatif",
+       "nul en 0"
       ],
       0,
-      "Extérieur."
+      "Δ < 0 et a > 0."
+     ],
+     [
+      "−x² + 1 > 0 pour :",
+      [
+       "−1 < x < 1",
+       "x > 1",
+       "x < −1"
+      ],
+      0,
+      "Entre les racines."
+     ]
+    ]
+   ],
+   [
+    "Inéquations",
+    "## Méthode\n1. On met l'inéquation sous la forme $ax^2 + bx + c \\ge 0$.\n2. On cherche les racines.\n3. On dresse le tableau de signes.\n## Exemple\n$x^2 - 4 \\le 0$ : $\\Delta > 0$, racines $-2$ et $2$, solution $[-2 ; 2]$.",
+    [
+     [
+      "x² − 4 ≤ 0 a pour solution :",
+      [
+       "[−2 ; 2]",
+       "]−∞ ; −2] ∪ [2 ; +∞[",
+       "{2}"
+      ],
+      0,
+      "Entre les racines."
+     ],
+     [
+      "x² − 4 ≥ 0 a pour solution :",
+      [
+       "]−∞ ; −2] ∪ [2 ; +∞[",
+       "[−2 ; 2]",
+       "∅"
+      ],
+      0,
+      "À l'extérieur."
+     ],
+     [
+      "Pour résoudre une inéquation du second degré on dresse :",
+      [
+       "un tableau de signes",
+       "un arbre",
+       "une moyenne"
+      ],
+      0,
+      "Signe du trinôme."
      ]
     ]
    ]
@@ -111039,54 +113063,146 @@
   "d": "Calculer des dérivées simples et en déduire des variations.",
   "lessons": [
    [
-    "Dérivées usuelles",
-    "Les dérivées : (xⁿ)′ = n xⁿ⁻¹, (constante)′ = 0, (u + v)′ = u′ + v′. Pour f(x) = x³ − 3x : f ′(x) = 3x² − 3. Le nombre dérivé f ′(a) est la pente de la tangente en a.",
+    "Nombre dérivé et tangente",
+    "## Idée\nLe nombre dérivé $f'(a)$ est le coefficient directeur de la **tangente** à la courbe au point d'abscisse $a$.\n## Équation de la tangente\n$y = f'(a)(x - a) + f(a)$.\n## Exemple\n$f(x) = x^2$, $a = 1$ : $f'(1) = 2$, tangente $y = 2x - 1$.",
     [
      [
-      "(x⁴)′ =",
+      "f'(a) représente :",
       [
-       "4x³",
-       "x³",
-       "4x⁴"
+       "la pente de la tangente en a",
+       "l'ordonnée en a",
+       "l'aire sous la courbe"
       ],
       0,
-      "Règle."
+      "Coefficient directeur."
      ],
      [
-      "f(x) = x³ − 3x : f ′(2) =",
+      "f(x) = x², tangente en a = 1 :",
       [
-       "9",
-       "6",
-       "12"
+       "y = 2x − 1",
+       "y = x",
+       "y = 2x + 1"
       ],
       0,
-      "⁦3 × 4 − 3⁩."
+      "f(1) = 1 et f'(1) = 2."
+     ],
+     [
+      "La tangente passe par le point :",
+      [
+       "(a ; f(a))",
+       "(0 ; 0)",
+       "(a ; 0)"
+      ],
+      0,
+      "Point de tangence."
      ]
     ]
    ],
    [
-    "Variations",
-    "Si f ′ > 0 sur un intervalle, f est croissante ; si f ′ < 0, décroissante. Pour f(x) = x³ − 3x : f ′(x) = 3(x − 1)(x + 1), donc f croît sur ]−∞ ; −1], décroît sur [−1 ; 1], croît sur [1 ; +∞[.",
+    "Dérivées usuelles",
+    "## Formules\n- $(k)' = 0$ ; $(x)' = 1$ ; $(x^n)' = nx^{n-1}$.\n- $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$ ; $(\\frac{1}{x})' = -\\frac{1}{x^2}$.\n## Opérations\n$(u + v)' = u' + v'$ ; $(ku)' = ku'$.\n## Exemple\n$f(x) = 3x^2 - 5x + 1$ : $f'(x) = 6x - 5$.",
     [
      [
-      "f ′ > 0 signifie f :",
+      "Dérivée de x³ :",
+      [
+       "3x²",
+       "x²",
+       "3x³"
+      ],
+      0,
+      "n·x^(n−1)."
+     ],
+     [
+      "Dérivée de 3x² − 5x + 1 :",
+      [
+       "6x − 5",
+       "6x + 1",
+       "3x − 5"
+      ],
+      0,
+      "Terme à terme."
+     ],
+     [
+      "Dérivée d'une constante :",
+      [
+       "0",
+       "1",
+       "la constante"
+      ],
+      0,
+      "Une constante ne varie pas."
+     ]
+    ]
+   ],
+   [
+    "Dérivée et variations",
+    "## Théorème\n- $f' > 0$ sur $I$ : $f$ croissante.\n- $f' < 0$ sur $I$ : $f$ décroissante.\n## Méthode\nOn étudie le signe de $f'$ puis on dresse le tableau de variations.\n## Exemple\n$f(x) = x^2 - 4x$ : $f'(x) = 2x - 4$ s'annule en 2 ; $f$ décroît avant 2 et croît après.",
+    [
+     [
+      "f' > 0 sur un intervalle ⇒ f est :",
       [
        "croissante",
        "décroissante",
        "constante"
       ],
       0,
-      "Lien."
+      "Théorème."
      ],
      [
-      "f ′(x) = 3x² − 3 s'annule en :",
+      "f(x) = x² − 4x. f' s'annule en :",
       [
-       "−1 et 1",
-       "0",
-       "3"
+       "2",
+       "4",
+       "−2"
       ],
       0,
-      "⁦x² = 1⁩."
+      "2x − 4 = 0."
+     ],
+     [
+      "Pour x² − 4x, le minimum est en :",
+      [
+       "x = 2",
+       "x = 0",
+       "x = 4"
+      ],
+      0,
+      "f' change de signe en 2."
+     ]
+    ]
+   ],
+   [
+    "Extremums et applications",
+    "## Extremum\nSi $f'$ s'annule en changeant de signe, $f$ admet un extremum.\n## Exemple\n$f(x) = x^2 - 4x$ : minimum $f(2) = -4$.\n## Problème d'optimisation\nOn modélise la grandeur par $f$, on étudie ses variations et on lit l'extremum.",
+    [
+     [
+      "Minimum de x² − 4x :",
+      [
+       "−4",
+       "4",
+       "0"
+      ],
+      0,
+      "f(2) = 4 − 8."
+     ],
+     [
+      "Un extremum apparaît quand f' :",
+      [
+       "s'annule en changeant de signe",
+       "est positive",
+       "est constante"
+      ],
+      0,
+      "Changement de monotonie."
+     ],
+     [
+      "En optimisation on cherche :",
+      [
+       "un maximum ou un minimum",
+       "la moyenne",
+       "la médiane"
+      ],
+      0,
+      "Valeur la meilleure."
      ]
     ]
    ]
@@ -116596,7 +118712,7 @@
   "lessons": [
    [
     "Distance et milieu",
-    "Dans un repère orthonormé, la distance AB = √((x_B − x_A)² + (y_B − y_A)²) et le milieu I a pour coordonnées ((x_A + x_B)/2 ; (y_A + y_B)/2). Pour A(0 ; 0) et B(6 ; 8), AB = 10 et I(3 ; 4).",
+    "## Distance\nDans un repère orthonormé, $AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.\n## Milieu\n$I\\left(\\frac{x_A + x_B}{2} ; \\frac{y_A + y_B}{2}\\right)$.\n## Exemple\n$A(1 ; 2)$, $B(5 ; 5)$ : $AB = \\sqrt{16 + 9} = 5$ et $I(3 ; 3{,}5)$.",
     [
      [
       "A(0 ; 0), B(3 ; 4) : AB =",
@@ -116606,43 +118722,135 @@
        "25"
       ],
       0,
-      "⁦√(9 + 16)⁩."
+      "√(9 + 16)."
      ],
      [
-      "Milieu de [(2 ; 4), (6 ; 8)] :",
+      "Milieu de A(2 ; 4) et B(6 ; 8) :",
       [
        "(4 ; 6)",
        "(8 ; 12)",
        "(2 ; 2)"
       ],
       0,
-      "Moyennes."
+      "Moyennes des coordonnées."
+     ],
+     [
+      "La formule de distance exige un repère :",
+      [
+       "orthonormé",
+       "quelconque",
+       "oblique"
+      ],
+      0,
+      "Longueurs égales sur les axes."
      ]
     ]
    ],
    [
-    "Équation de droite",
-    "Une droite non verticale a pour équation y = m x + p, où m est le coefficient directeur. Pour deux points A et B : m = (y_B − y_A) ÷ (x_B − x_A). Droites parallèles : même m.",
+    "Équation réduite d'une droite",
+    "## Forme\nUne droite non verticale a pour équation $y = mx + p$ : $m$ est le **coefficient directeur**, $p$ l'**ordonnée à l'origine**.\n## Calcul de $m$\n$m = \\frac{y_B - y_A}{x_B - x_A}$.\n## Exemple\n$A(1 ; 3)$, $B(3 ; 7)$ : $m = 2$, $p = 1$, donc $y = 2x + 1$.",
     [
      [
-      "Droite par (0 ; 1) et (2 ; 5) : m =",
+      "Droite y = 3x − 2 : coefficient directeur :",
       [
-       "2",
-       "4",
-       "0,5"
+       "3",
+       "−2",
+       "2"
       ],
       0,
-      "⁦(5 − 1) ÷ 2⁩."
+      "Le coefficient de x."
      ],
      [
-      "Deux droites parallèles ont :",
+      "Droite passant par (0 ; 1) et (2 ; 5) :",
       [
-       "le même coefficient directeur",
-       "des coefficients opposés",
-       "aucun point"
+       "y = 2x + 1",
+       "y = x + 1",
+       "y = 2x + 5"
       ],
       0,
-      "Propriété."
+      "m = 2, p = 1."
+     ],
+     [
+      "Droite verticale d'équation :",
+      [
+       "x = a",
+       "y = a",
+       "y = mx"
+      ],
+      0,
+      "Elle n'a pas de coefficient directeur."
+     ]
+    ]
+   ],
+   [
+    "Parallélisme et perpendicularité",
+    "## Parallèles\nDeux droites sont parallèles si elles ont le même coefficient directeur.\n## Perpendiculaires\nDans un repère orthonormé, deux droites de coefficients $m$ et $m'$ sont perpendiculaires si $m \\times m' = -1$.\n## Exemple\n$y = 2x + 1$ et $y = -\\frac{1}{2}x + 3$ sont perpendiculaires.",
+    [
+     [
+      "Droite parallèle à y = 2x + 5 :",
+      [
+       "y = 2x − 1",
+       "y = −2x",
+       "y = x/2"
+      ],
+      0,
+      "Même coefficient."
+     ],
+     [
+      "Perpendiculaire à y = 2x :",
+      [
+       "y = −x/2",
+       "y = 2x",
+       "y = −2x"
+      ],
+      0,
+      "2 × (−1/2) = −1."
+     ],
+     [
+      "m = 3 et m' = −1/3 : droites :",
+      [
+       "perpendiculaires",
+       "parallèles",
+       "sécantes quelconques"
+      ],
+      0,
+      "Produit −1."
+     ]
+    ]
+   ],
+   [
+    "Intersection de deux droites",
+    "## Méthode\nOn résout le système formé par les deux équations.\n## Exemple\n$y = 2x + 1$ et $y = -x + 4$ : $2x + 1 = -x + 4$, d'où $x = 1$ et $y = 3$. Intersection : $(1 ; 3)$.\n## Cas particuliers\nMême coefficient, ordonnées différentes : parallèles strictement.",
+    [
+     [
+      "y = 2x + 1 et y = −x + 4 se coupent en :",
+      [
+       "(1 ; 3)",
+       "(3 ; 1)",
+       "(0 ; 1)"
+      ],
+      0,
+      "2x + 1 = −x + 4."
+     ],
+     [
+      "y = x + 1 et y = x + 3 :",
+      [
+       "sont parallèles",
+       "se coupent",
+       "sont confondues"
+      ],
+      0,
+      "Même coefficient."
+     ],
+     [
+      "Pour trouver l'intersection on résout :",
+      [
+       "un système",
+       "une inéquation",
+       "une dérivée"
+      ],
+      0,
+      "Deux équations."
      ]
     ]
    ]
@@ -117688,53 +119896,145 @@
   "lessons": [
    [
     "Équiprobabilité",
-    "Dans une expérience équiprobable, P(A) = nombre de cas favorables ÷ nombre de cas possibles. Pour un dé équilibré, P(pair) = 3/6 = 1/2. P(A) + P(non A) = 1.",
+    "## Définition\nSi toutes les issues sont **équiprobables**, $P(A) = \\frac{\\text{nombre d'issues favorables}}{\\text{nombre d'issues possibles}}$.\n## Exemple\nDé équilibré : $P(\\text{pair}) = \\frac{3}{6} = \\frac{1}{2}$.",
     [
      [
-      "Dé équilibré : P(6) =",
+      "P(obtenir 6) avec un dé :",
       [
        "1/6",
        "1/2",
        "6"
       ],
       0,
-      "Un cas sur six."
+      "Une issue sur six."
      ],
      [
-      "P(A) = 0,3 : P(non A) =",
+      "P(nombre pair) avec un dé :",
+      [
+       "1/2",
+       "1/3",
+       "1/6"
+      ],
+      0,
+      "3 issues sur 6."
+     ],
+     [
+      "Une probabilité est toujours :",
+      [
+       "entre 0 et 1",
+       "supérieure à 1",
+       "négative"
+      ],
+      0,
+      "Propriété."
+     ]
+    ]
+   ],
+   [
+    "Événements",
+    "## Opérations\n- $A \\cup B$ : A ou B.\n- $A \\cap B$ : A et B.\n- $\\bar{A}$ : contraire de A.\n## Formules\n$P(\\bar{A}) = 1 - P(A)$ ; $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+    [
+     [
+      "P(A) = 0,3. P(contraire de A) =",
       [
        "0,7",
        "0,3",
        "1,3"
       ],
       0,
-      "⁦1 − 0,3⁩."
+      "1 − 0,3."
+     ],
+     [
+      "P(A ∪ B) si P(A) = 0,5, P(B) = 0,4, P(A ∩ B) = 0,2 :",
+      [
+       "0,7",
+       "0,9",
+       "1,1"
+      ],
+      0,
+      "0,5 + 0,4 − 0,2."
+     ],
+     [
+      "A ∩ B signifie :",
+      [
+       "A et B",
+       "A ou B",
+       "ni A ni B"
+      ],
+      0,
+      "Intersection."
      ]
     ]
    ],
    [
     "Dénombrement",
-    "On dénombre à l'aide d'arbres et de tableaux. Avec 3 pantalons et 4 chemises on peut former 3 × 4 = 12 tenues. Le nombre de façons d'ordonner 3 objets est 3 × 2 × 1 = 6.",
+    "## Principe multiplicatif\nÉtapes successives : on multiplie. 3 entrées × 4 plats = 12 menus.\n## Listes\nIl y a $n^p$ listes de $p$ éléments parmi $n$ avec répétition. Il y a $n!$ façons d'ordonner $n$ objets.",
     [
      [
-      "3 pantalons et 4 chemises : tenues =",
+      "3 entrées et 4 plats donnent :",
       [
-       "12",
-       "7",
-       "34"
+       "12 menus",
+       "7 menus",
+       "81 menus"
       ],
       0,
-      "⁦3 × 4⁩."
+      "3 × 4."
      ],
      [
-      "Ordres possibles de 3 objets :",
+      "Façons d'ordonner 4 personnes :",
       [
-       "6",
-       "3",
-       "9"
+       "24",
+       "16",
+       "4"
       ],
       0,
-      "⁦3 × 2 × 1⁩."
+      "4! = 24."
+     ],
+     [
+      "Codes de 2 chiffres (0 à 9) :",
+      [
+       "100",
+       "20",
+       "90"
+      ],
+      0,
+      "10²."
+     ]
+    ]
+   ],
+   [
+    "Combinaisons",
+    "## Définition\nUne **combinaison** de $p$ éléments parmi $n$ est un choix sans ordre ; leur nombre est $\\binom{n}{p}$.\n## Exemple\nChoisir 2 élèves parmi 5 : $\\frac{5 \\times 4}{2} = 10$.\n## Probabilité\nOn divise le nombre de cas favorables par le nombre de cas possibles.",
+    [
+     [
+      "Choisir 2 élèves parmi 5 :",
+      [
+       "10",
+       "20",
+       "25"
+      ],
+      0,
+      "5 × 4 / 2."
+     ],
+     [
+      "Choisir 1 élève parmi 7 :",
+      [
+       "7",
+       "1",
+       "49"
+      ],
+      0,
+      "7 choix."
+     ],
+     [
+      "Dans une combinaison l'ordre :",
+      [
+       "n'importe pas",
+       "importe",
+       "est fixé"
+      ],
+      0,
+      "Choix sans ordre."
      ]
     ]
    ]
@@ -123436,53 +125736,145 @@
   "lessons": [
    [
     "Médiane et quartiles",
-    "Pour une série ordonnée, la médiane partage en deux effectifs égaux ; le premier quartile Q₁ a 25 % des valeurs en dessous, le troisième Q₃ en a 75 %. L'écart interquartile vaut Q₃ − Q₁. Pour 2, 4, 6, 8, 10, 12, 14 : médiane 8, Q₁ = 4, Q₃ = 12.",
+    "## Définitions\n$Q_1$ : plus petite valeur telle qu'au moins 25 % des données lui soient inférieures ou égales. $Q_3$ : idem pour 75 %.\n## Exemple\n1, 2, 3, 4, 5, 6, 7, 8 : $Q_1 = 2$, médiane 4,5, $Q_3 = 6$.",
     [
      [
-      "Série 2, 4, 6, 8, 10, 12, 14 : médiane =",
+      "Q₁ partage environ :",
       [
-       "8",
-       "6",
-       "10"
+       "25 % des données",
+       "50 % des données",
+       "75 % des données"
       ],
       0,
-      "Valeur centrale."
+      "Premier quartile."
      ],
      [
-      "Écart interquartile avec Q₁ = 4, Q₃ = 12 :",
+      "La médiane est le :",
       [
-       "8",
-       "16",
-       "4"
+       "deuxième quartile",
+       "premier quartile",
+       "troisième quartile"
       ],
       0,
-      "⁦12 − 4⁩."
+      "50 %."
+     ],
+     [
+      "Q₃ concerne :",
+      [
+       "75 % des données",
+       "25 % des données",
+       "50 %"
+      ],
+      0,
+      "Troisième quartile."
+     ]
+    ]
+   ],
+   [
+    "Écart interquartile",
+    "## Définition\n$Q_3 - Q_1$ mesure la dispersion de la moitié centrale des données.\n## Avantage\nIl ne dépend pas des valeurs extrêmes.\n## Exemple\n$Q_1 = 2$, $Q_3 = 6$ : écart interquartile 4.",
+    [
+     [
+      "Q₁ = 10, Q₃ = 18 : écart interquartile :",
+      [
+       "8",
+       "28",
+       "14"
+      ],
+      0,
+      "18 − 10."
+     ],
+     [
+      "L'écart interquartile est peu sensible aux :",
+      [
+       "valeurs extrêmes",
+       "valeurs centrales",
+       "effectifs"
+      ],
+      0,
+      "Il ignore les extrémités."
+     ],
+     [
+      "Plus Q₃ − Q₁ est grand :",
+      [
+       "plus la dispersion est grande",
+       "plus elle est faible",
+       "plus la moyenne est grande"
+      ],
+      0,
+      "Moitié centrale étalée."
      ]
     ]
    ],
    [
     "Boîte à moustaches",
-    "La boîte à moustaches représente minimum, Q₁, médiane, Q₃ et maximum. Elle permet de comparer deux séries et de repérer la dispersion. Une boîte large indique une grande dispersion.",
+    "## Construction\nOn trace une boîte de $Q_1$ à $Q_3$, un trait à la médiane, et des moustaches jusqu'au minimum et au maximum.\n## Lecture\nLa boîte contient 50 % des données.",
     [
      [
-      "Une boîte large indique :",
+      "La boîte va de :",
       [
-       "une grande dispersion",
-       "une petite dispersion",
-       "aucune valeur"
+       "Q₁ à Q₃",
+       "min à max",
+       "Q₁ à la médiane"
       ],
       0,
-      "Lecture."
+      "Elle contient 50 % des données."
      ],
      [
-      "La boîte contient :",
+      "Les moustaches vont jusqu'au :",
       [
-       "50 % des valeurs",
-       "100 % des valeurs",
-       "10 % des valeurs"
+       "minimum et maximum",
+       "Q₁ et Q₃",
+       "Médiane"
       ],
       0,
-      "Propriété."
+      "Extrémités."
+     ],
+     [
+      "Le trait dans la boîte est :",
+      [
+       "la médiane",
+       "la moyenne",
+       "le mode"
+      ],
+      0,
+      "Valeur centrale."
+     ]
+    ]
+   ],
+   [
+    "Comparer deux séries",
+    "## Méthode\nOn compare les médianes (position) et les écarts interquartiles (dispersion).\n## Exemple\nClasse A : médiane 12, écart 3. Classe B : médiane 12, écart 6. Même niveau central, B plus dispersée.",
+    [
+     [
+      "Médianes égales, écarts 3 et 6. La plus dispersée :",
+      [
+       "celle d'écart 6",
+       "celle d'écart 3",
+       "aucune"
+      ],
+      0,
+      "Plus d'écart."
+     ],
+     [
+      "Pour comparer les niveaux on utilise :",
+      [
+       "les médianes",
+       "les effectifs",
+       "les couleurs"
+      ],
+      0,
+      "Position centrale."
+     ],
+     [
+      "Pour comparer la dispersion :",
+      [
+       "l'écart interquartile",
+       "la moyenne",
+       "la médiane"
+      ],
+      0,
+      "Largeur de la boîte."
      ]
     ]
    ]
