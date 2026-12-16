@@ -55,9 +55,10 @@ describe('lesson PDF files', () => {
     fakeApi({ 'GET /auth/me': session('student'), 'GET /lessons/l1': lesson })
     const { wrapper } = await visit('/lessons/l1')
 
-    const link = wrapper.get('a[href="/api/v1/attachments/f1"]')
-    expect(link.text()).toContain('fiche.pdf')
-    expect(link.attributes('download')).toBeDefined()
+    const read = wrapper.get('a[href="/api/v1/attachments/f1?view=true"]')
+    expect(read.text()).toContain('fiche.pdf')
+    expect(read.attributes('target')).toBe('_blank')
+    expect(wrapper.get('a[href="/api/v1/attachments/f1"]').attributes('download')).toBeDefined()
   })
 
   it('lets the teacher send a file as it is, then remove it', async () => {

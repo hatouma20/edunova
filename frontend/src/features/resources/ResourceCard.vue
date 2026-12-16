@@ -42,7 +42,10 @@ const tint = computed(() => subjectStyle(props.item.subject).tint)
       </p>
       <div class="mt-auto flex flex-wrap gap-2 pt-2">
         <a v-if="item.kind === 'video'" :href="item.url!" target="_blank" rel="noopener noreferrer" class="btn-light">{{ t('resources.watch') }}</a>
-        <a v-else :href="`/api/v1/resources/${item.id}/file`" download class="btn-light">{{ t('resources.download') }}</a>
+        <template v-else>
+          <a :href="`/api/v1/resources/${item.id}/file?view=true`" target="_blank" rel="noopener" class="btn-light" data-test="read">{{ t('resources.read') }}</a>
+          <a :href="`/api/v1/resources/${item.id}/file`" download class="btn-light">{{ t('resources.download') }}</a>
+        </template>
         <button v-if="manage && !item.mine" type="button" class="btn-light" data-test="hide" @click="emit('hide', item)">{{ item.hidden ? t('resources.show') : t('resources.hide') }}</button>
         <button v-if="manage" type="button" class="btn-light" data-test="remove" @click="emit('remove', item)">{{ t('resources.remove') }}</button>
       </div>

@@ -834,6 +834,7 @@
     "empty": "Nothing matches these criteria.",
     "author": "by {name}",
     "download": "Download",
+    "read": "Read",
     "watch": "Watch",
     "hide": "Hide",
     "show": "Restore",

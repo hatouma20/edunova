@@ -2,12 +2,12 @@
 
 import uuid
 from typing import Annotated
-from urllib.parse import quote
 
 from fastapi import APIRouter, Depends, Request, Response
 from sqlalchemy import func, select
 
 from app.core.errors import ApiError
+from app.core.pdf import pdf_response
 from app.modules.courses.models import Attachment, Course, Lesson
 from app.modules.courses.router import readable_lesson
 from app.modules.courses.schemas import AttachmentOut
@@ -90,20 +90,9 @@ def delete_attachment(attachment_id: uuid.UUID, teacher: Teacher, db: Db) -> Non
 
 
 @router.get("/attachments/{attachment_id}", response_class=Response)
-def download(attachment_id: uuid.UUID, user: CurrentUser, db: Db) -> Response:
+def download(attachment_id: uuid.UUID, user: CurrentUser, db: Db, view: bool = False) -> Response:
     attachment = db.get(Attachment, attachment_id)
     if attachment is None:
         raise NOT_FOUND
     readable_lesson(db, user, attachment.lesson_id)
-    return Response(
-        attachment.data,
-        media_type="application/pdf",
-        headers={
-            "Content-Disposition": (
-                'attachment; filename="document.pdf"; '
-                f"filename*=UTF-8''{quote(attachment.filename, safe='')}"
-            ),
-            "Cache-Control": "private, no-store",
-            "X-Content-Type-Options": "nosniff",
-        },
-    )
+    return pdf_response(attachment.data, attachment.filename, view=view)

@@ -31,6 +31,10 @@ describe('library', () => {
     expect(watch.attributes('target')).toBe('_blank')
     expect(watch.attributes('rel')).toContain('noopener')
     expect(wrapper.get('a[href="/api/v1/resources/r1/file"]').attributes('download')).toBeDefined()
+    // Le PDF se lit aussi dans le navigateur, sans passer par le téléchargement.
+    const read = wrapper.get('a[href="/api/v1/resources/r1/file?view=true"]')
+    expect(read.attributes('target')).toBe('_blank')
+    expect(read.attributes('download')).toBeUndefined()
   })
 
   it('asks a student without a class to pick one, then saves it', async () => {
