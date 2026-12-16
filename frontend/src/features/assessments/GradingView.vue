@@ -5,6 +5,7 @@ import { RouterLink, useRoute } from 'vue-router'
 import { api } from '../../api/client'
 import type { CopyDetail } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
+import RichText from '../../components/RichText.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
@@ -46,11 +47,12 @@ async function grade() {
       </p>
       <form class="mt-4 flex flex-col gap-4" @submit.prevent="grade">
         <fieldset v-for="(question, index) in copy.questions" :key="index" class="card" dir="auto">
-          <legend class="px-1 font-medium">{{ isolateMath(question.prompt) }}</legend>
+          <legend class="px-1 font-medium">{{ index + 1 }}.</legend>
+          <RichText :text="question.prompt" small class="mb-2" />
           <p class="whitespace-pre-line rounded bg-slate-100 p-2">
             {{ isolateMath(String(question.type === 'choice' ? (question.choices[copy.answers[index] as number] ?? '—') : copy.answers[index] || '—')) }}
           </p>
-          <p v-if="question.explanation" class="mt-1 text-sm text-slate-600">{{ isolateMath(question.explanation) }}</p>
+          <RichText v-if="question.explanation" :text="question.explanation" small class="mt-1 text-slate-600" />
           <label v-if="question.type === 'text' && copy.awarded" class="field mt-2">
             {{ t('assessments.outOf', { points: question.points }) }}
             <input v-model.number="points[index]" :name="`points-${index}`" type="number" min="0" :max="question.points" class="input w-24" required />

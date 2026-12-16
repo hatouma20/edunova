@@ -93,7 +93,7 @@ describe('calculations in right-to-left text', () => {
     const sheet = (await visit('/assessments/a1')).wrapper
 
     expect(sheet.text()).toContain(ltr('9 - 4'))
-    expect(sheet.get('legend').text()).toContain(ltr('7 - 3'))
+    expect(sheet.get('fieldset').text()).toContain(ltr('7 - 3'))
     expect(sheet.get('label').text()).toContain(ltr('7 - 3 = 4'))
 
     fakeApi({
@@ -111,7 +111,7 @@ describe('calculations in right-to-left text', () => {
     })
     const copy = (await visit('/teacher/assessments/a1/copies/s1')).wrapper
 
-    expect(copy.get('legend').text()).toContain(ltr('7 - 3'))
-    expect(copy.get('fieldset p').text()).toContain(ltr('7 - 3 = 4'))
+    expect(copy.get('fieldset').text()).toContain(ltr('7 - 3'))
+    expect(copy.get('fieldset').text()).toContain(ltr('7 - 3 = 4'))
   })
 })
