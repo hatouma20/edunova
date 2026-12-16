@@ -22,13 +22,14 @@ describe('student dashboard', () => {
     })
     const { wrapper } = await visit('/dashboard')
 
-    expect(wrapper.text()).toContain('Hello, Amal')
+    expect(wrapper.text()).toContain('Hello Amal')
     expect(wrapper.text()).toContain('75')
+    // Le cours à reprendre est celui qui n'est pas terminé.
     const links = wrapper.findAll('a[href^="/courses/"]').map((link) => link.text())
-    // Le cours en cours passe avant le cours terminé.
-    expect(links.indexOf('Equations')).toBeLessThan(links.indexOf('Fractions'))
-    expect(wrapper.text()).toContain('Finished')
-    expect(wrapper.findAll('[role="progressbar"]')).toHaveLength(3) // deux cours et l'anneau d'avancement du bandeau
+    expect(links).toContain('Equations')
+    expect(links).not.toContain('Fractions')
+    expect(wrapper.find('a[href="/courses/c2"]').exists()).toBe(true)
+    expect(wrapper.findAll('[role="progressbar"]')).toHaveLength(2) // le cours en cours et l'anneau d'avancement
   })
 
   it('lists what is due and the next session, ignoring past and cancelled ones', async () => {
@@ -65,7 +66,7 @@ describe('student dashboard', () => {
       'GET /teachers': { items: [], total: 0, page: 1, page_size: 12 },
     })
     const { wrapper, router } = await visit('/dashboard')
-    const form = wrapper.find('form')
+    const form = wrapper.findAll('form').at(-1)!
     await form.findAll('select')[0]!.setValue(catalog.levels[0]!.code)
     await form.find('input[type="number"]').setValue('25')
     await form.trigger('submit')

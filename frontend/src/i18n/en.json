@@ -41,7 +41,13 @@
     "coursesActivities": "Courses & Activities",
     "helpSupport": "Help & Support",
     "myProfile": "My profile",
-    "mySessions": "My sessions"
+    "mySessions": "My sessions",
+    "studentCourses": "My courses",
+    "myTeachers": "My teachers",
+    "coding": "Coding & Dev",
+    "myHomework": "My assignments",
+    "myMeetings": "My meetings",
+    "catalog": "Catalogue"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -53,7 +59,8 @@
     "familyText": "Stay connected with your child’s success",
     "familyMore": "Learn more",
     "teacherSpace": "Learn · Teach · Inspire",
-    "searchTeacher": "Search a student, a course, a resource…"
+    "searchTeacher": "Search a student, a course, a resource…",
+    "studentSpace": "Learn · Create · Innovate"
   },
   "home": {
     "title": "EduNova: succeed from 7th year to the baccalaureate",
@@ -651,7 +658,20 @@
       "rewardsNext": "Next badge: {name}",
       "rewardsAll": "All badges",
       "rewardsNone": "Earn points by passing quizzes.",
-      "all": "All"
+      "all": "All",
+      "lead": "Learn, progress and build your projects!",
+      "liveTitle": "My current course",
+      "inProgress": "In progress",
+      "resumeCourse": "Resume the course",
+      "sessionWith": "Session with {name}",
+      "viewSession": "View the session",
+      "download": "Download",
+      "helpTitle": "Need a hand?",
+      "helpText": "Book a session with a teacher at your level.",
+      "helpCta": "Find a teacher",
+      "rewardsEarned": "You have earned {count} badge(s)!",
+      "rewardsCta": "See my badges",
+      "noCourseYet": "No course in progress."
     },
     "hello": "Hello, {name}",
     "helloPlain": "Hello {name}",
