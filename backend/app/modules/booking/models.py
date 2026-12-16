@@ -34,6 +34,9 @@ class TeacherSlot(Base):
     capacity: Mapped[int]
     mode: Mapped[str] = mapped_column(String(10))
     cancelled_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    # Séance en ligne : lien de visio collé par l'enseignant, puis lien de l'enregistrement.
+    meeting_url: Mapped[str | None] = mapped_column(String(300))
+    recording_url: Mapped[str | None] = mapped_column(String(300))
 
 
 class Booking(Base):

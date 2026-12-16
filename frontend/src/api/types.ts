@@ -96,6 +96,9 @@ export interface SessionRequest {
 
 export interface Booking {
   id: string
+  slot_id: string
+  meeting_url?: string | null
+  recording_url?: string | null
   status: 'pending' | 'confirmed' | 'cancelled'
   starts_at: string
   ends_at: string

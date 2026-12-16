@@ -17,6 +17,15 @@ const action = useAction()
 const slots = ref<Slot[]>()
 const target = ref('')
 const review = reactive({ rating: 5, comment: '' })
+// Liens de la séance en ligne : l'enseignant les colle, l'élève et ses parents les ouvrent.
+const links = reactive({ meeting: props.booking.meeting_url ?? '', recording: props.booking.recording_url ?? '' })
+const online = computed(() => props.booking.mode === 'online' && props.booking.status !== 'cancelled')
+const started = computed(() => new Date(props.booking.starts_at) <= new Date())
+
+async function saveLinks() {
+  const body = { meeting_url: links.meeting || null, recording_url: links.recording || null }
+  if (await action.run(() => api('PUT', `/teacher/slots/${props.booking.slot_id}/meeting`, body))) emit('changed')
+}
 
 const isTeacher = computed(() => auth.user?.role === 'teacher')
 // Un élève mineur consulte ; c'est le parent qui agit.
@@ -48,6 +57,26 @@ async function showSlots() {
         <span class="pill pill-neutral">{{ t(`teachers.${booking.mode}`) }} · {{ price(booking.price_millimes) }}</span>
       </div>
     </div>
+    <div v-if="online && (booking.meeting_url || booking.recording_url)" class="flex flex-wrap gap-2">
+      <a v-if="booking.meeting_url" :href="booking.meeting_url" target="_blank" rel="noopener noreferrer" class="btn" data-test="join-meeting">
+        <AppIcon name="play" class="size-4" />{{ t('bookings.join') }}
+      </a>
+      <a v-if="booking.recording_url" :href="booking.recording_url" target="_blank" rel="noopener noreferrer" class="btn-light" data-test="open-recording">
+        <AppIcon name="play" class="size-4" />{{ t('bookings.watchRecording') }}
+      </a>
+    </div>
+    <form v-if="isTeacher && online" class="flex flex-col gap-2 rounded-xl bg-slate-50 p-3" data-test="meeting-form" @submit.prevent="saveLinks">
+      <label v-if="!finished" class="field">
+        {{ t('bookings.meetingLink') }}
+        <input v-model="links.meeting" type="url" pattern="https://.*" maxlength="300" class="input" placeholder="https://" dir="ltr" />
+      </label>
+      <label v-if="started" class="field">
+        {{ t('bookings.recordingLink') }}
+        <input v-model="links.recording" type="url" pattern="https://.*" maxlength="300" class="input" placeholder="https://" dir="ltr" />
+      </label>
+      <p class="muted text-xs">{{ started ? t('bookings.recordingHint') : t('bookings.meetingHint') }}</p>
+      <button class="btn w-fit">{{ t('common.save') }}</button>
+    </form>
     <div v-if="upcoming && canManage" class="flex flex-wrap gap-2">
       <button v-if="isTeacher && booking.status === 'pending'" class="btn" @click="send('confirm')">{{ t('bookings.accept') }}</button>
       <button class="btn-light" @click="send('cancel')">{{ t('common.cancel') }}</button>

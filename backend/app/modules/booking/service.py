@@ -46,8 +46,11 @@ def taken_places(db: Session, slot_id: uuid.UUID) -> int:
     return db.scalar(query) or 0
 
 
-def slot_out(db: Session, slot: TeacherSlot) -> SlotOut:
+def slot_out(db: Session, slot: TeacherSlot, *, own: bool = False) -> SlotOut:
+    """`own` : la liste de l'enseignant, seule à montrer les liens de séance."""
     return SlotOut(
+        meeting_url=slot.meeting_url if own else None,
+        recording_url=slot.recording_url if own else None,
         id=slot.id,
         starts_at=slot.starts_at,
         ends_at=slot.ends_at,
@@ -144,9 +147,24 @@ def list_bookings(db: Session, user: User, booking_id: uuid.UUID | None = None) 
             student_id=booking.student_id,
             student_name=student_name,
             reviewed=review_id is not None,
+            **links(user, booking, slot),
         )
         for booking, slot, teacher_name, student_name, review_id in db.execute(query)
     ]
+
+
+def links(user: User, booking: Booking, slot: TeacherSlot) -> dict[str, str | None]:
+    """L'enseignant voit toujours ses liens ; l'élève et ses parents seulement ceux d'une séance
+    en ligne confirmée (le lien d'enregistrement, une fois la séance finie)."""
+    if user.role == "teacher":
+        return {"meeting_url": slot.meeting_url, "recording_url": slot.recording_url}
+    if booking.status != "confirmed" or slot.cancelled_at or slot.mode != "online":
+        return {"meeting_url": None, "recording_url": None}
+    finished = slot.ends_at <= datetime.now(UTC)
+    return {
+        "meeting_url": slot.meeting_url if not finished else None,
+        "recording_url": slot.recording_url if finished else None,
+    }
 
 
 def own_booking(db: Session, user: User, booking_id: uuid.UUID) -> tuple[Booking, TeacherSlot]:

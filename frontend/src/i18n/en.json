@@ -344,7 +344,13 @@
       "past": "Past",
       "cancelled": "Cancelled"
     },
-    "emptyTab": "No session in this list."
+    "emptyTab": "No session in this list.",
+    "join": "Join the lesson",
+    "watchRecording": "Watch the recording",
+    "meetingLink": "Video call link (Meet, Zoom, Jitsi…)",
+    "recordingLink": "Recording link",
+    "meetingHint": "Create the meeting in your video tool and paste its link (https) here. The student and parents see it once the lesson is confirmed.",
+    "recordingHint": "After the lesson, paste the recording link. Recording minors requires the families' agreement: only share this link here, with limited access."
   },
   "children": {
     "add": "Add a child",
@@ -389,7 +395,9 @@
     "course_removed": "The course “{title}” is no longer available: its teacher’s account was deleted.",
     "session_requested": "{student} asks for a {subject} session.",
     "request_accepted": "{teacher} accepted your session request: check their slots to book.",
-    "request_declined": "{teacher} cannot follow up on your session request."
+    "request_declined": "{teacher} cannot follow up on your session request.",
+    "meeting_link": "The video link for the lesson on {at} is available.",
+    "recording_ready": "The recording of the lesson on {at} is available."
   },
   "courses": {
     "title": "Title",
