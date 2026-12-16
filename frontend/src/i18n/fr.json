@@ -39,7 +39,9 @@
     "activities": "Activités",
     "followUp": "Suivi scolaire",
     "coursesActivities": "Cours & Activités",
-    "helpSupport": "Aide & Support"
+    "helpSupport": "Aide & Support",
+    "myProfile": "Mon profil",
+    "mySessions": "Mes séances"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -49,7 +51,9 @@
     "searchShort": "Rechercher…",
     "familyTitle": "EduNova Family",
     "familyText": "Restez connecté avec la réussite de votre enfant",
-    "familyMore": "En savoir plus"
+    "familyMore": "En savoir plus",
+    "teacherSpace": "Learn · Teach · Inspire",
+    "searchTeacher": "Rechercher un élève, un cours, une ressource…"
   },
   "home": {
     "title": "EduNova : réussir de la 7ᵉ année au baccalauréat",
@@ -718,7 +722,17 @@
       "details": "Voir les séances",
       "contents": "Mes contenus",
       "shelf": "Ma bibliothèque",
-      "monthSessions": "{count} séance(s) ce mois"
+      "monthSessions": "{count} séance(s) ce mois",
+      "lead": "Enseignez, inspirez et accompagnez vos élèves vers l’excellence !",
+      "kpiCourses": "Mes cours",
+      "kpiPupils": "Mes élèves",
+      "kpiGrade": "Copies",
+      "kpiRating": "Évaluations",
+      "sessionWith": "Séance avec {name}",
+      "viewSession": "Voir la séance",
+      "assistantAsk": "Créer un quiz avec l’assistant",
+      "today": "Aujourd’hui",
+      "pupilsAll": "Voir tous"
     },
     "parent": {
       "intro": "Le suivi de vos enfants en un coup d'œil.",
