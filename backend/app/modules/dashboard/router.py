@@ -20,6 +20,7 @@ from app.modules.booking.models import Booking, Review, TeacherSlot
 from app.modules.booking.schemas import BookingOut
 from app.modules.courses.models import Course, Enrollment, Lesson, LessonResult
 from app.modules.moderation.models import Report
+from app.modules.teachers import roster
 from app.modules.teachers.models import TeacherProfile
 from app.modules.users.deps import Db, require_role
 from app.modules.users.models import ADMIN_ROLES, User
@@ -46,6 +47,11 @@ class GradingLine(BaseModel):
     copies: int
 
 
+class Pupil(BaseModel):
+    id: uuid.UUID
+    name: str
+
+
 class TeacherDashboard(BaseModel):
     profile_status: str | None
     courses_published: int
@@ -53,6 +59,7 @@ class TeacherDashboard(BaseModel):
     courses_blocked: int
     lessons: int
     students: int
+    pupils: list[Pupil]  # quelques élèves, pour le tableau de bord
     copies_to_grade: int
     assessments_open: int
     open_reports: int
@@ -196,15 +203,15 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
         key=lambda item: item.starts_at,
     )
     profile = db.scalar(select(TeacherProfile.status).where(TeacherProfile.user_id == teacher.id))
+    pupils = roster.roster(db, teacher.id)
     return TeacherDashboard(
         profile_status=profile,
         courses_published=states.get("published", 0),
         courses_draft=states.get("draft", 0),
         courses_blocked=count(db, select(Course.id).where(mine, Course.blocked_note.is_not(None))),
         lessons=sum(row[1] for row in taught),
-        students=count(
-            db, select(Enrollment.student_id).where(Enrollment.course_id.in_(my_courses)).distinct()
-        ),
+        students=len(pupils),
+        pupils=[Pupil(id=line.id, name=line.full_name) for line in pupils[:8]],
         copies_to_grade=to_grade,
         assessments_open=open_assessments,
         open_reports=count(

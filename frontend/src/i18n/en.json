@@ -47,7 +47,8 @@
     "coding": "Coding & Dev",
     "myHomework": "My assignments",
     "myMeetings": "My meetings",
-    "catalog": "Catalogue"
+    "catalog": "Catalogue",
+    "myStudents": "My students"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -752,7 +753,7 @@
       "rating": "Average rating ({count} reviews)",
       "published": "Published courses",
       "drafts": "Drafts",
-      "students": "Enrolled students",
+      "students": "Students followed",
       "assessmentsOpen": "Open assignments",
       "myCourses": "My courses",
       "noCourses": "You have no course yet. Start from a ready-made course in the library.",
@@ -777,7 +778,7 @@
       "assistantText": "In a course editor, the assistant suggests quiz questions that you review and correct before publishing.",
       "assistantOpen": "Open my courses",
       "pupils": "My students",
-      "noPupils": "No student has a session planned.",
+      "noPupils": "No students yet.",
       "nextSession": "Next session",
       "details": "See sessions",
       "contents": "My content",
@@ -1030,5 +1031,14 @@
     "cancel": "Withdraw the request",
     "acceptedHint": "Open a slot in “My time slots” so the family can book it.",
     "acceptedFamily": "The teacher accepted: check their slots to book."
+  },
+  "teacherStudents": {
+    "intro": "Students enrolled in your courses, those who booked a session and those whose request you accepted.",
+    "empty": "No students yet.",
+    "how": "Students come to you: by enrolling in one of your published courses, by booking one of your slots, or by sending a session request that you accept in “My sessions”.",
+    "courses": "{count} course(s)",
+    "sessions": "{count} session(s)",
+    "accepted": "Request accepted",
+    "count": "{count} student(s)"
   }
 }

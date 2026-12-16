@@ -47,7 +47,8 @@
     "coding": "Coding & Dev",
     "myHomework": "Mes devoirs",
     "myMeetings": "Mes réunions",
-    "catalog": "Catalogue"
+    "catalog": "Catalogue",
+    "myStudents": "Mes élèves"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -752,7 +753,7 @@
       "rating": "Note moyenne ({count} avis)",
       "published": "Cours publiés",
       "drafts": "Brouillons",
-      "students": "Élèves inscrits",
+      "students": "Élèves suivis",
       "assessmentsOpen": "Devoirs en cours",
       "myCourses": "Mes cours",
       "noCourses": "Vous n'avez encore aucun cours. Reprenez un cours de départ depuis la bibliothèque.",
@@ -777,7 +778,7 @@
       "assistantText": "Dans l'éditeur d'un cours, l'assistant propose des questions de quiz que vous relisez et corrigez avant de les publier.",
       "assistantOpen": "Ouvrir mes cours",
       "pupils": "Mes élèves",
-      "noPupils": "Aucun élève n'a de séance prévue.",
+      "noPupils": "Aucun élève pour le moment.",
       "nextSession": "Prochaine séance",
       "details": "Voir les séances",
       "contents": "Mes contenus",
@@ -1030,5 +1031,14 @@
     "cancel": "Retirer la demande",
     "acceptedHint": "Ouvrez un créneau dans « Mes disponibilités » pour que la famille puisse le réserver.",
     "acceptedFamily": "L'enseignant a accepté : consultez ses créneaux pour réserver."
+  },
+  "teacherStudents": {
+    "intro": "Les élèves inscrits à vos cours, ceux qui ont réservé une séance et ceux dont vous avez accepté la demande.",
+    "empty": "Aucun élève pour le moment.",
+    "how": "Les élèves viennent à vous : en s'inscrivant à l'un de vos cours publiés, en réservant l'un de vos créneaux, ou en vous envoyant une demande de séance que vous acceptez dans « Mes séances ».",
+    "courses": "{count} cours",
+    "sessions": "{count} séance(s)",
+    "accepted": "Demande acceptée",
+    "count": "{count} élève(s)"
   }
 }
