@@ -33,6 +33,7 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
   }
   if (response.status === 204) return undefined as T
   const data = await response.json().catch(() => null)
-  if (!response.ok) throw new ApiError(data?.error?.code ?? 'generic', response.status)
+  // Un 413 sans corps JSON vient du serveur web, pas de l'API : le fichier est trop gros.
+  if (!response.ok) throw new ApiError(data?.error?.code ?? (response.status === 413 ? 'resource_too_large' : 'generic'), response.status)
   return data as T
 }
