@@ -2,7 +2,8 @@
 
 Un cours : s (matière), l (niveau), f (filière, facultatif), g (langue), t (titre), d (description),
 lessons : [titre, contenu, [question…]],
-homework : [titre, consigne, [question…], [question rédigée, barème]].
+homework : [titre, consigne, [question…], [question rédigée, barème]],
+exam (facultatif) : [titre, consigne, minutes, [question…], [[question rédigée, barème]…]].
 Une question : [énoncé, [choix…], indice de la bonne réponse, explication].
 """
 
@@ -29,6 +30,17 @@ def mixed(item: list[Any]) -> list[Any]:
 
 def expand(course: dict[str, Any]) -> dict[str, Any]:
     title, instructions, choices, text = course["homework"]
+    exam: dict[str, Any] = {}
+    if "exam" in course:
+        exam_title, exam_instructions, minutes, exam_choices, exam_texts = course["exam"]
+        exam = {
+            "exam": {
+                "title": exam_title,
+                "instructions": exam_instructions,
+                "duration_minutes": minutes,
+                "questions": [mcq(*mixed(item)) for item in exam_choices] + [written(*item) for item in exam_texts],
+            }
+        }
     track = {"track": course["f"]} if "f" in course else {}
     return {
         "subject": course["s"],
@@ -50,6 +62,7 @@ def expand(course: dict[str, Any]) -> dict[str, Any]:
             "instructions": instructions,
             "questions": [mcq(*mixed(item)) for item in choices] + [written(*text)],
         },
+        **exam,
     }
 
 

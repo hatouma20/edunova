@@ -37,7 +37,7 @@ HOMEWORK_DELAY = timedelta(days=30)  # date provisoire, à ajuster avant publica
 
 def add_sample(db: Session, teacher: User, sample: dict[str, Any]) -> Course:
     """Copie un cours de départ et son devoir chez cet enseignant, sans valider la transaction."""
-    fields = {k: v for k, v in sample.items() if k not in ("lessons", "homework")}
+    fields = {k: v for k, v in sample.items() if k not in ("lessons", "homework", "exam")}
     course = Course(teacher_id=teacher.id, status="draft", **fields)
     course.lessons = [
         Lesson(
@@ -59,6 +59,16 @@ def add_sample(db: Session, teacher: User, sample: dict[str, Any]) -> Course:
             **sample["homework"],
         )
     )
+    if "exam" in sample:
+        db.add(
+            Assessment(
+                course_id=course.id,
+                kind="exam",
+                status="draft",
+                due_at=datetime.now(UTC) + HOMEWORK_DELAY,
+                **sample["exam"],
+            )
+        )
     return course
 
 

@@ -68,6 +68,13 @@ def test_every_starter_course_is_valid_content() -> None:
         assert {item.type for item in homework.questions} == {"choice", "text"}
         # Un barème ou un corrigé accompagne chaque question.
         assert all(item.explanation for item in homework.questions)
+        if "exam" in sample:
+            exam = AssessmentIn(kind="exam", due_at=due, **sample["exam"])
+            assert len(exam.questions) >= 20
+            assert {item.type for item in exam.questions} == {"choice", "text"}
+            assert all(item.explanation for item in exam.questions)
+            for item in exam.questions:
+                assert len(set(item.choices)) == len(item.choices), item.prompt
 
 
 def test_each_loaded_course_comes_with_a_draft_homework(
@@ -79,12 +86,17 @@ def test_each_loaded_course_comes_with_a_draft_homework(
         load_samples(db, db.scalar(select(User).where(User.email == "teacher@example.com")))
 
     courses = teacher.get("/api/v1/teacher/courses").json()
+    samples = {sample["title"]: sample for sample in SAMPLES}
     assert len(courses) == len(SAMPLES)
     for course in courses:
         url = f"/api/v1/teacher/courses/{course['id']}/assessments"
-        [homework] = teacher.get(url).json()
-        assert (homework["kind"], homework["status"]) == ("homework", "draft")
-        assert datetime.fromisoformat(homework["due_at"]) > datetime.now(UTC)
+        found = teacher.get(url).json()
+        assert sorted(item["kind"] for item in found) == (
+            ["exam", "homework"] if "exam" in samples[course["title"]] else ["homework"]
+        )
+        for item in found:
+            assert item["status"] == "draft"
+            assert datetime.fromisoformat(item["due_at"]) > datetime.now(UTC)
 
 
 def texts(value: object) -> Iterator[str]:
@@ -121,3 +133,23 @@ def test_mixing_keeps_the_right_answer_and_spreads_its_position() -> None:
         for sample_question in lesson["questions"]
     }
     assert positions >= {0, 1, 2}
+
+
+FIGURES = {
+    "triangle", "right-triangle", "trig", "rectangle", "square", "parallelogram", "circle", "angle",
+    "parallels", "thales", "numberline", "graph", "barchart", "symmetry",
+}
+
+
+def test_every_figure_call_in_a_lesson_is_well_formed() -> None:
+    """Une figure mal écrite s'afficherait comme du texte : on l'empêche dès le chargement."""
+    call = re.compile(r"^!\[[^\]]*\]\(fig:([a-z-]+)(\?[^()]*)?\)$")
+    found = 0
+    for sample in SAMPLES:
+        for lesson in sample["lessons"]:
+            for line in lesson["content"].split("\n"):
+                if line.lstrip().startswith("!["):
+                    match = call.match(line.strip())
+                    assert match and match.group(1) in FIGURES, line
+                    found += 1
+    assert found > 20
