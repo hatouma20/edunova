@@ -592,7 +592,11 @@
   },
   "footer": {
     "about": "The platform for pupils, parents and teachers in Tunisia. Starter courses are reviewed by a teacher before publication.",
-    "links": "Explore"
+    "links": "Explore",
+    "help": "Help",
+    "contact": "Contact",
+    "terms": "Terms of use",
+    "privacy": "Privacy policy"
   },
   "dashboard": {
     "student": {
@@ -833,5 +837,61 @@
     "dashAll": "See all ({count})",
     "dashNone": "Nothing is published for this level yet.",
     "parentHint": "Documents, books and videos published for each level."
+  },
+  "info": {
+    "help": {
+      "title": "Help",
+      "intro": "Answers to the most common questions.",
+      "h1": "How do I create an account?",
+      "p1": "A parent registers their minor child from their own account. An adult student and a teacher register themselves. A teacher's profile is approved by an administrator before their courses are published.",
+      "h2": "How do I find a course?",
+      "p2": "Open “Courses” or pick your level, then filter by subject. The search bar looks in course titles.",
+      "h3": "How do I book a session with a teacher?",
+      "p3": "Open “Teachers”, choose a profile, then a free slot. A minor student cannot book: their parent does it. The session price is settled directly with the teacher, outside the platform.",
+      "h4": "I forgot my password",
+      "p4": "Use “Forgot password” on the sign-in page if a confirmed e-mail address is linked to the account. Otherwise an administrator can create a temporary password. Children's accounts have no e-mail: the parent contacts an administrator.",
+      "h5": "How do I report content, download my data or delete my account?",
+      "p5": "Every lesson has a report button; an administrator reviews each report. In “My account” you can download your data and delete your account."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "How to reach us.",
+      "h1": "A problem with your account",
+      "p1": "If you can no longer sign in, ask a platform administrator for a temporary password; they will check your identity before creating it.",
+      "h2": "Content to report",
+      "p2": "Use the report button on a lesson. An administrator reviews each report and can remove a course.",
+      "h3": "Write to the team",
+      "p3": "Our contact address:"
+    },
+    "terms": {
+      "title": "Terms of use",
+      "intro": "The rules for using the EduNova platform.",
+      "h1": "Accounts",
+      "p1": "Each account is personal. The account of a student under 18 is created and followed by their parent. You are responsible for keeping your password confidential.",
+      "h2": "Learning content",
+      "p2": "Courses, exercises and homework are written by teachers whose profile has been approved, or by the administration. They do not replace teaching at school. An inappropriate lesson can be reported and the course removed.",
+      "h3": "Sessions with a teacher",
+      "p3": "A session is an agreement between the student (or their parent) and the teacher. Its price is settled directly with the teacher, outside the platform.",
+      "h4": "Expected behaviour",
+      "p4": "Publishing unlawful or offensive content, content that harms a minor, or impersonating someone is forbidden. An account may be suspended in case of abuse.",
+      "h5": "Leaving",
+      "p5": "You can delete your account at any time from “My account”."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "The data EduNova keeps, and why.",
+      "h1": "Data kept",
+      "p1": "Name, identifier, role, school level, progress, quiz and homework results, booked sessions. The e-mail address is optional; minor students have none.",
+      "h2": "Passwords and sessions",
+      "p2": "Passwords are stored as a hash (Argon2id), never in clear. The session uses a secure cookie.",
+      "h3": "No advertising or trackers",
+      "p3": "EduNova uses no advertising or external tracking service. The assistant that helps teachers write questions runs on our own servers: no student data is sent to it.",
+      "h4": "Photos",
+      "p4": "Only teachers can add a profile photo, checked by an administrator. No student photo is kept.",
+      "h5": "Your rights",
+      "p5": "From “My account” you can download your data and delete your account.",
+      "h6": "Minors",
+      "p6": "A minor's account is created by their parent, who can follow their progress. Reviews left by students are published without an author's name."
+    }
   }
 }

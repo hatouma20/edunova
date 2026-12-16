@@ -592,7 +592,11 @@
   },
   "footer": {
     "about": "La plateforme des élèves, des parents et des enseignants en Tunisie. Les cours de départ sont relus par un enseignant avant publication.",
-    "links": "Explorer"
+    "links": "Explorer",
+    "help": "Aide",
+    "contact": "Contact",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité"
   },
   "dashboard": {
     "student": {
@@ -833,5 +837,61 @@
     "dashAll": "Tout voir ({count})",
     "dashNone": "Rien n’est encore publié pour ce niveau.",
     "parentHint": "Documents, livres et vidéos publiés pour chaque niveau."
+  },
+  "info": {
+    "help": {
+      "title": "Aide",
+      "intro": "Les réponses aux questions les plus fréquentes.",
+      "h1": "Comment créer un compte ?",
+      "p1": "Un parent inscrit son enfant mineur depuis son propre compte. Un élève majeur et un enseignant s'inscrivent eux-mêmes. Le profil d'un enseignant est validé par un administrateur avant la publication de ses cours.",
+      "h2": "Comment trouver un cours ?",
+      "p2": "Ouvrez « Cours » ou choisissez votre niveau, puis filtrez par matière. La barre de recherche cherche dans les titres.",
+      "h3": "Comment réserver une séance avec un enseignant ?",
+      "p3": "Ouvrez « Enseignants », choisissez un profil puis un créneau libre. Un élève mineur ne réserve pas : c'est son parent qui le fait. Le paiement d'une séance se règle directement avec l'enseignant, hors de la plateforme.",
+      "h4": "J'ai oublié mon mot de passe",
+      "p4": "Utilisez « Mot de passe oublié » sur la page de connexion si une adresse e-mail confirmée est associée au compte. Sinon, un administrateur peut créer un mot de passe temporaire. Les comptes d'enfants n'ont pas d'e-mail : le parent s'adresse à l'administrateur.",
+      "h5": "Comment signaler un contenu, télécharger mes données ou supprimer mon compte ?",
+      "p5": "Chaque leçon propose un bouton de signalement ; un administrateur examine le signalement. Dans « Mon compte », vous téléchargez vos données et vous pouvez supprimer votre compte."
+    },
+    "contact": {
+      "title": "Contact",
+      "intro": "Comment nous joindre.",
+      "h1": "Un problème avec votre compte",
+      "p1": "Si vous ne pouvez plus vous connecter, demandez un mot de passe temporaire à un administrateur de la plateforme ; il vérifiera votre identité avant de le créer.",
+      "h2": "Un contenu à signaler",
+      "p2": "Utilisez le bouton de signalement d'une leçon. Un administrateur examine chaque signalement et peut retirer un cours.",
+      "h3": "Écrire à l'équipe",
+      "p3": "Notre adresse de contact :"
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "intro": "Les règles d'usage de la plateforme EduNova.",
+      "h1": "Comptes",
+      "p1": "Chaque compte est personnel. Le compte d'un élève de moins de 18 ans est créé et suivi par son parent. Vous êtes responsable de la confidentialité de votre mot de passe.",
+      "h2": "Contenus pédagogiques",
+      "p2": "Les cours, exercices et devoirs sont rédigés par des enseignants dont le profil a été validé, ou par l'administration. Ils ne remplacent pas l'enseignement de l'établissement scolaire. Une leçon inappropriée peut être signalée et le cours retiré.",
+      "h3": "Séances avec un enseignant",
+      "p3": "Une séance est un accord entre l'élève (ou son parent) et l'enseignant. Son prix est réglé directement avec l'enseignant, hors de la plateforme.",
+      "h4": "Comportement attendu",
+      "p4": "Il est interdit de publier un contenu illicite, offensant ou qui porte atteinte à un mineur, ou de se faire passer pour quelqu'un d'autre. Un compte peut être suspendu en cas d'abus.",
+      "h5": "Fin d'utilisation",
+      "p5": "Vous pouvez supprimer votre compte à tout moment depuis « Mon compte »."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "intro": "Les données que EduNova conserve, et pourquoi.",
+      "h1": "Données conservées",
+      "p1": "Nom, identifiant, rôle, niveau scolaire, progression, résultats aux quiz et aux devoirs, séances réservées. L'adresse e-mail est facultative ; les élèves mineurs n'en ont pas.",
+      "h2": "Mots de passe et sessions",
+      "p2": "Les mots de passe sont conservés sous forme d'empreinte (Argon2id), jamais en clair. La session utilise un cookie sécurisé.",
+      "h3": "Pas de publicité ni de traceurs",
+      "p3": "EduNova n'utilise aucun service publicitaire ni de suivi externe. L'assistant qui aide les enseignants à rédiger des questions fonctionne sur nos serveurs : aucune donnée d'élève ne lui est transmise.",
+      "h4": "Photos",
+      "p4": "Seuls les enseignants peuvent ajouter une photo de profil, vérifiée par un administrateur. Aucune photo d'élève n'est conservée.",
+      "h5": "Vos droits",
+      "p5": "Depuis « Mon compte », vous téléchargez vos données et vous pouvez supprimer votre compte.",
+      "h6": "Mineurs",
+      "p6": "Le compte d'un mineur est créé par son parent, qui peut suivre sa progression. Les avis laissés par des élèves sont publiés sans nom d'auteur."
+    }
   }
 }
