@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Resource } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
@@ -14,6 +14,8 @@ const { t, locale } = useI18n()
 const { label } = useCatalog()
 const covers = ['from-brand-700 to-brand-400', 'from-emerald-700 to-emerald-400', 'from-rose-700 to-pink-400', 'from-amber-600 to-amber-300']
 const cover = computed(() => covers[props.item.subject.length % covers.length])
+/** Première page du PDF ; si le serveur n'en a pas (PDF illisible), la couverture générique reste. */
+const noCover = ref(false)
 const tint = computed(() => subjectStyle(props.item.subject).tint)
 </script>
 
@@ -22,11 +24,12 @@ const tint = computed(() => subjectStyle(props.item.subject).tint)
     <div v-if="item.kind === 'video'" class="relative grid h-36 place-items-center bg-gradient-to-br" :class="cover" aria-hidden="true">
       <span class="grid size-12 place-items-center rounded-full bg-white/90 text-brand-700"><AppIcon name="play" class="size-6" /></span>
     </div>
-    <div v-else class="grid h-36 place-items-center bg-slate-100" aria-hidden="true">
+    <div v-else class="relative grid h-48 place-items-center overflow-hidden bg-slate-100" aria-hidden="true">
       <span class="flex h-28 w-20 flex-col justify-between rounded-e-xl rounded-s-sm bg-gradient-to-br p-2 text-white shadow-lift" :class="cover">
         <span class="text-[9px] font-bold uppercase tracking-widest opacity-90">{{ t(`resources.kind${item.kind === 'book' ? 'Book' : 'Document'}`) }}</span>
         <AppIcon name="book" class="size-6" />
       </span>
+      <img v-if="!noCover" :src="`/api/v1/resources/${item.id}/cover`" alt="" loading="lazy" class="absolute inset-0 size-full bg-white object-cover object-top" @error="noCover = true" />
     </div>
     <div class="flex flex-1 flex-col gap-2 p-4">
       <h3 class="font-bold leading-snug" dir="auto">{{ item.title }}</h3>
