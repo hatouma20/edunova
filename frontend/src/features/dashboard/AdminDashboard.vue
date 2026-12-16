@@ -84,7 +84,7 @@ const studentShare = computed(() => `${Math.round(((stats.data.value?.users.stud
 </script>
 
 <template>
-  <DashHero :title="`${t('dashboard.admin.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.admin.overview')">
+  <DashHero narrow :title="`${t('dashboard.admin.hello', { name: firstName })} 👋`" :subtitle="t('dashboard.admin.overview')">
     <template #art>
       <AdminArt class="absolute bottom-3 end-6 h-[85%] w-auto" />
       <p class="absolute end-4 top-4 hidden max-w-[11rem] rounded-2xl bg-white/90 px-3 py-2 text-center text-[0.8rem] font-semibold leading-snug text-[#0b1b4d] shadow-md xl:block">{{ t('dashboard.admin.bubble') }}</p>
@@ -99,25 +99,22 @@ const studentShare = computed(() => `${Math.round(((stats.data.value?.users.stud
 
   <StateBlock :loading="stats.loading.value && !stats.data.value" :error="stats.error.value">
     <template v-if="stats.data.value">
-      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+      <div class="mb-4 grid gap-4 lg:grid-cols-5">
         <DashPanel :title="t('dashboard.admin.growth')" icon="trend" class="lg:col-span-3">
           <template #aside><span class="rounded-lg border border-slate-200 px-3 py-1 text-xs font-semibold">{{ t('dashboard.admin.days') }}</span></template>
-          <AreaChart :values="stats.data.value.signups_14d ?? []" :label="t('dashboard.admin.trend')" :legend="t('dashboard.admin.newAccounts')" :from="shortDay(13)" :to="shortDay(0)" />
+          <AreaChart :values="stats.data.value.signups_14d ?? []" :label="t('dashboard.admin.trend')" :legend="t('dashboard.admin.newAccounts')" :labels="[13, 10, 6, 3, 0].map(shortDay)" />
         </DashPanel>
         <DashPanel :title="t('dashboard.admin.split')" to="/admin/users" :more="t('dashboard.admin.more')" class="lg:col-span-2">
           <DonutChart :slices="slices" :total="total" :caption="t('dashboard.admin.users')" :centre="studentShare" percent />
         </DashPanel>
       </div>
 
-      <div class="mb-5 grid gap-5 lg:grid-cols-5">
+      <div class="mb-4 grid gap-4 lg:grid-cols-5">
         <DashPanel :title="t('dashboard.admin.activity')" icon="rocket" to="/admin/audit" :more="t('dashboard.admin.seeAll')" class="lg:col-span-3" flush>
           <ul v-if="activity.length" class="divide-y divide-slate-100">
-            <li v-for="entry in activity" :key="entry.id" class="flex items-center gap-3 px-5 py-3">
-              <span class="grid size-9 shrink-0 place-items-center rounded-lg" :class="kind(entry.action).tone"><AppIcon :name="kind(entry.action).icon" class="size-4" /></span>
-              <span class="min-w-0 flex-1">
-                <span class="block truncate text-sm font-semibold">{{ actionLabel(entry.action) }}</span>
-                <span class="muted block truncate" dir="auto">{{ entry.actor_name ?? t('audit.system') }}<template v-if="entry.target_name"> · {{ entry.target_name }}</template></span>
-              </span>
+            <li v-for="entry in activity" :key="entry.id" class="flex items-center gap-3 px-5 py-2">
+              <span class="grid size-7 shrink-0 place-items-center rounded-md" :class="kind(entry.action).tone"><AppIcon :name="kind(entry.action).icon" class="size-4" /></span>
+              <span class="min-w-0 flex-1 truncate text-[0.8rem] font-semibold" dir="auto">{{ actionLabel(entry.action) }}<span class="font-normal text-slate-500"> · {{ entry.actor_name ?? t('audit.system') }}<template v-if="entry.target_name"> · {{ entry.target_name }}</template></span></span>
               <span class="muted shrink-0">{{ ago(entry.created_at) }}</span>
             </li>
           </ul>
@@ -136,7 +133,7 @@ const studentShare = computed(() => `${Math.round(((stats.data.value?.users.stud
         </DashPanel>
       </div>
 
-      <div class="grid gap-5 lg:grid-cols-5">
+      <div class="grid gap-4 lg:grid-cols-5">
         <DashPanel :title="t('dashboard.admin.topCourses')" icon="book" to="/courses" :more="t('dashboard.admin.more')" class="lg:col-span-3">
           <ul v-if="stats.data.value.top_courses.length" class="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <li v-for="(course, index) in stats.data.value.top_courses" :key="course.id">
@@ -158,7 +155,7 @@ const studentShare = computed(() => `${Math.round(((stats.data.value?.users.stud
         <DashPanel :title="t('dashboard.admin.attention')" class="lg:col-span-2" flush>
           <ul class="divide-y divide-slate-100">
             <li v-for="item in todo" :key="item.label">
-              <RouterLink :to="item.to" class="flex items-center gap-3 px-5 py-2.5 transition hover:bg-slate-50">
+              <RouterLink :to="item.to" class="flex items-center gap-3 px-5 py-1.5 transition hover:bg-slate-50">
                 <span class="grid size-8 shrink-0 place-items-center rounded-lg" :class="item.count ? 'bg-amber-100 text-amber-700' : 'bg-slate-100 text-slate-500'"><AppIcon :name="item.icon" class="size-4" /></span>
                 <span class="min-w-0 flex-1 text-sm font-medium">{{ item.label }}</span>
                 <span class="pill" :class="item.count ? 'pill-warn' : 'pill-neutral'" dir="ltr">{{ item.count }}</span>

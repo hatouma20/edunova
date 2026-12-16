@@ -32,18 +32,18 @@ const arcs = computed(() => {
 </script>
 
 <template>
-  <div class="flex flex-wrap items-center gap-6">
-    <div class="relative size-36 shrink-0">
+  <div class="flex items-center gap-4">
+    <div class="relative size-32 shrink-0">
       <svg viewBox="0 0 140 140" class="size-full -rotate-90" role="img" :aria-label="`${caption} : ${total}`">
         <circle cx="70" cy="70" :r="R" fill="none" class="stroke-slate-100" stroke-width="16" />
         <circle v-for="arc in arcs" :key="arc.label" cx="70" cy="70" :r="R" fill="none" :class="arc.stroke" stroke-width="16" stroke-linecap="butt" :stroke-dasharray="arc.dash" :stroke-dashoffset="arc.offset" />
       </svg>
       <div class="absolute inset-0 grid place-content-center text-center">
-        <span class="text-3xl font-extrabold leading-none" dir="ltr">{{ centre ?? total }}</span>
+        <span class="text-2xl font-extrabold leading-none" dir="ltr">{{ centre ?? total }}</span>
         <span v-if="!centre" class="mt-1 text-xs font-medium text-slate-500">{{ caption }}</span>
       </div>
     </div>
-    <ul class="flex min-w-40 flex-1 flex-col gap-2.5 text-sm">
+    <ul class="flex min-w-0 flex-1 flex-col gap-2 text-sm">
       <li v-for="slice in slices" :key="slice.label" class="flex items-center justify-between gap-3">
         <span class="flex items-center gap-2 text-slate-600"><span class="size-2.5 rounded-full" :class="slice.dot" aria-hidden="true" />{{ slice.label }}</span>
         <span class="font-bold" dir="ltr">{{ percent ? share(slice.value) : slice.value }}</span>
