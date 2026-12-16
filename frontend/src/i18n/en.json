@@ -424,9 +424,9 @@
     "removeQuestion": "Remove this question",
     "students": "Enrolled students",
     "review": "Read and correct every lesson before publishing.",
-    "files": "PDF files",
-    "addFile": "Add a PDF (5 MB maximum, 3 per lesson)",
-    "saveFirst": "To attach a PDF, save the lesson, then click its title.",
+    "files": "Attached files",
+    "addFile": "Add a PDF or Word .docx file (5 MB maximum, 3 per lesson)",
+    "saveFirst": "To attach a file (PDF or Word .docx), save the lesson then click its title.",
     "subtitle": "Pick a course, read the lessons and test yourself with quizzes.",
     "lessonCount": "{n} lesson | {n} lessons",
     "startCourse": "Start the course",
@@ -450,7 +450,7 @@
       "title": "Add lessons from a document or with the assistant",
       "tabImport": "Import a document",
       "tabAi": "Generate with the assistant",
-      "importHint": "PDF or Word (.docx, .doc), 10 MB at most. Review the proposed lessons before adding them.",
+      "importHint": "PDF or Word (.docx, .doc), 10 MB at most. Headings, bold, lists, tables and images are kept; review the proposed lessons before adding them.",
       "choose": "Choose a file",
       "reading": "Reading the document…",
       "aiHint": "Describe the course (topics, goals, audience): the assistant proposes a few lessons for you to review.",
@@ -467,8 +467,11 @@
       "add": "Add {count} lesson(s) to the course",
       "discard": "Discard all",
       "added": "{count} lesson(s) added to the course.",
-      "aiOff": "The AI assistant is not available on this server: document import still works."
-    }
+      "aiOff": "The AI assistant is not available on this server: document import still works.",
+      "attachOriginal": "Also attach the original file to the first lesson (exact layout, 5 MB maximum)",
+      "preview": "Formatting preview"
+    },
+    "formatHint": "Formatting: ## heading, **bold**, *italic*, - list, 1. numbered list, {'|'} a {'|'} b {'|'} for a table."
   },
   "assessments": {
     "answerPreview": "Preview of your answer",

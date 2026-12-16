@@ -1,5 +1,6 @@
 """Importer un PDF ou un document Word : propose des leçons, l'enseignant relit et enregistre."""
 
+import re
 import uuid
 from typing import Annotated
 
@@ -7,12 +8,13 @@ from fastapi import APIRouter, Depends, Request
 from pydantic import BaseModel
 
 from app.core.errors import ApiError
-from app.modules.courses import importer
+from app.modules.courses import images, importer
 from app.modules.courses.schemas import Title
 from app.modules.courses.teacher_router import Teacher, own_course
 from app.modules.users.deps import Db
 
 router = APIRouter(prefix="/teacher", tags=["courses"])
+IMAGE = re.compile(r"!\[([^\]]*)\]\(img:(\d+)\)")
 
 
 class DraftLesson(BaseModel):
@@ -45,11 +47,28 @@ def import_document(
     course = own_course(db, teacher, course_id)
     language = course.language
     db.close()  # la lecture peut durer : ne pas garder de connexion à la base
-    blocks = importer.read(data)
+    document = importer.read(data)
+    blocks = document.blocks
     lessons, truncated = importer.to_lessons(blocks, language) if blocks else ([], False)
     if not lessons:
         raise ApiError(422, "import_empty", "No readable text was found in this document")
+    # Seules les images des leçons gardées sont enregistrées.
+    cited = {
+        int(found.group(2)) for _, content in lessons for found in IMAGE.finditer(content)
+    } & set(range(len(document.pictures)))
+    images.tidy(db, course_id)
+    stored = images.store(db, course_id, {n: document.pictures[n] for n in sorted(cited)})
+
+    def relink(content: str) -> str:
+        """`img:N` devient `img:<identifiant>` ; une image non gardée disparaît du texte."""
+
+        def swap(found: re.Match[str]) -> str:
+            n = int(found.group(2))
+            return f"![{found.group(1)}](img:{stored[n]})" if n in stored else ""
+
+        return IMAGE.sub(swap, content).strip()
+
     return ImportDraft(
-        lessons=[DraftLesson(title=title, content=content) for title, content in lessons],
+        lessons=[DraftLesson(title=title, content=relink(content)) for title, content in lessons],
         truncated=truncated,
     )

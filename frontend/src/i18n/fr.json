@@ -424,9 +424,9 @@
     "removeQuestion": "Retirer cette question",
     "students": "Élèves inscrits",
     "review": "Relisez et corrigez chaque leçon avant de publier.",
-    "files": "Fichiers PDF",
-    "addFile": "Ajouter un PDF (5 Mo maximum, 3 par leçon)",
-    "saveFirst": "Pour joindre un PDF, enregistrez la leçon puis cliquez sur son titre.",
+    "files": "Fichiers joints",
+    "addFile": "Ajouter un fichier PDF ou Word .docx (5 Mo maximum, 3 par leçon)",
+    "saveFirst": "Pour joindre un fichier (PDF ou Word .docx), enregistrez la leçon puis cliquez sur son titre.",
     "subtitle": "Choisissez un cours, lisez les leçons et testez-vous avec les quiz.",
     "lessonCount": "{n} leçon | {n} leçons",
     "startCourse": "Commencer le cours",
@@ -450,7 +450,7 @@
       "title": "Ajouter des leçons depuis un document ou avec l'assistant",
       "tabImport": "Importer un document",
       "tabAi": "Générer avec l'assistant",
-      "importHint": "PDF ou Word (.docx, .doc), 10 Mo au plus. Les leçons proposées sont à relire avant l'ajout.",
+      "importHint": "PDF ou Word (.docx, .doc), 10 Mo au plus. Titres, gras, listes, tableaux et images sont repris ; les leçons proposées sont à relire avant l'ajout.",
       "choose": "Choisir un fichier",
       "reading": "Lecture du document…",
       "aiHint": "Décrivez le cours (notions, objectifs, public) : l'assistant propose quelques leçons à relire.",
@@ -467,8 +467,11 @@
       "add": "Ajouter {count} leçon(s) au cours",
       "discard": "Tout annuler",
       "added": "{count} leçon(s) ajoutée(s) au cours.",
-      "aiOff": "L'assistant IA n'est pas disponible sur ce serveur : l'import de document reste possible."
-    }
+      "aiOff": "L'assistant IA n'est pas disponible sur ce serveur : l'import de document reste possible.",
+      "attachOriginal": "Joindre aussi le fichier d'origine à la première leçon (mise en page exacte, 5 Mo maximum)",
+      "preview": "Aperçu de la mise en forme"
+    },
+    "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau."
   },
   "assessments": {
     "answerPreview": "Aperçu de votre réponse",

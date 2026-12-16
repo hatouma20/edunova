@@ -7,6 +7,7 @@ import type { Attachment, Course } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import ProgressBar from '../../components/ProgressBar.vue'
+import RichText from '../../components/RichText.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { isolateMath } from '../../lib/format'
 import { useAction, useLoad } from '../../lib/use'
@@ -81,9 +82,9 @@ function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idl
       </div>
 
       <h1 class="mb-6 mt-5 text-3xl font-extrabold text-slate-900" dir="auto">{{ data.title }}</h1>
-      <!-- Texte brut uniquement : aucun HTML saisi n'est interprété. -->
+      <!-- Mise en forme simple lue par `parseRich` : aucun HTML saisi n'est interprété. -->
       <div class="card p-5 sm:p-8">
-        <p class="whitespace-pre-line text-lg leading-8 text-slate-800" dir="auto">{{ isolateMath(data.content) }}</p>
+        <RichText :text="data.content" :course-id="data.course_id" />
       </div>
       <a v-if="data.video_url" :href="data.video_url" rel="noopener noreferrer" target="_blank" class="btn-light mt-4">
         <AppIcon name="play" class="size-4" />{{ t('teachers.video') }}

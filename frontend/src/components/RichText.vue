@@ -1,0 +1,35 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { parseRich } from '../lib/richtext'
+import RichInline from './RichInline.vue'
+
+const props = defineProps<{ text: string; courseId?: string; small?: boolean }>()
+const blocks = computed(() => parseRich(props.text))
+const source = (id: string) => `/api/v1/courses/${props.courseId}/images/${id}`
+</script>
+
+<template>
+  <!-- Aucun HTML saisi n'est interprété : le texte est lu par `parseRich`, puis affiché par Vue. -->
+  <div class="flex flex-col gap-4 text-slate-800" :class="small ? 'text-sm leading-6' : 'text-lg leading-8'">
+    <template v-for="(block, index) in blocks" :key="index">
+      <p v-if="block.kind === 'p'" dir="auto">
+        <template v-for="(line, row) in block.lines" :key="row"><br v-if="row" /><RichInline :pieces="line" /></template>
+      </p>
+      <h2 v-else-if="block.kind === 'h' && block.level === 2" class="mt-2 text-2xl font-extrabold text-slate-900" dir="auto"><RichInline :pieces="block.pieces" /></h2>
+      <h3 v-else-if="block.kind === 'h'" class="mt-1 text-xl font-bold text-slate-900" dir="auto"><RichInline :pieces="block.pieces" /></h3>
+      <component :is="block.ordered ? 'ol' : 'ul'" v-else-if="block.kind === 'list'" class="ps-6" :class="block.ordered ? 'list-decimal' : 'list-disc'" dir="auto">
+        <li v-for="(item, row) in block.items" :key="row"><RichInline :pieces="item" /></li>
+      </component>
+      <div v-else-if="block.kind === 'table'" class="overflow-x-auto" dir="auto">
+        <table class="w-full border-collapse text-start">
+          <tbody>
+            <tr v-for="(row, r) in block.rows" :key="r" :class="r === 0 && block.rows.length > 1 ? 'bg-slate-50 font-semibold' : ''">
+              <td v-for="(cell, c) in row" :key="c" class="border border-slate-200 px-3 py-2"><RichInline :pieces="cell" /></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <img v-else-if="block.kind === 'img' && courseId" :src="source(block.id)" :alt="block.alt" loading="lazy" class="max-h-[32rem] max-w-full self-center rounded-xl border border-slate-200 object-contain" />
+    </template>
+  </div>
+</template>

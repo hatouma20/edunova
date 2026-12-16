@@ -42,7 +42,8 @@ async function remove(id: string) {
     <h2 class="font-semibold">{{ t('courses.files') }}</h2>
     <ul v-if="list.length" class="flex flex-col gap-2">
       <li v-for="file in list" :key="file.id" class="card flex flex-wrap items-center justify-between gap-2">
-        <a :href="`/api/v1/attachments/${file.id}?view=true`" target="_blank" rel="noopener" class="break-all text-brand-700 underline" dir="auto">{{ file.filename }}</a>
+        <a v-if="file.filename.endsWith('.pdf')" :href="`/api/v1/attachments/${file.id}?view=true`" target="_blank" rel="noopener" class="break-all text-brand-700 underline" dir="auto">{{ file.filename }}</a>
+        <span v-else class="break-all" dir="auto">{{ file.filename }}</span>
         <span class="flex items-center gap-3 text-sm text-slate-500">
           {{ formatKilobytes(file.size, locale) }}
           <a :href="`/api/v1/attachments/${file.id}`" download class="text-brand-700 underline">{{ t('resources.download') }}</a>
@@ -54,7 +55,7 @@ async function remove(id: string) {
     </ul>
     <label v-if="uploadTo" class="field">
       {{ t('courses.addFile') }}
-      <input type="file" accept="application/pdf,.pdf" class="input" :disabled="action.busy.value" @change="upload" />
+      <input type="file" accept="application/pdf,.pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,.docx" class="input" :disabled="action.busy.value" @change="upload" />
     </label>
     <ErrorMessage :code="action.error.value" />
   </section>

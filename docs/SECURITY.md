@@ -83,6 +83,14 @@
   l'utilisateur non privilégié du conteneur. Si ce risque est jugé trop grand, retirer le paquet du
   Dockerfile : l'import répond alors « .doc non pris en charge » et reste ouvert au .docx et au PDF.
 - Un PDF scanné n'a pas de texte : l'import le dit (aucune reconnaissance de caractères).
+- Images importées (PDF, .docx) : décodées puis ré-encodées en JPEG/PNG (rien du fichier d'origine
+  n'est servi), au plus 30 par import, 1,5 Mo chacune, 40 Mo par cours ; seuls PNG/JPEG/GIF/BMP
+  sont lus. Elles ne se lisent qu'avec le droit de lire le cours (`GET /courses/{id}/images/{id}`)
+  et sont supprimées à l'import suivant si aucune leçon ne les cite.
+- Texte des leçons : balisage simple (titres, gras, listes, tableaux, images) lu par `parseRich`,
+  affiché par Vue sans `v-html` : aucun HTML saisi n'est interprété.
+- Fichier d'origine joint : PDF ou .docx sans macro (ni `vbaProject`, ni objet `.bin`) ; un .docx
+  se télécharge, il ne s'affiche pas ; un ancien .doc (macros possibles) n'est jamais joint.
 
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.
