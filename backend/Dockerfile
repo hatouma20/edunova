@@ -15,7 +15,8 @@ RUN pip install ".[dev]" $(test -f requirements.lock && echo "-c requirements.lo
 
 # Dernière étape : image de production, sans outils de test, utilisateur non root
 FROM base AS runtime
-RUN useradd --system --no-create-home app
+RUN useradd --system --no-create-home app \
+    && mkdir -p /data/recordings && chown app /data/recordings
 USER app
 EXPOSE 8000
 CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:create_app --factory --host 0.0.0.0 --port 8000"]

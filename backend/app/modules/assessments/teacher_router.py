@@ -35,11 +35,6 @@ def to_out(assessment: Assessment) -> AssessmentOut:
     return AssessmentOut.model_validate(data)
 
 
-def require_draft(assessment: Assessment) -> None:
-    if assessment.status == "published":
-        raise ApiError(409, "assessment_published", "Unpublish it before changing it")
-
-
 def has_copies(db: Db, assessment_id: uuid.UUID) -> bool:
     query = select(Submission.student_id).where(Submission.assessment_id == assessment_id)
     return db.scalar(query.limit(1)) is not None
@@ -75,7 +70,17 @@ def read(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> AssessmentOut:
 @router.put("/assessments/{assessment_id}")
 def update(assessment_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: Db) -> AssessmentOut:
     assessment = own_assessment(db, teacher, assessment_id)
-    require_draft(assessment)
+    if has_copies(db, assessment_id):
+        # Les copies renvoient aux questions par leur rang : la structure ne peut plus changer.
+        same = body.kind == assessment.kind and [q.type for q in body.questions] == [
+            q["type"] for q in assessment.questions
+        ]
+        if not same:
+            raise ApiError(
+                409,
+                "assessment_structure_locked",
+                "Students already started: keep the same questions",
+            )
     for field, value in values(body).items():
         setattr(assessment, field, value)
     db.commit()
@@ -83,9 +88,12 @@ def update(assessment_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: D
 
 
 @router.delete("/assessments/{assessment_id}", status_code=204)
-def delete(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
+def delete(assessment_id: uuid.UUID, teacher: Teacher, db: Db, confirm: bool = False) -> None:
     assessment = own_assessment(db, teacher, assessment_id)
-    require_draft(assessment)
+    if (assessment.status == "published" or has_copies(db, assessment_id)) and not confirm:
+        raise ApiError(
+            409, "confirmation_required", "Confirm the deletion: published work and copies are lost"
+        )
     db.delete(assessment)
     db.commit()
 

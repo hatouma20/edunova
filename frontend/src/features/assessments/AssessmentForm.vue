@@ -104,7 +104,7 @@ function send(publish: boolean) {
     </div>
     <div class="flex flex-wrap gap-2">
       <button class="btn-light">{{ t('common.save') }}</button>
-      <button type="button" class="btn" :disabled="!form.questions.length" @click="send(true)">{{ t('assessments.saveAndPublish') }}</button>
+      <button v-if="assessment?.status !== 'published'" type="button" class="btn" :disabled="!form.questions.length" @click="send(true)">{{ t('assessments.saveAndPublish') }}</button>
     </div>
   </form>
 </template>

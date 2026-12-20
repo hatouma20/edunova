@@ -14,6 +14,7 @@ from app.modules.assessments.teacher_router import router as teacher_assessments
 from app.modules.booking.requests_router import router as requests_router
 from app.modules.booking.router import router as booking_router
 from app.modules.catalog.router import router as catalog_router
+from app.modules.classroom.router import router as classroom_router
 from app.modules.courses.attachments import router as attachments_router
 from app.modules.courses.certificates import router as certificates_router
 from app.modules.courses.images import router as images_router
@@ -66,6 +67,7 @@ ROUTERS = (
     ai_router,
     moderation_router,
     resources_router,
+    classroom_router,
 )
 
 

@@ -102,4 +102,4 @@ def test_a_report_can_be_dismissed_and_cannot_be_erased_by_the_teacher(
     assert admin.post(f"{REPORTS}/{entry['id']}", json={"block": False}).status_code == 204
 
     assert open_reports(admin) == []
-    assert teacher.delete(course_url).status_code == 204
+    assert teacher.delete(f"{course_url}?confirm=true").status_code == 204

@@ -4,7 +4,8 @@ Un cours : s (matière), l (niveau), f (filière, facultatif), g (langue), t (ti
 lessons : [titre, contenu, [question…]],
 homework : [titre, consigne, [question…], [question rédigée, barème]],
 exam (facultatif) : [titre, consigne, minutes, [question…], [[question rédigée, barème]…]].
-Série d'exercices rédigés (sans QCM) : la dernière liste contient [énoncé, corrigé, points] pour chaque exercice ;
+Série d'exercices rédigés (sans QCM) : la dernière liste contient
+[énoncé, corrigé, points] pour chaque exercice ;
 le devoir peut alors s'écrire [titre, consigne, [], [[énoncé, corrigé, points]…]].
 Une question : [énoncé, [choix…], indice de la bonne réponse, explication].
 """
@@ -31,7 +32,7 @@ def mixed(item: list[Any]) -> list[Any]:
 
 
 def texts(items: list[Any]) -> list[dict[str, Any]]:
-    """Questions rédigées : [énoncé, corrigé] (6 points) ou une liste de [énoncé, corrigé, points]."""
+    """Questions rédigées : [énoncé, corrigé] (6 points) ou [énoncé, corrigé, points]."""
     if items and isinstance(items[0], list):
         return [written(*item) for item in items]
     return [written(*items)]
@@ -47,7 +48,8 @@ def expand(course: dict[str, Any]) -> dict[str, Any]:
                 "title": exam_title,
                 "instructions": exam_instructions,
                 "duration_minutes": minutes,
-                "questions": [mcq(*mixed(item)) for item in exam_choices] + [written(*item) for item in exam_texts],
+                "questions": [mcq(*mixed(item)) for item in exam_choices]
+                + [written(*item) for item in exam_texts],
             }
         }
     track = {"track": course["f"]} if "f" in course else {}

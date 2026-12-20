@@ -54,12 +54,37 @@ def move_due_date(app: FastAPI, hours: int) -> None:
         connection.execute(text("UPDATE assessments SET due_at = :due"), {"due": due})
 
 
-def test_a_published_assessment_is_frozen(signup: Signup, admin: TestClient) -> None:
+def test_a_published_assessment_can_still_be_edited(signup: Signup, admin: TestClient) -> None:
     room = Room(signup, admin)
 
     response = room.teacher.put(room.manage, json=payload(title="Autre titre"))
 
-    assert response.json()["error"]["code"] == "assessment_published"
+    assert response.status_code == 200
+    assert room.teacher.get(room.manage).json()["title"] == "Autre titre"
+    assert room.teacher.get(room.manage).json()["status"] == "published"
+
+
+def test_questions_are_locked_once_a_student_has_started(signup: Signup, admin: TestClient) -> None:
+    room = Room(signup, admin)
+    room.student.post(f"{room.take}/submit", json={"answers": [0, "x"]})
+
+    wording = room.teacher.put(room.manage, json=payload(title="Titre corrigé"))
+    structure = room.teacher.put(room.manage, json=payload(questions=[CHOICE]))
+
+    assert wording.status_code == 200
+    assert structure.json()["error"]["code"] == "assessment_structure_locked"
+
+
+def test_deleting_published_work_needs_a_confirmation(signup: Signup, admin: TestClient) -> None:
+    room = Room(signup, admin)
+    room.student.post(f"{room.take}/submit", json={"answers": [0, "x"]})
+
+    refused = room.teacher.delete(room.manage)
+    done = room.teacher.delete(f"{room.manage}?confirm=true")
+
+    assert refused.json()["error"]["code"] == "confirmation_required"
+    assert done.status_code == 204
+    assert room.teacher.get(room.manage).status_code == 404
 
 
 def test_only_enrolled_students_reach_it_without_the_answers(
@@ -185,13 +210,16 @@ def test_another_teacher_sees_nothing(signup: Signup, admin: TestClient) -> None
     assert intruder.get(f"{room.manage}/submissions").status_code == 404
 
 
-def test_a_course_with_results_cannot_be_deleted(signup: Signup, admin: TestClient) -> None:
+def test_a_live_course_is_deleted_only_after_confirmation(
+    signup: Signup, admin: TestClient
+) -> None:
     room = Room(signup, admin)
     room.student.post(f"{room.take}/submit", json={"answers": [0, "x"]})
     course = f"/api/v1/teacher/courses/{room.course_id}"
-    room.teacher.post(f"{course}/publish", json={"published": False})
 
-    response = room.teacher.delete(course)
+    refused = room.teacher.delete(course)
+    done = room.teacher.delete(f"{course}?confirm=true")
 
-    assert response.json()["error"]["code"] == "course_has_results"
+    assert refused.json()["error"]["code"] == "confirmation_required"
+    assert done.status_code == 204
     assert room.student.get(room.take).status_code == 404

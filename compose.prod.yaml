@@ -39,6 +39,10 @@ services:
       DATABASE_URL: postgresql+psycopg://edunova:${POSTGRES_PASSWORD}@db:5432/edunova
       # Vide tant que l'assistant local n'est pas activé (voir docs/DEPLOYMENT.md).
       AI_URL: ${AI_URL:-}
+      # Enregistrements des séances en direct : sans jeton, la réception reste fermée.
+      RECORDING_TOKEN: ${RECORDING_TOKEN:-}
+    volumes:
+      - recordings:/data/recordings
     depends_on:
       db:
         condition: service_healthy
@@ -139,3 +143,4 @@ volumes:
   db_data:
   certs:
   acme:
+  recordings:
