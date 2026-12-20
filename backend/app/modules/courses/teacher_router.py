@@ -90,9 +90,13 @@ def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db, confirm: bool 
         raise ApiError(409, "course_reported", "This course has a report awaiting a decision")
     enrolled = select(Enrollment.student_id).where(Enrollment.course_id == course_id)
     copies = select(Submission.student_id).join(Assessment).where(Assessment.course_id == course_id)
-    live = course.status == "published" or db.scalar(enrolled.limit(1)) or db.scalar(copies.limit(1))
+    live = (
+        course.status == "published" or db.scalar(enrolled.limit(1)) or db.scalar(copies.limit(1))
+    )
     if live and not confirm:
-        raise ApiError(409, "confirmation_required", "Confirm the deletion: enrolments and copies are lost")
+        raise ApiError(
+            409, "confirmation_required", "Confirm the deletion: enrolments and copies are lost"
+        )
     db.delete(course)
     db.commit()
 

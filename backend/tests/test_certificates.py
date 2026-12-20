@@ -88,6 +88,6 @@ def test_a_certificate_survives_changes_to_its_course(signup: Signup, admin: Tes
     url = f"/api/v1/teacher/courses/{course_id}"
     teacher.put(url, json={**COURSE, "title": "Un autre titre"})
     teacher.post(f"{url}/publish", json={"published": False})
-    assert teacher.delete(url).status_code == 204
+    assert teacher.delete(f"{url}?confirm=true").status_code == 204
 
     assert [item["course_title"] for item in certificates(student)] == [COURSE["title"]]

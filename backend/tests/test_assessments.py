@@ -210,7 +210,9 @@ def test_another_teacher_sees_nothing(signup: Signup, admin: TestClient) -> None
     assert intruder.get(f"{room.manage}/submissions").status_code == 404
 
 
-def test_a_live_course_is_deleted_only_after_confirmation(signup: Signup, admin: TestClient) -> None:
+def test_a_live_course_is_deleted_only_after_confirmation(
+    signup: Signup, admin: TestClient
+) -> None:
     room = Room(signup, admin)
     room.student.post(f"{room.take}/submit", json={"answers": [0, "x"]})
     course = f"/api/v1/teacher/courses/{room.course_id}"

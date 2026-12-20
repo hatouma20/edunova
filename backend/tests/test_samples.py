@@ -92,7 +92,20 @@ def check_written_series(items: list, minimum: int) -> None:
         assert len(item.prompt) > 120, item.prompt
         assert len(item.explanation) > 280, item.prompt
         # Le corrigé donne l'énoncé du théorème ou de la propriété utilisée.
-        assert any(mark in item.explanation for mark in ("مبرهن", "الخاصي", "القاعد", "القواعد", "التعريف", "التعاريف", "المتطابق", "Théorème", "Propriété")), item.prompt
+        assert any(
+            mark in item.explanation
+            for mark in (
+                "مبرهن",
+                "الخاصي",
+                "القاعد",
+                "القواعد",
+                "التعريف",
+                "التعاريف",
+                "المتطابق",
+                "Théorème",
+                "Propriété",
+            )
+        ), item.prompt
 
 
 def test_each_loaded_course_comes_with_a_draft_homework(
@@ -154,8 +167,20 @@ def test_mixing_keeps_the_right_answer_and_spreads_its_position() -> None:
 
 
 FIGURES = {
-    "triangle", "right-triangle", "trig", "rectangle", "square", "parallelogram", "circle", "angle",
-    "parallels", "thales", "numberline", "graph", "barchart", "symmetry",
+    "triangle",
+    "right-triangle",
+    "trig",
+    "rectangle",
+    "square",
+    "parallelogram",
+    "circle",
+    "angle",
+    "parallels",
+    "thales",
+    "numberline",
+    "graph",
+    "barchart",
+    "symmetry",
 }
 
 

@@ -18,6 +18,10 @@ class Settings(BaseSettings):
     # Salles de visio créées automatiquement pour les séances en ligne (Jitsi). Une instance
     # hébergée par vos soins se règle ici : MEETING_BASE_URL=https://visio.exemple.tn
     meeting_base_url: str = "https://meet.jit.si"
+    # Enregistrements des séances de classe : dossier (volume) et jeton de l'enregistreur Jibri.
+    # Sans jeton, la réception des enregistrements reste fermée.
+    recordings_dir: str = "/data/recordings"
+    recording_token: str = ""
     # En dessous de cet âge, le compte est créé par un parent.
     adult_age: int = 18
     login_max_attempts: int = 5

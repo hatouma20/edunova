@@ -76,7 +76,11 @@ def update(assessment_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: D
             q["type"] for q in assessment.questions
         ]
         if not same:
-            raise ApiError(409, "assessment_structure_locked", "Students already started: keep the same questions")
+            raise ApiError(
+                409,
+                "assessment_structure_locked",
+                "Students already started: keep the same questions",
+            )
     for field, value in values(body).items():
         setattr(assessment, field, value)
     db.commit()
@@ -87,7 +91,9 @@ def update(assessment_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: D
 def delete(assessment_id: uuid.UUID, teacher: Teacher, db: Db, confirm: bool = False) -> None:
     assessment = own_assessment(db, teacher, assessment_id)
     if (assessment.status == "published" or has_copies(db, assessment_id)) and not confirm:
-        raise ApiError(409, "confirmation_required", "Confirm the deletion: published work and copies are lost")
+        raise ApiError(
+            409, "confirmation_required", "Confirm the deletion: published work and copies are lost"
+        )
     db.delete(assessment)
     db.commit()
 
