@@ -90,6 +90,29 @@ describe('lesson page', () => {
     expect(right.text()).toContain('Correct answer')
     expect(wrong.text()).toContain('Your answer')
   })
+
+  it('shows the theorem and the reasons in the correction, with formulas', async () => {
+    fakeApi({
+      'GET /auth/me': session('student'),
+      'GET /lessons/l1': lesson('l1', [{ prompt: 'Compute $x^2$ for $x = 3$', choices: ['$9$', '$6$'] }]),
+      'GET /courses/k1': course,
+      'POST /lessons/l1/submit': {
+        score: 0,
+        total: 1,
+        corrections: [{ correct: false, answer: 0, explanation: '**Rule :** square.\n- $6$ doubles instead of squaring.' }],
+      },
+    })
+    const { wrapper } = await visit('/lessons/l1')
+
+    expect(wrapper.find('fieldset math').exists()).toBe(true)
+    await wrapper.get('input[type="radio"][value="1"]').setValue()
+    await wrapper.get('form').trigger('submit')
+    await settle()
+
+    const note = wrapper.get('[data-test="explanation"]')
+    expect(note.find('strong').exists()).toBe(true)
+    expect(note.find('li').text()).toContain('doubles')
+  })
 })
 
 describe('course page', () => {

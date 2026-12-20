@@ -96,7 +96,7 @@ function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idl
         <fieldset v-for="(question, index) in data.questions" :key="index" class="card flex flex-col gap-3" dir="auto">
           <legend class="sr-only">{{ isolateMath(question.prompt) }}</legend>
           <p class="text-sm font-semibold text-brand-700" aria-hidden="true">{{ t('courses.questionN', { n: index + 1 }) }}</p>
-          <p class="text-lg font-bold" aria-hidden="true">{{ isolateMath(question.prompt) }}</p>
+          <RichText :text="question.prompt" class="font-bold" aria-hidden="true" />
           <label
             v-for="(choice, value) in question.choices"
             :key="value"
@@ -108,14 +108,14 @@ function choiceState(question: number, choice: number): 'right' | 'wrong' | 'idl
             }"
           >
             <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" required class="size-5 shrink-0 accent-brand-600" />
-            <span class="flex-1">{{ isolateMath(choice) }}</span>
+            <RichText :text="choice" small class="flex-1" />
             <span v-if="choiceState(index, value) === 'right'" class="pill pill-success"><AppIcon name="check" class="size-3.5" />{{ t('courses.correctChoice') }}</span>
             <span v-else-if="choiceState(index, value) === 'wrong'" class="pill pill-danger">{{ t('courses.yourChoice') }}</span>
           </label>
-          <p v-if="result" class="rounded-xl p-3" :class="result.corrections[index]?.correct ? 'bg-emerald-50 text-emerald-950' : 'bg-amber-50 text-amber-950'">
+          <div v-if="result" class="flex flex-col gap-2 rounded-xl p-3" :class="result.corrections[index]?.correct ? 'bg-emerald-50 text-emerald-950' : 'bg-amber-50 text-amber-950'" data-test="explanation">
             <strong>{{ t(result.corrections[index]?.correct ? 'courses.right' : 'courses.wrong') }}</strong>
-            — {{ isolateMath(result.corrections[index]?.explanation ?? '') }}
-          </p>
+            <RichText :text="result.corrections[index]?.explanation ?? ''" small />
+          </div>
         </fieldset>
         <ErrorMessage :code="action.error.value" />
         <div v-if="result" role="status" class="card flex flex-col gap-3 border-brand-200 bg-brand-50">
