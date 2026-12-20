@@ -13,6 +13,7 @@ import { subjectStyle } from '../../lib/subjects'
 import { useAction, useLoad } from '../../lib/use'
 import { useAuthStore } from '../../stores/auth'
 import { useCatalog } from '../../stores/catalog'
+import ClassSessions from './ClassSessions.vue'
 
 const { t } = useI18n()
 const auth = useAuthStore()
@@ -126,6 +127,7 @@ async function enroll() {
           </div>
         </li>
       </ol>
+      <ClassSessions v-if="readable" :course-id="id" />
     </template>
   </StateBlock>
 </template>

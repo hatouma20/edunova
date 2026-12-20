@@ -396,6 +396,9 @@
     "profile_approved": "Votre profil a été validé.",
     "profile_rejected": "Votre profil a été refusé.",
     "homework_published": "Nouveau devoir « {title} », à rendre avant le {at}.",
+    "class_session_new": "Nouvelle séance en direct « {title} » ({course}), le {at}. Le lien s’ouvre dans le cours 30 minutes avant.",
+    "class_session_cancelled": "Séance « {title} » ({course}) annulée.",
+    "class_recording_ready": "L’enregistrement de la séance « {title} » ({course}) est disponible dans le cours.",
     "exam_published": "Nouvel examen « {title} », à passer avant le {at}.",
     "assessment_graded": "« {title} » a été corrigé.",
     "content_reported": "Une leçon a été signalée : « {title} ».",
@@ -407,6 +410,21 @@
     "request_declined": "{teacher} ne peut pas donner suite à votre demande de séance.",
     "meeting_link": "Le lien de visio de la séance du {at} est disponible.",
     "recording_ready": "L'enregistrement de la séance du {at} est disponible."
+  },
+  "classroom": {
+    "title": "Séances en direct",
+    "hint": "Planifiez une séance : le lien de visio est créé et envoyé à tous les élèves inscrits. L’enregistrement sera disponible dans le cours après la séance.",
+    "name": "Titre de la séance",
+    "start": "Début",
+    "duration": "Durée (min)",
+    "create": "Planifier et envoyer le lien",
+    "none": "Aucune séance pour le moment.",
+    "join": "Rejoindre la séance",
+    "linkLater": "Le lien s’ouvre 30 minutes avant le début.",
+    "watch": "Revoir l’enregistrement",
+    "hide": "Masquer la vidéo",
+    "noRecording": "Enregistrement pas encore disponible.",
+    "cancel": "Annuler la séance"
   },
   "courses": {
     "title": "Titre",
