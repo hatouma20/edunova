@@ -45,9 +45,16 @@ async function change(method: string, path: string, body?: unknown) {
   if (await action.run(() => api(method, path, body))) await reload()
 }
 
+const confirming = ref(false)
+
+/** Un devoir publié ou déjà commencé n'est supprimé qu'après confirmation. */
 async function remove() {
-  const course = data.value!.assessment!.course_id
-  if (await action.run(() => api('DELETE', `/teacher/assessments/${id}`))) router.push(`/teacher/courses/${course}`)
+  const { assessment, copies } = data.value!
+  if ((assessment!.status === 'published' || copies.length) && !confirming.value) {
+    confirming.value = true
+    return
+  }
+  if (await action.run(() => api('DELETE', `/teacher/assessments/${id}?confirm=true`))) router.push(`/teacher/courses/${assessment!.course_id}`)
 }
 </script>
 
@@ -64,7 +71,19 @@ async function remove() {
           {{ t('courses.published') }} · {{ t(`assessments.${data.assessment.kind}`) }} ·
           {{ t('assessments.dueAt', { date: date(data.assessment.due_at) }) }}
         </p>
-        <button type="button" class="btn-light" @click="change('POST', `/teacher/assessments/${id}/publish`, { published: false })">{{ t('courses.unpublish') }}</button>
+        <p v-if="data.copies.length" class="muted mb-3" role="note">{{ t('errors.assessment_structure_locked') }}</p>
+        <AssessmentForm :key="`${data.assessment.id}-${data.assessment.title}-${data.assessment.due_at}`" :assessment="data.assessment" @save="save" />
+        <div class="mt-4 flex flex-wrap gap-2">
+          <button type="button" class="btn-light" @click="change('POST', `/teacher/assessments/${id}/publish`, { published: false })">{{ t('courses.unpublish') }}</button>
+          <button type="button" class="btn-light" data-test="delete-assessment" @click="remove">{{ t('courses.delete') }}</button>
+        </div>
+        <div v-if="confirming" role="alert" class="mt-3 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-red-300 bg-red-50 p-4" data-test="confirm-delete">
+          <p class="font-semibold text-red-900">{{ t('courses.confirmDelete') }}</p>
+          <span class="flex gap-2">
+            <button type="button" class="btn-light" @click="confirming = false">{{ t('common.cancel') }}</button>
+            <button type="button" class="btn" data-test="confirm-delete-yes" @click="remove">{{ t('courses.confirmDeleteYes') }}</button>
+          </span>
+        </div>
         <h2 class="mt-8 mb-2 text-xl font-semibold">{{ t('assessments.copies') }}</h2>
         <p v-if="!data.copies.length" class="card text-slate-500">{{ t('assessments.noCopies') }}</p>
         <ul class="flex flex-col gap-2">

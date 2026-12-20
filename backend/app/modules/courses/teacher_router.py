@@ -7,7 +7,7 @@ from sqlalchemy import func, select
 from app.core.errors import ApiError
 from app.modules.assessments.models import Assessment, Submission
 from app.modules.courses import service
-from app.modules.courses.models import Course, Lesson, Question
+from app.modules.courses.models import Course, Enrollment, Lesson, Question
 from app.modules.courses.schemas import (
     AttachmentOut,
     CourseIn,
@@ -80,19 +80,19 @@ def update_course(course_id: uuid.UUID, body: CourseIn, teacher: Teacher, db: Db
 
 
 @router.delete("/courses/{course_id}", status_code=204)
-def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
+def delete_course(course_id: uuid.UUID, teacher: Teacher, db: Db, confirm: bool = False) -> None:
     course = own_course(db, teacher, course_id)
-    if course.status == "published":
-        raise ApiError(409, "course_published", "Unpublish the course first")
     # Supprimer le cours effacerait le signalement avant que l'administration l'ait lu.
     if course.blocked_note:
         raise BLOCKED
     pending = select(Report.id).where(Report.course_id == course_id, Report.status == "open")
     if db.scalar(pending.limit(1)):
         raise ApiError(409, "course_reported", "This course has a report awaiting a decision")
+    enrolled = select(Enrollment.student_id).where(Enrollment.course_id == course_id)
     copies = select(Submission.student_id).join(Assessment).where(Assessment.course_id == course_id)
-    if db.scalar(copies.limit(1)):
-        raise ApiError(409, "course_has_results", "Students have handed in work for this course")
+    live = course.status == "published" or db.scalar(enrolled.limit(1)) or db.scalar(copies.limit(1))
+    if live and not confirm:
+        raise ApiError(409, "confirmation_required", "Confirm the deletion: enrolments and copies are lost")
     db.delete(course)
     db.commit()
 

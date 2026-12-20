@@ -70,8 +70,16 @@ async function saveLesson(body: LessonData) {
   }
 }
 
+const confirming = ref(false)
+
+/** Un cours publié ou suivi par des élèves n'est supprimé qu'après confirmation. */
 async function remove() {
-  if (await action.run(() => api('DELETE', base))) router.push('/teacher/courses')
+  const live = data.value?.course.status === 'published'
+  if (live && !confirming.value) {
+    confirming.value = true
+    return
+  }
+  if (await action.run(() => api('DELETE', `${base}?confirm=true`))) router.push('/teacher/courses')
 }
 </script>
 
@@ -90,8 +98,15 @@ async function remove() {
           <button v-if="!data.course.blocked_note" class="btn" data-test="publish" @click="act('POST', `${base}/publish`, { published: data.course.status === 'draft' })">
             {{ t(data.course.status === 'draft' ? 'courses.publish' : 'courses.unpublish') }}
           </button>
-          <button v-if="data.course.status === 'draft' && !data.course.blocked_note" class="btn-light min-h-11" @click="remove">{{ t('courses.delete') }}</button>
+          <button v-if="!data.course.blocked_note" class="btn-light min-h-11" data-test="delete-course" @click="remove">{{ t('courses.delete') }}</button>
         </div>
+      </div>
+      <div v-if="confirming" role="alert" class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-red-300 bg-red-50 p-4" data-test="confirm-delete">
+        <p class="font-semibold text-red-900">{{ t('courses.confirmDelete') }}</p>
+        <span class="flex gap-2">
+          <button type="button" class="btn-light" @click="confirming = false">{{ t('common.cancel') }}</button>
+          <button type="button" class="btn" data-test="confirm-delete-yes" @click="remove">{{ t('courses.confirmDeleteYes') }}</button>
+        </span>
       </div>
       <div v-if="profileNotice.data.value && data.course.status === 'draft'" role="status" data-test="profile-notice" class="mb-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300 bg-amber-50 p-4">
         <p class="font-semibold text-amber-900">{{ t(`dashboard.teacher.profile.${profileNotice.data.value}`) }}</p>
