@@ -21,7 +21,7 @@ describe('writing a series without a course', () => {
     const { wrapper } = await visit('/teacher/assessments/new?kind=homework&level=b9&subject=math')
     await settle()
     expect(wrapper.get('[data-test="audience"]').text()).toContain('Mathematics')
-    expect(wrapper.find('[data-test="import-box"]').exists()).toBe(false)
+    expect(wrapper.find('[data-test="import-box"]').exists()).toBe(true)
 
     const body = { kind: 'homework', title: 'Ma série', instructions: '', due_at: '2099-01-01T10:00:00Z', duration_minutes: null, questions: standalone.questions }
     wrapper.findComponent(AssessmentForm).vm.$emit('save', body, false)
@@ -51,5 +51,29 @@ describe('writing a series without a course', () => {
     const { router } = await visit('/teacher/assessments/new')
     await settle()
     expect(router.currentRoute.value.fullPath).toBe('/teacher/assessments')
+  })
+
+  it('imports a document without a course and shows its images from the teacher space', async () => {
+    const image = '0f8fad5b-d9cb-469f-a165-70867728950e'
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /catalog': catalog,
+      'GET /teacher/ai': { enabled: false, ready: false },
+      'POST /teacher/import': { lessons: [{ title: 'Exercice 1', content: `Observer la figure.\n\n![schéma](img:${image})` }], truncated: false },
+    })
+    const { wrapper } = await visit('/teacher/assessments/new?kind=homework&level=b9&subject=math')
+    await settle()
+
+    const input = wrapper.get('[data-test="import-exam-file"]')
+    Object.defineProperty(input.element, 'files', { value: [new File(['%PDF-1.4'], 'Serie.pdf', { type: 'application/pdf' })], configurable: true })
+    await input.trigger('change')
+    await settle()
+
+    const call = calls.find((c) => c.key === 'POST /teacher/import')
+    expect(call?.url).toContain('mode=faithful')
+    expect(calls.some((c) => c.url.includes('/teacher/courses/'))).toBe(false)
+    expect(wrapper.find('[data-test="imported"]').exists()).toBe(true)
+    const sources = wrapper.findAll('img').map((img) => img.attributes('src'))
+    expect(sources).toContain(`/api/v1/teacher/images/${image}`)
   })
 })

@@ -64,10 +64,15 @@ class LessonImage(Base):
     """Image d'une leçon (issue d'un import), gardée en base pour suivre les sauvegardes."""
 
     __tablename__ = "lesson_images"
+    __table_args__ = (CheckConstraint("course_id IS NOT NULL OR teacher_id IS NOT NULL", "owner"),)
 
     id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
-    course_id: Mapped[uuid.UUID] = mapped_column(
+    # Une image appartient à un cours, ou (série sans cours) directement à son enseignant.
+    course_id: Mapped[uuid.UUID | None] = mapped_column(
         ForeignKey("courses.id", ondelete="CASCADE"), index=True
+    )
+    teacher_id: Mapped[uuid.UUID | None] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), index=True
     )
     content_type: Mapped[str] = mapped_column(String(20))
     size: Mapped[int]

@@ -118,7 +118,7 @@ const audience = (assessment: Assessment | undefined) => {
         </ul>
       </template>
       <template v-else>
-        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" :course-id="owner(data.assessment)" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? owner(data.assessment) : undefined" @save="save" />
+        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" :course-id="owner(data.assessment)" :standalone="!owner(data.assessment)" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? owner(data.assessment) : undefined" @save="save" />
         <p v-if="assistant.data.value?.enabled && !assistant.data.value.ready" role="status" class="muted mt-2">{{ t('assistant.starting') }}</p>
         <button v-if="data.assessment" type="button" class="btn-light mt-4" @click="remove">{{ t('courses.delete') }}</button>
       </template>

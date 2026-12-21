@@ -4,11 +4,12 @@ import re
 import uuid
 from typing import Annotated, Literal
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Request, Response
 from pydantic import BaseModel
 
 from app.core.errors import ApiError
 from app.modules.courses import images, importer, pdf_faithful
+from app.modules.courses.models import LessonImage
 from app.modules.courses.schemas import Title
 from app.modules.courses.teacher_router import Teacher, own_course
 from app.modules.users.deps import Db
@@ -55,7 +56,41 @@ def import_document(
     target: Literal["lesson", "question"] = "lesson",
 ) -> ImportDraft:
     course = own_course(db, teacher, course_id)
-    language = course.language
+    return read_document(db, data, course.language, mode, name, target, course_id=course_id)
+
+
+@router.post("/import")
+def import_standalone(
+    teacher: Teacher,
+    data: Annotated[bytes, Depends(document_body)],
+    db: Db,
+    mode: Literal["text", "pages", "faithful"] = "faithful",
+    name: str = "",
+    language: Literal["ar", "fr", "en"] = "fr",
+) -> ImportDraft:
+    """Énoncé d'une série sans cours : ses images restent à l'enseignant."""
+    return read_document(db, data, language, mode, name, "question", teacher_id=teacher.id)
+
+
+@router.get("/images/{image_id}", response_class=Response)
+def own_image(image_id: uuid.UUID, teacher: Teacher, db: Db) -> Response:
+    image = db.get(LessonImage, image_id)
+    if image is None or image.course_id is not None or image.teacher_id != teacher.id:
+        raise ApiError(404, "not_found", "Not found")
+    return images.picture(image)
+
+
+def read_document(
+    db: Db,
+    data: bytes,
+    language: str,
+    mode: str,
+    name: str,
+    target: str,
+    *,
+    course_id: uuid.UUID | None = None,
+    teacher_id: uuid.UUID | None = None,
+) -> ImportDraft:
     db.close()  # la lecture peut durer : ne pas garder de connexion à la base
     # Un énoncé d'examen se lit comme du texte : chaque partie doit tenir dans une question.
     questions = target == "question"
@@ -83,8 +118,10 @@ def import_document(
     cited = {
         int(found.group(2)) for _, content in lessons for found in IMAGE.finditer(content)
     } & set(range(len(document.pictures)))
-    images.tidy(db, course_id)
-    stored = images.store(db, course_id, {n: document.pictures[n] for n in sorted(cited)})
+    images.tidy(db, course_id, teacher_id=teacher_id)
+    stored = images.store(
+        db, course_id, {n: document.pictures[n] for n in sorted(cited)}, teacher_id=teacher_id
+    )
 
     def relink(content: str) -> str:
         """`img:N` devient `img:<identifiant>` ; une image non gardée disparaît du texte."""

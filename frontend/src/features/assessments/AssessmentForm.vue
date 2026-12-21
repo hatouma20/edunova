@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+import { computed, reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import type { Assessment, Item } from '../../api/types'
@@ -10,13 +10,15 @@ import { fromIso, toTunisIso } from '../../lib/format'
 import { useAction } from '../../lib/use'
 
 /** `draftFor` : cours dont l'assistant local peut proposer des questions de devoir ; `courseId` : cours de ce devoir (import d'un document, images). */
-const props = defineProps<{ assessment?: Assessment; draftFor?: string; courseId?: string }>()
+const props = defineProps<{ assessment?: Assessment; draftFor?: string; courseId?: string; standalone?: boolean }>()
 /** Même limite que le serveur, pour refuser avant l'envoi. */
 const MAX_IMPORT = 30 * 1024 * 1024
 /** Titres que l'import invente quand le document n'en a pas : inutiles devant une question. */
 const GENERIC_TITLE = /^(Introduction|Part|Partie|مقدمة|جزء)( 1)?$/
 const emit = defineEmits<{ save: [body: object, publish: boolean] }>()
-const { t } = useI18n()
+const { t, locale } = useI18n()
+/** Une série sans cours garde ses images chez l'enseignant. */
+const imagePath = computed(() => (props.courseId ? undefined : '/api/v1/teacher/images'))
 const form = reactive({
   // La page « Devoirs et examens » ouvre le formulaire avec le type choisi (?kind=exam).
   kind: props.assessment?.kind ?? (new URLSearchParams(window.location.search).get('kind') === 'exam' ? 'exam' : 'homework'),
@@ -60,7 +62,7 @@ async function importFile(event: Event) {
   if (file.size > MAX_IMPORT) importing.error.value = 'file_too_large'
   else {
     await importing.run(async () => {
-      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `/teacher/courses/${props.courseId}/import?mode=faithful&target=question`, file)
+      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', props.courseId ? `/teacher/courses/${props.courseId}/import?mode=faithful&target=question` : `/teacher/import?mode=faithful&language=${locale.value}`, file)
       form.questions = form.questions.filter((q) => q.prompt.trim() || q.choices.trim())
       for (const part of draft.lessons) {
         const heading = GENERIC_TITLE.test(part.title.trim()) ? '' : `**${part.title.trim()}**\n\n`
@@ -107,20 +109,20 @@ function send(publish: boolean) {
       </select>
     </label>
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
-    <div class="field">{{ t('assessments.instructions') }}<RichEditor v-model="form.instructions" :course-id="courseId" compact :label="t('assessments.instructions')" /></div>
+    <div class="field">{{ t('assessments.instructions') }}<RichEditor v-model="form.instructions" :course-id="courseId" :image-path="imagePath" compact :label="t('assessments.instructions')" /></div>
     <label class="field">{{ t('assessments.due') }}<input v-model="form.due" type="datetime-local" class="input" required /></label>
     <label v-if="form.kind === 'exam'" class="field">{{ t('slots.duration') }}<input v-model.number="form.duration_minutes" type="number" min="5" max="240" class="input" required /></label>
 
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }} · {{ t(`assessments.type_${question.type}`) }}</legend>
-      <RichEditor v-model="question.prompt" :course-id="courseId" :label="t('courses.question')" min-height="7rem" />
+      <RichEditor v-model="question.prompt" :course-id="courseId" :image-path="imagePath" :label="t('courses.question')" min-height="7rem" />
       <ChoicesEditor v-if="question.type === 'choice'" v-model="question.choices" v-model:answer="question.answer" />
-      <div class="field">{{ t('assessments.correction') }}<RichEditor v-model="question.explanation" :course-id="courseId" compact :label="t('assessments.correction')" /></div>
+      <div class="field">{{ t('assessments.correction') }}<RichEditor v-model="question.explanation" :course-id="courseId" :image-path="imagePath" compact :label="t('assessments.correction')" /></div>
       <label class="field">{{ t('assessments.maxPoints') }}<input v-model.number="question.points" type="number" min="1" max="100" class="input w-24" required /></label>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
 
-    <div v-if="courseId" class="flex flex-col gap-2 rounded-xl border border-dashed border-slate-300 p-3" data-test="import-box">
+    <div v-if="courseId || standalone" class="flex flex-col gap-2 rounded-xl border border-dashed border-slate-300 p-3" data-test="import-box">
       <p class="muted">{{ t('assessments.import.hint') }}</p>
       <label class="btn-light w-fit cursor-pointer">
         {{ t('assessments.import.button') }}

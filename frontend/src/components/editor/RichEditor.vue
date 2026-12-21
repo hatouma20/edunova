@@ -12,7 +12,7 @@ import InlineEditor, { type InlineApi } from './InlineEditor.vue'
  * figures, encadrés « Théorème / Définition… ») et un texte qui s'affiche exactement comme pour l'élève,
  * sans aucun symbole. L'enregistrement reste le balisage habituel (`modelValue`).
  */
-const props = defineProps<{ modelValue: string; courseId?: string; compact?: boolean; label?: string; placeholder?: string; minHeight?: string }>()
+const props = defineProps<{ modelValue: string; courseId?: string; imagePath?: string; compact?: boolean; label?: string; placeholder?: string; minHeight?: string }>()
 const emit = defineEmits<{ 'update:modelValue': [value: string] }>()
 const { t } = useI18n()
 
@@ -327,7 +327,7 @@ const BTN = 'inline-flex min-h-9 min-w-9 items-center justify-center gap-1 round
         </div>
 
         <div v-else class="cursor-default py-1" data-test="block-preview">
-          <RichText :text="preview(block)" :course-id="courseId" small />
+          <RichText :text="preview(block)" :course-id="courseId" :image-path="imagePath" small />
         </div>
       </div>
     </div>
