@@ -127,7 +127,7 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
     else:
         who = Enrollment.student_id == user.id
     rows = db.execute(
-        select(Assessment, Course.title, User.id, User.full_name)
+        select(Assessment, Course, User.id, User.full_name)
         .join(Course, Course.id == Assessment.course_id)
         .join(Enrollment, Enrollment.course_id == Course.id)
         .join(User, User.id == Enrollment.student_id)
@@ -136,7 +136,7 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
         .limit(200)
     ).all()
     result = []
-    for assessment, course_title, student_id, student_name in rows:
+    for assessment, course, student_id, student_name in rows:
         copy = service.locked_copy(db, assessment.id, student_id)
         service.close_if_expired(db, assessment, copy)
         result.append(
@@ -144,7 +144,10 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
                 id=assessment.id,
                 kind=assessment.kind,
                 title=assessment.title,
-                course_title=course_title,
+                course_title=course.title,
+                subject=course.subject,
+                level=course.level,
+                track=course.track,
                 due_at=assessment.due_at,
                 duration_minutes=assessment.duration_minutes,
                 student_id=student_id,

@@ -65,6 +65,9 @@ class TeacherListItem(BaseModel):
     id: uuid.UUID
     course_id: uuid.UUID
     course_title: str
+    subject: str
+    level: str
+    track: str | None
     kind: Kind
     title: str
     status: str
@@ -81,6 +84,9 @@ class Summary(BaseModel):
     kind: Kind
     title: str
     course_title: str
+    subject: str
+    level: str
+    track: str | None
     due_at: datetime
     duration_minutes: int | None
     student_id: uuid.UUID

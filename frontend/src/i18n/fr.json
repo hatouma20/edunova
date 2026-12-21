@@ -564,7 +564,12 @@
     "remove": "Supprimer",
     "confirmRemove": "Confirmer la suppression",
     "dateGone": "Date dépassée : à modifier",
-    "toGrade": "{count} à corriger"
+    "toGrade": "{count} à corriger",
+    "level": "Niveau",
+    "allLevels": "Tous les niveaux",
+    "allTracks": "Toutes les sections",
+    "subject": "Matière",
+    "allSubjects": "Toutes les matières"
   },
   "library": {
     "title": "Bibliothèque de cours",

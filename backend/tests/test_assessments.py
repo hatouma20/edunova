@@ -100,6 +100,9 @@ def test_the_teacher_sees_all_assessments_across_courses(signup: Signup, admin: 
     assert (first["kind"], first["status"], first["questions"]) == ("homework", "published", 2)
     assert (rows[0]["points"], rows[0]["copies"], rows[0]["to_grade"]) == (5, 1, 1)
     assert rows[0]["course_title"]
+    assert rows[0]["level"] and rows[0]["subject"]
+    mine = room.student.get("/api/v1/my/assessments").json()[0]
+    assert (mine["level"], mine["subject"]) == (rows[0]["level"], rows[0]["subject"])
     assert other.get("/api/v1/teacher/assessments").json() == []
     assert room.student.get("/api/v1/teacher/assessments").status_code == 403
 

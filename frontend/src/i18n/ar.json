@@ -564,7 +564,12 @@
     "remove": "حذف",
     "confirmRemove": "تأكيد الحذف",
     "dateGone": "انقضى الموعد: عدّله",
-    "toGrade": "{count} للتصحيح"
+    "toGrade": "{count} للتصحيح",
+    "level": "المستوى",
+    "allLevels": "كل المستويات",
+    "allTracks": "كل الشعب",
+    "subject": "المادة",
+    "allSubjects": "كل المواد"
   },
   "library": {
     "title": "مكتبة الدروس",

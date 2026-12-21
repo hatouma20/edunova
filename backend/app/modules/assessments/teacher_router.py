@@ -52,7 +52,7 @@ def values(body: AssessmentIn) -> dict[str, object]:
 def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
     """Tous les devoirs et examens de l'enseignant, tous cours confondus."""
     rows = db.execute(
-        select(Assessment, Course.title)
+        select(Assessment, Course)
         .join(Course, Course.id == Assessment.course_id)
         .where(Course.teacher_id == teacher.id)
         .order_by(Assessment.due_at.desc(), Assessment.title)
@@ -65,7 +65,10 @@ def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
         TeacherListItem(
             id=item.id,
             course_id=item.course_id,
-            course_title=course_title,
+            course_title=course.title,
+            subject=course.subject,
+            level=course.level,
+            track=course.track,
             kind=item.kind,
             title=item.title,
             status=item.status,
@@ -80,7 +83,7 @@ def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
                 if copy.submitted_at is not None and (copy.awarded is None or None in copy.awarded)
             ),
         )
-        for item, course_title in rows
+        for item, course in rows
     ]
 
 

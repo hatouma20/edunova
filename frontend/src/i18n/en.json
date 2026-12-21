@@ -564,7 +564,12 @@
     "remove": "Delete",
     "confirmRemove": "Confirm deletion",
     "dateGone": "Date passed: edit it",
-    "toGrade": "{count} to grade"
+    "toGrade": "{count} to grade",
+    "level": "Level",
+    "allLevels": "All levels",
+    "allTracks": "All tracks",
+    "subject": "Subject",
+    "allSubjects": "All subjects"
   },
   "library": {
     "title": "Course library",

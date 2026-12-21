@@ -165,6 +165,9 @@ export interface AssessmentSummary {
   kind: 'homework' | 'exam'
   title: string
   course_title: string
+  subject: string
+  level: string
+  track: string | null
   due_at: string
   student_id: string
   student_name: string
