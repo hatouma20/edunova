@@ -48,6 +48,18 @@ def test_a_platform_can_open_only_some_levels_and_subjects() -> None:
     assert narrow["program"] == {}  # le tronc commun ne commence qu'au collège
 
 
+def test_a_platform_can_close_some_levels_and_keep_the_others() -> None:
+    full = catalog()
+    closed = catalog(CATALOG_LEVELS="-b1,-b2,-b3,-b4,-b5,-b6", CATALOG_SUBJECTS="math")
+
+    assert closed["levels"] == [
+        code for code in full["levels"] if code not in {"b1", "b2", "b3", "b4", "b5", "b6"}
+    ]  # type: ignore[union-attr]
+    assert closed["levels"][:3] == ["b7", "b8", "b9"]  # type: ignore[index]
+    assert closed["subjects"] == ["math"]
+    assert closed["tracks"] == full["tracks"]  # les sections du lycée restent ouvertes
+
+
 def test_sections_stay_with_the_levels_that_have_them() -> None:
     narrow = catalog(CATALOG_LEVELS="s3", CATALOG_SUBJECTS="math,physics")
 

@@ -1,6 +1,7 @@
 """Référentiel scolaire tunisien. À faire vérifier contre les programmes officiels."""
 
 import os
+from collections.abc import Callable
 
 
 def item(code: str, ar: str, fr: str, en: str) -> dict[str, str]:
@@ -139,21 +140,30 @@ def _chosen(name: str) -> set[str] | None:
     return None if raw in ("", "all") else set(raw.split(","))
 
 
+def _keeps(chosen: set[str]) -> Callable[[str], bool]:
+    """Codes retenus : `b7,b8` ne garde que ceux-là ; `-b1,-b2` garde tout sauf ceux-là."""
+    included = {code for code in chosen if not code.startswith("-")}
+    excluded = {code[1:] for code in chosen if code.startswith("-")}
+    return lambda code: (not included or code in included) and code not in excluded
+
+
 def narrow(levels: set[str] | None, subjects: set[str] | None) -> None:
     """Limite la plateforme à certains niveaux et matières (le code complet reste en place)."""
     global LEVELS, SUBJECTS, TRACKS, PROGRAM, LEVEL_TRACKS, TRACK_PROGRAM
     if levels is not None:
-        LEVELS = [entry for entry in LEVELS if entry["code"] in levels]
-        PROGRAM = {code: items for code, items in PROGRAM.items() if code in levels}
-        LEVEL_TRACKS = {code: items for code, items in LEVEL_TRACKS.items() if code in levels}
+        keep_level = _keeps(levels)
+        LEVELS = [entry for entry in LEVELS if keep_level(entry["code"])]
+        PROGRAM = {code: items for code, items in PROGRAM.items() if keep_level(code)}
+        LEVEL_TRACKS = {code: items for code, items in LEVEL_TRACKS.items() if keep_level(code)}
         used = {track for items in LEVEL_TRACKS.values() for track in items}
         TRACKS = [entry for entry in TRACKS if entry["code"] in used]
         TRACK_PROGRAM = {code: items for code, items in TRACK_PROGRAM.items() if code in used}
     if subjects is not None:
-        SUBJECTS = [entry for entry in SUBJECTS if entry["code"] in subjects]
-        PROGRAM = {code: [s for s in items if s in subjects] for code, items in PROGRAM.items()}
+        keep_subject = _keeps(subjects)
+        SUBJECTS = [entry for entry in SUBJECTS if keep_subject(entry["code"])]
+        PROGRAM = {code: [s for s in items if keep_subject(s)] for code, items in PROGRAM.items()}
         TRACK_PROGRAM = {
-            code: [s for s in items if s in subjects] for code, items in TRACK_PROGRAM.items()
+            code: [s for s in items if keep_subject(s)] for code, items in TRACK_PROGRAM.items()
         }
 
 
