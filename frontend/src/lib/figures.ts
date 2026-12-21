@@ -242,6 +242,21 @@ function numberline(q: Params): Shape[] {
     shapes.push({ t: 'line', a: [x(v), y - 6], b: [x(v), y + 6] })
     if (v % step === 0) shapes.push(text([x(v), y + 24], String(v).replace('-', '−'), { size: 12, bold: v === 0 }))
   }
+  // Intervalles : « bas:haut:ouvertures » (inf = sans borne ; ouvertures = cc, co, oc ou oo).
+  for (const item of list(q.get('iv'))) {
+    const [lo, hi, kind = 'cc'] = item.split(':')
+    const a = lo === '-inf' || lo === '' ? -Infinity : Number(lo)
+    const b = hi === 'inf' || hi === '' ? Infinity : Number(hi)
+    if (Number.isNaN(a) || Number.isNaN(b) || a > b || b < from || a > to) continue
+    const start = Math.max(a, from - 0.5)
+    const end = Math.min(b, to + 0.5)
+    shapes.push({ t: 'line', a: [x(start), y], b: [x(end), y], color: ACCENT, w: 6 })
+    for (const [bound, open] of [[a, kind[0] === 'o'], [b, kind[1] === 'o']] as const) {
+      if (Number.isFinite(bound) && bound >= from && bound <= to) {
+        shapes.push({ t: 'circle', c: [x(bound), y], r: 6, fill: open ? '#fff' : ACCENT })
+      }
+    }
+  }
   for (const item of list(q.get('pts'))) {
     const [value, label] = item.split(':')
     const v = Number(value)

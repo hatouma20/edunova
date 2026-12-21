@@ -279,6 +279,14 @@ const PLANE: FigureForm[] = [
     fields: [
       num('from', l('Première graduation', 'First tick', 'أول تدريج'), '-5'), num('to', l('Dernière graduation', 'Last tick', 'آخر تدريج'), '5'),
       { type: 'rows', key: 'pts', label: l('Points marqués', 'Marked points', 'النقاط المعلّمة'), add: l('Ajouter un point', 'Add a point', 'إضافة نقطة'), cols: [{ key: 'v', label: l('Valeur', 'Value', 'القيمة'), kind: 'number' }, { key: 'n', label: l('Nom', 'Name', 'الاسم'), ph: 'A' }], def: [{ v: '-2', n: 'A' }, { v: '3', n: 'B' }] },
+      {
+        type: 'rows', key: 'iv', label: l('Intervalles colorés (solutions d’une inéquation)', 'Coloured intervals (solutions of an inequality)', 'مجالات ملوّنة (حلول متراجحة)'), add: l('Ajouter un intervalle', 'Add an interval', 'إضافة مجال'),
+        cols: [
+          { key: 'lo', label: l('De (ou -inf)', 'From (or -inf)', 'من (أو -inf)'), ph: '-inf' }, { key: 'hi', label: l('À (ou inf)', 'To (or inf)', 'إلى (أو inf)'), ph: '3' },
+          { key: 'e', label: l('Bornes', 'Ends', 'الطرفان'), options: [['cc', l('fermées [ ]', 'closed [ ]', 'مغلقان [ ]')], ['co', l('fermée, ouverte [ [', 'closed, open [ [', 'مغلق ومفتوح')], ['oc', l('ouverte, fermée ] ]', 'open, closed ] ]', 'مفتوح ومغلق')], ['oo', l('ouvertes ] [', 'open ] [', 'مفتوحان ] [')]] },
+        ],
+        def: [],
+      },
     ],
   },
   {

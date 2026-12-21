@@ -34,6 +34,16 @@ describe('figures de géométrie', () => {
     expect(labels('numberline', 'from=-4&to=4&pts=-3:A,2:B')).toEqual(expect.arrayContaining(['A', 'B', '−4', '0', '4']))
   })
 
+  it('colore les intervalles de la droite graduée avec des bornes ouvertes ou fermées', () => {
+    const wide = (query: string) => buildFigure('numberline', query).filter((s) => s.t === 'line' && s.w === 6)
+    expect(wide('from=-3&to=7&iv=-inf:4:oc')).toHaveLength(1)
+    const dots = (query: string) => buildFigure('numberline', query).filter((s) => s.t === 'circle')
+    expect(dots('from=-3&to=7&iv=-inf:3:oo').map((s) => s.t === 'circle' && s.fill)).toEqual(['#fff'])
+    expect(dots('from=-3&to=7&iv=-1:4:co').map((s) => s.t === 'circle' && s.fill)).toEqual(['#c2410c', '#fff'])
+    expect(wide('from=-3&to=7&iv=8:9:cc')).toHaveLength(0)
+    expect(wide('from=-3&to=7&iv=5:2:cc')).toHaveLength(0)
+  })
+
   it('trace le repère avec ses points, ses vecteurs et ses courbes', () => {
     const found = labels('plane', 'x=-2:6&y=-2:5&pts=A:1:2,B:4:3&seg=A-B&vec=A>B&axes=Re,Im')
     expect(found).toEqual(expect.arrayContaining(['A', 'B', 'Re', 'Im', 'O']))
