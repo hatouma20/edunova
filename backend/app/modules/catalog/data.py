@@ -1,5 +1,7 @@
 """Référentiel scolaire tunisien. À faire vérifier contre les programmes officiels."""
 
+import os
+
 
 def item(code: str, ar: str, fr: str, en: str) -> dict[str, str]:
     return {"code": code, "ar": ar, "fr": fr, "en": en}
@@ -129,6 +131,33 @@ GOVERNORATES = [
     item("tozeur", "توزر", "Tozeur", "Tozeur"),
     item("kebili", "قبلي", "Kébili", "Kebili"),
 ]
+
+
+def _chosen(name: str) -> set[str] | None:
+    """Codes listés dans la variable d'environnement ; rien (ou `all`) : tout le référentiel."""
+    raw = os.environ.get(name, "").replace(" ", "")
+    return None if raw in ("", "all") else set(raw.split(","))
+
+
+def narrow(levels: set[str] | None, subjects: set[str] | None) -> None:
+    """Limite la plateforme à certains niveaux et matières (le code complet reste en place)."""
+    global LEVELS, SUBJECTS, TRACKS, PROGRAM, LEVEL_TRACKS, TRACK_PROGRAM
+    if levels is not None:
+        LEVELS = [entry for entry in LEVELS if entry["code"] in levels]
+        PROGRAM = {code: items for code, items in PROGRAM.items() if code in levels}
+        LEVEL_TRACKS = {code: items for code, items in LEVEL_TRACKS.items() if code in levels}
+        used = {track for items in LEVEL_TRACKS.values() for track in items}
+        TRACKS = [entry for entry in TRACKS if entry["code"] in used]
+        TRACK_PROGRAM = {code: items for code, items in TRACK_PROGRAM.items() if code in used}
+    if subjects is not None:
+        SUBJECTS = [entry for entry in SUBJECTS if entry["code"] in subjects]
+        PROGRAM = {code: [s for s in items if s in subjects] for code, items in PROGRAM.items()}
+        TRACK_PROGRAM = {
+            code: [s for s in items if s in subjects] for code, items in TRACK_PROGRAM.items()
+        }
+
+
+narrow(_chosen("CATALOG_LEVELS"), _chosen("CATALOG_SUBJECTS"))
 
 CATALOG = {
     "levels": LEVELS,

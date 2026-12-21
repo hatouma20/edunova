@@ -1,13 +1,14 @@
 """Bibliothèque des cours de départ : l'enseignant copie ceux qu'il veut, en brouillon."""
 
 import uuid
+from typing import Any
 
 from fastapi import APIRouter
 from pydantic import BaseModel
 from sqlalchemy import select
 
 from app.core.errors import ApiError
-from app.modules.catalog.data import LEVELS
+from app.modules.catalog.data import CODES, LEVELS
 from app.modules.courses.models import Course
 from app.modules.courses.teacher_router import NOT_FOUND, Teacher
 from app.modules.users.deps import Db
@@ -37,6 +38,15 @@ class Added(BaseModel):
     course_id: uuid.UUID
 
 
+def offered() -> list[dict[str, Any]]:
+    """Les cours de départ des niveaux et matières ouverts sur cette plateforme."""
+    return [
+        sample
+        for sample in SAMPLES
+        if sample["level"] in CODES["levels"] and sample["subject"] in CODES["subjects"]
+    ]
+
+
 def owned(db: Db, teacher: User) -> dict[str, uuid.UUID]:
     rows = db.execute(select(Course.title, Course.id).where(Course.teacher_id == teacher.id))
     return {title: course_id for title, course_id in rows}
@@ -45,7 +55,7 @@ def owned(db: Db, teacher: User) -> dict[str, uuid.UUID]:
 @router.get("")
 def library(teacher: Teacher, db: Db) -> list[LibraryItem]:
     mine = owned(db, teacher)
-    ordered = sorted(SAMPLES, key=lambda s: (ORDER[s["level"]], s["subject"], s["title"]))
+    ordered = sorted(offered(), key=lambda s: (ORDER[s["level"]], s["subject"], s["title"]))
     return [
         LibraryItem(
             title=sample["title"],
@@ -63,7 +73,7 @@ def library(teacher: Teacher, db: Db) -> list[LibraryItem]:
 
 @router.post("", status_code=201)
 def add(body: AddIn, teacher: Teacher, db: Db) -> Added:
-    sample = next((s for s in SAMPLES if s["title"] == body.title), None)
+    sample = next((s for s in offered() if s["title"] == body.title), None)
     if sample is None:
         raise NOT_FOUND
     if body.title in owned(db, teacher):

@@ -39,6 +39,9 @@ services:
       DATABASE_URL: postgresql+psycopg://edunova:${POSTGRES_PASSWORD}@db:5432/edunova
       # Vide tant que l'assistant local n'est pas activé (voir docs/DEPLOYMENT.md).
       AI_URL: ${AI_URL:-}
+      # Niveaux et matières ouverts (codes séparés par des virgules ; `all` : tout le référentiel).
+      CATALOG_LEVELS: ${CATALOG_LEVELS:-b1,b2,b3,b4,b5,b6}
+      CATALOG_SUBJECTS: ${CATALOG_SUBJECTS:-math}
       # Enregistrements des séances en direct : sans jeton, la réception reste fermée.
       RECORDING_TOKEN: ${RECORDING_TOKEN:-}
       # Visio hébergée (voir docs/VISIO.md) : adresse de Jitsi et secret des jetons d'accès.
