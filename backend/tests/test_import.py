@@ -132,6 +132,35 @@ def test_a_long_text_is_cut_into_several_lessons(owner: tuple[TestClient, str]) 
     assert all(len(lesson["content"]) <= importer.LESSON_LIMIT for lesson in lessons)
 
 
+def test_an_exam_paper_is_cut_into_parts_that_fit_a_question(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    paragraphs = [
+        ("Exercice 1", "Heading1"),
+        *[(f"Question {i}. " + "Calculer. " * 60, None) for i in range(8)],
+    ]
+    paragraphs += [
+        ("Exercice 2", "Heading1"),
+        ("Résoudre l'équation 2x + 3 = 7 et vérifier.", None),
+    ]
+
+    response = teacher.post(
+        f"/api/v1/teacher/courses/{course_id}/import?target=question", content=docx(paragraphs)
+    )
+
+    lessons = response.json()["lessons"]
+    assert response.status_code == 200 and len(lessons) >= 3
+    assert all(len(lesson["content"]) <= importer.QUESTION_LIMIT for lesson in lessons)
+    assert lessons[0]["title"] == "Exercice 1"
+    assert "2x + 3 = 7" in lessons[-1]["content"]
+    # Rien n'est perdu : tous les paragraphes se retrouvent dans les parties.
+    joined = " ".join(lesson["content"] for lesson in lessons)
+    assert all(f"Question {i}." in joined for i in range(8))
+
+
+def test_a_30_mb_document_is_accepted_by_the_size_limit() -> None:
+    assert importer.MAX_SIZE == 30 * 1024 * 1024
+
+
 def test_the_format_comes_from_the_content_not_the_name(owner: tuple[TestClient, str]) -> None:
     teacher, course_id = owner
 

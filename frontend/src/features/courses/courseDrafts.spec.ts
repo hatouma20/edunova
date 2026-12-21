@@ -96,7 +96,7 @@ describe('adding lessons from a document or the assistant', () => {
 
   it('refuses a file over 10 MB without sending it', async () => {
     const { wrapper, calls } = await open()
-    const big = new File([new Uint8Array(10 * 1024 * 1024 + 1)], 'gros.pdf', { type: 'application/pdf' })
+    const big = new File([new Uint8Array(30 * 1024 * 1024 + 1)], 'gros.pdf', { type: 'application/pdf' })
 
     await choose(wrapper, big)
 
@@ -129,24 +129,25 @@ describe('adding lessons from a document or the assistant', () => {
     expect(wrapper.find('[data-test="attach-original"]').exists()).toBe(false)
   })
 
-  it('previews the formatting of an imported lesson', async () => {
+  it('puts the imported lesson in the visual editor, ready to be changed', async () => {
     const { wrapper } = await open(undefined, {
       'POST /teacher/courses/c1/import': { lessons: [{ title: 'Fractions', content: 'Intro\n\n- one\n- two\n\n**bold**' }], truncated: false },
     })
     await choose(wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
-    const preview = wrapper.get('[data-test="draft-preview"]')
-    expect(preview.findAll('li')).toHaveLength(2)
-    expect(preview.get('strong').text()).toBe('bold')
+    const editor = wrapper.get('[data-test="draft-editor"]')
+    expect(editor.findAll('li')).toHaveLength(2)
+    expect(editor.html()).toMatch(/<(b|strong)[^>]*>bold<\/(b|strong)>/)
+    expect(wrapper.find('[data-test="draft-lesson"] textarea').exists()).toBe(false)
   })
 
-  it('keeps the PDF layout by default and lets the teacher ask for the text instead', async () => {
+  it('extracts editable text by default and lets the teacher ask for the page images instead', async () => {
     const { wrapper, calls } = await open()
     await choose(wrapper, new File(['%PDF-1.4'], 'Le cours.pdf', { type: 'application/pdf' }))
-    expect(calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=pages&name=Le%20cours.pdf')
+    expect(calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=text&name=Le%20cours.pdf')
 
     const again = await open()
-    await again.wrapper.get('[data-test="pdf-mode"] input[value="text"]').setValue(true)
+    await again.wrapper.get('[data-test="pdf-mode"] input[value="pages"]').setValue(true)
     await choose(again.wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
-    expect(again.calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=text')
+    expect(again.calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=pages')
   })
 })

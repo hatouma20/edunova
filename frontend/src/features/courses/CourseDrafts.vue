@@ -3,12 +3,11 @@ import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
-import RichText from '../../components/RichText.vue'
-import { hasMarkup } from '../../lib/richtext'
+import RichEditor from '../../components/editor/RichEditor.vue'
 import { useAction } from '../../lib/use'
 
 /** Même limite que le serveur, pour refuser avant l'envoi. */
-const MAX_SIZE = 10 * 1024 * 1024
+const MAX_SIZE = 30 * 1024 * 1024
 /** Limite des fichiers joints à une leçon. */
 const MAX_ATTACHMENT = 5 * 1024 * 1024
 
@@ -27,8 +26,8 @@ const added = ref(0)
 // Le fichier importé, joint tel quel à la première leçon (PDF et .docx seulement).
 const original = ref<File | null>(null)
 const attachOriginal = ref(true)
-// PDF : `pages` garde la mise en page (formules, schémas) ; `text` extrait un texte modifiable.
-const pdfMode = ref<'pages' | 'text'>('pages')
+// PDF : `text` (par défaut) met le texte dans l'éditeur, modifiable ; `pages` garde la mise en page en images.
+const pdfMode = ref<'pages' | 'text'>('text')
 const canAttach = computed(() => {
   const file = original.value
   return source.value === 'import' && !!file && file.size <= MAX_ATTACHMENT && /\.(pdf|docx)$/i.test(file.name)
@@ -149,13 +148,9 @@ async function addAll() {
             {{ t('courses.quick.lessonTitle') }}
             <input v-model="item.title" class="input" minlength="3" maxlength="160" dir="auto" />
           </label>
-          <label class="field mt-2">
+          <div class="field mt-2">
             {{ t('courses.quick.lessonContent') }}
-            <textarea v-model="item.content" class="input" rows="6" maxlength="20000" dir="auto" />
-          </label>
-          <div v-if="hasMarkup(item.content)" class="mt-2 rounded-lg bg-slate-50 p-3" data-test="draft-preview">
-            <span class="mb-2 block text-xs text-slate-500">{{ t('courses.quick.preview') }}</span>
-            <RichText :text="item.content" :course-id="courseId" small />
+            <RichEditor v-model="item.content" :course-id="courseId" :label="t('courses.quick.lessonContent')" min-height="10rem" data-test="draft-editor" />
           </div>
         </li>
       </ol>

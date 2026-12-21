@@ -1,4 +1,4 @@
-"""Images des leçons : créées par un import, lues par qui peut lire le cours."""
+"""Images des leçons et des énoncés : créées par un import, lues par qui peut lire le cours."""
 
 import re
 import uuid
@@ -8,6 +8,7 @@ from fastapi import APIRouter, Response
 from sqlalchemy import delete, func, select
 
 from app.core.errors import ApiError
+from app.modules.assessments.models import Assessment
 from app.modules.courses.importer import Picture
 from app.modules.courses.models import Lesson, LessonImage
 from app.modules.courses.router import readable_course
@@ -21,7 +22,7 @@ router = APIRouter(tags=["courses"])
 
 
 def tidy(db: Db, course_id: uuid.UUID) -> None:
-    """Supprime les images d'imports abandonnés (citées par aucune leçon, vieilles d'une heure)."""
+    """Supprime les images d'imports abandonnés (hors leçons et devoirs, vieilles d'une heure)."""
     cutoff = datetime.now(UTC) - ORPHAN_AGE
     old = db.scalars(
         select(LessonImage.id).where(
@@ -30,7 +31,12 @@ def tidy(db: Db, course_id: uuid.UUID) -> None:
     ).all()
     if not old:
         return
-    texts = db.scalars(select(Lesson.content).where(Lesson.course_id == course_id)).all()
+    texts = list(db.scalars(select(Lesson.content).where(Lesson.course_id == course_id)))
+    # Les devoirs et examens peuvent citer les images de leur cours (import d'un énoncé).
+    for assessment in db.scalars(select(Assessment).where(Assessment.course_id == course_id)):
+        texts.append(assessment.instructions)
+        for question in assessment.questions:
+            texts += [str(question.get("prompt", "")), str(question.get("explanation", ""))]
     used = {match.lower() for text in texts for match in REFERENCE.findall(text)}
     unused = [image for image in old if str(image) not in used]
     if unused:

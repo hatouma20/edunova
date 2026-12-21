@@ -194,7 +194,7 @@
     "super_admin": "Super administrator"
   },
   "errors": {
-    "resource_too_large": "This file is larger than 20 MB.",
+    "resource_too_large": "This file is larger than 30 MB.",
     "https_required": "The video link must start with https.",
     "level_for_students": "Only students have a school level.",
     "generic": "Something went wrong. Try again.",
@@ -235,7 +235,7 @@
     "confirmation_required": "Please confirm the deletion.",
     "already_added": "This course is already in your courses.",
     "not_a_pdf": "Only PDF files are accepted.",
-    "file_too_large": "This file is too large (5 MB for an attached PDF, 10 MB for a document to import).",
+    "file_too_large": "This file is too large (5 MB for an attached PDF, 30 MB for a document to import).",
     "too_many_files": "This lesson already has 3 files.",
     "quota_exceeded": "Your storage space is full.",
     "ai_unavailable": "The assistant is not available right now.",
@@ -488,7 +488,7 @@
       "title": "Add lessons from a document or with the assistant",
       "tabImport": "Import a document",
       "tabAi": "Generate with the assistant",
-      "importHint": "PDF or Word (.docx, .doc), 10 MB at most. Headings, bold, lists, tables and images are kept; review the proposed lessons before adding them.",
+      "importHint": "PDF or Word (.docx, .doc), 30 MB at most. The document is brought in as it is (headings, bold, lists, tables, Word formulas and images) into the editor: you can change anything before adding it.",
       "choose": "Choose a file",
       "reading": "Reading the document…",
       "aiHint": "Describe the course (topics, goals, audience): the assistant proposes a few lessons for you to review.",
@@ -510,9 +510,9 @@
       "preview": "Formatting preview",
       "pdfMode": "For a PDF:",
       "mode_pages": "Keep the layout",
-      "mode_pages_hint": "each page becomes an image, identical to the PDF (recommended for formulas and diagrams; 60 pages at most)",
-      "mode_text": "Extract the text",
-      "mode_text_hint": "editable lessons, but drawn formulas and diagrams are lost"
+      "mode_pages_hint": "each page becomes an image identical to the PDF, but not editable (60 pages at most)",
+      "mode_text": "Editable text (recommended)",
+      "mode_text_hint": "the PDF text goes into the editor and can be changed freely; formulas and diagrams drawn in a PDF are lost (a Word document keeps formulas and images)"
     },
     "formatHint": "Formatting: ## heading, **bold**, *italic*, - list, 1. numbered list, {'|'} a {'|'} b {'|'} for a table, $x^2$ for a formula."
   },
@@ -541,6 +541,13 @@
     "type_text": "Written answer",
     "correction": "Model answer or marking scheme",
     "maxPoints": "Points",
+    "import": {
+      "button": "Import a document (PDF or Word)",
+      "hint": "The document's content is placed as it is into the questions: you can change anything with the editor. A long paper is cut into several questions (please review).",
+      "reading": "Reading the document…",
+      "done": "{count} question(s) added from the document: review them, add the corrections and the points.",
+      "truncated": "The document is very long: only its first part was brought in."
+    },
     "saveAndPublish": "Save and publish",
     "copies": "Students’ work",
     "noCopies": "No work yet.",
@@ -1018,7 +1025,7 @@
     "formFile": "PDF file",
     "formUrl": "Video link",
     "urlHint": "An https link to a video hosted elsewhere.",
-    "fileHint": "PDF, 20 MB maximum.",
+    "fileHint": "PDF, 30 MB maximum.",
     "submit": "Publish",
     "published": "Content published.",
     "back": "Back to the library",

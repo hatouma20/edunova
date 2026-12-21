@@ -185,6 +185,7 @@ def submissions(assessment_id: uuid.UUID, teacher: Teacher, db: Db) -> list[Copy
 def detail(db: Db, assessment: Assessment, copy: Submission) -> CopyDetail:
     student = db.get(User, copy.student_id)
     return CopyDetail(
+        course_id=assessment.course_id,
         student_id=copy.student_id,
         student_name=student.full_name if student else "",
         status=service.status_of(assessment, copy),

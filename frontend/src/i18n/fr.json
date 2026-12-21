@@ -194,7 +194,7 @@
     "super_admin": "Super administrateur"
   },
   "errors": {
-    "resource_too_large": "Ce fichier dépasse 20 Mo.",
+    "resource_too_large": "Ce fichier dépasse 30 Mo.",
     "https_required": "Le lien de la vidéo doit commencer par https.",
     "level_for_students": "Seuls les élèves ont une classe.",
     "generic": "Une erreur est survenue. Réessayez.",
@@ -235,7 +235,7 @@
     "confirmation_required": "Confirmez la suppression.",
     "already_added": "Ce cours est déjà dans vos cours.",
     "not_a_pdf": "Seuls les fichiers PDF sont acceptés.",
-    "file_too_large": "Ce fichier est trop volumineux (5 Mo pour un PDF joint, 10 Mo pour un document à importer).",
+    "file_too_large": "Ce fichier est trop volumineux (5 Mo pour un PDF joint, 30 Mo pour un document à importer).",
     "too_many_files": "Cette leçon a déjà 3 fichiers.",
     "quota_exceeded": "Votre espace de stockage est plein.",
     "ai_unavailable": "L’assistant n’est pas disponible pour le moment.",
@@ -488,7 +488,7 @@
       "title": "Ajouter des leçons depuis un document ou avec l'assistant",
       "tabImport": "Importer un document",
       "tabAi": "Générer avec l'assistant",
-      "importHint": "PDF ou Word (.docx, .doc), 10 Mo au plus. Titres, gras, listes, tableaux et images sont repris ; les leçons proposées sont à relire avant l'ajout.",
+      "importHint": "PDF ou Word (.docx, .doc), 30 Mo au plus. Le document est repris tel quel (titres, gras, listes, tableaux, formules Word et images) dans l'éditeur : vous pouvez tout modifier avant l'ajout.",
       "choose": "Choisir un fichier",
       "reading": "Lecture du document…",
       "aiHint": "Décrivez le cours (notions, objectifs, public) : l'assistant propose quelques leçons à relire.",
@@ -510,9 +510,9 @@
       "preview": "Aperçu de la mise en forme",
       "pdfMode": "Pour un PDF :",
       "mode_pages": "Garder la mise en page",
-      "mode_pages_hint": "chaque page devient une image, identique au PDF (recommandé pour les formules et les schémas ; 60 pages au plus)",
-      "mode_text": "Extraire le texte",
-      "mode_text_hint": "leçons modifiables, mais formules et schémas dessinés sont perdus"
+      "mode_pages_hint": "chaque page devient une image identique au PDF, mais non modifiable (60 pages au plus)",
+      "mode_text": "Texte modifiable (recommandé)",
+      "mode_text_hint": "le texte du PDF passe dans l'éditeur et se modifie librement ; les formules et schémas dessinés dans un PDF sont perdus (un document Word garde formules et images)"
     },
     "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau, $x^2$ pour une formule."
   },
@@ -541,6 +541,13 @@
     "type_text": "Réponse rédigée",
     "correction": "Corrigé ou barème",
     "maxPoints": "Points",
+    "import": {
+      "button": "Importer un document (PDF ou Word)",
+      "hint": "Le contenu du document est placé tel quel dans les questions : vous pouvez tout modifier avec l'éditeur. Un énoncé long est coupé en plusieurs questions (à relire).",
+      "reading": "Lecture du document…",
+      "done": "{count} question(s) ajoutée(s) depuis le document : relisez-les, ajoutez les corrigés et les points.",
+      "truncated": "Le document est très long : seule la première partie a été reprise."
+    },
     "saveAndPublish": "Enregistrer et publier",
     "copies": "Copies des élèves",
     "noCopies": "Aucune copie pour le moment.",
@@ -1018,7 +1025,7 @@
     "formFile": "Fichier PDF",
     "formUrl": "Lien de la vidéo",
     "urlHint": "Lien https vers une vidéo hébergée ailleurs.",
-    "fileHint": "PDF, 20 Mo au maximum.",
+    "fileHint": "PDF, 30 Mo au maximum.",
     "submit": "Publier",
     "published": "Contenu publié.",
     "back": "Retour à la bibliothèque",

@@ -59,6 +59,7 @@ def sheet(assessment: Assessment, copy: Submission | None) -> SheetOut:
     running = copy is not None and status == "in_progress"
     return SheetOut(
         id=assessment.id,
+        course_id=assessment.course_id,
         kind=assessment.kind,
         title=assessment.title,
         instructions=assessment.instructions,

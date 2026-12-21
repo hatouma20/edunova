@@ -71,10 +71,10 @@
 - Aucun élève ne dialogue avec le modèle.
 
 ## Import de documents (PDF, Word)
-- L'enseignant propriétaire du cours envoie un PDF, un .docx ou un ancien .doc (10 Mo au plus) ; le
+- L'enseignant propriétaire du cours envoie un PDF, un .docx ou un ancien .doc (30 Mo au plus) ; le
   serveur en tire du texte découpé en leçons proposées. Rien n'est enregistré avant la relecture.
 - Le format est reconnu à l'**en-tête du fichier**, pas à son nom ni à son type annoncé. Taille bornée
-  pendant la lecture du corps (et 10 Mo côté nginx pour cette seule route).
+  pendant la lecture du corps (et 31 Mo côté nginx pour cette seule route).
 - PDF : texte lu par pdfium (300 pages au plus). .docx : seul `word/document.xml` est lu avec l'analyseur
   XML standard (la taille décompressée est bornée à 60 Mo contre les archives piégées). Aucun code, macro
   ni lien du document n'est exécuté ni suivi.
@@ -126,7 +126,7 @@
   corrigé est montré. Elles se présentent comme non officielles et n'ont pas de vérification publique.
 - Examens sans anti-triche : rien n'empêche l'aide extérieure ni le partage des questions. La note
   d'une copie entièrement en QCM est visible dès la remise.
-- Bibliothèque publique : les PDF (20 Mo, 100 Mo par enseignant) sont gardés en base, sans antivirus ni
+- Bibliothèque publique : les PDF (30 Mo, 100 Mo par enseignant) sont gardés en base, sans antivirus ni
   relecture avant publication ; l'administration peut masquer ou retirer un contenu après coup. Une
   vidéo n'est qu'un lien https vers un site externe, ouvert dans un nouvel onglet : EduNova n'héberge
   aucune vidéo et ne contrôle pas ce que ce site affiche. Un élève qui n'a pas choisi sa classe voit

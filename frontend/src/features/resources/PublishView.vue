@@ -10,7 +10,7 @@ import { useAction } from '../../lib/use'
 import { useCatalog } from '../../stores/catalog'
 
 /** Même limite que le serveur, pour refuser avant l'envoi. */
-const MAX_SIZE = 20 * 1024 * 1024
+const MAX_SIZE = 30 * 1024 * 1024
 const { t } = useI18n()
 const { store, text } = useCatalog()
 const empty = { kind: 'document', title: '', description: '', subject: '', level: '', url: '' }

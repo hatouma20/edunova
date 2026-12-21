@@ -52,18 +52,22 @@ def import_document(
     db: Db,
     mode: Literal["text", "pages"] = "text",
     name: str = "",
+    target: Literal["lesson", "question"] = "lesson",
 ) -> ImportDraft:
     course = own_course(db, teacher, course_id)
     language = course.language
     db.close()  # la lecture peut durer : ne pas garder de connexion à la base
-    if mode == "pages" and data.startswith(b"%PDF-") and len(data) <= importer.MAX_SIZE:
+    # Un énoncé d'examen se lit comme du texte : chaque partie doit tenir dans une question.
+    questions = target == "question"
+    if mode == "pages" and not questions and data.startswith(b"%PDF-"):
         # Mise en page exacte : une image par page, sans lire le texte.
         document, truncated = importer.pdf_pages(data)
         lessons = importer.page_lessons(document.blocks, course_title(name))
     else:
         document = importer.read(data)
         blocks = document.blocks
-        lessons, truncated = importer.to_lessons(blocks, language) if blocks else ([], False)
+        limit = importer.QUESTION_LIMIT if questions else importer.LESSON_LIMIT
+        lessons, truncated = importer.to_lessons(blocks, language, limit) if blocks else ([], False)
     if not lessons:
         raise ApiError(422, "import_empty", "No readable text was found in this document")
     # Seules les images des leçons gardées sont enregistrées.

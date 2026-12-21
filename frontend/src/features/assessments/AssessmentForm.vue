@@ -9,8 +9,12 @@ import RichEditor from '../../components/editor/RichEditor.vue'
 import { fromIso, toTunisIso } from '../../lib/format'
 import { useAction } from '../../lib/use'
 
-/** `draftFor` : cours dont l'assistant local peut proposer des questions de devoir. */
-const props = defineProps<{ assessment?: Assessment; draftFor?: string }>()
+/** `draftFor` : cours dont l'assistant local peut proposer des questions de devoir ; `courseId` : cours de ce devoir (import d'un document, images). */
+const props = defineProps<{ assessment?: Assessment; draftFor?: string; courseId?: string }>()
+/** Même limite que le serveur, pour refuser avant l'envoi. */
+const MAX_IMPORT = 30 * 1024 * 1024
+/** Titres que l'import invente quand le document n'en a pas : inutiles devant une question. */
+const GENERIC_TITLE = /^(Introduction|Part|Partie|مقدمة|جزء)( 1)?$/
 const emit = defineEmits<{ save: [body: object, publish: boolean] }>()
 const { t } = useI18n()
 const form = reactive({
@@ -27,6 +31,9 @@ const element = ref<HTMLFormElement>()
 const drafting = useAction()
 const drafted = ref(false)
 const dropped = ref(0)
+const importing = useAction()
+const imported = ref(0)
+const importTruncated = ref(false)
 
 const add = (type: 'choice' | 'text') =>
   form.questions.push({ type, prompt: '', choices: '', answer: 1, explanation: '', points: 2 })
@@ -43,6 +50,27 @@ async function draft() {
     form.questions.push(...questions.map((q) => ({ ...q, choices: q.choices.join('\n'), answer: (q.answer ?? 0) + 1 })))
     drafted.value = true
   })
+}
+
+/** Le document devient des questions rédigées, telles quelles : tout se modifie ensuite dans l'éditeur. */
+async function importFile(event: Event) {
+  const input = event.target as HTMLInputElement
+  const file = input.files?.[0]
+  if (!file) return
+  if (file.size > MAX_IMPORT) importing.error.value = 'file_too_large'
+  else {
+    await importing.run(async () => {
+      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `/teacher/courses/${props.courseId}/import?target=question&name=${encodeURIComponent(file.name)}`, file)
+      form.questions = form.questions.filter((q) => q.prompt.trim() || q.choices.trim())
+      for (const part of draft.lessons) {
+        const heading = GENERIC_TITLE.test(part.title.trim()) ? '' : `**${part.title.trim()}**\n\n`
+        form.questions.push({ type: 'text', prompt: heading + part.content, choices: '', answer: 1, explanation: '', points: 2 })
+      }
+      imported.value = draft.lessons.length
+      importTruncated.value = draft.truncated
+    })
+  }
+  input.value = '' // permet de rechoisir le même fichier après une erreur
 }
 
 const missing = ref(false)
@@ -79,20 +107,31 @@ function send(publish: boolean) {
       </select>
     </label>
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
-    <div class="field">{{ t('assessments.instructions') }}<RichEditor v-model="form.instructions" compact :label="t('assessments.instructions')" /></div>
+    <div class="field">{{ t('assessments.instructions') }}<RichEditor v-model="form.instructions" :course-id="courseId" compact :label="t('assessments.instructions')" /></div>
     <label class="field">{{ t('assessments.due') }}<input v-model="form.due" type="datetime-local" class="input" required /></label>
     <label v-if="form.kind === 'exam'" class="field">{{ t('slots.duration') }}<input v-model.number="form.duration_minutes" type="number" min="5" max="240" class="input" required /></label>
 
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }} · {{ t(`assessments.type_${question.type}`) }}</legend>
-      <RichEditor v-model="question.prompt" :label="t('courses.question')" min-height="7rem" />
+      <RichEditor v-model="question.prompt" :course-id="courseId" :label="t('courses.question')" min-height="7rem" />
       <ChoicesEditor v-if="question.type === 'choice'" v-model="question.choices" v-model:answer="question.answer" />
-      <div class="field">{{ t('assessments.correction') }}<RichEditor v-model="question.explanation" compact :label="t('assessments.correction')" /></div>
+      <div class="field">{{ t('assessments.correction') }}<RichEditor v-model="question.explanation" :course-id="courseId" compact :label="t('assessments.correction')" /></div>
       <label class="field">{{ t('assessments.maxPoints') }}<input v-model.number="question.points" type="number" min="1" max="100" class="input w-24" required /></label>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
 
- <p v-if="missing" role="alert" class="rounded-lg bg-rose-50 p-3 text-rose-900" data-test="prompt-required">{{ t('editor.promptRequired') }}</p>
+    <div v-if="courseId" class="flex flex-col gap-2 rounded-xl border border-dashed border-slate-300 p-3" data-test="import-box">
+      <p class="muted">{{ t('assessments.import.hint') }}</p>
+      <label class="btn-light w-fit cursor-pointer">
+        {{ t('assessments.import.button') }}
+        <input type="file" accept=".pdf,.docx,.doc,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword" class="sr-only" data-test="import-exam-file" :disabled="importing.busy.value" @change="importFile" />
+      </label>
+      <p v-if="importing.busy.value" role="status" class="muted">{{ t('assessments.import.reading') }}</p>
+      <ErrorMessage :code="importing.error.value" />
+      <p v-if="imported && !importing.error.value" role="status" class="rounded-lg bg-emerald-50 p-3 text-emerald-800" data-test="imported">{{ t('assessments.import.done', { count: imported }) }}</p>
+      <p v-if="importTruncated" class="muted">{{ t('assessments.import.truncated') }}</p>
+    </div>
+    <p v-if="missing" role="alert" class="rounded-lg bg-rose-50 p-3 text-rose-900" data-test="prompt-required">{{ t('editor.promptRequired') }}</p>
     <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">
       {{ t('assistant.reviewHomework') }}
       <span v-if="dropped"> {{ t('assistant.dropped', { count: dropped }) }}</span>

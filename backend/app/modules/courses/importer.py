@@ -28,13 +28,14 @@ from PIL import Image
 from app.core.errors import ApiError
 from app.modules.courses.omml import M, to_latex
 
-MAX_SIZE = 10 * 1024 * 1024
+MAX_SIZE = 30 * 1024 * 1024
 MAX_PAGES = 300
 MAX_TEXT = 400_000
 MAX_LESSONS = 40
 LESSON_CHARS = 6_000  # taille visée d'une leçon quand le document n'a pas de titres
 LESSON_LIMIT = 20_000  # limite du serveur pour une leçon
-MAX_DOCX_UNPACKED = 60 * 1024 * 1024
+QUESTION_LIMIT = 1_700  # une question d'examen : 2 000 caractères au plus, titre compris
+MAX_DOCX_UNPACKED = 120 * 1024 * 1024
 DOC_TIMEOUT_SECONDS = 20
 DOC_MEMORY = 512 * 1024 * 1024
 MAX_IMAGES = 30
@@ -520,16 +521,18 @@ def read(data: bytes) -> Document:
     raise ApiError(415, "import_unsupported", "Only PDF and Word files are accepted")
 
 
-def chunks(text: str, title: str) -> list[tuple[str, str]]:
-    """Coupe un texte trop long en leçons de taille raisonnable, à la fin d'un paragraphe."""
-    if len(text) <= LESSON_LIMIT:
+def chunks(
+    text: str, title: str, limit: int = LESSON_LIMIT, target: int = LESSON_CHARS
+) -> list[tuple[str, str]]:
+    """Coupe un texte trop long en parties de taille raisonnable, à la fin d'un paragraphe."""
+    if len(text) <= limit:
         return [(title, text)]
     parts, current = [], ""
     for paragraph in text.split("\n\n"):
-        while len(paragraph) > LESSON_LIMIT:  # un paragraphe démesuré : coupe sèche
-            parts.append(paragraph[:LESSON_CHARS])
-            paragraph = paragraph[LESSON_CHARS:]
-        if current and len(current) + len(paragraph) > LESSON_CHARS:
+        while len(paragraph) > limit:  # un paragraphe démesuré : coupe sèche
+            parts.append(paragraph[:target])
+            paragraph = paragraph[target:]
+        if current and len(current) + len(paragraph) > target:
             parts.append(current)
             current = ""
         current = f"{current}\n\n{paragraph}" if current else paragraph
@@ -575,8 +578,17 @@ def weave(parts: list[str]) -> str:
     return out
 
 
-def to_lessons(blocks: list[Block], language: str = "fr") -> tuple[list[tuple[str, str]], bool]:
-    """Les leçons (titre, texte balisé) et un drapeau : le document a été tronqué."""
+def to_lessons(
+    blocks: list[Block], language: str = "fr", limit: int = LESSON_LIMIT
+) -> tuple[list[tuple[str, str]], bool]:
+    """Les leçons (titre, texte balisé) et un drapeau : le document a été tronqué.
+
+    `limit` : taille maximale d'une partie (celle d'une question d'examen est plus petite)."""
+    target = min(LESSON_CHARS, limit)
+
+    def chunks_of(text: str, title: str) -> list[tuple[str, str]]:
+        return chunks(text, title, limit, target)
+
     levels = sorted({b.level for b in blocks if b.level is not None})
     # Le niveau de titre qui découpe : le plus haut qui revient au moins deux fois.
     cut = next((lv for lv in levels if sum(b.level == lv for b in blocks) >= 2), None)
@@ -585,18 +597,18 @@ def to_lessons(blocks: list[Block], language: str = "fr") -> tuple[list[tuple[st
         first = plain(blocks[0].text)
         titled = len(blocks) > 1 and len(first) <= 90 and not blocks[0].text.startswith("![")
         body = weave([render(b, cut) for b in (blocks[1:] if titled else blocks)])
-        lessons = chunks(body, short(first, 80) if titled else f"{PART[language]} 1")
+        lessons = chunks_of(body, short(first, 80) if titled else f"{PART[language]} 1")
     else:
         title = ""
         section: list[str] = []
         for block in blocks:
             if block.level == cut:
                 if title or section:
-                    lessons += chunks(weave(section), title or INTRO[language])
+                    lessons += chunks_of(weave(section), title or INTRO[language])
                 title, section = short(plain(block.text), 150), []
             else:
                 section.append(render(block, cut))
-        lessons += chunks(weave(section), title or INTRO[language])
+        lessons += chunks_of(weave(section), title or INTRO[language])
     kept = [(t if len(t) >= 3 else PART[language], c) for t, c in lessons if len(c.strip()) >= 20]
     return kept[:MAX_LESSONS], len(kept) > MAX_LESSONS or sum(
         len(b.text) for b in blocks

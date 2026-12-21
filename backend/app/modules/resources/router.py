@@ -26,7 +26,7 @@ router = APIRouter(tags=["resources"])
 Publisher = Annotated[User, Depends(require_role("teacher", *ADMIN_ROLES))]
 Admin = Annotated[User, Depends(require_role(*ADMIN_ROLES))]
 NOT_FOUND = ApiError(404, "not_found", "Not found")
-MAX_SIZE = 20 * 1024 * 1024
+MAX_SIZE = 30 * 1024 * 1024
 TEACHER_QUOTA = 100 * 1024 * 1024
 KINDS = ("document", "book", "video")
 

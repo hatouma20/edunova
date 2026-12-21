@@ -112,6 +112,7 @@ class SheetOut(BaseModel):
     """Ce que voit l'élève."""
 
     id: uuid.UUID
+    course_id: uuid.UUID  # pour afficher les images importées avec l'énoncé
     kind: Kind
     title: str
     instructions: str
@@ -145,6 +146,7 @@ class CopyOut(BaseModel):
 
 
 class CopyDetail(CopyOut):
+    course_id: uuid.UUID
     answers: list[int | str | None]
     awarded: list[int | None] | None
     feedback: str

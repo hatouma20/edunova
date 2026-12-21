@@ -48,11 +48,11 @@ async function grade() {
       <form class="mt-4 flex flex-col gap-4" @submit.prevent="grade">
         <fieldset v-for="(question, index) in copy.questions" :key="index" class="card" dir="auto">
           <legend class="px-1 font-medium">{{ index + 1 }}.</legend>
-          <RichText :text="question.prompt" small class="mb-2" />
+          <RichText :text="question.prompt" :course-id="copy.course_id" small class="mb-2" />
           <p class="whitespace-pre-line rounded bg-slate-100 p-2">
             {{ isolateMath(String(question.type === 'choice' ? (question.choices[copy.answers[index] as number] ?? '—') : copy.answers[index] || '—')) }}
           </p>
-          <RichText v-if="question.explanation" :text="question.explanation" small class="mt-1 text-slate-600" />
+          <RichText v-if="question.explanation" :text="question.explanation" :course-id="copy.course_id" small class="mt-1 text-slate-600" />
           <label v-if="question.type === 'text' && copy.awarded" class="field mt-2">
             {{ t('assessments.outOf', { points: question.points }) }}
             <input v-model.number="points[index]" :name="`points-${index}`" type="number" min="0" :max="question.points" class="input w-24" required />

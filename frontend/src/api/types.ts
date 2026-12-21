@@ -177,6 +177,7 @@ export interface AssessmentSummary {
 
 export interface Sheet {
   id: string
+  course_id: string
   kind: 'homework' | 'exam'
   title: string
   instructions: string
@@ -199,6 +200,7 @@ export interface Copy {
 }
 
 export interface CopyDetail extends Copy {
+  course_id: string
   answers: (number | string | null)[]
   awarded: (number | null)[] | null
   feedback: string

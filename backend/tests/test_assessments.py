@@ -1,3 +1,4 @@
+import uuid
 from datetime import UTC, datetime, timedelta
 
 from fastapi import FastAPI
@@ -105,6 +106,46 @@ def test_the_teacher_sees_all_assessments_across_courses(signup: Signup, admin: 
     assert (mine["level"], mine["subject"]) == (rows[0]["level"], rows[0]["subject"])
     assert other.get("/api/v1/teacher/assessments").json() == []
     assert room.student.get("/api/v1/teacher/assessments").status_code == 403
+
+
+def test_the_sheet_names_its_course_for_the_imported_images(
+    signup: Signup, admin: TestClient
+) -> None:
+    room = Room(signup, admin)
+    assert room.student.post(f"{room.take}/start").status_code == 200
+    student_id = room.teacher.get(f"{room.manage}/submissions").json()[0]["student_id"]
+
+    assert room.student.get(room.take).json()["course_id"] == room.course_id
+    copy = room.teacher.get(f"{room.manage}/submissions/{student_id}")
+    assert copy.status_code == 200 and copy.json()["course_id"] == room.course_id
+
+
+def test_an_image_cited_only_by_an_exam_is_not_tidied_away(
+    app: FastAPI, signup: Signup, admin: TestClient
+) -> None:
+    from sqlalchemy.orm import Session
+
+    from app.modules.courses import images
+    from app.modules.courses.models import LessonImage
+
+    room = Room(signup, admin)
+    with Session(app.state.engine) as db:
+        cited = LessonImage(
+            course_id=room.course_id, content_type="image/jpeg", size=3, data=b"abc"
+        )
+        lost = LessonImage(course_id=room.course_id, content_type="image/jpeg", size=3, data=b"xyz")
+        db.add_all([cited, lost])
+        db.commit()
+        cited_id, lost_id = cited.id, lost.id
+        db.execute(text("UPDATE lesson_images SET created_at = now() - interval '3 hours'"))
+        db.commit()
+    body = payload(questions=[{**OPEN, "prompt": f"Voir ![figure](img:{cited_id})"}])
+    assert room.teacher.put(room.manage, json=body).is_success
+
+    with Session(app.state.engine) as db:
+        images.tidy(db, uuid.UUID(room.course_id))
+        assert db.get(LessonImage, cited_id) is not None
+        assert db.get(LessonImage, lost_id) is None
 
 
 def test_only_enrolled_students_reach_it_without_the_answers(
