@@ -127,7 +127,7 @@
      5
     ],
     [
-     "**Exercice 2 — Intégration par parties et aire.** On pose $I = \\displaystyle\\int_0^{1} xe^{x}\\,dx$ et $J = \\displaystyle\\int_1^{e}\\ln x\\,dx$.\n1. Calculer $I$ et $J$ à l'aide d'une intégration par parties.\n2. Soient $\\mathcal{C}_1$ et $\\mathcal{C}_2$ les courbes de $x\\mapsto e^{x}$ et $x\\mapsto xe^{x}$. Montrer que $\\mathcal{C}_1$ est au-dessus de $\\mathcal{C}_2$ sur $[0,1]$, puis calculer l'aire (en unités d'aire) du domaine qu'elles délimitent entre $x=0$ et $x=1$.\n3. Donner une valeur approchée de cette aire à $10^{-2}$ près.",
+     "**Exercice 2 — Intégration par parties et aire.** On pose $I = \\displaystyle\\int_0^{1} xe^{x}\\,dx$ et $J = \\displaystyle\\int_1^{e}\\ln x\\,dx$.\n\n![Les courbes C1 et C2 entre 0 et 1](fig:plane?x=-0.3:1.3&y=-0.3:3.1&fx=exp[x];x*exp[x]&fill=0:1;0.0417:1.0425;0.0833:1.0869;0.125:1.1331;0.1667:1.1814;0.2083:1.2316;0.25:1.284;0.2917:1.3387;0.3333:1.3956;0.375:1.455;0.4167:1.5169;0.4583:1.5814;0.5:1.6487;0.5417:1.7189;0.5833:1.792;0.625:1.8682;0.6667:1.9477;0.7083:2.0306;0.75:2.117;0.7917:2.2071;0.8333:2.301;0.875:2.3989;0.9167:2.5009;0.9583:2.6073;1:2.7183;1:2.7183;0.9583:2.4987;0.9167:2.2925;0.875:2.099;0.8333:1.9175;0.7917:1.7473;0.75:1.5878;0.7083:1.4383;0.6667:1.2985;0.625:1.1677;0.5833:1.0453;0.5417:0.9311;0.5:0.8244;0.4583:0.7248;0.4167:0.632;0.375:0.5456;0.3333:0.4652;0.2917:0.3904;0.25:0.321;0.2083:0.2566;0.1667:0.1969;0.125:0.1416;0.0833:0.0906;0.0417:0.0434;0:0&lbl=0.3:1.75:C1;0.78:1.25:C2)\n\n1. Calculer $I$ et $J$ à l'aide d'une intégration par parties.\n2. Soient $\\mathcal{C}_1$ et $\\mathcal{C}_2$ les courbes de $x\\mapsto e^{x}$ et $x\\mapsto xe^{x}$. Montrer que $\\mathcal{C}_1$ est au-dessus de $\\mathcal{C}_2$ sur $[0,1]$, puis calculer l'aire (en unités d'aire) du domaine qu'elles délimitent entre $x=0$ et $x=1$.\n3. Donner une valeur approchée de cette aire à $10^{-2}$ près.",
      "**Théorème (intégration par parties) :** $\\displaystyle\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$.\n\n**1.** Pour $I$ : $u = x$, $v' = e^{x}$ donc $u'=1$, $v=e^{x}$ : $I = [xe^{x}]_0^1 - \\int_0^1 e^{x}dx = e - (e-1) = 1$. Pour $J$ : $u=\\ln x$, $v'=1$, $u'=\\tfrac1x$, $v=x$ : $J = [x\\ln x]_1^{e} - \\int_1^{e} 1\\,dx = e - (e-1) = 1$.\n\n**2.** $e^{x} - xe^{x} = (1-x)e^{x} \\ge 0$ sur $[0,1]$ car $1-x\\ge0$ et $e^{x}>0$ : $\\mathcal{C}_1$ est au-dessus. **Propriété :** si $f\\ge g$ sur $[a,b]$, l'aire vaut $\\int_a^b (f-g)$. Ici $\\mathcal{A} = \\int_0^1 e^{x}dx - \\int_0^1 xe^{x}dx = (e-1) - I = e-2$.\n\n**3.** $e \\approx 2{,}71828$, donc $\\mathcal{A} = e - 2 \\approx 0{,}72$ unité d'aire.",
      5
     ],
@@ -171,7 +171,7 @@
     ],
     [
      "**Exercice 5 — Une inégalité classique.** Soit $h(x) = x - 2\\ln x$ sur $]0,+\\infty[$.\n1. Calculer les limites de $h$ en $0^{+}$ et en $+\\infty$.\n2. Étudier les variations de $h$ et montrer que $h$ admet un minimum égal à $2 - 2\\ln 2$.\n3. En déduire que, pour tout $x>0$, $\\ln x < \\dfrac{x}{2}$. On admettra $\\ln 2 < 1$.\n4. La courbe de $h$ admet-elle une asymptote oblique en $+\\infty$ ? Justifier.",
-     "**1.** En $0^{+}$ : $-2\\ln x \\to +\\infty$ et $x\\to0$ donc $h\\to+\\infty$. En $+\\infty$ : $h(x) = x\\left(1 - 2\\dfrac{\\ln x}{x}\\right)$ avec $\\dfrac{\\ln x}{x}\\to0$ (croissances comparées), donc $h\\to+\\infty$.\n\n**2.** **Propriété :** $(\\ln x)' = \\dfrac1x$. $h'(x) = 1 - \\dfrac{2}{x} = \\dfrac{x-2}{x}$, du signe de $x-2$ sur $]0,+\\infty[$ : $h$ décroît sur $]0,2]$, croît sur $[2,+\\infty[$ ; minimum $h(2) = 2 - 2\\ln2$.\n\n**3.** Comme $\\ln 2 < 1$, $h(2) = 2(1-\\ln 2) > 0$. Donc $h(x)\\ge h(2)>0$ : $x - 2\\ln x > 0$, soit $\\ln x < \\dfrac x2$.\n\n**4.** $\\dfrac{h(x)}{x} \\to 1$ mais $h(x) - x = -2\\ln x \\to -\\infty$ : il n'y a **pas** d'asymptote oblique ; c'est une branche parabolique de direction $y=x$.",
+     "![La courbe de h](fig:plane?x=0:6&y=-0.5:4.5&fx=x-2*ln[x]&pts=m:2:0.6137)\n\n**1.** En $0^{+}$ : $-2\\ln x \\to +\\infty$ et $x\\to0$ donc $h\\to+\\infty$. En $+\\infty$ : $h(x) = x\\left(1 - 2\\dfrac{\\ln x}{x}\\right)$ avec $\\dfrac{\\ln x}{x}\\to0$ (croissances comparées), donc $h\\to+\\infty$.\n\n**2.** **Propriété :** $(\\ln x)' = \\dfrac1x$. $h'(x) = 1 - \\dfrac{2}{x} = \\dfrac{x-2}{x}$, du signe de $x-2$ sur $]0,+\\infty[$ : $h$ décroît sur $]0,2]$, croît sur $[2,+\\infty[$ ; minimum $h(2) = 2 - 2\\ln2$.\n\n**3.** Comme $\\ln 2 < 1$, $h(2) = 2(1-\\ln 2) > 0$. Donc $h(x)\\ge h(2)>0$ : $x - 2\\ln x > 0$, soit $\\ln x < \\dfrac x2$.\n\n**4.** $\\dfrac{h(x)}{x} \\to 1$ mais $h(x) - x = -2\\ln x \\to -\\infty$ : il n'y a **pas** d'asymptote oblique ; c'est une branche parabolique de direction $y=x$.",
      4
     ],
     [
@@ -321,7 +321,7 @@
     ],
     [
      "**Exercice 4 — Racines cubiques de l'unité.** On note $j = e^{2i\\pi/3}$.\n1. Écrire $j$ sous forme algébrique et résoudre $z^{3} = 1$ dans $\\mathbb{C}$.\n2. Montrer que $1 + j + j^{2} = 0$.\n3. En déduire la valeur exacte de $\\cos\\dfrac{2\\pi}{3}$.\n4. Montrer que les points d'affixes $1$, $j$ et $j^{2}$ forment un triangle équilatéral et calculer son côté.",
-     "**1.** $j = \\cos\\dfrac{2\\pi}3 + i\\sin\\dfrac{2\\pi}3 = -\\dfrac12 + i\\dfrac{\\sqrt3}{2}$. **Propriété :** les solutions de $z^{n}=1$ sont $e^{2ik\\pi/n}$, $k=0,\\dots,n-1$. Donc $z\\in\\{1,\\ j,\\ j^{2}=\\bar j\\}$ avec $j^{2} = -\\dfrac12 - i\\dfrac{\\sqrt3}{2}$.\n\n**2.** $j^{3} = e^{2i\\pi}=1$ et $j\\ne1$ : $1 + j + j^{2} = \\dfrac{1-j^{3}}{1-j} = 0$ (somme d'une suite géométrique de raison $j$).\n\n**3.** La partie réelle de $1+j+j^{2}$ est nulle : $1 + 2\\cos\\dfrac{2\\pi}{3} = 0$, d'où $\\cos\\dfrac{2\\pi}3 = -\\dfrac12$.\n\n**4.** $\\lvert j-1\\rvert = \\left\\lvert -\\dfrac32 + i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt{\\dfrac94+\\dfrac34} = \\sqrt3$ ; $\\lvert j^{2}-j\\rvert = \\lvert -i\\sqrt3\\rvert = \\sqrt3$ ; $\\lvert j^{2}-1\\rvert = \\left\\lvert -\\dfrac32 - i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt3$. Les trois côtés sont égaux à $\\sqrt3$ : le triangle est équilatéral.",
+     "![Les points 1, j et j²](fig:plane?x=-1.5:1.5&y=-1.3:1.3&eq=1&circle=0:0:1&pts=1:1:0,j:-0.5:0.866,j²:-0.5:-0.866&poly=1-j-j²&axes=Re,Im)\n\n**1.** $j = \\cos\\dfrac{2\\pi}3 + i\\sin\\dfrac{2\\pi}3 = -\\dfrac12 + i\\dfrac{\\sqrt3}{2}$. **Propriété :** les solutions de $z^{n}=1$ sont $e^{2ik\\pi/n}$, $k=0,\\dots,n-1$. Donc $z\\in\\{1,\\ j,\\ j^{2}=\\bar j\\}$ avec $j^{2} = -\\dfrac12 - i\\dfrac{\\sqrt3}{2}$.\n\n**2.** $j^{3} = e^{2i\\pi}=1$ et $j\\ne1$ : $1 + j + j^{2} = \\dfrac{1-j^{3}}{1-j} = 0$ (somme d'une suite géométrique de raison $j$).\n\n**3.** La partie réelle de $1+j+j^{2}$ est nulle : $1 + 2\\cos\\dfrac{2\\pi}{3} = 0$, d'où $\\cos\\dfrac{2\\pi}3 = -\\dfrac12$.\n\n**4.** $\\lvert j-1\\rvert = \\left\\lvert -\\dfrac32 + i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt{\\dfrac94+\\dfrac34} = \\sqrt3$ ; $\\lvert j^{2}-j\\rvert = \\lvert -i\\sqrt3\\rvert = \\sqrt3$ ; $\\lvert j^{2}-1\\rvert = \\left\\lvert -\\dfrac32 - i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt3$. Les trois côtés sont égaux à $\\sqrt3$ : le triangle est équilatéral.",
      5
     ]
    ]
@@ -687,7 +687,7 @@
     ],
     [
      "**Exercice 4 — Durée de vie.** La durée de vie $X$ (en heures) d'une lampe suit une loi exponentielle de paramètre $\\lambda = 0{,}001$.\n1. Calculer $E(X)$.\n2. Calculer $P(X>500)$ et $P(X\\le1000)$ (valeurs approchées à $10^{-3}$).\n3. Sachant que la lampe a déjà fonctionné $1000$ heures, quelle est la probabilité qu'elle dure encore $500$ heures ?\n4. Déterminer la médiane de $X$.",
-     "**1.** **Propriété :** $E(X) = \\dfrac1\\lambda = 1000$ heures.\n\n**2.** $P(X>t) = e^{-\\lambda t}$ : $P(X>500) = e^{-0{,}5}\\approx0{,}607$ et $P(X\\le1000) = 1-e^{-1}\\approx0{,}632$.\n\n**3.** **Absence de mémoire :** $P_{X>1000}(X>1500) = P(X>500) = e^{-0{,}5}\\approx0{,}607$ : l'âge passé n'a pas d'influence.\n\n**4.** La médiane $m$ vérifie $P(X\\le m)=\\dfrac12$, soit $e^{-\\lambda m}=\\dfrac12 \\iff m = \\dfrac{\\ln2}{\\lambda}\\approx693{,}1$ heures (inférieure à l'espérance, car la loi est étalée vers la droite).",
+     "![La densité de la loi exponentielle de paramètre 0,001](fig:plane?x=0:3000&y=0:1.1&fx=exp[-0.001*x]&fill=500:0.6065;604.1667:0.5465;708.3333:0.4925;812.5:0.4437;916.6667:0.3998;1020.8333:0.3603;1125:0.3247;1229.1667:0.2925;1333.3333:0.2636;1437.5:0.2375;1541.6667:0.214;1645.8333:0.1929;1750:0.1738;1854.1667:0.1566;1958.3333:0.1411;2062.5:0.1271;2166.6667:0.1146;2270.8333:0.1032;2375:0.093;2479.1667:0.0838;2583.3333:0.0755;2687.5:0.0681;2791.6667:0.0613;2895.8333:0.0553;3000:0.0498;3000:0;2895.8333:0;2791.6667:0;2687.5:0;2583.3333:0;2479.1667:0;2375:0;2270.8333:0;2166.6667:0;2062.5:0;1958.3333:0;1854.1667:0;1750:0;1645.8333:0;1541.6667:0;1437.5:0;1333.3333:0;1229.1667:0;1125:0;1020.8333:0;916.6667:0;812.5:0;708.3333:0;604.1667:0;500:0&lbl=1700:0.25:X>500&axes=x en heures,1000×f)\n\n**1.** **Propriété :** $E(X) = \\dfrac1\\lambda = 1000$ heures.\n\n**2.** $P(X>t) = e^{-\\lambda t}$ : $P(X>500) = e^{-0{,}5}\\approx0{,}607$ et $P(X\\le1000) = 1-e^{-1}\\approx0{,}632$.\n\n**3.** **Absence de mémoire :** $P_{X>1000}(X>1500) = P(X>500) = e^{-0{,}5}\\approx0{,}607$ : l'âge passé n'a pas d'influence.\n\n**4.** La médiane $m$ vérifie $P(X\\le m)=\\dfrac12$, soit $e^{-\\lambda m}=\\dfrac12 \\iff m = \\dfrac{\\ln2}{\\lambda}\\approx693{,}1$ heures (inférieure à l'espérance, car la loi est étalée vers la droite).",
      5
     ]
    ]
@@ -855,7 +855,7 @@
    [
     [
      "**Exercice 1 — Étude de $f(x) = \\dfrac{\\ln x}{x}$ sur $]0,+\\infty[$.**\n1. Calculer les limites aux bornes et interpréter graphiquement.\n2. Calculer $f'(x)$, dresser le tableau de variation.\n3. Montrer que pour tout $x>0$ : $\\ln x \\le \\dfrac{x}{e}$.\n4. Combien de solutions l'équation $f(x) = \\dfrac{1}{4}$ admet-elle ?",
-     "**1.** En $0^{+}$, $\\ln x\\to-\\infty$ et $\\dfrac1x\\to+\\infty$ donc $f\\to-\\infty$ : asymptote verticale $x=0$. En $+\\infty$ : **croissances comparées** $\\dfrac{\\ln x}{x}\\to0$ : asymptote horizontale $y=0$.\n\n**2.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{1-\\ln x}{x^{2}}$, du signe de $1-\\ln x$ : $f$ croît sur $]0,e]$, décroît sur $[e,+\\infty[$, maximum $f(e) = \\dfrac1e$.\n\n**3.** Le maximum est $\\dfrac1e$, donc $\\dfrac{\\ln x}{x}\\le\\dfrac1e$ ; en multipliant par $x>0$ : $\\ln x\\le\\dfrac xe$.\n\n**4.** $\\dfrac14<\\dfrac1e\\approx0{,}368$. Sur $]0,e]$, $f$ est continue strictement croissante de $-\\infty$ à $\\dfrac1e$ : une solution. Sur $[e,+\\infty[$, continue strictement décroissante de $\\dfrac1e$ à $0$ : une solution. Par le **théorème des valeurs intermédiaires**, il y a exactement **deux** solutions.",
+     "![La courbe de f et la droite y = 1/4](fig:plane?x=0:8&y=-1.5:0.6&fx=ln[x]/x&line=0:0.25&asym=v:0,h:0&pts=M:2.7183:0.3679)\n\n**1.** En $0^{+}$, $\\ln x\\to-\\infty$ et $\\dfrac1x\\to+\\infty$ donc $f\\to-\\infty$ : asymptote verticale $x=0$. En $+\\infty$ : **croissances comparées** $\\dfrac{\\ln x}{x}\\to0$ : asymptote horizontale $y=0$.\n\n**2.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{1-\\ln x}{x^{2}}$, du signe de $1-\\ln x$ : $f$ croît sur $]0,e]$, décroît sur $[e,+\\infty[$, maximum $f(e) = \\dfrac1e$.\n\n**3.** Le maximum est $\\dfrac1e$, donc $\\dfrac{\\ln x}{x}\\le\\dfrac1e$ ; en multipliant par $x>0$ : $\\ln x\\le\\dfrac xe$.\n\n**4.** $\\dfrac14<\\dfrac1e\\approx0{,}368$. Sur $]0,e]$, $f$ est continue strictement croissante de $-\\infty$ à $\\dfrac1e$ : une solution. Sur $[e,+\\infty[$, continue strictement décroissante de $\\dfrac1e$ à $0$ : une solution. Par le **théorème des valeurs intermédiaires**, il y a exactement **deux** solutions.",
      5
     ],
     [
@@ -1085,7 +1085,7 @@
      3
     ],
     [
-     "**Exercice 5 — Intégrales.** Calculer : $A = \\displaystyle\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}\\,dx$ ; $B = \\displaystyle\\int_0^{\\pi}\\sin^{2}x\\,dx$ ; $C = \\displaystyle\\int_1^{e}\\dfrac{(\\ln x)^{2}}{x}\\,dx$ ; puis l'aire du domaine compris entre les courbes de $x\\mapsto x$ et $x\\mapsto x^{2}$ sur $[0,1]$.",
+     "**Exercice 5 — Intégrales.** Calculer : $A = \\displaystyle\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}\\,dx$ ; $B = \\displaystyle\\int_0^{\\pi}\\sin^{2}x\\,dx$ ; $C = \\displaystyle\\int_1^{e}\\dfrac{(\\ln x)^{2}}{x}\\,dx$ ; puis l'aire du domaine compris entre les courbes de $x\\mapsto x$ et $x\\mapsto x^{2}$ sur $[0,1]$.\n\n![Le domaine entre y = x et y = x²](fig:plane?x=-0.3:1.3&y=-0.3:1.3&eq=1&fx=x;x^2&fill=0:0;0.0417:0.0417;0.0833:0.0833;0.125:0.125;0.1667:0.1667;0.2083:0.2083;0.25:0.25;0.2917:0.2917;0.3333:0.3333;0.375:0.375;0.4167:0.4167;0.4583:0.4583;0.5:0.5;0.5417:0.5417;0.5833:0.5833;0.625:0.625;0.6667:0.6667;0.7083:0.7083;0.75:0.75;0.7917:0.7917;0.8333:0.8333;0.875:0.875;0.9167:0.9167;0.9583:0.9583;1:1;1:1;0.9583:0.9184;0.9167:0.8403;0.875:0.7656;0.8333:0.6944;0.7917:0.6267;0.75:0.5625;0.7083:0.5017;0.6667:0.4444;0.625:0.3906;0.5833:0.3403;0.5417:0.2934;0.5:0.25;0.4583:0.2101;0.4167:0.1736;0.375:0.1406;0.3333:0.1111;0.2917:0.0851;0.25:0.0625;0.2083:0.0434;0.1667:0.0278;0.125:0.0156;0.0833:0.0069;0.0417:0.0017;0:0&lbl=0.2:0.4:y=x;0.88:0.55:y=x²)",
      "**Propriété :** une primitive de $u'e^{u}$ est $e^{u}$ ; de $u'u^{2}$ est $\\dfrac{u^{3}}{3}$.\n\n$A$ : $u=\\sin x$, $u' = \\cos x$ donc $A = [e^{\\sin x}]_0^{\\pi/2} = e-1$.\n$B$ : **Formule :** $\\sin^{2}x = \\dfrac{1-\\cos2x}{2}$, donc $B = \\dfrac12\\left[x-\\dfrac{\\sin2x}{2}\\right]_0^{\\pi} = \\dfrac\\pi2$.\n$C$ : $u=\\ln x$, $u'=\\dfrac1x$ donc $C = \\left[\\dfrac{(\\ln x)^{3}}{3}\\right]_1^{e} = \\dfrac13$.\nAire : $x\\ge x^{2}$ sur $[0,1]$ donc $\\displaystyle\\int_0^1(x-x^{2})dx = \\dfrac12-\\dfrac13 = \\dfrac16$ unité d'aire.",
      4
     ],
@@ -1269,7 +1269,7 @@
     ],
     [
      "**Exercice 5 — Recette.** On considère la fonction $R(x) = 10xe^{-0{,}2x}$ pour $x\\ge0$ (recette en milliers de DT, $x$ en dizaines d'euros de publicité).\n1. Calculer la limite de $R$ en $+\\infty$.\n2. Calculer $R'(x)$ et dresser le tableau de variation.\n3. Pour quelle valeur de $x$ la recette est-elle maximale ? La calculer.",
-     "**1.** **Croissances comparées :** $xe^{-0{,}2x}\\to0$, donc $\\displaystyle\\lim_{x\\to+\\infty}R(x) = 0$ : une dépense excessive est inefficace.\n\n**2.** **Formule du produit :** $R'(x) = 10e^{-0{,}2x} - 2xe^{-0{,}2x} = 10(1-0{,}2x)e^{-0{,}2x}$, du signe de $1-0{,}2x$ : $R$ croît sur $[0,5]$ puis décroît sur $[5,+\\infty[$.\n\n**3.** Maximum en $x=5$ : $R(5) = 50e^{-1}\\approx18{,}39$ milliers de DT.",
+     "![La recette R(x)](fig:plane?x=0:30&y=0:20&fx=10*x*exp[-0.2*x]&pts=M:5:18.394)\n\n**1.** **Croissances comparées :** $xe^{-0{,}2x}\\to0$, donc $\\displaystyle\\lim_{x\\to+\\infty}R(x) = 0$ : une dépense excessive est inefficace.\n\n**2.** **Formule du produit :** $R'(x) = 10e^{-0{,}2x} - 2xe^{-0{,}2x} = 10(1-0{,}2x)e^{-0{,}2x}$, du signe de $1-0{,}2x$ : $R$ croît sur $[0,5]$ puis décroît sur $[5,+\\infty[$.\n\n**3.** Maximum en $x=5$ : $R(5) = 50e^{-1}\\approx18{,}39$ milliers de DT.",
      4
     ],
     [
@@ -1602,7 +1602,7 @@
     ],
     [
      "**Exercice 4 — Théorème des valeurs intermédiaires.** Soit $f(x) = x^{3}+x-1$ sur $\\mathbb{R}$.\n1. Étudier le sens de variation de $f$ et ses limites en $\\pm\\infty$.\n2. Montrer que $f(x) = 0$ admet une unique solution $\\alpha$ et que $0<\\alpha<1$.\n3. Donner un encadrement de $\\alpha$ d'amplitude $0{,}01$.",
-     "**1.** $f'(x) = 3x^{2}+1>0$ : $f$ est strictement croissante ; $\\lim_{+\\infty}f = +\\infty$ et $\\lim_{-\\infty}f = -\\infty$ (terme dominant $x^{3}$).\n\n**2.** **Théorème (corollaire du TVI) :** $f$ est continue (polynôme), strictement croissante sur $\\mathbb{R}$ et change de signe, donc l'équation $f(x)=0$ a une **unique** solution $\\alpha$. Comme $f(0) = -1<0$ et $f(1) = 1>0$, on a $0<\\alpha<1$.\n\n**3.** Par balayage : $f(0{,}6) = -0{,}184<0$ et $f(0{,}7) = 0{,}043>0$ donc $\\alpha\\in]0{,}6;0{,}7[$. Puis $f(0{,}68)\\approx-0{,}0056<0$ et $f(0{,}69)\\approx0{,}0185>0$ : $0{,}68<\\alpha<0{,}69$.",
+     "![La courbe de f et son zéro α](fig:plane?x=-1.5:1.5&y=-3.5:2.5&fx=x^3+x-1&pts=α:0.6823:0)\n\n**1.** $f'(x) = 3x^{2}+1>0$ : $f$ est strictement croissante ; $\\lim_{+\\infty}f = +\\infty$ et $\\lim_{-\\infty}f = -\\infty$ (terme dominant $x^{3}$).\n\n**2.** **Théorème (corollaire du TVI) :** $f$ est continue (polynôme), strictement croissante sur $\\mathbb{R}$ et change de signe, donc l'équation $f(x)=0$ a une **unique** solution $\\alpha$. Comme $f(0) = -1<0$ et $f(1) = 1>0$, on a $0<\\alpha<1$.\n\n**3.** Par balayage : $f(0{,}6) = -0{,}184<0$ et $f(0{,}7) = 0{,}043>0$ donc $\\alpha\\in]0{,}6;0{,}7[$. Puis $f(0{,}68)\\approx-0{,}0056<0$ et $f(0{,}69)\\approx0{,}0185>0$ : $0{,}68<\\alpha<0{,}69$.",
      5
     ]
    ]
@@ -1630,12 +1630,12 @@
     ],
     [
      "**Exercice 4 — Équation trigonométrique.** Soit $f(x) = x-\\cos x$ sur $\\left[0,\\dfrac\\pi2\\right]$. Montrer que l'équation $f(x) = 0$ admet une unique solution $\\alpha$ et donner un encadrement d'amplitude $0{,}05$.",
-     "$f'(x) = 1+\\sin x\\ge0$, nulle seulement en des points isolés (ici jamais sur $\\left[0,\\frac\\pi2\\right]$ car $\\sin x\\ge0$, donc $f'\\ge1>0$) : $f$ est strictement croissante et continue. $f(0) = -1<0$ et $f\\left(\\dfrac\\pi2\\right) = \\dfrac\\pi2>0$.\n\n**Théorème (corollaire du TVI) :** il existe une unique solution $\\alpha\\in\\left]0,\\dfrac\\pi2\\right[$. Par balayage : $f(0{,}7)\\approx-0{,}065<0$ et $f(0{,}75)\\approx0{,}018>0$, donc $0{,}70<\\alpha<0{,}75$.",
+     "![Les courbes y = x et y = cos x](fig:plane?x=0:1.6&y=0:1.7&eq=1&fx=x;cos[x]&pts=α:0.7391:0.7391)\n\n$f'(x) = 1+\\sin x\\ge0$, nulle seulement en des points isolés (ici jamais sur $\\left[0,\\frac\\pi2\\right]$ car $\\sin x\\ge0$, donc $f'\\ge1>0$) : $f$ est strictement croissante et continue. $f(0) = -1<0$ et $f\\left(\\dfrac\\pi2\\right) = \\dfrac\\pi2>0$.\n\n**Théorème (corollaire du TVI) :** il existe une unique solution $\\alpha\\in\\left]0,\\dfrac\\pi2\\right[$. Par balayage : $f(0{,}7)\\approx-0{,}065<0$ et $f(0{,}75)\\approx0{,}018>0$, donc $0{,}70<\\alpha<0{,}75$.",
      3
     ],
     [
      "**Exercice 5 — Étude d'une fonction à radical.** Soit $f(x) = x+\\sqrt{x^{2}+1}$ sur $\\mathbb{R}$.\n1. Calculer les limites de $f$ en $+\\infty$ et en $-\\infty$ (en $-\\infty$, utiliser la quantité conjuguée).\n2. Montrer que $f$ est strictement croissante.\n3. Montrer que $f(x)>0$ pour tout $x$ et résoudre $f(x) = 2$.",
-     "**1.** En $+\\infty$ : $f\\to+\\infty$ (somme de deux termes qui tendent vers $+\\infty$). En $-\\infty$ : **propriété de la quantité conjuguée** $x+\\sqrt{x^{2}+1} = \\dfrac{1}{\\sqrt{x^{2}+1}-x}\\to0^{+}$ : asymptote $y=0$.\n\n**2.** $f'(x) = 1+\\dfrac{x}{\\sqrt{x^{2}+1}}$. Comme $\\lvert x\\rvert<\\sqrt{x^{2}+1}$, on a $\\dfrac{x}{\\sqrt{x^{2}+1}}>-1$ donc $f'(x)>0$ : $f$ est strictement croissante.\n\n**3.** D'après l'expression $\\dfrac{1}{\\sqrt{x^{2}+1}-x}$ (dénominateur positif), $f>0$. Résolution : $\\sqrt{x^{2}+1} = 2-x$ impose $x\\le2$ ; en élevant au carré $x^{2}+1 = 4-4x+x^{2}$ donc $x = \\dfrac34$ ; vérification : $0{,}75+1{,}25 = 2$ ✓.",
+     "![La courbe de f et ses asymptotes](fig:plane?x=-5:5&y=-1:10&fx=x+sqrt[x^2+1]&asym=h:0,s:2:0)\n\n**1.** En $+\\infty$ : $f\\to+\\infty$ (somme de deux termes qui tendent vers $+\\infty$). En $-\\infty$ : **propriété de la quantité conjuguée** $x+\\sqrt{x^{2}+1} = \\dfrac{1}{\\sqrt{x^{2}+1}-x}\\to0^{+}$ : asymptote $y=0$.\n\n**2.** $f'(x) = 1+\\dfrac{x}{\\sqrt{x^{2}+1}}$. Comme $\\lvert x\\rvert<\\sqrt{x^{2}+1}$, on a $\\dfrac{x}{\\sqrt{x^{2}+1}}>-1$ donc $f'(x)>0$ : $f$ est strictement croissante.\n\n**3.** D'après l'expression $\\dfrac{1}{\\sqrt{x^{2}+1}-x}$ (dénominateur positif), $f>0$. Résolution : $\\sqrt{x^{2}+1} = 2-x$ impose $x\\le2$ ; en élevant au carré $x^{2}+1 = 4-4x+x^{2}$ donc $x = \\dfrac34$ ; vérification : $0{,}75+1{,}25 = 2$ ✓.",
      4
     ],
     [
@@ -1803,12 +1803,12 @@
     ],
     [
      "**Exercice 2 — Tangente.** Soit $f(x) = x^{3}-2x+1$. Déterminer les points de la courbe où la tangente est parallèle à la droite $y = x+5$ et écrire l'équation de chacune de ces tangentes.",
-     "**Propriété :** deux droites sont parallèles si elles ont la même pente. La tangente en $a$ a pour pente $f'(a) = 3a^{2}-2$ ; on veut $3a^{2}-2 = 1$, donc $a^{2}=1$ et $a=\\pm1$.\n\nEn $a=1$ : $f(1) = 0$, tangente $y = 1\\cdot(x-1)+0 = x-1$.\nEn $a=-1$ : $f(-1) = -1+2+1 = 2$, tangente $y = 1\\cdot(x+1)+2 = x+3$.\n\nLes deux tangentes ont bien pour pente $1$ comme la droite donnée.",
+     "![La courbe et les deux tangentes](fig:plane?x=-2.3:2.3&y=-4:5&fx=x^3-2*x+1&line=1:-1,1:3&pts=A:1:0,B:-1:2)\n\n**Propriété :** deux droites sont parallèles si elles ont la même pente. La tangente en $a$ a pour pente $f'(a) = 3a^{2}-2$ ; on veut $3a^{2}-2 = 1$, donc $a^{2}=1$ et $a=\\pm1$.\n\nEn $a=1$ : $f(1) = 0$, tangente $y = 1\\cdot(x-1)+0 = x-1$.\nEn $a=-1$ : $f(-1) = -1+2+1 = 2$, tangente $y = 1\\cdot(x+1)+2 = x+3$.\n\nLes deux tangentes ont bien pour pente $1$ comme la droite donnée.",
      3
     ],
     [
      "**Exercice 3 — Monotonie.** Étudier les variations de $f(x) = \\dfrac{x}{x^{2}+1}$ sur $\\mathbb{R}$, déterminer ses extrema et sa limite en $\\pm\\infty$. Montrer que $-\\dfrac12\\le f(x)\\le\\dfrac12$.",
-     "**Formule du quotient :** $f'(x) = \\dfrac{(x^{2}+1)-x\\cdot2x}{(x^{2}+1)^{2}} = \\dfrac{1-x^{2}}{(x^{2}+1)^{2}}$, du signe de $1-x^{2}$ : $f$ décroît sur $]-\\infty,-1]$, croît sur $[-1,1]$, décroît sur $[1,+\\infty[$.\n\nExtrema : $f(-1) = -\\dfrac12$ (minimum) et $f(1) = \\dfrac12$ (maximum). En $\\pm\\infty$ : $f(x)\\sim\\dfrac1x\\to0$.\n\nComme les extrema globaux sont $-\\dfrac12$ et $\\dfrac12$ et que $f\\to0$ aux infinis, on a $-\\dfrac12\\le f(x)\\le\\dfrac12$ pour tout $x$.",
+     "![La courbe de f](fig:plane?x=-5:5&y=-0.8:0.8&fx=x/[x^2+1]&asym=h:0&pts=m:-1:-0.5,M:1:0.5)\n\n**Formule du quotient :** $f'(x) = \\dfrac{(x^{2}+1)-x\\cdot2x}{(x^{2}+1)^{2}} = \\dfrac{1-x^{2}}{(x^{2}+1)^{2}}$, du signe de $1-x^{2}$ : $f$ décroît sur $]-\\infty,-1]$, croît sur $[-1,1]$, décroît sur $[1,+\\infty[$.\n\nExtrema : $f(-1) = -\\dfrac12$ (minimum) et $f(1) = \\dfrac12$ (maximum). En $\\pm\\infty$ : $f(x)\\sim\\dfrac1x\\to0$.\n\nComme les extrema globaux sont $-\\dfrac12$ et $\\dfrac12$ et que $f\\to0$ aux infinis, on a $-\\dfrac12\\le f(x)\\le\\dfrac12$ pour tout $x$.",
      3
     ],
     [
@@ -1823,7 +1823,7 @@
     ],
     [
      "**Exercice 6 — Fonction composée.** Soit $f(x) = \\sqrt{x^{2}+2x+5}$.\n1. Justifier que $f$ est définie et dérivable sur $\\mathbb{R}$.\n2. Calculer $f'(x)$ et dresser le tableau de variation.\n3. Montrer que la droite $y = x+1$ est asymptote oblique en $+\\infty$.",
-     "**1.** $x^{2}+2x+5 = (x+1)^{2}+4\\ge4>0$ : le radicande est strictement positif, donc $f$ est définie et dérivable sur $\\mathbb{R}$ (composée de fonctions dérivables).\n\n**2.** **Formule (dérivée d'une composée) :** $f'(x) = \\dfrac{2x+2}{2\\sqrt{x^{2}+2x+5}} = \\dfrac{x+1}{\\sqrt{x^{2}+2x+5}}$, du signe de $x+1$ : $f$ décroît sur $]-\\infty,-1]$ puis croît ; minimum $f(-1) = 2$ ; $\\lim_{\\pm\\infty}f = +\\infty$.\n\n**3.** $f(x)-(x+1) = \\dfrac{x^{2}+2x+5-(x+1)^{2}}{f(x)+x+1} = \\dfrac{4}{f(x)+x+1}\\to0$ (le dénominateur tend vers $+\\infty$) : asymptote oblique $y=x+1$.",
+     "![La courbe de f et son asymptote oblique](fig:plane?x=-5:4&y=0:6.5&fx=sqrt[x^2+2*x+5]&asym=s:1:1&pts=m:-1:2)\n\n**1.** $x^{2}+2x+5 = (x+1)^{2}+4\\ge4>0$ : le radicande est strictement positif, donc $f$ est définie et dérivable sur $\\mathbb{R}$ (composée de fonctions dérivables).\n\n**2.** **Formule (dérivée d'une composée) :** $f'(x) = \\dfrac{2x+2}{2\\sqrt{x^{2}+2x+5}} = \\dfrac{x+1}{\\sqrt{x^{2}+2x+5}}$, du signe de $x+1$ : $f$ décroît sur $]-\\infty,-1]$ puis croît ; minimum $f(-1) = 2$ ; $\\lim_{\\pm\\infty}f = +\\infty$.\n\n**3.** $f(x)-(x+1) = \\dfrac{x^{2}+2x+5-(x+1)^{2}}{f(x)+x+1} = \\dfrac{4}{f(x)+x+1}\\to0$ (le dénominateur tend vers $+\\infty$) : asymptote oblique $y=x+1$.",
      4
     ]
    ]
@@ -1957,7 +1957,7 @@
      5
     ],
     [
-     "**Exercice 2 — La canette.** Une canette cylindrique de rayon $r$ et de hauteur $h$ (en cm) doit contenir $330\\ \\text{cm}^{3}$. On veut minimiser la surface de métal $S = 2\\pi r^{2}+2\\pi rh$.\n1. Exprimer $h$ puis $S$ en fonction de $r$.\n2. Étudier les variations de $S$ sur $]0,+\\infty[$.\n3. Déterminer $r$ et $h$ optimaux (à $0{,}01$ cm près) puis la surface minimale.",
+     "**Exercice 2 — La canette.** Une canette cylindrique de rayon $r$ et de hauteur $h$ (en cm) doit contenir $330\\ \\text{cm}^{3}$. On veut minimiser la surface de métal $S = 2\\pi r^{2}+2\\pi rh$.\n\n![La canette cylindrique](fig:solid?k=cylinder&r=r&h=h)\n\n1. Exprimer $h$ puis $S$ en fonction de $r$.\n2. Étudier les variations de $S$ sur $]0,+\\infty[$.\n3. Déterminer $r$ et $h$ optimaux (à $0{,}01$ cm près) puis la surface minimale.",
      "**1.** $\\pi r^{2}h = 330$ donc $h = \\dfrac{330}{\\pi r^{2}}$ et $S(r) = 2\\pi r^{2}+\\dfrac{660}{r}$.\n\n**2.** **Formule :** $S'(r) = 4\\pi r-\\dfrac{660}{r^{2}} = \\dfrac{4\\pi r^{3}-660}{r^{2}}$, du signe de $4\\pi r^{3}-660$ : $S$ décroît puis croît ; $S'=0\\iff r^{3} = \\dfrac{165}{\\pi}$.\n\n**3.** $r = \\left(\\dfrac{165}{\\pi}\\right)^{1/3}\\approx3{,}74$ cm et $h = \\dfrac{330}{\\pi r^{2}}\\approx7{,}49$ cm, soit $h = 2r$ (**théorème** de la canette optimale). $S_{min}\\approx2\\pi\\cdot14{,}03+\\dfrac{660}{3{,}745}\\approx264{,}4\\ \\text{cm}^{2}$.",
      5
     ],
@@ -2141,7 +2141,7 @@
     ],
     [
      "**Exercice 2 — Deux contrats de salaire.** L'entreprise A propose $1200$ DT la première année puis $+60$ DT chaque année. L'entreprise B propose $1100$ DT puis $+4\\,\\%$ par an.\n1. Quel type de suite décrit chaque salaire ? Exprimer le salaire de l'année $n$ (l'année $0$ est la première).\n2. Comparer les salaires de la $10^{e}$ année ($n=9$) et le total perçu en $10$ ans.\n3. À partir de quelle année B dépasse-t-elle A ?",
-     "**1.** **Propriété :** A est **arithmétique** : $a_n = 1200+60n$ ; B est **géométrique** de raison $1{,}04$ : $b_n = 1100\\times1{,}04^{n}$.\n\n**2.** $a_9 = 1740$ et $b_9 = 1100\\times1{,}04^{9}\\approx1565{,}64$. **Formules :** total A $=10\\times\\dfrac{1200+1740}{2} = 14\\,700$ ; total B $=1100\\times\\dfrac{1{,}04^{10}-1}{0{,}04}\\approx13\\,206{,}72$. A est plus avantageux sur $10$ ans.\n\n**3.** $b_{19}\\approx2317{,}5<a_{19} = 2340$ et $b_{20}\\approx2410{,}2>a_{20} = 2400$ : l'exponentielle finit par l'emporter, à partir de $n = 20$ (la $21^{e}$ année).",
+     "![Les deux salaires selon l'année](fig:plane?x=0:25&y=1000:2800&fx=1200+60*x;1100*1.04^x&lbl=7:1800:A;7:1330:B&axes=n,DT)\n\n**1.** **Propriété :** A est **arithmétique** : $a_n = 1200+60n$ ; B est **géométrique** de raison $1{,}04$ : $b_n = 1100\\times1{,}04^{n}$.\n\n**2.** $a_9 = 1740$ et $b_9 = 1100\\times1{,}04^{9}\\approx1565{,}64$. **Formules :** total A $=10\\times\\dfrac{1200+1740}{2} = 14\\,700$ ; total B $=1100\\times\\dfrac{1{,}04^{10}-1}{0{,}04}\\approx13\\,206{,}72$. A est plus avantageux sur $10$ ans.\n\n**3.** $b_{19}\\approx2317{,}5<a_{19} = 2340$ et $b_{20}\\approx2410{,}2>a_{20} = 2400$ : l'exponentielle finit par l'emporter, à partir de $n = 20$ (la $21^{e}$ année).",
      5
     ],
     [
@@ -2174,7 +2174,7 @@
     ],
     [
      "**Exercice 3 — Dérivée et tangente.** Soit $f(x) = x^{2}-6x+5$. Étudier ses variations, trouver ses racines et écrire l'équation de la tangente au point d'abscisse $4$.",
-     "**Propriété :** $f'(x) = 2x-6$, du signe de $x-3$ : $f$ décroît sur $]-\\infty,3]$ puis croît ; minimum $f(3) = -4$. Racines : $(x-1)(x-5) = 0$, soit $1$ et $5$.\n\n**Propriété (tangente) :** en $a=4$, $f(4) = 16-24+5 = -3$ et $f'(4) = 8-6 = 2$, donc $y = f'(4)(x-4)+f(4) = 2(x-4)-3 = 2x-11$. La tangente est croissante car le point $4$ est situé à droite du sommet $x=3$.",
+     "![La parabole et sa tangente en 4](fig:plane?x=-1:7&y=-5:8&fx=x^2-6*x+5&line=2:-11&pts=T:4:-3,m:3:-4)\n\n**Propriété :** $f'(x) = 2x-6$, du signe de $x-3$ : $f$ décroît sur $]-\\infty,3]$ puis croît ; minimum $f(3) = -4$. Racines : $(x-1)(x-5) = 0$, soit $1$ et $5$.\n\n**Propriété (tangente) :** en $a=4$, $f(4) = 16-24+5 = -3$ et $f'(4) = 8-6 = 2$, donc $y = f'(4)(x-4)+f(4) = 2(x-4)-3 = 2x-11$. La tangente est croissante car le point $4$ est situé à droite du sommet $x=3$.",
      3
     ],
     [
@@ -2357,7 +2357,7 @@
     ],
     [
      "**Exercice 3 — Trigonométrie.** Résoudre dans l'intervalle $[0,2\\pi]$ les équations : a) $\\sin x = \\dfrac{\\sqrt3}{2}$ ; b) $2\\cos x-1 = 0$. Placer les solutions sur le cercle trigonométrique.",
-     "**Propriété :** $\\sin x = \\sin a\\iff x = a$ ou $x=\\pi-a$ ; $\\cos x = \\cos a\\iff x=\\pm a$ (modulo $2\\pi$).\n\na) $\\dfrac{\\sqrt3}2 = \\sin\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = \\dfrac{2\\pi}{3}$.\nb) $\\cos x = \\dfrac12 = \\cos\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = -\\dfrac\\pi3+2\\pi = \\dfrac{5\\pi}{3}$.",
+     "![Les solutions sur le cercle trigonométrique](fig:plane?x=-1.5:1.5&y=-1.3:1.3&eq=1&circle=0:0:1&pts=π/3:0.5:0.866,2π/3:-0.5:0.866,5π/3:0.5:-0.866&seg=O-π/3,O-2π/3,O-5π/3)\n\n**Propriété :** $\\sin x = \\sin a\\iff x = a$ ou $x=\\pi-a$ ; $\\cos x = \\cos a\\iff x=\\pm a$ (modulo $2\\pi$).\n\na) $\\dfrac{\\sqrt3}2 = \\sin\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = \\dfrac{2\\pi}{3}$.\nb) $\\cos x = \\dfrac12 = \\cos\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = -\\dfrac\\pi3+2\\pi = \\dfrac{5\\pi}{3}$.",
      3
     ],
     [
@@ -2690,7 +2690,7 @@
     ],
     [
      "**Exercice 2 — Équation bicarrée et inéquation.** 1. Résoudre $x^{4}-13x^{2}+36 = 0$.\n2. En déduire la factorisation de $x^{4}-13x^{2}+36$.\n3. Résoudre $x^{4}-13x^{2}+36<0$.",
-     "**1.** On pose $X = x^{2}\\ge0$ : $X^{2}-13X+36 = 0$, $\\Delta = 169-144 = 25$, $X = \\dfrac{13\\pm5}{2}$ donc $X=4$ ou $X=9$. Alors $x\\in\\{-3,-2,2,3\\}$.\n\n**2.** **Propriété :** si les racines sont $x_i$, le polynôme s'écrit $\\prod(x-x_i)$ : $(x+3)(x+2)(x-2)(x-3)$.\n\n**3.** Avec $X = x^{2}$, $X^{2}-13X+36<0\\iff4<X<9$ (**théorème du signe** entre les racines), soit $4<x^{2}<9$, d'où $x\\in]-3,-2[\\cup]2,3[$.",
+     "![La courbe de x⁴ − 13x² + 36](fig:plane?x=-4:4&y=-10:45&fx=x^4-13*x^2+36&pts=A:-3:0,B:-2:0,C:2:0,D:3:0)\n\n**1.** On pose $X = x^{2}\\ge0$ : $X^{2}-13X+36 = 0$, $\\Delta = 169-144 = 25$, $X = \\dfrac{13\\pm5}{2}$ donc $X=4$ ou $X=9$. Alors $x\\in\\{-3,-2,2,3\\}$.\n\n**2.** **Propriété :** si les racines sont $x_i$, le polynôme s'écrit $\\prod(x-x_i)$ : $(x+3)(x+2)(x-2)(x-3)$.\n\n**3.** Avec $X = x^{2}$, $X^{2}-13X+36<0\\iff4<X<9$ (**théorème du signe** entre les racines), soit $4<x^{2}<9$, d'où $x\\in]-3,-2[\\cup]2,3[$.",
      5
     ],
     [
@@ -3104,7 +3104,7 @@
     ],
     [
      "**Exercice 6 — Coût de stockage.** Un service cloud facture $3$ DT de frais fixes plus $0{,}25$ DT par Go stocké. Écrire la fonction coût, déterminer combien de Go on peut stocker avec un budget de $20$ DT, et donner puis interpréter son taux de variation.",
-     "**Propriété :** coût $f(x) = 0{,}25x+3$ ; $f(x)\\le20\\iff0{,}25x\\le17\\iff x\\le68$ Go.\n\nLe **taux de variation** est $0{,}25$ DT par Go ; la droite part de $(0,3)$ et passe par $(68,20)$.\n\n*Contrôle :* $0{,}25\\times68+3 = 17+3 = 20$ ✓. **Interprétation :** chaque Go supplémentaire coûte $0{,}25$ DT, quel que soit le volume : c'est ce qui rend la fonction **affine**.",
+     "![La fonction coût](fig:plane?x=0:80&y=0:25&fx=0.25*x+3&pts=A:0:3,B:68:20,T:68:0&dash=B-T&axes=Go,DT)\n\n**Propriété :** coût $f(x) = 0{,}25x+3$ ; $f(x)\\le20\\iff0{,}25x\\le17\\iff x\\le68$ Go.\n\nLe **taux de variation** est $0{,}25$ DT par Go ; la droite part de $(0,3)$ et passe par $(68,20)$.\n\n*Contrôle :* $0{,}25\\times68+3 = 17+3 = 20$ ✓. **Interprétation :** chaque Go supplémentaire coûte $0{,}25$ DT, quel que soit le volume : c'est ce qui rend la fonction **affine**.",
      4
     ]
    ]
