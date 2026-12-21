@@ -48,7 +48,6 @@ const examYear = (code: string) => code === 'b9' || code === 's4'
         </li>
       </ul>
     </div>
-    <RouterLink to="/courses" class="mt-6 inline-block text-sm font-semibold text-brand-700 underline">{{ t('home.primary') }}</RouterLink>
   </section>
 
   <section id="features" class="scroll-mt-28">
