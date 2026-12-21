@@ -621,10 +621,10 @@
       [
        "indépendants",
        "incompatibles",
-       "dépendants, car $P(A\\\\cap B)\\\\ne0$"
+       "dépendants, car $P(A\\cap B)\\ne0$"
       ],
       0,
-      "**Théorème / Règle :** $A$ et $B$ indépendants $\\iff P(A\\cap B) = P(A)\\times P(B)$.\n\n**Solution :** $0{,}5\\times0{,}4 = 0{,}2 = P(A\\cap B)$.\n\n**Pourquoi les autres choix sont faux :**\n- incompatibles : incompatibles signifierait $P(A\\cap B)=0$\n- dépendants, car $P(A\\\\cap B)\\\\ne0$ : ce n'est pas le critère : on compare $P(A\\cap B)$ au **produit** $P(A)P(B) = 0{,}2$"
+      "**Théorème / Règle :** $A$ et $B$ indépendants $\\iff P(A\\cap B) = P(A)\\times P(B)$.\n\n**Solution :** $0{,}5\\times0{,}4 = 0{,}2 = P(A\\cap B)$.\n\n**Pourquoi les autres choix sont faux :**\n- incompatibles : incompatibles signifierait $P(A\\cap B)=0$\n- dépendants, car $P(A\\cap B)\\ne0$ : ce n'est pas le critère : on compare $P(A\\cap B)$ au **produit** $P(A)P(B) = 0{,}2$"
      ]
     ]
    ],
@@ -726,6 +726,738 @@
     [
      "**Exercice 6 — Contrôle qualité.** Une usine a deux machines : $M_1$ produit $60\\,\\%$ des pièces avec $2\\,\\%$ de défectueuses, $M_2$ produit $40\\,\\%$ avec $5\\,\\%$ de défectueuses.\n1. Calculer la probabilité qu'une pièce tirée au hasard soit défectueuse.\n2. Sachant qu'une pièce est défectueuse, quelle est la probabilité qu'elle vienne de $M_2$ ?\n3. On prélève $3$ pièces indépendamment. Quelle est la probabilité qu'exactement une soit défectueuse ?",
      "**1.** **Formule des probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "experimental",
+  "g": "fr",
+  "t": "Bac Sciences expérimentales : analyse, suites et modèles exponentiels",
+  "d": "Révision du bac sciences expérimentales : logarithme, exponentielle, équations différentielles y' = ky (croissance, désintégration, refroidissement), intégrales, suites et probabilités ; série pilote et bac blanc corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : logarithme, exponentielle et modèles de croissance",
+    "## 🎯 Pourquoi ces fonctions comptent en sciences\nDésintégration radioactive, croissance de bactéries, refroidissement, charge d'un condensateur : **tout phénomène où la vitesse de variation est proportionnelle à la quantité** obéit à $y' = ky$.\n\n## 1) Les formules de base\n- $\\ln(ab) = \\ln a + \\ln b$ ; $\\ln a^{n} = n\\ln a$ ; $\\ln x = y \\iff x = e^{y}$.\n- $(\\ln u)' = \\dfrac{u'}{u}$ ; $(e^{u})' = u'e^{u}$ ; $\\ln$ et $\\exp$ sont strictement croissantes.\n- $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x} = 0$ ; $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{e^{x}}{x} = +\\infty$ ; $\\displaystyle\\lim_{x\\to0^{+}}x\\ln x = 0$.\n\n## 2) Le modèle exponentiel\n> **Théorème :** l'équation différentielle $y' = ky$ a pour solutions $y(t) = Ce^{kt}$ ; avec $y(0) = y_0$, $y(t) = y_0e^{kt}$.\n> $k>0$ : croissance ; $k<0$ : décroissance. Le **temps de doublement** (ou la demi-vie) vaut $\\dfrac{\\ln2}{\\lvert k\\rvert}$.\n\n## 3) Valeur moyenne\n> **Définition :** la valeur moyenne de $f$ sur $[a,b]$ est $\\dfrac{1}{b-a}\\displaystyle\\int_a^{b}f(x)\\,dx$.\n\n⚠️ **Piège :** $\\ln(a+b) \\ne \\ln a + \\ln b$ et $e^{a+b} = e^{a}e^{b}$ (jamais $e^{a}+e^{b}$).",
+    [
+     [
+      "Une population de bactéries double toutes les $3$ heures. Le coefficient $k$ de $N(t) = N_0e^{kt}$ est :",
+      [
+       "$k = \\dfrac{\\ln 2}{3}\\approx0{,}231$",
+       "$k = \\dfrac{2}{3}$",
+       "$k = 3\\ln2$"
+      ],
+      0,
+      "**Théorème / Règle :** $N(t+3) = 2N(t) \\iff e^{3k} = 2$ (propriété de la fonction exponentielle).\n\n**Solution :** $e^{3k} = 2 \\Rightarrow 3k = \\ln2 \\Rightarrow k = \\dfrac{\\ln2}{3}$.\n\n**Pourquoi les autres choix sont faux :**\n- $k = \\dfrac{2}{3}$ : on a confondu le facteur $2$ avec l'exposant : il faut $e^{3k} = 2$, donc $3k = \\ln2$\n- $k = 3\\ln2$ : on a multiplié au lieu de diviser : $e^{3k}=2 \\Rightarrow k = \\dfrac{\\ln2}{3}$"
+     ],
+     [
+      "La valeur moyenne de $f(x) = e^{-x}$ sur $[0,2]$ est :",
+      [
+       "$\\dfrac{1-e^{-2}}{2}\\approx0{,}432$",
+       "$1 - e^{-2}\\approx0{,}865$",
+       "$\\dfrac{e^{-2}}{2}\\approx0{,}068$"
+      ],
+      0,
+      "**Théorème / Règle :** Valeur moyenne $= \\dfrac{1}{b-a}\\displaystyle\\int_a^bf(x)\\,dx$.\n\n**Solution :** $\\displaystyle\\int_0^2e^{-x}dx = [-e^{-x}]_0^2 = 1 - e^{-2}$, puis on divise par $2$.\n\n**Pourquoi les autres choix sont faux :**\n- $1 - e^{-2}\\approx0{,}865$ : on a oublié de diviser par la longueur $b-a = 2$ de l'intervalle\n- $\\dfrac{e^{-2}}{2}\\approx0{,}068$ : on a utilisé $e^{-2}$ (valeur en $2$) au lieu de l'intégrale $\\displaystyle\\int_0^2e^{-x}dx = 1-e^{-2}$"
+     ],
+     [
+      "La dérivée de $f(x) = \\dfrac{\\ln x}{x}$ sur $]0,+\\infty[$ est :",
+      [
+       "$\\dfrac{1-\\ln x}{x^{2}}$",
+       "$\\dfrac{1}{x^{2}}$",
+       "$\\dfrac{\\ln x - 1}{x^{2}}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule (dérivée d'un quotient) :** $\\left(\\dfrac uv\\right)' = \\dfrac{u'v - uv'}{v^{2}}$.\n\n**Solution :** $\\dfrac{\\frac1x\\cdot x - \\ln x\\cdot 1}{x^{2}} = \\dfrac{1-\\ln x}{x^{2}}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{1}{x^{2}}$ : on a dérivé le numérateur ($\\tfrac1x$) mais oublié le terme $-\\ln x$ de la règle du quotient\n- $\\dfrac{\\ln x - 1}{x^{2}}$ : erreur de signe : le numérateur de $\\left(\\tfrac uv\\right)'$ est $u'v - uv'$"
+     ]
+    ]
+   ],
+   [
+    "Méthode : étudier une fonction et utiliser le théorème des valeurs intermédiaires",
+    "## 🧭 La démarche en 6 gestes\n1. Domaine et **limites** aux bornes (en précisant les asymptotes).\n2. **Dérivée** puis signe (factoriser pour lire le signe).\n3. **Tableau de variation** complet.\n4. Équation de la **tangente** en $a$ : $y = f'(a)(x-a) + f(a)$.\n5. **Solutions de $f(x) = k$** : théorème des valeurs intermédiaires.\n6. Tracé : asymptotes, tangente, quelques points.\n\n> **Théorème des valeurs intermédiaires :** si $f$ est continue et strictement monotone sur $[a,b]$, pour tout $k$ compris entre $f(a)$ et $f(b)$ l'équation $f(x) = k$ a **une unique solution** dans $[a,b]$.\n\n## 🔍 Positions relatives\nPour comparer deux courbes, étudier le **signe de la différence** $f(x) - g(x)$.\n\n⚠️ **Piège :** conclure sur l'unicité sans citer **la stricte monotonie** est considéré comme incomplet.",
+    [
+     [
+      "$f(x) = xe^{x}$. $f'(x)$ est égale à :",
+      [
+       "$(x+1)e^{x}$",
+       "$e^{x}$",
+       "$xe^{x}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule (dérivée d'un produit) :** $(uv)' = u'v + uv'$.\n\n**Solution :** $1\\cdot e^{x} + x\\cdot e^{x} = (1+x)e^{x}$.\n\n**Pourquoi les autres choix sont faux :**\n- $e^{x}$ : on a dérivé $x$ en $1$ en oubliant que $e^{x}$ se dérive aussi : règle $(uv)' = u'v + uv'$\n- $xe^{x}$ : on a pris la dérivée de $e^{x}$ seule en ignorant le facteur $x$"
+     ],
+     [
+      "$f$ est continue et strictement décroissante sur $[0,1]$ avec $f(0) = 3$ et $f(1) = -1$. L'équation $f(x) = 0$ :",
+      [
+       "a une solution unique dans $]0,1[$",
+       "n'a pas de solution",
+       "a au moins deux solutions"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème des valeurs intermédiaires** (version stricte monotonie).\n\n**Solution :** $f(1)<0<f(0)$, $f$ continue et strictement monotone : une et une seule solution.\n\n**Pourquoi les autres choix sont faux :**\n- n'a pas de solution : $0$ est entre $f(1) = -1$ et $f(0) = 3$ : le TVI garantit une solution\n- a au moins deux solutions : la stricte monotonie exclut deux solutions"
+     ],
+     [
+      "L'équation de la tangente à la courbe de $f(x) = \\ln x$ au point d'abscisse $1$ est :",
+      [
+       "$y = x - 1$",
+       "$y = x$",
+       "$y = 1$"
+      ],
+      0,
+      "**Théorème / Règle :** Tangente en $a$ : $y = f'(a)(x-a) + f(a)$.\n\n**Solution :** $f(1) = 0$ et $f'(x) = \\dfrac1x$ donc $f'(1) = 1$ : $y = (x-1) + 0$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = x$ : la tangente passe par le point $(1, \\ln1) = (1,0)$, pas par l'origine\n- $y = 1$ : la pente est $f'(1) = 1$, pas $0$"
+     ]
+    ]
+   ],
+   [
+    "Intégrales, suites et probabilités : les outils du bac sciences",
+    "## ∫ Primitives et aires\n- $\\displaystyle\\int_a^{b}f = F(b) - F(a)$ où $F$ est une primitive de $f$.\n- Aire sous la courbe, $f\\ge0$ : $\\displaystyle\\int_a^{b}f(x)\\,dx$ (en unités d'aire).\n- **Intégration par parties :** $\\displaystyle\\int_a^{b}u v' = [uv]_a^{b} - \\int_a^{b}u'v$.\n\n## 🔢 Suites arithmétiques et géométriques\n| | Terme général | Somme des $n$ premiers termes |\n|---|---|---|\n| arithmétique $u_{n+1} = u_n + r$ | $u_n = u_0 + nr$ | $n\\cdot\\dfrac{u_0+u_{n-1}}{2}$ |\n| géométrique $u_{n+1} = qu_n$ | $u_n = u_0q^{n}$ | $u_0\\dfrac{1-q^{n}}{1-q}$ ($q\\ne1$) |\n\n> **Théorème :** si $\\lvert q\\rvert<1$, $q^{n}\\to0$ ; si $q>1$, $q^{n}\\to+\\infty$.\n\n## 🎲 Probabilités\nArbre pondéré, probabilités totales, loi binomiale $\\mathcal{B}(n,p)$ : $P(X=k) = \\dbinom nk p^{k}(1-p)^{n-k}$, $E(X)=np$.\n\n⚠️ **Piège :** pour une suite $u_{n+1} = au_n + b$, **soustraire le point fixe** $\\ell = \\dfrac{b}{1-a}$ pour obtenir une suite géométrique.",
+    [
+     [
+      "$\\displaystyle\\int_0^{1}xe^{-x}dx$ vaut :",
+      [
+       "$1 - \\dfrac{2}{e}\\approx0{,}264$",
+       "$1 - \\dfrac{1}{e}\\approx0{,}632$",
+       "$\\dfrac{1}{e}\\approx0{,}368$"
+      ],
+      0,
+      "**Théorème / Règle :** **Intégration par parties** avec $u = x$ et $v' = e^{-x}$.\n\n**Solution :** $[-xe^{-x}]_0^1 + \\displaystyle\\int_0^1e^{-x}dx = -\\dfrac1e + \\left(1 - \\dfrac1e\\right) = 1 - \\dfrac2e$.\n\n**Pourquoi les autres choix sont faux :**\n- $1 - \\dfrac{1}{e}\\approx0{,}632$ : c'est $\\displaystyle\\int_0^1e^{-x}dx$ : on a oublié le facteur $x$\n- $\\dfrac{1}{e}\\approx0{,}368$ : on a évalué la fonction en $1$ au lieu d'intégrer"
+     ],
+     [
+      "Si $u_{n+1} = \\dfrac12u_n + 3$, le point fixe est $\\ell = 6$ et la suite $v_n = u_n - 6$ est :",
+      [
+       "géométrique de raison $\\dfrac12$",
+       "arithmétique de raison $-3$",
+       "géométrique de raison $6$"
+      ],
+      0,
+      "**Théorème / Règle :** $v_{n+1} = u_{n+1} - \\ell = a u_n + b - (a\\ell + b) = a(u_n - \\ell) = a v_n$.\n\n**Solution :** $u_{n+1} - 6 = \\dfrac12u_n + 3 - 6 = \\dfrac12(u_n - 6)$.\n\n**Pourquoi les autres choix sont faux :**\n- arithmétique de raison $-3$ : $v_{n+1} = \\dfrac12 v_n$ : on multiplie, on n'ajoute pas\n- géométrique de raison $6$ : $6$ est la limite, non la raison"
+     ],
+     [
+      "$X \\sim \\mathcal{B}(4 ; 0{,}5)$. $P(X = 2)$ vaut :",
+      [
+       "$\\dfrac{3}{8}$",
+       "$\\dfrac{1}{4}$",
+       "$\\dfrac{1}{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** $P(X=k) = \\dbinom nk p^{k}(1-p)^{n-k}$.\n\n**Solution :** $6\\times\\dfrac1{16} = \\dfrac{6}{16} = \\dfrac38$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{1}{4}$ : on a oublié le coefficient $\\dbinom42 = 6$\n- $\\dfrac{1}{2}$ : on a pris la probabilité d'un seul tirage"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : analyse et modèles (sciences expérimentales)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez le théorème utilisé à chaque étape.",
+   [],
+   [
+    [
+     "**Exercice 1 — Étude de $f(x) = \\dfrac{\\ln x}{x}$ sur $]0,+\\infty[$.**\n1. Calculer les limites aux bornes et interpréter graphiquement.\n2. Calculer $f'(x)$, dresser le tableau de variation.\n3. Montrer que pour tout $x>0$ : $\\ln x \\le \\dfrac{x}{e}$.\n4. Combien de solutions l'équation $f(x) = \\dfrac{1}{4}$ admet-elle ?",
+     "**1.** En $0^{+}$, $\\ln x\\to-\\infty$ et $\\dfrac1x\\to+\\infty$ donc $f\\to-\\infty$ : asymptote verticale $x=0$. En $+\\infty$ : **croissances comparées** $\\dfrac{\\ln x}{x}\\to0$ : asymptote horizontale $y=0$.\n\n**2.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{1-\\ln x}{x^{2}}$, du signe de $1-\\ln x$ : $f$ croît sur $]0,e]$, décroît sur $[e,+\\infty[$, maximum $f(e) = \\dfrac1e$.\n\n**3.** Le maximum est $\\dfrac1e$, donc $\\dfrac{\\ln x}{x}\\le\\dfrac1e$ ; en multipliant par $x>0$ : $\\ln x\\le\\dfrac xe$.\n\n**4.** $\\dfrac14<\\dfrac1e\\approx0{,}368$. Sur $]0,e]$, $f$ est continue strictement croissante de $-\\infty$ à $\\dfrac1e$ : une solution. Sur $[e,+\\infty[$, continue strictement décroissante de $\\dfrac1e$ à $0$ : une solution. Par le **théorème des valeurs intermédiaires**, il y a exactement **deux** solutions.",
+     5
+    ],
+    [
+     "**Exercice 2 — Croissance bactérienne.** Une culture contient $1000$ bactéries à l'instant $t=0$ (en heures). Le nombre $N(t)$ vérifie $N' = kN$ et la population double toutes les $3$ heures.\n1. Résoudre l'équation différentielle et déterminer $k$.\n2. Combien de bactéries y a-t-il après $10$ heures ?\n3. À partir de quel instant la culture dépasse-t-elle un million de bactéries ?",
+     "**1.** **Théorème :** les solutions de $N'=kN$ sont $N(t) = Ce^{kt}$ ; $N(0)=1000$ donne $C=1000$. Le doublement en $3$ h donne $e^{3k}=2$, donc $k = \\dfrac{\\ln2}{3}\\approx0{,}231$ h$^{-1}$ et $N(t) = 1000\\cdot2^{t/3}$.\n\n**2.** $N(10) = 1000\\cdot2^{10/3} = 8000\\cdot2^{1/3}\\approx10\\,079$ bactéries.\n\n**3.** $N(t) > 10^{6} \\iff 2^{t/3} > 1000 \\iff \\dfrac{t}{3}\\ln2 > \\ln1000$ (par stricte croissance de $\\ln$) $\\iff t > \\dfrac{3\\ln1000}{\\ln2}\\approx29{,}9$. La culture dépasse un million au bout d'environ **$29{,}9$ heures**, soit $30$ heures.",
+     5
+    ],
+    [
+     "**Exercice 3 — Datation au carbone 14.** La quantité $y(t)$ de carbone 14 d'un échantillon vérifie $y' = -\\lambda y$ ($t$ en années). La demi-vie est de $5730$ ans.\n1. Déterminer $\\lambda$ (valeur exacte puis approchée à $10^{-5}$ près).\n2. Quel pourcentage reste-t-il après $10\\,000$ ans ?\n3. Un os contient $25\\,\\%$ de son carbone 14 initial. Quel est son âge ?",
+     "**1.** **Théorème :** $y(t) = y_0e^{-\\lambda t}$. Demi-vie $T$ : $e^{-\\lambda T} = \\dfrac12$, donc $\\lambda = \\dfrac{\\ln2}{5730}\\approx1{,}2097\\times10^{-4}$, soit $0{,}00012$ à $10^{-5}$ près.\n\n**2.** $\\dfrac{y(10000)}{y_0} = e^{-10000\\lambda} = 2^{-10000/5730}\\approx2^{-1{,}745}\\approx0{,}298$ : il reste environ **$29{,}8\\,\\%$**.\n\n**3.** $e^{-\\lambda t} = \\dfrac14 = 2^{-2}$ signifie que $t = 2\\times5730$ : **$11\\,460$ ans** (deux demi-vies successives).",
+     5
+    ],
+    [
+     "**Exercice 4 — Une suite et sa somme.** On pose $u_0 = 1$ et $u_{n+1} = \\dfrac12u_n + 3$.\n1. Calculer $u_1$, $u_2$ et conjecturer le sens de variation.\n2. On pose $v_n = u_n - 6$. Montrer que $(v_n)$ est géométrique et exprimer $u_n$ en fonction de $n$.\n3. Déterminer la limite de $(u_n)$.\n4. Calculer $S_n = u_0 + u_1 + \\dots + u_{n-1}$ en fonction de $n$.",
+     "**1.** $u_1 = 3{,}5$ et $u_2 = 4{,}75$ : la suite semble croissante.\n\n**2.** $v_{n+1} = u_{n+1} - 6 = \\dfrac12u_n - 3 = \\dfrac12(u_n - 6) = \\dfrac12v_n$ : **suite géométrique** de raison $\\dfrac12$ et de premier terme $v_0 = -5$. Donc $v_n = -5\\left(\\dfrac12\\right)^{n}$ et $u_n = 6 - 5\\left(\\dfrac12\\right)^{n}$.\n\n**3.** **Propriété :** si $\\lvert q\\rvert<1$, $q^{n}\\to0$. Donc $u_n\\to6$.\n\n**4.** **Somme géométrique :** $\\displaystyle\\sum_{k=0}^{n-1}\\left(\\dfrac12\\right)^{k} = \\dfrac{1-(1/2)^{n}}{1/2} = 2\\left(1-\\dfrac{1}{2^{n}}\\right)$. Ainsi $S_n = 6n - 10\\left(1-\\dfrac{1}{2^{n}}\\right)$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : sciences expérimentales, analyse et modèles (3 heures)",
+   "Six exercices de niveau bac sciences expérimentales. **Aucun QCM.** Barème sur 20 points. La calculatrice scientifique est autorisée.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Équations.** 1. Résoudre $\\ln(2x-1) = 2$.\n2. Résoudre $e^{2x} - 5e^{x} + 6 = 0$. Donner les valeurs exactes.",
+     "**1.** Domaine : $2x-1>0$ donc $x>\\dfrac12$. **Propriété :** $\\ln u = y\\iff u = e^{y}$. Alors $2x-1 = e^{2}$ et $x = \\dfrac{e^{2}+1}{2}\\approx4{,}19$, qui est bien supérieur à $\\dfrac12$.\n\n**2.** Posons $t = e^{x}>0$ : $t^{2}-5t+6 = (t-2)(t-3) = 0$, donc $t=2$ ou $t=3$. Comme $\\ln$ est la réciproque de $\\exp$ : $x = \\ln2$ ou $x = \\ln3$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Limites.** Calculer : a) $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{x}-1}{2x}$ ; b) $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{3x+\\ln x}{x+1}$ ; c) $\\displaystyle\\lim_{x\\to-\\infty}(x^{2}+1)e^{x}$ ; d) $\\displaystyle\\lim_{x\\to1}\\dfrac{\\ln x}{x-1}$.",
+     "**Propriété (limites de référence) :** $\\dfrac{e^{h}-1}{h}\\to1$ en $0$ ; $\\dfrac{\\ln(1+h)}{h}\\to1$ en $0$ ; croissances comparées.\n\na) $\\dfrac{e^{x}-1}{2x} = \\dfrac12\\cdot\\dfrac{e^{x}-1}{x}\\to\\dfrac12$.\nb) On factorise $x$ : $\\dfrac{x(3+\\frac{\\ln x}{x})}{x(1+\\frac1x)}\\to\\dfrac{3+0}{1+0} = 3$.\nc) Avec $y=-x\\to+\\infty$ : $(y^{2}+1)e^{-y}\\to0$ (croissances comparées).\nd) Posons $h = x-1\\to0$ : $\\dfrac{\\ln(1+h)}{h}\\to1$ (c'est la dérivée de $\\ln$ en $1$).",
+     3
+    ],
+    [
+     "**Exercice 3 — Un minimum.** Soit $g(x) = xe^{x}$ sur $\\mathbb{R}$.\n1. Calculer $g'(x)$ et dresser le tableau de variation de $g$.\n2. Montrer que pour tout réel $x$ : $xe^{x}\\ge-\\dfrac1e$.\n3. L'équation $g(x) = -0{,}2$ admet-elle des solutions ? Combien ?",
+     "**1.** **Formule (dérivée d'un produit) :** $g'(x) = (x+1)e^{x}$, du signe de $x+1$ : $g$ décroît sur $]-\\infty,-1]$ et croît sur $[-1,+\\infty[$. Minimum $g(-1) = -\\dfrac1e$. Limites : $g\\to0$ en $-\\infty$ (croissances comparées), $g\\to+\\infty$ en $+\\infty$.\n\n**2.** Le minimum global est $-\\dfrac1e$, donc $g(x)\\ge-\\dfrac1e$ pour tout $x$.\n\n**3.** $-\\dfrac1e\\approx-0{,}368<-0{,}2<0$. Sur $]-\\infty,-1]$ : $g$ décroît de $0$ à $-0{,}368$ : une solution. Sur $[-1,+\\infty[$ : $g$ croît de $-0{,}368$ à $+\\infty$ : une solution (**théorème des valeurs intermédiaires**). Il y a donc **deux** solutions.",
+     3
+    ],
+    [
+     "**Exercice 4 — Intégrales.** Calculer :\n$A = \\displaystyle\\int_0^{1}(2x+1)e^{x^{2}+x}\\,dx$ ; $B = \\displaystyle\\int_1^{2}\\dfrac{1}{x}\\,dx$ ; $C = \\displaystyle\\int_0^{1}\\dfrac{e^{x}+e^{-x}}{2}\\,dx$.",
+     "**Propriété :** une primitive de $u'e^{u}$ est $e^{u}$.\n\n$A$ : $u = x^{2}+x$, $u' = 2x+1$ donc $A = [e^{x^{2}+x}]_0^1 = e^{2}-1\\approx6{,}389$.\n$B$ : une primitive de $\\dfrac1x$ est $\\ln x$ : $B = \\ln2-\\ln1 = \\ln2$.\n$C$ : $C = \\dfrac12[e^{x}-e^{-x}]_0^1 = \\dfrac12\\left(e-\\dfrac1e\\right)\\approx1{,}175$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Courbe en S (fonction logistique).** Soit $f(x) = \\dfrac{e^{x}}{e^{x}+1}$ sur $\\mathbb{R}$.\n1. Montrer que $f'(x) = \\dfrac{e^{x}}{(e^{x}+1)^{2}}$ et en déduire les variations de $f$.\n2. Calculer les limites en $\\pm\\infty$ et interpréter.\n3. Montrer que $f(-x) = 1 - f(x)$. Que peut-on dire de la courbe ?\n4. Calculer $\\displaystyle\\int_0^{1}f(x)\\,dx$.",
+     "**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{e^{x}(e^{x}+1) - e^{x}e^{x}}{(e^{x}+1)^{2}} = \\dfrac{e^{x}}{(e^{x}+1)^{2}}>0$ : $f$ est strictement croissante.\n\n**2.** En $+\\infty$ : $f(x) = \\dfrac{1}{1+e^{-x}}\\to1$ ; en $-\\infty$ : $e^{x}\\to0$ donc $f\\to0$. Asymptotes $y=0$ et $y=1$.\n\n**3.** $f(-x) = \\dfrac{e^{-x}}{e^{-x}+1} = \\dfrac{1}{1+e^{x}} = 1 - \\dfrac{e^{x}}{e^{x}+1} = 1-f(x)$. Le point $\\Omega\\left(0,\\dfrac12\\right)$ est un **centre de symétrie** de la courbe.\n\n**4.** $f = \\dfrac{u'}{u}$ avec $u = e^{x}+1$ : $\\displaystyle\\int_0^1 f = [\\ln(e^{x}+1)]_0^1 = \\ln(e+1)-\\ln2 = \\ln\\dfrac{e+1}{2}\\approx0{,}620$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Refroidissement.** Une boisson à $80\\,^\\circ\\text{C}$ est placée dans une pièce à $20\\,^\\circ\\text{C}$. Sa température $T(t)$ ($t$ en minutes) vérifie $T' = -0{,}05\\,(T-20)$.\n1. Résoudre l'équation en posant $y = T-20$.\n2. Déterminer $T(t)$ et sa limite en $+\\infty$.\n3. À quel instant la boisson atteint-elle $35\\,^\\circ\\text{C}$ ?\n4. Calculer la température moyenne sur les $20$ premières minutes.",
+     "**1.** $y = T - 20$ vérifie $y' = -0{,}05y$. **Théorème :** $y = Ce^{-0{,}05t}$. Avec $y(0) = 60$ : $C = 60$.\n\n**2.** $T(t) = 20 + 60e^{-0{,}05t}$, et $T(t)\\to20$ quand $t\\to+\\infty$ : la boisson tend vers la température ambiante.\n\n**3.** $T(t) = 35 \\iff 60e^{-0{,}05t} = 15 \\iff e^{-0{,}05t} = \\dfrac14 \\iff t = \\dfrac{\\ln4}{0{,}05}\\approx27{,}7$ minutes.\n\n**4.** **Définition :** valeur moyenne $= \\dfrac{1}{20}\\displaystyle\\int_0^{20}T = \\dfrac1{20}\\left[20t - \\dfrac{60}{0{,}05}e^{-0{,}05t}\\right]_0^{20} = \\dfrac1{20}\\left(400 + 1200(1-e^{-1})\\right)\\approx\\dfrac{400+758{,}5}{20}\\approx57{,}9\\,^\\circ\\text{C}$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "technical",
+  "g": "fr",
+  "t": "Bac Sciences techniques : équations différentielles, complexes et circuits",
+  "d": "Révision du bac sciences techniques : équations y' = ay + b et y'' + ω²y = 0, complexes et impédances, résonance, valeur efficace, analyse appliquée ; série pilote et bac blanc corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : équations différentielles et circuits",
+    "## 🎯 Pourquoi ce chapitre ?\nEn électricité, en mécanique, en automatique, **tout système simple obéit à une équation différentielle**. Les trois à connaître :\n\n## 1) Équation du premier ordre $y' = ay + b$ ($a\\ne0$)\n> **Théorème :** les solutions sont $y(x) = Ce^{ax} - \\dfrac ba$. Avec $y(x_0) = y_0$ imposé, $C$ est **unique**.\n\n**Circuit RC (charge) :** $\\tau\\,u_C' + u_C = E$ avec $\\tau = RC$, donc $u_C(t) = E\\left(1 - e^{-t/\\tau}\\right)$ si $u_C(0)=0$. À $t = \\tau$, $u_C$ atteint environ $63\\,\\%$ de $E$.\n\n## 2) Équation du second ordre $y'' + \\omega^{2}y = 0$ ($\\omega>0$)\n> **Théorème :** les solutions sont $y(x) = A\\cos\\omega x + B\\sin\\omega x$, ou $y = r\\cos(\\omega x - \\varphi)$ ; la période est $T = \\dfrac{2\\pi}{\\omega}$.\n\n## 3) Valeur moyenne et valeur efficace\n- Valeur moyenne de $f$ sur $[a,b]$ : $\\dfrac1{b-a}\\displaystyle\\int_a^bf$.\n- Une tension sinusoïdale d'amplitude $U_m$ a pour valeur efficace $\\dfrac{U_m}{\\sqrt2}$.\n\n⚠️ **Piège :** pour $y' = ay+b$, ne pas oublier la **solution constante** $-\\dfrac ba$ ; pour $y''+\\omega^2y=0$, les **deux** constantes $A$ et $B$ se déterminent avec **deux** conditions initiales.",
+    [
+     [
+      "Les solutions de $y' = -3y + 6$ sont :",
+      [
+       "$y = Ce^{-3x} + 2$",
+       "$y = Ce^{-3x}$",
+       "$y = Ce^{3x} + 2$"
+      ],
+      0,
+      "**Théorème / Règle :** $y' = ay + b \\Rightarrow y = Ce^{ax} - \\dfrac ba$.\n\n**Solution :** $a=-3$, $b=6$ donc $-\\dfrac ba = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = Ce^{-3x}$ : il manque la solution constante $-\\dfrac ba = 2$ (second membre non nul)\n- $y = Ce^{3x} + 2$ : l'exposant est $ax$ avec $a = -3$ : le signe moins compte"
+     ],
+     [
+      "Un condensateur se charge à travers $R = 2\\ \\text{k}\\Omega$ avec $C = 1\\ \\text{mF}$. La constante de temps $\\tau = RC$ vaut :",
+      [
+       "$2\\ \\text{s}$",
+       "$2\\ \\text{ms}$",
+       "$0{,}5\\ \\text{s}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $\\tau = RC$ (en secondes avec $R$ en ohms et $C$ en farads).\n\n**Solution :** $2000\\times0{,}001 = 2$ secondes.\n\n**Pourquoi les autres choix sont faux :**\n- $2\\ \\text{ms}$ : on a mal converti : $2\\times10^{3}\\ \\Omega\\times10^{-3}\\ \\text{F} = 2\\ \\text{s}$\n- $0{,}5\\ \\text{s}$ : c'est $1/(RC)$, l'inverse de la constante de temps"
+     ],
+     [
+      "La solution de $y'' + 4y = 0$ avec $y(0) = 1$ et $y'(0) = 2$ est :",
+      [
+       "$y = \\cos2x + \\sin2x$",
+       "$y = \\cos2x + 2\\sin2x$",
+       "$y = \\cos4x + \\sin4x$"
+      ],
+      0,
+      "**Théorème / Règle :** $y'' + \\omega^{2}y = 0 \\Rightarrow y = A\\cos\\omega x + B\\sin\\omega x$.\n\n**Solution :** $\\omega = 2$ ; $y(0) = A = 1$ ; $y'(x) = -2A\\sin2x + 2B\\cos2x$ donc $y'(0) = 2B = 2$, $B = 1$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = \\cos2x + 2\\sin2x$ : $y'(0) = 2B$ : avec $y'(0)=2$ on trouve $B = 1$, pas $2$\n- $y = \\cos4x + \\sin4x$ : $\\omega^{2} = 4$ donc $\\omega = 2$, et non $4$"
+     ]
+    ]
+   ],
+   [
+    "Complexes et impédances : le langage de l'alternatif",
+    "## ⚡ Du courant sinusoïdal au nombre complexe\nUne grandeur sinusoïdale $a\\cos(\\omega t+\\varphi)$ est représentée par le complexe $r e^{i\\varphi}$ ; additionner deux grandeurs revient à **additionner leurs complexes**.\n\n## 1) Rappels indispensables\n- $\\lvert z\\rvert = \\sqrt{a^{2}+b^{2}}$ ; $\\arg z$ : $\\cos\\theta = \\dfrac ar$, $\\sin\\theta = \\dfrac br$.\n- $\\lvert zz'\\rvert = \\lvert z\\rvert\\lvert z'\\rvert$ ; $\\arg\\dfrac{z}{z'} = \\arg z - \\arg z'$.\n- $e^{i\\theta} = \\cos\\theta + i\\sin\\theta$ et **Moivre** : $(e^{i\\theta})^{n} = e^{in\\theta}$.\n\n## 2) Impédance complexe (circuit RLC série)\n> **Définition :** $Z = R + i\\left(L\\omega - \\dfrac{1}{C\\omega}\\right)$ ; l'intensité complexe est $I = \\dfrac UZ$.\n> Le module $\\lvert Z\\rvert = \\sqrt{R^{2} + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^{2}}$ donne l'amplitude, l'argument donne le **déphasage**.\n\n## 3) Résonance\nElle a lieu lorsque $L\\omega = \\dfrac1{C\\omega}$, soit $\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$ : alors $Z = R$ est **réelle**, $\\lvert Z\\rvert$ est minimal et l'intensité maximale.\n\n⚠️ **Piège :** $\\dfrac{1}{i} = -i$ ; l'impédance d'un condensateur est $\\dfrac{1}{iC\\omega} = -\\dfrac{i}{C\\omega}$.",
+    [
+     [
+      "$(1+i)^{10}$ vaut :",
+      [
+       "$32i$",
+       "$32$",
+       "$-32i$"
+      ],
+      0,
+      "**Théorème / Règle :** **Moivre :** $1+i = \\sqrt2e^{i\\pi/4}$ donc $(1+i)^{10} = 2^{5}e^{i\\,10\\pi/4}$.\n\n**Solution :** $e^{i\\,5\\pi/2} = e^{i\\pi/2} = i$ donc le résultat est $32i$.\n\n**Pourquoi les autres choix sont faux :**\n- $32$ : $(1+i)^{2} = 2i$ ; $(2i)^{5} = 32\\,i^{5} = 32i$ car $i^{5} = i$\n- $-32i$ : $i^{5} = i^{4}\\cdot i = i$ : le signe ne change pas"
+     ],
+     [
+      "Pour $Z = 3 + 4i$ (en ohms) sous la tension $U = 10$ V, le module de l'intensité $\\lvert I\\rvert = \\lvert U/Z\\rvert$ vaut :",
+      [
+       "$2\\ \\text{A}$",
+       "$10/3 \\approx 3{,}3\\ \\text{A}$",
+       "$10/7\\approx1{,}4\\ \\text{A}$"
+      ],
+      0,
+      "**Théorème / Règle :** $\\left\\lvert\\dfrac{U}{Z}\\right\\rvert = \\dfrac{\\lvert U\\rvert}{\\lvert Z\\rvert}$.\n\n**Solution :** $\\lvert Z\\rvert = \\sqrt{9+16} = 5$ donc $\\lvert I\\rvert = \\dfrac{10}{5} = 2$ A.\n\n**Pourquoi les autres choix sont faux :**\n- $10/3 \\approx 3{,}3\\ \\text{A}$ : on n'a divisé que par la partie réelle : il faut diviser par le module $\\lvert Z\\rvert = 5$\n- $10/7\\approx1{,}4\\ \\text{A}$ : on a divisé par $3+4$ : le module n'est pas la somme des parties"
+     ],
+     [
+      "La pulsation de résonance d'un circuit $L = 0{,}1\\ \\text{H}$, $C = 10\\ \\mu\\text{F}$ est :",
+      [
+       "$\\omega_0 = 1000\\ \\text{rad/s}$",
+       "$\\omega_0 = 10^{6}\\ \\text{rad/s}$",
+       "$\\omega_0 = 1\\ \\text{rad/s}$"
+      ],
+      0,
+      "**Théorème / Règle :** Résonance : $L\\omega_0 = \\dfrac1{C\\omega_0}\\iff\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$.\n\n**Solution :** $LC = 0{,}1\\times10^{-5} = 10^{-6}$ donc $\\omega_0 = \\dfrac{1}{10^{-3}} = 1000$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\omega_0 = 10^{6}\\ \\text{rad/s}$ : on a oublié la racine carrée : $\\omega_0 = 1/\\sqrt{LC}$\n- $\\omega_0 = 1\\ \\text{rad/s}$ : $LC = 10^{-6}$ et non $1$ : $0{,}1\\times10^{-5} = 10^{-6}$"
+     ]
+    ]
+   ],
+   [
+    "Analyse appliquée : fonctions, intégrales et valeur efficace",
+    "## 📈 Les outils d'analyse du bac technique\n- **Étude de fonction :** domaine, limites, dérivée, signe, tableau de variation, tangente, concavité.\n- **Dérivée seconde :** $f'' > 0$ : courbe convexe ; $f''$ s'annule en changeant de signe : **point d'inflexion**.\n- **Croissances comparées :** $x^{n}e^{-x}\\to0$ en $+\\infty$ ; $\\dfrac{\\ln x}{x^{n}}\\to0$.\n- **Primitives :** $\\dfrac{u'}{u}\\to\\ln\\lvert u\\rvert$ ; $u'e^{u}\\to e^{u}$ ; $\\cos\\to\\sin$ ; $\\sin\\to-\\cos$.\n- **Linéarisation :** $\\sin^{2}x = \\dfrac{1-\\cos2x}{2}$ et $\\cos^{2}x = \\dfrac{1+\\cos2x}{2}$.\n\n> **Propriété :** la valeur efficace d'une tension $u(t)=U_m\\sin\\omega t$ est $\\sqrt{\\dfrac1T\\displaystyle\\int_0^{T}u(t)^{2}\\,dt} = \\dfrac{U_m}{\\sqrt2}$.\n\n## 🧮 Aire entre deux courbes\nSi $f\\ge g$ sur $[a,b]$, $\\mathcal{A} = \\displaystyle\\int_a^b\\left(f-g\\right)$.\n\n⚠️ **Piège :** $\\displaystyle\\int\\sin^{2}x\\,dx \\ne \\dfrac{-\\cos^{2}x}{2}$. Il faut **linéariser** avant d'intégrer.",
+    [
+     [
+      "$\\displaystyle\\int_0^{\\pi}\\sin^{2}x\\,dx$ vaut :",
+      [
+       "$\\dfrac{\\pi}{2}$",
+       "$\\pi$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $\\sin^{2}x = \\dfrac{1-\\cos2x}{2}$.\n\n**Solution :** $\\dfrac12\\left[x - \\dfrac{\\sin2x}{2}\\right]_0^{\\pi} = \\dfrac{\\pi}{2}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\pi$ : c'est la valeur de $\\displaystyle\\int_0^\\pi 1\\,dx$ : on a oublié le facteur $\\frac12$ de la linéarisation\n- $0$ : $\\sin^{2}x\\ge0$ : l'intégrale d'une fonction positive non nulle est strictement positive"
+     ],
+     [
+      "La valeur efficace d'une tension $u(t) = 311\\sin(100\\pi t)$ est :",
+      [
+       "$\\dfrac{311}{\\sqrt2}\\approx220\\ \\text{V}$",
+       "$311\\ \\text{V}$",
+       "$\\dfrac{311}{2} \\approx 155{,}5\\ \\text{V}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $U_{eff} = \\dfrac{U_m}{\\sqrt2}$ pour une tension sinusoïdale.\n\n**Solution :** $\\dfrac{311}{1{,}414} \\approx 220$ V.\n\n**Pourquoi les autres choix sont faux :**\n- $311\\ \\text{V}$ : c'est l'**amplitude** (valeur maximale), pas la valeur efficace\n- $\\dfrac{311}{2} \\approx 155{,}5\\ \\text{V}$ : on a divisé par $2$ au lieu de $\\sqrt2$ (le carré de la tension fait apparaître $\\tfrac12$ puis une racine)"
+     ],
+     [
+      "La courbe de $f(x) = xe^{-x}$ admet un point d'inflexion d'abscisse :",
+      [
+       "$2$",
+       "$1$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** $f''$ s'annule en changeant de signe en un point d'inflexion.\n\n**Solution :** $f'(x) = (1-x)e^{-x}$ et $f''(x) = (x-2)e^{-x}$ : elle s'annule en $x=2$ avec changement de signe.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ : $x=1$ annule $f'$ (maximum), non $f''$\n- $0$ : $f''(0) = -2 \\ne 0$ : pas d'inflexion en $0$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : circuits, équations différentielles et complexes (sciences techniques)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez le théorème utilisé et donnez les unités.",
+   [],
+   [
+    [
+     "**Exercice 1 — Charge d'un condensateur.** Un condensateur initialement déchargé est relié à un générateur de $E = 10$ V à travers $R = 2\\ \\text{k}\\Omega$. On donne $C = 1\\ \\text{mF}$. La tension $u(t)$ aux bornes du condensateur vérifie $\\tau u' + u = E$ avec $\\tau = RC$.\n1. Calculer $\\tau$.\n2. Résoudre l'équation avec $u(0) = 0$.\n3. Calculer $u(\\tau)$ et interpréter.\n4. À quel instant $u(t) = 9$ V ?",
+     "**1.** $\\tau = RC = 2000\\times10^{-3} = 2$ s.\n\n**2.** On écrit $u' = -\\dfrac12u + 5$ (de la forme $y'=ay+b$ avec $a=-\\dfrac12$, $b=5$). **Théorème :** $u = Ce^{-t/2} + 10$ ; $u(0)=0$ donne $C=-10$, d'où $u(t) = 10\\left(1 - e^{-t/2}\\right)$.\n\n**3.** $u(2) = 10(1-e^{-1})\\approx6{,}32$ V : au bout de **une constante de temps**, le condensateur atteint environ $63\\,\\%$ de la tension finale.\n\n**4.** $10(1-e^{-t/2}) = 9\\iff e^{-t/2} = 0{,}1\\iff t = 2\\ln10\\approx4{,}61$ s.",
+     5
+    ],
+    [
+     "**Exercice 2 — Oscillations.** Un ressort vérifie $y'' + 4y = 0$ avec $y(0) = 1$ et $y'(0) = 2$ ($y$ en centimètres, $t$ en secondes).\n1. Déterminer la solution générale puis la solution du problème.\n2. Mettre $y$ sous la forme $r\\cos(2t - \\varphi)$.\n3. Donner l'amplitude, la période et la première date où $y$ est maximal.",
+     "**1.** **Théorème :** $y'' + \\omega^{2}y = 0 \\Rightarrow y = A\\cos\\omega t + B\\sin\\omega t$, ici $\\omega=2$. $y(0) = A = 1$ et $y'(t) = -2A\\sin2t + 2B\\cos2t$, donc $y'(0) = 2B = 2$ et $B=1$ : $y(t) = \\cos2t + \\sin2t$.\n\n**2.** On factorise par le module de $1+i$ : $\\cos2t+\\sin2t = \\sqrt2\\left(\\dfrac{\\sqrt2}{2}\\cos2t + \\dfrac{\\sqrt2}{2}\\sin2t\\right) = \\sqrt2\\cos\\left(2t - \\dfrac\\pi4\\right)$.\n\n**3.** Amplitude $\\sqrt2\\approx1{,}41$ cm ; période $T = \\dfrac{2\\pi}{2} = \\pi$ s ; maximum lorsque $2t - \\dfrac\\pi4 = 0$, soit $t = \\dfrac\\pi8\\approx0{,}39$ s.",
+     5
+    ],
+    [
+     "**Exercice 3 — Impédance.** Un dipôle série est constitué d'une résistance $R = 3\\ \\Omega$, d'une bobine et d'un condensateur ; à la pulsation étudiée $L\\omega = 7\\ \\Omega$ et $\\dfrac{1}{C\\omega} = 3\\ \\Omega$. Il est soumis à la tension complexe $U = 10$ V.\n1. Écrire l'impédance $Z = R + i\\left(L\\omega - \\dfrac1{C\\omega}\\right)$ et calculer son module et son argument (à $10^{-2}$ rad près).\n2. Calculer l'intensité complexe $I = U/Z$ sous forme algébrique.\n3. Donner l'amplitude de l'intensité et son déphasage par rapport à la tension.",
+     "**1.** **Définition :** $Z = 3 + i(7-3) = 3+4i$. $\\lvert Z\\rvert = \\sqrt{9+16} = 5\\ \\Omega$ ; $\\cos\\varphi = \\dfrac35$, $\\sin\\varphi = \\dfrac45$ donc $\\varphi = \\arctan\\dfrac43\\approx0{,}93$ rad.\n\n**2.** On multiplie par le conjugué : $I = \\dfrac{10}{3+4i} = \\dfrac{10(3-4i)}{25} = \\dfrac{6-8i}{5} = 1{,}2 - 1{,}6i$.\n\n**3.** **Propriété :** $\\lvert I\\rvert = \\dfrac{\\lvert U\\rvert}{\\lvert Z\\rvert} = 2$ A et $\\arg I = \\arg U - \\arg Z = -0{,}93$ rad : l'intensité est **en retard** d'environ $0{,}93$ rad ($53^{\\circ}$) sur la tension, car le circuit est inductif ($L\\omega > \\dfrac1{C\\omega}$).",
+     5
+    ],
+    [
+     "**Exercice 4 — Valeur efficace.** Une tension est donnée par $u(t) = U_m\\sin(\\omega t)$ ; sa période est $T = \\dfrac{2\\pi}{\\omega}$.\n1. Linéariser $\\sin^{2}(\\omega t)$.\n2. Calculer $\\displaystyle\\int_0^{T}\\sin^{2}(\\omega t)\\,dt$.\n3. En déduire la valeur efficace $U_{eff} = \\sqrt{\\dfrac1T\\displaystyle\\int_0^{T}u(t)^{2}dt}$.\n4. Application : $U_m = 311$ V.",
+     "**1.** **Formule :** $\\cos2a = 1-2\\sin^{2}a$ donc $\\sin^{2}(\\omega t) = \\dfrac{1-\\cos(2\\omega t)}{2}$.\n\n**2.** Une primitive est $\\dfrac t2 - \\dfrac{\\sin2\\omega t}{4\\omega}$. Sur une période : $\\dfrac T2 - \\dfrac{\\sin(4\\pi)}{4\\omega} + 0 = \\dfrac T2$.\n\n**3.** $\\dfrac1T\\int_0^Tu^{2} = \\dfrac{U_m^{2}}{T}\\cdot\\dfrac T2 = \\dfrac{U_m^{2}}{2}$ donc $U_{eff} = \\dfrac{U_m}{\\sqrt2}$.\n\n**4.** $U_{eff} = \\dfrac{311}{\\sqrt2}\\approx220$ V : c'est la tension du secteur.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : sciences techniques (3 heures)",
+   "Six exercices de niveau bac sciences techniques. **Aucun QCM.** Barème sur 20 points. Citez les théorèmes utilisés.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Puissance d'un complexe.** 1. Calculer $(1+i)^{10}$ en passant par la forme exponentielle.\n2. Résoudre dans $\\mathbb{C}$ : $z^{2} - 2z + 5 = 0$ et donner les solutions sous forme exponentielle.",
+     "**1.** $1+i = \\sqrt2e^{i\\pi/4}$. **Théorème de Moivre :** $(1+i)^{10} = (\\sqrt2)^{10}e^{i\\,10\\pi/4} = 32e^{i\\,5\\pi/2} = 32e^{i\\pi/2} = 32i$.\n\n**2.** **Propriété :** si $\\Delta<0$, $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a}$. $\\Delta = 4-20 = -16$ donc $z = \\dfrac{2\\pm4i}{2} = 1\\pm2i$. Module $\\sqrt5$ et argument $\\varphi = \\arctan2\\approx1{,}107$ : $z_1 = \\sqrt5\\,e^{i\\varphi}$ et $z_2 = \\sqrt5\\,e^{-i\\varphi}$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Équation du premier ordre.** Résoudre $y' = -3y + 6$ puis déterminer la solution vérifiant $y(0)=0$. Étudier ses variations et sa limite en $+\\infty$.",
+     "**Théorème :** $y' = ay + b\\Rightarrow y = Ce^{ax} - \\dfrac ba$. Ici $a=-3$, $b=6$ : $y = Ce^{-3x}+2$.\n\nAvec $y(0)=0$ : $C+2 = 0$ donc $C=-2$ et $y(x) = 2-2e^{-3x}$.\n\n$y'(x) = 6e^{-3x}>0$ : $y$ est strictement croissante. Comme $e^{-3x}\\to0$, $\\displaystyle\\lim_{x\\to+\\infty}y = 2$ : asymptote horizontale $y=2$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Une équation exponentielle.** Résoudre dans $\\mathbb{R}$ : $e^{x} - 2e^{-x} = 1$. On posera $t = e^{x}$ et on vérifiera la solution.",
+     "On multiplie par $e^{x}>0$ : en posant $t = e^{x}>0$, $t - \\dfrac2t = 1\\iff t^{2}-t-2 = 0$. **Propriété :** $\\Delta = 1+8 = 9$, $t = \\dfrac{1\\pm3}{2}$ donc $t=2$ ou $t=-1$. Comme $t=e^{x}>0$, seule $t=2$ convient, donc $x=\\ln2$.\n\n*Vérification :* $e^{\\ln2} - 2e^{-\\ln2} = 2 - 2\\cdot\\dfrac12 = 1$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 4 — Étude de $f(x) = xe^{-x}$.** 1. Limites en $\\pm\\infty$. 2. Variations. 3. Point d'inflexion et équation de la tangente en ce point.",
+     "**1.** En $+\\infty$ : $xe^{-x} = \\dfrac{x}{e^{x}}\\to0$ (**croissances comparées**) ; en $-\\infty$ : $x\\to-\\infty$ et $e^{-x}\\to+\\infty$ donc $f\\to-\\infty$.\n\n**2.** **Formule du produit :** $f'(x) = (1-x)e^{-x}$ : $f$ croît sur $]-\\infty,1]$ et décroît sur $[1,+\\infty[$ ; maximum $f(1) = \\dfrac1e$.\n\n**3.** $f''(x) = (x-2)e^{-x}$ s'annule en $2$ en changeant de signe : inflexion au point $\\left(2,\\dfrac2{e^{2}}\\right)$. Tangente : $f'(2) = -e^{-2}$ donc $y = -e^{-2}(x-2) + 2e^{-2} = e^{-2}(4-x)$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Intégrales.** Calculer : $A = \\displaystyle\\int_0^{\\pi/2}\\cos x\\,e^{\\sin x}\\,dx$ ; $B = \\displaystyle\\int_0^{\\pi}\\sin^{2}x\\,dx$ ; $C = \\displaystyle\\int_1^{e}\\dfrac{(\\ln x)^{2}}{x}\\,dx$ ; puis l'aire du domaine compris entre les courbes de $x\\mapsto x$ et $x\\mapsto x^{2}$ sur $[0,1]$.",
+     "**Propriété :** une primitive de $u'e^{u}$ est $e^{u}$ ; de $u'u^{2}$ est $\\dfrac{u^{3}}{3}$.\n\n$A$ : $u=\\sin x$, $u' = \\cos x$ donc $A = [e^{\\sin x}]_0^{\\pi/2} = e-1$.\n$B$ : **Formule :** $\\sin^{2}x = \\dfrac{1-\\cos2x}{2}$, donc $B = \\dfrac12\\left[x-\\dfrac{\\sin2x}{2}\\right]_0^{\\pi} = \\dfrac\\pi2$.\n$C$ : $u=\\ln x$, $u'=\\dfrac1x$ donc $C = \\left[\\dfrac{(\\ln x)^{3}}{3}\\right]_1^{e} = \\dfrac13$.\nAire : $x\\ge x^{2}$ sur $[0,1]$ donc $\\displaystyle\\int_0^1(x-x^{2})dx = \\dfrac12-\\dfrac13 = \\dfrac16$ unité d'aire.",
+     4
+    ],
+    [
+     "**Exercice 6 — Circuit RLC série.** $R = 50\\ \\Omega$, $L = 0{,}1$ H, $C = 10\\ \\mu\\text{F}$, tension efficace $U = 100$ V.\n1. Calculer la pulsation de résonance $\\omega_0$ et l'intensité efficace à la résonance.\n2. Calculer l'impédance complexe pour $\\omega = 500$ rad/s, son module, puis l'intensité efficace.\n3. Comparer et conclure.",
+     "**1.** **Propriété :** à la résonance $L\\omega_0 = \\dfrac{1}{C\\omega_0}$, soit $\\omega_0 = \\dfrac{1}{\\sqrt{LC}} = \\dfrac{1}{\\sqrt{10^{-6}}} = 1000$ rad/s. Alors $Z = R$ est réelle et $I = \\dfrac UR = \\dfrac{100}{50} = 2$ A.\n\n**2.** **Définition :** $Z = R + i\\left(L\\omega - \\dfrac1{C\\omega}\\right)$. Pour $\\omega=500$ : $L\\omega = 50$ et $\\dfrac{1}{C\\omega} = \\dfrac{1}{10^{-5}\\times500} = 200$. Donc $Z = 50 - 150i$, $\\lvert Z\\rvert = \\sqrt{2500+22500} = \\sqrt{25000}\\approx158{,}1\\ \\Omega$ et $I = \\dfrac{100}{158{,}1}\\approx0{,}63$ A.\n\n**3.** À la résonance l'intensité ($2$ A) est environ **trois fois plus grande** : $\\lvert Z\\rvert$ est minimal et vaut $R$. Pour $\\omega=500$ le condensateur domine ($Z$ de partie imaginaire négative : circuit capacitif).",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "economy",
+  "g": "fr",
+  "t": "Bac Économie et gestion : fonctions économiques, intérêts et statistiques",
+  "d": "Révision du bac économie et gestion : coût, recette, bénéfice, optimisation, intérêts composés, annuités, emprunts, régression linéaire et probabilités ; série pilote et bac blanc corrigés avec les formules et théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : fonctions économiques et optimisation",
+    "## 🎯 Le vocabulaire de l'entreprise\nPour $q$ unités produites et vendues :\n\n| Notion | Formule |\n|---|---|\n| coût total | $C(q)$ |\n| recette | $R(q) = p\\,q$ (prix unitaire $p$) |\n| **bénéfice** | $B(q) = R(q) - C(q)$ |\n| coût moyen | $C_M(q) = \\dfrac{C(q)}{q}$ |\n| **coût marginal** | $C_m(q) = C'(q)$ (coût de l'unité supplémentaire) |\n\n## 1) Deux résultats à retenir\n> **Théorème :** le bénéfice est maximal là où $B'(q) = 0$, c'est-à-dire lorsque **recette marginale = coût marginal**.\n> **Propriété :** le coût moyen est minimal quand $C_M'(q) = 0$, ce qui équivaut à $C_M(q) = C_m(q)$.\n\n## 2) Le seuil de rentabilité\nC'est la plus petite quantité pour laquelle $B(q)\\ge0$ : on résout $R(q) = C(q)$.\n\n## 3) Méthode\nPoser la fonction, la **dériver**, étudier son signe, dresser le tableau et interpréter **avec les unités** (dinars, unités).\n\n⚠️ **Piège :** ne pas confondre $C(q)$ (coût **total**) et $C_M(q)$ (coût **par unité**).",
+    [
+     [
+      "$C(q) = q^{2} + 10q + 100$. Le coût moyen est minimal pour :",
+      [
+       "$q = 10$",
+       "$q = 100$",
+       "$q = 5$"
+      ],
+      0,
+      "**Théorème / Règle :** $C_M(q) = q + 10 + \\dfrac{100}{q}$ et $C_M'(q) = 1 - \\dfrac{100}{q^{2}}$.\n\n**Solution :** $C_M'(q) = 0 \\iff q^{2} = 100 \\iff q = 10$ (avec $q>0$) ; $C_M(10) = 30$.\n\n**Pourquoi les autres choix sont faux :**\n- $q = 100$ : on a résolu $q^{2} = 100$ sans dériver : $C_M'(q) = 1 - \\dfrac{100}{q^{2}} = 0$ donne $q^{2} = 100$, soit $q = 10$ et non $100$\n- $q = 5$ : $q$ doit annuler $C_M'$, or $C_M'(5) = 1 - 4 = -3 \\ne 0$"
+     ],
+     [
+      "Avec $R(q) = 40q$ et $C(q) = q^{2}+10q+100$, le bénéfice est maximal pour :",
+      [
+       "$q = 15$",
+       "$q = 20$",
+       "$q = 30$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** $B'(q) = 0$ (recette marginale = coût marginal).\n\n**Solution :** $B(q) = -q^{2}+30q-100$ et $B'(q) = -2q+30 = 0 \\iff q = 15$ ; $B(15) = 125$.\n\n**Pourquoi les autres choix sont faux :**\n- $q = 20$ : $B'(20) = -10 \\ne 0$ : le bénéfice a déjà diminué\n- $q = 30$ : $B(q) = -q^{2}+30q-100$ s'annule en $q = 15\\pm5\\sqrt5$ ; $30$ est le coefficient du terme en $q$, pas l'optimum"
+     ],
+     [
+      "Le coût marginal est :",
+      [
+       "la dérivée $C'(q)$ du coût total",
+       "le coût total divisé par $q$",
+       "le bénéfice par unité"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $C_m(q) = C'(q) \\approx C(q+1) - C(q)$.\n\n**Solution :** C'est le coût approximatif de la $(q+1)$-ième unité fabriquée.\n\n**Pourquoi les autres choix sont faux :**\n- le coût total divisé par $q$ : c'est le coût **moyen**\n- le bénéfice par unité : le coût marginal ne dépend pas du prix de vente"
+     ]
+    ]
+   ],
+   [
+    "Suites, intérêts composés et emprunts",
+    "## 💶 Les mathématiques de l'argent\n## 1) Taux d'évolution\n- Une hausse de $t\\,\\%$ multiplie par $1 + \\dfrac{t}{100}$ ; une baisse par $1 - \\dfrac t{100}$.\n- **Évolutions successives :** on **multiplie** les coefficients, on n'additionne pas les taux. $+20\\,\\%$ puis $-20\\,\\%$ donne $1{,}2\\times0{,}8 = 0{,}96$, soit $-4\\,\\%$.\n- Taux moyen sur $n$ périodes : $t_m = \\left(\\text{coefficient global}\\right)^{1/n} - 1$.\n\n## 2) Intérêts composés\n> **Formule :** un capital $C_0$ placé à $t$ par période devient $C_n = C_0(1+t)^{n}$ : c'est une suite **géométrique** de raison $1+t$.\n\n## 3) Annuités constantes\n> **Formule :** versements $a$ en fin de période pendant $n$ périodes : $S_n = a\\,\\dfrac{(1+t)^{n}-1}{t}$.\n> Remboursement d'un emprunt $E$ en $n$ annuités constantes : $a = \\dfrac{E\\,t}{1-(1+t)^{-n}}$.\n\n## 4) Résoudre $(1+t)^{n}\\ge K$\nPrendre le logarithme : $n \\ge \\dfrac{\\ln K}{\\ln(1+t)}$ (le sens ne change pas car $\\ln(1+t)>0$).\n\n⚠️ **Piège :** $+10\\,\\%$ trois ans de suite ne fait pas $+30\\,\\%$ mais $1{,}1^{3} - 1 = 33{,}1\\,\\%$.",
+    [
+     [
+      "Une hausse de $20\\,\\%$ suivie d'une baisse de $20\\,\\%$ correspond à :",
+      [
+       "une baisse globale de $4\\,\\%$",
+       "un retour au prix initial ($0\\,\\%$)",
+       "une hausse de $4\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** coefficients multiplicateurs successifs : $CM = CM_1\\times CM_2$.\n\n**Solution :** $1{,}2\\times0{,}8 = 0{,}96 = 1 - 0{,}04$.\n\n**Pourquoi les autres choix sont faux :**\n- un retour au prix initial ($0\\,\\%$) : les deux taux s'appliquent à des bases différentes : $1{,}2\\times0{,}8 = 0{,}96$\n- une hausse de $4\\,\\%$ : le coefficient global $0{,}96$ est inférieur à $1$ : c'est une baisse"
+     ],
+     [
+      "On place $10\\,000$ DT à $5\\,\\%$ par an (intérêts composés). Au bout de $8$ ans, le capital est environ :",
+      [
+       "$14\\,774{,}55$ DT",
+       "$14\\,000$ DT",
+       "$10\\,000\\times5^{8}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $C_n = C_0(1+t)^{n}$.\n\n**Solution :** $10000\\times1{,}05^{8}\\approx10000\\times1{,}47746 = 14\\,774{,}55$.\n\n**Pourquoi les autres choix sont faux :**\n- $14\\,000$ DT : ce serait en intérêts **simples** : $10000(1+0{,}05\\times8)$\n- $10\\,000\\times5^{8}$ : le facteur annuel est $1{,}05$, non $5$"
+     ],
+     [
+      "On verse $1000$ DT à la fin de chaque année pendant $10$ ans à $5\\,\\%$. Le capital constitué est :",
+      [
+       "$1000\\times\\dfrac{1{,}05^{10}-1}{0{,}05}\\approx12\\,577{,}89$ DT",
+       "$10\\,000$ DT",
+       "$1000\\times1{,}05^{10}\\approx1628{,}89$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule des annuités :** $S_n = a\\dfrac{(1+t)^{n}-1}{t}$ (somme d'une suite géométrique).\n\n**Solution :** $\\dfrac{1{,}05^{10}-1}{0{,}05} = \\dfrac{0{,}628895}{0{,}05} = 12{,}5779$.\n\n**Pourquoi les autres choix sont faux :**\n- $10\\,000$ DT : les intérêts composés ne sont pas pris en compte\n- $1000\\times1{,}05^{10}\\approx1628{,}89$ DT : c'est la valeur d'**un seul** versement placé $10$ ans"
+     ]
+    ]
+   ],
+   [
+    "Statistiques à deux variables et probabilités",
+    "## 📊 Ajustement affine\nPour des données $(x_i, y_i)$, la **droite de régression** de $y$ en $x$ est $y = ax + b$ avec\n$$a = \\dfrac{\\operatorname{Cov}(x,y)}{V(x)},\\qquad b = \\bar y - a\\bar x.$$\n> **Propriété :** la droite passe par le **point moyen** $G(\\bar x,\\bar y)$.\n> Le coefficient de corrélation $r = \\dfrac{\\operatorname{Cov}(x,y)}{\\sigma_x\\sigma_y}$ vérifie $-1\\le r\\le1$ ; plus $\\lvert r\\rvert$ est proche de $1$, meilleur est l'ajustement.\n\n## 🎲 Probabilités utiles\n- Loi binomiale : $P(X=k) = \\dbinom nk p^{k}(1-p)^{n-k}$ ; $E(X)=np$.\n- « Au moins un » : $1 - (1-p)^{n}$.\n- Probabilités conditionnelles et arbre pondéré.\n\n⚠️ **Piège :** une prévision **loin** des données observées est peu fiable (extrapolation).",
+    [
+     [
+      "Pour $x = 1,2,3,4,5$ et $y = 3,5,6,8,10$ ($\\bar x = 3$, $\\bar y = 6{,}4$, $\\operatorname{Cov}=1{,}7\\times2$, $V(x)=2$), la droite de régression est :",
+      [
+       "$y = 1{,}7x + 1{,}3$",
+       "$y = 1{,}7x$",
+       "$y = 6{,}4x + 3$"
+      ],
+      0,
+      "**Théorème / Règle :** $a = \\dfrac{\\operatorname{Cov}}{V(x)}$ et la droite passe par $G(\\bar x,\\bar y)$.\n\n**Solution :** $a = \\dfrac{3{,}4}{2} = 1{,}7$ ; $b = 6{,}4 - 1{,}7\\times3 = 1{,}3$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = 1{,}7x$ : elle ne passerait pas par le point moyen $G(3 ; 6{,}4)$ : $1{,}7\\times3 = 5{,}1 \\ne 6{,}4$\n- $y = 6{,}4x + 3$ : on a confondu les moyennes avec les coefficients"
+     ],
+     [
+      "$5\\,\\%$ des pièces sont défectueuses. On en prélève $20$ au hasard (épreuves indépendantes). $P(\\text{au moins une défectueuse})$ vaut environ :",
+      [
+       "$0{,}642$",
+       "$0{,}05$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** Événement contraire : $P(\\text{au moins un}) = 1 - (1-p)^{n}$.\n\n**Solution :** $1 - 0{,}95^{20}\\approx1-0{,}358 = 0{,}642$.\n\n**Pourquoi les autres choix sont faux :**\n- $0{,}05$ : c'est la probabilité pour **une seule** pièce\n- $1$ : c'est possible mais non certain : $0{,}95^{20}\\approx0{,}358$ est la probabilité qu'**aucune** ne soit défectueuse"
+     ],
+     [
+      "Un taux de corrélation $r = 0{,}99$ signifie que :",
+      [
+       "le nuage est très proche d'une droite croissante",
+       "$99\\,\\%$ des points sont sur la droite",
+       "la variable $x$ est la cause de $y$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\lvert r\\rvert$ proche de $1\\Rightarrow$ bon ajustement affine.\n\n**Solution :** $r>0$ : la droite est croissante ; $r$ proche de $1$ : points presque alignés.\n\n**Pourquoi les autres choix sont faux :**\n- $99\\,\\%$ des points sont sur la droite : $r$ mesure la qualité de l'alignement, non un pourcentage de points\n- la variable $x$ est la cause de $y$ : une forte corrélation n'établit pas une causalité"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : entreprise, intérêts et statistiques (économie et gestion)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Donnez les unités (DT, unités) et interprétez chaque résultat.",
+   [],
+   [
+    [
+     "**Exercice 1 — Bénéfice d'une entreprise.** Le coût total de production de $q$ unités ($0\\le q\\le40$) est $C(q) = q^{2} + 10q + 100$ (en DT) ; le prix de vente unitaire est $40$ DT.\n1. Exprimer la recette $R(q)$ et le bénéfice $B(q)$.\n2. Déterminer le seuil de rentabilité (arrondi à l'unité supérieure).\n3. Pour quelle production le bénéfice est-il maximal ? Quel est-il ?\n4. Étudier le coût moyen $C_M(q)$ et déterminer son minimum.",
+     "**1.** $R(q) = 40q$ et $B(q) = R(q)-C(q) = -q^{2}+30q-100$.\n\n**2.** Le seuil est la plus petite quantité avec $B(q)\\ge0$. $B(q) = 0\\iff q = 15\\pm5\\sqrt5$, soit $q\\approx3{,}82$ ou $q\\approx26{,}18$. L'entreprise est rentable pour $4\\le q\\le26$ : seuil de rentabilité **$4$ unités**.\n\n**3.** **Théorème :** le maximum est atteint si $B'(q)=0$. $B'(q) = -2q+30$, nul en $q=15$ ; $B(15) = -225+450-100 = 125$ DT.\n\n**4.** $C_M(q) = q+10+\\dfrac{100}{q}$, $C_M'(q) = 1-\\dfrac{100}{q^{2}}$, nul en $q=10$ : $C_M$ décroît sur $]0,10]$ puis croît ; minimum $C_M(10) = 30$ DT par unité, égal au coût marginal $C'(10) = 30$ (**propriété** du minimum du coût moyen).",
+     5
+    ],
+    [
+     "**Exercice 2 — Intérêts composés et annuités.** Un capital de $20\\,000$ DT est placé à $4\\,\\%$ par an (intérêts composés).\n1. Calculer le capital au bout de $6$ ans.\n2. Au bout de combien d'années atteindra-t-il $30\\,000$ DT ?\n3. On verse plutôt $2000$ DT à la fin de chaque année pendant $6$ ans au même taux. Quel capital obtient-on ?",
+     "**1.** **Formule :** $C_n = C_0(1+t)^{n}$. $C_6 = 20000\\times1{,}04^{6} \\approx 20000\\times1{,}265319 = 25\\,306{,}38$ DT.\n\n**2.** On cherche $20000\\times1{,}04^{n}\\ge30000\\iff1{,}04^{n}\\ge1{,}5\\iff n\\ge\\dfrac{\\ln1{,}5}{\\ln1{,}04}\\approx\\dfrac{0{,}4055}{0{,}0392}\\approx10{,}34$ (le logarithme conserve l'ordre). Il faut **$11$ ans**.\n\n**3.** **Formule des annuités :** $S_6 = 2000\\times\\dfrac{1{,}04^{6}-1}{0{,}04} = 2000\\times\\dfrac{0{,}265319}{0{,}04}\\approx2000\\times6{,}632975 = 13\\,265{,}95$ DT, pour $12\\,000$ DT versés au total.",
+     5
+    ],
+    [
+     "**Exercice 3 — Production d'une usine.** La production annuelle (en milliers d'unités) vérifie $u_0 = 200$ et $u_{n+1} = 0{,}9u_n + 50$.\n1. Calculer $u_1$ et $u_2$.\n2. On pose $v_n = u_n - 500$. Montrer que $(v_n)$ est géométrique ; en déduire $u_n$.\n3. Déterminer la limite de $(u_n)$ et l'interpréter.\n4. À partir de quelle année la production dépasse-t-elle $400$ milliers d'unités ?",
+     "**1.** $u_1 = 0{,}9\\times200+50 = 230$ et $u_2 = 0{,}9\\times230+50 = 257$.\n\n**2.** $v_{n+1} = u_{n+1}-500 = 0{,}9u_n-450 = 0{,}9(u_n-500) = 0{,}9v_n$ : suite **géométrique** de raison $0{,}9$ et de premier terme $v_0 = -300$. Donc $u_n = 500-300\\times0{,}9^{n}$.\n\n**3.** **Propriété :** $\\lvert q\\rvert<1\\Rightarrow q^{n}\\to0$. Donc $u_n\\to500$ : la production se stabilise autour de $500$ milliers d'unités.\n\n**4.** $u_n>400\\iff300\\times0{,}9^{n}<100\\iff0{,}9^{n}<\\dfrac13\\iff n>\\dfrac{\\ln3}{-\\ln0{,}9}\\approx10{,}43$ : dès $n=11$ (en divisant par $\\ln0{,}9<0$ on inverse l'inégalité).",
+     5
+    ],
+    [
+     "**Exercice 4 — Publicité et ventes.** Les dépenses publicitaires $x$ (en milliers de DT) et les ventes $y$ (en milliers de DT) de cinq mois sont :\n$x$ : $1,\\ 2,\\ 3,\\ 4,\\ 5$ et $y$ : $3,\\ 5,\\ 6,\\ 8,\\ 10$.\n1. Calculer les moyennes $\\bar x$ et $\\bar y$.\n2. Déterminer la droite de régression de $y$ en $x$.\n3. Calculer le coefficient de corrélation et commenter.\n4. Prévoir les ventes pour $x=7$ ; la prévision est-elle fiable ?",
+     "**1.** $\\bar x = 3$ et $\\bar y = \\dfrac{32}{5} = 6{,}4$.\n\n**2.** **Formule :** $a = \\dfrac{\\sum(x_i-\\bar x)(y_i-\\bar y)}{\\sum(x_i-\\bar x)^{2}}$. Numérateur : $6{,}8+1{,}4+0+1{,}6+7{,}2 = 17$ ; dénominateur $10$. Donc $a = 1{,}7$ et $b = \\bar y - a\\bar x = 6{,}4-5{,}1 = 1{,}3$ : $y = 1{,}7x+1{,}3$.\n\n**3.** $\\sum(y_i-\\bar y)^{2} = 29{,}2$ donc $r = \\dfrac{17}{\\sqrt{10\\times29{,}2}}\\approx0{,}995$ : corrélation **très forte**, ajustement affine excellent.\n\n**4.** $y(7) = 1{,}7\\times7+1{,}3 = 13{,}2$ milliers de DT. Cette prévision est une **extrapolation** (hors de $[1,5]$) : elle est plausible mais moins fiable qu'une interpolation.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : économie et gestion (3 heures)",
+   "Six exercices de niveau bac économie et gestion. **Aucun QCM.** Barème sur 20 points. Interprétez chaque résultat dans son contexte économique.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Évolutions successives.** 1. Le prix d'un article augmente de $20\\,\\%$ puis baisse de $20\\,\\%$. Quel est le taux d'évolution global ?\n2. Un loyer a augmenté de $33{,}1\\,\\%$ en trois ans avec le même taux annuel. Déterminer ce taux.",
+     "**1.** **Formule :** les coefficients multiplicateurs se multiplient : $1{,}2\\times0{,}8 = 0{,}96$, soit une **baisse globale de $4\\,\\%$** (non un retour au prix initial).\n\n**2.** Le coefficient global est $1{,}331$. Si $t$ est le taux annuel, $(1+t)^{3} = 1{,}331$, donc $1+t = 1{,}331^{1/3} = 1{,}1$ : le taux annuel est **$10\\,\\%$** (en effet $1{,}1^{3} = 1{,}331$).",
+     3
+    ],
+    [
+     "**Exercice 2 — Équations avec logarithme et exponentielle.** 1. Résoudre $1{,}05^{n}\\ge2$ ($n$ entier) et interpréter (placement à $5\\,\\%$).\n2. Résoudre $3e^{0{,}2t} = 12$.",
+     "**1.** **Propriété :** $\\ln$ est strictement croissante donc $1{,}05^{n}\\ge2\\iff n\\ln1{,}05\\ge\\ln2\\iff n\\ge\\dfrac{\\ln2}{\\ln1{,}05}\\approx14{,}21$. Le plus petit entier est $15$ : **un capital double en $15$ ans** à $5\\,\\%$.\n\n**2.** $e^{0{,}2t} = 4$, donc $0{,}2t = \\ln4$ (car $\\ln$ est la réciproque de $\\exp$) et $t = \\dfrac{\\ln4}{0{,}2} = 5\\ln4\\approx6{,}93$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Coût marginal.** Le coût total est $C(q) = 0{,}5q^{2}+20q+200$ (DT).\n1. Calculer le coût marginal $C_m(q)$.\n2. Calculer $C_m(10)$ et comparer avec $C(11)-C(10)$.\n3. Interpréter.",
+     "**1.** **Définition :** $C_m(q) = C'(q) = q+20$.\n\n**2.** $C_m(10) = 30$ DT. D'autre part $C(11) = 60{,}5+220+200 = 480{,}5$ et $C(10) = 50+200+200 = 450$, donc $C(11)-C(10) = 30{,}5$ DT.\n\n**3.** Le coût marginal $30$ est une très bonne approximation du coût réel $30{,}5$ DT de la $11^{e}$ unité : produire une unité de plus coûte environ $30$ DT.",
+     3
+    ],
+    [
+     "**Exercice 4 — Contrôle qualité.** $5\\,\\%$ des pièces d'une production sont défectueuses. On prélève $20$ pièces indépendamment ; $X$ désigne le nombre de pièces défectueuses.\n1. Donner la loi de $X$ et $E(X)$.\n2. Calculer $P(X=0)$ et $P(X\\ge1)$ (à $10^{-3}$ près).",
+     "**1.** Schéma de Bernoulli de paramètres $n=20$ et $p=0{,}05$ : $X\\sim\\mathcal{B}(20;0{,}05)$ et **$E(X)=np=1$** pièce défectueuse en moyenne.\n\n**2.** $P(X=0) = \\dbinom{20}{0}\\,0{,}05^{0}\\,0{,}95^{20} = 0{,}95^{20}\\approx0{,}358$. **Propriété :** événement contraire, $P(X\\ge1) = 1-P(X=0)\\approx0{,}642$.\n\n*Interprétation :* il y a environ $64\\,\\%$ de chances de trouver au moins une pièce défectueuse dans un lot de $20$, alors que chaque pièce n'est défectueuse qu'avec la probabilité $5\\,\\%$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Recette.** On considère la fonction $R(x) = 10xe^{-0{,}2x}$ pour $x\\ge0$ (recette en milliers de DT, $x$ en dizaines d'euros de publicité).\n1. Calculer la limite de $R$ en $+\\infty$.\n2. Calculer $R'(x)$ et dresser le tableau de variation.\n3. Pour quelle valeur de $x$ la recette est-elle maximale ? La calculer.",
+     "**1.** **Croissances comparées :** $xe^{-0{,}2x}\\to0$, donc $\\displaystyle\\lim_{x\\to+\\infty}R(x) = 0$ : une dépense excessive est inefficace.\n\n**2.** **Formule du produit :** $R'(x) = 10e^{-0{,}2x} - 2xe^{-0{,}2x} = 10(1-0{,}2x)e^{-0{,}2x}$, du signe de $1-0{,}2x$ : $R$ croît sur $[0,5]$ puis décroît sur $[5,+\\infty[$.\n\n**3.** Maximum en $x=5$ : $R(5) = 50e^{-1}\\approx18{,}39$ milliers de DT.",
+     4
+    ],
+    [
+     "**Exercice 6 — Emprunt.** Une entreprise emprunte $5000$ DT à $6\\,\\%$ par an, remboursés par $3$ annuités constantes versées en fin d'année.\n1. Rappeler la formule de l'annuité et calculer $a$ à $10^{-2}$ près.\n2. Calculer le coût total du crédit.\n3. Dresser le tableau d'amortissement de la première année (intérêt, amortissement).",
+     "**1.** **Formule :** $a = \\dfrac{E\\,t}{1-(1+t)^{-n}} = \\dfrac{5000\\times0{,}06}{1-1{,}06^{-3}}$. Avec $1{,}06^{-3}\\approx0{,}839619$ : $a = \\dfrac{300}{0{,}160381}\\approx1870{,}55$ DT.\n\n**2.** Total remboursé : $3\\times1870{,}55 = 5611{,}65$ DT ; coût du crédit (intérêts) : $5611{,}65-5000 = 611{,}65$ DT.\n\n**3.** Première année : intérêt $5000\\times0{,}06 = 300$ DT, amortissement $1870{,}55-300 = 1570{,}55$ DT ; capital restant dû : $5000-1570{,}55 = 3429{,}45$ DT.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "computing",
+  "g": "fr",
+  "t": "Bac Informatique : numération, arithmétique, récurrence et algèbre de Boole",
+  "d": "Révision du bac sciences informatiques : bases de numération, PGCD, Bézout, congruences, chiffrement affine, raisonnement par récurrence, suites et algèbre de Boole ; série pilote et bac blanc corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : numération, arithmétique modulaire et algorithmes",
+    "## 🎯 Le lien entre mathématiques et informatique\nUn ordinateur calcule en **base 2**, chiffre des messages avec des **congruences** et s'appuie sur l'**algorithme d'Euclide**. Voici les outils.\n\n## 1) Systèmes de numération\n- **Base $b$ :** $\\overline{a_na_{n-1}\\dots a_0}^{\\,b} = \\displaystyle\\sum_{k=0}^{n}a_kb^{k}$ avec $0\\le a_k<b$.\n- Décimal $\\to$ base $b$ : **divisions successives** par $b$, restes lus de bas en haut.\n- **Binaire $\\leftrightarrow$ hexadécimal :** regrouper les bits par **4**.\n\n## 2) Divisibilité et congruences\n> **Théorème de Bézout :** $a\\wedge b = 1\\iff\\exists\\,u,v\\in\\mathbb{Z},\\ au+bv = 1$.\n> **Théorème de Gauss :** $a\\mid bc$ et $a\\wedge b = 1\\Rightarrow a\\mid c$.\n> **Algorithme d'Euclide :** $a\\wedge b = b\\wedge r$ où $r$ est le reste de $a$ par $b$ ; le dernier reste non nul est le PGCD.\n\n- $a \\equiv b\\ (n)\\iff n\\mid a-b$ ; on peut additionner, multiplier, élever à une puissance.\n- **Inverse modulaire :** $a$ est inversible modulo $n\\iff a\\wedge n=1$.\n\n⚠️ **Piège :** lire les restes **dans le bon sens** (du dernier au premier) lors de la conversion en base $b$.",
+    [
+     [
+      "L'écriture binaire $1011101_2$ vaut en décimal :",
+      [
+       "$93$",
+       "$101$",
+       "$61$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $\\overline{a_n\\dots a_0}^{2} = \\sum a_k2^{k}$.\n\n**Solution :** $64+16+8+4+1 = 93$.\n\n**Pourquoi les autres choix sont faux :**\n- $101$ : on a lu les bits comme un nombre décimal : il faut pondérer par $2^{k}$\n- $61$ : on a décalé les puissances de $2$ : le bit de poids fort $1$ vaut $2^{6}=64$"
+     ],
+     [
+      "$\\operatorname{PGCD}(252, 198)$ vaut :",
+      [
+       "$18$",
+       "$6$",
+       "$54$"
+      ],
+      0,
+      "**Théorème / Règle :** **Algorithme d'Euclide :** $a\\wedge b = b\\wedge r$.\n\n**Solution :** $252 = 1\\times198+54$ ; $198 = 3\\times54+36$ ; $54 = 1\\times36+18$ ; $36 = 2\\times18$ : dernier reste non nul $18$.\n\n**Pourquoi les autres choix sont faux :**\n- $6$ : c'est un diviseur commun, mais pas le plus grand : $54 = 3\\times18$ et $252$, $198$ sont multiples de $18$\n- $54$ : $54$ ne divise pas $198$ ($198 = 3\\times54+36$)"
+     ],
+     [
+      "L'inverse de $7$ modulo $26$ est :",
+      [
+       "$15$",
+       "$4$",
+       "$19$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème de Bézout :** $7\\wedge26 = 1$, donc un inverse existe.\n\n**Solution :** $7\\times15 = 105 = 4\\times26+1\\equiv1\\pmod{26}$.\n\n**Pourquoi les autres choix sont faux :**\n- $4$ : $7\\times4 = 28\\equiv2\\pmod{26}$, pas $1$\n- $19$ : $7\\times19 = 133 = 5\\times26+3$, pas $1$"
+     ]
+    ]
+   ],
+   [
+    "Raisonnement par récurrence et suites",
+    "## 🔁 Le principe\n> **Théorème (récurrence) :** si $P(n_0)$ est vraie (**initialisation**) et si, pour tout $n\\ge n_0$, $P(n)\\Rightarrow P(n+1)$ (**hérédité**), alors $P(n)$ est vraie pour tout $n\\ge n_0$.\n\n## ✍️ Rédaction type\n1. **Initialisation :** vérifier $P(n_0)$.\n2. **Hérédité :** supposer $P(n)$ pour un $n$ **fixé** (hypothèse de récurrence), démontrer $P(n+1)$.\n3. **Conclusion :** « d'après le principe de récurrence… ».\n\n## 📈 Suites : sens de variation et limite\n- $u_{n+1} - u_n$ ou $\\dfrac{u_{n+1}}{u_n}$ pour comparer.\n> **Théorème de convergence monotone :** toute suite croissante majorée converge ; toute suite décroissante minorée converge.\n- Pour $u_{n+1} = f(u_n)$ avec $f$ continue, la limite $\\ell$ vérifie $\\ell = f(\\ell)$.\n\n⚠️ **Piège :** ne jamais écrire « $P(n)$ est vraie » dans l'hérédité sans préciser que c'est une **hypothèse**.",
+    [
+     [
+      "Pour démontrer par récurrence que $4^{n}-1$ est divisible par $3$, l'hérédité s'appuie sur :",
+      [
+       "$4^{n+1}-1 = 4(4^{n}-1)+3$",
+       "$4^{n+1}-1 = (4^{n}-1)+4$",
+       "$4^{n+1}-1 = 4^{n}-1+1$"
+      ],
+      0,
+      "**Théorème / Règle :** Hérédité : exprimer $P(n+1)$ à l'aide de l'hypothèse $P(n)$.\n\n**Solution :** Si $3\\mid4^{n}-1$, alors $3\\mid4(4^{n}-1)+3 = 4^{n+1}-1$ : somme de deux multiples de $3$.\n\n**Pourquoi les autres choix sont faux :**\n- $4^{n+1}-1 = (4^{n}-1)+4$ : $4^{n+1} = 4\\cdot4^{n}$ et non $4^{n}+4$\n- $4^{n+1}-1 = 4^{n}-1+1$ : cette égalité est fausse : elle revient à $4^{n+1} = 4^{n}+1$"
+     ],
+     [
+      "La suite définie par $u_0 = 0$ et $u_{n+1} = \\sqrt{2+u_n}$ est :",
+      [
+       "croissante et majorée par $2$, donc convergente",
+       "décroissante, donc divergente",
+       "croissante, donc de limite $+\\infty$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème de convergence monotone :** croissante et majorée $\\Rightarrow$ convergente.\n\n**Solution :** Par récurrence $0\\le u_n<2$ : $u_{n+1} = \\sqrt{2+u_n}<\\sqrt4=2$, et $u_{n+1}>u_n\\iff(2-u_n)(1+u_n)>0$.\n\n**Pourquoi les autres choix sont faux :**\n- décroissante, donc divergente : $u_1=\\sqrt2>u_0=0$ : elle croît ; et une suite décroissante **minorée** convergerait\n- croissante, donc de limite $+\\infty$ : elle est majorée par $2$ : le théorème de convergence monotone donne une limite finie"
+     ],
+     [
+      "La limite $\\ell$ de la suite précédente vérifie :",
+      [
+       "$\\ell = \\sqrt{2+\\ell}$, donc $\\ell = 2$",
+       "$\\ell = 0$",
+       "$\\ell = -1$"
+      ],
+      0,
+      "**Théorème / Règle :** Si $u_{n+1} = f(u_n)$ et $f$ est continue : $\\ell = f(\\ell)$.\n\n**Solution :** $\\ell^{2} = \\ell+2\\iff(\\ell-2)(\\ell+1) = 0$ avec $\\ell\\ge0$ : $\\ell = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\ell = 0$ : la suite est croissante à partir de $0$ : sa limite est $\\ge u_1 = \\sqrt2$\n- $\\ell = -1$ : $\\ell^{2}=\\ell+2$ a deux racines $2$ et $-1$, mais $\\ell\\ge0$ car tous les termes sont positifs"
+     ]
+    ]
+   ],
+   [
+    "Algèbre de Boole et chiffrement affine",
+    "## 💡 Algèbre de Boole\nVariables à valeurs dans $\\{0,1\\}$ ; opérations : $A+B$ (**OU**), $A\\cdot B$ (**ET**), $\\overline A$ (**NON**).\n\n> **Propriétés :** $A+\\overline A = 1$ ; $A\\cdot\\overline A = 0$ ; $A+AB = A$ ; $A+\\overline AB = A+B$ ; **lois de De Morgan :** $\\overline{A+B} = \\overline A\\cdot\\overline B$ et $\\overline{AB} = \\overline A+\\overline B$.\n\nLe OU exclusif : $A\\oplus B = A\\overline B+\\overline AB$.\n\n## 🔐 Chiffrement affine\nChiffrer $x\\in\\{0,\\dots,25\\}$ : $y = ax+b \\pmod{26}$ avec $a\\wedge26=1$.\nDéchiffrer : $x = a^{-1}(y-b)\\pmod{26}$ où $a^{-1}$ est l'inverse de $a$ modulo $26$.\n\n⚠️ **Piège :** si $a$ n'est pas premier avec $26$ (par exemple $a=2$ ou $13$), le chiffrement n'est pas réversible.",
+    [
+     [
+      "L'expression $(A+B)(A+\\overline B)$ se simplifie en :",
+      [
+       "$A$",
+       "$A+B$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriétés :** $A\\cdot A = A$, $B\\cdot\\overline B = 0$ et $A+A\\overline B+AB = A$.\n\n**Solution :** $AA + A\\overline B + AB + B\\overline B = A + A(\\overline B+B) = A+A = A$.\n\n**Pourquoi les autres choix sont faux :**\n- $A+B$ : en développant, $B\\overline B = 0$ disparaît et il reste $A$\n- $1$ : l'expression vaut $0$ lorsque $A=0$ : elle n'est pas toujours vraie"
+     ],
+     [
+      "Chiffré par $y = 7x+3 \\pmod{26}$, le nombre $x = 5$ devient :",
+      [
+       "$12$",
+       "$38$",
+       "$35$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $y\\equiv ax+b\\pmod{26}$.\n\n**Solution :** $7\\times5+3 = 38\\equiv38-26 = 12\\pmod{26}$.\n\n**Pourquoi les autres choix sont faux :**\n- $38$ : on a oublié la réduction modulo $26$ : $38 = 26+12$\n- $35$ : on a calculé $7\\times5 = 35$ sans ajouter $b=3$"
+     ],
+     [
+      "Le complément de $\\overline{A+B}$ en utilisant De Morgan est :",
+      [
+       "$\\overline A\\cdot\\overline B$",
+       "$\\overline A+\\overline B$",
+       "$A\\cdot B$"
+      ],
+      0,
+      "**Théorème / Règle :** **Loi de De Morgan :** $\\overline{A+B} = \\overline A\\cdot\\overline B$.\n\n**Solution :** La négation d'un OU est le ET des négations.\n\n**Pourquoi les autres choix sont faux :**\n- $\\overline A+\\overline B$ : c'est $\\overline{AB}$ : le OU et le ET s'échangent, mais ce n'est pas la même loi\n- $A\\cdot B$ : ce serait sans aucune négation"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : numération, arithmétique, récurrence et Boole (sciences informatiques)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Rédigez chaque preuve en citant le théorème ou la propriété utilisée.",
+   [],
+   [
+    [
+     "**Exercice 1 — Bases de numération.** 1. Convertir $1011101_2$ en décimal puis en hexadécimal.\n2. Écrire $250$ en binaire (divisions successives).\n3. Calculer en binaire $1011101_2 + 11111010_2$ et vérifier en décimal.",
+     "**1.** **Définition :** $\\overline{a_n\\dots a_0}^{2} = \\sum a_k2^{k}$. $1011101_2 = 64+16+8+4+1 = 93$. En regroupant par $4$ bits : $0101\\ 1101 = 5\\,\\mathrm{D}_{16}$ (car $5\\times16+13 = 93$).\n\n**2.** $250 = 2\\times125+0$ ; $125 = 2\\times62+1$ ; $62 = 2\\times31+0$ ; $31 = 2\\times15+1$ ; $15 = 2\\times7+1$ ; $7 = 2\\times3+1$ ; $3 = 2\\times1+1$ ; $1 = 2\\times0+1$. En lisant les restes de bas en haut : $250 = 11111010_2$ (vérification : $128+64+32+16+8+2 = 250$).\n\n**3.** $93+250 = 343 = 256+64+16+4+2+1 = 101010111_2$. En effectuant l'addition colonne par colonne avec retenues, on retrouve le même résultat, ce qui valide le calcul.",
+     5
+    ],
+    [
+     "**Exercice 2 — Euclide et Bézout.** 1. Calculer $\\operatorname{PGCD}(252,198)$ par l'algorithme d'Euclide.\n2. Trouver deux entiers $u$ et $v$ tels que $252u+198v = 18$.\n3. Ces nombres $252$ et $198$ sont-ils premiers entre eux ? Justifier.\n4. Résoudre l'équation $14x\\equiv6\\pmod{26}$ (indication : $14\\wedge26 = 2$).",
+     "**1.** **Algorithme d'Euclide :** $252 = 1\\times198+54$ ; $198 = 3\\times54+36$ ; $54 = 1\\times36+18$ ; $36 = 2\\times18+0$. Le PGCD est $18$.\n\n**2.** On remonte : $18 = 54-36 = 54-(198-3\\times54) = 4\\times54-198 = 4(252-198)-198 = 4\\times252-5\\times198$. Donc $(u,v) = (4,-5)$ ; vérification $1008-990 = 18$.\n\n**3.** **Théorème de Bézout :** deux entiers sont premiers entre eux si et seulement si leur PGCD vaut $1$. Ici le PGCD vaut $18\\ne1$ : ils ne sont **pas** premiers entre eux.\n\n**4.** **Propriété :** $ax\\equiv c\\ (n)$ a des solutions $\\iff a\\wedge n\\mid c$. Ici $2\\mid6$ : on divise par $2$ : $7x\\equiv3\\pmod{13}$. L'inverse de $7$ modulo $13$ est $2$ ($14\\equiv1$), donc $x\\equiv6\\pmod{13}$, soit $x\\equiv6$ ou $19\\pmod{26}$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Récurrence.** 1. Démontrer par récurrence que, pour tout $n\\ge1$ : $1+3+5+\\dots+(2n-1) = n^{2}$.\n2. Démontrer par récurrence que, pour tout $n\\in\\mathbb{N}$, $3$ divise $4^{n}-1$.\n3. En déduire que $4^{n}\\equiv1\\pmod 3$ pour tout $n$.",
+     "**1.** *Initialisation :* pour $n=1$, $1 = 1^{2}$. *Hérédité :* soit $n\\ge1$ tel que $1+3+\\dots+(2n-1) = n^{2}$ (**hypothèse de récurrence**). Alors $1+\\dots+(2n-1)+(2n+1) = n^{2}+2n+1 = (n+1)^{2}$. **Conclusion :** par le **théorème de récurrence**, la propriété est vraie pour tout $n\\ge1$.\n\n**2.** *Initialisation :* $4^{0}-1 = 0$ est divisible par $3$. *Hérédité :* si $3\\mid4^{n}-1$, alors $4^{n+1}-1 = 4(4^{n}-1)+3$ est somme de deux multiples de $3$, donc multiple de $3$. Conclusion par récurrence.\n\n**3.** **Définition :** $a\\equiv b\\ (n)\\iff n\\mid a-b$. Comme $3\\mid4^{n}-1$, on a $4^{n}\\equiv1\\pmod3$ pour tout $n$ (ce qui découle aussi de $4\\equiv1\\pmod 3$).",
+     5
+    ],
+    [
+     "**Exercice 4 — Algèbre de Boole.** 1. Simplifier $F = (A+B)(A+\\overline B)$.\n2. Montrer que $A\\oplus B = (A+B)\\cdot\\overline{A\\cdot B}$ en utilisant une table de vérité.\n3. Exprimer $A\\cdot B$ et $A+B$ uniquement à l'aide de la fonction NON-ET (NAND), notée $A\\uparrow B = \\overline{A\\cdot B}$.",
+     "**1.** **Propriétés :** $AA = A$ et $B\\overline B = 0$ : $F = AA+A\\overline B+AB+B\\overline B = A+A(\\overline B+B)+0 = A+A = A$.\n\n**2.** Table $(A,B)$ : $(0,0)\\to A\\oplus B=0$ et $(A+B)\\overline{AB} = 0\\cdot1 = 0$ ; $(0,1)\\to1$ et $1\\cdot1 = 1$ ; $(1,0)\\to1$ et $1\\cdot1 = 1$ ; $(1,1)\\to0$ et $1\\cdot\\overline1 = 1\\cdot0 = 0$. Les colonnes coïncident : l'égalité est démontrée.\n\n**3.** $\\overline A = A\\uparrow A$ ; $A\\cdot B = \\overline{A\\uparrow B} = (A\\uparrow B)\\uparrow(A\\uparrow B)$ ; et par **De Morgan**, $A+B = \\overline{\\overline A\\cdot\\overline B} = \\overline A\\uparrow\\overline B = (A\\uparrow A)\\uparrow(B\\uparrow B)$. Le NAND suffit donc pour construire tout circuit (porte universelle).",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : sciences informatiques (3 heures)",
+   "Six exercices de niveau bac sciences informatiques. **Aucun QCM.** Barème sur 20 points. Citez les théorèmes et propriétés utilisés.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Numération.** Écrire $2025$ en binaire puis en hexadécimal. Vérifier en reconvertissant l'écriture hexadécimale en décimal.",
+     "**Méthode :** divisions successives (ou décomposition en puissances de $2$). $2025 = 1024+512+256+128+64+32+8+1$, donc en binaire $2025 = 11111101001_2$.\n\nEn regroupant par $4$ bits depuis la droite : $0111\\ 1110\\ 1001 = 7\\,\\mathrm{E}\\,9_{16}$.\n\n**Définition :** pour reconvertir, $7\\mathrm{E}9_{16} = 7\\times256+14\\times16+9 = 1792+224+9 = 2025$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 2 — Puissances modulaires.** 1. Déterminer le chiffre des unités de $7^{2025}$.\n2. Déterminer le reste de la division de $2^{100}$ par $9$.",
+     "**1.** **Propriété :** si $a\\equiv b\\ (n)$ alors $a^{k}\\equiv b^{k}\\ (n)$. Modulo $10$ : $7^{1}\\equiv7$, $7^{2}\\equiv9$, $7^{3}\\equiv3$, $7^{4}\\equiv1$ : période $4$. Comme $2025 = 4\\times506+1$, $7^{2025}\\equiv7\\pmod{10}$ : le chiffre des unités est **$7$**.\n\n**2.** Modulo $9$ : $2^{1},2^{2},\\dots,2^{6}\\equiv2,4,8,7,5,1$ : période $6$. Comme $100 = 6\\times16+4$, $2^{100}\\equiv2^{4} = 16\\equiv7\\pmod9$. Le reste est **$7$**.",
+     3
+    ],
+    [
+     "**Exercice 3 — Suites.** Soit $(u_n)$ arithmétique avec $u_0=2$ et de raison $3$ ; soit $(v_n)$ géométrique avec $v_0=3$ et de raison $2$.\n1. Exprimer $u_n$ et $v_n$.\n2. Calculer $S = u_0+\\dots+u_9$ et $T = v_0+\\dots+v_9$.",
+     "**1.** **Formules :** $u_n = u_0+nr = 2+3n$ et $v_n = v_0q^{n} = 3\\cdot2^{n}$.\n\n**2.** **Formule de la somme arithmétique :** nombre de termes $\\times\\dfrac{\\text{premier}+\\text{dernier}}{2}$. $u_9 = 29$, donc $S = 10\\times\\dfrac{2+29}{2} = 155$.\n\n**Formule de la somme géométrique :** $T = v_0\\dfrac{q^{10}-1}{q-1} = 3\\times(2^{10}-1) = 3\\times1023 = 3069$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Chiffrement affine.** On chiffre une lettre de rang $x\\in\\{0,\\dots,25\\}$ par $y\\equiv7x+3\\pmod{26}$.\n1. Justifier que ce chiffrement est réversible et déterminer l'inverse de $7$ modulo $26$.\n2. Établir la formule de déchiffrement.\n3. Chiffrer $x=5$ puis retrouver $x$.",
+     "**1.** **Théorème de Bézout :** $7$ est inversible modulo $26$ car $7\\wedge26 = 1$. $7\\times15 = 105 = 4\\times26+1$, donc l'inverse est $15$.\n\n**2.** De $y\\equiv7x+3$ on tire $y-3\\equiv7x$ puis, en multipliant par $15$, $15(y-3)\\equiv105x\\equiv x\\pmod{26}$ : $x\\equiv15(y-3)\\pmod{26}$.\n\n**3.** $y = 7\\times5+3 = 38\\equiv12$. Déchiffrement : $15\\times(12-3) = 135 = 5\\times26+5\\equiv5$ : on retrouve bien $x=5$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Une suite récurrente.** On pose $u_0 = 0$ et $u_{n+1} = \\sqrt{2+u_n}$.\n1. Montrer par récurrence que, pour tout $n$, $0\\le u_n<2$.\n2. Montrer que $(u_n)$ est croissante.\n3. En déduire que $(u_n)$ converge et déterminer sa limite.",
+     "**1.** *Initialisation :* $u_0 = 0\\in[0,2[$. *Hérédité :* si $0\\le u_n<2$, alors $2\\le2+u_n<4$ et, la racine étant croissante, $\\sqrt2\\le u_{n+1}<2$. Conclusion par récurrence.\n\n**2.** $u_{n+1}>u_n\\iff\\sqrt{2+u_n}>u_n\\iff2+u_n>u_n^{2}$ (les deux membres sont positifs) $\\iff(2-u_n)(1+u_n)>0$, vrai car $0\\le u_n<2$.\n\n**3.** **Théorème de convergence monotone :** croissante et majorée, elle converge vers $\\ell\\in[\\sqrt2,2]$. Par continuité de $x\\mapsto\\sqrt{2+x}$, $\\ell = \\sqrt{2+\\ell}$, soit $\\ell^{2}-\\ell-2 = 0$, de racines $2$ et $-1$. Comme $\\ell\\ge0$ : $\\ell=2$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Circuit logique.** Soit $F(A,B) = A\\overline B+AB+\\overline AB$.\n1. Dresser la table de vérité de $F$.\n2. Simplifier $F$ par le calcul booléen.\n3. Réaliser $F$ avec une seule porte et justifier en utilisant les lois de De Morgan que $F = \\overline{\\overline A\\cdot\\overline B}$.",
+     "**1.** $F=1$ pour $(1,0)$, $(1,1)$ et $(0,1)$ ; $F=0$ pour $(0,0)$ : c'est exactement la table du OU.\n\n**2.** **Propriétés :** $A\\overline B+AB = A(\\overline B+B) = A$, puis $A+\\overline AB = A+B$ (absorption). Donc $F = A+B$.\n\n**3.** **Loi de De Morgan :** $\\overline{\\overline A\\cdot\\overline B} = \\overline{\\overline A}+\\overline{\\overline B} = A+B = F$. Le circuit se réalise avec une seule porte OU à deux entrées (ou avec un NAND dont les entrées sont $\\overline A$ et $\\overline B$).",
      4
     ]
    ]
