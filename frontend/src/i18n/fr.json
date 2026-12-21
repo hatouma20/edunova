@@ -513,7 +513,7 @@
       "mode_faithful_hint": "le texte lisible reste modifiable ; formules, schémas, tableaux et textes en arabe sont repris tels quels, en images exactes que l'on peut déplacer ou supprimer",
       "mode_pages": "Garder la mise en page",
       "mode_pages_hint": "chaque page devient une image identique au PDF, mais non modifiable (60 pages au plus)",
-      "mode_text": "Texte modifiable (recommandé)",
+      "mode_text": "Texte seul",
       "mode_text_hint": "le texte du PDF passe dans l'éditeur et se modifie librement ; les formules et schémas dessinés dans un PDF sont perdus (un document Word garde formules et images)"
     },
     "formatHint": "Mise en forme : ## titre, **gras**, *italique*, - liste, 1. liste numérotée, {'|'} a {'|'} b {'|'} pour un tableau, $x^2$ pour une formule."

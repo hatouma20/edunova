@@ -513,7 +513,7 @@
       "mode_faithful_hint": "readable text stays editable; formulas, diagrams, tables and Arabic text are kept exactly as they are, as images you can move or delete",
       "mode_pages": "Keep the layout",
       "mode_pages_hint": "each page becomes an image identical to the PDF, but not editable (60 pages at most)",
-      "mode_text": "Editable text (recommended)",
+      "mode_text": "Text only",
       "mode_text_hint": "the PDF text goes into the editor and can be changed freely; formulas and diagrams drawn in a PDF are lost (a Word document keeps formulas and images)"
     },
     "formatHint": "Formatting: ## heading, **bold**, *italic*, - list, 1. numbered list, {'|'} a {'|'} b {'|'} for a table, $x^2$ for a formula."
