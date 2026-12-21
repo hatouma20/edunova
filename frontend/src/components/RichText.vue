@@ -31,6 +31,9 @@ const source = (id: string) => `/api/v1/courses/${props.courseId}/images/${id}`
           </tbody>
         </table>
       </div>
+      <aside v-else-if="block.kind === 'quote'" class="rounded-xl border-s-4 border-indigo-500 bg-indigo-50 px-4 py-3 text-indigo-950" dir="auto" data-test="callout">
+        <RichText :text="block.text" :course-id="courseId" :small="small" />
+      </aside>
       <MathView v-else-if="block.kind === 'equation'" :latex="block.latex" display />
       <FigureView v-else-if="block.kind === 'fig'" :name="block.name" :query="block.query" :alt="block.alt" />
       <img v-else-if="block.kind === 'img' && courseId" :src="source(block.id)" :alt="block.alt" loading="lazy" class="h-auto max-w-full self-center rounded-xl border border-slate-200" />

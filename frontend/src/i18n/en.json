@@ -48,7 +48,8 @@
     "myHomework": "My assignments",
     "myMeetings": "My meetings",
     "catalog": "Catalogue",
-    "myStudents": "My students"
+    "myStudents": "My students",
+    "teacherAssessments": "Series and exams"
   },
   "shell": {
     "adminSpace": "Admin panel",
@@ -544,7 +545,26 @@
     "copies": "Students’ work",
     "noCopies": "No work yet.",
     "outOf": "Points out of {points}",
-    "feedback": "Comment for the student"
+    "feedback": "Comment for the student",
+    "teacherTitle": "Homework and exams",
+    "teacherLead": "Publish your exercise series, homework and exams; edit them after publication or delete them.",
+    "teacherEmpty": "No homework or exam yet. Pick a course above to create one.",
+    "pickCourse": "Pick the course, then the type of work.",
+    "course": "Course",
+    "allCourses": "All courses",
+    "state": "Status",
+    "newHomework": "New series / homework",
+    "newExam": "New exam",
+    "homeworks": "Series and homework",
+    "exams": "Exams",
+    "questionCount": "{count} exercise(s)",
+    "edit": "Edit",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "remove": "Delete",
+    "confirmRemove": "Confirm deletion",
+    "dateGone": "Date passed: edit it",
+    "toGrade": "{count} to grade"
   },
   "library": {
     "title": "Course library",

@@ -1,0 +1,734 @@
+[
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Bac Mathématiques : analyse (exponentielle, logarithme, intégrales, équations différentielles)",
+  "d": "Le cours de synthèse d'analyse pour le bac mathématiques : formules, méthode d'étude de fonction en 7 étapes, théorèmes, une série pilote et un bac blanc de 3 heures, tous corrigés avec le théorème utilisé.",
+  "lessons": [
+   [
+    "Le cours en une page : exponentielle, logarithme et limites",
+    "## 🎯 Ce que vous devez savoir par cœur\nAu bac, 60 % des erreurs en analyse viennent de **cinq formules** mal retenues. Les voici, avec leurs conditions.\n\n## 1) Logarithme népérien ($x > 0$)\n- $\\ln(ab) = \\ln a + \\ln b$ ; $\\ln\\dfrac{a}{b} = \\ln a - \\ln b$ ; $\\ln(a^n) = n\\ln a$.\n- $\\ln x = y \\iff x = e^{y}$ ; $\\ln 1 = 0$ ; $\\ln e = 1$.\n- $(\\ln u)' = \\dfrac{u'}{u}$ (avec $u > 0$) ; $\\ln$ est **strictement croissante** : $\\ln a < \\ln b \\iff a < b$.\n\n## 2) Exponentielle\n- $e^{a+b} = e^a e^b$ ; $(e^{u})' = u'\\,e^{u}$ ; $e^{x} > 0$ pour tout réel $x$.\n- $e^{x} = e^{y} \\iff x = y$ et $e^{x} \\le e^{y} \\iff x \\le y$.\n\n## 3) Limites à connaître\n| Forme | Résultat |\n|---|---|\n| $\\displaystyle\\lim_{x\\to+\\infty} \\dfrac{e^{x}}{x^{n}}$ | $+\\infty$ |\n| $\\displaystyle\\lim_{x\\to-\\infty} x^{n}e^{x}$ | $0$ |\n| $\\displaystyle\\lim_{x\\to+\\infty} \\dfrac{\\ln x}{x^{n}}$ | $0$ |\n| $\\displaystyle\\lim_{x\\to0^{+}} x^{n}\\ln x$ | $0$ |\n| $\\displaystyle\\lim_{x\\to0} \\dfrac{e^{x}-1}{x}$ | $1$ |\n| $\\displaystyle\\lim_{x\\to0} \\dfrac{\\ln(1+x)}{x}$ | $1$ |\n\n**Théorème des croissances comparées :** en $+\\infty$, l'exponentielle l'emporte sur toute puissance, et toute puissance l'emporte sur le logarithme.\n\n## 4) Équations et inéquations\n- Avec $\\ln$ : **toujours écrire le domaine d'abord** (arguments strictement positifs).\n- Avec $e^{x}$ : poser $t = e^{x}$ (donc $t > 0$) pour se ramener à un polynôme.\n\n⚠️ **Piège :** $\\ln(a+b) \\ne \\ln a + \\ln b$. Seul le **produit** se transforme en somme.",
+    [
+     [
+      "Pour $x > 1$, l'équation $\\ln(x-1) + \\ln(x+2) = \\ln 4$ a pour solution :",
+      [
+       "$x = 2$",
+       "$x = -3$",
+       "$x = 2$ et $x = -3$"
+      ],
+      0,
+      "**Théorème / Règle :** $\\ln a + \\ln b = \\ln(ab)$ pour $a,b>0$ ; $\\ln$ est injective.\n\n**Solution :** $(x-1)(x+2) = 4 \\iff x^{2}+x-6 = 0 \\iff x = 2$ ou $x = -3$. Domaine : $x>1$. Donc $x = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $x = -3$ : elle annule l'équation du second degré mais $-3 \\notin ]1,+\\infty[$ : le domaine l'exclut\n- $x = 2$ et $x = -3$ : on a oublié de vérifier le domaine : $\\ln(-4)$ n'existe pas"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to+\\infty} (x^{2}-3x)\\,e^{-x}$ vaut :",
+      [
+       "$0$",
+       "$+\\infty$",
+       "$-\\infty$"
+      ],
+      0,
+      "**Théorème / Règle :** Croissances comparées : $\\displaystyle\\lim_{x\\to+\\infty} x^{n}e^{-x} = 0$.\n\n**Solution :** $(x^{2}-3x)e^{-x} = x^{2}e^{-x} - 3x e^{-x} \\to 0 - 0 = 0$.\n\n**Pourquoi les autres choix sont faux :**\n- $+\\infty$ : on a pris $x^2$ qui tend vers $+\\infty$ sans voir que $e^{-x}$ tend vers $0$ **plus vite**\n- $-\\infty$ : le signe de $-3x$ ne décide pas : le terme dominant est $x^2e^{-x}$, positif"
+     ],
+     [
+      "Dérivée de $f(x) = \\ln(x^{2}+1)$ :",
+      [
+       "$\\dfrac{2x}{x^{2}+1}$",
+       "$\\dfrac{1}{x^{2}+1}$",
+       "$2x\\ln(x^{2}+1)$"
+      ],
+      0,
+      "**Théorème / Règle :** $(\\ln u)' = \\dfrac{u'}{u}$ lorsque $u > 0$.\n\n**Solution :** $u = x^{2}+1$ donc $u' = 2x$ et $f'(x) = \\dfrac{2x}{x^{2}+1}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{1}{x^{2}+1}$ : on a oublié le facteur $u' = 2x$ de la formule $(\\ln u)' = u'/u$\n- $2x\\ln(x^{2}+1)$ : ce n'est pas la dérivée d'un produit : $\\ln$ de $u$ se dérive en $u'/u$"
+     ]
+    ]
+   ],
+   [
+    "Méthode : l'étude complète d'une fonction en 7 étapes",
+    "## 🧭 La recette qui rapporte tous les points\nUn sujet d'analyse suit presque toujours **le même scénario**. Apprenez-le comme une checklist.\n\n1. **Domaine de définition** (dénominateurs $\\ne 0$, $\\ln$ : argument $>0$).\n2. **Limites aux bornes** (et formes indéterminées : factoriser le terme dominant).\n3. **Asymptotes** : verticale si limite infinie en un réel ; horizontale $y = \\ell$ si $\\lim = \\ell$ ; oblique $y = ax+b$ si $\\lim (f(x)-ax-b) = 0$.\n4. **Dérivée** et **signe** de $f'$ (souvent un facteur $e^{x}$ ou $\\dfrac1x$ toujours positif).\n5. **Tableau de variation** avec les valeurs aux extrema.\n6. **Tangente** en $a$ : $y = f'(a)(x-a) + f(a)$.\n7. **Équation $f(x) = k$** : théorème des valeurs intermédiaires.\n\n## 📌 Théorème des valeurs intermédiaires (corollaire)\n> Si $f$ est **continue et strictement monotone** sur $[a,b]$ et si $f(a)\\,f(b) < 0$, alors l'équation $f(x) = 0$ admet **une solution unique** dans $]a,b[$.\n\nPour l'encadrer : calculer $f$ en des valeurs successives (balayage) jusqu'à l'amplitude voulue.\n\n## 🔎 Branches infinies d'une courbe\n- $\\dfrac{f(x)}{x} \\to \\infty$ : **branche parabolique** de direction $(Oy)$.\n- $\\dfrac{f(x)}{x} \\to a$ et $f(x) - ax \\to \\infty$ : branche parabolique de direction $y = ax$.\n\n⚠️ **Piège :** écrire « $f$ est croissante car $f'(x)>0$ » sans **justifier le signe** de $f'$ vaut zéro point au barème.",
+    [
+     [
+      "$f(x) = (2x+1)e^{-x}$. Le signe de $f'(x)$ est celui de :",
+      [
+       "$1 - 2x$",
+       "$2x+1$",
+       "$-e^{-x}$"
+      ],
+      0,
+      "**Théorème / Règle :** $(uv)' = u'v + uv'$ et $(e^{-x})' = -e^{-x}$.\n\n**Solution :** $f'(x) = 2e^{-x} - (2x+1)e^{-x} = (1-2x)e^{-x}$ et $e^{-x} > 0$.\n\n**Pourquoi les autres choix sont faux :**\n- $2x+1$ : c'est le signe de $f$, pas de $f'$\n- $-e^{-x}$ : on a retenu la dérivée du seul facteur $e^{-x}$ en oubliant la règle du produit"
+     ],
+     [
+      "$f$ est continue et strictement croissante sur $[1,2]$ avec $f(1) = -0{,}3$ et $f(2) = 3$. L'équation $f(x) = 0$ a :",
+      [
+       "une solution unique dans $]1,2[$",
+       "au moins une solution, peut-être plusieurs",
+       "aucune solution garantie"
+      ],
+      0,
+      "**Théorème / Règle :** Corollaire du TVI : continue + strictement monotone + changement de signe $\\Rightarrow$ solution unique.\n\n**Solution :** $f(1)<0<f(2)$, $f$ continue et strictement croissante : une unique solution dans $]1,2[$.\n\n**Pourquoi les autres choix sont faux :**\n- au moins une solution, peut-être plusieurs : la stricte monotonie garantit l'**unicité**\n- aucune solution garantie : $f$ continue change de signe : le TVI garantit l'existence"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x} = 2$ et $\\displaystyle\\lim_{x\\to+\\infty}(f(x) - 2x) = -\\infty$. La courbe admet en $+\\infty$ :",
+      [
+       "une branche parabolique de direction $y = 2x$",
+       "l'asymptote oblique $y = 2x$",
+       "une branche parabolique de direction $(Oy)$"
+      ],
+      0,
+      "**Théorème / Règle :** Asymptote oblique $\\iff \\lim (f(x) - ax - b) = 0$ ; sinon, branche parabolique.\n\n**Solution :** La pente $2$ existe mais l'écart à la droite diverge : branche parabolique de direction $y = 2x$.\n\n**Pourquoi les autres choix sont faux :**\n- l'asymptote oblique $y = 2x$ : il faudrait que $f(x)-2x \\to 0$, ici la limite est $-\\infty$\n- une branche parabolique de direction $(Oy)$ : cela exigerait $f(x)/x\\to\\pm\\infty$"
+     ]
+    ]
+   ],
+   [
+    "Intégrales, primitives et équations différentielles",
+    "## ∫ Les outils du chapitre\n## 1) Primitives usuelles\n| $f(x)$ | une primitive $F(x)$ |\n|---|---|\n| $x^{n}$ ($n\\ne-1$) | $\\dfrac{x^{n+1}}{n+1}$ |\n| $\\dfrac1x$ | $\\ln\\lvert x\\rvert$ |\n| $e^{ax}$ | $\\dfrac{1}{a}e^{ax}$ |\n| $\\dfrac{u'}{u}$ | $\\ln\\lvert u\\rvert$ |\n| $u'e^{u}$ | $e^{u}$ |\n| $u'u^{n}$ | $\\dfrac{u^{n+1}}{n+1}$ |\n\n## 2) Intégration par parties\n> **Théorème :** si $u$ et $v$ sont dérivables à dérivées continues sur $[a,b]$,\n> $$\\int_a^b u(x)\\,v'(x)\\,dx = \\Big[u(x)\\,v(x)\\Big]_a^b - \\int_a^b u'(x)\\,v(x)\\,dx.$$\n\nAstuce : choisir pour $u$ la fonction qui **se simplifie en dérivant** ($x$, $\\ln x$).\n\n## 3) Aire entre deux courbes\nSi $f \\ge g$ sur $[a,b]$, l'aire vaut $\\displaystyle\\int_a^b \\big(f(x)-g(x)\\big)\\,dx$ (en unités d'aire).\n\n## 4) Équation différentielle $y' = ay + b$ ($a \\ne 0$)\n> **Théorème :** les solutions sont $y(x) = Ce^{ax} - \\dfrac{b}{a}$, $C \\in \\mathbb{R}$. Avec la condition $y(x_0) = y_0$, $C$ est **unique**.\n\n⚠️ **Piège :** oublier la constante $-\\dfrac{b}{a}$ (solution particulière constante).",
+    [
+     [
+      "$\\displaystyle\\int_0^{1}\\dfrac{2x}{x^{2}+1}\\,dx$ vaut :",
+      [
+       "$\\ln 2$",
+       "$\\dfrac{1}{2}\\ln 2$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** $\\displaystyle\\int \\dfrac{u'}{u} = \\ln\\lvert u\\rvert$.\n\n**Solution :** $\\big[\\ln(x^{2}+1)\\big]_0^{1} = \\ln 2 - \\ln 1 = \\ln 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{1}{2}\\ln 2$ : on a divisé par $2$ en trop : $2x$ est exactement $u'$\n- $1$ : on a calculé $\\int 2x\\,dx$ sans tenir compte du dénominateur"
+     ],
+     [
+      "Les solutions de $y' = -2y + 4$ sont :",
+      [
+       "$y = Ce^{-2x} + 2$",
+       "$y = Ce^{-2x}$",
+       "$y = Ce^{-2x} - 2$"
+      ],
+      0,
+      "**Théorème / Règle :** $y' = ay + b \\Rightarrow y = Ce^{ax} - \\dfrac{b}{a}$.\n\n**Solution :** $a = -2$ et $b = 4$ donc $-\\dfrac{b}{a} = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = Ce^{-2x}$ : c'est la solution de l'équation **sans second membre** ; il manque la solution constante $-b/a = 2$\n- $y = Ce^{-2x} - 2$ : la constante est $-\\dfrac{b}{a} = -\\dfrac{4}{-2} = +2$ : erreur de signe"
+     ],
+     [
+      "$\\displaystyle\\int_0^{1} x\\,e^{x}\\,dx$ vaut :",
+      [
+       "$1$",
+       "$e - 1$",
+       "$\\dfrac{e}{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** Intégration par parties avec $u = x$ et $v' = e^{x}$.\n\n**Solution :** $[xe^{x}]_0^1 - \\int_0^1 e^{x}dx = e - (e - 1) = 1$.\n\n**Pourquoi les autres choix sont faux :**\n- $e - 1$ : on a intégré $e^x$ en ignorant le facteur $x$\n- $\\dfrac{e}{2}$ : ce serait $\\int x\\,dx\\times\\int e^{x}\\,dx$ : une intégrale de produit n'est pas le produit des intégrales"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote d'analyse : exponentielle, intégrales et suites",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Rédigez chaque réponse en citant le théorème utilisé, puis comparez avec le corrigé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Étude d'une fonction exponentielle.** Soit $f(x) = (2x+1)e^{-x}$ sur $\\mathbb{R}$ et $\\mathcal{C}$ sa courbe.\n1. Calculer les limites de $f$ en $+\\infty$ et en $-\\infty$. Interpréter graphiquement.\n2. Calculer $f'(x)$, étudier son signe et dresser le tableau de variation.\n3. Écrire l'équation de la tangente $T$ à $\\mathcal{C}$ au point d'abscisse $0$.\n4. Montrer que l'équation $f(x) = 1$ admet exactement deux solutions : $0$ et un réel $\\alpha$, puis vérifier que $1{,}2 < \\alpha < 1{,}3$.",
+     "**1.** *Croissances comparées* : $\\displaystyle\\lim_{x\\to+\\infty} xe^{-x} = 0$ et $e^{-x}\\to0$, donc $f(x) = 2xe^{-x}+e^{-x} \\to 0$ : asymptote $y = 0$ en $+\\infty$. En $-\\infty$ : $2x+1 \\to -\\infty$ et $e^{-x} \\to +\\infty$, donc $f \\to -\\infty$.\n\n**2.** **Propriété :** $(uv)' = u'v+uv'$. $f'(x) = 2e^{-x} - (2x+1)e^{-x} = (1-2x)e^{-x}$ ; comme $e^{-x}>0$, $f'$ a le signe de $1-2x$ : $f$ croît sur $]-\\infty,\\tfrac12]$ et décroît sur $[\\tfrac12,+\\infty[$. Maximum $f(\\tfrac12) = 2e^{-1/2} \\approx 1{,}21$.\n\n**3.** $f(0)=1$ et $f'(0)=1$ : $T : y = x+1$.\n\n**4.** $f(0) = 1$. Sur $]-\\infty,\\tfrac12]$, $f$ est strictement croissante : $0$ y est la **seule** solution. Sur $[\\tfrac12,+\\infty[$, $f$ est continue, strictement décroissante de $1{,}21$ à $0$ : par le **théorème des valeurs intermédiaires** (corollaire), $f(x)=1$ y admet une unique solution $\\alpha$. Enfin $f(1{,}2) = 3{,}4e^{-1,2} \\approx 1{,}024 > 1$ et $f(1{,}3) = 3{,}6e^{-1,3} \\approx 0{,}981 < 1$, donc $1{,}2<\\alpha<1{,}3$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Intégration par parties et aire.** On pose $I = \\displaystyle\\int_0^{1} xe^{x}\\,dx$ et $J = \\displaystyle\\int_1^{e}\\ln x\\,dx$.\n1. Calculer $I$ et $J$ à l'aide d'une intégration par parties.\n2. Soient $\\mathcal{C}_1$ et $\\mathcal{C}_2$ les courbes de $x\\mapsto e^{x}$ et $x\\mapsto xe^{x}$. Montrer que $\\mathcal{C}_1$ est au-dessus de $\\mathcal{C}_2$ sur $[0,1]$, puis calculer l'aire (en unités d'aire) du domaine qu'elles délimitent entre $x=0$ et $x=1$.\n3. Donner une valeur approchée de cette aire à $10^{-2}$ près.",
+     "**Théorème (intégration par parties) :** $\\displaystyle\\int_a^b uv' = [uv]_a^b - \\int_a^b u'v$.\n\n**1.** Pour $I$ : $u = x$, $v' = e^{x}$ donc $u'=1$, $v=e^{x}$ : $I = [xe^{x}]_0^1 - \\int_0^1 e^{x}dx = e - (e-1) = 1$. Pour $J$ : $u=\\ln x$, $v'=1$, $u'=\\tfrac1x$, $v=x$ : $J = [x\\ln x]_1^{e} - \\int_1^{e} 1\\,dx = e - (e-1) = 1$.\n\n**2.** $e^{x} - xe^{x} = (1-x)e^{x} \\ge 0$ sur $[0,1]$ car $1-x\\ge0$ et $e^{x}>0$ : $\\mathcal{C}_1$ est au-dessus. **Propriété :** si $f\\ge g$ sur $[a,b]$, l'aire vaut $\\int_a^b (f-g)$. Ici $\\mathcal{A} = \\int_0^1 e^{x}dx - \\int_0^1 xe^{x}dx = (e-1) - I = e-2$.\n\n**3.** $e \\approx 2{,}71828$, donc $\\mathcal{A} = e - 2 \\approx 0{,}72$ unité d'aire.",
+     5
+    ],
+    [
+     "**Exercice 3 — Suite définie par récurrence.** On pose $u_0 = 1$ et $u_{n+1} = \\ln(1+u_n)$ pour tout $n \\in \\mathbb{N}$.\n1. Soit $g(x) = x - \\ln(1+x)$ sur $[0,+\\infty[$. Étudier $g$ et en déduire que $\\ln(1+x) \\le x$, avec égalité seulement pour $x = 0$.\n2. Montrer par récurrence que $u_n > 0$ pour tout $n$.\n3. Montrer que $(u_n)$ est décroissante, puis qu'elle converge.\n4. Déterminer sa limite.",
+     "**1.** $g'(x) = 1 - \\dfrac{1}{1+x} = \\dfrac{x}{1+x} > 0$ pour $x>0$ : $g$ est strictement croissante, avec $g(0)=0$ ; donc $g(x) > 0$ pour $x > 0$, soit $\\ln(1+x) < x$, et égalité seulement en $0$.\n\n**2.** *Raisonnement par récurrence.* $u_0 = 1 > 0$. Si $u_n > 0$ alors $1+u_n > 1$ donc $u_{n+1} = \\ln(1+u_n) > 0$ (car $\\ln$ est strictement positive sur $]1,+\\infty[$).\n\n**3.** D'après la question 1 appliquée à $x=u_n>0$ : $u_{n+1} = \\ln(1+u_n) < u_n$ : la suite est décroissante. **Théorème de convergence monotone :** toute suite décroissante et minorée converge ; elle est minorée par $0$, donc elle converge vers $\\ell \\ge 0$.\n\n**4.** La fonction $x\\mapsto\\ln(1+x)$ est continue, donc $\\ell$ vérifie $\\ell = \\ln(1+\\ell)$, soit $g(\\ell)=0$. D'après la question 1, cela impose $\\ell = 0$. Ainsi $\\displaystyle\\lim u_n = 0$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Équation différentielle et refroidissement.** Un café est servi à $90\\,^\\circ\\text{C}$ dans une pièce à $20\\,^\\circ\\text{C}$. Sa température $T(t)$, en $^\\circ\\text{C}$, à l'instant $t$ (en minutes) vérifie $T'(t) = -0{,}1\\,(T(t) - 20)$ avec $T(0) = 90$.\n1. Écrire l'équation sous la forme $T' = aT + b$ et la résoudre.\n2. Déterminer l'unique solution vérifiant $T(0)=90$.\n3. Étudier le sens de variation de $T$ et sa limite en $+\\infty$. Interpréter.\n4. À quel instant le café atteint-il $50\\,^\\circ\\text{C}$ ? (Donner la valeur exacte puis une valeur approchée à $0{,}1$ près.)",
+     "**1.** $T' = -0{,}1T + 2$ : $a=-0{,}1$, $b=2$. **Théorème :** les solutions de $y'=ay+b$ ($a\\neq0$) sont $y = Ce^{ax} - \\dfrac{b}{a}$. Ici $-\\dfrac{b}{a} = 20$, donc $T(t) = Ce^{-0,1t} + 20$.\n\n**2.** $T(0) = C + 20 = 90$ donne $C = 70$ : $T(t) = 70e^{-0,1t} + 20$.\n\n**3.** $T'(t) = -7e^{-0,1t} < 0$ : $T$ est strictement décroissante. Comme $e^{-0,1t} \\to 0$, $\\displaystyle\\lim_{t\\to+\\infty} T(t) = 20$ : le café tend vers la température de la pièce (asymptote $y=20$).\n\n**4.** $T(t) = 50 \\iff 70e^{-0,1t} = 30 \\iff e^{-0,1t} = \\dfrac37 \\iff -0{,}1t = \\ln\\dfrac37 \\iff t = 10\\ln\\dfrac73$ (car $\\ln$ est la bijection réciproque de $\\exp$). Avec $\\ln\\dfrac73 \\approx 0{,}847$, on obtient $t \\approx 8{,}5$ minutes.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc d'analyse : durée 3 heures",
+   "Six exercices de niveau bac mathématiques. **Aucun QCM.** Justifiez chaque réponse en citant le théorème utilisé. Le barème est sur 20 points.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Équations.** 1. Résoudre dans $]1,+\\infty[$ : $\\ln(x-1) + \\ln(x+2) = \\ln 4$.\n2. Résoudre dans $\\mathbb{R}$ : $e^{2x} - 3e^{x} + 2 \\le 0$.\nOn précisera à chaque fois le domaine ou le changement de variable.",
+     "**1.** **Propriété :** $\\ln a+\\ln b = \\ln(ab)$ pour $a,b>0$ et $\\ln$ est injective. L'équation équivaut à $(x-1)(x+2)=4$, soit $x^{2}+x-6=0$, de racines $2$ et $-3$. Comme $x>1$, seule $x = 2$ convient.\n\n**2.** Posons $t = e^{x} > 0$. L'inéquation devient $t^{2}-3t+2 = (t-1)(t-2) \\le 0$, soit $1 \\le t \\le 2$ (signe d'un trinôme entre ses racines). Comme $\\ln$ est strictement croissante, $1\\le e^{x}\\le 2 \\iff 0 \\le x \\le \\ln 2$. Ensemble des solutions : $[0,\\ln 2]$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Limites.** Calculer, en justifiant : \na) $\\displaystyle\\lim_{x\\to0}\\dfrac{e^{3x}-1}{x}$ ; b) $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\ln x}{x^{2}}$ ; c) $\\displaystyle\\lim_{x\\to+\\infty}(x-\\ln x)$ ; d) $\\displaystyle\\lim_{x\\to0^{+}}x^{2}\\ln x$.",
+     "**Théorème des croissances comparées** et limite de référence $\\displaystyle\\lim_{h\\to0}\\dfrac{e^{h}-1}{h} = 1$.\n\na) $\\dfrac{e^{3x}-1}{x} = 3\\cdot\\dfrac{e^{3x}-1}{3x} \\to 3\\times1 = 3$.\nb) $\\dfrac{\\ln x}{x^{2}} \\to 0$ (le logarithme est négligeable devant toute puissance).\nc) Forme indéterminée $+\\infty-\\infty$ : $x - \\ln x = x\\left(1 - \\dfrac{\\ln x}{x}\\right)$ et $\\dfrac{\\ln x}{x}\\to0$, donc le produit tend vers $+\\infty$.\nd) $x^{2}\\ln x \\to 0$ en $0^{+}$ (croissances comparées en $0$).",
+     3
+    ],
+    [
+     "**Exercice 3 — Étude locale.** Soit $g(x) = \\ln(x^{2}+1)$ sur $\\mathbb{R}$.\n1. Montrer que $g$ est paire et calculer $g'(x)$.\n2. Dresser le tableau de variation de $g$.\n3. Écrire l'équation de la tangente à la courbe au point d'abscisse $1$.\n4. Calculer $g''(x)$ et montrer que la courbe admet deux points d'inflexion.",
+     "**1.** $g(-x) = \\ln((-x)^2+1) = g(x)$ : $g$ est paire (courbe symétrique par rapport à $(Oy)$). **Propriété :** $(\\ln u)' = \\dfrac{u'}{u}$, donc $g'(x) = \\dfrac{2x}{x^{2}+1}$.\n\n**2.** $x^{2}+1>0$, donc $g'$ a le signe de $x$ : $g$ décroît sur $]-\\infty,0]$, croît sur $[0,+\\infty[$, minimum $g(0)=0$ ; $\\displaystyle\\lim_{\\pm\\infty} g = +\\infty$.\n\n**3.** $g(1)=\\ln2$ et $g'(1) = 1$ : $y = x - 1 + \\ln 2$.\n\n**4.** $g''(x) = \\dfrac{2(x^{2}+1) - 2x\\cdot 2x}{(x^{2}+1)^{2}} = \\dfrac{2(1-x^{2})}{(x^{2}+1)^{2}}$. Elle s'annule en $x=\\pm1$ en changeant de signe : deux points d'inflexion, $(-1,\\ln2)$ et $(1,\\ln2)$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Intégrales.** Calculer : $A = \\displaystyle\\int_0^{1}\\dfrac{2x}{x^{2}+1}dx$ ; $B = \\displaystyle\\int_0^{\\ln 2}\\dfrac{e^{x}}{1+e^{x}}dx$ ; $C = \\displaystyle\\int_1^{e}\\dfrac{\\ln x}{x}dx$.\nPour chaque intégrale, reconnaître la forme $\\dfrac{u'}{u}$ ou $u'u^{n}$.",
+     "**Propriété :** une primitive de $\\dfrac{u'}{u}$ est $\\ln\\lvert u\\rvert$ et une primitive de $u'u^{n}$ est $\\dfrac{u^{n+1}}{n+1}$.\n\n$A$ : $u=x^{2}+1$, $A = [\\ln(x^{2}+1)]_0^1 = \\ln 2$.\n$B$ : $u = 1+e^{x}$ et $u' = e^{x}$ : $B = [\\ln(1+e^{x})]_0^{\\ln2} = \\ln(1+2) - \\ln 2 = \\ln\\dfrac32$.\n$C$ : $u=\\ln x$, $u'=\\dfrac1x$ et $n=1$ : $C = \\left[\\dfrac{(\\ln x)^{2}}{2}\\right]_1^{e} = \\dfrac12 - 0 = \\dfrac12$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Une inégalité classique.** Soit $h(x) = x - 2\\ln x$ sur $]0,+\\infty[$.\n1. Calculer les limites de $h$ en $0^{+}$ et en $+\\infty$.\n2. Étudier les variations de $h$ et montrer que $h$ admet un minimum égal à $2 - 2\\ln 2$.\n3. En déduire que, pour tout $x>0$, $\\ln x < \\dfrac{x}{2}$. On admettra $\\ln 2 < 1$.\n4. La courbe de $h$ admet-elle une asymptote oblique en $+\\infty$ ? Justifier.",
+     "**1.** En $0^{+}$ : $-2\\ln x \\to +\\infty$ et $x\\to0$ donc $h\\to+\\infty$. En $+\\infty$ : $h(x) = x\\left(1 - 2\\dfrac{\\ln x}{x}\\right)$ avec $\\dfrac{\\ln x}{x}\\to0$ (croissances comparées), donc $h\\to+\\infty$.\n\n**2.** **Propriété :** $(\\ln x)' = \\dfrac1x$. $h'(x) = 1 - \\dfrac{2}{x} = \\dfrac{x-2}{x}$, du signe de $x-2$ sur $]0,+\\infty[$ : $h$ décroît sur $]0,2]$, croît sur $[2,+\\infty[$ ; minimum $h(2) = 2 - 2\\ln2$.\n\n**3.** Comme $\\ln 2 < 1$, $h(2) = 2(1-\\ln 2) > 0$. Donc $h(x)\\ge h(2)>0$ : $x - 2\\ln x > 0$, soit $\\ln x < \\dfrac x2$.\n\n**4.** $\\dfrac{h(x)}{x} \\to 1$ mais $h(x) - x = -2\\ln x \\to -\\infty$ : il n'y a **pas** d'asymptote oblique ; c'est une branche parabolique de direction $y=x$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Théorème des valeurs intermédiaires.** Soit $f(x) = e^{x} - x - 2$ sur $\\mathbb{R}$.\n1. Étudier les variations de $f$ et calculer ses limites en $\\pm\\infty$.\n2. Montrer que $f(x) = 0$ admet exactement deux solutions $\\alpha<0<\\beta$.\n3. Encadrer $\\alpha$ entre deux entiers consécutifs, puis $\\beta$ à $0{,}1$ près.\n4. Résoudre graphiquement-algébriquement : pour quels $x$ a-t-on $e^{x} \\ge x + 2$ ?",
+     "**1.** $f'(x) = e^{x}-1$ : négative pour $x<0$, positive pour $x>0$ ; minimum $f(0) = -1$. En $+\\infty$ : $e^{x}$ l'emporte sur $x+2$ (croissances comparées), $f\\to+\\infty$. En $-\\infty$ : $e^{x}\\to0$ et $-x-2\\to+\\infty$, donc $f\\to+\\infty$.\n\n**2.** **Théorème des valeurs intermédiaires (corollaire).** Sur $]-\\infty,0]$, $f$ est continue, strictement décroissante de $+\\infty$ à $-1$ : une unique solution $\\alpha<0$. Sur $[0,+\\infty[$, $f$ est strictement croissante de $-1$ à $+\\infty$ : une unique solution $\\beta>0$. Il y en a donc exactement deux.\n\n**3.** $f(-2) = e^{-2}>0$ et $f(-1) = e^{-1}-1<0$ : $-2<\\alpha<-1$. $f(1{,}1)\\approx-0{,}096<0$ et $f(1{,}2)\\approx0{,}120>0$ : $1{,}1<\\beta<1{,}2$.\n\n**4.** $e^{x}\\ge x+2 \\iff f(x)\\ge0 \\iff x\\le\\alpha$ ou $x\\ge\\beta$, d'après le tableau de variation.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Bac Mathématiques : nombres complexes, géométrie et trigonométrie",
+  "d": "Cours de synthèse sur les nombres complexes pour le bac mathématiques : formes algébrique et exponentielle, Moivre, lieux géométriques, rotations, linéarisation, avec une série pilote et un bac blanc corrigés.",
+  "lessons": [
+   [
+    "Le cours en une page : les nombres complexes",
+    "## 🎯 L'essentiel à maîtriser\nUn nombre complexe s'écrit $z = a + ib$ avec $i^{2} = -1$. Trois écritures, trois usages :\n\n| Écriture | Forme | Pour quoi faire ? |\n|---|---|---|\n| algébrique | $a + ib$ | additionner, résoudre |\n| trigonométrique | $r(\\cos\\theta + i\\sin\\theta)$ | multiplier, élever à une puissance |\n| exponentielle | $r\\,e^{i\\theta}$ | tout calcul de produit, quotient, puissance |\n\n## 1) Module et argument\n- $\\lvert z\\rvert = \\sqrt{a^{2}+b^{2}}$ et $z\\bar z = \\lvert z\\rvert^{2}$.\n- $\\arg z = \\theta$ avec $\\cos\\theta = \\dfrac{a}{r}$ et $\\sin\\theta = \\dfrac{b}{r}$ (**les deux**, pas seulement la tangente).\n- $\\lvert zz'\\rvert = \\lvert z\\rvert\\lvert z'\\rvert$ ; $\\arg(zz') = \\arg z + \\arg z'$ ; $\\arg\\bar z = -\\arg z$.\n\n## 2) Formules fondamentales\n> **Théorème (Moivre) :** $(\\cos\\theta + i\\sin\\theta)^{n} = \\cos n\\theta + i\\sin n\\theta$, soit $(e^{i\\theta})^{n} = e^{in\\theta}$.\n> **Formules d'Euler :** $\\cos\\theta = \\dfrac{e^{i\\theta}+e^{-i\\theta}}{2}$ et $\\sin\\theta = \\dfrac{e^{i\\theta}-e^{-i\\theta}}{2i}$.\n\n## 3) Équation du second degré à coefficients réels\nSi $\\Delta = b^{2}-4ac < 0$, les deux solutions sont **conjuguées** : $z = \\dfrac{-b \\pm i\\sqrt{-\\Delta}}{2a}$.\n\n⚠️ **Piège :** deux nombres de même tangente n'ont pas forcément le même argument. Toujours regarder le **signe** de $a$ et de $b$.",
+    [
+     [
+      "L'écriture exponentielle de $z = 1 + i\\sqrt{3}$ est :",
+      [
+       "$2e^{i\\pi/3}$",
+       "$\\sqrt{2}\\,e^{i\\pi/3}$",
+       "$2e^{i\\pi/6}$"
+      ],
+      0,
+      "**Théorème / Règle :** $r = \\sqrt{a^{2}+b^{2}}$ et $\\cos\\theta = a/r$, $\\sin\\theta = b/r$.\n\n**Solution :** $r = \\sqrt{1+3} = 2$ ; $\\cos\\theta = \\dfrac12$, $\\sin\\theta = \\dfrac{\\sqrt3}{2}$ donc $\\theta = \\dfrac{\\pi}{3}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\sqrt{2}\\,e^{i\\pi/3}$ : le module est $\\sqrt{1+3} = 2$, pas $\\sqrt2$\n- $2e^{i\\pi/6}$ : $\\cos\\theta=\\tfrac12$ et $\\sin\\theta=\\tfrac{\\sqrt3}{2}$ donnent $\\theta=\\tfrac\\pi3$ ; $\\tfrac\\pi6$ viendrait de $\\tan\\theta = \\tfrac{1}{\\sqrt3}$ (parties échangées)"
+     ],
+     [
+      "Les solutions de $z^{2} + 2z + 5 = 0$ sont :",
+      [
+       "$-1 + 2i$ et $-1 - 2i$",
+       "$-1 + 4i$ et $-1 - 4i$",
+       "$1 + 2i$ et $1 - 2i$"
+      ],
+      0,
+      "**Théorème / Règle :** $\\Delta<0 \\Rightarrow z = \\dfrac{-b \\pm i\\sqrt{-\\Delta}}{2a}$.\n\n**Solution :** $\\Delta = 4 - 20 = -16$, $\\sqrt{16}=4$, donc $z = \\dfrac{-2 \\pm 4i}{2} = -1 \\pm 2i$.\n\n**Pourquoi les autres choix sont faux :**\n- $-1 + 4i$ et $-1 - 4i$ : on a oublié de diviser $\\sqrt{-\\Delta}=4$ par $2a = 2$\n- $1 + 2i$ et $1 - 2i$ : la partie réelle est $-\\dfrac{b}{2a} = -1$ : erreur de signe"
+     ],
+     [
+      "$(1+i)^{8}$ vaut :",
+      [
+       "$16$",
+       "$-16$",
+       "$16i$"
+      ],
+      0,
+      "**Théorème / Règle :** $1+i = \\sqrt2\\,e^{i\\pi/4}$ donc $(1+i)^{8} = (\\sqrt2)^{8}e^{2i\\pi}$ (formule de Moivre).\n\n**Solution :** $(\\sqrt2)^{8} = 2^{4} = 16$ et $e^{2i\\pi} = 1$ : le résultat est $16$.\n\n**Pourquoi les autres choix sont faux :**\n- $-16$ : $(1+i)^{2} = 2i$ puis $(2i)^{4} = 16\\,i^{4} = 16$ car $i^{4}=1$ et non $-1$\n- $16i$ : il ne reste aucune puissance impaire de $i$ : $i^{4}=1$"
+     ]
+    ]
+   ],
+   [
+    "Complexes et géométrie : lieux, angles et transformations",
+    "## 🧭 Traduire la géométrie en calcul\nSoient $A, B, C$ d'affixes $a, b, c$.\n\n## 1) Le dictionnaire\n| Géométrie | Complexes |\n|---|---|\n| distance $AB$ | $\\lvert b - a\\rvert$ |\n| angle $(\\overrightarrow{AB},\\overrightarrow{AC})$ | $\\arg\\dfrac{c-a}{b-a}$ |\n| $A, B, C$ alignés | $\\dfrac{c-a}{b-a} \\in \\mathbb{R}$ |\n| $(AB) \\perp (AC)$ | $\\dfrac{c-a}{b-a} \\in i\\mathbb{R}$ |\n| $M$ appartient à la médiatrice de $[AB]$ | $\\lvert z-a\\rvert = \\lvert z-b\\rvert$ |\n| $M$ appartient au cercle de centre $A$, rayon $r$ | $\\lvert z-a\\rvert = r$ |\n\n## 2) Transformations $z \\mapsto z'$\n- **Translation** de vecteur d'affixe $b$ : $z' = z + b$.\n- **Homothétie** de centre $\\omega$, rapport $k \\in \\mathbb{R}^*$ : $z' - \\omega = k(z-\\omega)$.\n- **Rotation** de centre $\\omega$, angle $\\theta$ : $z' - \\omega = e^{i\\theta}(z-\\omega)$.\n\n> **Théorème :** une application $z \\mapsto az + b$ avec $a \\ne 1$ possède **un unique point fixe** $\\omega = \\dfrac{b}{1-a}$ ; si $\\lvert a\\rvert = 1$ c'est une rotation de centre $\\omega$ et d'angle $\\arg a$.\n\n⚠️ **Piège :** le rapport d'une homothétie est **réel**. Un coefficient $i$ ou $e^{i\\theta}$ ne donne jamais une homothétie.",
+    [
+     [
+      "L'application $z' = iz + 1 - i$ est :",
+      [
+       "la rotation de centre $A(1)$ et d'angle $\\dfrac{\\pi}{2}$",
+       "la translation de vecteur d'affixe $1 - i$",
+       "l'homothétie de centre $A(1)$ et de rapport $i$"
+      ],
+      0,
+      "**Théorème / Règle :** $z' = az+b$ avec $\\lvert a\\rvert = 1$, $a \\ne 1$ : rotation d'angle $\\arg a$ autour du point fixe $\\omega = \\dfrac{b}{1-a}$.\n\n**Solution :** $\\omega = \\dfrac{1-i}{1-i} = 1$ et $a = i$, d'argument $\\dfrac{\\pi}{2}$.\n\n**Pourquoi les autres choix sont faux :**\n- la translation de vecteur d'affixe $1 - i$ : une translation exige le coefficient $1$ devant $z$, ici c'est $i$\n- l'homothétie de centre $A(1)$ et de rapport $i$ : le rapport d'une homothétie est un **réel** ; $i$ de module $1$ et d'argument $\\tfrac\\pi2$ donne une rotation"
+     ],
+     [
+      "L'ensemble des points $M(z)$ tels que $\\lvert z - i\\rvert = \\lvert z + 1\\rvert$ est :",
+      [
+       "la médiatrice du segment $[AB]$ avec $A(i)$ et $B(-1)$",
+       "le cercle de centre $A(i)$ et de rayon $1$",
+       "la droite $(AB)$"
+      ],
+      0,
+      "**Théorème / Règle :** $MA = MB \\iff M$ est sur la médiatrice de $[AB]$.\n\n**Solution :** $\\lvert z - i\\rvert$ est la distance $MA$ et $\\lvert z + 1\\rvert$ la distance $MB$ : l'égalité décrit les points équidistants de $A$ et $B$.\n\n**Pourquoi les autres choix sont faux :**\n- le cercle de centre $A(i)$ et de rayon $1$ : un cercle correspond à $\\lvert z-a\\rvert = r$ avec **un seul** point fixe\n- la droite $(AB)$ : la droite $(AB)$ s'écrit avec un quotient réel, pas avec une égalité de distances"
+     ],
+     [
+      "Les points $A(1)$, $B(2+i)$ et $C(4+3i)$ :",
+      [
+       "sont alignés",
+       "ne sont pas alignés car leurs parties réelles sont différentes",
+       "ne sont pas alignés car $AB \\ne AC$"
+      ],
+      0,
+      "**Théorème / Règle :** $A,B,C$ alignés $\\iff \\dfrac{c-a}{b-a} \\in \\mathbb{R}$.\n\n**Solution :** $\\dfrac{c-a}{b-a} = \\dfrac{3+3i}{1+i} = 3 \\in \\mathbb{R}$.\n\n**Pourquoi les autres choix sont faux :**\n- ne sont pas alignés car leurs parties réelles sont différentes : les parties réelles n'ont aucun rôle dans un critère d'alignement\n- ne sont pas alignés car $AB \\ne AC$ : des distances inégales n'empêchent pas l'alignement ; le critère est le quotient réel"
+     ]
+    ]
+   ],
+   [
+    "Méthodes : racines, linéarisation et trigonométrie par les complexes",
+    "## 🛠️ Trois techniques de bac\n## 1) Racines carrées d'un complexe\nPour $z^{2} = a + ib$, poser $z = x + iy$ et identifier : $x^{2}-y^{2} = a$, $2xy = b$ et $x^{2}+y^{2} = \\lvert a+ib\\rvert$.\n\n## 2) Linéarisation\nÉcrire $\\cos\\theta = \\dfrac{e^{i\\theta}+e^{-i\\theta}}{2}$, développer par le **binôme de Newton**, puis regrouper $e^{ik\\theta}+e^{-ik\\theta} = 2\\cos k\\theta$.\n> Exemple : $\\cos^{3}\\theta = \\dfrac{\\cos 3\\theta + 3\\cos\\theta}{4}$.\n\n## 3) Équation $a\\cos x + b\\sin x = c$\n> **Propriété :** $a\\cos x + b\\sin x = r\\cos(x - \\varphi)$ avec $r = \\sqrt{a^{2}+b^{2}}$, où $\\varphi$ est l'argument de $a + ib$.\n\nEnsuite on résout $\\cos(x - \\varphi) = \\dfrac cr$.\n\n## 4) Racines $n$-ièmes de l'unité\nLes solutions de $z^{n} = 1$ sont $e^{2ik\\pi/n}$, $k = 0, \\dots, n-1$ ; leur somme vaut $0$.\n\n⚠️ **Piège :** en résolvant $\\cos u = \\cos v$, ne pas oublier les **deux familles** $u = v + 2k\\pi$ ou $u = -v + 2k\\pi$.",
+    [
+     [
+      "Les racines carrées de $-3 + 4i$ sont :",
+      [
+       "$1 + 2i$ et $-1 - 2i$",
+       "$1 - 2i$ et $-1 + 2i$",
+       "$2 + i$ et $-2 - i$"
+      ],
+      0,
+      "**Théorème / Règle :** $z=x+iy$ vérifie $x^{2}-y^{2} = a$ et $2xy = b$.\n\n**Solution :** $(1+2i)^{2} = 1 + 4i - 4 = -3 + 4i$ ; l'autre racine est son opposée.\n\n**Pourquoi les autres choix sont faux :**\n- $1 - 2i$ et $-1 + 2i$ : $(1-2i)^2 = 1 - 4i - 4 = -3 - 4i$ : le signe de $2xy$ est inversé\n- $2 + i$ et $-2 - i$ : $(2+i)^2 = 3 + 4i$ : on a échangé $x$ et $y$"
+     ],
+     [
+      "La linéarisation de $\\cos^{3}\\theta$ est :",
+      [
+       "$\\dfrac{\\cos3\\theta + 3\\cos\\theta}{4}$",
+       "$\\dfrac{\\cos3\\theta + \\cos\\theta}{2}$",
+       "$\\cos 3\\theta$"
+      ],
+      0,
+      "**Théorème / Règle :** Euler et binôme : $(e^{i\\theta}+e^{-i\\theta})^{3} = e^{3i\\theta}+3e^{i\\theta}+3e^{-i\\theta}+e^{-3i\\theta}$.\n\n**Solution :** $\\cos^{3}\\theta = \\dfrac{1}{8}\\left(2\\cos3\\theta + 6\\cos\\theta\\right) = \\dfrac{\\cos3\\theta + 3\\cos\\theta}{4}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{\\cos3\\theta + \\cos\\theta}{2}$ : les coefficients du binôme $1,3,3,1$ ne sont pas respectés\n- $\\cos 3\\theta$ : $\\cos^3\\theta$ n'est **pas** égal à $\\cos 3\\theta$ (essayer $\\theta = 0$ : les deux valent $1$ mais pas pour $\\theta=\\tfrac\\pi3$)"
+     ],
+     [
+      "$1 + j + j^{2}$, où $j = e^{2i\\pi/3}$, vaut :",
+      [
+       "$0$",
+       "$3$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** La somme des racines $n$-ièmes de l'unité est nulle ($n \\ge 2$) : $1 + j + j^{2} = \\dfrac{1-j^{3}}{1-j}$.\n\n**Solution :** $j^{3} = e^{2i\\pi} = 1$, donc le numérateur $1 - j^{3}$ est nul et $j \\ne 1$ : la somme vaut $0$.\n\n**Pourquoi les autres choix sont faux :**\n- $3$ : $j \\ne 1$ : on a remplacé $j$ et $j^2$ par $1$\n- $1$ : on a oublié que $j$ et $j^{2}$ ne sont pas nuls"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : nombres complexes",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez toujours le théorème ou la propriété utilisé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Un polynôme et trois points.** Soit $P(z) = z^{3} - 3z^{2} + 4z - 2$.\n1. Vérifier que $1$ est racine de $P$ et déterminer $a,b$ tels que $P(z) = (z-1)(z^{2} + az + b)$.\n2. Résoudre $P(z) = 0$ dans $\\mathbb{C}$.\n3. Soient $A(1)$, $B(1+i)$ et $C(1-i)$. Montrer que $A$, $B$, $C$ sont alignés.\n4. Écrire $1+i$ et $1-i$ sous forme exponentielle.",
+     "**1.** $P(1) = 1 - 3 + 4 - 2 = 0$. En développant $(z-1)(z^{2}+az+b) = z^{3} + (a-1)z^{2} + (b-a)z - b$, on identifie : $a - 1 = -3$, $b - a = 4$, $-b = -2$, soit $a=-2$ et $b=2$.\n\n**2.** $P(z) = (z-1)(z^{2}-2z+2)$. **Propriété :** si $\\Delta<0$, les racines sont conjuguées. Ici $\\Delta = 4-8 = -4$, donc $z = \\dfrac{2\\pm 2i}{2} = 1\\pm i$. Les solutions sont $1$, $1+i$ et $1-i$.\n\n**3.** **Critère :** $A,B,C$ sont alignés $\\iff \\dfrac{c-a}{b-a}\\in\\mathbb{R}$. Ici $\\dfrac{(1-i)-1}{(1+i)-1} = \\dfrac{-i}{i} = -1 \\in\\mathbb{R}$ : les trois points sont sur la droite d'équation $x = 1$, et $A$ est le milieu de $[BC]$.\n\n**4.** $\\lvert 1+i\\rvert = \\sqrt2$, $\\cos\\theta = \\sin\\theta = \\dfrac{\\sqrt2}{2}$ donc $\\theta = \\dfrac\\pi4$ : $1+i = \\sqrt2\\,e^{i\\pi/4}$ et, par conjugaison, $1-i = \\sqrt2\\,e^{-i\\pi/4}$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Valeurs exactes de $\\cos\\dfrac{\\pi}{12}$ et $\\sin\\dfrac{\\pi}{12}$.** On pose $u = 1 + i\\sqrt{3}$ et $v = 1 + i$.\n1. Écrire $u$ et $v$ sous forme exponentielle.\n2. Écrire le quotient $\\dfrac{u}{v}$ sous forme exponentielle puis sous forme algébrique.\n3. En déduire $\\cos\\dfrac{\\pi}{12}$ et $\\sin\\dfrac{\\pi}{12}$.\n4. Calculer $u^{6}$ et $\\left(\\dfrac{u}{v}\\right)^{12}$.",
+     "**1.** $u = 2e^{i\\pi/3}$ (module $2$, $\\cos\\theta=\\tfrac12$, $\\sin\\theta=\\tfrac{\\sqrt3}{2}$) et $v = \\sqrt2\\,e^{i\\pi/4}$.\n\n**2.** **Propriété :** $\\dfrac{r e^{i\\alpha}}{r'e^{i\\beta}} = \\dfrac{r}{r'}e^{i(\\alpha-\\beta)}$. Donc $\\dfrac uv = \\dfrac{2}{\\sqrt2}e^{i(\\pi/3 - \\pi/4)} = \\sqrt2\\,e^{i\\pi/12}$. Forme algébrique : $\\dfrac{(1+i\\sqrt3)(1-i)}{2} = \\dfrac{(1+\\sqrt3) + i(\\sqrt3-1)}{2}$.\n\n**3.** On identifie $\\sqrt2\\cos\\dfrac\\pi{12} = \\dfrac{1+\\sqrt3}{2}$ et $\\sqrt2\\sin\\dfrac\\pi{12} = \\dfrac{\\sqrt3-1}{2}$ : $\\cos\\dfrac{\\pi}{12} = \\dfrac{\\sqrt6+\\sqrt2}{4}$ et $\\sin\\dfrac{\\pi}{12} = \\dfrac{\\sqrt6-\\sqrt2}{4}$.\n\n**4.** **Théorème de Moivre :** $(re^{i\\theta})^{n} = r^{n}e^{in\\theta}$. $u^{6} = 2^{6}e^{2i\\pi} = 64$. $\\left(\\dfrac uv\\right)^{12} = (\\sqrt2)^{12}e^{i\\pi} = 64\\times(-1) = -64$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Une rotation.** Soit $f$ l'application qui à $M(z)$ associe $M'(z')$ avec $z' = iz + 1 - i$.\n1. Déterminer le point fixe $\\Omega$ de $f$ et reconnaître $f$.\n2. Déterminer l'image du point $M(2+i)$.\n3. Soit $\\Gamma$ le cercle de centre $\\Omega$ et de rayon $2$. Déterminer l'image de $\\Gamma$ par $f$.\n4. Montrer que le triangle $\\Omega M M'$ est rectangle isocèle en $\\Omega$ pour tout $M\\ne\\Omega$.",
+     "**1.** **Théorème :** $z\\mapsto az+b$ ($a\\ne1$) a un unique point fixe $\\omega = \\dfrac{b}{1-a}$. Ici $\\omega = \\dfrac{1-i}{1-i} = 1$ : $\\Omega(1)$. Comme $z'-1 = i(z-1)$ et $i = e^{i\\pi/2}$, $f$ est la rotation de centre $\\Omega$ et d'angle $\\dfrac\\pi2$.\n\n**2.** $z' = i(2+i) + 1 - i = 2i - 1 + 1 - i = i$ : $M'(i)$.\n\n**3.** Une rotation de centre $\\Omega$ conserve les distances à $\\Omega$ : $\\lvert z'-1\\rvert = \\lvert i\\rvert\\lvert z-1\\rvert = \\lvert z-1\\rvert$. L'image de $\\Gamma$ est donc $\\Gamma$ lui-même (globalement invariant), chaque point tournant d'un quart de tour.\n\n**4.** $\\dfrac{z'-1}{z-1} = i$. Son module $1$ donne $\\Omega M' = \\Omega M$ ; son argument $\\dfrac\\pi2$ donne $(\\overrightarrow{\\Omega M},\\overrightarrow{\\Omega M'}) = \\dfrac\\pi2$. Le triangle est rectangle isocèle en $\\Omega$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Racines cubiques de l'unité.** On note $j = e^{2i\\pi/3}$.\n1. Écrire $j$ sous forme algébrique et résoudre $z^{3} = 1$ dans $\\mathbb{C}$.\n2. Montrer que $1 + j + j^{2} = 0$.\n3. En déduire la valeur exacte de $\\cos\\dfrac{2\\pi}{3}$.\n4. Montrer que les points d'affixes $1$, $j$ et $j^{2}$ forment un triangle équilatéral et calculer son côté.",
+     "**1.** $j = \\cos\\dfrac{2\\pi}3 + i\\sin\\dfrac{2\\pi}3 = -\\dfrac12 + i\\dfrac{\\sqrt3}{2}$. **Propriété :** les solutions de $z^{n}=1$ sont $e^{2ik\\pi/n}$, $k=0,\\dots,n-1$. Donc $z\\in\\{1,\\ j,\\ j^{2}=\\bar j\\}$ avec $j^{2} = -\\dfrac12 - i\\dfrac{\\sqrt3}{2}$.\n\n**2.** $j^{3} = e^{2i\\pi}=1$ et $j\\ne1$ : $1 + j + j^{2} = \\dfrac{1-j^{3}}{1-j} = 0$ (somme d'une suite géométrique de raison $j$).\n\n**3.** La partie réelle de $1+j+j^{2}$ est nulle : $1 + 2\\cos\\dfrac{2\\pi}{3} = 0$, d'où $\\cos\\dfrac{2\\pi}3 = -\\dfrac12$.\n\n**4.** $\\lvert j-1\\rvert = \\left\\lvert -\\dfrac32 + i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt{\\dfrac94+\\dfrac34} = \\sqrt3$ ; $\\lvert j^{2}-j\\rvert = \\lvert -i\\sqrt3\\rvert = \\sqrt3$ ; $\\lvert j^{2}-1\\rvert = \\left\\lvert -\\dfrac32 - i\\dfrac{\\sqrt3}2\\right\\rvert = \\sqrt3$. Les trois côtés sont égaux à $\\sqrt3$ : le triangle est équilatéral.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : nombres complexes et trigonométrie (3 heures)",
+   "Six exercices de niveau bac mathématiques. **Aucun QCM.** Barème sur 20 points. Citez les théorèmes utilisés.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Calculs algébriques.** 1. Écrire sous forme algébrique $z = \\dfrac{2+3i}{1-i}$ puis calculer son module.\n2. Déterminer les racines carrées de $-3+4i$.\nJustifier chaque calcul.",
+     "**1.** On multiplie par le **conjugué** du dénominateur : $z = \\dfrac{(2+3i)(1+i)}{(1-i)(1+i)} = \\dfrac{2+2i+3i-3}{2} = \\dfrac{-1+5i}{2}$. Son module est $\\lvert z\\rvert = \\dfrac{\\sqrt{1+25}}{2} = \\dfrac{\\sqrt{26}}{2}$. (Contrôle : $\\dfrac{\\lvert2+3i\\rvert}{\\lvert1-i\\rvert} = \\dfrac{\\sqrt{13}}{\\sqrt2} = \\dfrac{\\sqrt{26}}{2}$.)\n\n**2.** **Propriété :** si $z=x+iy$ vérifie $z^{2}=a+ib$ alors $x^{2}-y^{2}=a$, $2xy=b$ et $x^{2}+y^{2}=\\lvert a+ib\\rvert$. Ici $x^{2}-y^{2}=-3$, $x^{2}+y^{2}=5$ donc $x^{2}=1$, $y^{2}=4$ ; $2xy=4>0$ impose le même signe : les racines sont $1+2i$ et $-1-2i$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Équation du second degré paramétrée.** Soit $\\theta\\in]0,\\pi[$. Résoudre dans $\\mathbb{C}$ l'équation $z^{2} - 2z\\cos\\theta + 1 = 0$, puis écrire les solutions sous forme exponentielle. Donner les solutions pour $\\theta = \\dfrac\\pi3$.",
+     "Le discriminant est $\\Delta = 4\\cos^{2}\\theta - 4 = -4\\sin^{2}\\theta < 0$ car $\\sin\\theta\\ne0$. **Propriété :** si $\\Delta<0$, $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a}$. Donc $z = \\dfrac{2\\cos\\theta \\pm 2i\\sin\\theta}{2} = \\cos\\theta \\pm i\\sin\\theta$ (on a utilisé $\\sqrt{\\sin^{2}\\theta}=\\sin\\theta$ car $\\sin\\theta>0$ sur $]0,\\pi[$).\n\nSous forme exponentielle : $z_1 = e^{i\\theta}$ et $z_2 = e^{-i\\theta}$ ; leur produit vaut $1$ (cohérent avec le produit des racines $c/a = 1$).\n\nPour $\\theta=\\dfrac\\pi3$ : $z = \\dfrac12 \\pm i\\dfrac{\\sqrt3}{2}$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Lieux géométriques.** Le plan est muni d'un repère orthonormé. Déterminer et décrire l'ensemble des points $M(z)$ tels que :\na) $\\lvert z-2i\\rvert = \\lvert z+2\\rvert$ ; b) $\\lvert z-1-i\\rvert = 2$ ; c) $\\arg(z-1) = \\dfrac\\pi2 \\pmod{2\\pi}$.",
+     "Avec $z = x+iy$ et la propriété $\\lvert z-a\\rvert = MA$.\n\na) $MA = MB$ avec $A(2i)$, $B(-2)$ : médiatrice de $[AB]$. En calculant, $x^{2}+(y-2)^{2} = (x+2)^{2}+y^{2} \\iff -4y+4 = 4x+4 \\iff y=-x$ : c'est la droite d'équation $y = -x$.\n\nb) $\\lvert z-(1+i)\\rvert = 2$ : cercle de centre $\\Omega(1,1)$ et de rayon $2$.\n\nc) $\\arg(z-1)=\\dfrac\\pi2$ signifie que $z - 1 = iy$ avec $y>0$ : la demi-droite d'équation $x = 1$, $y>0$, d'origine le point $A(1)$ (exclu).",
+     3
+    ],
+    [
+     "**Exercice 4 — Linéarisation et intégrale.** 1. Montrer que $\\cos^{3}\\theta = \\dfrac{\\cos3\\theta + 3\\cos\\theta}{4}$ pour tout réel $\\theta$.\n2. En déduire la valeur de $\\displaystyle\\int_0^{\\pi/2}\\cos^{3}\\theta\\,d\\theta$.",
+     "**1.** **Formule d'Euler :** $\\cos\\theta = \\dfrac{e^{i\\theta}+e^{-i\\theta}}{2}$. Le binôme de Newton donne $\\cos^{3}\\theta = \\dfrac{1}{8}\\left(e^{3i\\theta} + 3e^{i\\theta} + 3e^{-i\\theta} + e^{-3i\\theta}\\right) = \\dfrac18\\left(2\\cos3\\theta + 6\\cos\\theta\\right) = \\dfrac{\\cos3\\theta+3\\cos\\theta}{4}$.\n\n**2.** Une primitive de $\\cos a\\theta$ est $\\dfrac{\\sin a\\theta}{a}$. Alors $\\displaystyle\\int_0^{\\pi/2}\\cos^{3}\\theta\\,d\\theta = \\dfrac14\\left[\\dfrac{\\sin3\\theta}{3} + 3\\sin\\theta\\right]_0^{\\pi/2} = \\dfrac14\\left(-\\dfrac13 + 3\\right) = \\dfrac14\\cdot\\dfrac83 = \\dfrac23$ (car $\\sin\\dfrac{3\\pi}{2} = -1$).",
+     3
+    ],
+    [
+     "**Exercice 5 — Une spirale.** On pose $z_n = (1+i)^{n}$ et on note $M_n$ le point d'affixe $z_n$, pour $n\\in\\mathbb{N}$.\n1. Placer $M_0, M_1, M_2, M_3, M_4$ (donner leurs affixes).\n2. Montrer que $\\lvert z_n\\rvert = 2^{n/2}$ et que $z_n$ est réel si et seulement si $n$ est multiple de $4$.\n3. Montrer que le triangle $OM_nM_{n+1}$ est rectangle isocèle en $M_n$.\n4. Calculer l'aire de ce triangle puis la somme des aires pour $n=0,\\dots,9$.",
+     "**1.** $z_0=1$, $z_1=1+i$, $z_2=2i$, $z_3=-2+2i$, $z_4=-4$.\n\n**2.** **Propriété :** $\\lvert z^{n}\\rvert = \\lvert z\\rvert^{n}$ donc $\\lvert z_n\\rvert = (\\sqrt2)^{n} = 2^{n/2}$. D'après Moivre, $z_n = 2^{n/2}e^{in\\pi/4}$, réel $\\iff \\sin\\dfrac{n\\pi}{4}=0 \\iff n$ multiple de $4$.\n\n**3.** $z_{n+1}-z_n = (1+i)^{n}\\,i$ et $0 - z_n = -(1+i)^{n}$. Le quotient $\\dfrac{z_{n+1}-z_n}{0-z_n} = -i$ a pour module $1$ (donc $M_nM_{n+1} = M_nO$) et pour argument $-\\dfrac\\pi2$ (angle droit en $M_n$).\n\n**4.** L'aire vaut $\\dfrac12 M_nO\\cdot M_nM_{n+1} = \\dfrac12\\cdot2^{n} = 2^{n-1}$. La somme géométrique de raison $2$ donne $\\displaystyle\\sum_{n=0}^{9}2^{n-1} = \\dfrac12\\cdot\\dfrac{2^{10}-1}{2-1} = \\dfrac{1023}{2} = 511{,}5$ unités d'aire.",
+     4
+    ],
+    [
+     "**Exercice 6 — Une équation trigonométrique par les complexes.** Résoudre dans $]-\\pi,\\pi]$ l'équation $\\cos x - \\sqrt3\\sin x = 1$.\n1. Écrire $1 - i\\sqrt3$ sous forme exponentielle.\n2. En déduire que $\\cos x - \\sqrt3\\sin x = 2\\cos\\left(x+\\dfrac\\pi3\\right)$.\n3. Résoudre l'équation et vérifier les solutions.",
+     "**1.** $\\lvert 1-i\\sqrt3\\rvert = 2$, $\\cos\\varphi = \\dfrac12$, $\\sin\\varphi = -\\dfrac{\\sqrt3}{2}$ donc $\\varphi=-\\dfrac\\pi3$ : $1 - i\\sqrt3 = 2e^{-i\\pi/3}$.\n\n**2.** **Propriété :** $a\\cos x+b\\sin x = r\\cos(x-\\varphi)$ où $a+ib = re^{i\\varphi}$ (on développe $r\\cos(x-\\varphi) = r\\cos\\varphi\\cos x + r\\sin\\varphi\\sin x$). Avec $a+ib = 1-i\\sqrt3 = 2e^{-i\\pi/3}$ : $\\cos x - \\sqrt3\\sin x = 2\\cos\\left(x+\\dfrac\\pi3\\right)$.\n\n**3.** L'équation devient $\\cos\\left(x+\\dfrac\\pi3\\right) = \\dfrac12 = \\cos\\dfrac\\pi3$ donc $x+\\dfrac\\pi3 = \\dfrac\\pi3 + 2k\\pi$ ou $x+\\dfrac\\pi3 = -\\dfrac\\pi3 + 2k\\pi$, soit $x = 2k\\pi$ ou $x = -\\dfrac{2\\pi}{3}+2k\\pi$. Dans $]-\\pi,\\pi]$ : $x = 0$ ou $x = -\\dfrac{2\\pi}3$.\n*Vérification :* pour $x=-\\dfrac{2\\pi}{3}$, $\\cos x = -\\dfrac12$ et $\\sin x = -\\dfrac{\\sqrt3}{2}$, donc $-\\dfrac12 + \\dfrac32 = 1$ ✓.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Bac Mathématiques : arithmétique (Bézout, Gauss, Fermat)",
+  "d": "Cours de synthèse d'arithmétique pour le bac mathématiques : congruences, PGCD, Bézout, Gauss, équations diophantiennes, petit théorème de Fermat ; série pilote et bac blanc corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : divisibilité, congruences, PGCD",
+    "## 🎯 Les définitions à connaître sans hésiter\n- $a \\mid b \\iff \\exists k\\in\\mathbb{Z},\\ b = ka$.\n- **Division euclidienne :** $a = bq + r$ avec $0 \\le r < b$ (le couple $(q,r)$ est unique).\n- **Congruence :** $a \\equiv b \\pmod n \\iff n \\mid (a-b)$, c'est-à-dire que $a$ et $b$ ont le **même reste** dans la division par $n$.\n\n## 1) Calculs avec les congruences\nSi $a \\equiv a'$ et $b \\equiv b' \\pmod n$ alors $a+b \\equiv a'+b'$, $ab \\equiv a'b'$ et $a^{k} \\equiv a'^{k}$.\n\n⚠️ **On ne divise pas librement** : $4 \\equiv 10 \\pmod 6$ mais $2 \\not\\equiv 5 \\pmod 6$.\n\n## 2) PGCD et théorèmes clés\n> **Théorème de Bézout :** $a$ et $b$ sont premiers entre eux $\\iff \\exists\\,(u,v)\\in\\mathbb{Z}^2,\\ au + bv = 1$.\n> **Théorème de Gauss :** si $a \\mid bc$ et $a \\wedge b = 1$ alors $a \\mid c$.\n> **Algorithme d'Euclide :** $\\operatorname{PGCD}(a,b) = \\operatorname{PGCD}(b,r)$ où $r$ est le reste de $a$ par $b$.\n\n## 3) Le petit théorème de Fermat\n> Si $p$ est **premier** et $p \\nmid a$, alors $a^{p-1} \\equiv 1 \\pmod p$.\n\n## 4) Méthode « puissance modulo »\nChercher la **période** : le plus petit $k$ tel que $a^{k} \\equiv 1$, puis réduire l'exposant modulo $k$.",
+    [
+     [
+      "Le reste de la division de $7^{2024}$ par $5$ est :",
+      [
+       "$1$",
+       "$2$",
+       "$4$"
+      ],
+      0,
+      "**Théorème / Règle :** $7 \\equiv 2 \\pmod 5$ et $2^{4} = 16 \\equiv 1 \\pmod 5$ : la période est $4$.\n\n**Solution :** $2024 = 4\\times506$ donc $7^{2024} \\equiv (2^{4})^{506} \\equiv 1^{506} = 1 \\pmod 5$.\n\n**Pourquoi les autres choix sont faux :**\n- $2$ : on a gardé $7 \\equiv 2$ sans réduire l'exposant : $2^{2024}$ n'est pas $2$\n- $4$ : ce reste apparaît pour un exposant $\\equiv 2 \\pmod 4$ ; or $2024 = 4\\times506$"
+     ],
+     [
+      "On sait que $6 \\mid 5n$. On peut conclure que :",
+      [
+       "$6 \\mid n$",
+       "$n$ est un multiple de $5$",
+       "on ne peut rien conclure"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème de Gauss :** $a \\mid bc$ et $a\\wedge b = 1 \\Rightarrow a \\mid c$.\n\n**Solution :** Avec $a = 6$, $b = 5$, $c = n$ et $6\\wedge5 = 1$, on obtient $6 \\mid n$.\n\n**Pourquoi les autres choix sont faux :**\n- $n$ est un multiple de $5$ : $5$ ne divise pas forcément $n$ ; c'est $6$ qui divise $n$\n- on ne peut rien conclure : $6\\wedge5=1$ : le théorème de Gauss s'applique"
+     ],
+     [
+      "$\\operatorname{PGCD}(84, 36)$ vaut :",
+      [
+       "$12$",
+       "$6$",
+       "$36$"
+      ],
+      0,
+      "**Théorème / Règle :** **Algorithme d'Euclide :** $\\operatorname{PGCD}(a,b) = \\operatorname{PGCD}(b,r)$.\n\n**Solution :** $84 = 2\\times36 + 12$ puis $36 = 3\\times12 + 0$ : le dernier reste non nul est $12$.\n\n**Pourquoi les autres choix sont faux :**\n- $6$ : $6$ est un diviseur commun, mais pas le **plus grand**\n- $36$ : $36$ ne divise pas $84$ ($84 = 2\\times36 + 12$)"
+     ]
+    ]
+   ],
+   [
+    "Méthodes : Bézout, équations diophantiennes et systèmes de congruences",
+    "## 🛠️ La boîte à outils des exercices\n## 1) Trouver une relation de Bézout\nRemonter l'algorithme d'Euclide. Exemple pour $17$ et $12$ :\n$17 = 12 + 5$ ; $12 = 2\\times5 + 2$ ; $5 = 2\\times2 + 1$ donc $1 = 5 - 2\\times2 = 5 - 2(12-2\\times5) = 5\\times5 - 2\\times12 = 5\\times17 - 7\\times12$.\n\n## 2) Équation $ax + by = c$\n> **Théorème :** l'équation admet des solutions entières $\\iff \\operatorname{PGCD}(a,b)\\mid c$.\n> Si $(x_0,y_0)$ est une solution particulière avec $a\\wedge b = 1$, les solutions sont $x = x_0 + bk$ et $y = y_0 - ak$, $k\\in\\mathbb{Z}$.\n\n## 3) Congruence $ax \\equiv c \\pmod n$\nElle a des solutions $\\iff \\operatorname{PGCD}(a,n) \\mid c$. Si $a \\wedge n = 1$, on multiplie par l'**inverse** de $a$ modulo $n$.\n\n## 4) Système de congruences\nÉcrire $x = r_1 + n_1 k$, injecter dans la seconde congruence, résoudre en $k$ par Gauss.\n\n⚠️ **Piège :** pour justifier qu'une équation n'a **aucune** solution, citer le critère du PGCD.",
+    [
+     [
+      "Une solution particulière de $3x + 5y = 1$ est :",
+      [
+       "$(2, -1)$",
+       "$(-2, 1)$",
+       "$(1, -1)$"
+      ],
+      0,
+      "**Théorème / Règle :** Relation de Bézout : $5 = 3 + 2$, $3 = 2 + 1$ donc $1 = 3 - 2 = 3 - (5-3) = 2\\times3 - 5$.\n\n**Solution :** $3\\times2 + 5\\times(-1) = 6 - 5 = 1$.\n\n**Pourquoi les autres choix sont faux :**\n- $(-2, 1)$ : $3(-2)+5(1) = -1$ : c'est la solution de $3x+5y=-1$\n- $(1, -1)$ : $3 - 5 = -2 \\ne 1$"
+     ],
+     [
+      "La congruence $4x \\equiv 3 \\pmod 6$ :",
+      [
+       "n'a aucune solution",
+       "a pour solution $x \\equiv 3 \\pmod 6$",
+       "a pour solution $x \\equiv 2 \\pmod 6$"
+      ],
+      0,
+      "**Théorème / Règle :** $ax \\equiv c \\pmod n$ a une solution $\\iff \\operatorname{PGCD}(a,n) \\mid c$.\n\n**Solution :** $\\operatorname{PGCD}(4,6) = 2$ ne divise pas $3$ : l'équation est impossible ($4x - 6y$ est toujours pair).\n\n**Pourquoi les autres choix sont faux :**\n- a pour solution $x \\equiv 3 \\pmod 6$ : $4\\times3 = 12 \\equiv 0 \\pmod 6$, pas $3$\n- a pour solution $x \\equiv 2 \\pmod 6$ : $4\\times2 = 8 \\equiv 2 \\pmod 6$, pas $3$"
+     ],
+     [
+      "Le chiffre des unités de $3^{100}$ est :",
+      [
+       "$1$",
+       "$3$",
+       "$9$"
+      ],
+      0,
+      "**Théorème / Règle :** Le chiffre des unités est le reste modulo $10$ ; ici $3^{4} = 81 \\equiv 1 \\pmod{10}$ : période $4$.\n\n**Solution :** $3^{100} = (3^{4})^{25} \\equiv 1^{25} = 1 \\pmod{10}$.\n\n**Pourquoi les autres choix sont faux :**\n- $3$ : il correspond aux exposants $\\equiv 1 \\pmod 4$ ; or $100 = 4\\times25$\n- $9$ : il correspond aux exposants $\\equiv 2 \\pmod 4$"
+     ]
+    ]
+   ],
+   [
+    "Nombres premiers, Fermat et raisonnements types",
+    "## 🔢 Nombres premiers\n> **Définition :** $p>1$ est premier s'il n'a que deux diviseurs positifs : $1$ et $p$.\n> **Propriété (test) :** $n$ est premier $\\iff$ aucun premier $\\le \\sqrt n$ ne le divise.\n> **Théorème fondamental :** tout entier $n>1$ se décompose de façon **unique** en produit de nombres premiers.\n\n## 📐 PGCD, PPCM et décomposition\nAvec les décompositions, le PGCD prend les **plus petits** exposants, le PPCM les **plus grands**, et $\\operatorname{PGCD}(a,b)\\times\\operatorname{PPCM}(a,b) = ab$.\n\n## 🧠 Raisonnements types du bac\n- **Tableau de congruences :** pour prouver une propriété pour tout $n$, faire tous les restes modulo $m$.\n- **Produit de consécutifs :** $n(n+1)$ est pair ; $n(n+1)(n+2)$ est divisible par $6$.\n- **Théorème de Fermat** pour réduire une grande puissance : $a^{p-1} \\equiv 1$.\n\n⚠️ **Piège :** $91$ n'est ni pair, ni multiple de $3$, ni de $5$... mais $91 = 7\\times13$. Il faut tester **jusqu'à $\\sqrt n$**.",
+    [
+     [
+      "L'entier $91$ est-il premier ?",
+      [
+       "Non, $91 = 7 \\times 13$",
+       "Oui, car il n'est divisible ni par $2$, ni par $3$, ni par $5$",
+       "Oui, car il est impair"
+      ],
+      0,
+      "**Théorème / Règle :** $n$ est premier $\\iff$ aucun premier $\\le \\sqrt n$ ne le divise.\n\n**Solution :** $\\sqrt{91}\\approx 9{,}5$ : on teste $2,3,5,7$ ; $91 = 7\\times13$ donc $91$ n'est pas premier.\n\n**Pourquoi les autres choix sont faux :**\n- Oui, car il n'est divisible ni par $2$, ni par $3$, ni par $5$ : il faut tester tous les premiers jusqu'à $\\sqrt{91} \\approx 9{,}5$, donc aussi $7$\n- Oui, car il est impair : être impair n'empêche pas d'être composé : $9$, $15$, $21\\ldots$"
+     ],
+     [
+      "Le reste de la division de $2^{10}$ par $11$ est :",
+      [
+       "$1$",
+       "$10$",
+       "$2$"
+      ],
+      0,
+      "**Théorème / Règle :** **Petit théorème de Fermat :** $p$ premier et $p\\nmid a \\Rightarrow a^{p-1} \\equiv 1 \\pmod p$.\n\n**Solution :** $11$ est premier et ne divise pas $2$ donc $2^{10} \\equiv 1 \\pmod{11}$ (en effet $1024 = 93\\times11 + 1$).\n\n**Pourquoi les autres choix sont faux :**\n- $10$ : $-1\\equiv10$ ne vaut que pour l'exposant $5$ ($2^{5} = 32 \\equiv -1$)\n- $2$ : on a recopié la base sans calculer la puissance"
+     ],
+     [
+      "$\\operatorname{PGCD}(a,b)\\times\\operatorname{PPCM}(a,b)$ est égal à :",
+      [
+       "$ab$",
+       "$a + b$",
+       "$\\operatorname{PGCD}(a,b)^{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\operatorname{PGCD}(a,b)\\times\\operatorname{PPCM}(a,b) = \\lvert ab\\rvert$.\n\n**Solution :** Avec $a = 360 = 2^{3}3^{2}5$ et $b = 84 = 2^{2}\\cdot3\\cdot7$ : PGCD $=12$, PPCM $=2520$ et $12\\times2520 = 30240 = 360\\times84$.\n\n**Pourquoi les autres choix sont faux :**\n- $a + b$ : on mélange somme et produit\n- $\\operatorname{PGCD}(a,b)^{2}$ : le PPCM n'est pas le PGCD"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : arithmétique",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez les théorèmes de Bézout, de Gauss ou de Fermat lorsqu'ils servent.",
+   [],
+   [
+    [
+     "**Exercice 1 — Congruences.** 1. Montrer que pour tout entier $n$, $n^{3} - n$ est divisible par $6$.\n2. Déterminer le reste de la division de $2^{2025}$ par $7$, puis celui de $3^{2025}$ par $7$.\n3. En déduire que $7$ divise $2^{2025} + 3^{2025}$.",
+     "**1.** $n^{3}-n = (n-1)n(n+1)$ est le produit de **trois entiers consécutifs** : l'un est pair et l'un est multiple de $3$ ; comme $2\\wedge3=1$, $6$ divise le produit (**théorème de Gauss**).\n\n**2.** Les puissances de $2$ modulo $7$ : $2,4,1$ : période $3$. Comme $2025 = 3\\times675$, $2^{2025} = (2^{3})^{675} \\equiv 1 \\pmod 7$. Pour $3$ : $3^{6}\\equiv1$ (Fermat, $7$ premier) ; $2025 = 6\\times337 + 3$ donc $3^{2025}\\equiv3^{3} = 27 \\equiv 6 \\pmod 7$.\n\n**3.** **Propriété :** les congruences se **somment** : $2^{2025}+3^{2025} \\equiv 1 + 6 = 7 \\equiv 0 \\pmod 7$. Donc $7$ divise $2^{2025}+3^{2025}$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Bézout.** 1. Montrer que pour tout entier $n$, les entiers $3n+4$ et $2n+3$ sont premiers entre eux.\n2. Déterminer un couple $(u,v)$ d'entiers tel que $17u + 12v = 1$ en utilisant l'algorithme d'Euclide.\n3. Donner l'ensemble des solutions entières de $17x + 12y = 1$ et la plus petite solution avec $x>0$.",
+     "**1.** **Théorème de Bézout (réciproque) :** si $au+bv=1$ alors $a\\wedge b=1$. Ici $3(2n+3) - 2(3n+4) = 6n+9-6n-8 = 1$ : c'est une relation de Bézout avec $u=-2$ et $v=3$, donc les deux entiers sont premiers entre eux.\n\n**2.** $17 = 12+5$ ; $12 = 2\\times5+2$ ; $5 = 2\\times2+1$. Alors $1 = 5-2\\times2 = 5-2(12-2\\times5) = 5\\times5-2\\times12 = 5(17-12)-2\\times12 = 5\\times17 - 7\\times12$. Donc $(u,v) = (5,-7)$ ; vérification : $85-84=1$.\n\n**3.** **Théorème :** si $a\\wedge b=1$ et $(x_0,y_0)$ est solution particulière, les solutions de $ax+by=1$ sont $x=x_0+bk$, $y=y_0-ak$. Ici $x = 5+12k$ et $y = -7-17k$, $k\\in\\mathbb{Z}$. La plus petite solution avec $x>0$ est $k=0$ : $(5,-7)$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Équation diophantienne.** On considère l'équation $(E)$ : $7x + 5y = 3$ avec $x,y\\in\\mathbb{Z}$.\n1. Justifier que $(E)$ admet des solutions.\n2. Trouver une solution particulière puis toutes les solutions.\n3. Montrer qu'il n'existe aucune solution avec $x\\ge0$ et $y\\ge0$.",
+     "**1.** **Théorème :** $ax+by=c$ a des solutions entières $\\iff \\operatorname{PGCD}(a,b)\\mid c$. Ici $7\\wedge5=1$ divise $3$ : il y a des solutions.\n\n**2.** $7\\times(-2)+5\\times3 = 1$ (relation de Bézout), donc $(-6,9)$ vérifie $7(-6)+5(9) = -42+45 = 3$. **Propriété :** les solutions sont $x=-6+5k$, $y=9-7k$, $k\\in\\mathbb{Z}$ (en effet $7(x+6)+5(y-9)=0$ et Gauss donne $5\\mid x+6$).\n\n**3.** Il faut $x\\ge0 \\iff -6+5k\\ge0 \\iff k\\ge2$ (car $k$ entier : $5k\\ge6$) et $y\\ge0\\iff 9-7k\\ge0\\iff k\\le1$. Les deux conditions sont incompatibles : aucune solution en entiers naturels.",
+     5
+    ],
+    [
+     "**Exercice 4 — Fermat.** On rappelle que $13$ est premier.\n1. Montrer que $13$ divise $2^{12}-1$.\n2. Déterminer le reste de la division de $2^{100}$ par $13$.\n3. Montrer que pour tout entier $a$ non multiple de $13$ : $a^{12}\\equiv1 \\pmod{13}$.\n4. En déduire que $13$ divise $3^{12}-1$ puis calculer le quotient.",
+     "**1.** $2^{12}-1 = 4095 = 13\\times315$. Cela illustre le **petit théorème de Fermat**.\n\n**2.** **Théorème de Fermat :** $p$ premier et $p\\nmid a\\Rightarrow a^{p-1}\\equiv1 \\pmod p$. Ici $2^{12}\\equiv1$. Comme $100 = 12\\times8+4$, $2^{100} = (2^{12})^{8}\\cdot2^{4} \\equiv 16 \\equiv 3 \\pmod{13}$. Le reste est $3$.\n\n**3.** C'est exactement l'énoncé de Fermat avec $p=13$ : $13$ est premier et $13\\nmid a$.\n\n**4.** $13\\nmid3$ donc $3^{12}\\equiv1 \\pmod{13}$, soit $13\\mid3^{12}-1$. Numériquement $3^{12}=531441$ et $531440 = 13\\times40880$ : le quotient est $40880$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : arithmétique (3 heures)",
+   "Six exercices de niveau bac mathématiques. **Aucun QCM.** Barème sur 20 points. Citez Bézout, Gauss ou Fermat quand ils servent.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Système de congruences.** Déterminer tous les entiers $n$ tels que $n\\equiv2 \\pmod 5$ et $n\\equiv3 \\pmod 7$.\nIndication : écrire $n = 2+5k$ puis traduire la deuxième condition.",
+     "Posons $n = 2+5k$. La seconde condition donne $2+5k\\equiv3 \\pmod 7$, soit $5k\\equiv1 \\pmod 7$. Comme $5\\times3=15\\equiv1$, $3$ est l'inverse de $5$ modulo $7$ : $k\\equiv3 \\pmod 7$, c'est-à-dire $k = 3+7m$.\n\n**Théorème de Gauss (utilisé pour simplifier) :** $5\\wedge7=1$ garantit que cette congruence a exactement une classe de solutions.\n\nDonc $n = 2+5(3+7m) = 17+35m$, $m\\in\\mathbb{Z}$. Vérification pour $17$ : $17=3\\times5+2$ et $17=2\\times7+3$ ✓. Les solutions sont les entiers $n\\equiv17 \\pmod{35}$.",
+     3
+    ],
+    [
+     "**Exercice 2 — PGCD et PPCM.** Décomposer $360$ et $84$ en produit de facteurs premiers. En déduire leur PGCD et leur PPCM, puis vérifier la relation entre ces deux nombres et le produit $360\\times84$.",
+     "**Théorème fondamental :** la décomposition en facteurs premiers est unique. $360 = 2^{3}\\times3^{2}\\times5$ et $84 = 2^{2}\\times3\\times7$.\n\n**Propriété :** le PGCD prend les plus **petits** exposants des facteurs communs, le PPCM les plus **grands** de tous les facteurs. Donc $\\operatorname{PGCD} = 2^{2}\\times3 = 12$ et $\\operatorname{PPCM} = 2^{3}\\times3^{2}\\times5\\times7 = 2520$.\n\nVérification : $\\operatorname{PGCD}\\times\\operatorname{PPCM} = 12\\times2520 = 30240 = 360\\times84$ ✓, ce qui illustre la propriété $\\operatorname{PGCD}(a,b)\\times\\operatorname{PPCM}(a,b) = ab$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Reste d'une somme de puissances.** Pour tout entier naturel $n$, déterminer le reste de la division par $11$ de $A_n = 3^{5n+1} + 4^{5n+2}$.\nOn pourra calculer $3^{5}$ et $4^{5}$ modulo $11$.",
+     "$3^{5} = 243 = 22\\times11+1$ donc $3^{5}\\equiv1 \\pmod{11}$ ; $4^{5} = 1024 = 93\\times11+1$ donc $4^{5}\\equiv1 \\pmod{11}$.\n\n**Propriété :** si $a\\equiv b \\pmod n$ alors $a^{k}\\equiv b^{k}$. Ainsi $3^{5n+1} = (3^{5})^{n}\\cdot3 \\equiv 3$ et $4^{5n+2} = (4^{5})^{n}\\cdot16 \\equiv 16\\equiv5 \\pmod{11}$.\n\nD'où $A_n\\equiv 3+5 = 8 \\pmod{11}$ pour **tout** $n$ : le reste est $8$ (en particulier $A_n$ n'est jamais divisible par $11$).",
+     3
+    ],
+    [
+     "**Exercice 4 — Équations diophantiennes.** 1. Montrer que $8x+5y=1$ admet des solutions et donner-les toutes.\n2. En déduire toutes les solutions entières de $8x+5y=7$.",
+     "**1.** $8\\wedge5=1$ donc l'équation a des solutions (**Bézout**). $8\\times2 - 5\\times3 = 1$ : $(2,-3)$ est solution. **Théorème :** les solutions sont $x = 2+5k$, $y = -3-8k$, $k\\in\\mathbb{Z}$ (si $8(x-2)+5(y+3)=0$ alors $5\\mid8(x-2)$ puis $5\\mid x-2$ par Gauss).\n\n**2.** On multiplie par $7$ : $(14,-21)$ vérifie $8\\times14+5\\times(-21)=112-105=7$. Les solutions sont $x=14+5k$, $y=-21-8k$, ce qui s'écrit aussi (en changeant $k$) $x = 4+5k'$ et $y = -5-8k'$ ; contrôle : $8\\times4+5\\times(-5) = 32-25 = 7$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 5 — Un classique : $p^{2}-1$ et $24$.** Soit $p$ un nombre premier supérieur ou égal à $5$.\n1. Montrer que $p^{2}-1$ est divisible par $8$.\n2. Montrer que $p^{2}-1$ est divisible par $3$.\n3. En déduire que $24 \\mid p^{2}-1$ et vérifier avec $p=7$ et $p=11$.",
+     "**1.** $p$ est impair donc $p-1$ et $p+1$ sont deux **pairs consécutifs** : l'un est multiple de $4$ et l'autre de $2$, donc leur produit $p^{2}-1=(p-1)(p+1)$ est multiple de $8$.\n\n**2.** $p$ n'est pas multiple de $3$ (il est premier $\\ge5$). Parmi $p-1$, $p$, $p+1$, trois entiers consécutifs, l'un est multiple de $3$ : ce n'est pas $p$, donc c'est $p-1$ ou $p+1$ et $3\\mid p^{2}-1$.\n\n**3.** **Théorème de Gauss (forme usuelle) :** si $8\\mid N$, $3\\mid N$ et $8\\wedge3=1$ alors $24\\mid N$. Vérifications : $7^{2}-1=48=2\\times24$ ; $11^{2}-1=120=5\\times24$ ✓.",
+     4
+    ],
+    [
+     "**Exercice 6 — Fermat appliqué.** 1. Montrer que pour tout entier $n$, $n^{7}\\equiv n \\pmod 7$.\n2. Déterminer le reste de la division de $5^{2024}$ par $7$.\n3. Déterminer le chiffre des unités de $7^{2025}$.",
+     "**1.** **Petit théorème de Fermat :** si $7\\nmid n$ alors $n^{6}\\equiv1 \\pmod 7$, donc en multipliant par $n$, $n^{7}\\equiv n$. Si $7\\mid n$, les deux membres sont $\\equiv0$. La propriété est vraie pour tout $n$.\n\n**2.** $7$ est premier et ne divise pas $5$ : $5^{6}\\equiv1$. Comme $2024 = 6\\times337+2$, $5^{2024}\\equiv5^{2} = 25 \\equiv 4 \\pmod 7$. Le reste est $4$.\n\n**3.** Le chiffre des unités est le reste modulo $10$. $7^{2}=49\\equiv9$, $7^{4}\\equiv81\\equiv1 \\pmod{10}$ : période $4$. $2025 = 4\\times506+1$ donc $7^{2025}\\equiv7 \\pmod{10}$ : le chiffre des unités est $7$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s4",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "Bac Mathématiques : dénombrement, probabilités et loi exponentielle",
+  "d": "Cours de synthèse de probabilités pour le bac mathématiques : dénombrement, probabilités conditionnelles, Bayes, loi binomiale et loi exponentielle ; série pilote et bac blanc corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : dénombrement et probabilités",
+    "## 🎯 Les formules du chapitre\n## 1) Dénombrement\n- $n! = n(n-1)\\cdots1$ ; $A_n^{p} = \\dfrac{n!}{(n-p)!}$ (**l'ordre compte**) ; $\\dbinom{n}{p} = \\dfrac{n!}{p!(n-p)!}$ (**l'ordre ne compte pas**).\n- $\\dbinom{n}{p} = \\dbinom{n}{n-p}$ et $\\dbinom{n}{p} = \\dbinom{n-1}{p-1} + \\dbinom{n-1}{p}$ (Pascal).\n> **Théorème du binôme :** $(a+b)^{n} = \\displaystyle\\sum_{k=0}^{n}\\dbinom{n}{k}a^{k}b^{n-k}$ ; en particulier $\\displaystyle\\sum_{k=0}^{n}\\dbinom nk = 2^{n}$.\n\n## 2) Probabilités conditionnelles\n- $P_A(B) = \\dfrac{P(A\\cap B)}{P(A)}$ (avec $P(A)\\ne0$).\n> **Formule des probabilités totales :** si $A_1,\\dots,A_n$ forment une partition, $P(B) = \\sum P(A_i)\\,P_{A_i}(B)$.\n- **Indépendance :** $A$ et $B$ indépendants $\\iff P(A\\cap B) = P(A)P(B)$.\n\n## 3) Loi binomiale $\\mathcal{B}(n,p)$\n$P(X=k) = \\dbinom{n}{k}p^{k}(1-p)^{n-k}$, $E(X) = np$, $V(X) = np(1-p)$.\n\n⚠️ **Piège :** *indépendants* ne veut pas dire *incompatibles*. Deux événements de probabilité non nulle ne peuvent pas être les deux à la fois.",
+    [
+     [
+      "Le nombre de comités de $2$ personnes choisies parmi $5$ est :",
+      [
+       "$10$",
+       "$20$",
+       "$25$"
+      ],
+      0,
+      "**Théorème / Règle :** Choix sans ordre : $\\dbinom{n}{p} = \\dfrac{n!}{p!(n-p)!}$.\n\n**Solution :** $\\dbinom{5}{2} = \\dfrac{5\\times4}{2} = 10$.\n\n**Pourquoi les autres choix sont faux :**\n- $20$ : c'est $A_5^{2}$ : il compte l'ordre ; un comité $\\{a,b\\}$ est identique à $\\{b,a\\}$\n- $25$ : ce serait $5^{2}$ : choix avec répétition de la même personne"
+     ],
+     [
+      "On a $P(A) = 0{,}5$ et $P(A\\cap B) = 0{,}2$. Alors $P_A(B)$ vaut :",
+      [
+       "$0{,}4$",
+       "$0{,}1$",
+       "$0{,}7$"
+      ],
+      0,
+      "**Théorème / Règle :** $P_A(B) = \\dfrac{P(A\\cap B)}{P(A)}$.\n\n**Solution :** $\\dfrac{0{,}2}{0{,}5} = 0{,}4$.\n\n**Pourquoi les autres choix sont faux :**\n- $0{,}1$ : on a multiplié $P(A)\\times P(A\\cap B)$ au lieu de diviser\n- $0{,}7$ : on a additionné les probabilités"
+     ],
+     [
+      "$X$ suit $\\mathcal{B}(10 ; 0{,}5)$. $P(X = 5)$ vaut :",
+      [
+       "$\\dfrac{252}{1024} \\approx 0{,}246$",
+       "$0{,}5$",
+       "$\\dfrac{1}{1024}$"
+      ],
+      0,
+      "**Théorème / Règle :** $P(X=k) = \\dbinom nk p^{k}(1-p)^{n-k}$.\n\n**Solution :** $\\dbinom{10}{5}(0{,}5)^{5}(0{,}5)^{5} = 252\\times\\dfrac{1}{1024}$.\n\n**Pourquoi les autres choix sont faux :**\n- $0{,}5$ : $5$ est la valeur la plus probable, mais sa probabilité est bien inférieure à $\\tfrac12$\n- $\\dfrac{1}{1024}$ : on a oublié le coefficient binomial $\\dbinom{10}{5} = 252$ : il y a $252$ façons de placer $5$ succès"
+     ]
+    ]
+   ],
+   [
+    "Méthodes : arbres, probabilités totales et « au moins un »",
+    "## 🌳 Le bon réflexe : un arbre pondéré\n1. Dessiner les **étapes** ; sur chaque branche, la probabilité (conditionnelle).\n2. **Produit** le long d'un chemin ; **somme** sur les chemins qui réalisent l'événement.\n3. La somme des branches issues d'un même nœud vaut $1$.\n\n## 🔄 Formule de Bayes\n> $P_B(A) = \\dfrac{P(A)\\,P_A(B)}{P(B)}$ avec $P(B)$ calculé par les **probabilités totales**.\n\n## ✅ « Au moins un »\nPasser par le **contraire** : $P(\\text{au moins un succès}) = 1 - (1-p)^{n}$ pour $n$ épreuves indépendantes.\n\n## 🔁 Schéma de Bernoulli\n$n$ épreuves **identiques et indépendantes**, deux issues : la variable qui compte les succès suit $\\mathcal{B}(n,p)$.\n\n⚠️ **Piège :** pour le tirage **sans remise**, les épreuves ne sont pas indépendantes : ce n'est pas une loi binomiale.",
+    [
+     [
+      "Deux urnes équiprobables : $60\\,\\%$ de boules blanches dans $U_1$, $20\\,\\%$ dans $U_2$. On choisit une urne puis une boule. $P(\\text{blanche})$ vaut :",
+      [
+       "$0{,}4$",
+       "$0{,}8$",
+       "$0{,}12$"
+      ],
+      0,
+      "**Théorème / Règle :** **Probabilités totales :** $P(B) = P(U_1)P_{U_1}(B) + P(U_2)P_{U_2}(B)$.\n\n**Solution :** $0{,}5\\times0{,}6 + 0{,}5\\times0{,}2 = 0{,}3+0{,}1 = 0{,}4$.\n\n**Pourquoi les autres choix sont faux :**\n- $0{,}8$ : on a additionné $0{,}6+0{,}2$ sans pondérer par le choix de l'urne ($\\tfrac12$ chacune)\n- $0{,}12$ : on a multiplié les deux pourcentages : cela ne correspond à aucun chemin de l'arbre"
+     ],
+     [
+      "On répète $3$ fois de façon indépendante une épreuve de succès $p = 0{,}2$. La probabilité d'avoir **au moins un** succès est :",
+      [
+       "$1 - 0{,}8^{3} = 0{,}488$",
+       "$3\\times0{,}2 = 0{,}6$",
+       "$0{,}2^{3} = 0{,}008$"
+      ],
+      0,
+      "**Théorème / Règle :** Événement contraire : $P(\\text{au moins un}) = 1 - P(\\text{aucun})$.\n\n**Solution :** $P(\\text{aucun}) = 0{,}8^{3} = 0{,}512$ donc $1 - 0{,}512 = 0{,}488$.\n\n**Pourquoi les autres choix sont faux :**\n- $3\\times0{,}2 = 0{,}6$ : on a additionné les probabilités des trois succès possibles, mais ils ne sont pas incompatibles\n- $0{,}2^{3} = 0{,}008$ : c'est la probabilité de **trois** succès, pas d'au moins un"
+     ],
+     [
+      "$P(A)=0{,}5$, $P(B)=0{,}4$ et $P(A\\cap B)=0{,}2$. Les événements $A$ et $B$ sont :",
+      [
+       "indépendants",
+       "incompatibles",
+       "dépendants, car $P(A\\\\cap B)\\\\ne0$"
+      ],
+      0,
+      "**Théorème / Règle :** $A$ et $B$ indépendants $\\iff P(A\\cap B) = P(A)\\times P(B)$.\n\n**Solution :** $0{,}5\\times0{,}4 = 0{,}2 = P(A\\cap B)$.\n\n**Pourquoi les autres choix sont faux :**\n- incompatibles : incompatibles signifierait $P(A\\cap B)=0$\n- dépendants, car $P(A\\\\cap B)\\\\ne0$ : ce n'est pas le critère : on compare $P(A\\cap B)$ au **produit** $P(A)P(B) = 0{,}2$"
+     ]
+    ]
+   ],
+   [
+    "Variables aléatoires et loi exponentielle",
+    "## 📊 Variable aléatoire discrète\n- **Espérance :** $E(X) = \\sum x_i p_i$ (moyenne **pondérée**). **Variance :** $V(X) = E(X^{2}) - E(X)^{2}$ et $\\sigma = \\sqrt{V}$.\n- $E(aX+b) = aE(X)+b$ et $V(aX+b) = a^{2}V(X)$.\n\n## ⏳ Loi exponentielle de paramètre $\\lambda>0$\n> **Définition :** $P(X \\le t) = 1 - e^{-\\lambda t}$ pour $t\\ge0$, donc $P(X>t) = e^{-\\lambda t}$.\n> **Propriété :** $E(X) = \\dfrac{1}{\\lambda}$ et $V(X) = \\dfrac{1}{\\lambda^{2}}$.\n> **Absence de mémoire :** $P_{X>s}(X>s+t) = P(X>t)$.\n\nMédiane : $m = \\dfrac{\\ln 2}{\\lambda}$ (car $e^{-\\lambda m} = \\dfrac12$).\n\n⚠️ **Piège :** $P(X>t)=e^{-\\lambda t}$ et non $1-e^{-\\lambda t}$ (c'est $P(X\\le t)$).",
+    [
+     [
+      "$X$ suit la loi exponentielle de paramètre $\\lambda = 0{,}5$. $P(X>2)$ vaut :",
+      [
+       "$e^{-1}\\approx0{,}368$",
+       "$1 - e^{-1}\\approx0{,}632$",
+       "$e^{-4}$"
+      ],
+      0,
+      "**Théorème / Règle :** $P(X>t) = e^{-\\lambda t}$.\n\n**Solution :** $e^{-0{,}5\\times2} = e^{-1}\\approx0{,}368$.\n\n**Pourquoi les autres choix sont faux :**\n- $1 - e^{-1}\\approx0{,}632$ : c'est $P(X\\le2)$, la probabilité du contraire\n- $e^{-4}$ : l'exposant est $-\\lambda t = -0{,}5\\times2 = -1$, pas $-t^{2}$"
+     ],
+     [
+      "Une loi exponentielle a pour espérance $5$. Son paramètre est :",
+      [
+       "$\\lambda = 0{,}2$",
+       "$\\lambda = 5$",
+       "$\\lambda = 25$"
+      ],
+      0,
+      "**Théorème / Règle :** $E(X) = \\dfrac{1}{\\lambda}$.\n\n**Solution :** $\\dfrac{1}{\\lambda} = 5 \\Rightarrow \\lambda = \\dfrac15 = 0{,}2$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\lambda = 5$ : l'espérance est $\\dfrac{1}{\\lambda}$, non $\\lambda$\n- $\\lambda = 25$ : $\\dfrac{1}{\\lambda^2}=25$ est la **variance**, pas l'espérance"
+     ],
+     [
+      "Gain $X$ : $-1$ avec $0{,}6$, $2$ avec $0{,}3$, $5$ avec $0{,}1$. $E(X)$ vaut :",
+      [
+       "$0{,}5$",
+       "$2$",
+       "$1{,}7$"
+      ],
+      0,
+      "**Théorème / Règle :** $E(X) = \\sum x_i\\,p_i$.\n\n**Solution :** $-1\\times0{,}6 + 2\\times0{,}3 + 5\\times0{,}1 = -0{,}6+0{,}6+0{,}5 = 0{,}5$.\n\n**Pourquoi les autres choix sont faux :**\n- $2$ : moyenne simple $\\frac{-1+2+5}{3}$ : on a oublié de **pondérer** par les probabilités\n- $1{,}7$ : on a compté la perte de $-1$ comme un gain de $+1$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : dénombrement et probabilités",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Justifiez chaque modèle (tirage, schéma de Bernoulli, partition) avant de calculer.",
+   [],
+   [
+    [
+     "**Exercice 1 — Dénombrement.** Une classe compte $30$ élèves dont $18$ filles et $12$ garçons. On forme un comité de $4$ élèves.\n1. Combien y a-t-il de comités possibles ?\n2. Combien contiennent exactement $2$ filles ?\n3. Combien contiennent au moins un garçon ?\n4. On choisit à la place un bureau de trois élèves distincts : président, secrétaire, trésorier. Combien de bureaux ?",
+     "**Propriété :** un comité est une partie : l'ordre ne compte pas, donc on utilise $\\dbinom np$. Un bureau est un classement : l'ordre compte, donc on utilise $A_n^p$.\n\n**1.** $\\dbinom{30}{4} = \\dfrac{30\\times29\\times28\\times27}{24} = 27405$.\n**2.** Choix indépendants (**principe multiplicatif**) : $\\dbinom{18}{2}\\dbinom{12}{2} = 153\\times66 = 10098$.\n**3.** Contraire (« aucun garçon » = 4 filles) : $27405 - \\dbinom{18}{4} = 27405 - 3060 = 24345$.\n**4.** $A_{30}^{3} = 30\\times29\\times28 = 24360$ bureaux.",
+     5
+    ],
+    [
+     "**Exercice 2 — Un test médical.** Dans une population, $2\\,\\%$ des personnes sont malades. Un test est positif pour $95\\,\\%$ des malades et pour $4\\,\\%$ des personnes saines. On note $M$ « la personne est malade » et $T$ « le test est positif ».\n1. Dresser l'arbre pondéré.\n2. Calculer $P(T)$.\n3. Calculer $P_T(M)$ (la probabilité d'être malade sachant que le test est positif) et commenter.",
+     "**1.** Premier niveau : $P(M)=0{,}02$, $P(\\overline M)=0{,}98$. Deuxième niveau : $P_M(T)=0{,}95$, $P_{\\overline M}(T)=0{,}04$.\n\n**2.** **Formule des probabilités totales** avec la partition $\\{M,\\overline M\\}$ : $P(T) = 0{,}02\\times0{,}95 + 0{,}98\\times0{,}04 = 0{,}019+0{,}0392 = 0{,}0582$.\n\n**3.** **Formule de Bayes :** $P_T(M) = \\dfrac{P(M\\cap T)}{P(T)} = \\dfrac{0{,}019}{0{,}0582} = \\dfrac{95}{291}\\approx0{,}326$. Commentaire : même avec un bon test, un résultat positif ne signifie qu'environ **un cas sur trois** de maladie, parce que la maladie est rare : les faux positifs sont nombreux.",
+     5
+    ],
+    [
+     "**Exercice 3 — Loi binomiale.** Un archer atteint sa cible avec la probabilité $0{,}7$ à chaque tir ; les tirs sont indépendants. Il tire $8$ fois. Soit $X$ le nombre de réussites.\n1. Quelle est la loi de $X$ ? Calculer $E(X)$.\n2. Calculer $P(X=6)$ (à $10^{-3}$ près) et $P(X\\ge1)$.\n3. Combien de tirs faut-il au minimum pour que la probabilité d'atteindre au moins une fois la cible dépasse $0{,}999$ ?",
+     "**1.** Schéma de Bernoulli : $8$ épreuves identiques et indépendantes de succès $0{,}7$, donc $X\\sim\\mathcal{B}(8;0{,}7)$ et $E(X) = np = 5{,}6$.\n\n**2.** $P(X=6) = \\dbinom86(0{,}7)^{6}(0{,}3)^{2} = 28\\times0{,}117649\\times0{,}09\\approx0{,}296$. Par le contraire, $P(X\\ge1) = 1 - 0{,}3^{8} = 1 - 0{,}0000656\\approx0{,}99993$.\n\n**3.** Pour $n$ tirs : $1 - 0{,}3^{n} > 0{,}999 \\iff 0{,}3^{n} < 0{,}001 \\iff n\\ln0{,}3 < \\ln0{,}001$. Comme $\\ln0{,}3<0$, on obtient $n > \\dfrac{\\ln0{,}001}{\\ln0{,}3} \\approx 5{,}74$ : il faut au minimum **$6$ tirs**.",
+     5
+    ],
+    [
+     "**Exercice 4 — Durée de vie.** La durée de vie $X$ (en heures) d'une lampe suit une loi exponentielle de paramètre $\\lambda = 0{,}001$.\n1. Calculer $E(X)$.\n2. Calculer $P(X>500)$ et $P(X\\le1000)$ (valeurs approchées à $10^{-3}$).\n3. Sachant que la lampe a déjà fonctionné $1000$ heures, quelle est la probabilité qu'elle dure encore $500$ heures ?\n4. Déterminer la médiane de $X$.",
+     "**1.** **Propriété :** $E(X) = \\dfrac1\\lambda = 1000$ heures.\n\n**2.** $P(X>t) = e^{-\\lambda t}$ : $P(X>500) = e^{-0{,}5}\\approx0{,}607$ et $P(X\\le1000) = 1-e^{-1}\\approx0{,}632$.\n\n**3.** **Absence de mémoire :** $P_{X>1000}(X>1500) = P(X>500) = e^{-0{,}5}\\approx0{,}607$ : l'âge passé n'a pas d'influence.\n\n**4.** La médiane $m$ vérifie $P(X\\le m)=\\dfrac12$, soit $e^{-\\lambda m}=\\dfrac12 \\iff m = \\dfrac{\\ln2}{\\lambda}\\approx693{,}1$ heures (inférieure à l'espérance, car la loi est étalée vers la droite).",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Bac blanc : dénombrement, probabilités et loi exponentielle (3 heures)",
+   "Six exercices de niveau bac mathématiques. **Aucun QCM.** Barème sur 20 points. Précisez le modèle utilisé avant tout calcul.",
+   180,
+   [],
+   [
+    [
+     "**Exercice 1 — Mots.** On forme des mots de $4$ lettres avec l'alphabet de $26$ lettres (un mot n'a pas besoin de signification).\n1. Combien de mots au total ? Combien de mots dont les lettres sont deux à deux distinctes ?\n2. On tire un mot au hasard (équiprobabilité). Quelle est la probabilité que ses lettres soient distinctes ? (à $10^{-3}$ près)",
+     "**1.** Mots quelconques : choix indépendant de chaque lettre (**principe multiplicatif**) : $26^{4} = 456\\,976$. Mots à lettres distinctes : l'ordre compte et il n'y a pas de répétition, donc un arrangement : $A_{26}^{4} = 26\\times25\\times24\\times23 = 358\\,800$.\n\n**2.** **Propriété :** en situation d'équiprobabilité, $P = \\dfrac{\\text{cas favorables}}{\\text{cas possibles}}$. Ici $P = \\dfrac{358800}{456976}\\approx0{,}785$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Ensembles et sous-ensembles.** 1. Montrer que $\\displaystyle\\sum_{k=0}^{n}\\dbinom nk = 2^{n}$.\n2. En déduire le nombre de sous-ensembles d'un ensemble à $6$ éléments, puis le nombre de ceux qui ont un nombre **pair** d'éléments (on admettra que, pour $n\\ge1$, il y en a autant de cardinal pair que de cardinal impair).",
+     "**1.** **Théorème du binôme :** $(a+b)^{n} = \\sum_{k}\\dbinom nk a^{k}b^{n-k}$. Avec $a=b=1$ : $2^{n} = \\sum_{k=0}^{n}\\dbinom nk$.\n\n**2.** Un sous-ensemble à $k$ éléments se choisit de $\\dbinom6k$ façons ; le nombre total de sous-ensembles est donc $\\sum_{k=0}^{6}\\dbinom6k = 2^{6} = 64$. Comme il y en a autant de cardinal pair que de cardinal impair, le nombre de sous-ensembles de cardinal pair est $\\dfrac{64}{2} = 32$ (vérification : $1+15+15+1=32$).",
+     3
+    ],
+    [
+     "**Exercice 3 — Indépendance.** Soient $A$ et $B$ deux événements tels que $P(A)=0{,}3$, $P(B)=0{,}5$ et $P(A\\cup B)=0{,}65$.\n1. Calculer $P(A\\cap B)$. Les événements $A$ et $B$ sont-ils indépendants ?\n2. Calculer $P(\\overline A\\cap\\overline B)$ et comparer avec $P(\\overline A)P(\\overline B)$.",
+     "**1.** **Propriété :** $P(A\\cup B) = P(A)+P(B)-P(A\\cap B)$, donc $P(A\\cap B) = 0{,}3+0{,}5-0{,}65 = 0{,}15$. Comme $P(A)P(B) = 0{,}3\\times0{,}5 = 0{,}15$, on a $P(A\\cap B) = P(A)P(B)$ : $A$ et $B$ sont indépendants.\n\n**2.** D'après les lois de De Morgan, $\\overline A\\cap\\overline B = \\overline{A\\cup B}$ donc $P = 1-0{,}65 = 0{,}35$. Et $P(\\overline A)P(\\overline B) = 0{,}7\\times0{,}5 = 0{,}35$ : les complémentaires de deux événements indépendants sont eux aussi indépendants.",
+     3
+    ],
+    [
+     "**Exercice 4 — Un jeu.** On tire un billet : il rapporte $10$ dinars avec la probabilité $0{,}1$, $2$ dinars avec la probabilité $0{,}3$ et rien sinon. Le billet coûte $2$ dinars. Soit $X$ le gain brut.\n1. Calculer $E(X)$ et dire si le jeu est favorable au joueur.\n2. Calculer la variance et l'écart type de $X$.",
+     "**1.** **Définition :** $E(X) = \\sum x_ip_i = 10\\times0{,}1 + 2\\times0{,}3 + 0\\times0{,}6 = 1 + 0{,}6 = 1{,}6$. Le gain net moyen est $1{,}6-2 = -0{,}4$ dinar par billet : le jeu est **défavorable** au joueur.\n\n**2.** **Propriété :** $V(X) = E(X^{2}) - E(X)^{2}$. $E(X^{2}) = 100\\times0{,}1+4\\times0{,}3 = 11{,}2$ donc $V(X) = 11{,}2 - 1{,}6^{2} = 11{,}2-2{,}56 = 8{,}64$ et $\\sigma = \\sqrt{8{,}64}\\approx2{,}94$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Un QCM au hasard.** Un test comporte $10$ questions ; chacune propose $4$ réponses dont une seule exacte. Un élève répond complètement au hasard. Soit $X$ le nombre de bonnes réponses.\n1. Justifier que $X$ suit une loi binomiale dont on donnera les paramètres, puis calculer $E(X)$ et $V(X)$.\n2. Calculer $P(X\\ge1)$.\n3. Calculer $P(X=5)$ à $10^{-3}$ près. Ce résultat est-il plausible ?",
+     "**1.** Les $10$ réponses sont des épreuves **identiques et indépendantes** à deux issues (réussite avec $p=\\dfrac14$) : **schéma de Bernoulli**, donc $X\\sim\\mathcal{B}\\left(10;\\dfrac14\\right)$. **Propriété :** $E(X)=np = 2{,}5$ et $V(X) = np(1-p) = 10\\times\\dfrac14\\times\\dfrac34 = 1{,}875$.\n\n**2.** Par le contraire : $P(X\\ge1) = 1 - \\left(\\dfrac34\\right)^{10}\\approx1-0{,}0563 = 0{,}944$.\n\n**3.** $P(X=5) = \\dbinom{10}{5}\\left(\\dfrac14\\right)^{5}\\left(\\dfrac34\\right)^{5} = 252\\times\\dfrac{243}{4^{10}} = \\dfrac{61236}{1048576}\\approx0{,}058$. C'est plausible : $5$ est loin de l'espérance $2{,}5$, donc la probabilité est faible ; $P(X\\ge5)\\approx0{,}078$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Contrôle qualité.** Une usine a deux machines : $M_1$ produit $60\\,\\%$ des pièces avec $2\\,\\%$ de défectueuses, $M_2$ produit $40\\,\\%$ avec $5\\,\\%$ de défectueuses.\n1. Calculer la probabilité qu'une pièce tirée au hasard soit défectueuse.\n2. Sachant qu'une pièce est défectueuse, quelle est la probabilité qu'elle vienne de $M_2$ ?\n3. On prélève $3$ pièces indépendamment. Quelle est la probabilité qu'exactement une soit défectueuse ?",
+     "**1.** **Probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
+     4
+    ]
+   ]
+  ]
+ }
+]

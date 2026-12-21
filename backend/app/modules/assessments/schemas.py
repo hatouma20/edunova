@@ -59,6 +59,23 @@ class AssessmentOut(AssessmentIn):
     status: str
 
 
+class TeacherListItem(BaseModel):
+    """Une ligne de la page « Devoirs et examens » de l'enseignant."""
+
+    id: uuid.UUID
+    course_id: uuid.UUID
+    course_title: str
+    kind: Kind
+    title: str
+    status: str
+    due_at: datetime
+    duration_minutes: int | None
+    questions: int
+    points: int
+    copies: int
+    to_grade: int
+
+
 class Summary(BaseModel):
     id: uuid.UUID
     kind: Kind

@@ -66,4 +66,11 @@ describe('rich lesson text', () => {
     expect(wrapper.find('a').exists()).toBe(false) // trust désactivé : pas de lien
     expect(wrapper.find('[href]').exists()).toBe(false)
   })
+
+  it('groups consecutive quoted lines into one boxed block, for theorems', () => {
+    const blocks = parseRich('Avant\n> **Théorème :** une somme\n> $a+b$\nAprès')
+    expect(blocks.map((block) => block.kind)).toEqual(['p', 'quote', 'p'])
+    expect(blocks[1]).toEqual({ kind: 'quote', text: '**Théorème :** une somme\n$a+b$' })
+    expect(hasMarkup('> un théorème')).toBe(true)
+  })
 })

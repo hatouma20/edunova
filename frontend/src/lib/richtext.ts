@@ -15,10 +15,12 @@ export type RichBlock =
   | { kind: 'img'; id: string; alt: string }
   | { kind: 'fig'; name: string; query: string; alt: string }
   | { kind: 'equation'; latex: string }
+  | { kind: 'quote'; text: string }
 
 const IMAGE = /^!\[([^\]]*)\]\(img:([0-9a-fA-F-]{36})\)$/
 const FIGURE = /^!\[([^\]]*)\]\(fig:([a-z-]+)(?:\?([^()]*))?\)$/
 const EQUATION = /^\$\$(.+)\$\$$/
+const QUOTE = /^> ?(.*)$/
 const HEADING = /^(#{1,3}) +(\S.*)$/
 const BULLET = /^- +(\S.*)$/
 const NUMBERED = /^\d{1,3}\. +(\S.*)$/
@@ -28,7 +30,7 @@ const NUMBERED = /^\d{1,3}\. +(\S.*)$/
 const INLINE = /\\\*|\$(?=[^\s$])([^$\n]+?)(?<=[^\s$])\$(?!\d)|\*\*(?=\S)(.+?)(?<=\S)\*\*|(?<![\w*\\])\*(?=[^\s*])([^*\n]+?)(?<=[^\s*])\*(?![\w*])/g
 
 /** Le texte contient-il du balisage (donc un aperçu utile) ? */
-export const hasMarkup = (text: string): boolean => /^(#{1,3} |- |\d+\. |\||!\[)|\*\S|\$[^\s$]/m.test(text)
+export const hasMarkup = (text: string): boolean => /^(#{1,3} |- |\d+\. |> |\||!\[)|\*\S|\$[^\s$]/m.test(text)
 
 export function parseInline(source: string): Piece[] {
   const pieces: Piece[] = []
@@ -70,6 +72,7 @@ export function parseRich(text: string): RichBlock[] {
     const image = IMAGE.exec(line.trim())
     const figure = FIGURE.exec(line.trim())
     const equation = EQUATION.exec(line.trim())
+    const quote = QUOTE.exec(line)
     const heading = HEADING.exec(line)
     const bullet = BULLET.exec(line)
     const numbered = NUMBERED.exec(line)
@@ -83,6 +86,11 @@ export function parseRich(text: string): RichBlock[] {
     } else if (equation) {
       flush()
       blocks.push({ kind: 'equation', latex: equation[1] ?? '' })
+    } else if (quote) {
+      flush()
+      const last = blocks[blocks.length - 1]
+      if (last?.kind === 'quote') last.text += `\n${quote[1] ?? ''}`
+      else blocks.push({ kind: 'quote', text: quote[1] ?? '' })
     } else if (heading) {
       flush()
       blocks.push({ kind: 'h', level: (heading[1]?.length ?? 2) === 3 ? 3 : 2, pieces: parseInline(heading[2] ?? '') })

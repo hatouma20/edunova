@@ -14,7 +14,9 @@ from app.modules.assessments.schemas import (
     GradeIn,
     ItemIn,
     PublishIn,
+    TeacherListItem,
 )
+from app.modules.courses.models import Course
 from app.modules.courses.teacher_router import NOT_FOUND, Teacher, own_course
 from app.modules.users.deps import Db
 from app.modules.users.models import User
@@ -44,6 +46,42 @@ def values(body: AssessmentIn) -> dict[str, object]:
     data = body.model_dump()
     data["questions"] = [question.model_dump() for question in body.questions]
     return data
+
+
+@router.get("/assessments")
+def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
+    """Tous les devoirs et examens de l'enseignant, tous cours confondus."""
+    rows = db.execute(
+        select(Assessment, Course.title)
+        .join(Course, Course.id == Assessment.course_id)
+        .where(Course.teacher_id == teacher.id)
+        .order_by(Assessment.due_at.desc(), Assessment.title)
+    ).all()
+    copies: dict[uuid.UUID, list[Submission]] = {}
+    ids = [item.id for item, _ in rows]
+    for copy in db.scalars(select(Submission).where(Submission.assessment_id.in_(ids))):
+        copies.setdefault(copy.assessment_id, []).append(copy)
+    return [
+        TeacherListItem(
+            id=item.id,
+            course_id=item.course_id,
+            course_title=course_title,
+            kind=item.kind,
+            title=item.title,
+            status=item.status,
+            due_at=item.due_at,
+            duration_minutes=item.duration_minutes,
+            questions=len(item.questions),
+            points=sum(int(q["points"]) for q in item.questions),
+            copies=len(copies.get(item.id, [])),
+            to_grade=sum(
+                1
+                for copy in copies.get(item.id, [])
+                if copy.submitted_at is not None and (copy.awarded is None or None in copy.awarded)
+            ),
+        )
+        for item, course_title in rows
+    ]
 
 
 @router.get("/courses/{course_id}/assessments")

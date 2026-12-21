@@ -77,7 +77,7 @@ const todo = computed<{ icon: IconName; label: string; count: number; to?: strin
     { icon: 'exam', label: t('dashboard.teacher.toGrade'), count: data.copies_to_grade, to: data.grading[0] ? `/teacher/assessments/${data.grading[0].assessment_id}` : '/teacher/courses' },
     { icon: 'calendar', label: t('dashboard.teacher.pendingBookings'), count: data.pending_bookings, to: '/bookings' },
     { icon: 'shield', label: t('dashboard.teacher.openReports'), count: data.open_reports },
-    { icon: 'check', label: t('dashboard.teacher.assessmentsOpen'), count: data.assessments_open },
+    { icon: 'check', label: t('dashboard.teacher.assessmentsOpen'), count: data.assessments_open, to: '/teacher/assessments' },
   ]
 })
 const hours = (iso: string) => new Intl.DateTimeFormat(locale.value, { hour: '2-digit', minute: '2-digit' }).format(new Date(iso))
@@ -95,6 +95,7 @@ const others = computed(() => (stats.data.value?.next_sessions ?? []).slice(1, 3
       <h1 class="text-[clamp(2rem,2.9vw,3rem)] font-extrabold leading-tight tracking-tight">{{ `${t('dashboard.helloPlain', { name: firstName })} 👋` }}</h1>
       <p class="mt-1 max-w-[36rem] text-[1.05rem] font-semibold">{{ t('dashboard.teacher.lead') }}</p>
       <RouterLink to="/teacher/courses" class="mt-4 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#2b3fd1] to-[#3b2fd1] px-6 text-sm font-semibold text-white shadow-md transition hover:brightness-110">{{ t('dashboard.teacher.newCourse') }}<AppIcon name="arrow" class="size-4 rtl:-scale-x-100" /></RouterLink>
+      <RouterLink to="/teacher/assessments" data-test="open-assessments" class="mt-4 ms-3 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-white px-6 text-sm font-semibold text-[#2b3fd1] shadow-md ring-1 ring-[#2b3fd1]/20 transition hover:bg-[#f4f6ff]">{{ t('assessments.teacherTitle') }}<AppIcon name="exam" class="size-4" /></RouterLink>
     </div>
   </header>
 

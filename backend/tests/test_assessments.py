@@ -87,6 +87,23 @@ def test_deleting_published_work_needs_a_confirmation(signup: Signup, admin: Tes
     assert room.teacher.get(room.manage).status_code == 404
 
 
+def test_the_teacher_sees_all_assessments_across_courses(signup: Signup, admin: TestClient) -> None:
+    room = Room(signup, admin)
+    room.student.post(f"{room.take}/submit", json={"answers": [0, "x"]})
+    other = signup("teacher", "stranger@example.com")
+
+    rows = room.teacher.get("/api/v1/teacher/assessments").json()
+
+    assert len(rows) == 1
+    assert rows[0]["id"] == room.id
+    first = rows[0]
+    assert (first["kind"], first["status"], first["questions"]) == ("homework", "published", 2)
+    assert (rows[0]["points"], rows[0]["copies"], rows[0]["to_grade"]) == (5, 1, 1)
+    assert rows[0]["course_title"]
+    assert other.get("/api/v1/teacher/assessments").json() == []
+    assert room.student.get("/api/v1/teacher/assessments").status_code == 403
+
+
 def test_only_enrolled_students_reach_it_without_the_answers(
     signup: Signup, admin: TestClient
 ) -> None:

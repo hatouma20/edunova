@@ -48,7 +48,8 @@
     "myHomework": "واجباتي",
     "myMeetings": "حصصي",
     "catalog": "فهرس الدروس",
-    "myStudents": "تلاميذي"
+    "myStudents": "تلاميذي",
+    "teacherAssessments": "السلاسل والامتحانات"
   },
   "shell": {
     "adminSpace": "لوحة الإدارة",
@@ -544,7 +545,26 @@
     "copies": "أوراق التلاميذ",
     "noCopies": "لا توجد أوراق حاليا.",
     "outOf": "النقاط من {points}",
-    "feedback": "ملاحظة للتلميذ"
+    "feedback": "ملاحظة للتلميذ",
+    "teacherTitle": "الفروض والامتحانات",
+    "teacherLead": "انشر سلاسل التمارين والفروض والامتحانات، وعدّلها بعد النشر أو احذفها.",
+    "teacherEmpty": "لا توجد فروض ولا امتحانات. اختر درسًا أعلاه لإنشاء واحد.",
+    "pickCourse": "اختر الدرس ثم نوع العمل.",
+    "course": "الدرس",
+    "allCourses": "كل الدروس",
+    "state": "الحالة",
+    "newHomework": "سلسلة / فرض جديد",
+    "newExam": "امتحان جديد",
+    "homeworks": "السلاسل والفروض",
+    "exams": "الامتحانات",
+    "questionCount": "{count} تمرين",
+    "edit": "تعديل",
+    "publish": "نشر",
+    "unpublish": "سحب",
+    "remove": "حذف",
+    "confirmRemove": "تأكيد الحذف",
+    "dateGone": "انقضى الموعد: عدّله",
+    "toGrade": "{count} للتصحيح"
   },
   "library": {
     "title": "مكتبة الدروس",

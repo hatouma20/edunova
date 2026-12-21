@@ -153,6 +153,11 @@ const pages: RouteRecordRaw[] = [
     meta: signedIn(['student']),
   },
   {
+    path: 'teacher/assessments',
+    component: () => import('./features/assessments/TeacherListView.vue'),
+    meta: signedIn(['teacher']),
+  },
+  {
     path: 'teacher/courses/:courseId/assessments/new',
     component: () => import('./features/assessments/EditorView.vue'),
     meta: signedIn(['teacher']),

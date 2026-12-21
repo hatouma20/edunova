@@ -13,7 +13,8 @@ const props = defineProps<{ assessment?: Assessment; draftFor?: string }>()
 const emit = defineEmits<{ save: [body: object, publish: boolean] }>()
 const { t } = useI18n()
 const form = reactive({
-  kind: props.assessment?.kind ?? 'homework',
+  // La page « Devoirs et examens » ouvre le formulaire avec le type choisi (?kind=exam).
+  kind: props.assessment?.kind ?? (new URLSearchParams(window.location.search).get('kind') === 'exam' ? 'exam' : 'homework'),
   title: props.assessment?.title ?? '',
   instructions: props.assessment?.instructions ?? '',
   due: props.assessment ? fromIso(props.assessment.due_at) : '',

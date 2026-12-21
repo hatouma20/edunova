@@ -48,7 +48,8 @@
     "myHomework": "Mes devoirs",
     "myMeetings": "Mes réunions",
     "catalog": "Catalogue",
-    "myStudents": "Mes élèves"
+    "myStudents": "Mes élèves",
+    "teacherAssessments": "Séries et examens"
   },
   "shell": {
     "adminSpace": "Admin Panel",
@@ -544,7 +545,26 @@
     "copies": "Copies des élèves",
     "noCopies": "Aucune copie pour le moment.",
     "outOf": "Points sur {points}",
-    "feedback": "Commentaire à l’élève"
+    "feedback": "Commentaire à l’élève",
+    "teacherTitle": "Devoirs et examens",
+    "teacherLead": "Publiez vos séries d’exercices, devoirs et examens ; modifiez-les après publication ou supprimez-les.",
+    "teacherEmpty": "Aucun devoir ni examen. Choisissez un cours ci-dessus pour en créer un.",
+    "pickCourse": "Choisissez le cours concerné, puis le type de travail.",
+    "course": "Cours",
+    "allCourses": "Tous les cours",
+    "state": "État",
+    "newHomework": "Nouvelle série / devoir",
+    "newExam": "Nouvel examen",
+    "homeworks": "Séries et devoirs",
+    "exams": "Examens",
+    "questionCount": "{count} exercice(s)",
+    "edit": "Modifier",
+    "publish": "Publier",
+    "unpublish": "Retirer",
+    "remove": "Supprimer",
+    "confirmRemove": "Confirmer la suppression",
+    "dateGone": "Date dépassée : à modifier",
+    "toGrade": "{count} à corriger"
   },
   "library": {
     "title": "Bibliothèque de cours",
