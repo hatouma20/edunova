@@ -32,7 +32,8 @@ const INLINE = /\\\*|\$(?=[^\s$])([^$\n]+?)(?<=[^\s$])\$(?!\d)|\*\*(?=\S)(.+?)(?
 /** Le texte contient-il du balisage (donc un aperçu utile) ? */
 export const hasMarkup = (text: string): boolean => /^(#{1,3} |- |\d+\. |> |\||!\[)|\*\S|\$[^\s$]/m.test(text)
 
-export function parseInline(source: string): Piece[] {
+/** Les morceaux d'une ligne, tels qu'écrits (sans l'isolation des calculs en texte arabe). */
+export function splitInline(source: string): Piece[] {
   const pieces: Piece[] = []
   const push = (kind: Piece['kind'], text: string) => {
     const previous = pieces[pieces.length - 1]
@@ -50,8 +51,12 @@ export function parseInline(source: string): Piece[] {
     last = (found.index ?? 0) + found[0].length
   }
   push('text', source.slice(last))
+  return pieces
+}
+
+export function parseInline(source: string): Piece[] {
   // Les calculs se lisent de gauche à droite même dans un texte arabe.
-  return pieces.map((piece) => (piece.kind === 'text' ? { ...piece, text: isolateMath(piece.text) } : piece))
+  return splitInline(source).map((piece) => (piece.kind === 'text' ? { ...piece, text: isolateMath(piece.text) } : piece))
 }
 
 function cells(row: string): string[] {

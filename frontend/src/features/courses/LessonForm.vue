@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import { computed, reactive, ref } from 'vue'
+import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import ErrorMessage from '../../components/ErrorMessage.vue'
-import MathPreview from '../../components/MathPreview.vue'
-import RichText from '../../components/RichText.vue'
-import { hasMarkup } from '../../lib/richtext'
+import ChoicesEditor from '../../components/editor/ChoicesEditor.vue'
+import RichEditor from '../../components/editor/RichEditor.vue'
 import { useAction } from '../../lib/use'
 
 export interface LessonData {
@@ -33,9 +32,6 @@ const form = reactive({
   video_url: props.lesson?.video_url ?? '',
   questions: (props.lesson?.questions ?? []).map(toFields),
 })
-
-/** Un aperçu n'est utile que si le texte contient du balisage. */
-const formatted = computed(() => hasMarkup(form.content))
 
 const add = () => form.questions.push({ prompt: '', choices: '', answer: 1, explanation: '' })
 
@@ -67,21 +63,16 @@ function save() {
 <template>
   <form class="flex flex-col gap-3" data-test="lesson-form" @submit.prevent="save">
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
-    <label class="field">{{ t('courses.content') }}<textarea v-model="form.content" class="input" dir="auto" rows="8" required maxlength="20000" /></label>
-    <p class="muted text-xs">{{ t('courses.formatHint') }}</p>
-    <div v-if="formatted" class="rounded-lg bg-slate-50 p-3" data-test="format-preview">
-      <span class="mb-2 block text-xs text-slate-500">{{ t('courses.quick.preview') }}</span>
-      <RichText :text="form.content" :course-id="courseId" small />
+    <div class="field">
+      {{ t('courses.content') }}
+      <RichEditor v-model="form.content" :course-id="courseId" :label="t('courses.content')" min-height="14rem" />
     </div>
-    <MathPreview v-else :text="form.content" />
     <label class="field">{{ t('profile.videoUrl') }}<input v-model="form.video_url" type="url" pattern="https://.*" class="input" /></label>
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }}</legend>
-      <input v-model="question.prompt" class="input" dir="auto" required :aria-label="t('courses.question')" />
-      <MathPreview :text="question.prompt" />
-      <label class="field">{{ t('courses.choices') }}<textarea v-model="question.choices" class="input" dir="auto" rows="3" required /></label>
-      <label class="field">{{ t('courses.answer') }}<input v-model.number="question.answer" type="number" min="1" max="6" class="input w-24" required /></label>
-      <label class="field">{{ t('courses.explanation') }}<input v-model="question.explanation" class="input" dir="auto" maxlength="2000" /></label>
+      <RichEditor v-model="question.prompt" compact :label="t('courses.question')" />
+      <ChoicesEditor v-model="question.choices" v-model:answer="question.answer" />
+      <div class="field">{{ t('courses.explanation') }}<RichEditor v-model="question.explanation" compact :label="t('courses.explanation')" /></div>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
     <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">

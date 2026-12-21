@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { catalog, fakeApi, session, settle, visit } from '../../test-utils'
 
 const rows = [
@@ -67,6 +67,7 @@ describe('teacher assessments page', () => {
     await wrapper.get('[data-test="target-course"]').setValue('c1')
     await wrapper.get('[data-test="new-exam"]').trigger('click')
     await settle()
-    expect(router.currentRoute.value.fullPath).toBe('/teacher/courses/c1/assessments/new?kind=exam')
+    // La page du formulaire se charge à la demande : on attend la navigation.
+    await vi.waitFor(() => expect(router.currentRoute.value.fullPath).toBe('/teacher/courses/c1/assessments/new?kind=exam'))
   })
 })

@@ -4,7 +4,8 @@ import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import type { Assessment, Item } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
-import MathPreview from '../../components/MathPreview.vue'
+import ChoicesEditor from '../../components/editor/ChoicesEditor.vue'
+import RichEditor from '../../components/editor/RichEditor.vue'
 import { fromIso, toTunisIso } from '../../lib/format'
 import { useAction } from '../../lib/use'
 
@@ -44,8 +45,12 @@ async function draft() {
   })
 }
 
+const missing = ref(false)
 function send(publish: boolean) {
   if (element.value && !element.value.reportValidity()) return
+  // Les champs de texte de l'éditeur visuel ne sont pas des champs de formulaire : on vérifie les énoncés ici.
+  missing.value = form.questions.some((q) => !q.prompt.trim())
+  if (missing.value) return
   const { due, ...rest } = form
   emit(
     'save',
@@ -74,24 +79,20 @@ function send(publish: boolean) {
       </select>
     </label>
     <label class="field">{{ t('courses.title') }}<input v-model="form.title" class="input" dir="auto" required minlength="3" maxlength="160" /></label>
-    <label class="field">{{ t('assessments.instructions') }}<textarea v-model="form.instructions" class="input" dir="auto" rows="2" maxlength="2000" /></label>
-    <MathPreview :text="form.instructions" />
+    <div class="field">{{ t('assessments.instructions') }}<RichEditor v-model="form.instructions" compact :label="t('assessments.instructions')" /></div>
     <label class="field">{{ t('assessments.due') }}<input v-model="form.due" type="datetime-local" class="input" required /></label>
     <label v-if="form.kind === 'exam'" class="field">{{ t('slots.duration') }}<input v-model.number="form.duration_minutes" type="number" min="5" max="240" class="input" required /></label>
 
     <fieldset v-for="(question, index) in form.questions" :key="index" class="card flex flex-col gap-2">
       <legend class="px-1 text-sm font-medium">{{ t('courses.question') }} {{ index + 1 }} · {{ t(`assessments.type_${question.type}`) }}</legend>
-      <textarea v-model="question.prompt" class="input" dir="auto" rows="2" required :aria-label="t('courses.question')" />
-      <MathPreview :text="question.prompt" />
-      <template v-if="question.type === 'choice'">
-        <label class="field">{{ t('courses.choices') }}<textarea v-model="question.choices" class="input" dir="auto" rows="3" required /></label>
-        <label class="field">{{ t('courses.answer') }}<input v-model.number="question.answer" type="number" min="1" max="6" class="input w-24" required /></label>
-      </template>
-      <label class="field">{{ t('assessments.correction') }}<textarea v-model="question.explanation" class="input" dir="auto" rows="2" maxlength="2000" /></label>
+      <RichEditor v-model="question.prompt" :label="t('courses.question')" min-height="7rem" />
+      <ChoicesEditor v-if="question.type === 'choice'" v-model="question.choices" v-model:answer="question.answer" />
+      <div class="field">{{ t('assessments.correction') }}<RichEditor v-model="question.explanation" compact :label="t('assessments.correction')" /></div>
       <label class="field">{{ t('assessments.maxPoints') }}<input v-model.number="question.points" type="number" min="1" max="100" class="input w-24" required /></label>
       <button type="button" class="btn-light self-start" @click="form.questions.splice(index, 1)">{{ t('courses.removeQuestion') }}</button>
     </fieldset>
 
+ <p v-if="missing" role="alert" class="rounded-lg bg-rose-50 p-3 text-rose-900" data-test="prompt-required">{{ t('editor.promptRequired') }}</p>
     <p v-if="drafted" role="status" class="rounded-lg bg-amber-50 p-3">
       {{ t('assistant.reviewHomework') }}
       <span v-if="dropped"> {{ t('assistant.dropped', { count: dropped }) }}</span>

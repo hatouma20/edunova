@@ -32,7 +32,9 @@ async function openEditor(enabled: boolean, reply: unknown = draft, ready?: bool
 async function writeLesson(wrapper: Awaited<ReturnType<typeof openEditor>>['wrapper']) {
   const form = wrapper.get('[data-test="lesson-form"]')
   await form.get('input').setValue('Halves')
-  await form.get('textarea').setValue('A half is one of two equal parts of a whole.')
+  // Le contenu s'écrit dans l'éditeur visuel ; le mode code permet de le fixer d'un coup dans le test.
+  await form.get('[data-test="tool-mode"]').trigger('click')
+  await form.get('[data-test="editor-code"]').setValue('A half is one of two equal parts of a whole.')
 }
 
 describe('quiz drafts from the local assistant', () => {
@@ -55,11 +57,12 @@ describe('quiz drafts from the local assistant', () => {
       title: 'Halves',
       content: 'A half is one of two equal parts of a whole.',
     })
-    const form = wrapper.get('[data-test="lesson-form"]')
-    const values = form.findAll('input, textarea').map((field) => (field.element as HTMLInputElement).value)
-    expect(values).toContain('What is half of 8?')
-    expect(values).toContain('2\n4\n8')
-    expect(values).toContain('2') // numéro de la bonne réponse, à partir de 1
+    const texts = wrapper.findAll('[data-test="inline-editor"]').map((field) => field.text())
+    expect(texts).toContain('What is half of 8?')
+    expect(texts).toEqual(expect.arrayContaining(['2', '4', '8']))
+    // La bonne réponse est désignée par un bouton rond : la 2e proposition.
+    const radios = wrapper.findAll('[data-test="choice-correct"]').map((radio) => (radio.element as HTMLInputElement).checked)
+    expect(radios).toEqual([false, true, false])
     expect(wrapper.text()).toContain('check every question')
   })
 
@@ -106,11 +109,11 @@ describe('homework drafts from the local assistant', () => {
     await settle()
 
     expect(calls.filter((call) => call.key.startsWith('POST')).map((call) => call.key)).toEqual(['POST /teacher/courses/c1/homework-draft'])
-    const values = wrapper.findAll('main input, main textarea').map((field) => (field.element as HTMLInputElement).value)
-    expect(values).toContain('What is half of 8?')
-    expect(values).toContain('2\n4\n8')
-    expect(values).toContain('One of two equal parts.')
-    expect(wrapper.findAll('fieldset')).toHaveLength(2)
+    const texts = wrapper.findAll('[data-test="inline-editor"]').map((field) => field.text())
+    expect(texts).toContain('What is half of 8?')
+    expect(texts).toEqual(expect.arrayContaining(['2', '4', '8']))
+    expect(texts).toContain('One of two equal parts.')
+    expect(wrapper.findAll('fieldset.card')).toHaveLength(2)
     expect(wrapper.text()).toContain('check each question')
   })
 
