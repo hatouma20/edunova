@@ -54,7 +54,16 @@ async function saveEdit(slot: Slot) {
   }
 }
 
+// Annuler un créneau : un second clic confirme ; les élèves et parents inscrits sont prévenus.
+const confirming = ref('')
+const started = (slot: Slot) => new Date(slot.starts_at) <= new Date()
+
 async function remove(slot: Slot) {
+  if (confirming.value !== slot.id) {
+    confirming.value = slot.id
+    return
+  }
+  confirming.value = ''
   if (await action.run(() => api('DELETE', `/teacher/slots/${slot.id}`))) await reload()
 }
 </script>
@@ -91,11 +100,14 @@ async function remove(slot: Slot) {
           <span class="font-semibold">{{ date(slot.starts_at) }}</span>
           <span class="pill pill-neutral">{{ t(`teachers.${slot.mode}`) }}</span>
           <span class="pill" :class="slot.remaining ? 'pill-success' : 'pill-warn'">{{ t('teachers.places', { count: slot.remaining }) }}</span>
+          <span v-if="slot.capacity > slot.remaining" class="pill pill-neutral" data-test="booked">{{ t('slots.booked', { count: slot.capacity - slot.remaining }) }}</span>
+          <span v-if="started(slot)" class="pill pill-warn" data-test="in-progress">{{ t('slots.inProgress') }}</span>
         </span>
         <span class="flex gap-2">
-          <button class="btn-light" data-test="edit-slot" @click="editing === slot.id ? (editing = '') : startEdit(slot)">{{ t('slots.edit') }}</button>
-          <button class="btn-light" @click="remove(slot)">{{ t('slots.remove') }}</button>
+          <button v-if="!started(slot)" class="btn-light" data-test="edit-slot" @click="editing === slot.id ? (editing = '') : startEdit(slot)">{{ t('slots.edit') }}</button>
+          <button class="btn-light" data-test="remove-slot" :disabled="action.busy.value" @click="remove(slot)">{{ confirming === slot.id ? t('slots.confirmRemove') : t('slots.remove') }}</button>
         </span>
+        <p v-if="confirming === slot.id" class="w-full text-sm text-slate-600" role="status">{{ t('slots.removeHint') }}</p>
         <form v-if="editing === slot.id" class="grid w-full gap-3 rounded-xl bg-slate-50 p-3 sm:grid-cols-4" data-test="edit-slot-form" @submit.prevent="saveEdit(slot)">
           <label class="field">{{ t('slots.startsAt') }}<input v-model="edit.start" type="datetime-local" class="input" required /></label>
           <label class="field">{{ t('slots.duration') }}<input v-model.number="edit.minutes" type="number" min="15" max="240" step="15" class="input" required /></label>

@@ -332,7 +332,11 @@
     "repeat": "Répéter chaque semaine (nombre de semaines)",
     "repeatHint": "1 = une seule fois. Exemple : 8 crée le même créneau chaque semaine à la même heure pendant 8 semaines ; une semaine déjà occupée est ignorée.",
     "seriesDone": "{count} créneaux créés.",
-    "seriesSkipped": "{count} semaine(s) ignorée(s) : un créneau existait déjà à cette heure."
+    "seriesSkipped": "{count} semaine(s) ignorée(s) : un créneau existait déjà à cette heure.",
+    "inProgress": "En cours",
+    "booked": "{count} inscrit(s)",
+    "confirmRemove": "Confirmer l'annulation",
+    "removeHint": "Les élèves et parents inscrits sont prévenus et l'horaire redevient libre."
   },
   "bookings": {
     "empty": "Aucune séance pour le moment.",
@@ -368,7 +372,8 @@
     "recording": "Enregistrement",
     "deleteRecording": "Supprimer l'enregistrement",
     "confirmDeleteRecording": "Supprimer l'enregistrement définitivement ?",
-    "recordingLater": "L'enregistrement apparaîtra ici quelques minutes après la fin de la séance."
+    "recordingLater": "L'enregistrement apparaîtra ici quelques minutes après la fin de la séance.",
+    "confirmCancel": "Confirmer l'annulation"
   },
   "children": {
     "add": "Ajouter un enfant",

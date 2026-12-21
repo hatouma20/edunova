@@ -332,7 +332,11 @@
     "repeat": "Repeat every week (number of weeks)",
     "repeatHint": "1 = once only. Example: 8 creates the same slot every week at the same time for 8 weeks; a week that is already taken is skipped.",
     "seriesDone": "{count} slots created.",
-    "seriesSkipped": "{count} week(s) skipped: a slot already existed at that time."
+    "seriesSkipped": "{count} week(s) skipped: a slot already existed at that time.",
+    "inProgress": "In progress",
+    "booked": "{count} booked",
+    "confirmRemove": "Confirm cancellation",
+    "removeHint": "Booked students and parents are told and the time becomes free again."
   },
   "bookings": {
     "empty": "No lesson yet.",
@@ -368,7 +372,8 @@
     "recording": "Recording",
     "deleteRecording": "Delete the recording",
     "confirmDeleteRecording": "Delete the recording for good?",
-    "recordingLater": "The recording will appear here a few minutes after the lesson ends."
+    "recordingLater": "The recording will appear here a few minutes after the lesson ends.",
+    "confirmCancel": "Confirm cancellation"
   },
   "children": {
     "add": "Add a child",

@@ -22,6 +22,7 @@ const review = reactive({ rating: 5, comment: '' })
 // L'enregistrement est automatique : plus rien à coller.
 const links = reactive({ meeting: props.booking.meeting_url ?? '' })
 const confirmingRecording = ref(false)
+const confirmingCancel = ref(false)
 const online = computed(() => props.booking.mode === 'online' && props.booking.status !== 'cancelled')
 
 async function saveLinks() {
@@ -43,6 +44,15 @@ const isTeacher = computed(() => auth.user?.role === 'teacher')
 const canManage = computed(() => !(auth.user?.role === 'student' && auth.user.is_minor))
 const upcoming = computed(() => props.booking.status !== 'cancelled' && new Date(props.booking.starts_at) > new Date())
 const finished = computed(() => props.booking.status === 'confirmed' && new Date(props.booking.ends_at) <= new Date())
+
+async function cancelBooking() {
+  if (!confirmingCancel.value) {
+    confirmingCancel.value = true
+    return
+  }
+  confirmingCancel.value = false
+  await send('cancel')
+}
 
 async function send(path: string, body?: unknown) {
   if (await action.run(() => api('POST', `/bookings/${props.booking.id}/${path}`, body))) emit('changed')
@@ -91,7 +101,7 @@ async function showSlots() {
     </form>
     <div v-if="upcoming && canManage" class="flex flex-wrap gap-2">
       <button v-if="isTeacher && booking.status === 'pending'" class="btn" @click="send('confirm')">{{ t('bookings.accept') }}</button>
-      <button class="btn-light" @click="send('cancel')">{{ t('common.cancel') }}</button>
+      <button class="btn-light" data-test="cancel-booking" :disabled="action.busy.value" @click="cancelBooking">{{ confirmingCancel ? t('bookings.confirmCancel') : t('common.cancel') }}</button>
       <button v-if="!isTeacher" class="btn-light" @click="showSlots">{{ t('bookings.reschedule') }}</button>
     </div>
     <form v-if="slots && upcoming" class="flex flex-wrap items-end gap-2" @submit.prevent="send('reschedule', { slot_id: target })">

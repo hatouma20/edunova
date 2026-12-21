@@ -37,12 +37,15 @@ def adult_age(request: Request) -> int:
 
 
 def upcoming(db: Db, teacher_id: uuid.UUID, own: bool = False) -> list[SlotOut]:
+    """Les créneaux à venir. L'enseignant voit aussi celui qui est en cours (son lien, son
+    annulation) : sinon il disparaîtrait de sa liste tout en bloquant l'horaire."""
+    now = datetime.now(UTC)
     slots = db.scalars(
         select(TeacherSlot)
         .where(
             TeacherSlot.teacher_id == teacher_id,
             TeacherSlot.cancelled_at.is_(None),
-            TeacherSlot.starts_at > datetime.now(UTC),
+            (TeacherSlot.ends_at > now) if own else (TeacherSlot.starts_at > now),
         )
         .order_by(TeacherSlot.starts_at)
         .limit(100)
@@ -126,8 +129,8 @@ def cancel_slot(slot_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
         .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
         .with_for_update()
     )
-    if slot is None or slot.cancelled_at or slot.starts_at <= datetime.now(UTC):
-        raise service.NOT_FOUND
+    if slot is None or slot.cancelled_at or slot.ends_at <= datetime.now(UTC):
+        raise service.NOT_FOUND  # seule une séance terminée ne s'annule plus
     slot.cancelled_at = datetime.now(UTC)
     bookings = db.scalars(
         select(Booking).where(Booking.slot_id == slot.id, Booking.status.in_(ACTIVE_STATUSES))
@@ -184,6 +187,11 @@ def edit_slot(slot_id: uuid.UUID, body: SlotEdit, teacher: Teacher, db: Db) -> S
         raise ApiError(409, "capacity_below_bookings", "More students are already booked")
     moved = (body.starts_at, body.ends_at) != (slot.starts_at, slot.ends_at)
     slot.starts_at, slot.ends_at, slot.capacity = body.starts_at, body.ends_at, body.capacity
+    try:
+        db.flush()  # la base refuse ici un horaire qui chevauche un autre créneau
+    except IntegrityError as exc:
+        db.rollback()
+        raise ApiError(409, "slot_overlap", "This slot overlaps another one") from exc
     if moved:
         booked = db.scalars(
             select(Booking.student_id).where(

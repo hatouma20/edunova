@@ -16,7 +16,7 @@ type Tab = 'upcoming' | 'past' | 'cancelled'
 const tab = ref<Tab>('upcoming')
 const tabs: Tab[] = ['upcoming', 'past', 'cancelled']
 const kindOf = (booking: Booking): Tab =>
-  booking.status === 'cancelled' ? 'cancelled' : new Date(booking.starts_at) > new Date() ? 'upcoming' : 'past'
+  booking.status === 'cancelled' ? 'cancelled' : new Date(booking.ends_at) > new Date() ? 'upcoming' : 'past'
 /** À venir : la plus proche d'abord ; le reste : la plus récente d'abord. */
 const groups = computed(() => {
   const all = data.value ?? []
