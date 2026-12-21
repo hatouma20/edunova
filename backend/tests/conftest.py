@@ -1,5 +1,6 @@
 """Les tests tournent sur une base `<nom>_test`, jamais sur les données."""
 
+import os
 from collections.abc import Callable, Iterator
 from pathlib import Path
 
@@ -10,10 +11,14 @@ from fastapi import FastAPI
 from fastapi.testclient import TestClient
 from sqlalchemy import create_engine, make_url, text
 
-from app.core import mail
-from app.core.config import Settings
-from app.core.db import Base
-from app.main import create_app
+# Les tests couvrent tout le référentiel, quel que soit le périmètre ouvert par l'environnement.
+os.environ["CATALOG_LEVELS"] = ""
+os.environ["CATALOG_SUBJECTS"] = ""
+
+from app.core import mail  # noqa: E402
+from app.core.config import Settings  # noqa: E402
+from app.core.db import Base  # noqa: E402
+from app.main import create_app  # noqa: E402
 
 PASSWORD = "Tr3s-long-secret"
 ROOT = Path(__file__).resolve().parents[1]

@@ -27,6 +27,9 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://edunova:${POSTGRES_PASSWORD}@db:5432/edunova
       COOKIE_SECURE: "false" # développement en HTTP uniquement
+      # Même périmètre que la production : 7e année à la terminale, mathématiques ; `all` ouvre tout.
+      CATALOG_LEVELS: ${CATALOG_LEVELS:--b1,-b2,-b3,-b4,-b5,-b6}
+      CATALOG_SUBJECTS: ${CATALOG_SUBJECTS:-math}
     ports:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     volumes:
