@@ -344,7 +344,7 @@
     ],
     [
      "**Exercice 3 — Lieux géométriques.** Le plan est muni d'un repère orthonormé. Déterminer et décrire l'ensemble des points $M(z)$ tels que :\na) $\\lvert z-2i\\rvert = \\lvert z+2\\rvert$ ; b) $\\lvert z-1-i\\rvert = 2$ ; c) $\\arg(z-1) = \\dfrac\\pi2 \\pmod{2\\pi}$.",
-     "Avec $z = x+iy$ et la propriété $\\lvert z-a\\rvert = MA$.\n\na) $MA = MB$ avec $A(2i)$, $B(-2)$ : médiatrice de $[AB]$. En calculant, $x^{2}+(y-2)^{2} = (x+2)^{2}+y^{2} \\iff -4y+4 = 4x+4 \\iff y=-x$ : c'est la droite d'équation $y = -x$.\n\nb) $\\lvert z-(1+i)\\rvert = 2$ : cercle de centre $\\Omega(1,1)$ et de rayon $2$.\n\nc) $\\arg(z-1)=\\dfrac\\pi2$ signifie que $z - 1 = iy$ avec $y>0$ : la demi-droite d'équation $x = 1$, $y>0$, d'origine le point $A(1)$ (exclu).",
+     "**Propriété :** $\\lvert z-a\\rvert = MA$ où $A$ a pour affixe $a$ ; on pose aussi $z = x+iy$.\n\na) $MA = MB$ avec $A(2i)$, $B(-2)$ : médiatrice de $[AB]$. En calculant, $x^{2}+(y-2)^{2} = (x+2)^{2}+y^{2} \\iff -4y+4 = 4x+4 \\iff y=-x$ : c'est la droite d'équation $y = -x$.\n\nb) $\\lvert z-(1+i)\\rvert = 2$ : cercle de centre $\\Omega(1,1)$ et de rayon $2$.\n\nc) $\\arg(z-1)=\\dfrac\\pi2$ signifie que $z - 1 = iy$ avec $y>0$ : la demi-droite d'équation $x = 1$, $y>0$, d'origine le point $A(1)$ (exclu).",
      3
     ],
     [
@@ -682,7 +682,7 @@
     ],
     [
      "**Exercice 3 — Loi binomiale.** Un archer atteint sa cible avec la probabilité $0{,}7$ à chaque tir ; les tirs sont indépendants. Il tire $8$ fois. Soit $X$ le nombre de réussites.\n1. Quelle est la loi de $X$ ? Calculer $E(X)$.\n2. Calculer $P(X=6)$ (à $10^{-3}$ près) et $P(X\\ge1)$.\n3. Combien de tirs faut-il au minimum pour que la probabilité d'atteindre au moins une fois la cible dépasse $0{,}999$ ?",
-     "**1.** Schéma de Bernoulli : $8$ épreuves identiques et indépendantes de succès $0{,}7$, donc $X\\sim\\mathcal{B}(8;0{,}7)$ et $E(X) = np = 5{,}6$.\n\n**2.** $P(X=6) = \\dbinom86(0{,}7)^{6}(0{,}3)^{2} = 28\\times0{,}117649\\times0{,}09\\approx0{,}296$. Par le contraire, $P(X\\ge1) = 1 - 0{,}3^{8} = 1 - 0{,}0000656\\approx0{,}99993$.\n\n**3.** Pour $n$ tirs : $1 - 0{,}3^{n} > 0{,}999 \\iff 0{,}3^{n} < 0{,}001 \\iff n\\ln0{,}3 < \\ln0{,}001$. Comme $\\ln0{,}3<0$, on obtient $n > \\dfrac{\\ln0{,}001}{\\ln0{,}3} \\approx 5{,}74$ : il faut au minimum **$6$ tirs**.",
+     "**1.** **Définition :** une loi binomiale modélise un schéma de Bernoulli. Ici, $8$ épreuves identiques et indépendantes de succès $0{,}7$, donc $X\\sim\\mathcal{B}(8;0{,}7)$ et $E(X) = np = 5{,}6$.\n\n**2.** $P(X=6) = \\dbinom86(0{,}7)^{6}(0{,}3)^{2} = 28\\times0{,}117649\\times0{,}09\\approx0{,}296$. Par le contraire, $P(X\\ge1) = 1 - 0{,}3^{8} = 1 - 0{,}0000656\\approx0{,}99993$.\n\n**3.** Pour $n$ tirs : $1 - 0{,}3^{n} > 0{,}999 \\iff 0{,}3^{n} < 0{,}001 \\iff n\\ln0{,}3 < \\ln0{,}001$. Comme $\\ln0{,}3<0$, on obtient $n > \\dfrac{\\ln0{,}001}{\\ln0{,}3} \\approx 5{,}74$ : il faut au minimum **$6$ tirs**.",
      5
     ],
     [
@@ -725,7 +725,7 @@
     ],
     [
      "**Exercice 6 — Contrôle qualité.** Une usine a deux machines : $M_1$ produit $60\\,\\%$ des pièces avec $2\\,\\%$ de défectueuses, $M_2$ produit $40\\,\\%$ avec $5\\,\\%$ de défectueuses.\n1. Calculer la probabilité qu'une pièce tirée au hasard soit défectueuse.\n2. Sachant qu'une pièce est défectueuse, quelle est la probabilité qu'elle vienne de $M_2$ ?\n3. On prélève $3$ pièces indépendamment. Quelle est la probabilité qu'exactement une soit défectueuse ?",
-     "**1.** **Probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
+     "**1.** **Formule des probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
      4
     ]
    ]

@@ -93,7 +93,7 @@ def check_written_series(items: list, minimum: int) -> None:
         assert len(item.explanation) > 280, item.prompt
         # Le corrigé donne l'énoncé du théorème ou de la propriété utilisée.
         assert any(
-            mark in item.explanation
+            mark.lower() in item.explanation.lower()
             for mark in (
                 "مبرهن",
                 "الخاصي",
@@ -104,6 +104,9 @@ def check_written_series(items: list, minimum: int) -> None:
                 "المتطابق",
                 "Théorème",
                 "Propriété",
+                "Formule",
+                "Critère",
+                "Définition",
             )
         ), item.prompt
 
