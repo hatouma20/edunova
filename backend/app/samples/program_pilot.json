@@ -2560,5 +2560,554 @@
     ]
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "sciences",
+  "g": "fr",
+  "t": "2e année Sciences : le second degré, équations et problèmes",
+  "d": "Cours complet de la 2e année sciences : discriminant, forme canonique, signe du trinôme, relations de Viète, équations bicarrées, inéquations, paramètres et problèmes ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : le trinôme du second degré",
+    "## 🎯 Tout part du discriminant\nPour $ax^{2}+bx+c$ ($a\\ne0$) : $\\Delta = b^{2}-4ac$.\n\n| $\\Delta$ | Racines | Factorisation |\n|---|---|---|\n| $>0$ | $x_{1,2} = \\dfrac{-b\\pm\\sqrt\\Delta}{2a}$ | $a(x-x_1)(x-x_2)$ |\n| $=0$ | $x_0 = -\\dfrac b{2a}$ | $a(x-x_0)^{2}$ |\n| $<0$ | aucune racine réelle | non factorisable dans $\\mathbb{R}$ |\n\n## Forme canonique et sommet\n$ax^{2}+bx+c = a\\left(x+\\dfrac b{2a}\\right)^{2}-\\dfrac\\Delta{4a}$ ; sommet $S\\left(-\\dfrac b{2a},-\\dfrac\\Delta{4a}\\right)$.\n\n> **Théorème (signe) :** le trinôme est du signe de $a$ à l'extérieur des racines et du signe de $-a$ entre elles ; si $\\Delta<0$, il est du signe de $a$ pour tout $x$.\n> **Relations de Viète :** $x_1+x_2 = -\\dfrac ba$ et $x_1x_2 = \\dfrac ca$.\n\n⚠️ **Piège :** $\\sqrt{\\Delta}$ n'existe que si $\\Delta\\ge0$.",
+    [
+     [
+      "Les racines de $x^{2}-5x+6$ sont :",
+      [
+       "$2$ et $3$",
+       "$-2$ et $-3$",
+       "$1$ et $6$"
+      ],
+      0,
+      "**Théorème / Règle :** **Viète :** $x_1+x_2 = -\\dfrac ba = 5$ et $x_1x_2 = \\dfrac ca = 6$.\n\n**Solution :** $\\Delta = 25-24 = 1$ donc $x = \\dfrac{5\\pm1}{2}$, soit $2$ et $3$.\n\n**Pourquoi les autres choix sont faux :**\n- $-2$ et $-3$ : la somme des racines vaut $-\\dfrac ba = +5$, donc elles sont positives\n- $1$ et $6$ : $1+6 = 7\\ne5$ : la somme doit valoir $5$"
+     ],
+     [
+      "Le trinôme $x^{2}+x+1$ est :",
+      [
+       "strictement positif pour tout réel $x$",
+       "négatif entre ses racines",
+       "nul en $x = -1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème (signe) :** $\\Delta<0\\Rightarrow$ signe de $a$ partout.\n\n**Solution :** $a = 1>0$ et $\\Delta<0$, donc $x^{2}+x+1>0$.\n\n**Pourquoi les autres choix sont faux :**\n- négatif entre ses racines : il n'a aucune racine réelle : $\\Delta = 1-4 = -3<0$\n- nul en $x = -1$ : $(-1)^{2}-1+1 = 1\\ne0$"
+     ],
+     [
+      "La forme canonique de $x^{2}-6x+5$ est :",
+      [
+       "$(x-3)^{2}-4$",
+       "$(x-3)^{2}+4$",
+       "$(x+3)^{2}-4$"
+      ],
+      0,
+      "**Théorème / Règle :** **Forme canonique :** $a\\left(x+\\dfrac b{2a}\\right)^{2}-\\dfrac\\Delta{4a}$.\n\n**Solution :** $\\dfrac b{2a} = -3$ et $-\\dfrac\\Delta{4a} = -\\dfrac{16}{4} = -4$ ; sommet $(3,-4)$.\n\n**Pourquoi les autres choix sont faux :**\n- $(x-3)^{2}+4$ : $(x-3)^{2} = x^{2}-6x+9$ : il faut retrancher $4$ pour revenir à $5$\n- $(x+3)^{2}-4$ : le signe dans la parenthèse est celui de $\\dfrac b{2a} = -3$"
+     ]
+    ]
+   ],
+   [
+    "Équations et inéquations : se ramener au second degré",
+    "## 🛠️ Les techniques\n- **Équation bicarrée** $ax^{4}+bx^{2}+c = 0$ : poser $X = x^{2}\\ge0$.\n- **Inéquation du second degré :** factoriser ou utiliser le tableau de signes.\n- **Fractions :** réduire au même dénominateur, **exclure les valeurs interdites**, étudier le signe du quotient.\n- **Paramètre $m$ :** discuter selon le signe de $\\Delta(m)$.\n\n> **Propriété :** $\\dfrac{A}{B}\\ge0\\iff$ $A$ et $B$ de même signe, $B\\ne0$.\n\n## 🔬 Équation à paramètre\n$x^{2}-4x+m = 0$ a deux racines si $m<4$, une racine double si $m=4$, aucune si $m>4$.\n\n⚠️ **Piège :** ne jamais **multiplier** par une expression dont on ne connaît pas le signe en gardant le sens de l'inégalité.",
+    [
+     [
+      "Les solutions de $x^{4}-5x^{2}+4 = 0$ sont :",
+      [
+       "$-2$, $-1$, $1$ et $2$",
+       "$1$ et $4$",
+       "$1$ et $2$ seulement"
+      ],
+      0,
+      "**Théorème / Règle :** Changement de variable $X = x^{2}$ : $X^{2}-5X+4 = (X-1)(X-4)$.\n\n**Solution :** $X = 1$ ou $X = 4$ donc $x = \\pm1$ ou $x = \\pm2$.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ et $4$ : ce sont les valeurs de $X = x^{2}$ ; il faut ensuite extraire les racines carrées\n- $1$ et $2$ seulement : chaque valeur $X>0$ donne **deux** solutions $\\pm\\sqrt X$"
+     ],
+     [
+      "L'ensemble des solutions de $x^{2}-2x-3\\le0$ est :",
+      [
+       "$[-1,3]$",
+       "$]-\\infty,-1]\\cup[3,+\\infty[$",
+       "$[-3,1]$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème (signe) :** du signe de $-a$ entre les racines.\n\n**Solution :** $x^{2}-2x-3 = (x+1)(x-3)\\le0\\iff-1\\le x\\le3$.\n\n**Pourquoi les autres choix sont faux :**\n- $]-\\infty,-1]\\cup[3,+\\infty[$ : le trinôme ($a>0$) est négatif **entre** ses racines\n- $[-3,1]$ : les racines sont $-1$ et $3$ : $(x+1)(x-3)$"
+     ],
+     [
+      "Pour quelle valeur de $m$ l'équation $x^{2}-4x+m = 0$ a-t-elle une racine double ?",
+      [
+       "$m = 4$",
+       "$m = 0$",
+       "$m = 16$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** racine double $\\iff\\Delta = 0$.\n\n**Solution :** $\\Delta = 16-4m = 0\\iff m=4$ ; la racine est $x=2$.\n\n**Pourquoi les autres choix sont faux :**\n- $m = 0$ : pour $m=0$ les racines sont $0$ et $4$ : deux racines distinctes\n- $m = 16$ : $\\Delta = 16-4m$ ; $\\Delta=0$ donne $m=4$"
+     ]
+    ]
+   ],
+   [
+    "Problèmes du second degré",
+    "## 🧩 Méthode en 4 étapes\n1. **Choisir l'inconnue** et son domaine ($x>0$, etc.).\n2. **Mettre en équation** à l'aide d'une formule (aire, périmètre, Pythagore, mouvement).\n3. **Résoudre** et vérifier chaque solution dans le contexte.\n4. **Conclure par une phrase** avec les unités.\n\n> **Propriété :** pour $f(x) = ax^{2}+bx+c$ avec $a<0$, le maximum est atteint au sommet $x_S = -\\dfrac b{2a}$ et vaut $f(x_S)$.\n\n## 🏀 Mouvement d'un projectile\nHauteur $h(t) = -5t^{2}+v_0t+h_0$ : le sommet donne la hauteur maximale ; $h(t) = 0$ donne l'instant d'atterrissage.\n\n⚠️ **Piège :** rejeter les solutions négatives (temps, longueurs).",
+    [
+     [
+      "Un rectangle a pour périmètre $28$ m et pour aire $40\\ \\text{m}^{2}$. Ses dimensions sont :",
+      [
+       "$4$ m et $10$ m",
+       "$5$ m et $8$ m",
+       "$2$ m et $20$ m"
+      ],
+      0,
+      "**Théorème / Règle :** Demi-périmètre $14$ : $x(14-x) = 40$, soit $x^{2}-14x+40 = 0$.\n\n**Solution :** $\\Delta = 196-160 = 36$ ; $x = \\dfrac{14\\pm6}{2}$, soit $10$ ou $4$.\n\n**Pourquoi les autres choix sont faux :**\n- $5$ m et $8$ m : $5+8 = 13\\ne14$ : la demi-somme des côtés doit valoir $14$\n- $2$ m et $20$ m : $2\\times20 = 40$ mais $2+20 = 22\\ne14$"
+     ],
+     [
+      "Une balle est lancée : $h(t) = -5t^{2}+20t$. Sa hauteur maximale est :",
+      [
+       "$20$ m",
+       "$2$ m",
+       "$40$ m"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** le sommet est en $t = -\\dfrac b{2a} = 2$.\n\n**Solution :** $h(2) = -5\\times4+20\\times2 = 20$ m.\n\n**Pourquoi les autres choix sont faux :**\n- $2$ m : $t=2$ s est l'**instant** du maximum, non sa valeur\n- $40$ m : on a oublié le signe de $-5t^{2}$ : $h(2) = -20+40 = 20$"
+     ],
+     [
+      "Parmi tous les rectangles de périmètre $28$ m, l'aire maximale est :",
+      [
+       "$49\\ \\text{m}^{2}$",
+       "$40\\ \\text{m}^{2}$",
+       "$98\\ \\text{m}^{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** $A(x) = x(14-x) = -(x-7)^{2}+49$.\n\n**Solution :** Maximum en $x=7$ (le carré) : $49$ m².\n\n**Pourquoi les autres choix sont faux :**\n- $40\\ \\text{m}^{2}$ : $40$ est une aire possible, non la maximale\n- $98\\ \\text{m}^{2}$ : pour $x\\times(14-x)$ le maximum est $7\\times7$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : second degré, bicarrées et paramètres (sciences)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez le théorème (discriminant, signe, Viète) utilisé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Étude complète.** Soit $f(x) = 2x^{2}-4x-6$.\n1. Mettre $f$ sous forme canonique et en déduire le sommet.\n2. Résoudre $f(x) = 0$ et factoriser $f$.\n3. Dresser le tableau de signes de $f$.\n4. Résoudre $f(x)\\le10$.",
+     "**1.** **Forme canonique :** $f(x) = 2(x^{2}-2x)-6 = 2(x-1)^{2}-8$ : sommet $S(1,-8)$ (minimum car $a=2>0$).\n\n**2.** $f(x) = 0\\iff(x-1)^{2} = 4\\iff x = 3$ ou $x=-1$ ; $f(x) = 2(x+1)(x-3)$.\n\n**3.** **Théorème (signe) :** $f>0$ à l'extérieur des racines, $f<0$ entre elles : positive sur $]-\\infty,-1[\\cup]3,+\\infty[$, négative sur $]-1,3[$.\n\n**4.** $2x^{2}-4x-6\\le10\\iff x^{2}-2x-8\\le0\\iff(x+2)(x-4)\\le0\\iff x\\in[-2,4]$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Équation bicarrée et inéquation.** 1. Résoudre $x^{4}-13x^{2}+36 = 0$.\n2. En déduire la factorisation de $x^{4}-13x^{2}+36$.\n3. Résoudre $x^{4}-13x^{2}+36<0$.",
+     "**1.** On pose $X = x^{2}\\ge0$ : $X^{2}-13X+36 = 0$, $\\Delta = 169-144 = 25$, $X = \\dfrac{13\\pm5}{2}$ donc $X=4$ ou $X=9$. Alors $x\\in\\{-3,-2,2,3\\}$.\n\n**2.** **Propriété :** si les racines sont $x_i$, le polynôme s'écrit $\\prod(x-x_i)$ : $(x+3)(x+2)(x-2)(x-3)$.\n\n**3.** Avec $X = x^{2}$, $X^{2}-13X+36<0\\iff4<X<9$ (**théorème du signe** entre les racines), soit $4<x^{2}<9$, d'où $x\\in]-3,-2[\\cup]2,3[$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Équation à paramètre.** Soit $(E_m)$ : $x^{2}-(m+1)x+m = 0$.\n1. Vérifier que $1$ est racine et déterminer l'autre racine.\n2. Pour quelles valeurs de $m$ l'équation a-t-elle une racine double ?\n3. Pour quelles valeurs de $m$ la somme des carrés des racines vaut-elle $10$ ?",
+     "**1.** $1-(m+1)+m = 0$ ✓. **Propriété (relations de Viète) :** le produit des racines vaut $m$, donc l'autre racine est $m$ : $(E_m)\\iff(x-1)(x-m) = 0$.\n\n**2.** $\\Delta = (m+1)^{2}-4m = (m-1)^{2}$, nul si et seulement si $m=1$ : racine double $x=1$.\n\n**3.** $x_1^{2}+x_2^{2} = 1+m^{2} = 10\\iff m^{2} = 9\\iff m = 3$ ou $m=-3$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Un problème de clôture.** On dispose de $28$ m de grillage pour entourer un enclos rectangulaire.\n1. Quelles dimensions donnent une aire de $40\\ \\text{m}^{2}$ ?\n2. Montrer que l'aire s'écrit $A(x) = x(14-x)$ et déterminer sa valeur maximale.\n3. Peut-on obtenir une aire de $60\\ \\text{m}^{2}$ ?",
+     "**1.** Si $x$ est un côté, l'autre vaut $14-x$ et $x(14-x) = 40\\iff x^{2}-14x+40 = 0$, $\\Delta = 36$, $x = 10$ ou $4$ : un enclos $4\\ \\text{m}\\times10\\ \\text{m}$.\n\n**2.** $A(x) = -x^{2}+14x = -(x-7)^{2}+49$. **Propriété :** le maximum est au sommet $x=7$ (un carré de côté $7$) : $A_{max} = 49\\ \\text{m}^{2}$.\n\n**3.** Comme $60>49$, l'équation $x(14-x) = 60$ n'a pas de solution ($\\Delta = 196-240<0$) : **impossible**.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : second degré, 2e année sciences (2 heures)",
+   "Six exercices de niveau 2e année sciences. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Inéquations.** Résoudre dans $\\mathbb{R}$ : a) $x^{2}-7x+10\\ge0$ ; b) $-x^{2}+2x+3>0$. Présenter les résultats sous forme d'intervalles.",
+     "**Théorème (signe) :** du signe de $a$ à l'extérieur des racines, de $-a$ entre elles.\n\na) $x^{2}-7x+10 = (x-2)(x-5)$ ($\\Delta=9$) ; avec $a=1>0$ : $\\ge0$ pour $x\\in]-\\infty,2]\\cup[5,+\\infty[$.\nb) $-x^{2}+2x+3 = -(x+1)(x-3)$ ; avec $a=-1<0$ : $>0$ entre les racines, soit $x\\in]-1,3[$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Somme et produit.** Soient $x_1$ et $x_2$ les racines de $x^{2}-3x-4 = 0$. Sans les calculer d'abord, déterminer $x_1+x_2$, $x_1x_2$, $x_1^{2}+x_2^{2}$ et $\\dfrac1{x_1}+\\dfrac1{x_2}$, puis vérifier avec les racines.",
+     "**Propriété (relations de Viète) :** $x_1+x_2 = -\\dfrac ba = 3$ et $x_1x_2 = \\dfrac ca = -4$.\n\n$x_1^{2}+x_2^{2} = (x_1+x_2)^{2}-2x_1x_2 = 9+8 = 17$ et $\\dfrac1{x_1}+\\dfrac1{x_2} = \\dfrac{x_1+x_2}{x_1x_2} = -\\dfrac34$.\n\n*Vérification :* les racines sont $4$ et $-1$ ; $16+1 = 17$ ✓ et $\\dfrac14-1 = -\\dfrac34$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 3 — Équation bicarrée.** Résoudre dans $\\mathbb{R}$ l'équation $x^{4}-10x^{2}+9 = 0$ en justifiant le changement de variable, puis factoriser le polynôme en produit de facteurs du premier degré.",
+     "**Méthode :** on pose $X = x^{2}\\ge0$ ; $X^{2}-10X+9 = 0$ de discriminant $\\Delta = 100-36 = 64$, donc $X = \\dfrac{10\\pm8}{2}$, soit $X=1$ ou $X=9$.\n\nAlors $x\\in\\{-3,-1,1,3\\}$ et, d'après la **propriété** de factorisation par les racines, $x^{4}-10x^{2}+9 = (x-3)(x+3)(x-1)(x+1)$.\n\n*Contrôle :* en $x=2$, $16-40+9 = -15$ et $(2-3)(2+3)(2-1)(2+1) = (-1)(5)(1)(3) = -15$ ✓. Remarque : l'équation en $X$ a deux racines positives, ce qui donne bien quatre solutions réelles ; si l'une avait été négative, elle aurait été rejetée.",
+     3
+    ],
+    [
+     "**Exercice 4 — Inéquations rationnelles.** Résoudre : a) $\\dfrac{x-1}{x+2}\\ge0$ ; b) $\\dfrac{x}{x-3}<2$. Précisez d'abord l'ensemble de définition, puis dressez un tableau de signes complet.",
+     "**Propriété :** un quotient est du signe du produit numérateur $\\times$ dénominateur ; on exclut le dénominateur nul.\n\na) Signe de $x-1$ et de $x+2$ : le quotient est positif ou nul pour $x<-2$ ou $x\\ge1$ ($x=-2$ est exclu) : $]-\\infty,-2[\\cup[1,+\\infty[$.\nb) $\\dfrac{x}{x-3}-2 = \\dfrac{x-2(x-3)}{x-3} = \\dfrac{6-x}{x-3}<0$. Tableau de signes : solution $]-\\infty,3[\\cup]6,+\\infty[$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Un projectile.** Une pierre est lancée verticalement ; sa hauteur (en m) à l'instant $t$ (en s) est $h(t) = -5t^{2}+20t+25$.\n1. Quelle est la hauteur de lancement ?\n2. Quand la pierre atteint-elle sa hauteur maximale ? Combien vaut-elle ?\n3. À quel instant touche-t-elle le sol ?",
+     "**1.** $h(0) = 25$ m.\n\n**2.** **Propriété :** sommet en $t = -\\dfrac{b}{2a} = \\dfrac{20}{10} = 2$ s ; $h(2) = -20+40+25 = 45$ m.\n\n**3.** $h(t) = 0\\iff-5t^{2}+20t+25 = 0\\iff t^{2}-4t-5 = 0$ ; $\\Delta = 36$, $t = 5$ ou $t=-1$. On rejette $t=-1<0$ : la pierre touche le sol à $t = 5$ s.",
+     4
+    ],
+    [
+     "**Exercice 6 — Équation à paramètre.** Discuter, selon $m$, le nombre de solutions de $x^{2}-2mx+m+2 = 0$. Pour $m=2$, résoudre l'équation.",
+     "**Théorème :** le nombre de racines dépend du signe de $\\Delta$. $\\Delta = 4m^{2}-4(m+2) = 4(m^{2}-m-2) = 4(m+1)(m-2)$.\n\nSigne de $(m+1)(m-2)$ (trinôme, $a>0$) : positif pour $m<-1$ ou $m>2$ (**deux** solutions) ; nul pour $m=-1$ ou $m=2$ (**une** solution double) ; négatif pour $-1<m<2$ (**aucune** solution réelle).\n\nPour $m=2$ : $x^{2}-4x+4 = (x-2)^{2} = 0$, donc $x=2$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "services",
+  "g": "fr",
+  "t": "2e année Services : évolutions, statistiques et fonctions affines",
+  "d": "Pourcentages et coefficients multiplicateurs, statistiques, fonctions affines et seuil de rentabilité ; série pilote et contrôle corrigés avec les propriétés.",
+  "lessons": [
+   [
+    "Pourcentages et évolutions successives",
+    "## 🎯 Coefficient multiplicateur\n> **Propriété :** une hausse de $t\\,\\%$ multiplie par $1+\\dfrac t{100}$ ; une baisse de $t\\,\\%$ multiplie par $1-\\dfrac t{100}$.\n> **Formule :** taux d'évolution $=\\dfrac{V_f-V_i}{V_i}$.\n\n| Évolution | Coefficient |\n|---|---|\n| $+20\\,\\%$ | $1{,}20$ |\n| $-30\\,\\%$ | $0{,}70$ |\n| $+20\\,\\%$ puis $-20\\,\\%$ | $1{,}2\\times0{,}8 = 0{,}96$ soit $-4\\,\\%$ |\n\n⚠️ **Piège :** les taux **ne s'additionnent pas** ; on multiplie les coefficients. Pour revenir en arrière, on divise par le coefficient (jamais « on enlève le même pourcentage »).",
+    [
+     [
+      "Un article à $80$ DT augmente de $25\\,\\%$. Son nouveau prix est :",
+      [
+       "$100$ DT",
+       "$85$ DT",
+       "$105$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** coefficient multiplicateur $1+\\dfrac{25}{100} = 1{,}25$.\n\n**Solution :** $80\\times1{,}25 = 100$ DT.\n\n**Pourquoi les autres choix sont faux :**\n- $85$ DT : on a ajouté $5$ au lieu de $25\\,\\%$ de $80 = 20$\n- $105$ DT : on a ajouté $25$ DT ; le taux s'applique au prix de départ"
+     ],
+     [
+      "Une hausse de $10\\,\\%$ suivie d'une baisse de $10\\,\\%$ équivaut à :",
+      [
+       "une baisse de $1\\,\\%$",
+       "aucun changement",
+       "une hausse de $1\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** les évolutions successives se composent en **multipliant** les coefficients.\n\n**Solution :** $1{,}1\\times0{,}9 = 0{,}99$, soit $-1\\,\\%$.\n\n**Pourquoi les autres choix sont faux :**\n- aucun changement : $1{,}1\\times0{,}9 = 0{,}99\\ne1$\n- une hausse de $1\\,\\%$ : le coefficient global $0{,}99$ est inférieur à $1$ : c'est une baisse"
+     ],
+     [
+      "Après une baisse de $20\\,\\%$, un prix vaut $60$ DT. Le prix initial était :",
+      [
+       "$75$ DT",
+       "$72$ DT",
+       "$80$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule (évolution réciproque) :** $V_i = \\dfrac{V_f}{\\text{coefficient}}$.\n\n**Solution :** $V_i = \\dfrac{60}{0{,}8} = 75$ DT.\n\n**Pourquoi les autres choix sont faux :**\n- $72$ DT : on a ajouté $20\\,\\%$ de $60$ : mais $20\\,\\%$ s'applique au prix de **départ**\n- $80$ DT : on a ajouté $20$ DT, sans tenir compte du coefficient"
+     ]
+    ]
+   ],
+   [
+    "Statistiques : moyenne, médiane, écart-type",
+    "## 📊 Les indicateurs\n> **Définition :** la moyenne est $\\bar x = \\dfrac{\\sum n_ix_i}{N}$ ; la **médiane** partage la série ordonnée en deux moitiés d'effectifs égaux ; la variance est $V = \\dfrac{\\sum n_ix_i^{2}}{N}-\\bar x^{2}$ et l'écart-type $\\sigma = \\sqrt V$.\n\n- **Moyenne** : sensible aux valeurs extrêmes.\n- **Médiane** : résistante aux valeurs extrêmes.\n- **Quartiles** $Q_1,Q_3$ : 25 % et 75 % de l'effectif.\n\n⚠️ **Piège :** pour une série **ordonnée** de $N$ valeurs, la médiane est la valeur de rang $\\dfrac{N+1}2$ si $N$ est impair, la demi-somme des deux valeurs centrales sinon.",
+    [
+     [
+      "La médiane de la série $2,\\ 3,\\ 5,\\ 8,\\ 100$ est :",
+      [
+       "$5$",
+       "$23{,}6$",
+       "$8$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** la médiane est la valeur centrale de la série ordonnée.\n\n**Solution :** $N=5$ (impair) : rang $3$, soit $5$.\n\n**Pourquoi les autres choix sont faux :**\n- $23{,}6$ : c'est la **moyenne**, tirée vers le haut par $100$\n- $8$ : ce n'est pas la valeur centrale du rang $\\dfrac{5+1}{2}=3$"
+     ],
+     [
+      "La moyenne de $4,\\ 6,\\ 10$ est :",
+      [
+       "$\\dfrac{20}{3}\\approx6{,}67$",
+       "$6$",
+       "$20$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $\\bar x = \\dfrac{\\sum x_i}{N}$.\n\n**Solution :** $\\dfrac{4+6+10}{3} = \\dfrac{20}{3}$.\n\n**Pourquoi les autres choix sont faux :**\n- $6$ : la valeur centrale est la médiane, non la moyenne\n- $20$ : on a oublié de diviser par l'effectif $3$"
+     ],
+     [
+      "Si on ajoute $5$ à chaque valeur d'une série, son écart-type :",
+      [
+       "ne change pas",
+       "augmente de $5$",
+       "est multiplié par $5$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\sigma(x+a) = \\sigma(x)$ et $\\sigma(kx) = |k|\\sigma(x)$.\n\n**Solution :** La moyenne passe à $\\bar x+5$ ; les écarts $x_i-\\bar x$ restent identiques.\n\n**Pourquoi les autres choix sont faux :**\n- augmente de $5$ : l'écart-type mesure la dispersion autour de la moyenne, qui se décale aussi\n- est multiplié par $5$ : seul un facteur **multiplicatif** change l'écart-type"
+     ]
+    ]
+   ],
+   [
+    "Fonctions affines, taux de variation et modèles",
+    "## 📈 La droite\n> **Propriété :** pour $f(x) = ax+b$, le taux de variation $\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}$ est constant et vaut $a$ ; $f$ est croissante si $a>0$, décroissante si $a<0$.\n\n- Deux points $A(x_A,y_A)$, $B(x_B,y_B)$ : $a = \\dfrac{y_B-y_A}{x_B-x_A}$, puis $b = y_A-ax_A$.\n- **Seuil de rentabilité :** $R(x) = C(x)$.\n- **Intersection de deux droites :** résoudre $ax+b = a'x+b'$.\n\n⚠️ **Piège :** l'unité de $a$ est « unité de $y$ par unité de $x$ » (DT par article, par kg…).",
+    [
+     [
+      "La droite passant par $A(1,3)$ et $B(3,7)$ a pour équation :",
+      [
+       "$y = 2x+1$",
+       "$y = 2x+3$",
+       "$y = 4x-1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $a = \\dfrac{y_B-y_A}{x_B-x_A}$.\n\n**Solution :** $a=2$, $b = 3-2\\times1 = 1$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = 2x+3$ : $b = y_A-ax_A = 3-2 = 1$, non $3$\n- $y = 4x-1$ : le coefficient directeur est $\\dfrac{7-3}{3-1}=2$"
+     ],
+     [
+      "Un coût $C(x) = 5x+200$ et une recette $R(x) = 9x$ : le seuil de rentabilité est :",
+      [
+       "$x = 50$",
+       "$x = 40$",
+       "$x = 200$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** seuil de rentabilité $\\iff R(x) = C(x)$.\n\n**Solution :** $9x = 5x+200\\iff4x = 200\\iff x = 50$.\n\n**Pourquoi les autres choix sont faux :**\n- $x = 40$ : $\\dfrac{200}{5}$ ignore la recette\n- $x = 200$ : il faut résoudre $9x = 5x+200$, non $C(x)=200$"
+     ],
+     [
+      "Le taux de variation de $f(x) = -3x+7$ vaut :",
+      [
+       "$-3$",
+       "$7$",
+       "$3$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** le taux de variation d'une fonction affine vaut $a$.\n\n**Solution :** Pour $x_1<x_2$, $\\dfrac{f(x_2)-f(x_1)}{x_2-x_1} = -3$.\n\n**Pourquoi les autres choix sont faux :**\n- $7$ : $7$ est l'ordonnée à l'origine\n- $3$ : le signe compte : $f$ est décroissante"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : évolutions, statistiques et fonctions affines (services)",
+   "Quatre exercices difficiles **sans QCM** : rédigez en citant la propriété utilisée.",
+   [],
+   [
+    [
+     "**Exercice 1 — Soldes en cascade.** Un manteau coûte $240$ DT. Il subit une remise de $30\\,\\%$, puis une seconde remise de $20\\,\\%$ sur le prix remisé.\n1. Calculer le prix final et le taux de remise global.\n2. Quelle remise unique aurait donné le même prix ?\n3. Avant les soldes, le prix avait augmenté de $25\\,\\%$ ; quel était le prix initial ?",
+     "**1.** **Propriété :** on multiplie les coefficients : $0{,}7\\times0{,}8 = 0{,}56$, donc prix final $240\\times0{,}56 = 134{,}4$ DT et remise globale $-44\\,\\%$.\n\n**2.** Le même prix s'obtient avec une remise unique de $44\\,\\%$ (et non $50\\,\\%$) car les taux ne s'additionnent pas.\n\n**3.** Si l'ancien prix $P$ a augmenté de $25\\,\\%$ pour valoir $240$, alors $P = \\dfrac{240}{1{,}25} = 192$ DT (**évolution réciproque**).",
+     5
+    ],
+    [
+     "**Exercice 2 — Série statistique.** Les notes de $10$ élèves : $6,\\ 8,\\ 8,\\ 9,\\ 10,\\ 11,\\ 12,\\ 12,\\ 12,\\ 14$.\n1. Calculer la moyenne, la médiane et le mode.\n2. Calculer la variance et l'écart-type.\n3. On ajoute $2$ points à chaque note puis on multiplie par $1{,}5$ : que deviennent la moyenne et l'écart-type ?",
+     "**1.** Somme $= 102$ donc $\\bar x = 10{,}2$ ; **Définition :** médiane = demi-somme des 5e et 6e valeurs, $\\dfrac{10+11}2 = 10{,}5$ ; mode $12$.\n\n**2.** $\\sum x_i^{2} = 36+64+64+81+100+121+144+144+144+196 = 1094$ donc $V = 109{,}4-10{,}2^{2} = 109{,}4-104{,}04 = 5{,}36$ et $\\sigma\\approx2{,}32$.\n\n**3.** **Propriété :** $\\bar y = 1{,}5(\\bar x+2) = 18{,}3$ et $\\sigma_y = 1{,}5\\sigma\\approx3{,}47$ (le décalage ne modifie pas $\\sigma$).",
+     5
+    ],
+    [
+     "**Exercice 3 — Rentabilité d'un atelier.** Un artisan produit des pièces : coût total $C(x) = 12x+1800$ (en DT) pour $x$ pièces, vendues $20$ DT l'unité.\n1. Écrire la recette $R(x)$ et le bénéfice $B(x)$.\n2. Déterminer le seuil de rentabilité.\n3. Combien de pièces pour un bénéfice d'au moins $1\\,000$ DT ?",
+     "**1.** $R(x) = 20x$ et $B(x) = R(x)-C(x) = 8x-1800$.\n\n**2.** **Définition :** seuil de rentabilité $\\iff B(x) = 0\\iff x = 225$ pièces.\n\n**3.** $8x-1800\\ge1000\\iff8x\\ge2800\\iff x\\ge350$ : il faut vendre au moins $350$ pièces.\n\n*Contrôle :* pour $x=350$, $R = 7000$, $C = 4200+1800 = 6000$ et $B = 1000$ ✓. **Interprétation :** chaque pièce supplémentaire rapporte $8$ DT de marge, ce qui est le coefficient directeur de $B$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Deux tarifs.** Un club propose : formule A $= 15$ DT par mois et $3$ DT par séance ; formule B $= 40$ DT par mois, séances gratuites.\n1. Exprimer le coût mensuel $f_A(x)$ et $f_B(x)$ pour $x$ séances.\n2. À partir de combien de séances la formule B est-elle plus avantageuse ?\n3. Un adhérent fait $10$ séances par mois : quelle économie annuelle en choisissant la bonne formule ?",
+     "**1.** $f_A(x) = 3x+15$ et $f_B(x) = 40$.\n\n**2.** **Propriété :** deux droites se coupent là où $3x+15 = 40$, soit $x = \\dfrac{25}3\\approx8{,}33$ ; la formule B est plus avantageuse dès $9$ séances.\n\n**3.** Pour $x=10$ : A coûte $45$ DT, B coûte $40$ DT, d'où $5$ DT d'économie par mois, soit $60$ DT par an.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : évolutions, statistiques et fonctions (2h)",
+   "Six exercices pour la 2e année services. Aucun QCM. Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Évolution.** Le prix d'un produit passe de $50$ à $62{,}5$ DT. Calculer le taux d'évolution puis le taux de l'évolution réciproque qui ramène au prix initial.",
+     "**Formule :** taux $=\\dfrac{62{,}5-50}{50} = 0{,}25$, soit une hausse de $25\\,\\%$.\n\nLe coefficient est $1{,}25$ ; le coefficient réciproque est $\\dfrac1{1{,}25} = 0{,}8$, donc une **baisse de $20\\,\\%$** (et non $25\\,\\%$), car le taux s'applique à une valeur de départ différente.\n\n*Vérification :* $62{,}5\\times0{,}8 = 50$ ✓. **Conclusion :** une hausse de $25\\,\\%$ n'est pas compensée par une baisse de $25\\,\\%$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Intérêts.** On place $2\\,000$ DT à $5\\,\\%$ par an. Calculer le capital au bout de $3$ ans avec intérêts composés, puis la différence avec des intérêts simples.",
+     "**Propriété :** en intérêts composés, le capital est multiplié chaque année par $1{,}05$ : $2000\\times1{,}05^{3} = 2315{,}25$ DT.\n\nEn intérêts simples : $2000+3\\times100 = 2300$ DT. La différence est de $15{,}25$ DT, due aux intérêts sur les intérêts.\n\n*Détail :* année 1 $=2100$, année 2 $=2205$, année 3 $=2315{,}25$. Les intérêts simples restent constants ($100$ DT par an), tandis que les intérêts composés croissent : c'est le principe d'une **suite géométrique** de raison $1{,}05$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Moyenne pondérée.** Un élève obtient $12$ en maths (coefficient $4$), $9$ en français (coefficient $3$) et $15$ en sport (coefficient $1$). Calculer sa moyenne. Quelle note en sport aurait donné $12$ de moyenne ?",
+     "**Définition :** moyenne pondérée $=\\dfrac{\\sum c_ix_i}{\\sum c_i}$ : $\\dfrac{48+27+15}{8} = \\dfrac{90}{8} = 11{,}25$.\n\nPour $12$ : $\\dfrac{48+27+c}{8} = 12\\iff c = 96-75 = 21$ : **impossible** puisque la note maximale est $20$.\n\n*Conclusion :* même avec $20$ en sport, la moyenne ne dépasse pas $\\dfrac{48+27+20}{8}\\approx11{,}9<12$ : le coefficient de sport est trop faible pour compenser.",
+     3
+    ],
+    [
+     "**Exercice 4 — Série.** Dans une classe, les effectifs des tailles $[150;160[$, $[160;170[$, $[170;180[$ sont $6,\\ 14,\\ 10$. Calculer la taille moyenne en utilisant les centres, et déterminer la classe médiane.",
+     "**Définition :** on remplace chaque classe par son centre : $155,165,175$. Moyenne $=\\dfrac{6\\times155+14\\times165+10\\times175}{30} = \\dfrac{930+2310+1750}{30} = \\dfrac{4990}{30}\\approx166{,}3$ cm.\n\nL'effectif total est $30$ ; la médiane est entre les 15e et 16e valeurs, situées dans la classe cumulée $6+14 = 20\\ge15$ : classe médiane $[160;170[$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Droite d'ajustement.** Les ventes (en centaines) pendant $4$ mois sont $x=1,2,3,4$ : $y = 10,\\ 13,\\ 15,\\ 18$. Déterminer la droite passant par $A(1,10)$ et $D(4,18)$, tracer l'idée du modèle et prévoir les ventes au mois $6$.",
+     "**Formule :** $a = \\dfrac{18-10}{4-1} = \\dfrac83$ ; $b = 10-\\dfrac83 = \\dfrac{22}{3}$, donc $y = \\dfrac83x+\\dfrac{22}3$.\n\nPour $x = 6$ : $y = 16+\\dfrac{22}{3}\\approx23{,}3$ soit environ $2\\,333$ ventes. **Propriété :** une extrapolation reste une estimation, d'autant moins fiable qu'on s'éloigne des données.",
+     4
+    ],
+    [
+     "**Exercice 6 — Système.** Un cinéma vend les places adultes $8$ DT et les places enfants $5$ DT. Il y a eu $120$ entrées pour une recette de $780$ DT. Mettre le problème en système et déterminer le nombre d'adultes et d'enfants, puis vérifier.",
+     "**Méthode :** soient $a$ adultes et $e$ enfants : $a+e = 120$ et $8a+5e = 780$.\n\n**Propriété :** par substitution $e = 120-a$ : $8a+600-5a = 780\\iff3a = 180\\iff a = 60$ et $e = 60$. *Vérification :* $480+300 = 780$ ✓.\n\n**Remarque :** on peut aussi raisonner par hypothèse : si les $120$ entrées étaient des enfants, la recette serait $600$ DT ; chaque adulte ajoute $3$ DT, d'où $\\dfrac{180}3 = 60$ adultes. Les deux méthodes concordent.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s2",
+  "f": "it_tech",
+  "g": "fr",
+  "t": "2e année Technologies de l'informatique : numération, logique et modèles",
+  "d": "Binaire, octal, hexadécimal, algèbre de Boole, De Morgan, débits et stockage ; série pilote et contrôle corrigés.",
+  "lessons": [
+   [
+    "Systèmes de numération : binaire, octal, hexadécimal",
+    "## 🔢 Changer de base\n> **Définition :** un entier $N$ s'écrit en base $b$ sous la forme $N = \\sum a_ib^{i}$ avec $0\\le a_i<b$.\n> **Méthode :** division euclidienne successive par $b$ ; les restes lus de bas en haut donnent l'écriture.\n\n| Décimal | Binaire | Hexa |\n|---|---|---|\n| 10 | 1010 | A |\n| 15 | 1111 | F |\n| 255 | 11111111 | FF |\n\n⚠️ **Piège :** regrouper par **4 bits** pour l'hexadécimal (car $16 = 2^{4}$) et par **3 bits** pour l'octal.",
+    [
+     [
+      "$(1011)_2$ vaut en décimal :",
+      [
+       "$11$",
+       "$13$",
+       "$9$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $N=\\sum a_i2^{i}$.\n\n**Solution :** $1\\times8+0\\times4+1\\times2+1\\times1 = 11$.\n\n**Pourquoi les autres choix sont faux :**\n- $13$ : $8+4+1 = 13$ correspond à $1101$\n- $9$ : on a omis le $2^{1}$ : $8+2+1 = 11$"
+     ],
+     [
+      "$(2A)_{16}$ vaut en décimal :",
+      [
+       "$42$",
+       "$22$",
+       "$12$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $N=\\sum a_i16^{i}$.\n\n**Solution :** $2\\times16+10 = 42$.\n\n**Pourquoi les autres choix sont faux :**\n- $22$ : $A$ vaut $10$ et non $0$\n- $12$ : le chiffre de gauche est multiplié par $16$"
+     ],
+     [
+      "$(11010111)_2$ s'écrit en hexadécimal :",
+      [
+       "$D7$",
+       "$7D$",
+       "$D5$"
+      ],
+      0,
+      "**Théorème / Règle :** **Méthode :** regrouper par $4$ bits ($16=2^{4}$).\n\n**Solution :** $1101_2 = 13 = D$ et $0111_2 = 7$.\n\n**Pourquoi les autres choix sont faux :**\n- $7D$ : les groupes se lisent de gauche à droite : $1101\\to D$ puis $0111\\to7$\n- $D5$ : $0111$ vaut $7$, non $5$"
+     ]
+    ]
+   ],
+   [
+    "Logique et algèbre de Boole",
+    "## 🧠 Opérateurs\n| $a$ | $b$ | ET | OU | $a\\oplus b$ |\n|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | 0 |\n| 0 | 1 | 0 | 1 | 1 |\n| 1 | 0 | 0 | 1 | 1 |\n| 1 | 1 | 1 | 1 | 0 |\n\n> **Théorème (lois de De Morgan) :** $\\overline{a\\cdot b} = \\bar a+\\bar b$ et $\\overline{a+b} = \\bar a\\cdot\\bar b$.\n> **Propriété :** $a+a\\cdot b = a$ (absorption).\n\n⚠️ **Piège :** en logique, $1+1 = 1$ (OU), pas $2$.",
+    [
+     [
+      "$\\overline{a\\cdot b}$ est égal à :",
+      [
+       "$\\bar a+\\bar b$",
+       "$\\bar a\\cdot\\bar b$",
+       "$a+b$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème (De Morgan) :** la négation d'un ET est un OU de négations.\n\n**Solution :** On vérifie par table de vérité : $a=b=1$ donne $0$ et $\\bar a+\\bar b = 0$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\bar a\\cdot\\bar b$ : c'est $\\overline{a+b}$ : l'autre loi de De Morgan\n- $a+b$ : la négation ne se simplifie pas ainsi"
+     ],
+     [
+      "$a+a\\cdot b$ se simplifie en :",
+      [
+       "$a$",
+       "$a\\cdot b$",
+       "$b$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété (absorption) :** $a+ab = a(1+b) = a$.\n\n**Solution :** Car $1+b = 1$.\n\n**Pourquoi les autres choix sont faux :**\n- $a\\cdot b$ : si $a=1$ et $b=0$, $a+ab = 1$ mais $ab=0$\n- $b$ : pour $a=1$, $b=0$ on trouve $1\\ne0$"
+     ],
+     [
+      "$a\\oplus a$ vaut :",
+      [
+       "$0$",
+       "$a$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $a\\oplus b = 1$ si et seulement si $a\\ne b$.\n\n**Solution :** Ici les deux entrées sont toujours égales.\n\n**Pourquoi les autres choix sont faux :**\n- $a$ : le OU exclusif d'un bit avec lui-même s'annule\n- $1$ : il n'y a pas de cas où les deux entrées diffèrent"
+     ]
+    ]
+   ],
+   [
+    "Fonctions affines et modèles pour l'informatique",
+    "## 📐 Coût, débit et proportionnalité\n> **Propriété :** une grandeur proportionnelle $y = ax$ passe par l'origine ; une fonction affine $y = ax+b$ ajoute un coût fixe $b$.\n\n- **Débit :** temps $=\\dfrac{\\text{taille}}{\\text{débit}}$ (attention aux unités : $1$ octet $=8$ bits).\n- **Stockage :** $2^{10} = 1024$ octets $= 1$ Kio.\n\n⚠️ **Piège :** un débit en **Mb/s** (bits) se convertit en **Mo/s** en divisant par $8$.",
+    [
+     [
+      "Un fichier de $50$ Mo est téléchargé à $20$ Mb/s. La durée est :",
+      [
+       "$20$ s",
+       "$2{,}5$ s",
+       "$1000$ s"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** durée $=\\dfrac{\\text{taille en bits}}{\\text{débit}}$.\n\n**Solution :** $50\\times8 = 400$ Mb, donc $\\dfrac{400}{20} = 20$ s.\n\n**Pourquoi les autres choix sont faux :**\n- $2{,}5$ s : on a divisé $50$ par $20$ sans convertir les octets en bits\n- $1000$ s : on a multiplié au lieu de diviser"
+     ],
+     [
+      "Combien d'octets dans $2$ Kio ?",
+      [
+       "$2048$",
+       "$2000$",
+       "$512$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $1\\text{ Kio} = 2^{10}$ octets.\n\n**Solution :** $2\\times1024 = 2048$.\n\n**Pourquoi les autres choix sont faux :**\n- $2000$ : en informatique, $1$ Kio $=1024$ octets\n- $512$ : on a divisé par $4$ au lieu de multiplier"
+     ],
+     [
+      "Un hébergement coûte $5$ DT de frais fixes plus $0{,}5$ DT par Go. Pour $12$ Go :",
+      [
+       "$11$ DT",
+       "$6$ DT",
+       "$60$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété (fonction affine) :** $y = ax+b$.\n\n**Solution :** $0{,}5\\times12+5 = 11$.\n\n**Pourquoi les autres choix sont faux :**\n- $6$ DT : on n'a pas ajouté les frais fixes ou on a mal multiplié\n- $60$ DT : $5\\times12$ n'a pas de sens : le prix du Go est $0{,}5$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : numération, logique et débits (informatique)",
+   "Quatre exercices difficiles **sans QCM**. Citez la définition ou le théorème employé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Conversions.** 1. Écrire $(237)_{10}$ en binaire puis en hexadécimal.\n2. Convertir $(1011011)_2$ en décimal et en octal.\n3. Calculer en binaire $(1101)_2+(1011)_2$ et vérifier en décimal.",
+     "**1.** **Définition (écriture en base $b$) :** par divisions successives par 2, $237 = 11101101_2$ ; regroupement par 4 bits : $1110|1101 = (ED)_{16}$.\n\n**2.** $1011011_2 = 64+16+8+2+1 = 91$ ; regroupement par 3 bits : $001|011|011 = (133)_8$.\n\n**3.** $1101_2+1011_2 = 11000_2$ ; vérification : $13+11 = 24 = 16+8$ ✓.\n\n*Rappel :* $1+1 = 10$ en binaire (on pose $0$ et on retient $1$), comme $9+1$ en décimal.",
+     5
+    ],
+    [
+     "**Exercice 2 — Table de vérité.** Soit $F(a,b,c) = a\\cdot b+\\bar a\\cdot c$.\n1. Dresser sa table de vérité.\n2. Simplifier $F+b\\cdot c$ en utilisant le théorème du consensus.\n3. Donner $\\bar F$ avec les lois de De Morgan.",
+     "**1.** $F = 1$ pour $(a,b,c)\\in\\{(0,0,1),(0,1,1),(1,1,0),(1,1,1)\\}$ et $0$ ailleurs.\n\n**2.** **Théorème (consensus) :** $ab+\\bar ac+bc = ab+\\bar ac$ : le terme $bc$ est redondant.\n\n**3.** **De Morgan :** $\\bar F = \\overline{ab}\\cdot\\overline{\\bar ac} = (\\bar a+\\bar b)(a+\\bar c)$ ; en développant, $\\bar F = \\bar a\\bar c+a\\bar b+\\bar b\\bar c = \\bar a\\bar c+a\\bar b$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Stockage et réseau.** Une photo pèse $4$ Mo. 1. Combien de photos dans une carte de $8$ Gio (en octets, $1$ Gio $=2^{30}$ ; $1$ Mo $=2^{20}$) ?\n2. Combien de temps pour en envoyer une à $16$ Mb/s ?\n3. Une vidéo de $1{,}2$ Gio : durée de téléchargement à $48$ Mb/s ?",
+     "**1.** **Définition :** $8\\text{ Gio} = 8\\times2^{30}$ et $4\\text{ Mo} = 4\\times2^{20}$ ; le rapport vaut $\\dfrac{8\\times2^{10}}{4} = 2048$ photos.\n\n**2.** $4\\times8 = 32$ Mb ; $\\dfrac{32}{16} = 2$ s.\n\n**3.** $1{,}2$ Gio $\\approx1{,}2\\times1024 = 1228{,}8$ Mo $=9830{,}4$ Mb ; $\\dfrac{9830{,}4}{48}\\approx204{,}8$ s soit environ $3$ min $25$ s.",
+     5
+    ],
+    [
+     "**Exercice 4 — Deux offres.** Hébergeur A : $10$ DT fixes + $0{,}8$ DT par Go ; hébergeur B : $25$ DT fixes + $0{,}2$ DT par Go.\n1. Exprimer les coûts $f_A(x)$ et $f_B(x)$.\n2. À partir de quelle capacité B est-il moins cher ?\n3. Pour $100$ Go, quelle économie réalise-t-on avec le bon choix ?",
+     "**1.** $f_A(x) = 0{,}8x+10$ et $f_B(x) = 0{,}2x+25$.\n\n**2.** **Propriété :** les droites se croisent quand $0{,}8x+10 = 0{,}2x+25\\iff0{,}6x = 15\\iff x = 25$ ; B devient moins cher au-delà de $25$ Go.\n\n**3.** Pour $100$ Go : A $= 90$ DT, B $= 45$ DT : économie de $45$ DT.\n\n*Interprétation :* A est avantageux pour un petit besoin (coût fixe faible), B pour un grand besoin (coût au Go faible) : le **point de croisement** $x=25$ Go sépare les deux régimes.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : numération, logique et modèles (2h)",
+   "Six exercices pour la 2e année technologies de l'informatique. Aucun QCM. Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Bases.** Écrire $(5E)_{16}$ en décimal puis en binaire, et écrire $(100)_{10}$ en base $5$ en détaillant les divisions successives. Vérifier chaque résultat par le calcul inverse.",
+     "**Définition :** $(5E)_{16} = 5\\times16+14 = 94$ ; en binaire, $5 = 0101$ et $E = 1110$ : $(1011110)_2$.\n\n**Méthode (divisions par 5) :** $100 = 5\\times20+0$, $20 = 5\\times4+0$, $4 = 5\\times0+4$ : $(400)_5$.\n\n*Vérification :* $4\\times5^{2}+0+0 = 100$ ✓ et $94 = 64+16+8+4+2$ donne bien $1011110_2$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 2 — Arithmétique binaire.** Calculer directement en binaire le produit $(1011)_2\\times(101)_2$ en posant l'opération avec décalages, puis vérifier le résultat en convertissant les trois nombres en décimal.",
+     "**Méthode :** $1011\\times101 = 1011\\times(100+1) = 101100+1011 = 110111$.\n\nVérification (**définition de la base 2**) : $11\\times5 = 55$ et $110111_2 = 32+16+4+2+1 = 55$ ✓.\n\n**Remarque :** multiplier par $(101)_2 = 4+1$ revient à décaler de deux rangs puis à additionner le nombre initial ; multiplier par $2^{k}$ en binaire se réduit à un décalage de $k$ positions vers la gauche.",
+     3
+    ],
+    [
+     "**Exercice 3 — Simplification.** Simplifier l'expression booléenne $F = \\bar a\\,b+a\\,b+a\\,\\bar b$ à l'aide des propriétés de l'algèbre de Boole, puis vérifier le résultat avec une table de vérité à quatre lignes.",
+     "**Propriété :** $\\bar ab+ab = b(\\bar a+a) = b$. Donc $F = b+a\\bar b$.\n\n**Théorème (absorption généralisée) :** $b+a\\bar b = b+a$ ; ainsi $F = a+b$ (un simple OU).\n\n*Table de vérité :* $F(0,0)=0$, $F(0,1)=1$, $F(1,0)=1$, $F(1,1)=1$, ce qui est bien la table du OU : la simplification est correcte.",
+     3
+    ],
+    [
+     "**Exercice 4 — De Morgan.** Réaliser la fonction OU, $a+b$, en utilisant **uniquement** des portes NON-ET à deux entrées. Indiquer le nombre minimal de portes et justifier chaque étape par une loi.",
+     "**Théorème (De Morgan) :** $a+b = \\overline{\\bar a\\cdot\\bar b}$.\n\nIl suffit donc de : $\\bar a = \\overline{a\\cdot a}$ et $\\bar b = \\overline{b\\cdot b}$ puis une porte NON-ET entre ces deux sorties : trois portes NON-ET au total.\n\n*Vérification :* pour $a=1,b=0$ : $\\bar a = 0$, $\\bar b = 1$, NON-ET$(0,1) = 1 = a+b$ ✓ ; pour $a=b=0$ : NON-ET$(1,1) = 0$ ✓. La porte NON-ET est dite **universelle** car elle suffit à réaliser toute fonction logique.",
+     3
+    ],
+    [
+     "**Exercice 5 — Débit.** Un site envoie un fichier de $360$ Mo avec un débit de $12$ Mb/s. Convertir correctement les unités, calculer la durée du transfert, puis déterminer le débit nécessaire pour terminer en $2$ minutes.",
+     "**Formule :** durée $=\\dfrac{\\text{taille (bits)}}{\\text{débit}}$ : $360\\times8 = 2880$ Mb, donc $\\dfrac{2880}{12} = 240$ s $=4$ min.\n\nPour finir en $2$ minutes ($120$ s) il faut $\\dfrac{2880}{120} = 24$ Mb/s, soit le **double** du débit actuel.\n\n**Propriété :** à taille fixe, durée et débit sont inversement proportionnels : diviser la durée par $2$ impose de multiplier le débit par $2$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Coût de stockage.** Un service cloud facture $3$ DT de frais fixes plus $0{,}25$ DT par Go stocké. Écrire la fonction coût, déterminer combien de Go on peut stocker avec un budget de $20$ DT, et donner puis interpréter son taux de variation.",
+     "**Propriété :** coût $f(x) = 0{,}25x+3$ ; $f(x)\\le20\\iff0{,}25x\\le17\\iff x\\le68$ Go.\n\nLe **taux de variation** est $0{,}25$ DT par Go ; la droite part de $(0,3)$ et passe par $(68,20)$.\n\n*Contrôle :* $0{,}25\\times68+3 = 17+3 = 20$ ✓. **Interprétation :** chaque Go supplémentaire coûte $0{,}25$ DT, quel que soit le volume : c'est ce qui rend la fonction **affine**.",
+     4
+    ]
+   ]
+  ]
  }
 ]
