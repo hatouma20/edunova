@@ -61,7 +61,7 @@ const decimal = (value: string): string => value.trim().replace(',', '.')
 const isNumber = (value: string): boolean => value.trim() !== '' && Number.isFinite(Number(decimal(value)))
 
 const names = (key: string, count: number, def: string[], label: Label): Field => ({ type: 'names', key, count, def, label })
-const text = (key: string, label: Label, extra: { ph?: string; def?: string; hint?: L; words?: string } = {}): Field => ({ type: 'text', key, label, ...extra })
+const text = (key: string, label: Label, extra: { ph?: string; def?: string; hint?: L; words?: string; show?: (values: Values) => boolean } = {}): Field => ({ type: 'text', key, label, ...extra })
 const flag = (key: string, label: Label, def = false): Field => ({ type: 'flag', key, label, def })
 const num = (key: string, label: Label, def = '', extra: Partial<Extract<Field, { type: 'number' }>> = {}): Field => ({ type: 'number', key, label, def, ...extra })
 
@@ -185,6 +185,19 @@ const GEOMETRY: FigureForm[] = [
       text('t1', l('Premier objet', 'First object', 'الشيء الأول'), { def: 'Arbre' }), text('h1', l('Sa hauteur', 'Its height', 'ارتفاعه'), { def: '?' }), text('s1', l('Son ombre', 'Its shadow', 'ظله'), { def: '9 m' }),
       text('t2', l('Second objet', 'Second object', 'الشيء الثاني'), { def: 'Piquet' }), text('h2', l('Sa hauteur', 'Its height', 'ارتفاعه'), { def: '2 m' }), text('s2', l('Son ombre', 'Its shadow', 'ظله'), { def: '1,5 m' }),
       num('r', l('Inclinaison des rayons (0,4 à 2,5)', 'Ray slope (0.4 to 2.5)', 'ميل الأشعة (0٫4 إلى 2٫5)'), '0.75', { min: 0.4, max: 2.5, step: 0.05 }),
+    ],
+  },
+  {
+    id: 'solid', name: 'solid', group: 'geometry',
+    title: l('Solide', 'Solid', 'مجسّم'), blurb: l('Cylindre, cône, sphère, pavé, cube, pyramide', 'Cylinder, cone, sphere, cuboid, cube, pyramid', 'أسطوانة، مخروط، كرة، متوازي مستطيلات، مكعّب، هرم'),
+    fields: [
+      { type: 'select', key: 'k', label: l('Solide', 'Solid', 'المجسّم'), def: 'cylinder', options: [['cylinder', l('Cylindre', 'Cylinder', 'أسطوانة')], ['cone', l('Cône', 'Cone', 'مخروط')], ['sphere', l('Sphère', 'Sphere', 'كرة')], ['cuboid', l('Pavé droit', 'Cuboid', 'متوازي مستطيلات')], ['cube', l('Cube', 'Cube', 'مكعّب')], ['pyramid', l('Pyramide à base carrée', 'Square pyramid', 'هرم قاعدته مربعة')]] },
+      text('r', l('Rayon', 'Radius', 'نصف القطر'), { def: '5 cm', show: (v) => ['cylinder', 'cone', 'sphere'].includes(String(v['k'])) }),
+      text('h', l('Hauteur', 'Height', 'الارتفاع'), { def: '12 cm', show: (v) => ['cylinder', 'cone', 'pyramid'].includes(String(v['k'])) }),
+      text('l', l('Génératrice (cône) / arête latérale (pyramide)', 'Slant height (cone) / lateral edge (pyramid)', 'الراسم (مخروط) / الحرف الجانبي (هرم)'), { show: (v) => ['cone', 'pyramid'].includes(String(v['k'])) }),
+      text('a', l('Côté / longueur', 'Side / length', 'الضلع / الطول'), { def: '4 cm', show: (v) => ['cuboid', 'cube', 'pyramid'].includes(String(v['k'])) }),
+      text('b', l('Largeur', 'Width', 'العرض'), { show: (v) => v['k'] === 'cuboid' }),
+      text('c', l('Hauteur du pavé', 'Cuboid height', 'ارتفاع المتوازي'), { show: (v) => v['k'] === 'cuboid' }),
     ],
   },
 ]

@@ -7,7 +7,7 @@ export type Pt = [number, number]
 export type Shape =
   | { t: 'poly'; pts: Pt[]; fill?: string }
   | { t: 'line'; a: Pt; b: Pt; dash?: boolean; color?: string; w?: number }
-  | { t: 'path'; d: string; color?: string; fill?: string }
+  | { t: 'path'; d: string; color?: string; fill?: string; dash?: boolean; w?: number }
   | { t: 'circle'; c: Pt; r: number; fill?: string }
   | { t: 'text'; at: Pt; text: string; anchor?: 'start' | 'middle' | 'end'; color?: string; size?: number; bold?: boolean }
 
@@ -16,7 +16,7 @@ export const FIGURE_HEIGHT = 220
 export const FIGURE_NAMES = [
   'triangle', 'right-triangle', 'trig', 'rectangle', 'square', 'parallelogram', 'circle', 'angle',
   'parallels', 'thales', 'numberline', 'graph', 'barchart', 'symmetry',
-  'plane', 'tree', 'histogram', 'boxplot', 'venn', 'pie', 'pythagoras', 'shadow',
+  'plane', 'tree', 'histogram', 'boxplot', 'venn', 'pie', 'pythagoras', 'shadow', 'solid',
 ] as const
 
 const INK = '#334155'
@@ -719,9 +719,81 @@ function shadow(q: Params): Shape[] {
   ]
 }
 
+/** Solides usuels : arêtes cachées en pointillés, hauteur et rayon en pointillés, mesures en orange. */
+function solid(q: Params): Shape[] {
+  const kind = q.get('k') ?? 'cylinder'
+  const label = (at: Pt, key: string, extra: Partial<Extract<Shape, { t: 'text' }>> = {}): Shape[] => {
+    const value = q.get(key)
+    return value ? [text(at, value, { color: ACCENT, bold: true, ...extra })] : []
+  }
+  const dashed = (a: Pt, b: Pt, color = ACCENT): Shape => ({ t: 'line', a, b, dash: true, color, w: 1.8 })
+  const half = (cx: number, y: number, rx: number, ry: number, front: boolean): string =>
+    `M ${cx - rx} ${y} A ${rx} ${ry} 0 0 ${front ? 0 : 1} ${cx + rx} ${y}`
+  const stroke = { color: INK }
+  const hidden = { color: INK, dash: true, w: 1.6 }
+  const cx = 160
+  if (kind === 'cone') {
+    const apex: Pt = [cx, 26]
+    const [rx, ry, y] = [70, 18, 170]
+    return [
+      { t: 'path', d: `M ${cx} 26 L ${cx - rx} ${y} A ${rx} ${ry} 0 0 0 ${cx + rx} ${y} Z`, fill: SOFT, color: 'none' },
+      { t: 'path', d: `M ${cx - rx} ${y} L ${cx} 26 L ${cx + rx} ${y}`, ...stroke },
+      { t: 'path', d: half(cx, y, rx, ry, true), ...stroke }, { t: 'path', d: half(cx, y, rx, ry, false), ...hidden },
+      dashed(apex, [cx, y]), dashed([cx, y], [cx + rx, y]), { t: 'circle', c: [cx, y], r: 2.5, fill: INK },
+      ...label([cx + 12, 128], 'h', { anchor: 'start' }), ...label([cx + rx + 8, y - 8], 'r', { anchor: 'start' }), ...label([cx + 58, 86], 'l', { anchor: 'start' }),
+    ]
+  }
+  if (kind === 'sphere') {
+    const [x, y, r] = [cx, 110, 80]
+    return [
+      { t: 'circle', c: [x, y], r, fill: SOFT },
+      { t: 'path', d: half(x, y, r, 22, true), ...stroke, w: 1.6 }, { t: 'path', d: half(x, y, r, 22, false), ...hidden },
+      dashed([x, y], [x + r, y]), { t: 'circle', c: [x, y], r: 2.5, fill: INK },
+      ...label([x + r / 2, y + 11], 'r'),
+    ]
+  }
+  if (kind === 'cuboid' || kind === 'cube') {
+    const a = q.get('a')
+    const same = kind === 'cube'
+    const pick = (key: string): string | null => (same ? a : q.get(key))
+    const [fl, fr, bl, br]: Pt[] = [[50, 90], [190, 90], [110, 50], [250, 50]]
+    const down: Pt = [0, 100]
+    const add = (p: Pt, d: Pt): Pt => [p[0] + d[0], p[1] + d[1]]
+    const front: Pt[] = [fl, fr, add(fr, down), add(fl, down)]
+    const mark = (at: Pt, key: string, extra: Partial<Extract<Shape, { t: 'text' }>> = {}): Shape[] => {
+      const value = pick(key)
+      return value ? [text(at, value, { color: ACCENT, bold: true, ...extra })] : []
+    }
+    return [
+      { t: 'poly', pts: [fl, fr, br, bl], fill: '#dbeafe' }, { t: 'poly', pts: [fr, br, add(br, down), add(fr, down)], fill: '#bfdbfe' }, { t: 'poly', pts: front, fill: SOFT },
+      { t: 'line', a: add(fl, down), b: add(bl, down), ...hidden }, { t: 'line', a: add(bl, down), b: bl, ...hidden }, { t: 'line', a: add(bl, down), b: add(br, down), ...hidden },
+      ...mark([120, 206], 'a'), ...mark([36, 140], 'c', { anchor: 'end' }), ...mark([246, 178], 'b', { anchor: 'start' }),
+    ]
+  }
+  if (kind === 'pyramid') {
+    const [f1, f2, b2, b1, top]: Pt[] = [[70, 170], [210, 170], [260, 140], [120, 140], [165, 30]]
+    const base: Pt = [165, 155]
+    return [
+      { t: 'poly', pts: [top, f2, b2], fill: '#bfdbfe' }, { t: 'poly', pts: [top, f1, f2], fill: SOFT },
+      { t: 'line', a: top, b: b1, ...hidden }, { t: 'line', a: b1, b: f1, ...hidden }, { t: 'line', a: b1, b: b2, ...hidden },
+      dashed(top, base), { t: 'circle', c: base, r: 2.5, fill: INK },
+      ...label([base[0] - 8, 124], 'h', { anchor: 'end' }), ...label([140, 188], 'a'), ...label([224, 80], 'l', { anchor: 'start' }),
+    ]
+  }
+  const [rx, ry, top, bottom] = [60, 16, 50, 170]
+  return [
+    { t: 'path', d: `M ${cx - rx} ${top} L ${cx - rx} ${bottom} A ${rx} ${ry} 0 0 0 ${cx + rx} ${bottom} L ${cx + rx} ${top} A ${rx} ${ry} 0 0 0 ${cx - rx} ${top} Z`, fill: SOFT, color: 'none' },
+    { t: 'path', d: `M ${cx - rx} ${top} L ${cx - rx} ${bottom} M ${cx + rx} ${top} L ${cx + rx} ${bottom}`, ...stroke },
+    { t: 'path', d: half(cx, top, rx, ry, true), ...stroke }, { t: 'path', d: half(cx, top, rx, ry, false), ...stroke },
+    { t: 'path', d: half(cx, bottom, rx, ry, true), ...stroke }, { t: 'path', d: half(cx, bottom, rx, ry, false), ...hidden },
+    dashed([cx, top], [cx, bottom]), dashed([cx, top], [cx + rx, top]), { t: 'circle', c: [cx, top], r: 2.5, fill: INK },
+    ...label([cx + 12, 112], 'h', { anchor: 'start' }), ...label([cx + rx / 2, top - 22], 'r'),
+  ]
+}
+
 const BUILDERS: Record<(typeof FIGURE_NAMES)[number], (q: Params) => Shape[]> = {
   triangle, 'right-triangle': rightTriangle, trig, rectangle, square, parallelogram, circle, angle,
-  parallels, thales, numberline, graph, barchart, symmetry, plane, tree, histogram, boxplot, venn, pie, pythagoras, shadow,
+  parallels, thales, numberline, graph, barchart, symmetry, plane, tree, histogram, boxplot, venn, pie, pythagoras, shadow, solid,
 }
 
 export const isFigure = (name: string): name is (typeof FIGURE_NAMES)[number] => (FIGURE_NAMES as readonly string[]).includes(name)

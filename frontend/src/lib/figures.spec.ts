@@ -92,3 +92,20 @@ describe('figures de géométrie', () => {
     expect(text?.kind).toBe('p')
   })
 })
+
+describe('solides', () => {
+  it('dessine chaque solide avec ses mesures et ses arêtes cachées en pointillés', () => {
+    const kinds: Record<string, string> = {
+      cylinder: 'k=cylinder&r=5 m&h=12 m', cone: 'k=cone&r=3 m&h=4 m&l=5 m', sphere: 'k=sphere&r=6 cm',
+      cuboid: 'k=cuboid&a=6&b=4&c=3', cube: 'k=cube&a=5', pyramid: 'k=pyramid&a=6&h=4&l=5',
+    }
+    for (const [kind, query] of Object.entries(kinds)) {
+      const shapes = buildFigure('solid', query)
+      expect(shapes.length, kind).toBeGreaterThan(3)
+      expect(shapes.some((s) => (s.t === 'path' || s.t === 'line') && s.dash), kind).toBe(true)
+    }
+    expect(labels('solid', kinds['cylinder'])).toEqual(expect.arrayContaining(['5 m', '12 m']))
+    expect(labels('solid', kinds['cone'])).toEqual(expect.arrayContaining(['3 m', '4 m', '5 m']))
+    expect(labels('solid', 'k=cube&a=5')).toEqual(['5', '5', '5'])
+  })
+})

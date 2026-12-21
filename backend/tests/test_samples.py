@@ -194,6 +194,7 @@ FIGURES = {
     "pie",
     "pythagoras",
     "shadow",
+    "solid",
 }
 
 
