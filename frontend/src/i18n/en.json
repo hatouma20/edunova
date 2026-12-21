@@ -414,7 +414,7 @@
   },
   "classroom": {
     "title": "Live sessions",
-    "hint": "Schedule a session: the video link is created and sent to every enrolled student. The recording appears in the course after the session.",
+    "hint": "Schedule a session: the video link is created and sent to every enrolled student. To keep the session, open the room’s “More actions” menu (⋯) then “Record”: the video appears in the course a few minutes after you stop.",
     "name": "Session title",
     "start": "Start",
     "duration": "Length (min)",
@@ -424,7 +424,7 @@
     "linkLater": "The link opens 30 minutes before the start.",
     "watch": "Watch the recording",
     "hide": "Hide the video",
-    "noRecording": "Recording not available yet.",
+    "noRecording": "No recording yet (start it from inside the room).",
     "cancel": "Cancel the session"
   },
   "courses": {
