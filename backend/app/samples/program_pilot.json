@@ -123,7 +123,7 @@
    [
     [
      "**Exercice 1 — Étude d'une fonction exponentielle.** Soit $f(x) = (2x+1)e^{-x}$ sur $\\mathbb{R}$ et $\\mathcal{C}$ sa courbe.\n1. Calculer les limites de $f$ en $+\\infty$ et en $-\\infty$. Interpréter graphiquement.\n2. Calculer $f'(x)$, étudier son signe et dresser le tableau de variation.\n3. Écrire l'équation de la tangente $T$ à $\\mathcal{C}$ au point d'abscisse $0$.\n4. Montrer que l'équation $f(x) = 1$ admet exactement deux solutions : $0$ et un réel $\\alpha$, puis vérifier que $1{,}2 < \\alpha < 1{,}3$.",
-     "**1.** *Croissances comparées* : $\\displaystyle\\lim_{x\\to+\\infty} xe^{-x} = 0$ et $e^{-x}\\to0$, donc $f(x) = 2xe^{-x}+e^{-x} \\to 0$ : asymptote $y = 0$ en $+\\infty$. En $-\\infty$ : $2x+1 \\to -\\infty$ et $e^{-x} \\to +\\infty$, donc $f \\to -\\infty$.\n\n**2.** **Propriété :** $(uv)' = u'v+uv'$. $f'(x) = 2e^{-x} - (2x+1)e^{-x} = (1-2x)e^{-x}$ ; comme $e^{-x}>0$, $f'$ a le signe de $1-2x$ : $f$ croît sur $]-\\infty,\\tfrac12]$ et décroît sur $[\\tfrac12,+\\infty[$. Maximum $f(\\tfrac12) = 2e^{-1/2} \\approx 1{,}21$.\n\n**3.** $f(0)=1$ et $f'(0)=1$ : $T : y = x+1$.\n\n**4.** $f(0) = 1$. Sur $]-\\infty,\\tfrac12]$, $f$ est strictement croissante : $0$ y est la **seule** solution. Sur $[\\tfrac12,+\\infty[$, $f$ est continue, strictement décroissante de $1{,}21$ à $0$ : par le **théorème des valeurs intermédiaires** (corollaire), $f(x)=1$ y admet une unique solution $\\alpha$. Enfin $f(1{,}2) = 3{,}4e^{-1,2} \\approx 1{,}024 > 1$ et $f(1{,}3) = 3{,}6e^{-1,3} \\approx 0{,}981 < 1$, donc $1{,}2<\\alpha<1{,}3$.",
+     "![Courbe de f, tangente T : y = x + 1, asymptote y = 0 en +∞ et solution α de f(x) = 1](fig:plane?x=-2:5&y=-4:3&fx=[2*x+1]*exp[-x]&line=1:1,0:1&asym=h:0&pts=A:0:1,M:0.5:1.21,α:1.25:1)\n\n**1.** *Croissances comparées* : $\\displaystyle\\lim_{x\\to+\\infty} xe^{-x} = 0$ et $e^{-x}\\to0$, donc $f(x) = 2xe^{-x}+e^{-x} \\to 0$ : asymptote $y = 0$ en $+\\infty$. En $-\\infty$ : $2x+1 \\to -\\infty$ et $e^{-x} \\to +\\infty$, donc $f \\to -\\infty$.\n\n**2.** **Propriété :** $(uv)' = u'v+uv'$. $f'(x) = 2e^{-x} - (2x+1)e^{-x} = (1-2x)e^{-x}$ ; comme $e^{-x}>0$, $f'$ a le signe de $1-2x$ : $f$ croît sur $]-\\infty,\\tfrac12]$ et décroît sur $[\\tfrac12,+\\infty[$. Maximum $f(\\tfrac12) = 2e^{-1/2} \\approx 1{,}21$.\n\n**3.** $f(0)=1$ et $f'(0)=1$ : $T : y = x+1$.\n\n**4.** $f(0) = 1$. Sur $]-\\infty,\\tfrac12]$, $f$ est strictement croissante : $0$ y est la **seule** solution. Sur $[\\tfrac12,+\\infty[$, $f$ est continue, strictement décroissante de $1{,}21$ à $0$ : par le **théorème des valeurs intermédiaires** (corollaire), $f(x)=1$ y admet une unique solution $\\alpha$. Enfin $f(1{,}2) = 3{,}4e^{-1,2} \\approx 1{,}024 > 1$ et $f(1{,}3) = 3{,}6e^{-1,3} \\approx 0{,}981 < 1$, donc $1{,}2<\\alpha<1{,}3$.",
      5
     ],
     [
@@ -161,7 +161,7 @@
     ],
     [
      "**Exercice 3 — Étude locale.** Soit $g(x) = \\ln(x^{2}+1)$ sur $\\mathbb{R}$.\n1. Montrer que $g$ est paire et calculer $g'(x)$.\n2. Dresser le tableau de variation de $g$.\n3. Écrire l'équation de la tangente à la courbe au point d'abscisse $1$.\n4. Calculer $g''(x)$ et montrer que la courbe admet deux points d'inflexion.",
-     "**1.** $g(-x) = \\ln((-x)^2+1) = g(x)$ : $g$ est paire (courbe symétrique par rapport à $(Oy)$). **Propriété :** $(\\ln u)' = \\dfrac{u'}{u}$, donc $g'(x) = \\dfrac{2x}{x^{2}+1}$.\n\n**2.** $x^{2}+1>0$, donc $g'$ a le signe de $x$ : $g$ décroît sur $]-\\infty,0]$, croît sur $[0,+\\infty[$, minimum $g(0)=0$ ; $\\displaystyle\\lim_{\\pm\\infty} g = +\\infty$.\n\n**3.** $g(1)=\\ln2$ et $g'(1) = 1$ : $y = x - 1 + \\ln 2$.\n\n**4.** $g''(x) = \\dfrac{2(x^{2}+1) - 2x\\cdot 2x}{(x^{2}+1)^{2}} = \\dfrac{2(1-x^{2})}{(x^{2}+1)^{2}}$. Elle s'annule en $x=\\pm1$ en changeant de signe : deux points d'inflexion, $(-1,\\ln2)$ et $(1,\\ln2)$.",
+     "![Courbe de g(x) = ln(x² + 1), symétrique par rapport à (Oy), avec la tangente en x = 1](fig:plane?x=-3:3&y=-1:3&fx=ln[x^2+1]&line=1:-0.3069&pts=A:1:0.693,B:-1:0.693)\n\n**1.** $g(-x) = \\ln((-x)^2+1) = g(x)$ : $g$ est paire (courbe symétrique par rapport à $(Oy)$). **Propriété :** $(\\ln u)' = \\dfrac{u'}{u}$, donc $g'(x) = \\dfrac{2x}{x^{2}+1}$.\n\n**2.** $x^{2}+1>0$, donc $g'$ a le signe de $x$ : $g$ décroît sur $]-\\infty,0]$, croît sur $[0,+\\infty[$, minimum $g(0)=0$ ; $\\displaystyle\\lim_{\\pm\\infty} g = +\\infty$.\n\n**3.** $g(1)=\\ln2$ et $g'(1) = 1$ : $y = x - 1 + \\ln 2$.\n\n**4.** $g''(x) = \\dfrac{2(x^{2}+1) - 2x\\cdot 2x}{(x^{2}+1)^{2}} = \\dfrac{2(1-x^{2})}{(x^{2}+1)^{2}}$. Elle s'annule en $x=\\pm1$ en changeant de signe : deux points d'inflexion, $(-1,\\ln2)$ et $(1,\\ln2)$.",
      3
     ],
     [
@@ -176,7 +176,7 @@
     ],
     [
      "**Exercice 6 — Théorème des valeurs intermédiaires.** Soit $f(x) = e^{x} - x - 2$ sur $\\mathbb{R}$.\n1. Étudier les variations de $f$ et calculer ses limites en $\\pm\\infty$.\n2. Montrer que $f(x) = 0$ admet exactement deux solutions $\\alpha<0<\\beta$.\n3. Encadrer $\\alpha$ entre deux entiers consécutifs, puis $\\beta$ à $0{,}1$ près.\n4. Résoudre graphiquement-algébriquement : pour quels $x$ a-t-on $e^{x} \\ge x + 2$ ?",
-     "**1.** $f'(x) = e^{x}-1$ : négative pour $x<0$, positive pour $x>0$ ; minimum $f(0) = -1$. En $+\\infty$ : $e^{x}$ l'emporte sur $x+2$ (croissances comparées), $f\\to+\\infty$. En $-\\infty$ : $e^{x}\\to0$ et $-x-2\\to+\\infty$, donc $f\\to+\\infty$.\n\n**2.** **Théorème des valeurs intermédiaires (corollaire).** Sur $]-\\infty,0]$, $f$ est continue, strictement décroissante de $+\\infty$ à $-1$ : une unique solution $\\alpha<0$. Sur $[0,+\\infty[$, $f$ est strictement croissante de $-1$ à $+\\infty$ : une unique solution $\\beta>0$. Il y en a donc exactement deux.\n\n**3.** $f(-2) = e^{-2}>0$ et $f(-1) = e^{-1}-1<0$ : $-2<\\alpha<-1$. $f(1{,}1)\\approx-0{,}096<0$ et $f(1{,}2)\\approx0{,}120>0$ : $1{,}1<\\beta<1{,}2$.\n\n**4.** $e^{x}\\ge x+2 \\iff f(x)\\ge0 \\iff x\\le\\alpha$ ou $x\\ge\\beta$, d'après le tableau de variation.",
+     "![Courbe de f(x) = eˣ − x − 2 : deux solutions α entre −2 et −1, β entre 1,1 et 1,2](fig:plane?x=-3:3&y=-3:6&fx=exp[x]-x-2&pts=α:-1.84:0,β:1.146:0,m:0:-1)\n\n**1.** $f'(x) = e^{x}-1$ : négative pour $x<0$, positive pour $x>0$ ; minimum $f(0) = -1$. En $+\\infty$ : $e^{x}$ l'emporte sur $x+2$ (croissances comparées), $f\\to+\\infty$. En $-\\infty$ : $e^{x}\\to0$ et $-x-2\\to+\\infty$, donc $f\\to+\\infty$.\n\n**2.** **Théorème des valeurs intermédiaires (corollaire).** Sur $]-\\infty,0]$, $f$ est continue, strictement décroissante de $+\\infty$ à $-1$ : une unique solution $\\alpha<0$. Sur $[0,+\\infty[$, $f$ est strictement croissante de $-1$ à $+\\infty$ : une unique solution $\\beta>0$. Il y en a donc exactement deux.\n\n**3.** $f(-2) = e^{-2}>0$ et $f(-1) = e^{-1}-1<0$ : $-2<\\alpha<-1$. $f(1{,}1)\\approx-0{,}096<0$ et $f(1{,}2)\\approx0{,}120>0$ : $1{,}1<\\beta<1{,}2$.\n\n**4.** $e^{x}\\ge x+2 \\iff f(x)\\ge0 \\iff x\\le\\alpha$ ou $x\\ge\\beta$, d'après le tableau de variation.",
      4
     ]
    ]
@@ -316,7 +316,7 @@
     ],
     [
      "**Exercice 3 — Une rotation.** Soit $f$ l'application qui à $M(z)$ associe $M'(z')$ avec $z' = iz + 1 - i$.\n1. Déterminer le point fixe $\\Omega$ de $f$ et reconnaître $f$.\n2. Déterminer l'image du point $M(2+i)$.\n3. Soit $\\Gamma$ le cercle de centre $\\Omega$ et de rayon $2$. Déterminer l'image de $\\Gamma$ par $f$.\n4. Montrer que le triangle $\\Omega M M'$ est rectangle isocèle en $\\Omega$ pour tout $M\\ne\\Omega$.",
-     "**1.** **Théorème :** $z\\mapsto az+b$ ($a\\ne1$) a un unique point fixe $\\omega = \\dfrac{b}{1-a}$. Ici $\\omega = \\dfrac{1-i}{1-i} = 1$ : $\\Omega(1)$. Comme $z'-1 = i(z-1)$ et $i = e^{i\\pi/2}$, $f$ est la rotation de centre $\\Omega$ et d'angle $\\dfrac\\pi2$.\n\n**2.** $z' = i(2+i) + 1 - i = 2i - 1 + 1 - i = i$ : $M'(i)$.\n\n**3.** Une rotation de centre $\\Omega$ conserve les distances à $\\Omega$ : $\\lvert z'-1\\rvert = \\lvert i\\rvert\\lvert z-1\\rvert = \\lvert z-1\\rvert$. L'image de $\\Gamma$ est donc $\\Gamma$ lui-même (globalement invariant), chaque point tournant d'un quart de tour.\n\n**4.** $\\dfrac{z'-1}{z-1} = i$. Son module $1$ donne $\\Omega M' = \\Omega M$ ; son argument $\\dfrac\\pi2$ donne $(\\overrightarrow{\\Omega M},\\overrightarrow{\\Omega M'}) = \\dfrac\\pi2$. Le triangle est rectangle isocèle en $\\Omega$.",
+     "![Rotation de centre Ω(1) et d'angle π/2 : M(2 + i) a pour image M'(i), le cercle Γ est invariant](fig:plane?eq=1&x=-2:4&y=-2:4&pts=Ω:1:1,M:2:1,N:0:1&circle=1:1:2&seg=Ω-M,Ω-N&dash=M-N&vec=Ω>M,Ω>N&axes=Re,Im)\n\n**1.** **Théorème :** $z\\mapsto az+b$ ($a\\ne1$) a un unique point fixe $\\omega = \\dfrac{b}{1-a}$. Ici $\\omega = \\dfrac{1-i}{1-i} = 1$ : $\\Omega(1)$. Comme $z'-1 = i(z-1)$ et $i = e^{i\\pi/2}$, $f$ est la rotation de centre $\\Omega$ et d'angle $\\dfrac\\pi2$.\n\n**2.** $z' = i(2+i) + 1 - i = 2i - 1 + 1 - i = i$ : $M'(i)$.\n\n**3.** Une rotation de centre $\\Omega$ conserve les distances à $\\Omega$ : $\\lvert z'-1\\rvert = \\lvert i\\rvert\\lvert z-1\\rvert = \\lvert z-1\\rvert$. L'image de $\\Gamma$ est donc $\\Gamma$ lui-même (globalement invariant), chaque point tournant d'un quart de tour.\n\n**4.** $\\dfrac{z'-1}{z-1} = i$. Son module $1$ donne $\\Omega M' = \\Omega M$ ; son argument $\\dfrac\\pi2$ donne $(\\overrightarrow{\\Omega M},\\overrightarrow{\\Omega M'}) = \\dfrac\\pi2$. Le triangle est rectangle isocèle en $\\Omega$.",
      5
     ],
     [
@@ -344,7 +344,7 @@
     ],
     [
      "**Exercice 3 — Lieux géométriques.** Le plan est muni d'un repère orthonormé. Déterminer et décrire l'ensemble des points $M(z)$ tels que :\na) $\\lvert z-2i\\rvert = \\lvert z+2\\rvert$ ; b) $\\lvert z-1-i\\rvert = 2$ ; c) $\\arg(z-1) = \\dfrac\\pi2 \\pmod{2\\pi}$.",
-     "**Propriété :** $\\lvert z-a\\rvert = MA$ où $A$ a pour affixe $a$ ; on pose aussi $z = x+iy$.\n\na) $MA = MB$ avec $A(2i)$, $B(-2)$ : médiatrice de $[AB]$. En calculant, $x^{2}+(y-2)^{2} = (x+2)^{2}+y^{2} \\iff -4y+4 = 4x+4 \\iff y=-x$ : c'est la droite d'équation $y = -x$.\n\nb) $\\lvert z-(1+i)\\rvert = 2$ : cercle de centre $\\Omega(1,1)$ et de rayon $2$.\n\nc) $\\arg(z-1)=\\dfrac\\pi2$ signifie que $z - 1 = iy$ avec $y>0$ : la demi-droite d'équation $x = 1$, $y>0$, d'origine le point $A(1)$ (exclu).",
+     "![a) droite y = −x ; b) cercle de centre Ω(1 ; 1) et de rayon 2 ; c) demi-droite x = 1, y > 0](fig:plane?eq=1&x=-4:4&y=-4:5&line=-1:0&circle=1:1:2&seg=R-H&pts=P:0:2,Q:-2:0,W:1:1,R:1:0,H:1:4&axes=Re,Im)\n\n**Propriété :** $\\lvert z-a\\rvert = MA$ où $A$ a pour affixe $a$ ; on pose aussi $z = x+iy$.\n\na) $MA = MB$ avec $A(2i)$, $B(-2)$ : médiatrice de $[AB]$. En calculant, $x^{2}+(y-2)^{2} = (x+2)^{2}+y^{2} \\iff -4y+4 = 4x+4 \\iff y=-x$ : c'est la droite d'équation $y = -x$.\n\nb) $\\lvert z-(1+i)\\rvert = 2$ : cercle de centre $\\Omega(1,1)$ et de rayon $2$.\n\nc) $\\arg(z-1)=\\dfrac\\pi2$ signifie que $z - 1 = iy$ avec $y>0$ : la demi-droite d'équation $x = 1$, $y>0$, d'origine le point $A(1)$ (exclu).",
      3
     ],
     [
@@ -354,7 +354,7 @@
     ],
     [
      "**Exercice 5 — Une spirale.** On pose $z_n = (1+i)^{n}$ et on note $M_n$ le point d'affixe $z_n$, pour $n\\in\\mathbb{N}$.\n1. Placer $M_0, M_1, M_2, M_3, M_4$ (donner leurs affixes).\n2. Montrer que $\\lvert z_n\\rvert = 2^{n/2}$ et que $z_n$ est réel si et seulement si $n$ est multiple de $4$.\n3. Montrer que le triangle $OM_nM_{n+1}$ est rectangle isocèle en $M_n$.\n4. Calculer l'aire de ce triangle puis la somme des aires pour $n=0,\\dots,9$.",
-     "**1.** $z_0=1$, $z_1=1+i$, $z_2=2i$, $z_3=-2+2i$, $z_4=-4$.\n\n**2.** **Propriété :** $\\lvert z^{n}\\rvert = \\lvert z\\rvert^{n}$ donc $\\lvert z_n\\rvert = (\\sqrt2)^{n} = 2^{n/2}$. D'après Moivre, $z_n = 2^{n/2}e^{in\\pi/4}$, réel $\\iff \\sin\\dfrac{n\\pi}{4}=0 \\iff n$ multiple de $4$.\n\n**3.** $z_{n+1}-z_n = (1+i)^{n}\\,i$ et $0 - z_n = -(1+i)^{n}$. Le quotient $\\dfrac{z_{n+1}-z_n}{0-z_n} = -i$ a pour module $1$ (donc $M_nM_{n+1} = M_nO$) et pour argument $-\\dfrac\\pi2$ (angle droit en $M_n$).\n\n**4.** L'aire vaut $\\dfrac12 M_nO\\cdot M_nM_{n+1} = \\dfrac12\\cdot2^{n} = 2^{n-1}$. La somme géométrique de raison $2$ donne $\\displaystyle\\sum_{n=0}^{9}2^{n-1} = \\dfrac12\\cdot\\dfrac{2^{10}-1}{2-1} = \\dfrac{1023}{2} = 511{,}5$ unités d'aire.",
+     "![Spirale de z_n = (1 + i)ⁿ : chaque triangle OM_nM_(n+1) est rectangle isocèle en M_n](fig:plane?eq=1&x=-5:2&y=-1:3&pts=M0:1:0,M1:1:1,M2:0:2,M3:-2:2,M4:-4:0&seg=M0-M1,M1-M2,M2-M3,M3-M4&dash=O-M0,O-M1,O-M2,O-M3,O-M4&axes=Re,Im)\n\n**1.** $z_0=1$, $z_1=1+i$, $z_2=2i$, $z_3=-2+2i$, $z_4=-4$.\n\n**2.** **Propriété :** $\\lvert z^{n}\\rvert = \\lvert z\\rvert^{n}$ donc $\\lvert z_n\\rvert = (\\sqrt2)^{n} = 2^{n/2}$. D'après Moivre, $z_n = 2^{n/2}e^{in\\pi/4}$, réel $\\iff \\sin\\dfrac{n\\pi}{4}=0 \\iff n$ multiple de $4$.\n\n**3.** $z_{n+1}-z_n = (1+i)^{n}\\,i$ et $0 - z_n = -(1+i)^{n}$. Le quotient $\\dfrac{z_{n+1}-z_n}{0-z_n} = -i$ a pour module $1$ (donc $M_nM_{n+1} = M_nO$) et pour argument $-\\dfrac\\pi2$ (angle droit en $M_n$).\n\n**4.** L'aire vaut $\\dfrac12 M_nO\\cdot M_nM_{n+1} = \\dfrac12\\cdot2^{n} = 2^{n-1}$. La somme géométrique de raison $2$ donne $\\displaystyle\\sum_{n=0}^{9}2^{n-1} = \\dfrac12\\cdot\\dfrac{2^{10}-1}{2-1} = \\dfrac{1023}{2} = 511{,}5$ unités d'aire.",
      4
     ],
     [
@@ -677,12 +677,12 @@
     ],
     [
      "**Exercice 2 — Un test médical.** Dans une population, $2\\,\\%$ des personnes sont malades. Un test est positif pour $95\\,\\%$ des malades et pour $4\\,\\%$ des personnes saines. On note $M$ « la personne est malade » et $T$ « le test est positif ».\n1. Dresser l'arbre pondéré.\n2. Calculer $P(T)$.\n3. Calculer $P_T(M)$ (la probabilité d'être malade sachant que le test est positif) et commenter.",
-     "**1.** Premier niveau : $P(M)=0{,}02$, $P(\\overline M)=0{,}98$. Deuxième niveau : $P_M(T)=0{,}95$, $P_{\\overline M}(T)=0{,}04$.\n\n**2.** **Formule des probabilités totales** avec la partition $\\{M,\\overline M\\}$ : $P(T) = 0{,}02\\times0{,}95 + 0{,}98\\times0{,}04 = 0{,}019+0{,}0392 = 0{,}0582$.\n\n**3.** **Formule de Bayes :** $P_T(M) = \\dfrac{P(M\\cap T)}{P(T)} = \\dfrac{0{,}019}{0{,}0582} = \\dfrac{95}{291}\\approx0{,}326$. Commentaire : même avec un bon test, un résultat positif ne signifie qu'environ **un cas sur trois** de maladie, parce que la maladie est rare : les faux positifs sont nombreux.",
+     "![Arbre pondéré du test médical (M : malade, T : test positif)](fig:tree?a=M:0.02,M̄:0.98&b=T:0.95,T̄:0.05|T:0.04,T̄:0.96&res=0.019,0.001,0.0392,0.9408)\n\n**1.** Premier niveau : $P(M)=0{,}02$, $P(\\overline M)=0{,}98$. Deuxième niveau : $P_M(T)=0{,}95$, $P_{\\overline M}(T)=0{,}04$.\n\n**2.** **Formule des probabilités totales** avec la partition $\\{M,\\overline M\\}$ : $P(T) = 0{,}02\\times0{,}95 + 0{,}98\\times0{,}04 = 0{,}019+0{,}0392 = 0{,}0582$.\n\n**3.** **Formule de Bayes :** $P_T(M) = \\dfrac{P(M\\cap T)}{P(T)} = \\dfrac{0{,}019}{0{,}0582} = \\dfrac{95}{291}\\approx0{,}326$. Commentaire : même avec un bon test, un résultat positif ne signifie qu'environ **un cas sur trois** de maladie, parce que la maladie est rare : les faux positifs sont nombreux.",
      5
     ],
     [
      "**Exercice 3 — Loi binomiale.** Un archer atteint sa cible avec la probabilité $0{,}7$ à chaque tir ; les tirs sont indépendants. Il tire $8$ fois. Soit $X$ le nombre de réussites.\n1. Quelle est la loi de $X$ ? Calculer $E(X)$.\n2. Calculer $P(X=6)$ (à $10^{-3}$ près) et $P(X\\ge1)$.\n3. Combien de tirs faut-il au minimum pour que la probabilité d'atteindre au moins une fois la cible dépasse $0{,}999$ ?",
-     "**1.** **Définition :** une loi binomiale modélise un schéma de Bernoulli. Ici, $8$ épreuves identiques et indépendantes de succès $0{,}7$, donc $X\\sim\\mathcal{B}(8;0{,}7)$ et $E(X) = np = 5{,}6$.\n\n**2.** $P(X=6) = \\dbinom86(0{,}7)^{6}(0{,}3)^{2} = 28\\times0{,}117649\\times0{,}09\\approx0{,}296$. Par le contraire, $P(X\\ge1) = 1 - 0{,}3^{8} = 1 - 0{,}0000656\\approx0{,}99993$.\n\n**3.** Pour $n$ tirs : $1 - 0{,}3^{n} > 0{,}999 \\iff 0{,}3^{n} < 0{,}001 \\iff n\\ln0{,}3 < \\ln0{,}001$. Comme $\\ln0{,}3<0$, on obtient $n > \\dfrac{\\ln0{,}001}{\\ln0{,}3} \\approx 5{,}74$ : il faut au minimum **$6$ tirs**.",
+     "![Loi binomiale B(8 ; 0,7) : distribution des probabilités en %](fig:barchart?v=0,0.1,1,4.7,13.6,25.4,29.6,19.8,5.8&l=0,1,2,3,4,5,6,7,8)\n\n**1.** **Définition :** une loi binomiale modélise un schéma de Bernoulli. Ici, $8$ épreuves identiques et indépendantes de succès $0{,}7$, donc $X\\sim\\mathcal{B}(8;0{,}7)$ et $E(X) = np = 5{,}6$.\n\n**2.** $P(X=6) = \\dbinom86(0{,}7)^{6}(0{,}3)^{2} = 28\\times0{,}117649\\times0{,}09\\approx0{,}296$. Par le contraire, $P(X\\ge1) = 1 - 0{,}3^{8} = 1 - 0{,}0000656\\approx0{,}99993$.\n\n**3.** Pour $n$ tirs : $1 - 0{,}3^{n} > 0{,}999 \\iff 0{,}3^{n} < 0{,}001 \\iff n\\ln0{,}3 < \\ln0{,}001$. Comme $\\ln0{,}3<0$, on obtient $n > \\dfrac{\\ln0{,}001}{\\ln0{,}3} \\approx 5{,}74$ : il faut au minimum **$6$ tirs**.",
      5
     ],
     [
@@ -725,7 +725,7 @@
     ],
     [
      "**Exercice 6 — Contrôle qualité.** Une usine a deux machines : $M_1$ produit $60\\,\\%$ des pièces avec $2\\,\\%$ de défectueuses, $M_2$ produit $40\\,\\%$ avec $5\\,\\%$ de défectueuses.\n1. Calculer la probabilité qu'une pièce tirée au hasard soit défectueuse.\n2. Sachant qu'une pièce est défectueuse, quelle est la probabilité qu'elle vienne de $M_2$ ?\n3. On prélève $3$ pièces indépendamment. Quelle est la probabilité qu'exactement une soit défectueuse ?",
-     "**1.** **Formule des probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
+     "![Arbre pondéré : machines M₁ et M₂ et pièces défectueuses D](fig:tree?a=M1:0.6,M2:0.4&b=D:0.02,D̄:0.98|D:0.05,D̄:0.95&res=0.012,0.588,0.02,0.38)\n\n**1.** **Formule des probabilités totales** (partition $M_1,M_2$) : $P(D) = 0{,}6\\times0{,}02 + 0{,}4\\times0{,}05 = 0{,}012+0{,}020 = 0{,}032$.\n\n**2.** **Bayes :** $P_D(M_2) = \\dfrac{P(M_2)P_{M_2}(D)}{P(D)} = \\dfrac{0{,}020}{0{,}032} = 0{,}625$.\n\n**3.** Le nombre de pièces défectueuses suit $\\mathcal{B}(3;0{,}032)$ (prélèvement assimilé à des épreuves indépendantes) : $P = \\dbinom31(0{,}032)(0{,}968)^{2} = 3\\times0{,}032\\times0{,}937\\,024\\approx0{,}090$.",
      4
     ]
    ]
@@ -903,12 +903,12 @@
     ],
     [
      "**Exercice 5 — Courbe en S (fonction logistique).** Soit $f(x) = \\dfrac{e^{x}}{e^{x}+1}$ sur $\\mathbb{R}$.\n1. Montrer que $f'(x) = \\dfrac{e^{x}}{(e^{x}+1)^{2}}$ et en déduire les variations de $f$.\n2. Calculer les limites en $\\pm\\infty$ et interpréter.\n3. Montrer que $f(-x) = 1 - f(x)$. Que peut-on dire de la courbe ?\n4. Calculer $\\displaystyle\\int_0^{1}f(x)\\,dx$.",
-     "**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{e^{x}(e^{x}+1) - e^{x}e^{x}}{(e^{x}+1)^{2}} = \\dfrac{e^{x}}{(e^{x}+1)^{2}}>0$ : $f$ est strictement croissante.\n\n**2.** En $+\\infty$ : $f(x) = \\dfrac{1}{1+e^{-x}}\\to1$ ; en $-\\infty$ : $e^{x}\\to0$ donc $f\\to0$. Asymptotes $y=0$ et $y=1$.\n\n**3.** $f(-x) = \\dfrac{e^{-x}}{e^{-x}+1} = \\dfrac{1}{1+e^{x}} = 1 - \\dfrac{e^{x}}{e^{x}+1} = 1-f(x)$. Le point $\\Omega\\left(0,\\dfrac12\\right)$ est un **centre de symétrie** de la courbe.\n\n**4.** $f = \\dfrac{u'}{u}$ avec $u = e^{x}+1$ : $\\displaystyle\\int_0^1 f = [\\ln(e^{x}+1)]_0^1 = \\ln(e+1)-\\ln2 = \\ln\\dfrac{e+1}{2}\\approx0{,}620$.",
+     "![Fonction logistique : asymptotes y = 0 et y = 1, centre de symétrie Ω(0 ; 1/2)](fig:plane?x=-6:6&y=-0.5:1.5&fx=exp[x]/[exp[x]+1]&asym=h:0,h:1&pts=W:0:0.5)\n\n**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{e^{x}(e^{x}+1) - e^{x}e^{x}}{(e^{x}+1)^{2}} = \\dfrac{e^{x}}{(e^{x}+1)^{2}}>0$ : $f$ est strictement croissante.\n\n**2.** En $+\\infty$ : $f(x) = \\dfrac{1}{1+e^{-x}}\\to1$ ; en $-\\infty$ : $e^{x}\\to0$ donc $f\\to0$. Asymptotes $y=0$ et $y=1$.\n\n**3.** $f(-x) = \\dfrac{e^{-x}}{e^{-x}+1} = \\dfrac{1}{1+e^{x}} = 1 - \\dfrac{e^{x}}{e^{x}+1} = 1-f(x)$. Le point $\\Omega\\left(0,\\dfrac12\\right)$ est un **centre de symétrie** de la courbe.\n\n**4.** $f = \\dfrac{u'}{u}$ avec $u = e^{x}+1$ : $\\displaystyle\\int_0^1 f = [\\ln(e^{x}+1)]_0^1 = \\ln(e+1)-\\ln2 = \\ln\\dfrac{e+1}{2}\\approx0{,}620$.",
      4
     ],
     [
      "**Exercice 6 — Refroidissement.** Une boisson à $80\\,^\\circ\\text{C}$ est placée dans une pièce à $20\\,^\\circ\\text{C}$. Sa température $T(t)$ ($t$ en minutes) vérifie $T' = -0{,}05\\,(T-20)$.\n1. Résoudre l'équation en posant $y = T-20$.\n2. Déterminer $T(t)$ et sa limite en $+\\infty$.\n3. À quel instant la boisson atteint-elle $35\\,^\\circ\\text{C}$ ?\n4. Calculer la température moyenne sur les $20$ premières minutes.",
-     "**1.** $y = T - 20$ vérifie $y' = -0{,}05y$. **Théorème :** $y = Ce^{-0{,}05t}$. Avec $y(0) = 60$ : $C = 60$.\n\n**2.** $T(t) = 20 + 60e^{-0{,}05t}$, et $T(t)\\to20$ quand $t\\to+\\infty$ : la boisson tend vers la température ambiante.\n\n**3.** $T(t) = 35 \\iff 60e^{-0{,}05t} = 15 \\iff e^{-0{,}05t} = \\dfrac14 \\iff t = \\dfrac{\\ln4}{0{,}05}\\approx27{,}7$ minutes.\n\n**4.** **Définition :** valeur moyenne $= \\dfrac{1}{20}\\displaystyle\\int_0^{20}T = \\dfrac1{20}\\left[20t - \\dfrac{60}{0{,}05}e^{-0{,}05t}\\right]_0^{20} = \\dfrac1{20}\\left(400 + 1200(1-e^{-1})\\right)\\approx\\dfrac{400+758{,}5}{20}\\approx57{,}9\\,^\\circ\\text{C}$.",
+     "![Refroidissement : T(t) = 20 + 60e^(−0,05t) ; la boisson atteint 35 °C vers 27,7 min](fig:plane?x=0:60&y=0:100&fx=20+60*exp[-0.05*x]&asym=h:20&pts=A:0:80,P:27.7:35,T:27.7:0,D:0:35&dash=P-T,P-D&axes=t en min,T en °C)\n\n**1.** $y = T - 20$ vérifie $y' = -0{,}05y$. **Théorème :** $y = Ce^{-0{,}05t}$. Avec $y(0) = 60$ : $C = 60$.\n\n**2.** $T(t) = 20 + 60e^{-0{,}05t}$, et $T(t)\\to20$ quand $t\\to+\\infty$ : la boisson tend vers la température ambiante.\n\n**3.** $T(t) = 35 \\iff 60e^{-0{,}05t} = 15 \\iff e^{-0{,}05t} = \\dfrac14 \\iff t = \\dfrac{\\ln4}{0{,}05}\\approx27{,}7$ minutes.\n\n**4.** **Définition :** valeur moyenne $= \\dfrac{1}{20}\\displaystyle\\int_0^{20}T = \\dfrac1{20}\\left[20t - \\dfrac{60}{0{,}05}e^{-0{,}05t}\\right]_0^{20} = \\dfrac1{20}\\left(400 + 1200(1-e^{-1})\\right)\\approx\\dfrac{400+758{,}5}{20}\\approx57{,}9\\,^\\circ\\text{C}$.",
      4
     ]
    ]
@@ -1081,7 +1081,7 @@
     ],
     [
      "**Exercice 4 — Étude de $f(x) = xe^{-x}$.** 1. Limites en $\\pm\\infty$. 2. Variations. 3. Point d'inflexion et équation de la tangente en ce point.",
-     "**1.** En $+\\infty$ : $xe^{-x} = \\dfrac{x}{e^{x}}\\to0$ (**croissances comparées**) ; en $-\\infty$ : $x\\to-\\infty$ et $e^{-x}\\to+\\infty$ donc $f\\to-\\infty$.\n\n**2.** **Formule du produit :** $f'(x) = (1-x)e^{-x}$ : $f$ croît sur $]-\\infty,1]$ et décroît sur $[1,+\\infty[$ ; maximum $f(1) = \\dfrac1e$.\n\n**3.** $f''(x) = (x-2)e^{-x}$ s'annule en $2$ en changeant de signe : inflexion au point $\\left(2,\\dfrac2{e^{2}}\\right)$. Tangente : $f'(2) = -e^{-2}$ donc $y = -e^{-2}(x-2) + 2e^{-2} = e^{-2}(4-x)$.",
+     "![Courbe de f(x) = x·e^(−x) : maximum en (1 ; 1/e), inflexion en x = 2 avec sa tangente](fig:plane?x=-2:6&y=-2:1&fx=x*exp[-x]&line=-0.1353:0.5413&pts=M:1:0.368,I:2:0.271)\n\n**1.** En $+\\infty$ : $xe^{-x} = \\dfrac{x}{e^{x}}\\to0$ (**croissances comparées**) ; en $-\\infty$ : $x\\to-\\infty$ et $e^{-x}\\to+\\infty$ donc $f\\to-\\infty$.\n\n**2.** **Formule du produit :** $f'(x) = (1-x)e^{-x}$ : $f$ croît sur $]-\\infty,1]$ et décroît sur $[1,+\\infty[$ ; maximum $f(1) = \\dfrac1e$.\n\n**3.** $f''(x) = (x-2)e^{-x}$ s'annule en $2$ en changeant de signe : inflexion au point $\\left(2,\\dfrac2{e^{2}}\\right)$. Tangente : $f'(2) = -e^{-2}$ donc $y = -e^{-2}(x-2) + 2e^{-2} = e^{-2}(4-x)$.",
      3
     ],
     [
@@ -1235,8 +1235,8 @@
      5
     ],
     [
-     "**Exercice 4 — Publicité et ventes.** Les dépenses publicitaires $x$ (en milliers de DT) et les ventes $y$ (en milliers de DT) de cinq mois sont :\n$x$ : $1,\\ 2,\\ 3,\\ 4,\\ 5$ et $y$ : $3,\\ 5,\\ 6,\\ 8,\\ 10$.\n1. Calculer les moyennes $\\bar x$ et $\\bar y$.\n2. Déterminer la droite de régression de $y$ en $x$.\n3. Calculer le coefficient de corrélation et commenter.\n4. Prévoir les ventes pour $x=7$ ; la prévision est-elle fiable ?",
-     "**1.** $\\bar x = 3$ et $\\bar y = \\dfrac{32}{5} = 6{,}4$.\n\n**2.** **Formule :** $a = \\dfrac{\\sum(x_i-\\bar x)(y_i-\\bar y)}{\\sum(x_i-\\bar x)^{2}}$. Numérateur : $6{,}8+1{,}4+0+1{,}6+7{,}2 = 17$ ; dénominateur $10$. Donc $a = 1{,}7$ et $b = \\bar y - a\\bar x = 6{,}4-5{,}1 = 1{,}3$ : $y = 1{,}7x+1{,}3$.\n\n**3.** $\\sum(y_i-\\bar y)^{2} = 29{,}2$ donc $r = \\dfrac{17}{\\sqrt{10\\times29{,}2}}\\approx0{,}995$ : corrélation **très forte**, ajustement affine excellent.\n\n**4.** $y(7) = 1{,}7\\times7+1{,}3 = 13{,}2$ milliers de DT. Cette prévision est une **extrapolation** (hors de $[1,5]$) : elle est plausible mais moins fiable qu'une interpolation.",
+     "**Exercice 4 — Publicité et ventes.** Les dépenses publicitaires $x$ (en milliers de DT) et les ventes $y$ (en milliers de DT) de cinq mois sont :\n\n![Nuage de points (dépenses publicitaires, ventes)](fig:plane?x=0:8&y=0:15&pts=A:1:3,B:2:5,C:3:6,D:4:8,E:5:10&axes=x en milliers de DT,y en milliers de DT)\n\n$x$ : $1,\\ 2,\\ 3,\\ 4,\\ 5$ et $y$ : $3,\\ 5,\\ 6,\\ 8,\\ 10$.\n1. Calculer les moyennes $\\bar x$ et $\\bar y$.\n2. Déterminer la droite de régression de $y$ en $x$.\n3. Calculer le coefficient de corrélation et commenter.\n4. Prévoir les ventes pour $x=7$ ; la prévision est-elle fiable ?",
+     "![Nuage de points, point moyen G(3 ; 6,4) et droite de régression y = 1,7x + 1,3](fig:plane?x=0:8&y=0:15&line=1.7:1.3&pts=A:1:3,B:2:5,C:3:6,D:4:8,E:5:10,G:3:6.4&axes=x en milliers de DT,y en milliers de DT)\n\n**1.** $\\bar x = 3$ et $\\bar y = \\dfrac{32}{5} = 6{,}4$.\n\n**2.** **Formule :** $a = \\dfrac{\\sum(x_i-\\bar x)(y_i-\\bar y)}{\\sum(x_i-\\bar x)^{2}}$. Numérateur : $6{,}8+1{,}4+0+1{,}6+7{,}2 = 17$ ; dénominateur $10$. Donc $a = 1{,}7$ et $b = \\bar y - a\\bar x = 6{,}4-5{,}1 = 1{,}3$ : $y = 1{,}7x+1{,}3$.\n\n**3.** $\\sum(y_i-\\bar y)^{2} = 29{,}2$ donc $r = \\dfrac{17}{\\sqrt{10\\times29{,}2}}\\approx0{,}995$ : corrélation **très forte**, ajustement affine excellent.\n\n**4.** $y(7) = 1{,}7\\times7+1{,}3 = 13{,}2$ milliers de DT. Cette prévision est une **extrapolation** (hors de $[1,5]$) : elle est plausible mais moins fiable qu'une interpolation.",
      5
     ]
    ]
@@ -1592,7 +1592,7 @@
     ],
     [
      "**Exercice 2 — Fraction rationnelle.** Soit $f(x) = \\dfrac{2x^{2}+x-1}{x-1}$ de courbe $\\mathcal{C}$.\n1. Déterminer le domaine et les limites en $1^{-}$, $1^{+}$.\n2. Montrer que $f(x) = 2x+3+\\dfrac{2}{x-1}$.\n3. En déduire que $\\mathcal{C}$ admet une asymptote oblique $\\Delta$ et préciser leurs positions relatives.\n4. Résoudre $f(x) = 0$.",
-     "**1.** Domaine $\\mathbb{R}\\setminus\\{1\\}$. Le numérateur vaut $2$ en $x=1$ ; quand $x\\to1^{+}$, $x-1\\to0^{+}$ donc $f\\to+\\infty$ ; quand $x\\to1^{-}$, $f\\to-\\infty$ : asymptote verticale $x=1$.\n\n**2.** **Propriété (division euclidienne) :** $(x-1)(2x+3)+2 = 2x^{2}+x-3+2 = 2x^{2}+x-1$ ✓, donc $f(x) = 2x+3+\\dfrac2{x-1}$.\n\n**3.** Comme $\\dfrac2{x-1}\\to0$ en $\\pm\\infty$, $\\Delta : y = 2x+3$ est asymptote oblique. Position : $f(x)-(2x+3) = \\dfrac{2}{x-1}$, positif pour $x>1$ ($\\mathcal{C}$ au-dessus), négatif pour $x<1$.\n\n**4.** $f(x) = 0\\iff2x^{2}+x-1 = (2x-1)(x+1) = 0\\iff x = \\dfrac12$ ou $x=-1$ (aucune racine interdite).",
+     "![Courbe de f : asymptote verticale x = 1 et asymptote oblique y = 2x + 3](fig:plane?x=-4:5&y=-8:12&fx=2*x+3+2/[x-1]&asym=v:1,s:2:3&pts=A:-1:0,B:0.5:0)\n\n**1.** Domaine $\\mathbb{R}\\setminus\\{1\\}$. Le numérateur vaut $2$ en $x=1$ ; quand $x\\to1^{+}$, $x-1\\to0^{+}$ donc $f\\to+\\infty$ ; quand $x\\to1^{-}$, $f\\to-\\infty$ : asymptote verticale $x=1$.\n\n**2.** **Propriété (division euclidienne) :** $(x-1)(2x+3)+2 = 2x^{2}+x-3+2 = 2x^{2}+x-1$ ✓, donc $f(x) = 2x+3+\\dfrac2{x-1}$.\n\n**3.** Comme $\\dfrac2{x-1}\\to0$ en $\\pm\\infty$, $\\Delta : y = 2x+3$ est asymptote oblique. Position : $f(x)-(2x+3) = \\dfrac{2}{x-1}$, positif pour $x>1$ ($\\mathcal{C}$ au-dessus), négatif pour $x<1$.\n\n**4.** $f(x) = 0\\iff2x^{2}+x-1 = (2x-1)(x+1) = 0\\iff x = \\dfrac12$ ou $x=-1$ (aucune racine interdite).",
      5
     ],
     [
@@ -1625,7 +1625,7 @@
     ],
     [
      "**Exercice 3 — Prolongement.** Soit $f(x) = \\dfrac{x^{2}-3x+2}{x^{2}-1}$.\n1. Déterminer le domaine, simplifier $f(x)$ et calculer la limite en $1$.\n2. Prolonger $f$ par continuité en $1$.\n3. Donner les asymptotes de la courbe.",
-     "**1.** Domaine $\\mathbb{R}\\setminus\\{-1,1\\}$. $x^{2}-3x+2 = (x-1)(x-2)$ et $x^{2}-1 = (x-1)(x+1)$, donc $f(x) = \\dfrac{x-2}{x+1}$ pour $x\\ne\\pm1$ ; en $1$ la limite est $\\dfrac{1-2}{1+1} = -\\dfrac12$.\n\n**2.** **Définition (prolongement par continuité) :** on pose $f(1) = -\\dfrac12$.\n\n**3.** $x=-1$ est asymptote verticale (le numérateur simplifié vaut $-3\\ne0$) ; $\\lim_{\\pm\\infty}f = 1$ : asymptote horizontale $y=1$.",
+     "![f(x) = (x − 2)/(x + 1) : asymptotes x = −1 et y = 1, f se prolonge en 1 par −1/2](fig:plane?x=-4:5&y=-5:4&fx=[x-2]/[x+1]&asym=v:-1,h:1&pts=H:1:-0.5)\n\n**1.** Domaine $\\mathbb{R}\\setminus\\{-1,1\\}$. $x^{2}-3x+2 = (x-1)(x-2)$ et $x^{2}-1 = (x-1)(x+1)$, donc $f(x) = \\dfrac{x-2}{x+1}$ pour $x\\ne\\pm1$ ; en $1$ la limite est $\\dfrac{1-2}{1+1} = -\\dfrac12$.\n\n**2.** **Définition (prolongement par continuité) :** on pose $f(1) = -\\dfrac12$.\n\n**3.** $x=-1$ est asymptote verticale (le numérateur simplifié vaut $-3\\ne0$) ; $\\lim_{\\pm\\infty}f = 1$ : asymptote horizontale $y=1$.",
      3
     ],
     [
@@ -1770,17 +1770,17 @@
    [
     [
      "**Exercice 1 — Dérivées et tangentes.** Soit $f(x) = \\dfrac{x^{2}}{x+1}$ sur $]-1,+\\infty[$.\n1. Calculer $f'(x)$ et étudier son signe.\n2. Dresser le tableau de variation de $f$.\n3. Écrire l'équation de la tangente à la courbe au point d'abscisse $1$.\n4. Montrer que la courbe admet l'asymptote oblique $y = x-1$ en $+\\infty$.",
-     "**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{2x(x+1)-x^{2}}{(x+1)^{2}} = \\dfrac{x(x+2)}{(x+1)^{2}}$. Sur $]-1,+\\infty[$, $x+2>0$ et $(x+1)^{2}>0$ : $f'$ a le signe de $x$.\n\n**2.** $f$ décroît sur $]-1,0]$ de $+\\infty$ à $f(0)=0$, puis croît sur $[0,+\\infty[$ vers $+\\infty$. Minimum $f(0) = 0$.\n\n**3.** $f(1) = \\dfrac12$ et $f'(1) = \\dfrac{3}{4}$. **Propriété (tangente) :** $y = \\dfrac34(x-1)+\\dfrac12 = \\dfrac34x-\\dfrac14$.\n\n**4.** Division : $\\dfrac{x^{2}}{x+1} = x-1+\\dfrac{1}{x+1}$ et $\\dfrac1{x+1}\\to0$ : $y = x-1$ est asymptote oblique ; la courbe est au-dessus car $\\dfrac1{x+1}>0$.",
+     "![Courbe de f sur −1 ; +∞ : asymptotes x = −1 et y = x − 1, tangente en x = 1](fig:plane?x=-2:5&y=-2:6&fx=x^2/[x+1]&dom=-0.97:5&asym=v:-1,s:1:-1&line=0.75:-0.25&pts=T:1:0.5,O:0:0)\n\n**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{2x(x+1)-x^{2}}{(x+1)^{2}} = \\dfrac{x(x+2)}{(x+1)^{2}}$. Sur $]-1,+\\infty[$, $x+2>0$ et $(x+1)^{2}>0$ : $f'$ a le signe de $x$.\n\n**2.** $f$ décroît sur $]-1,0]$ de $+\\infty$ à $f(0)=0$, puis croît sur $[0,+\\infty[$ vers $+\\infty$. Minimum $f(0) = 0$.\n\n**3.** $f(1) = \\dfrac12$ et $f'(1) = \\dfrac{3}{4}$. **Propriété (tangente) :** $y = \\dfrac34(x-1)+\\dfrac12 = \\dfrac34x-\\dfrac14$.\n\n**4.** Division : $\\dfrac{x^{2}}{x+1} = x-1+\\dfrac{1}{x+1}$ et $\\dfrac1{x+1}\\to0$ : $y = x-1$ est asymptote oblique ; la courbe est au-dessus car $\\dfrac1{x+1}>0$.",
      5
     ],
     [
-     "**Exercice 2 — Optimisation.** Une boîte sans couvercle est fabriquée à partir d'un carré de carton de $30$ cm de côté en découpant un carré de côté $x$ à chaque coin puis en repliant.\n1. Exprimer le volume $V(x)$ en fonction de $x$ et préciser le domaine.\n2. Étudier les variations de $V$.\n3. Quelle valeur de $x$ maximise le volume ? Donner le volume maximal.",
-     "**1.** La base est un carré de côté $30-2x$ et la hauteur vaut $x$ : $V(x) = x(30-2x)^{2}$ avec $0<x<15$.\n\n**2.** **Formule du produit :** $V'(x) = (30-2x)^{2}+x\\cdot2(30-2x)(-2) = (30-2x)\\big[(30-2x)-4x\\big] = (30-2x)(30-6x) = 2(15-x)\\cdot6(5-x) = 12(15-x)(5-x)$. Sur $]0,15[$, $15-x>0$, donc $V'$ a le signe de $5-x$ : $V$ croît sur $]0,5]$ puis décroît sur $[5,15[$.\n\n**3.** **Théorème :** maximum en $x=5$ car $V'$ passe de $+$ à $-$. $V(5) = 5\\times20^{2} = 2000\\ \\text{cm}^{3}$.",
+     "**Exercice 2 — Optimisation.** Une boîte sans couvercle est fabriquée à partir d'un carré de carton de $30$ cm de côté en découpant un carré de côté $x$ à chaque coin puis en repliant.\n\n![Patron de la boîte : un carré de 30 cm de côté dont on découpe un carré de côté x à chaque coin](fig:plane?eq=1&x=-3:33&y=-3:33&fill=5:0;25:0;25:5;30:5;30:25;25:25;25:30;5:30;5:25;0:25;0:5;5:5&lbl=2.5:2.5:x;27.5:2.5:x;27.5:27.5:x;2.5:27.5:x;15:15:30 − 2x;15:31.5:30 cm)\n\n1. Exprimer le volume $V(x)$ en fonction de $x$ et préciser le domaine.\n2. Étudier les variations de $V$.\n3. Quelle valeur de $x$ maximise le volume ? Donner le volume maximal.",
+     "![V(x) = x(30 − 2x)² : maximum 2 000 cm³ pour x = 5 cm](fig:plane?x=0:15&y=0:2600&fx=x*[30-2*x]^2&pts=M:5:2000&axes=x en cm,V en cm³)\n\n**1.** La base est un carré de côté $30-2x$ et la hauteur vaut $x$ : $V(x) = x(30-2x)^{2}$ avec $0<x<15$.\n\n**2.** **Formule du produit :** $V'(x) = (30-2x)^{2}+x\\cdot2(30-2x)(-2) = (30-2x)\\big[(30-2x)-4x\\big] = (30-2x)(30-6x) = 2(15-x)\\cdot6(5-x) = 12(15-x)(5-x)$. Sur $]0,15[$, $15-x>0$, donc $V'$ a le signe de $5-x$ : $V$ croît sur $]0,5]$ puis décroît sur $[5,15[$.\n\n**3.** **Théorème :** maximum en $x=5$ car $V'$ passe de $+$ à $-$. $V(5) = 5\\times20^{2} = 2000\\ \\text{cm}^{3}$.",
      5
     ],
     [
      "**Exercice 3 — Équation et nombre de solutions.** Soit $f(x) = x^{3}-3x+1$.\n1. Étudier les variations de $f$ et calculer ses extrema.\n2. Montrer que $f(x) = 0$ admet exactement trois solutions réelles $\\alpha<\\beta<\\gamma$.\n3. Localiser chacune entre deux entiers consécutifs.",
-     "**1.** $f'(x) = 3x^{2}-3 = 3(x-1)(x+1)$ : $f$ croît sur $]-\\infty,-1]$, décroît sur $[-1,1]$, croît sur $[1,+\\infty[$. Maximum local $f(-1) = 3$ et minimum local $f(1) = -1$.\n\n**2.** **Théorème des valeurs intermédiaires** (continuité + stricte monotonie) sur chacun des trois intervalles : sur $]-\\infty,-1]$, $f$ va de $-\\infty$ à $3$ (une solution) ; sur $[-1,1]$ de $3$ à $-1$ (une solution) ; sur $[1,+\\infty[$ de $-1$ à $+\\infty$ (une solution). Il y a donc exactement trois solutions.\n\n**3.** $f(-2) = -1<0$ et $f(-1)=3>0$ donc $\\alpha\\in]-2,-1[$ ; $f(0) = 1>0$ et $f(1) = -1<0$ donc $\\beta\\in]0,1[$ ; $f(1)=-1<0$ et $f(2) = 3>0$ donc $\\gamma\\in]1,2[$.",
+     "![Courbe de f(x) = x³ − 3x + 1 : maximum local 3, minimum local −1 et trois solutions](fig:plane?x=-2.5:2.5&y=-3:4.5&fx=x^3-3*x+1&pts=α:-1.879:0,β:0.347:0,γ:1.532:0,A:-1:3,B:1:-1)\n\n**1.** $f'(x) = 3x^{2}-3 = 3(x-1)(x+1)$ : $f$ croît sur $]-\\infty,-1]$, décroît sur $[-1,1]$, croît sur $[1,+\\infty[$. Maximum local $f(-1) = 3$ et minimum local $f(1) = -1$.\n\n**2.** **Théorème des valeurs intermédiaires** (continuité + stricte monotonie) sur chacun des trois intervalles : sur $]-\\infty,-1]$, $f$ va de $-\\infty$ à $3$ (une solution) ; sur $[-1,1]$ de $3$ à $-1$ (une solution) ; sur $[1,+\\infty[$ de $-1$ à $+\\infty$ (une solution). Il y a donc exactement trois solutions.\n\n**3.** $f(-2) = -1<0$ et $f(-1)=3>0$ donc $\\alpha\\in]-2,-1[$ ; $f(0) = 1>0$ et $f(1) = -1<0$ donc $\\beta\\in]0,1[$ ; $f(1)=-1<0$ et $f(2) = 3>0$ donc $\\gamma\\in]1,2[$.",
      5
     ],
     [
@@ -1953,7 +1953,7 @@
    [
     [
      "**Exercice 1 — Fonction rationnelle.** Soit $f(x) = \\dfrac{x^{2}-4x+3}{x-2}$.\n1. Montrer que $f(x) = x-2-\\dfrac{1}{x-2}$.\n2. Déterminer les asymptotes de la courbe.\n3. Calculer $f'(x)$ et dresser le tableau de variation.\n4. Résoudre $f(x) = 0$.",
-     "**1.** **Propriété (division euclidienne) :** $(x-2)^{2}-1 = x^{2}-4x+3$ donc $\\dfrac{x^{2}-4x+3}{x-2} = x-2-\\dfrac1{x-2}$.\n\n**2.** Domaine $\\mathbb{R}\\setminus\\{2\\}$. $\\lim_{x\\to2^{\\pm}}f = \\mp\\infty$ (le numérateur vaut $-1$ en $2$) : asymptote verticale $x=2$. Comme $-\\dfrac1{x-2}\\to0$ : asymptote oblique $y=x-2$.\n\n**3.** $f'(x) = 1+\\dfrac{1}{(x-2)^{2}}>0$ : $f$ est strictement croissante sur $]-\\infty,2[$ et sur $]2,+\\infty[$.\n\n**4.** $f(x) = 0\\iff x^{2}-4x+3 = (x-1)(x-3) = 0$ donc $x=1$ ou $x=3$.",
+     "![Courbe de f(x) = x − 2 − 1/(x − 2) : asymptotes x = 2 et y = x − 2](fig:plane?x=-2:6&y=-6:6&fx=x-2-1/[x-2]&asym=v:2,s:1:-2)\n\n**1.** **Propriété (division euclidienne) :** $(x-2)^{2}-1 = x^{2}-4x+3$ donc $\\dfrac{x^{2}-4x+3}{x-2} = x-2-\\dfrac1{x-2}$.\n\n**2.** Domaine $\\mathbb{R}\\setminus\\{2\\}$. $\\lim_{x\\to2^{\\pm}}f = \\mp\\infty$ (le numérateur vaut $-1$ en $2$) : asymptote verticale $x=2$. Comme $-\\dfrac1{x-2}\\to0$ : asymptote oblique $y=x-2$.\n\n**3.** $f'(x) = 1+\\dfrac{1}{(x-2)^{2}}>0$ : $f$ est strictement croissante sur $]-\\infty,2[$ et sur $]2,+\\infty[$.\n\n**4.** $f(x) = 0\\iff x^{2}-4x+3 = (x-1)(x-3) = 0$ donc $x=1$ ou $x=3$.",
      5
     ],
     [
@@ -1986,7 +1986,7 @@
     ],
     [
      "**Exercice 2 — Étude de $f(x) = \\dfrac{2x+1}{x-1}$.** Déterminer le domaine, les asymptotes, le sens de variation, puis l'équation de la tangente au point d'abscisse $2$.",
-     "Domaine $\\mathbb{R}\\setminus\\{1\\}$. $\\lim_{\\pm\\infty}f = 2$ : asymptote horizontale $y=2$ ; en $1^{\\pm}$, $f\\to\\pm\\infty$ : asymptote verticale $x=1$.\n\n**Formule du quotient :** $f'(x) = \\dfrac{2(x-1)-(2x+1)}{(x-1)^{2}} = \\dfrac{-3}{(x-1)^{2}}<0$ : $f$ est décroissante sur chaque intervalle.\n\n**Propriété (tangente) :** $f(2) = 5$ et $f'(2) = -3$, donc $y = -3(x-2)+5 = -3x+11$.",
+     "![Hyperbole d'asymptotes x = 1 et y = 2 ; tangente en x = 2 : y = −3x + 11](fig:plane?x=-3:5&y=-4:10&fx=[2*x+1]/[x-1]&asym=v:1,h:2&line=-3:11&pts=T:2:5)\n\nDomaine $\\mathbb{R}\\setminus\\{1\\}$. $\\lim_{\\pm\\infty}f = 2$ : asymptote horizontale $y=2$ ; en $1^{\\pm}$, $f\\to\\pm\\infty$ : asymptote verticale $x=1$.\n\n**Formule du quotient :** $f'(x) = \\dfrac{2(x-1)-(2x+1)}{(x-1)^{2}} = \\dfrac{-3}{(x-1)^{2}}<0$ : $f$ est décroissante sur chaque intervalle.\n\n**Propriété (tangente) :** $f(2) = 5$ et $f'(2) = -3$, donc $y = -3(x-2)+5 = -3x+11$.",
      3
     ],
     [
@@ -1995,13 +1995,13 @@
      3
     ],
     [
-     "**Exercice 4 — Tirage.** Une urne contient $3$ boules rouges et $2$ bleues. On tire simultanément $2$ boules. Calculer la probabilité de tirer $0$, $1$ ou $2$ boules rouges, puis l'espérance du nombre $X$ de boules rouges.",
-     "**Propriété :** équiprobabilité, $P = \\dfrac{\\text{cas favorables}}{\\dbinom52 = 10}$.\n\n$P(X=0) = \\dfrac{\\dbinom22}{10} = \\dfrac1{10}$ ; $P(X=1) = \\dfrac{3\\times2}{10} = \\dfrac6{10}$ ; $P(X=2) = \\dfrac{\\dbinom32}{10} = \\dfrac3{10}$ (somme $=1$).\n\n**Définition :** $E(X) = 0\\times0{,}1+1\\times0{,}6+2\\times0{,}3 = 1{,}2$ boule rouge en moyenne.",
+     "**Exercice 4 — Tirage.** Une urne contient $3$ boules rouges et $2$ bleues. On tire simultanément $2$ boules. Calculer la probabilité de tirer $0$, $1$ ou $2$ boules rouges, puis l'espérance du nombre $X$ de boules rouges.\n\n![Composition de l'urne : 3 boules rouges et 2 bleues](fig:pie?v=3,2&l=Rouges : 3,Bleues : 2&col=red,blue)",
+     "![Loi de X (nombre de boules rouges) en %](fig:barchart?v=10,60,30&l=0,1,2)\n\n**Propriété :** équiprobabilité, $P = \\dfrac{\\text{cas favorables}}{\\dbinom52 = 10}$.\n\n$P(X=0) = \\dfrac{\\dbinom22}{10} = \\dfrac1{10}$ ; $P(X=1) = \\dfrac{3\\times2}{10} = \\dfrac6{10}$ ; $P(X=2) = \\dfrac{\\dbinom32}{10} = \\dfrac3{10}$ (somme $=1$).\n\n**Définition :** $E(X) = 0\\times0{,}1+1\\times0{,}6+2\\times0{,}3 = 1{,}2$ boule rouge en moyenne.",
      3
     ],
     [
      "**Exercice 5 — Étude d'un polynôme.** Soit $f(x) = x^{3}-6x^{2}+9x-2$.\n1. Étudier les variations de $f$.\n2. Montrer que le point $I(2,0)$ est centre de symétrie en calculant $f(2+h)$.\n3. En déduire les trois solutions de $f(x)=0$.",
-     "**1.** **Théorème :** le signe de $f'$ donne les variations. $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; $f(1) = 2$ et $f(3) = -2$.\n\n**2.** $f(2+h) = (2+h)^{3}-6(2+h)^{2}+9(2+h)-2 = h^{3}-3h$. Cette expression est **impaire** en $h$ : $f(2+h)+f(2-h) = 0$, donc $I(2,0)$ est un centre de symétrie.\n\n**3.** $f(2+h) = h(h^{2}-3) = 0\\iff h=0$ ou $h=\\pm\\sqrt3$. Les solutions sont $2-\\sqrt3\\approx0{,}27$, $2$ et $2+\\sqrt3\\approx3{,}73$ (conforme au tableau de variation : une solution sur chaque intervalle monotone).",
+     "![Courbe de f(x) = x³ − 6x² + 9x − 2 : centre de symétrie I(2 ; 0)](fig:plane?x=-1:5&y=-4:4&fx=x^3-6*x^2+9*x-2&pts=I:2:0,A:1:2,B:3:-2)\n\n**1.** **Théorème :** le signe de $f'$ donne les variations. $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; $f(1) = 2$ et $f(3) = -2$.\n\n**2.** $f(2+h) = (2+h)^{3}-6(2+h)^{2}+9(2+h)-2 = h^{3}-3h$. Cette expression est **impaire** en $h$ : $f(2+h)+f(2-h) = 0$, donc $I(2,0)$ est un centre de symétrie.\n\n**3.** $f(2+h) = h(h^{2}-3) = 0\\iff h=0$ ou $h=\\pm\\sqrt3$. Les solutions sont $2-\\sqrt3\\approx0{,}27$, $2$ et $2+\\sqrt3\\approx3{,}73$ (conforme au tableau de variation : une solution sur chaque intervalle monotone).",
      4
     ],
     [
@@ -2151,7 +2151,7 @@
     ],
     [
      "**Exercice 4 — Coût moyen.** Le coût total de fabrication de $q$ articles ($q>0$) est $C(q) = q^{2}+4q+36$ (en DT).\n1. Exprimer le coût moyen $C_M(q)$.\n2. Étudier ses variations et déterminer son minimum.\n3. Vérifier que, en ce point, $C_M(q) = C'(q)$ et interpréter.",
-     "**1.** $C_M(q) = \\dfrac{C(q)}{q} = q+4+\\dfrac{36}{q}$.\n\n**2.** $C_M'(q) = 1-\\dfrac{36}{q^{2}} = \\dfrac{(q-6)(q+6)}{q^{2}}$, du signe de $q-6$ : $C_M$ décroît sur $]0,6]$ puis croît ; **minimum** $C_M(6) = 6+4+6 = 16$ DT par article.\n\n**3.** $C'(q) = 2q+4$ donc $C'(6) = 16 = C_M(6)$ : **propriété** du minimum du coût moyen, il est atteint quand le coût d'une unité supplémentaire égale le coût moyen. Au-delà, produire une unité de plus coûte plus que la moyenne.",
+     "![Coût moyen C_M(q) = q + 4 + 36/q et coût marginal C'(q) = 2q + 4 : ils se coupent au minimum (6 ; 16)](fig:plane?x=0:14&y=0:34&fx=x+4+36/x&line=2:4&pts=M:6:16&axes=q,DT)\n\n**1.** $C_M(q) = \\dfrac{C(q)}{q} = q+4+\\dfrac{36}{q}$.\n\n**2.** $C_M'(q) = 1-\\dfrac{36}{q^{2}} = \\dfrac{(q-6)(q+6)}{q^{2}}$, du signe de $q-6$ : $C_M$ décroît sur $]0,6]$ puis croît ; **minimum** $C_M(6) = 6+4+6 = 16$ DT par article.\n\n**3.** $C'(q) = 2q+4$ donc $C'(6) = 16 = C_M(6)$ : **propriété** du minimum du coût moyen, il est atteint quand le coût d'une unité supplémentaire égale le coût moyen. Au-delà, produire une unité de plus coûte plus que la moyenne.",
      5
     ]
    ]
@@ -2178,13 +2178,13 @@
      3
     ],
     [
-     "**Exercice 4 — Statistiques.** Une série prend les valeurs $10,12,14,16$ avec les effectifs $2,5,8,5$. Calculer la moyenne, la médiane, la variance et l'écart type.",
+     "**Exercice 4 — Statistiques.** Une série prend les valeurs $10,12,14,16$ avec les effectifs $2,5,8,5$. Calculer la moyenne, la médiane, la variance et l'écart type.\n\n![Effectifs de la série statistique](fig:barchart?v=2,5,8,5&l=10,12,14,16)",
      "**Formule :** $\\bar x = \\dfrac{\\sum n_ix_i}{N}$ avec $N = 20$ : $\\bar x = \\dfrac{20+60+112+80}{20} = 13{,}6$.\n\n**Médiane :** les $10^{e}$ et $11^{e}$ valeurs sont toutes deux égales à $14$ (effectifs cumulés $2,7,15,20$) : médiane $14$.\n\n**Formule :** $V = \\dfrac{\\sum n_ix_i^{2}}{N}-\\bar x^{2} = \\dfrac{200+720+1568+1280}{20}-13{,}6^{2} = 188{,}4-184{,}96 = 3{,}44$ et $\\sigma = \\sqrt{3{,}44}\\approx1{,}85$.",
      3
     ],
     [
      "**Exercice 5 — Recette et bénéfice.** Une entreprise vend $q$ unités ; la recette est $R(q) = 60q-q^{2}$ et le coût $C(q) = 10q+100$ (en DT).\n1. Exprimer le bénéfice $B(q)$ et trouver la production qui le maximise.\n2. Déterminer l'intervalle de production entière rentable.\n3. Vérifier que $R'(q) = C'(q)$ en ce point.",
-     "**1.** $B(q) = R(q)-C(q) = -q^{2}+50q-100$. **Propriété :** sommet en $-\\dfrac{50}{-2} = 25$ ; $B(25) = -625+1250-100 = 525$ DT.\n\n**2.** $B(q) = 0\\iff q = 25\\pm\\sqrt{525}\\approx2{,}09$ ou $47{,}91$. Le trinôme est positif entre ses racines : productions entières rentables $3\\le q\\le47$.\n\n**3.** $R'(q) = 60-2q$ et $C'(q) = 10$ : $R'(25) = 10 = C'(25)$ ✓ (recette marginale égale au coût marginal).",
+     "![Bénéfice B(q) = −q² + 50q − 100 : maximum 525 DT pour q = 25](fig:plane?x=0:50&y=-150:600&fx=-x^2+50*x-100&pts=S:25:525&axes=q,DT)\n\n**1.** $B(q) = R(q)-C(q) = -q^{2}+50q-100$. **Propriété :** sommet en $-\\dfrac{50}{-2} = 25$ ; $B(25) = -625+1250-100 = 525$ DT.\n\n**2.** $B(q) = 0\\iff q = 25\\pm\\sqrt{525}\\approx2{,}09$ ou $47{,}91$. Le trinôme est positif entre ses racines : productions entières rentables $3\\le q\\le47$.\n\n**3.** $R'(q) = 60-2q$ et $C'(q) = 10$ : $R'(25) = 10 = C'(25)$ ✓ (recette marginale égale au coût marginal).",
      4
     ],
     [
@@ -2324,7 +2324,7 @@
     ],
     [
      "**Exercice 2 — Second degré.** Résoudre dans $\\mathbb{C}$ : $z^{2}-4z+13 = 0$.\n1. Calculer $\\Delta$ et donner les solutions $z_1$ et $z_2$.\n2. Vérifier la somme et le produit des racines.\n3. Placer les points $M_1(z_1)$ et $M_2(z_2)$ et calculer la distance $M_1M_2$.",
-     "**1.** $\\Delta = 16-52 = -36<0$. **Théorème :** $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a} = \\dfrac{4\\pm6i}{2}$, soit $z_1 = 2+3i$ et $z_2 = 2-3i$.\n\n**2.** Somme $z_1+z_2 = 4 = -\\dfrac ba$ ; produit $z_1z_2 = 4+9 = 13 = \\dfrac ca$ ✓.\n\n**3.** $M_1(2,3)$ et $M_2(2,-3)$ sont symétriques par rapport à l'axe des abscisses ; $M_1M_2 = \\lvert z_1-z_2\\rvert = \\lvert6i\\rvert = 6$.",
+     "![Les points M₁(2 + 3i) et M₂(2 − 3i), symétriques par rapport à l'axe des abscisses](fig:plane?eq=1&x=-1:5&y=-4:4&pts=M1:2:3,M2:2:-3&seg=M1-M2&dash=O-M1,O-M2&axes=Re,Im)\n\n**1.** $\\Delta = 16-52 = -36<0$. **Théorème :** $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a} = \\dfrac{4\\pm6i}{2}$, soit $z_1 = 2+3i$ et $z_2 = 2-3i$.\n\n**2.** Somme $z_1+z_2 = 4 = -\\dfrac ba$ ; produit $z_1z_2 = 4+9 = 13 = \\dfrac ca$ ✓.\n\n**3.** $M_1(2,3)$ et $M_2(2,-3)$ sont symétriques par rapport à l'axe des abscisses ; $M_1M_2 = \\lvert z_1-z_2\\rvert = \\lvert6i\\rvert = 6$.",
      5
     ],
     [
@@ -2334,7 +2334,7 @@
     ],
     [
      "**Exercice 4 — Étude de $f(x) = x^{3}-6x^{2}+9x$.**\n1. Factoriser $f(x)$ et résoudre $f(x) = 0$.\n2. Calculer $f'(x)$ et dresser le tableau de variation.\n3. Écrire l'équation de la tangente au point d'abscisse $0$.\n4. Combien de solutions l'équation $f(x) = 2$ admet-elle ?",
-     "**1.** $f(x) = x(x^{2}-6x+9) = x(x-3)^{2}$, donc $f(x) = 0\\iff x=0$ ou $x=3$ (racine double).\n\n**2.** **Théorème :** $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; maximum local $f(1) = 4$ et minimum local $f(3) = 0$.\n\n**3.** **Propriété (tangente) :** $f(0) = 0$ et $f'(0) = 9$ : $y = 9x$.\n\n**4.** $0<2<4$. Par le **théorème des valeurs intermédiaires** sur chacun des trois intervalles monotones : sur $]-\\infty,1]$, $f$ va de $-\\infty$ à $4$ (une solution) ; sur $[1,3]$, de $4$ à $0$ (une solution) ; sur $[3,+\\infty[$, de $0$ à $+\\infty$ (une solution). Il y a donc **trois** solutions.",
+     "![Courbe de f(x) = x(x − 3)² : tangente y = 9x en 0 et droite y = 2 (trois intersections)](fig:plane?x=-1:5&y=-2:6&fx=x*[x-3]^2&line=9:0,0:2&pts=A:1:4,B:3:0)\n\n**1.** $f(x) = x(x^{2}-6x+9) = x(x-3)^{2}$, donc $f(x) = 0\\iff x=0$ ou $x=3$ (racine double).\n\n**2.** **Théorème :** $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; maximum local $f(1) = 4$ et minimum local $f(3) = 0$.\n\n**3.** **Propriété (tangente) :** $f(0) = 0$ et $f'(0) = 9$ : $y = 9x$.\n\n**4.** $0<2<4$. Par le **théorème des valeurs intermédiaires** sur chacun des trois intervalles monotones : sur $]-\\infty,1]$, $f$ va de $-\\infty$ à $4$ (une solution) ; sur $[1,3]$, de $4$ à $0$ (une solution) ; sur $[3,+\\infty[$, de $0$ à $+\\infty$ (une solution). Il y a donc **trois** solutions.",
      5
     ]
    ]
@@ -2362,7 +2362,7 @@
     ],
     [
      "**Exercice 4 — Tangente.** Soit $f(x) = x^{2}-4x+3$ définie sur $\\mathbb{R}$. Étudier ses variations, trouver ses racines, puis écrire la tangente au point d'abscisse $0$.",
-     "**Propriété :** $f'(x) = 2x-4$, du signe de $x-2$ : $f$ décroît sur $]-\\infty,2]$ puis croît ; minimum $f(2) = -1$. Racines : $(x-1)(x-3) = 0$, soit $1$ et $3$.\n\n**Tangente en $0$ :** $f(0) = 3$ et $f'(0) = -4$ : $y = f'(0)(x-0)+f(0) = -4x+3$. Cette droite coupe l'axe des abscisses en $x = \\dfrac34$ et la parabole est située au-dessus d'elle (la fonction est convexe).",
+     "![Parabole de f(x) = x² − 4x + 3 : racines 1 et 3, sommet (2 ; −1), tangente en 0](fig:plane?x=-1:5&y=-3:8&f=quad:1:-4:3&line=-4:3&pts=A:1:0,B:3:0,S:2:-1,T:0:3)\n\n**Propriété :** $f'(x) = 2x-4$, du signe de $x-2$ : $f$ décroît sur $]-\\infty,2]$ puis croît ; minimum $f(2) = -1$. Racines : $(x-1)(x-3) = 0$, soit $1$ et $3$.\n\n**Tangente en $0$ :** $f(0) = 3$ et $f'(0) = -4$ : $y = f'(0)(x-0)+f(0) = -4x+3$. Cette droite coupe l'axe des abscisses en $x = \\dfrac34$ et la parabole est située au-dessus d'elle (la fonction est convexe).",
      3
     ],
     [
@@ -2685,7 +2685,7 @@
    [
     [
      "**Exercice 1 — Étude complète.** Soit $f(x) = 2x^{2}-4x-6$.\n1. Mettre $f$ sous forme canonique et en déduire le sommet.\n2. Résoudre $f(x) = 0$ et factoriser $f$.\n3. Dresser le tableau de signes de $f$.\n4. Résoudre $f(x)\\le10$.",
-     "**1.** **Forme canonique :** $f(x) = 2(x^{2}-2x)-6 = 2(x-1)^{2}-8$ : sommet $S(1,-8)$ (minimum car $a=2>0$).\n\n**2.** $f(x) = 0\\iff(x-1)^{2} = 4\\iff x = 3$ ou $x=-1$ ; $f(x) = 2(x+1)(x-3)$.\n\n**3.** **Théorème (signe) :** $f>0$ à l'extérieur des racines, $f<0$ entre elles : positive sur $]-\\infty,-1[\\cup]3,+\\infty[$, négative sur $]-1,3[$.\n\n**4.** $2x^{2}-4x-6\\le10\\iff x^{2}-2x-8\\le0\\iff(x+2)(x-4)\\le0\\iff x\\in[-2,4]$.",
+     "![Parabole de f : sommet (1 ; -8), racines -1 et 3](fig:plane?x=-3:5&y=-10:6&f=quad:2:-4:-6&pts=S:1:-8,A:-1:0,B:3:0)\n\n**1.** **Forme canonique :** $f(x) = 2(x^{2}-2x)-6 = 2(x-1)^{2}-8$ : sommet $S(1,-8)$ (minimum car $a=2>0$).\n\n**2.** $f(x) = 0\\iff(x-1)^{2} = 4\\iff x = 3$ ou $x=-1$ ; $f(x) = 2(x+1)(x-3)$.\n\n**3.** **Théorème (signe) :** $f>0$ à l'extérieur des racines, $f<0$ entre elles : positive sur $]-\\infty,-1[\\cup]3,+\\infty[$, négative sur $]-1,3[$.\n\n**4.** $2x^{2}-4x-6\\le10\\iff x^{2}-2x-8\\le0\\iff(x+2)(x-4)\\le0\\iff x\\in[-2,4]$.",
      5
     ],
     [
@@ -2700,7 +2700,7 @@
     ],
     [
      "**Exercice 4 — Un problème de clôture.** On dispose de $28$ m de grillage pour entourer un enclos rectangulaire.\n1. Quelles dimensions donnent une aire de $40\\ \\text{m}^{2}$ ?\n2. Montrer que l'aire s'écrit $A(x) = x(14-x)$ et déterminer sa valeur maximale.\n3. Peut-on obtenir une aire de $60\\ \\text{m}^{2}$ ?",
-     "**1.** Si $x$ est un côté, l'autre vaut $14-x$ et $x(14-x) = 40\\iff x^{2}-14x+40 = 0$, $\\Delta = 36$, $x = 10$ ou $4$ : un enclos $4\\ \\text{m}\\times10\\ \\text{m}$.\n\n**2.** $A(x) = -x^{2}+14x = -(x-7)^{2}+49$. **Propriété :** le maximum est au sommet $x=7$ (un carré de côté $7$) : $A_{max} = 49\\ \\text{m}^{2}$.\n\n**3.** Comme $60>49$, l'équation $x(14-x) = 60$ n'a pas de solution ($\\Delta = 196-240<0$) : **impossible**.",
+     "![A(x) = x(14 - x) : maximum 49 m² pour x = 7](fig:plane?x=0:14&y=-5:55&f=quad:-1:14:0&pts=S:7:49&line=0:40,0:60&axes=x,A)\n\n**1.** Si $x$ est un côté, l'autre vaut $14-x$ et $x(14-x) = 40\\iff x^{2}-14x+40 = 0$, $\\Delta = 36$, $x = 10$ ou $4$ : un enclos $4\\ \\text{m}\\times10\\ \\text{m}$.\n\n**2.** $A(x) = -x^{2}+14x = -(x-7)^{2}+49$. **Propriété :** le maximum est au sommet $x=7$ (un carré de côté $7$) : $A_{max} = 49\\ \\text{m}^{2}$.\n\n**3.** Comme $60>49$, l'équation $x(14-x) = 60$ n'a pas de solution ($\\Delta = 196-240<0$) : **impossible**.",
      5
     ]
    ]
@@ -2733,7 +2733,7 @@
     ],
     [
      "**Exercice 5 — Un projectile.** Une pierre est lancée verticalement ; sa hauteur (en m) à l'instant $t$ (en s) est $h(t) = -5t^{2}+20t+25$.\n1. Quelle est la hauteur de lancement ?\n2. Quand la pierre atteint-elle sa hauteur maximale ? Combien vaut-elle ?\n3. À quel instant touche-t-elle le sol ?",
-     "**1.** $h(0) = 25$ m.\n\n**2.** **Propriété :** sommet en $t = -\\dfrac{b}{2a} = \\dfrac{20}{10} = 2$ s ; $h(2) = -20+40+25 = 45$ m.\n\n**3.** $h(t) = 0\\iff-5t^{2}+20t+25 = 0\\iff t^{2}-4t-5 = 0$ ; $\\Delta = 36$, $t = 5$ ou $t=-1$. On rejette $t=-1<0$ : la pierre touche le sol à $t = 5$ s.",
+     "![Trajectoire h(t) : maximum 45 m à t = 2 s, sol atteint à t = 5 s](fig:plane?x=-1:6&y=-5:50&f=quad:-5:20:25&pts=S:2:45,L:5:0,D:0:25&axes=t en s,h en m)\n\n**1.** $h(0) = 25$ m.\n\n**2.** **Propriété :** sommet en $t = -\\dfrac{b}{2a} = \\dfrac{20}{10} = 2$ s ; $h(2) = -20+40+25 = 45$ m.\n\n**3.** $h(t) = 0\\iff-5t^{2}+20t+25 = 0\\iff t^{2}-4t-5 = 0$ ; $\\Delta = 36$, $t = 5$ ou $t=-1$. On rejette $t=-1<0$ : la pierre touche le sol à $t = 5$ s.",
      4
     ],
     [
@@ -2872,18 +2872,18 @@
      5
     ],
     [
-     "**Exercice 2 — Série statistique.** Les notes de $10$ élèves : $6,\\ 8,\\ 8,\\ 9,\\ 10,\\ 11,\\ 12,\\ 12,\\ 12,\\ 14$.\n1. Calculer la moyenne, la médiane et le mode.\n2. Calculer la variance et l'écart-type.\n3. On ajoute $2$ points à chaque note puis on multiplie par $1{,}5$ : que deviennent la moyenne et l'écart-type ?",
+     "**Exercice 2 — Série statistique.** Les notes de $10$ élèves : $6,\\ 8,\\ 8,\\ 9,\\ 10,\\ 11,\\ 12,\\ 12,\\ 12,\\ 14$.\n\n![Effectifs des notes des 10 élèves](fig:barchart?v=1,0,2,1,1,1,3,0,1&l=6,7,8,9,10,11,12,13,14)\n\n1. Calculer la moyenne, la médiane et le mode.\n2. Calculer la variance et l'écart-type.\n3. On ajoute $2$ points à chaque note puis on multiplie par $1{,}5$ : que deviennent la moyenne et l'écart-type ?",
      "**1.** Somme $= 102$ donc $\\bar x = 10{,}2$ ; **Définition :** médiane = demi-somme des 5e et 6e valeurs, $\\dfrac{10+11}2 = 10{,}5$ ; mode $12$.\n\n**2.** $\\sum x_i^{2} = 36+64+64+81+100+121+144+144+144+196 = 1094$ donc $V = 109{,}4-10{,}2^{2} = 109{,}4-104{,}04 = 5{,}36$ et $\\sigma\\approx2{,}32$.\n\n**3.** **Propriété :** $\\bar y = 1{,}5(\\bar x+2) = 18{,}3$ et $\\sigma_y = 1{,}5\\sigma\\approx3{,}47$ (le décalage ne modifie pas $\\sigma$).",
      5
     ],
     [
      "**Exercice 3 — Rentabilité d'un atelier.** Un artisan produit des pièces : coût total $C(x) = 12x+1800$ (en DT) pour $x$ pièces, vendues $20$ DT l'unité.\n1. Écrire la recette $R(x)$ et le bénéfice $B(x)$.\n2. Déterminer le seuil de rentabilité.\n3. Combien de pièces pour un bénéfice d'au moins $1\\,000$ DT ?",
-     "**1.** $R(x) = 20x$ et $B(x) = R(x)-C(x) = 8x-1800$.\n\n**2.** **Définition :** seuil de rentabilité $\\iff B(x) = 0\\iff x = 225$ pièces.\n\n**3.** $8x-1800\\ge1000\\iff8x\\ge2800\\iff x\\ge350$ : il faut vendre au moins $350$ pièces.\n\n*Contrôle :* pour $x=350$, $R = 7000$, $C = 4200+1800 = 6000$ et $B = 1000$ ✓. **Interprétation :** chaque pièce supplémentaire rapporte $8$ DT de marge, ce qui est le coefficient directeur de $B$.",
+     "![Seuil de rentabilité : la recette rejoint le coût à 225 pièces](fig:plane?x=0:400&y=0:6000&line=20:0,12:1800&pts=S:225:4500&axes=x,DT)\n\n**1.** $R(x) = 20x$ et $B(x) = R(x)-C(x) = 8x-1800$.\n\n**2.** **Définition :** seuil de rentabilité $\\iff B(x) = 0\\iff x = 225$ pièces.\n\n**3.** $8x-1800\\ge1000\\iff8x\\ge2800\\iff x\\ge350$ : il faut vendre au moins $350$ pièces.\n\n*Contrôle :* pour $x=350$, $R = 7000$, $C = 4200+1800 = 6000$ et $B = 1000$ ✓. **Interprétation :** chaque pièce supplémentaire rapporte $8$ DT de marge, ce qui est le coefficient directeur de $B$.",
      5
     ],
     [
      "**Exercice 4 — Deux tarifs.** Un club propose : formule A $= 15$ DT par mois et $3$ DT par séance ; formule B $= 40$ DT par mois, séances gratuites.\n1. Exprimer le coût mensuel $f_A(x)$ et $f_B(x)$ pour $x$ séances.\n2. À partir de combien de séances la formule B est-elle plus avantageuse ?\n3. Un adhérent fait $10$ séances par mois : quelle économie annuelle en choisissant la bonne formule ?",
-     "**1.** $f_A(x) = 3x+15$ et $f_B(x) = 40$.\n\n**2.** **Propriété :** deux droites se coupent là où $3x+15 = 40$, soit $x = \\dfrac{25}3\\approx8{,}33$ ; la formule B est plus avantageuse dès $9$ séances.\n\n**3.** Pour $x=10$ : A coûte $45$ DT, B coûte $40$ DT, d'où $5$ DT d'économie par mois, soit $60$ DT par an.",
+     "![Les deux formules coûtent autant pour environ 8,33 séances](fig:plane?x=0:15&y=0:50&line=3:15,0:40&pts=S:8.33:40&axes=x,DT)\n\n**1.** $f_A(x) = 3x+15$ et $f_B(x) = 40$.\n\n**2.** **Propriété :** deux droites se coupent là où $3x+15 = 40$, soit $x = \\dfrac{25}3\\approx8{,}33$ ; la formule B est plus avantageuse dès $9$ séances.\n\n**3.** Pour $x=10$ : A coûte $45$ DT, B coûte $40$ DT, d'où $5$ DT d'économie par mois, soit $60$ DT par an.",
      5
     ]
    ]
@@ -2910,13 +2910,13 @@
      3
     ],
     [
-     "**Exercice 4 — Série.** Dans une classe, les effectifs des tailles $[150;160[$, $[160;170[$, $[170;180[$ sont $6,\\ 14,\\ 10$. Calculer la taille moyenne en utilisant les centres, et déterminer la classe médiane.",
+     "**Exercice 4 — Série.** Dans une classe, les effectifs des tailles $[150;160[$, $[160;170[$, $[170;180[$ sont $6,\\ 14,\\ 10$. Calculer la taille moyenne en utilisant les centres, et déterminer la classe médiane.\n\n![Taille de 30 élèves par classes (histogramme)](fig:histogram?e=150,160,170,180&v=6,14,10&u=cm)",
      "**Définition :** on remplace chaque classe par son centre : $155,165,175$. Moyenne $=\\dfrac{6\\times155+14\\times165+10\\times175}{30} = \\dfrac{930+2310+1750}{30} = \\dfrac{4990}{30}\\approx166{,}3$ cm.\n\nL'effectif total est $30$ ; la médiane est entre les 15e et 16e valeurs, situées dans la classe cumulée $6+14 = 20\\ge15$ : classe médiane $[160;170[$.",
      3
     ],
     [
      "**Exercice 5 — Droite d'ajustement.** Les ventes (en centaines) pendant $4$ mois sont $x=1,2,3,4$ : $y = 10,\\ 13,\\ 15,\\ 18$. Déterminer la droite passant par $A(1,10)$ et $D(4,18)$, tracer l'idée du modèle et prévoir les ventes au mois $6$.",
-     "**Formule :** $a = \\dfrac{18-10}{4-1} = \\dfrac83$ ; $b = 10-\\dfrac83 = \\dfrac{22}{3}$, donc $y = \\dfrac83x+\\dfrac{22}3$.\n\nPour $x = 6$ : $y = 16+\\dfrac{22}{3}\\approx23{,}3$ soit environ $2\\,333$ ventes. **Propriété :** une extrapolation reste une estimation, d'autant moins fiable qu'on s'éloigne des données.",
+     "![Nuage de points et droite d'ajustement passant par A et D](fig:plane?x=0:7&y=0:25&line=2.66667:7.33333&pts=A:1:10,B:2:13,C:3:15,D:4:18&axes=mois,ventes)\n\n**Formule :** $a = \\dfrac{18-10}{4-1} = \\dfrac83$ ; $b = 10-\\dfrac83 = \\dfrac{22}{3}$, donc $y = \\dfrac83x+\\dfrac{22}3$.\n\nPour $x = 6$ : $y = 16+\\dfrac{22}{3}\\approx23{,}3$ soit environ $2\\,333$ ventes. **Propriété :** une extrapolation reste une estimation, d'autant moins fiable qu'on s'éloigne des données.",
      4
     ],
     [
@@ -3066,7 +3066,7 @@
     ],
     [
      "**Exercice 4 — Deux offres.** Hébergeur A : $10$ DT fixes + $0{,}8$ DT par Go ; hébergeur B : $25$ DT fixes + $0{,}2$ DT par Go.\n1. Exprimer les coûts $f_A(x)$ et $f_B(x)$.\n2. À partir de quelle capacité B est-il moins cher ?\n3. Pour $100$ Go, quelle économie réalise-t-on avec le bon choix ?",
-     "**1.** $f_A(x) = 0{,}8x+10$ et $f_B(x) = 0{,}2x+25$.\n\n**2.** **Propriété :** les droites se croisent quand $0{,}8x+10 = 0{,}2x+25\\iff0{,}6x = 15\\iff x = 25$ ; B devient moins cher au-delà de $25$ Go.\n\n**3.** Pour $100$ Go : A $= 90$ DT, B $= 45$ DT : économie de $45$ DT.\n\n*Interprétation :* A est avantageux pour un petit besoin (coût fixe faible), B pour un grand besoin (coût au Go faible) : le **point de croisement** $x=25$ Go sépare les deux régimes.",
+     "![Les deux offres se croisent à 25 Go (30 DT)](fig:plane?x=0:50&y=0:70&line=0.8:10,0.2:25&pts=P:25:30&axes=Go,DT)\n\n**1.** $f_A(x) = 0{,}8x+10$ et $f_B(x) = 0{,}2x+25$.\n\n**2.** **Propriété :** les droites se croisent quand $0{,}8x+10 = 0{,}2x+25\\iff0{,}6x = 15\\iff x = 25$ ; B devient moins cher au-delà de $25$ Go.\n\n**3.** Pour $100$ Go : A $= 90$ DT, B $= 45$ DT : économie de $45$ DT.\n\n*Interprétation :* A est avantageux pour un petit besoin (coût fixe faible), B pour un grand besoin (coût au Go faible) : le **point de croisement** $x=25$ Go sépare les deux régimes.",
      5
     ]
    ]
@@ -3248,7 +3248,7 @@
     ],
     [
      "**Exercice 4 — Distance et vitesse.** Un cycliste part de A vers B à $20$ km/h. Une heure plus tard, une moto part de A à $50$ km/h.\n1. Au bout de combien de temps la moto rattrape-t-elle le cycliste ?\n2. À quelle distance de A ?\n3. B est à $60$ km : qui arrive le premier et avec quelle avance ?",
-     "**Formule :** $d = v\\,t$. Soit $t$ le temps de la moto : $50t = 20(t+1)$, donc $30t = 20$ et $t = \\dfrac23$ h $= 40$ min.\n\n2. $d = 50\\times\\dfrac23\\approx33{,}3$ km.\n3. La moto met $\\dfrac{60}{50} = 1{,}2$ h et arrive à l'instant $1+1{,}2 = 2{,}2$ h ; le cycliste met $\\dfrac{60}{20} = 3$ h : la moto arrive la première avec $0{,}8$ h $=48$ min d'avance.",
+     "![Graphique distance-temps : le point d'intersection donne l'instant et le lieu du rattrapage](fig:plane?x=0:3.5&y=0:70&line=20:0,50:-50&pts=R:1.67:33.3,T:1.67:0,D:0:33.3&dash=R-T,R-D&lbl=2.6:55:moto;2.8:35:cycliste&axes=t en h,d en km)\n\n**Formule :** $d = v\\,t$. Soit $t$ le temps de la moto : $50t = 20(t+1)$, donc $30t = 20$ et $t = \\dfrac23$ h $= 40$ min.\n\n2. $d = 50\\times\\dfrac23\\approx33{,}3$ km.\n3. La moto met $\\dfrac{60}{50} = 1{,}2$ h et arrive à l'instant $1+1{,}2 = 2{,}2$ h ; le cycliste met $\\dfrac{60}{20} = 3$ h : la moto arrive la première avec $0{,}8$ h $=48$ min d'avance.",
      5
     ]
    ]
@@ -3281,7 +3281,7 @@
     ],
     [
      "**Exercice 5 — Système.** Résoudre le système $\\begin{cases}2x+3y = 12\\\\ x-y = 1\\end{cases}$ par la méthode de substitution, vérifier la solution dans les deux équations, puis l'interpréter graphiquement.",
-     "**Propriété :** de $x = y+1$, on substitue : $2(y+1)+3y = 12$ donc $5y = 10$, $y = 2$ et $x = 3$.\n\n*Interprétation :* les droites $2x+3y=12$ et $x-y=1$ se coupent au point unique $(3,2)$ ; *vérification :* $6+6=12$ ✓ et $3-2=1$ ✓.\n\n**Remarque :** par combinaison, $2(x-y)=2$ puis $5y=10$ redonne le même résultat ; un système de deux droites non parallèles admet toujours une unique solution.",
+     "![Les deux droites se coupent au point (3 ; 2) : solution unique du système](fig:plane?x=-1:7&y=-1:6&line=-0.66667:4,1:-1&pts=S:3:2&axes=x,y)\n\n**Propriété :** de $x = y+1$, on substitue : $2(y+1)+3y = 12$ donc $5y = 10$, $y = 2$ et $x = 3$.\n\n*Interprétation :* les droites $2x+3y=12$ et $x-y=1$ se coupent au point unique $(3,2)$ ; *vérification :* $6+6=12$ ✓ et $3-2=1$ ✓.\n\n**Remarque :** par combinaison, $2(x-y)=2$ puis $5y=10$ redonne le même résultat ; un système de deux droites non parallèles admet toujours une unique solution.",
      4
     ],
     [
@@ -3415,22 +3415,22 @@
    [
     [
      "**Exercice 1 — Variations par définition.** Soit $f(x) = x^{2}-4x+1$ sur $\\mathbb{R}$.\n1. Montrer que $f(x)-f(2) = (x-2)^{2}$.\n2. En déduire le minimum de $f$ et son sens de variation.\n3. Étudier de même $g(x) = \\dfrac{1}{x}$ sur $]0,+\\infty[$ : comparer $g(a)$ et $g(b)$ pour $0<a<b$.",
-     "**Propriété :** $f(2) = 4-8+1 = -3$ et $f(x)+3 = x^{2}-4x+4 = (x-2)^{2}$ ; donc $f(x)-f(2)\\ge0$.\n\n**Définition :** $f(x)\\ge f(2) = -3$ : minimum $-3$ atteint en $x=2$ ; $f$ décroît sur $]-\\infty,2]$ et croît sur $[2,+\\infty[$.\n\n3. $g(a)-g(b) = \\dfrac{b-a}{ab}>0$ car $b>a>0$ : $g$ est strictement décroissante sur $]0,+\\infty[$.",
+     "![Courbe de f : parabole de sommet S(2 ; -3), minimum de f](fig:plane?x=-1:5&y=-4:6&f=quad:1:-4:1&pts=S:2:-3)\n\n**Propriété :** $f(2) = 4-8+1 = -3$ et $f(x)+3 = x^{2}-4x+4 = (x-2)^{2}$ ; donc $f(x)-f(2)\\ge0$.\n\n**Définition :** $f(x)\\ge f(2) = -3$ : minimum $-3$ atteint en $x=2$ ; $f$ décroît sur $]-\\infty,2]$ et croît sur $[2,+\\infty[$.\n\n3. $g(a)-g(b) = \\dfrac{b-a}{ab}>0$ car $b>a>0$ : $g$ est strictement décroissante sur $]0,+\\infty[$.",
      5
     ],
     [
-     "**Exercice 2 — Repère.** $A(-1,2)$, $B(3,4)$, $C(5,0)$. 1. Calculer $AB$, $BC$, $AC$ ; que peut-on dire de $ABC$ ?\n2. Déterminer $D$ pour que $ABCD$ soit un parallélogramme. 3. Calculer l'aire de $ABC$.",
-     "**Formule :** $AB^{2} = 16+4 = 20$, $BC^{2} = 4+16 = 20$, $AC^{2} = 36+4 = 40$ : $AB = BC$ et $AB^{2}+BC^{2} = AC^{2}$.\n\n**Théorème (réciproque de Pythagore) :** $ABC$ est rectangle isocèle en $B$.\n\n**Propriété :** $\\overrightarrow{AB} = \\overrightarrow{DC}$ donne $D = A+C-B = (1,-2)$. Aire $=\\dfrac{AB\\times BC}2 = \\dfrac{20}2 = 10$.",
+     "**Exercice 2 — Repère.** $A(-1,2)$, $B(3,4)$, $C(5,0)$. 1. Calculer $AB$, $BC$, $AC$ ; que peut-on dire de $ABC$ ?\n\n![Les points A, B et C dans le repère](fig:plane?eq=1&x=-2:6&y=-3:6&pts=A:-1:2,B:3:4,C:5:0&seg=A-B,B-C,A-C)\n\n2. Déterminer $D$ pour que $ABCD$ soit un parallélogramme. 3. Calculer l'aire de $ABC$.",
+     "![ABC est rectangle isocèle en B ; D = (1 ; -2) complète le parallélogramme ABCD](fig:plane?eq=1&x=-2:6&y=-3:6&pts=A:-1:2,B:3:4,C:5:0,D:1:-2&poly=A-B-C-D)\n\n**Formule :** $AB^{2} = 16+4 = 20$, $BC^{2} = 4+16 = 20$, $AC^{2} = 36+4 = 40$ : $AB = BC$ et $AB^{2}+BC^{2} = AC^{2}$.\n\n**Théorème (réciproque de Pythagore) :** $ABC$ est rectangle isocèle en $B$.\n\n**Propriété :** $\\overrightarrow{AB} = \\overrightarrow{DC}$ donne $D = A+C-B = (1,-2)$. Aire $=\\dfrac{AB\\times BC}2 = \\dfrac{20}2 = 10$.",
      5
     ],
     [
-     "**Exercice 3 — Thalès et hauteur.** Un arbre projette une ombre de $12$ m au moment où un piquet de $1{,}5$ m a une ombre de $2$ m. Calculer la hauteur de l'arbre. Justifier le parallélisme des rayons du soleil et le calcul par le théorème utilisé.",
-     "**Théorème de Thalès :** les rayons du soleil sont parallèles, donc les triangles sont semblables : $\\dfrac{h}{12} = \\dfrac{1{,}5}{2}$.\n\nAlors $h = 12\\times0{,}75 = 9$ m. *Contrôle :* le rapport hauteur/ombre est $0{,}75$ dans les deux cas ✓. *Remarque :* la hauteur est proportionnelle à l'ombre à un instant donné, ce qui est exactement le résultat du théorème.",
+     "**Exercice 3 — Thalès et hauteur.** Un arbre projette une ombre de $12$ m au moment où un piquet de $1{,}5$ m a une ombre de $2$ m. Calculer la hauteur de l'arbre. Justifier le parallélisme des rayons du soleil et le calcul par le théorème utilisé.\n\n![Un arbre et un piquet à la même heure : les rayons du soleil sont parallèles](fig:shadow?h1=h&s1=12 m&h2=1,5 m&s2=2 m&t1=arbre&t2=piquet)",
+     "![Les triangles formés avec les ombres sont semblables : h = 9 m](fig:shadow?h1=9 m&s1=12 m&h2=1,5 m&s2=2 m&t1=arbre&t2=piquet)\n\n**Théorème de Thalès :** les rayons du soleil sont parallèles, donc les triangles sont semblables : $\\dfrac{h}{12} = \\dfrac{1{,}5}{2}$.\n\nAlors $h = 12\\times0{,}75 = 9$ m. *Contrôle :* le rapport hauteur/ombre est $0{,}75$ dans les deux cas ✓. *Remarque :* la hauteur est proportionnelle à l'ombre à un instant donné, ce qui est exactement le résultat du théorème.",
      5
     ],
     [
-     "**Exercice 4 — Trigonométrie.** Dans un triangle $ABC$ rectangle en $A$, $BC = 10$ et $\\widehat B = 30^\\circ$. Calculer $AB$ et $AC$, puis l'aire, puis vérifier par Pythagore.",
-     "**Définition :** $\\cos30^\\circ = \\dfrac{AB}{10}$ donc $AB = 10\\times\\dfrac{\\sqrt3}{2} = 5\\sqrt3$ ; $\\sin30^\\circ = \\dfrac{AC}{10}$ donc $AC = 5$.\n\nAire $=\\dfrac{5\\sqrt3\\times5}{2} = \\dfrac{25\\sqrt3}2\\approx21{,}7$. **Pythagore :** $75+25 = 100 = BC^{2}$ ✓.\n\n*Contrôle d'angle :* $\\tan30^\\circ = \\dfrac{AC}{AB} = \\dfrac{5}{5\\sqrt3} = \\dfrac1{\\sqrt3}\\approx0{,}577$ ✓.",
+     "**Exercice 4 — Trigonométrie.** Dans un triangle $ABC$ rectangle en $A$, $BC = 10$ et $\\widehat B = 30^\\circ$. Calculer $AB$ et $AC$, puis l'aire, puis vérifier par Pythagore.\n\n![Triangle ABC rectangle en A avec BC = 10 et B = 30°](fig:trig?p=B,A,C&angle=30°&hyp=10&opp=?&adj=?)",
+     "![AB = 5√3 ≈ 8,66 et AC = 5](fig:trig?p=B,A,C&angle=30°&hyp=10&opp=5&adj=5√3)\n\n**Définition :** $\\cos30^\\circ = \\dfrac{AB}{10}$ donc $AB = 10\\times\\dfrac{\\sqrt3}{2} = 5\\sqrt3$ ; $\\sin30^\\circ = \\dfrac{AC}{10}$ donc $AC = 5$.\n\nAire $=\\dfrac{5\\sqrt3\\times5}{2} = \\dfrac{25\\sqrt3}2\\approx21{,}7$. **Pythagore :** $75+25 = 100 = BC^{2}$ ✓.\n\n*Contrôle d'angle :* $\\tan30^\\circ = \\dfrac{AC}{AB} = \\dfrac{5}{5\\sqrt3} = \\dfrac1{\\sqrt3}\\approx0{,}577$ ✓.",
      5
     ]
    ]
@@ -3448,27 +3448,27 @@
     ],
     [
      "**Exercice 2 — Droite.** Déterminer l'équation réduite de la droite $(AB)$ pour $A(1,5)$ et $B(4,-1)$ en calculant le coefficient directeur, puis vérifier de deux façons si le point $C(2,3)$ lui appartient.",
-     "**Formule :** $a = \\dfrac{-1-5}{4-1} = -2$, $b = 5+2 = 7$ : $y = -2x+7$.\n\nPour $C$ : $-2\\times2+7 = 3$ donc $C\\in(AB)$ ; **Propriété :** trois points alignés ont des vecteurs $\\overrightarrow{AB}(3,-6)$ et $\\overrightarrow{AC}(1,-2)$ colinéaires : $3\\times(-2)-(-6)\\times1 = 0$ ✓. Le coefficient directeur négatif $-2$ indique que la droite descend de $2$ unités quand $x$ augmente de $1$.",
+     "![La droite (AB) : y = -2x + 7 passe par C(2 ; 3)](fig:plane?eq=1&x=-1:6&y=-2:9&line=-2:7&pts=A:1:5,B:4:-1,C:2:3)\n\n**Formule :** $a = \\dfrac{-1-5}{4-1} = -2$, $b = 5+2 = 7$ : $y = -2x+7$.\n\nPour $C$ : $-2\\times2+7 = 3$ donc $C\\in(AB)$ ; **Propriété :** trois points alignés ont des vecteurs $\\overrightarrow{AB}(3,-6)$ et $\\overrightarrow{AC}(1,-2)$ colinéaires : $3\\times(-2)-(-6)\\times1 = 0$ ✓. Le coefficient directeur négatif $-2$ indique que la droite descend de $2$ unités quand $x$ augmente de $1$.",
      3
     ],
     [
-     "**Exercice 3 — Pythagore.** Un triangle $ABC$ a pour côtés $AB = 7$, $AC = 24$, $BC = 25$. Montrer qu'il est rectangle en précisant le sommet de l'angle droit, calculer son aire de deux façons et en déduire la hauteur issue de $A$.",
-     "**Théorème (réciproque de Pythagore) :** $49+576 = 625 = 25^{2}$ : rectangle en $A$.\n\nAire $=\\dfrac{7\\times24}{2} = 84$ ; la hauteur issue de $A$ vérifie $\\dfrac{25\\times h}{2} = 84$, donc $h = \\dfrac{168}{25} = 6{,}72$.\n\n**Remarque :** l'aire se calcule avec les deux côtés de l'angle droit ($\\tfrac12\\times7\\times24$) ou avec l'hypoténuse et sa hauteur ($\\tfrac12\\times25\\times h$) : l'égalité des deux donne $h$.",
+     "**Exercice 3 — Pythagore.** Un triangle $ABC$ a pour côtés $AB = 7$, $AC = 24$, $BC = 25$. Montrer qu'il est rectangle en précisant le sommet de l'angle droit, calculer son aire de deux façons et en déduire la hauteur issue de $A$.\n\n![Triangle ABC de côtés 7, 24 et 25](fig:right-triangle?p=A,B,C&ab=7&ac=24&bc=25)",
+     "![Triangle rectangle en A : 7² + 24² = 25² (schéma non à l'échelle)](fig:pythagoras?p=C,B,A&sa=49&sb=576&sc=625)\n\n**Théorème (réciproque de Pythagore) :** $49+576 = 625 = 25^{2}$ : rectangle en $A$.\n\nAire $=\\dfrac{7\\times24}{2} = 84$ ; la hauteur issue de $A$ vérifie $\\dfrac{25\\times h}{2} = 84$, donc $h = \\dfrac{168}{25} = 6{,}72$.\n\n**Remarque :** l'aire se calcule avec les deux côtés de l'angle droit ($\\tfrac12\\times7\\times24$) ou avec l'hypoténuse et sa hauteur ($\\tfrac12\\times25\\times h$) : l'égalité des deux donne $h$.",
      3
     ],
     [
-     "**Exercice 4 — Thalès.** Dans $ABC$, $M\\in[AB]$, $N\\in[AC]$ avec $AM = 3$, $AB = 7$, $AN = 4{,}5$, $AC = 10{,}5$. Montrer que $(MN)\\parallel(BC)$ puis calculer $MN$ sachant que $BC = 14$.",
+     "**Exercice 4 — Thalès.** Dans $ABC$, $M\\in[AB]$, $N\\in[AC]$ avec $AM = 3$, $AB = 7$, $AN = 4{,}5$, $AC = 10{,}5$. Montrer que $(MN)\\parallel(BC)$ puis calculer $MN$ sachant que $BC = 14$.\n\n![Configuration de Thalès : M sur (AB), N sur (AC), AM = 3, AB = 7](fig:thales?p=A,B,C,M,N&am=3&mb=4&an=4,5&nc=6&bc=14&mn=?&t=0.43)",
      "**Théorème (réciproque de Thalès) :** $\\dfrac{AM}{AB} = \\dfrac37$ et $\\dfrac{AN}{AC} = \\dfrac{4{,}5}{10{,}5} = \\dfrac37$ : les rapports sont égaux et les points sont alignés dans le même ordre, donc $(MN)\\parallel(BC)$.\n\nAlors $MN = BC\\times\\dfrac37 = 14\\times\\dfrac37 = 6$ (Thalès direct). *Contrôle :* $\\dfrac{MN}{BC} = \\dfrac6{14} = \\dfrac37$ ✓ ; le coefficient de réduction de $ABC$ vers $AMN$ est $\\dfrac37$.",
      3
     ],
     [
      "**Exercice 5 — Variations.** Étudier le sens de variation de $f(x) = -x^{2}+6x$ sur $\\mathbb{R}$ en vérifiant d'abord que $f(x) = 9-(x-3)^{2}$, déterminer son maximum, puis résoudre l'inéquation $f(x)\\ge5$.",
-     "**Propriété :** $f(x) = 9-(x-3)^{2}\\le9$ avec égalité en $x=3$ : maximum $9$ ; $f$ croît sur $]-\\infty,3]$ et décroît sur $[3,+\\infty[$.\n\n$f(x)\\ge5\\iff(x-3)^{2}\\le4\\iff1\\le x\\le5$ : $S = [1,5]$. *Contrôle :* $f(1) = 5$ et $f(5) = 5$ ✓. **Vérification de la forme :** $9-(x-3)^{2} = 9-x^{2}+6x-9 = -x^{2}+6x$ ✓. La courbe est une parabole tournée vers le bas de sommet $(3,9)$.",
+     "![Parabole de sommet (3 ; 9) : f(x) ≥ 5 sur 1 ; 5](fig:plane?x=-1:7&y=-2:10&f=quad:-1:6:0&line=0:5&pts=S:3:9,P:1:5,Q:5:5)\n\n**Propriété :** $f(x) = 9-(x-3)^{2}\\le9$ avec égalité en $x=3$ : maximum $9$ ; $f$ croît sur $]-\\infty,3]$ et décroît sur $[3,+\\infty[$.\n\n$f(x)\\ge5\\iff(x-3)^{2}\\le4\\iff1\\le x\\le5$ : $S = [1,5]$. *Contrôle :* $f(1) = 5$ et $f(5) = 5$ ✓. **Vérification de la forme :** $9-(x-3)^{2} = 9-x^{2}+6x-9 = -x^{2}+6x$ ✓. La courbe est une parabole tournée vers le bas de sommet $(3,9)$.",
      4
     ],
     [
      "**Exercice 6 — Vecteurs.** Soit $A(0,1)$, $B(4,3)$, $C(6,7)$. Calculer $\\overrightarrow{AB}$, $\\overrightarrow{AC}$, montrer que $A,B,C$ ne sont pas alignés, et déterminer le milieu $I$ de $[BC]$ puis $D$ tel que $ABDC$ soit un parallélogramme.",
-     "**Formule :** $\\overrightarrow{AB}(4,2)$ et $\\overrightarrow{AC}(6,6)$ ; $4\\times6-2\\times6 = 12\\neq0$ donc non colinéaires : $A,B,C$ ne sont pas alignés.\n\nMilieu de $[BC]$ : $I(5,5)$. **Propriété :** les diagonales d'un parallélogramme ont même milieu ; pour $ABDC$ ce sont $[AD]$ et $[BC]$, donc $D = 2I-A = (10,9)$.",
+     "![Les points A, B, C, le milieu I de (BC) et le point D du parallélogramme ABDC](fig:plane?eq=1&x=-1:11&y=-1:10&pts=A:0:1,B:4:3,C:6:7,I:5:5,D:10:9&poly=A-B-D-C&dash=B-C,A-D&vec=A>B,A>C)\n\n**Formule :** $\\overrightarrow{AB}(4,2)$ et $\\overrightarrow{AC}(6,6)$ ; $4\\times6-2\\times6 = 12\\neq0$ donc non colinéaires : $A,B,C$ ne sont pas alignés.\n\nMilieu de $[BC]$ : $I(5,5)$. **Propriété :** les diagonales d'un parallélogramme ont même milieu ; pour $ABDC$ ce sont $[AD]$ et $[BC]$, donc $D = 2I-A = (10,9)$.",
      4
     ]
    ]
@@ -3596,8 +3596,8 @@
    [],
    [
     [
-     "**Exercice 1 — Série par classes.** Les salaires (en DT) de $50$ employés : $[400;600[$ : $10$ ; $[600;800[$ : $20$ ; $[800;1000[$ : $15$ ; $[1000;1400[$ : $5$.\n1. Calculer le salaire moyen. 2. Déterminer la classe médiane. 3. Si chaque salaire augmente de $10\\,\\%$ puis de $20$ DT, quelle nouvelle moyenne ?",
-     "**Définition :** centres $500,700,900,1200$ : $\\bar x = \\dfrac{5000+14000+13500+6000}{50} = \\dfrac{38500}{50} = 770$ DT.\n\nLa médiane est entre les 25e et 26e valeurs : effectifs cumulés $10$, $30$ : classe médiane $[600;800[$.\n\n**Propriété :** la moyenne suit la même transformation affine : $\\bar y = 1{,}1\\times770+20 = 867$ DT.",
+     "**Exercice 1 — Série par classes.** Les salaires (en DT) de $50$ employés : $[400;600[$ : $10$ ; $[600;800[$ : $20$ ; $[800;1000[$ : $15$ ; $[1000;1200[$ : $5$.\n\n![Répartition des salaires par classes (histogramme)](fig:histogram?e=400,600,800,1000,1200&v=10,20,15,5&u=DT)\n\n1. Calculer le salaire moyen. 2. Déterminer la classe médiane. 3. Si chaque salaire augmente de $10\\,\\%$ puis de $20$ DT, quelle nouvelle moyenne ?",
+     "![Le salaire moyen est de 760 DT](fig:histogram?e=400,600,800,1000,1200&v=10,20,15,5&mean=760&u=DT)\n\n**Définition :** centres $500,700,900,1100$ : $\\bar x = \\dfrac{5000+14000+13500+5500}{50} = \\dfrac{38000}{50} = 760$ DT.\n\nLa médiane est entre les 25e et 26e valeurs : effectifs cumulés $10$, $30$ : classe médiane $[600;800[$.\n\n**Propriété :** la moyenne suit la même transformation affine : $\\bar y = 1{,}1\\times760+20 = 856$ DT.",
      5
     ],
     [
@@ -3611,8 +3611,8 @@
      5
     ],
     [
-     "**Exercice 4 — Tirages avec arbre.** Une urne contient $4$ boules rouges et $6$ noires. On tire deux boules **sans remise**. Calculer $P(\\text{deux rouges})$, $P(\\text{deux de même couleur})$, $P(\\text{au moins une rouge})$.",
-     "**Propriété (arbre pondéré) :** $P(RR) = \\dfrac4{10}\\times\\dfrac39 = \\dfrac{2}{15}$ ; $P(NN) = \\dfrac6{10}\\times\\dfrac59 = \\dfrac13$.\n\nMême couleur : $\\dfrac2{15}+\\dfrac13 = \\dfrac{7}{15}$. Au moins une rouge $=1-P(NN) = 1-\\dfrac13 = \\dfrac23$ (événement contraire de « deux noires »).\n\n*Vérification :* $P(RN)+P(NR) = 2\\times\\dfrac4{10}\\times\\dfrac69 = \\dfrac{8}{15}$ ; $\\dfrac{8}{15}+\\dfrac2{15} = \\dfrac{10}{15} = \\dfrac23$ ✓.",
+     "**Exercice 4 — Tirages avec arbre.** Une urne contient $4$ boules rouges et $6$ noires. On tire deux boules **sans remise**. Calculer $P(\\text{deux rouges})$, $P(\\text{deux de même couleur})$, $P(\\text{au moins une rouge})$.\n\n![Composition de l'urne : 4 boules rouges et 6 noires](fig:pie?v=4,6&l=Rouges : 4,Noires : 6&col=red,gray)",
+     "![Arbre pondéré : tirage de deux boules sans remise](fig:tree?a=R:4/10,N:6/10&b=R:3/9,N:6/9|R:4/9,N:5/9&res=2/15,4/15,4/15,1/3)\n\n**Propriété (arbre pondéré) :** $P(RR) = \\dfrac4{10}\\times\\dfrac39 = \\dfrac{2}{15}$ ; $P(NN) = \\dfrac6{10}\\times\\dfrac59 = \\dfrac13$.\n\nMême couleur : $\\dfrac2{15}+\\dfrac13 = \\dfrac{7}{15}$. Au moins une rouge $=1-P(NN) = 1-\\dfrac13 = \\dfrac23$ (événement contraire de « deux noires »).\n\n*Vérification :* $P(RN)+P(NR) = 2\\times\\dfrac4{10}\\times\\dfrac69 = \\dfrac{8}{15}$ ; $\\dfrac{8}{15}+\\dfrac2{15} = \\dfrac{10}{15} = \\dfrac23$ ✓.",
      5
     ]
    ]
@@ -3625,17 +3625,17 @@
    [
     [
      "**Exercice 1 — Moyenne et médiane.** Les notes : $8,\\ 9,\\ 11,\\ 12,\\ 12,\\ 14,\\ 15,\\ 19$. Calculer moyenne, médiane, étendue et interpréter l'écart entre moyenne et médiane.",
-     "**Définition :** somme $=100$, moyenne $12{,}5$ ; médiane $=\\dfrac{12+12}{2} = 12$ ; étendue $=19-8 = 11$.\n\nLa moyenne est légèrement supérieure à la médiane à cause des notes élevées ($19$) : la série est un peu étirée vers le haut.\n\n*Contrôle :* $8+9+11+12+12+14+15+19 = 100$ ✓ ; la médiane est la moyenne des 4e et 5e valeurs ($N = 8$ est pair). **Propriété :** la médiane est insensible à la valeur extrême $19$, la moyenne non.",
+     "![Boîte à moustaches des huit notes : Q₁ = 10, médiane = 12, Q₃ = 14,5](fig:boxplot?v=8,10,12,14.5,19)\n\n**Définition :** somme $=100$, moyenne $12{,}5$ ; médiane $=\\dfrac{12+12}{2} = 12$ ; étendue $=19-8 = 11$.\n\nLa moyenne est légèrement supérieure à la médiane à cause des notes élevées ($19$) : la série est un peu étirée vers le haut.\n\n*Contrôle :* $8+9+11+12+12+14+15+19 = 100$ ✓ ; la médiane est la moyenne des 4e et 5e valeurs ($N = 8$ est pair). **Propriété :** la médiane est insensible à la valeur extrême $19$, la moyenne non.",
      3
     ],
     [
      "**Exercice 2 — Fréquences.** Dans une classe de $25$ élèves, $40\\,\\%$ pratiquent le football. Combien d'élèves ? Si $6$ en plus s'y mettent, quel est le nouveau pourcentage ?",
-     "**Définition :** $0{,}4\\times25 = 10$ élèves. Après $+6$ : $\\dfrac{16}{25} = 0{,}64$, soit $64\\,\\%$.\n\n**Propriété :** le pourcentage a augmenté de $24$ points, soit une hausse relative de $60\\,\\%$ de l'effectif ($\\dfrac{16-10}{10}$).\n\n**Piège :** ne pas confondre « points de pourcentage » et « pourcentage d'augmentation » : passer de $40\\,\\%$ à $64\\,\\%$ est une hausse de $24$ points, mais de $60\\,\\%$ en valeur relative.",
+     "![40 % des élèves jouent au football](fig:pie?v=40,60&l=Football,Autres)\n\n**Définition :** $0{,}4\\times25 = 10$ élèves. Après $+6$ : $\\dfrac{16}{25} = 0{,}64$, soit $64\\,\\%$.\n\n**Propriété :** le pourcentage a augmenté de $24$ points, soit une hausse relative de $60\\,\\%$ de l'effectif ($\\dfrac{16-10}{10}$).\n\n**Piège :** ne pas confondre « points de pourcentage » et « pourcentage d'augmentation » : passer de $40\\,\\%$ à $64\\,\\%$ est une hausse de $24$ points, mais de $60\\,\\%$ en valeur relative.",
      3
     ],
     [
      "**Exercice 3 — Dé truqué.** Un dé à six faces est truqué : la face $6$ sort avec la probabilité $0{,}25$ et les cinq autres faces sont équiprobables. Calculer $P(1)$ puis $P(\\text{pair})$ en justifiant chaque étape.",
-     "**Propriété :** la somme des probabilités vaut $1$ : $5p+0{,}25 = 1$, $p = 0{,}15$.\n\n$P(\\text{pair}) = P(2)+P(4)+P(6) = 0{,}15+0{,}15+0{,}25 = 0{,}55$ ; vérification : $P(\\text{impair}) = 0{,}45 = 1-0{,}55$ ✓. Chaque face autre que $6$ a donc la même probabilité $0{,}15$, et $5\\times0{,}15+0{,}25 = 1$ ✓.",
+     "![Distribution de probabilité du dé truqué (en %)](fig:barchart?v=15,15,15,15,15,25&l=1,2,3,4,5,6)\n\n**Propriété :** la somme des probabilités vaut $1$ : $5p+0{,}25 = 1$, $p = 0{,}15$.\n\n$P(\\text{pair}) = P(2)+P(4)+P(6) = 0{,}15+0{,}15+0{,}25 = 0{,}55$ ; vérification : $P(\\text{impair}) = 0{,}45 = 1-0{,}55$ ✓. Chaque face autre que $6$ a donc la même probabilité $0{,}15$, et $5\\times0{,}15+0{,}25 = 1$ ✓.",
      3
     ],
     [

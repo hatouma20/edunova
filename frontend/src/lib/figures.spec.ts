@@ -8,7 +8,11 @@ const labels = (name: string, query = ''): string[] =>
 describe('figures de géométrie', () => {
   it('dessine chaque figure connue, sans valeur absurde', () => {
     for (const name of FIGURE_NAMES) {
-      const query = name === 'barchart' ? 'v=3,5,2&l=a,b,c' : ''
+      const queries: Record<string, string> = {
+        barchart: 'v=3,5,2&l=a,b,c', tree: 'a=R:2/5,N:3/5&b=R:1/3,N:2/3|R:4/9,N:5/9', histogram: 'e=0,10,20,40&v=3,5,2', boxplot: 'v=2,4,5,8,10',
+        pie: 'v=3,1&l=a,b', plane: 'pts=A:1:2,B:3:1&seg=A-B&vec=A>B&f=quad:1:0:-2&line=1:1',
+      }
+      const query = queries[name] ?? ''
       const shapes = buildFigure(name, query)
       expect(shapes.length, name).toBeGreaterThan(0)
       for (const shape of shapes) {
@@ -28,6 +32,52 @@ describe('figures de géométrie', () => {
   it('met en évidence les angles demandés et les points de la droite graduée', () => {
     expect(buildFigure('parallels', 'hl=3,6').filter((s) => s.t === 'text' && s.bold)).toHaveLength(2)
     expect(labels('numberline', 'from=-4&to=4&pts=-3:A,2:B')).toEqual(expect.arrayContaining(['A', 'B', '−4', '0', '4']))
+  })
+
+  it('trace le repère avec ses points, ses vecteurs et ses courbes', () => {
+    const found = labels('plane', 'x=-2:6&y=-2:5&pts=A:1:2,B:4:3&seg=A-B&vec=A>B&axes=Re,Im')
+    expect(found).toEqual(expect.arrayContaining(['A', 'B', 'Re', 'Im', 'O']))
+    const shapes = buildFigure('plane', 'f=quad:1:0:-2&x=-3:3&y=-3:6')
+    expect(shapes.some((shape) => shape.t === 'path')).toBe(true)
+    expect(buildFigure('plane', 'f=alert:1').some((shape) => shape.t === 'path')).toBe(false)
+  })
+
+  it('trace une expression saisie sans jamais exécuter de code', () => {
+    const paths = (query: string) => buildFigure('plane', query).filter((shape) => shape.t === 'path')
+    expect(paths('x=-2:4&y=-2:8&fx=x^2/[x+3]+exp[-x]')).toHaveLength(1)
+    expect(paths('x=-2:4&y=-2:8&fx=alert[1]')).toHaveLength(0)
+    // Une construction « bare » n'a ni grille, ni axes, ni graduations.
+    expect(labels('plane', 'bare=1&x=0:4&y=0:4&pts=A:1:1')).toEqual(['A'])
+    // -x^2 est l'opposé de x^2 : la parabole est tournée vers le bas.
+    const down = buildFigure('plane', 'x=-2:2&y=-5:1&fx=-x^2').find((shape) => shape.t === 'path')
+    expect(down && down.t === 'path' && down.d.startsWith('M')).toBe(true)
+    expect(paths('x=-3:3&y=-1:5&fx=x^2&dom=-1:1')).toHaveLength(1)
+    // Sans restriction, la courbe est tracée des deux côtés de l'axe des ordonnées.
+    const both = paths('x=-3:3&y=-1:10&fx=x^2')[0]
+    expect(both && both.t === 'path' && /M 4\d\.\d/.test(both.d)).toBe(true)
+    expect(paths('x=-2:4&y=-2:8&fx=constructor.constructor')).toHaveLength(0)
+    expect(paths('x=-2:4&y=-2:8&fx=2*[x+1')).toHaveLength(0)
+    const shapes = buildFigure('plane', 'x=0:4&y=0:4&asym=v:2,h:1,s:1:0&fill=0:0;2:0;2:2')
+    expect(shapes.filter((shape) => shape.t === 'line' && shape.dash)).toHaveLength(3)
+    expect(shapes.some((shape) => shape.t === 'poly' && shape.fill?.startsWith('rgba'))).toBe(true)
+  })
+
+  it("construit l'arbre de probabilités avec ses branches et ses issues", () => {
+    expect(labels('tree', 'a=R:2/5,N:3/5&b=R:1/3,N:2/3|R:4/9,N:5/9&res=2/15,4/15,12/45,1/3')).toEqual(
+      expect.arrayContaining(['2/5', '3/5', '1/3', '4/9', 'RR : 2/15', 'NN : 1/3']),
+    )
+    expect(buildFigure('tree', '')).toEqual([])
+  })
+
+  it("dessine l'histogramme, la boîte à moustaches, le diagramme de Venn et le secteur", () => {
+    expect(labels('histogram', 'e=400,600,800,1000,1400&v=10,20,15,5&mean=770')).toEqual(expect.arrayContaining(['10', '20', '15', '5', 'x̄ = 770', '1400']))
+    expect(labels('histogram', 'e=0,10,30&v=4,6')).toContain('effectif ÷ amplitude')
+    expect(buildFigure('histogram', 'e=0,10&v=1,2')).toEqual([])
+    expect(labels('boxplot', 'v=2,4,5,8,10')).toEqual(expect.arrayContaining(['min = 2', 'Me = 5', 'max = 10']))
+    expect(buildFigure('boxplot', 'v=5,4,3,2,1')).toEqual([])
+    expect(labels('venn', 'a=F&b=G&na=8&nab=5&nb=7&nout=10')).toEqual(expect.arrayContaining(['F', 'G', '8', '5', '7', '10']))
+    expect(labels('pie', 'v=1,1&l=a,b')).toEqual(expect.arrayContaining(['50 %', 'a', 'b']))
+    expect(buildFigure('pie', 'v=3,2&l=a,b&col=red,gray').some((shape) => shape.t === 'path' && shape.fill === '#cbd5e1')).toBe(true)
   })
 
   it('ignore un nom inconnu et un diagramme sans valeur', () => {

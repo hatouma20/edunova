@@ -148,7 +148,9 @@ def test_arabic_content_keeps_calculations_left_to_right() -> None:
     # Sans isolation, « 5 - 3 » s'affiche inversé dans un paragraphe arabe.
     for sample in (s for s in SAMPLES if s["language"] == "ar"):
         for value in texts(sample):
-            outside = re.sub("⁦.*?⁩", "", value)
+            # Les appels de figure sont des paramètres techniques, non du texte lu.
+            outside = re.sub(r"(?m)^!\[.*\]\(fig:.*\)$", "", value)
+            outside = re.sub("⁦.*?⁩", "", outside)
             assert not re.search(r"[\d²]\s*[+\-−×÷=]\s*[(\d]|=\s*؟", outside), value
             # Un nombre signé isolé s'affiche « 3− ».
             assert not re.search(r"(?:^|[\s(])[−+]\d", outside), value
@@ -184,6 +186,14 @@ FIGURES = {
     "graph",
     "barchart",
     "symmetry",
+    "plane",
+    "tree",
+    "histogram",
+    "boxplot",
+    "venn",
+    "pie",
+    "pythagoras",
+    "shadow",
 }
 
 
@@ -206,6 +216,18 @@ def test_every_figure_call_in_a_lesson_is_well_formed() -> None:
                         match = call.match(line.strip())
                         assert match and match.group(1) in FIGURES, line
     assert found > 20
+
+
+def test_exercises_and_corrections_carry_schemas() -> None:
+    """Les séries et examens de géométrie, de probabilités et de statistiques sont illustrés."""
+    in_prompts = in_corrections = 0
+    for sample in SAMPLES:
+        for key in ("homework", "exam"):
+            for item in sample.get(key, {}).get("questions", []):
+                in_prompts += item["prompt"].count("](fig:")
+                in_corrections += item["explanation"].count("](fig:")
+    assert in_prompts >= 50
+    assert in_corrections >= 50
 
 
 def test_concours_courses_use_the_pedagogical_format() -> None:
