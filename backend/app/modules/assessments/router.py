@@ -1,7 +1,7 @@
 import uuid
 
 from fastapi import APIRouter
-from sqlalchemy import ColumnElement, select
+from sqlalchemy import ColumnElement, and_, or_, select
 from sqlalchemy.dialects.postgresql import insert
 
 from app.core.errors import ApiError
@@ -26,20 +26,14 @@ def reachable(db: Db, user: User, assessment_id: uuid.UUID) -> Assessment:
     """Élève inscrit à un cours encore disponible. Les parents ne composent pas."""
     if user.role != "student":
         raise ApiError(403, "forbidden", "Only students take assessments")
-    assessment = db.scalar(
-        select(Assessment)
-        .join(Course, Course.id == Assessment.course_id)
-        .join(User, User.id == Course.teacher_id)
-        .join(Enrollment, Enrollment.course_id == Course.id)
-        .where(
-            Assessment.id == assessment_id,
-            Assessment.status == "published",
-            Course.status == "published",
-            User.is_active,
-            Enrollment.student_id == user.id,
-        )
-    )
-    if assessment is None:
+    assessment = db.get(Assessment, assessment_id)
+    if assessment is None or assessment.status != "published":
+        raise NOT_FOUND
+    teacher = db.get(User, assessment.teacher_id)
+    if teacher is None or not teacher.is_active:
+        raise NOT_FOUND
+    addressed = service.audience_ids(assessment).where(Enrollment.student_id == user.id)
+    if db.scalar(addressed.limit(1)) is None:
         raise NOT_FOUND
     return assessment
 
@@ -127,7 +121,7 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
         who = Enrollment.student_id.in_(children)
     else:
         who = Enrollment.student_id == user.id
-    rows = db.execute(
+    attached = db.execute(
         select(Assessment, Course, User.id, User.full_name)
         .join(Course, Course.id == Assessment.course_id)
         .join(Enrollment, Enrollment.course_id == Course.id)
@@ -136,8 +130,38 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
         .order_by(Assessment.due_at.desc(), User.full_name)
         .limit(200)
     ).all()
+    # Séries indépendantes : une ligne par élève, même inscrit à plusieurs cours correspondants.
+    standalone = db.execute(
+        select(Assessment.id, User.id, User.full_name)
+        .join(
+            Course,
+            and_(
+                Course.teacher_id == Assessment.teacher_id,
+                Course.level == Assessment.level,
+                Course.subject == Assessment.subject,
+                or_(Assessment.track.is_(None), Course.track == Assessment.track),
+            ),
+        )
+        .join(Enrollment, Enrollment.course_id == Course.id)
+        .join(User, User.id == Enrollment.student_id)
+        .where(
+            Assessment.course_id.is_(None),
+            Assessment.status == "published",
+            who,
+            *published_courses(),
+        )
+        .distinct()
+    ).all()
+    lines: list[tuple[Assessment, Course | None, uuid.UUID, str]] = [
+        (a, c, sid, name) for a, c, sid, name in attached
+    ]
+    for assessment_id, sid, name in standalone:
+        found = db.get(Assessment, assessment_id)
+        if found is not None:
+            lines.append((found, None, sid, name))
+    lines.sort(key=lambda line: (-line[0].due_at.timestamp(), line[3]))
     result = []
-    for assessment, course, student_id, student_name in rows:
+    for assessment, course, student_id, student_name in lines[:200]:
         copy = service.locked_copy(db, assessment.id, student_id)
         service.close_if_expired(db, assessment, copy)
         result.append(
@@ -145,10 +169,10 @@ def mine(user: CurrentUser, db: Db) -> list[Summary]:
                 id=assessment.id,
                 kind=assessment.kind,
                 title=assessment.title,
-                course_title=course.title,
-                subject=course.subject,
-                level=course.level,
-                track=course.track,
+                course_title=course.title if course else "",
+                subject=course.subject if course else str(assessment.subject),
+                level=course.level if course else str(assessment.level),
+                track=course.track if course else assessment.track,
                 due_at=assessment.due_at,
                 duration_minutes=assessment.duration_minutes,
                 student_id=student_id,

@@ -583,9 +583,8 @@
     "outOf": "Points sur {points}",
     "feedback": "Commentaire à l’élève",
     "teacherTitle": "Devoirs et examens",
-    "teacherLead": "Publiez vos séries d’exercices, devoirs et examens ; modifiez-les après publication ou supprimez-les.",
-    "teacherEmpty": "Aucun devoir ni examen. Choisissez un cours ci-dessus pour en créer un.",
-    "pickCourse": "Choisissez le cours concerné, puis le type de travail.",
+    "teacherLead": "Écrivez vos séries d’exercices, devoirs et examens pour un niveau et une section, publiez-les ; modifiez-les après publication ou supprimez-les.",
+    "teacherEmpty": "Aucun devoir ni examen. Choisissez le niveau, la section et la matière ci-dessus pour en écrire un.",
     "course": "Cours",
     "allCourses": "Tous les cours",
     "state": "État",
@@ -605,7 +604,12 @@
     "allLevels": "Tous les niveaux",
     "allTracks": "Toutes les sections",
     "subject": "Matière",
-    "allSubjects": "Toutes les matières"
+    "allSubjects": "Toutes les matières",
+    "pickTarget": "À qui s’adresse le travail ? Choisissez le niveau, la section et la matière, puis le type de travail.",
+    "track": "Section",
+    "audience": "Destinataires",
+    "independentHint": "Ce travail n’est pas rattaché à un cours : une fois publié, il est proposé aux élèves inscrits à l’un de vos cours publiés de cette matière, de ce niveau et de cette section.",
+    "backToList": "Retour aux devoirs et examens"
   },
   "library": {
     "title": "Bibliothèque de cours",

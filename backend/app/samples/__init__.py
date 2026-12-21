@@ -54,6 +54,7 @@ def add_sample(db: Session, teacher: User, sample: dict[str, Any]) -> Course:
     db.add(
         Assessment(
             course_id=course.id,
+            teacher_id=teacher.id,
             kind="homework",
             status="draft",
             due_at=datetime.now(UTC) + HOMEWORK_DELAY,
@@ -64,6 +65,7 @@ def add_sample(db: Session, teacher: User, sample: dict[str, Any]) -> Course:
         db.add(
             Assessment(
                 course_id=course.id,
+                teacher_id=teacher.id,
                 kind="exam",
                 status="draft",
                 due_at=datetime.now(UTC) + HOMEWORK_DELAY,

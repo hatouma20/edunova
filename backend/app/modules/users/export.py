@@ -51,7 +51,7 @@ def collect(db: Db, user: User) -> dict[str, Any]:
     own_lessons = select(Lesson.id).where(Lesson.course_id.in_(own))
     data["questions"] = rows(db, table_of(Question), Question.lesson_id.in_(own_lessons))
     data["attachments"] = rows(db, table_of(Attachment), Attachment.lesson_id.in_(own_lessons))
-    data["assessments"] = rows(db, table_of(Assessment), Assessment.course_id.in_(own))
+    data["assessments"] = rows(db, table_of(Assessment), Assessment.teacher_id == user.id)
     return data
 
 

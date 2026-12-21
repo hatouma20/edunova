@@ -89,7 +89,7 @@ function reset() {
           <RouterLink v-if="auth.user?.role === 'student'" :to="`/assessments/${item.id}`" class="font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ item.title }}</RouterLink>
           <p v-else class="font-semibold" dir="auto">{{ item.title }}</p>
           <p class="muted">
-            {{ t(`assessments.${item.kind}`) }} · <bdi>{{ item.course_title }}</bdi>
+            {{ t(`assessments.${item.kind}`) }} · <bdi>{{ item.course_title || label('subjects', item.subject) }}</bdi>
             <span v-if="auth.user?.role === 'parent'"> · {{ item.student_name }}</span>
           </p>
           <p class="mt-1 flex flex-wrap items-center gap-2">

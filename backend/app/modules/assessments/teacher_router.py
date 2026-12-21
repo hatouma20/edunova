@@ -14,6 +14,7 @@ from app.modules.assessments.schemas import (
     GradeIn,
     ItemIn,
     PublishIn,
+    StandaloneIn,
     TeacherListItem,
 )
 from app.modules.courses.models import Course
@@ -28,7 +29,8 @@ def own_assessment(db: Db, teacher: User, assessment_id: uuid.UUID) -> Assessmen
     assessment = db.get(Assessment, assessment_id)
     if assessment is None:
         raise NOT_FOUND
-    own_course(db, teacher, assessment.course_id)
+    if assessment.teacher_id != teacher.id:
+        raise NOT_FOUND
     return assessment
 
 
@@ -50,11 +52,11 @@ def values(body: AssessmentIn) -> dict[str, object]:
 
 @router.get("/assessments")
 def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
-    """Tous les devoirs et examens de l'enseignant, tous cours confondus."""
+    """Tous les devoirs et examens de l'enseignant, avec ou sans cours."""
     rows = db.execute(
         select(Assessment, Course)
-        .join(Course, Course.id == Assessment.course_id)
-        .where(Course.teacher_id == teacher.id)
+        .outerjoin(Course, Course.id == Assessment.course_id)
+        .where(Assessment.teacher_id == teacher.id)
         .order_by(Assessment.due_at.desc(), Assessment.title)
     ).all()
     copies: dict[uuid.UUID, list[Submission]] = {}
@@ -65,10 +67,10 @@ def all_assessments(teacher: Teacher, db: Db) -> list[TeacherListItem]:
         TeacherListItem(
             id=item.id,
             course_id=item.course_id,
-            course_title=course.title,
-            subject=course.subject,
-            level=course.level,
-            track=course.track,
+            course_title=course.title if course else "",
+            subject=course.subject if course else str(item.subject),
+            level=course.level if course else str(item.level),
+            track=course.track if course else item.track,
             kind=item.kind,
             title=item.title,
             status=item.status,
@@ -97,7 +99,16 @@ def course_assessments(course_id: uuid.UUID, teacher: Teacher, db: Db) -> list[A
 @router.post("/courses/{course_id}/assessments", status_code=201)
 def create(course_id: uuid.UUID, body: AssessmentIn, teacher: Teacher, db: Db) -> AssessmentOut:
     own_course(db, teacher, course_id)
-    assessment = Assessment(course_id=course_id, **values(body))
+    assessment = Assessment(course_id=course_id, teacher_id=teacher.id, **values(body))
+    db.add(assessment)
+    db.commit()
+    return to_out(assessment)
+
+
+@router.post("/assessments", status_code=201)
+def create_standalone(body: StandaloneIn, teacher: Teacher, db: Db) -> AssessmentOut:
+    """Une série d'exercices ou un examen sans cours : visé par matière, niveau et section."""
+    assessment = Assessment(teacher_id=teacher.id, **values(body))
     db.add(assessment)
     db.commit()
     return to_out(assessment)
@@ -147,7 +158,10 @@ def publish(assessment_id: uuid.UUID, body: PublishIn, teacher: Teacher, db: Db)
             raise ApiError(409, "assessment_started", "Students have already started")
         assessment.status = "draft"
     elif assessment.status != "published":
-        if own_course(db, teacher, assessment.course_id).status != "published":
+        if (
+            assessment.course_id is not None
+            and own_course(db, teacher, assessment.course_id).status != "published"
+        ):
             raise ApiError(409, "course_not_published", "Publish the course first")
         if assessment.due_at <= service.now():
             raise ApiError(422, "due_in_the_past", "The due date must be in the future")

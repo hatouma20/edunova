@@ -150,7 +150,10 @@ export interface Item {
 
 export interface Assessment {
   id: string
-  course_id: string
+  course_id: string | null
+  subject?: string | null
+  level?: string | null
+  track?: string | null
   status: 'draft' | 'published'
   kind: 'homework' | 'exam'
   title: string
@@ -177,7 +180,7 @@ export interface AssessmentSummary {
 
 export interface Sheet {
   id: string
-  course_id: string
+  course_id: string | null
   kind: 'homework' | 'exam'
   title: string
   instructions: string
@@ -200,7 +203,7 @@ export interface Copy {
 }
 
 export interface CopyDetail extends Copy {
-  course_id: string
+  course_id: string | null
   answers: (number | string | null)[]
   awarded: (number | null)[] | null
   feedback: string

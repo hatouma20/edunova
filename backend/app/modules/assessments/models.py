@@ -17,12 +17,23 @@ class Assessment(Base):
         CheckConstraint("kind IN ('homework','exam')", "kind"),
         CheckConstraint("status IN ('draft','published')", "status"),
         CheckConstraint("kind <> 'exam' OR duration_minutes IS NOT NULL", "duration"),
+        # Rattaché à un cours, ou série indépendante qui dit à qui elle s'adresse.
+        CheckConstraint(
+            "course_id IS NOT NULL OR (level IS NOT NULL AND subject IS NOT NULL)", "audience"
+        ),
     )
 
     id: Mapped[uuid.UUID] = mapped_column(primary_key=True, default=uuid.uuid4)
-    course_id: Mapped[uuid.UUID] = mapped_column(
+    course_id: Mapped[uuid.UUID | None] = mapped_column(
         ForeignKey("courses.id", ondelete="CASCADE"), index=True
     )
+    teacher_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), index=True
+    )
+    # Série indépendante d'un cours : matière, niveau et section visés.
+    subject: Mapped[str | None] = mapped_column(String(32))
+    level: Mapped[str | None] = mapped_column(String(8))
+    track: Mapped[str | None] = mapped_column(String(16))
     kind: Mapped[str] = mapped_column(String(10))
     title: Mapped[str] = mapped_column(String(160))
     instructions: Mapped[str] = mapped_column(Text)

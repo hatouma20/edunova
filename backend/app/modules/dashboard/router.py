@@ -152,8 +152,8 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
     queue: list[GradingLine] = []
     rows_a = db.execute(
         select(Assessment, Course.title)
-        .join(Course, Course.id == Assessment.course_id)
-        .where(Assessment.course_id.in_(my_courses))
+        .outerjoin(Course, Course.id == Assessment.course_id)
+        .where(Assessment.teacher_id == teacher.id)
         .order_by(Assessment.due_at)
     ).all()
     for assessment, course_title in rows_a:
@@ -172,7 +172,7 @@ def teacher_dashboard(teacher: Teacher, db: Db) -> TeacherDashboard:
                 GradingLine(
                     assessment_id=assessment.id,
                     title=assessment.title,
-                    course_title=course_title,
+                    course_title=course_title or "",
                     copies=waiting,
                 )
             )

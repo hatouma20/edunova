@@ -7,6 +7,7 @@ import type { Assessment, Copy } from '../../api/types'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import { useAction, useFormat, useLoad } from '../../lib/use'
+import { useCatalog } from '../../stores/catalog'
 import AssessmentForm from './AssessmentForm.vue'
 
 const { t } = useI18n()
@@ -15,6 +16,14 @@ const router = useRouter()
 const route = useRoute()
 const id = route.params.id ? String(route.params.id) : ''
 const courseId = String(route.params.courseId ?? '')
+const { label } = useCatalog()
+// Sans cours : le travail s'adresse à une matière, un niveau et une section (choisis sur la page « Devoirs et examens »).
+const wanted = {
+  subject: String(route.query.subject ?? ''),
+  level: String(route.query.level ?? ''),
+  track: String(route.query.track ?? ''),
+}
+if (!id && !courseId && !(wanted.subject && wanted.level)) router.replace('/teacher/assessments')
 const saved = ref(false)
 const action = useAction()
 // Sans assistant (ou s'il ne répond pas), le formulaire reste entièrement utilisable.
@@ -33,7 +42,8 @@ async function save(body: object, publish: boolean) {
   let target = id
   saved.value = await action.run(async () => {
     if (id) await api('PUT', `/teacher/assessments/${id}`, body)
-    else target = (await api<Assessment>('POST', `/teacher/courses/${courseId}/assessments`, body)).id
+    else if (courseId) target = (await api<Assessment>('POST', `/teacher/courses/${courseId}/assessments`, body)).id
+    else target = (await api<Assessment>('POST', '/teacher/assessments', { ...body, subject: wanted.subject, level: wanted.level, track: wanted.track || null })).id
     if (publish) await api('POST', `/teacher/assessments/${target}/publish`, { published: true })
   })
   // Le brouillon créé a sa propre adresse, même si la publication a échoué.
@@ -54,7 +64,16 @@ async function remove() {
     confirming.value = true
     return
   }
-  if (await action.run(() => api('DELETE', `/teacher/assessments/${id}?confirm=true`))) router.push(`/teacher/courses/${assessment!.course_id}`)
+  if (await action.run(() => api('DELETE', `/teacher/assessments/${id}?confirm=true`))) router.push(backPath(assessment!.course_id))
+}
+
+const backPath = (ownerCourse: string | null | undefined) => (ownerCourse ? `/teacher/courses/${ownerCourse}` : '/teacher/assessments')
+/** Le cours de ce travail, s'il en a un : il donne les images importées et l'assistant. */
+const owner = (assessment: Assessment | undefined) => (assessment ? (assessment.course_id ?? undefined) : courseId || undefined)
+/** À qui s'adresse un travail sans cours. */
+const audience = (assessment: Assessment | undefined) => {
+  const source = assessment ?? { subject: wanted.subject, level: wanted.level, track: wanted.track }
+  return [source.level && label('levels', source.level), source.track && label('tracks', source.track), source.subject && label('subjects', source.subject)].filter(Boolean).join(' · ')
 }
 </script>
 
@@ -62,7 +81,11 @@ async function remove() {
   <StateBlock :loading="loading && !data" :error="error">
     <template v-if="data">
       <h1 class="title" dir="auto">{{ data.assessment?.title ?? t('assessments.create') }}</h1>
-      <RouterLink v-if="data.assessment" :to="`/teacher/courses/${data.assessment.course_id}`" class="mb-4 inline-block text-sm text-brand-700 underline">{{ t('courses.back') }}</RouterLink>
+      <RouterLink :to="backPath(data.assessment ? data.assessment.course_id : courseId || null)" class="mb-4 inline-block text-sm text-brand-700 underline" data-test="back">{{ (data.assessment ? data.assessment.course_id : courseId) ? t('courses.back') : t('assessments.backToList') }}</RouterLink>
+      <div v-if="!owner(data.assessment)" class="card mb-4" data-test="audience">
+        <p class="font-semibold">{{ t('assessments.audience') }} : <span dir="auto">{{ audience(data.assessment) }}</span></p>
+        <p class="muted mt-1">{{ t('assessments.independentHint') }}</p>
+      </div>
       <ErrorMessage :code="action.error.value" class="mb-4" />
       <p v-if="saved" role="status" class="mb-4 rounded-lg bg-emerald-50 p-3">{{ t('common.saved') }}</p>
 
@@ -95,7 +118,7 @@ async function remove() {
         </ul>
       </template>
       <template v-else>
-        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" :course-id="data.assessment?.course_id ?? courseId" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? (data.assessment?.course_id ?? courseId) : undefined" @save="save" />
+        <AssessmentForm :key="data.assessment?.id ?? 'new'" :assessment="data.assessment" :course-id="owner(data.assessment)" :draft-for="assistant.data.value?.enabled && assistant.data.value.ready ? owner(data.assessment) : undefined" @save="save" />
         <p v-if="assistant.data.value?.enabled && !assistant.data.value.ready" role="status" class="muted mt-2">{{ t('assistant.starting') }}</p>
         <button v-if="data.assessment" type="button" class="btn-light mt-4" @click="remove">{{ t('courses.delete') }}</button>
       </template>

@@ -3,7 +3,6 @@ import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, useRouter } from 'vue-router'
 import { api } from '../../api/client'
-import type { Course } from '../../api/types'
 import AppIcon from '../../components/AppIcon.vue'
 import ErrorMessage from '../../components/ErrorMessage.vue'
 import PageHeader from '../../components/PageHeader.vue'
@@ -13,8 +12,9 @@ import { useCatalog } from '../../stores/catalog'
 
 interface Row {
   id: string
-  course_id: string
+  course_id: string | null
   course_title: string
+  subject: string
   level: string
   track: string | null
   kind: 'homework' | 'exam'
@@ -32,29 +32,28 @@ const { t } = useI18n()
 const { date } = useFormat()
 const router = useRouter()
 const action = useAction()
-const { label, tracksOf } = useCatalog()
+const { store, label, tracksOf } = useCatalog()
 const list = useLoad(() => api<Row[]>('GET', '/teacher/assessments'))
-const courses = useLoad(() => api<Course[]>('GET', '/teacher/courses'))
 
 const kind = ref<'all' | 'homework' | 'exam'>('all')
 const status = ref<'all' | 'draft' | 'published'>('all')
-const course = ref('')
 const level = ref('')
 const track = ref('')
-const pickLevel = ref('')
 const search = ref('')
-const target = ref('')
 const confirming = ref('')
+// Pour écrire un travail : à qui il s'adresse (niveau, section et matière), sans passer par un cours.
+const pickLevel = ref('')
+const pickTrack = ref('')
+const pickSubject = ref('')
 
 const rows = computed(() => list.data.value ?? [])
-const allCourses = computed(() => courses.data.value ?? [])
-// Les niveaux proposés sont ceux des cours de l'enseignant ; la section n'apparaît que si le niveau en a.
-const levels = computed(() => [...new Set(allCourses.value.map((item) => item.level))])
-const tracks = computed(() => tracksOf(level.value).filter((code) => allCourses.value.some((item) => item.level === level.value && item.track === code)))
-const coursesOfLevel = computed(() => allCourses.value.filter((item) => !pickLevel.value || item.level === pickLevel.value))
-watch(level, () => { track.value = ''; course.value = '' })
-watch(pickLevel, () => { target.value = '' })
-const filteredCourses = computed(() => allCourses.value.filter((item) => (!level.value || item.level === level.value) && (!track.value || item.track === track.value)))
+// Le filtre porte sur le niveau et la section ; la section n'apparaît que si le niveau en a parmi les travaux.
+const levels = computed(() => [...new Set(rows.value.map((row) => row.level))])
+const tracks = computed(() => tracksOf(level.value).filter((code) => rows.value.some((row) => row.level === level.value && row.track === code)))
+watch(level, () => { track.value = '' })
+const pickTracks = computed(() => tracksOf(pickLevel.value))
+watch(pickLevel, () => { pickTrack.value = '' })
+const canCreate = computed(() => !!pickLevel.value && !!pickSubject.value && (!pickTracks.value.length || !!pickTrack.value))
 const count = (k: typeof kind.value) => rows.value.filter((row) => k === 'all' || row.kind === k).length
 const shown = computed(() => {
   const words = search.value.trim().toLowerCase()
@@ -64,14 +63,16 @@ const shown = computed(() => {
       (status.value === 'all' || row.status === status.value) &&
       (!level.value || row.level === level.value) &&
       (!track.value || row.track === track.value) &&
-      (!course.value || row.course_id === course.value) &&
-      `${row.title} ${row.course_title}`.toLowerCase().includes(words),
+      `${row.title} ${row.course_title} ${label('subjects', row.subject)}`.toLowerCase().includes(words),
   )
 })
 const late = (row: Row) => row.status === 'draft' && new Date(row.due_at).getTime() <= Date.now()
 
 function create(kindOfWork: 'homework' | 'exam') {
-  if (target.value) void router.push({ path: `/teacher/courses/${target.value}/assessments/new`, query: { kind: kindOfWork } })
+  if (!canCreate.value) return
+  const query: Record<string, string> = { kind: kindOfWork, level: pickLevel.value, subject: pickSubject.value }
+  if (pickTrack.value) query.track = pickTrack.value
+  void router.push({ path: '/teacher/assessments/new', query })
 }
 
 async function change(run: () => Promise<unknown>) {
@@ -95,24 +96,31 @@ async function remove(row: Row) {
 
   <section class="card mb-6" data-test="new-work">
     <h2 class="mb-1 text-lg font-bold">{{ t('assessments.create') }}</h2>
-    <p class="muted mb-3">{{ t('assessments.pickCourse') }}</p>
+    <p class="muted mb-3">{{ t('assessments.pickTarget') }}</p>
     <div class="flex flex-wrap items-end gap-3">
       <label>
         <span class="sr-only">{{ t('assessments.level') }}</span>
         <select v-model="pickLevel" class="input" data-test="target-level">
-          <option value="">{{ t('assessments.allLevels') }}</option>
-          <option v-for="code in levels" :key="code" :value="code">{{ label('levels', code) }}</option>
+          <option value="" disabled>{{ t('assessments.level') }}</option>
+          <option v-for="item in store.data.levels" :key="item.code" :value="item.code">{{ label('levels', item.code) }}</option>
         </select>
       </label>
-      <label class="min-w-60 flex-1">
-        <span class="sr-only">{{ t('assessments.course') }}</span>
-        <select v-model="target" class="input w-full" data-test="target-course">
-          <option value="" disabled>{{ t('assessments.course') }}</option>
-          <option v-for="item in coursesOfLevel" :key="item.id" :value="item.id" dir="auto">{{ item.title }}</option>
+      <label v-if="pickTracks.length">
+        <span class="sr-only">{{ t('assessments.track') }}</span>
+        <select v-model="pickTrack" class="input" data-test="target-track">
+          <option value="" disabled>{{ t('assessments.track') }}</option>
+          <option v-for="code in pickTracks" :key="code" :value="code">{{ label('tracks', code) }}</option>
         </select>
       </label>
-      <button type="button" class="btn" :disabled="!target" data-test="new-homework" @click="create('homework')">{{ t('assessments.newHomework') }}</button>
-      <button type="button" class="btn-light" :disabled="!target" data-test="new-exam" @click="create('exam')">{{ t('assessments.newExam') }}</button>
+      <label class="min-w-48">
+        <span class="sr-only">{{ t('assessments.subject') }}</span>
+        <select v-model="pickSubject" class="input w-full" data-test="target-subject">
+          <option value="" disabled>{{ t('assessments.subject') }}</option>
+          <option v-for="item in store.data.subjects" :key="item.code" :value="item.code">{{ label('subjects', item.code) }}</option>
+        </select>
+      </label>
+      <button type="button" class="btn" :disabled="!canCreate" data-test="new-homework" @click="create('homework')">{{ t('assessments.newHomework') }}</button>
+      <button type="button" class="btn-light" :disabled="!canCreate" data-test="new-exam" @click="create('exam')">{{ t('assessments.newExam') }}</button>
     </div>
   </section>
 
@@ -140,13 +148,9 @@ async function remove(row: Row) {
         <option value="">{{ t('assessments.allLevels') }}</option>
         <option v-for="code in levels" :key="code" :value="code">{{ label('levels', code) }}</option>
       </select>
-      <select v-if="tracks.length" v-model="track" class="input" :aria-label="t('teachers.track')" data-test="filter-track">
+      <select v-if="tracks.length" v-model="track" class="input" :aria-label="t('assessments.track')" data-test="filter-track">
         <option value="">{{ t('assessments.allTracks') }}</option>
         <option v-for="code in tracks" :key="code" :value="code">{{ label('tracks', code) }}</option>
-      </select>
-      <select v-model="course" class="input max-w-64" :aria-label="t('assessments.course')">
-        <option value="">{{ t('assessments.allCourses') }}</option>
-        <option v-for="item in filteredCourses" :key="item.id" :value="item.id" dir="auto">{{ item.title }}</option>
       </select>
       <label class="relative ms-auto min-w-52 flex-1 sm:max-w-xs">
         <span class="sr-only">{{ t('courses.searchMine') }}</span>
@@ -164,8 +168,9 @@ async function remove(row: Row) {
         </span>
         <div class="min-w-0 flex-1 basis-64">
           <RouterLink :to="`/teacher/assessments/${row.id}`" class="block truncate font-bold text-slate-900 hover:text-brand-700 hover:underline" dir="auto">{{ row.title }}</RouterLink>
-          <p class="muted truncate" dir="auto">{{ row.course_title }}</p>
+          <p v-if="row.course_title" class="muted truncate" dir="auto">{{ row.course_title }}</p>
           <p class="mt-0.5 flex flex-wrap gap-1.5">
+            <span class="pill pill-neutral">{{ label('subjects', row.subject) }}</span>
             <span class="pill pill-neutral">{{ label('levels', row.level) }}</span>
             <span v-if="row.track" class="pill pill-neutral">{{ label('tracks', row.track) }}</span>
           </p>

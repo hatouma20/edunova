@@ -583,9 +583,8 @@
     "outOf": "Points out of {points}",
     "feedback": "Comment for the student",
     "teacherTitle": "Homework and exams",
-    "teacherLead": "Publish your exercise series, homework and exams; edit them after publication or delete them.",
-    "teacherEmpty": "No homework or exam yet. Pick a course above to create one.",
-    "pickCourse": "Pick the course, then the type of work.",
+    "teacherLead": "Write your exercise series, homework and exams for a level and a track, then publish them; edit them after publication or delete them.",
+    "teacherEmpty": "No homework or exam yet. Pick the level, track and subject above to write one.",
     "course": "Course",
     "allCourses": "All courses",
     "state": "Status",
@@ -605,7 +604,12 @@
     "allLevels": "All levels",
     "allTracks": "All tracks",
     "subject": "Subject",
-    "allSubjects": "All subjects"
+    "allSubjects": "All subjects",
+    "pickTarget": "Who is the work for? Pick the level, track and subject, then the type of work.",
+    "track": "Track",
+    "audience": "Audience",
+    "independentHint": "This work is not tied to a course: once published, it is offered to students enrolled in one of your published courses with this subject, level and track.",
+    "backToList": "Back to homework and exams"
   },
   "library": {
     "title": "Course library",

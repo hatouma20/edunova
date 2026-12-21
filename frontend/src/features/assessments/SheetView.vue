@@ -76,7 +76,7 @@ onUnmounted(() => clearInterval(timer))
         {{ t(`assessments.${sheet.kind}`) }} · {{ t('assessments.dueAt', { date: date(sheet.due_at) }) }}
         <span v-if="sheet.duration_minutes"> · {{ t('assessments.minutes', { minutes: sheet.duration_minutes }) }}</span>
       </p>
-      <RichText v-if="sheet.instructions" :text="sheet.instructions" :course-id="sheet.course_id" class="mt-3" />
+      <RichText v-if="sheet.instructions" :text="sheet.instructions" :course-id="sheet.course_id ?? undefined" class="mt-3" />
       <ErrorMessage :code="action.error.value" class="mt-3" />
 
       <div v-if="!sheet.questions" class="card mt-4 flex flex-col items-start gap-3">
@@ -95,7 +95,7 @@ onUnmounted(() => clearInterval(timer))
         <form class="mt-4 flex flex-col gap-4" @submit.prevent="confirming = true" @input="changed">
           <fieldset v-for="(question, index) in sheet.questions" :key="index" class="card" :disabled="!open" dir="auto">
             <legend class="px-1 font-medium">{{ index + 1 }}. <span class="text-sm text-slate-500">({{ t('assessments.points', { points: question.points }) }})</span></legend>
-            <RichText :text="question.prompt" :course-id="sheet.course_id" small class="mb-2" />
+            <RichText :text="question.prompt" :course-id="sheet.course_id ?? undefined" small class="mb-2" />
             <template v-if="question.type === 'choice'">
               <label v-for="(choice, value) in question.choices" :key="value" class="flex items-center gap-2 py-1">
                 <input v-model="answers[index]" type="radio" :name="`q${index}`" :value="value" /> {{ isolateMath(choice) }}
@@ -110,7 +110,7 @@ onUnmounted(() => clearInterval(timer))
                 <span dir="ltr">{{ sheet.corrections[index]!.awarded ?? '–' }}/{{ question.points }}</span>
                 <span v-if="sheet.corrections[index]!.answer !== null"> · {{ isolateMath(question.choices[sheet.corrections[index]!.answer!] ?? '') }}</span>
               </p>
-              <RichText v-if="sheet.corrections[index]!.explanation" :text="sheet.corrections[index]!.explanation" :course-id="sheet.course_id" small class="mt-1" data-test="correction" />
+              <RichText v-if="sheet.corrections[index]!.explanation" :text="sheet.corrections[index]!.explanation" :course-id="sheet.course_id ?? undefined" small class="mt-1" data-test="correction" />
             </div>
           </fieldset>
 

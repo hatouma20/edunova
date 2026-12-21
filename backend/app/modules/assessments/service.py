@@ -3,14 +3,14 @@
 import uuid
 from datetime import UTC, datetime, timedelta
 
-from sqlalchemy import select
+from sqlalchemy import Select, select
 from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.modules.assessments.models import Assessment, Submission
 from app.modules.assessments.schemas import Status
 from app.modules.booking.service import family_of
-from app.modules.courses.models import Enrollment
+from app.modules.courses.models import Course, Enrollment
 from app.modules.notifications.service import notify
 
 GRACE = timedelta(seconds=30)  # latence réseau à l'envoi
@@ -80,10 +80,26 @@ def announce_grade(db: Session, assessment: Assessment, student_id: uuid.UUID) -
     notify(db, family_of(db, student_id), "assessment_graded", title=assessment.title)
 
 
-def announce_publication(db: Session, assessment: Assessment) -> None:
-    students = db.scalars(
-        select(Enrollment.student_id).where(Enrollment.course_id == assessment.course_id)
+def audience_ids(assessment: Assessment) -> Select[tuple[uuid.UUID]]:
+    """Les élèves visés : inscrits à son cours, ou à un cours publié du même enseignant qui
+    correspond à la matière, au niveau et à la section d'une série indépendante."""
+    query = (
+        select(Enrollment.student_id)
+        .join(Course, Course.id == Enrollment.course_id)
+        .where(Course.status == "published")
     )
+    if assessment.course_id is not None:
+        return query.where(Course.id == assessment.course_id)
+    query = query.where(
+        Course.teacher_id == assessment.teacher_id,
+        Course.level == assessment.level,
+        Course.subject == assessment.subject,
+    )
+    return query if assessment.track is None else query.where(Course.track == assessment.track)
+
+
+def announce_publication(db: Session, assessment: Assessment) -> None:
+    students = db.scalars(audience_ids(assessment).distinct())
     recipients = [user_id for student in students for user_id in family_of(db, student)]
     notify(
         db,

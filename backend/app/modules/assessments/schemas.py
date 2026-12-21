@@ -12,7 +12,9 @@ from pydantic import (
     model_validator,
 )
 
+from app.modules.catalog.data import LEVEL_TRACKS
 from app.modules.courses.schemas import Choice, Note, Title
+from app.modules.teachers.router import known
 
 Kind = Literal["homework", "exam"]
 Status = Literal["todo", "in_progress", "submitted", "graded", "missed"]
@@ -53,9 +55,26 @@ class AssessmentIn(BaseModel):
         return self
 
 
+class StandaloneIn(AssessmentIn):
+    """Série d'exercices ou examen écrit sans cours : on dit à qui il s'adresse."""
+
+    subject: Annotated[str, known("subjects")]
+    level: Annotated[str, known("levels")]
+    track: Annotated[str, known("tracks")] | None = None
+
+    @model_validator(mode="after")
+    def track_belongs_to_level(self) -> "StandaloneIn":
+        if self.track is not None and self.track not in LEVEL_TRACKS.get(self.level, []):
+            raise ValueError("this track does not exist at this level")
+        return self
+
+
 class AssessmentOut(AssessmentIn):
     id: uuid.UUID
-    course_id: uuid.UUID
+    course_id: uuid.UUID | None  # vide pour une série indépendante d'un cours
+    subject: str | None = None
+    level: str | None = None
+    track: str | None = None
     status: str
 
 
@@ -63,7 +82,7 @@ class TeacherListItem(BaseModel):
     """Une ligne de la page « Devoirs et examens » de l'enseignant."""
 
     id: uuid.UUID
-    course_id: uuid.UUID
+    course_id: uuid.UUID | None
     course_title: str
     subject: str
     level: str
@@ -112,7 +131,7 @@ class SheetOut(BaseModel):
     """Ce que voit l'élève."""
 
     id: uuid.UUID
-    course_id: uuid.UUID  # pour afficher les images importées avec l'énoncé
+    course_id: uuid.UUID | None  # pour afficher les images importées avec l'énoncé
     kind: Kind
     title: str
     instructions: str
@@ -146,7 +165,7 @@ class CopyOut(BaseModel):
 
 
 class CopyDetail(CopyOut):
-    course_id: uuid.UUID
+    course_id: uuid.UUID | None
     answers: list[int | str | None]
     awarded: list[int | None] | None
     feedback: str
