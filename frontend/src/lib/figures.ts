@@ -516,6 +516,17 @@ function plane(q: Params): Shape[] {
     const to = Math.min(xmax, a === 0 ? xmax : Math.max((ymin - b) / a, (ymax - b) / a))
     shapes.push({ t: 'line', a: [px(from), py(a * from + b)], b: [px(to), py(a * to + b)], color: ACCENT, w: 2.2 })
   }
+  for (const polygon of (q.get('fill') ?? '').split('|').filter(Boolean)) {
+    const corners = polygon.split(';').map((pair) => pair.split(':').map(Number) as [number, number]).filter(([X, Y]) => Number.isFinite(X) && Number.isFinite(Y)).map(([X, Y]): Pt => [px(X), py(Y)])
+    if (corners.length >= 3) shapes.push({ t: 'poly', pts: corners, fill: 'rgba(147,197,253,0.45)' })
+  }
+  for (const item of list(q.get('circle'))) {
+    const [cx, cy, r] = item.split(':').map(Number) as [number, number, number]
+    if ([cx, cy, r].every(Number.isFinite)) shapes.push({ t: 'circle', c: [px(cx), py(cy)], r: r * sx, fill: 'none' })
+  }
+  const poly = (q.get('poly') ?? '').split('-').map((label) => at(label)).filter((p): p is Pt => !!p)
+  if (poly.length >= 3) shapes.push({ t: 'poly', pts: poly, fill: SOFT })
+  // Les droites pointillées (asymptotes, axes de symétrie) passent par-dessus un polygone coloré.
   for (const item of list(q.get('asym'))) {
     const [kind, v1, v2] = item.split(':')
     const [a, b] = [Number(v1), Number(v2)]
@@ -528,16 +539,6 @@ function plane(q: Params): Shape[] {
       shapes.push({ t: 'line', a: [px(from), py(a * from + b)], b: [px(to), py(a * to + b)], ...dashed })
     }
   }
-  for (const polygon of (q.get('fill') ?? '').split('|').filter(Boolean)) {
-    const corners = polygon.split(';').map((pair) => pair.split(':').map(Number) as [number, number]).filter(([X, Y]) => Number.isFinite(X) && Number.isFinite(Y)).map(([X, Y]): Pt => [px(X), py(Y)])
-    if (corners.length >= 3) shapes.push({ t: 'poly', pts: corners, fill: 'rgba(147,197,253,0.45)' })
-  }
-  for (const item of list(q.get('circle'))) {
-    const [cx, cy, r] = item.split(':').map(Number) as [number, number, number]
-    if ([cx, cy, r].every(Number.isFinite)) shapes.push({ t: 'circle', c: [px(cx), py(cy)], r: r * sx, fill: 'none' })
-  }
-  const poly = (q.get('poly') ?? '').split('-').map((label) => at(label)).filter((p): p is Pt => !!p)
-  if (poly.length >= 3) shapes.push({ t: 'poly', pts: poly, fill: SOFT })
   for (const item of list(q.get('seg'))) {
     const [a, b] = item.split('-').map(at)
     if (a && b) shapes.push({ t: 'line', a, b, color: INK, w: 2 })

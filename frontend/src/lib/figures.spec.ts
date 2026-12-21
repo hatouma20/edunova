@@ -44,6 +44,14 @@ describe('figures de géométrie', () => {
     expect(wide('from=-3&to=7&iv=5:2:cc')).toHaveLength(0)
   })
 
+  it('trace les axes de symétrie par-dessus le polygone coloré', () => {
+    const shapes = buildFigure('plane', 'bare=1&eq=1&x=-1:5&y=-1:5&pts=A:0:0,B:4:0,C:4:4,D:0:4&poly=A-B-C-D&asym=v:2,h:2')
+    const polygon = shapes.findIndex((s) => s.t === 'poly')
+    const dashed = shapes.map((s, i) => (s.t === 'line' && s.dash ? i : -1)).filter((i) => i >= 0)
+    expect(dashed).toHaveLength(2)
+    expect(dashed.every((i) => i > polygon)).toBe(true)
+  })
+
   it('trace le repère avec ses points, ses vecteurs et ses courbes', () => {
     const found = labels('plane', 'x=-2:6&y=-2:5&pts=A:1:2,B:4:3&seg=A-B&vec=A>B&axes=Re,Im')
     expect(found).toEqual(expect.arrayContaining(['A', 'B', 'Re', 'Im', 'O']))

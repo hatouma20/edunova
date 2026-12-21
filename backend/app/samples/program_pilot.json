@@ -893,7 +893,7 @@
     ],
     [
      "**Exercice 3 — Un minimum.** Soit $g(x) = xe^{x}$ sur $\\mathbb{R}$.\n1. Calculer $g'(x)$ et dresser le tableau de variation de $g$.\n2. Montrer que pour tout réel $x$ : $xe^{x}\\ge-\\dfrac1e$.\n3. L'équation $g(x) = -0{,}2$ admet-elle des solutions ? Combien ?",
-     "**1.** **Formule (dérivée d'un produit) :** $g'(x) = (x+1)e^{x}$, du signe de $x+1$ : $g$ décroît sur $]-\\infty,-1]$ et croît sur $[-1,+\\infty[$. Minimum $g(-1) = -\\dfrac1e$. Limites : $g\\to0$ en $-\\infty$ (croissances comparées), $g\\to+\\infty$ en $+\\infty$.\n\n**2.** Le minimum global est $-\\dfrac1e$, donc $g(x)\\ge-\\dfrac1e$ pour tout $x$.\n\n**3.** $-\\dfrac1e\\approx-0{,}368<-0{,}2<0$. Sur $]-\\infty,-1]$ : $g$ décroît de $0$ à $-0{,}368$ : une solution. Sur $[-1,+\\infty[$ : $g$ croît de $-0{,}368$ à $+\\infty$ : une solution (**théorème des valeurs intermédiaires**). Il y a donc **deux** solutions.",
+     "**1.** **Formule (dérivée d'un produit) :** $g'(x) = (x+1)e^{x}$, du signe de $x+1$ : $g$ décroît sur $]-\\infty,-1]$ et croît sur $[-1,+\\infty[$. Minimum $g(-1) = -\\dfrac1e$. Limites : $g\\to0$ en $-\\infty$ (croissances comparées), $g\\to+\\infty$ en $+\\infty$.\n\n![Courbe de g, son minimum M et la droite y = −0,2](fig:plane?x=-5:2&y=-1:4&fx=x*exp[x]&pts=M:-1:-0.37&asym=h:-0.2)\n\n**2.** Le minimum global est $-\\dfrac1e$, donc $g(x)\\ge-\\dfrac1e$ pour tout $x$.\n\n**3.** $-\\dfrac1e\\approx-0{,}368<-0{,}2<0$. Sur $]-\\infty,-1]$ : $g$ décroît de $0$ à $-0{,}368$ : une solution. Sur $[-1,+\\infty[$ : $g$ croît de $-0{,}368$ à $+\\infty$ : une solution (**théorème des valeurs intermédiaires**). Il y a donc **deux** solutions.",
      3
     ],
     [
@@ -2146,7 +2146,7 @@
     ],
     [
      "**Exercice 3 — Bénéfice (trinôme).** Le bénéfice d'une entreprise pour $q$ unités vendues est $B(q) = -2q^{2}+80q-300$ (en DT).\n1. Dresser le tableau de variation de $B$ et déterminer son maximum.\n2. Déterminer les valeurs de $q$ pour lesquelles l'entreprise est bénéficiaire.\n3. Quel est le seuil de rentabilité entier ?",
-     "**1.** **Propriété :** le sommet est en $x_S = -\\dfrac{b}{2a} = 20$. Comme $a=-2<0$, $B$ croît sur $[0,20]$ puis décroît ; maximum $B(20) = 500$ DT.\n\n**2.** En simplifiant par $-2$ : $q^{2}-40q+150 = 0$, $\\Delta = 1000$, $q = 20\\pm5\\sqrt{10}\\approx4{,}19$ ou $35{,}81$. **Règle :** un trinôme de coefficient dominant négatif est positif **entre** ses racines : $B(q)>0$ pour $q\\in]4{,}19;35{,}81[$.\n\n**3.** La plus petite quantité entière rentable est **$5$ unités** ($B(5) = -50+400-300 = 50>0$ alors que $B(4) = -32+320-300 = -12<0$).",
+     "**1.** **Propriété :** le sommet est en $x_S = -\\dfrac{b}{2a} = 20$. Comme $a=-2<0$, $B$ croît sur $[0,20]$ puis décroît ; maximum $B(20) = 500$ DT.\n\n![Bénéfice B(q) : sommet S(20 ; 500), racines A(4,19) et B(35,81)](fig:plane?x=0:40&y=-400:600&f=quad:-2:80:-300&pts=S:20:500,A:4.19:0,B:35.81:0&axes=q,DT)\n\n**2.** En simplifiant par $-2$ : $q^{2}-40q+150 = 0$, $\\Delta = 1000$, $q = 20\\pm5\\sqrt{10}\\approx4{,}19$ ou $35{,}81$. **Règle :** un trinôme de coefficient dominant négatif est positif **entre** ses racines : $B(q)>0$ pour $q\\in]4{,}19;35{,}81[$.\n\n**3.** La plus petite quantité entière rentable est **$5$ unités** ($B(5) = -50+400-300 = 50>0$ alors que $B(4) = -32+320-300 = -12<0$).",
      5
     ],
     [
