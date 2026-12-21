@@ -44,6 +44,18 @@ describe('figures de géométrie', () => {
     expect(wide('from=-3&to=7&iv=5:2:cc')).toHaveLength(0)
   })
 
+  it('trace une courbe par morceaux, un escalier et des points pleins ou vides', () => {
+    const paths = (query: string) => buildFigure('plane', query).filter((s) => s.t === 'path')
+    expect(paths('x=-2:3&y=-1:7&fx=x^2%2B1:-2:1;2*x:1:3')).toHaveLength(2)
+    expect(paths('x=-2:3&y=-1:7&fx=x^2:5:9')).toHaveLength(0)
+    const lines = buildFigure('plane', 'x=0:4&y=0:4&path=1:0;1:2;2:2').filter((s) => s.t === 'line' && s.w === 1.6)
+    expect(lines).toHaveLength(2)
+    const bold = buildFigure('plane', 'x=0:4&y=0:4&hl=1:0;3:0').filter((s) => s.t === 'line' && s.w === 5)
+    expect(bold).toHaveLength(1)
+    const dots = buildFigure('plane', 'x=0:4&y=0:4&dot=1:1&open=2:2').filter((s) => s.t === 'circle')
+    expect(dots.map((s) => s.t === 'circle' && s.fill)).toEqual(['#334155', '#fff'])
+  })
+
   it('trace les axes de symétrie par-dessus le polygone coloré', () => {
     const shapes = buildFigure('plane', 'bare=1&eq=1&x=-1:5&y=-1:5&pts=A:0:0,B:4:0,C:4:4,D:0:4&poly=A-B-C-D&asym=v:2,h:2')
     const polygon = shapes.findIndex((s) => s.t === 'poly')

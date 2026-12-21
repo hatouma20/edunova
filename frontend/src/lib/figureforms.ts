@@ -219,7 +219,11 @@ const AXES: Field = names('axes', 2, ['x', 'y'], l('Noms des axes', 'Axis names'
 const CURVES: Field = {
   type: 'rows', key: 'fx', label: l('Courbes : f(x) =', 'Curves: f(x) =', 'المنحنيات: f(x) ='), add: l('Ajouter une courbe', 'Add a curve', 'إضافة منحنى'), rowSep: ';',
   hint: l('Écrivez comme sur une calculatrice : x^2 - 3x + 1, 1/x, sqrt(x), exp(x), ln(x), sin(x).', 'Write as on a calculator: x^2 - 3x + 1, 1/x, sqrt(x), exp(x), ln(x), sin(x).', 'اكتب كما في الحاسبة: x^2 - 3x + 1 ، 1/x ، sqrt(x) ، exp(x) ، ln(x) ، sin(x).'),
-  cols: [{ key: 'e', label: l('Expression', 'Expression', 'العبارة'), ph: 'x^2 - 3x + 1', expr: true }], def: [{ e: 'x^2 - 2x - 1' }],
+  cols: [
+    { key: 'e', label: l('Expression', 'Expression', 'العبارة'), ph: 'x^2 - 3x + 1', expr: true },
+    { key: 'a', label: l('de (vide = tout)', 'from (empty = all)', 'من (فارغ = الكل)'), kind: 'number', optional: true },
+    { key: 'b', label: l('à', 'to', 'إلى'), kind: 'number', optional: true },
+  ], def: [{ e: 'x^2 - 2x - 1' }],
 }
 const LINES: Field = {
   type: 'rows', key: 'line', label: l('Droites : y = a·x + b', 'Lines: y = a·x + b', 'مستقيمات: y = a·x + b'), add: l('Ajouter une droite', 'Add a line', 'إضافة مستقيم'),

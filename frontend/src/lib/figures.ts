@@ -495,13 +495,24 @@ function plane(q: Params): Shape[] {
   const [domLo, domHi] = q.get('dom') ? (q.get('dom') ?? '').split(':').map(Number) : [Number.NaN, Number.NaN]
   const lo = Math.max(xmin, Number.isFinite(domLo) ? (domLo as number) : xmin)
   const hi = Math.min(xmax, Number.isFinite(domHi) ? (domHi as number) : xmax)
-  const curves = [...list(q.get('f')).map(curveOf), ...(q.get('fx') ?? '').split(';').filter(Boolean).map(expression)]
-  for (const fn of curves) {
+  // `fx=expression:de:à` limite une courbe à son propre intervalle (fonction définie par morceaux).
+  const piece = (value: string | undefined): number | undefined => (value !== undefined && value !== '' && Number.isFinite(Number(value)) ? Number(value) : undefined)
+  const curves = [
+    ...list(q.get('f')).map((item) => ({ fn: curveOf(item), from: undefined, to: undefined })),
+    ...(q.get('fx') ?? '').split(';').filter(Boolean).map((item) => {
+      const [source = '', from, to] = item.split(':')
+      return { fn: expression(source), from: piece(from), to: piece(to) }
+    }),
+  ]
+  for (const { fn, from, to } of curves) {
     if (!fn) continue
     let d = ''
     let pen = false
+    const start = Math.max(lo, from ?? lo)
+    const end = Math.min(hi, to ?? hi)
+    if (end <= start) continue
     for (let i = 0; i <= 160; i += 1) {
-      const x = lo + ((hi - lo) * i) / 160
+      const x = start + ((end - start) * i) / 160
       const y = fn(x)
       if (!Number.isFinite(y) || y < ymin - 0.2 || y > ymax + 0.2) { pen = false; continue }
       d += `${pen ? 'L' : 'M'} ${px(x).toFixed(1)} ${py(y).toFixed(1)} `
@@ -550,6 +561,18 @@ function plane(q: Params): Shape[] {
   for (const item of list(q.get('vec'))) {
     const [a, b] = item.split('>').map(at)
     if (a && b) shapes.push(...arrow(a, b, ACCENT))
+  }
+  // `path=x:y;x:y;…` trace une ligne brisée (escalier d'une suite) ; `hl=` la même en gras et en couleur ;
+  // `dot=x:y,…` et `open=x:y,…` posent un point plein ou vide, sans nom.
+  const polyline = (value: string | null): Pt[][] =>
+    (value ?? '').split('|').filter(Boolean).map((chain) => chain.split(';').map((pair) => pair.split(':').map(Number) as [number, number]).filter(([X, Y]) => Number.isFinite(X) && Number.isFinite(Y)).map(([X, Y]): Pt => [px(X), py(Y)]))
+  for (const chain of polyline(q.get('path'))) for (let i = 1; i < chain.length; i += 1) shapes.push({ t: 'line', a: chain[i - 1] as Pt, b: chain[i] as Pt, color: INK, w: 1.6 })
+  for (const chain of polyline(q.get('hl'))) for (let i = 1; i < chain.length; i += 1) shapes.push({ t: 'line', a: chain[i - 1] as Pt, b: chain[i] as Pt, color: ACCENT, w: 5 })
+  for (const [key, fill] of [['dot', INK], ['open', '#fff']] as const) {
+    for (const item of list(q.get(key))) {
+      const [X, Y] = item.split(':').map(Number) as [number, number]
+      if (Number.isFinite(X) && Number.isFinite(Y)) shapes.push({ t: 'circle', c: [px(X), py(Y)], r: 4, fill })
+    }
   }
   for (const [label, p] of named) {
     shapes.push({ t: 'circle', c: p, r: 3.5, fill: INK }, text([p[0] + 11, p[1] - 9], label, { bold: true }))

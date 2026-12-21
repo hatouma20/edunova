@@ -60,3 +60,14 @@ describe('courbes écrites comme sur une calculatrice', () => {
     expect(typed).toEqual(written)
   })
 })
+
+describe('courbe limitée à un intervalle', () => {
+  it('garde le domaine de chaque courbe à l’aller-retour', () => {
+    const form = FIGURE_FORMS.find((f) => f.id === 'plane-curve')
+    expect(form).toBeDefined()
+    if (!form) return
+    const values = readQuery(form, 'x=-2:3&y=-1:7&fx=x^2%2B1:-2:1;2*x:1:3')
+    expect(values['fx']).toEqual([{ e: 'x^2+1', a: '-2', b: '1' }, { e: '2*x', a: '1', b: '3' }])
+    expect(buildQuery(form, values)).toContain('fx=x^2%2B1:-2:1;2*x:1:3')
+  })
+})
