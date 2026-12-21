@@ -210,7 +210,7 @@
     "unauthenticated": "Connectez-vous pour continuer.",
     "csrf_failed": "Session expirée. Rechargez la page.",
     "not_found": "Élément introuvable.",
-    "slot_overlap": "Ce créneau en chevauche un autre.",
+    "slot_overlap": "Vous avez déjà un créneau à ce moment-là. Pour recevoir plusieurs élèves en même temps, ouvrez ce créneau, cliquez sur « Modifier le créneau » et augmentez le nombre de places ; sinon choisissez une autre heure.",
     "slot_in_the_past": "Choisissez une date à venir.",
     "profile_not_approved": "Votre profil doit d’abord être validé.",
     "slot_full": "Plus de place disponible.",

@@ -210,7 +210,7 @@
     "unauthenticated": "Sign in to continue.",
     "csrf_failed": "Session expired. Reload the page.",
     "not_found": "Not found.",
-    "slot_overlap": "This slot overlaps another one.",
+    "slot_overlap": "You already have a slot at that time. To welcome several students at once, open that slot, click “Edit slot” and raise the number of places; otherwise pick another time.",
     "slot_in_the_past": "Choose a future date.",
     "profile_not_approved": "Your profile must be approved first.",
     "slot_full": "No place left.",
