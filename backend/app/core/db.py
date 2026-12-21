@@ -33,4 +33,5 @@ def build_engine(settings: Settings) -> Engine:
 
 def get_db(request: Request) -> Iterator[Session]:
     with request.app.state.session_factory() as session:
+        session.info["settings"] = request.app.state.settings  # liens de visio signés
         yield session

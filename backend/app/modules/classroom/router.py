@@ -11,6 +11,7 @@ from fastapi import APIRouter, Header, Request
 from fastapi.responses import FileResponse
 from sqlalchemy import select
 
+from app.core import meeting
 from app.core.errors import ApiError
 from app.modules.booking.service import family_of, new_meeting_link
 from app.modules.classroom.models import ClassSession
@@ -42,14 +43,17 @@ def audience(db: Db, course_id: uuid.UUID) -> list[uuid.UUID]:
     ]
 
 
-def out(session: ClassSession, *, show_link: bool) -> SessionOut:
+def out(db: Db, session: ClassSession, user: User, *, show_link: bool) -> SessionOut:
+    link = meeting.signed(
+        db, session.meeting_url, name=user.full_name, moderator=user.role == "teacher"
+    )
     return SessionOut(
         id=session.id,
         course_id=session.course_id,
         title=session.title,
         starts_at=session.starts_at,
         ends_at=session.ends_at,
-        meeting_url=session.meeting_url if show_link else None,
+        meeting_url=link if show_link else None,
         has_recording=session.recording_file is not None,
     )
 
@@ -87,7 +91,7 @@ def teacher_list(course_id: uuid.UUID, teacher: Teacher, db: Db) -> list[Session
         .where(ClassSession.course_id == course_id)
         .order_by(ClassSession.starts_at.desc())
     )
-    return [out(row, show_link=True) for row in rows]
+    return [out(db, row, teacher, show_link=True) for row in rows]
 
 
 @router.post("/teacher/courses/{course_id}/sessions", status_code=201)
@@ -117,7 +121,7 @@ def create(
         at=session.starts_at.astimezone(UTC).isoformat(),
     )
     db.commit()
-    return out(session, show_link=True)
+    return out(db, session, teacher, show_link=True)
 
 
 @router.delete("/teacher/sessions/{session_id}", status_code=204)
@@ -154,7 +158,9 @@ def follower_list(course_id: uuid.UUID, user: CurrentUser, db: Db) -> list[Sessi
         .where(ClassSession.course_id == course_id)
         .order_by(ClassSession.starts_at.desc())
     )
-    return [out(row, show_link=user.role == "teacher" or link_is_open(row)) for row in rows]
+    return [
+        out(db, row, user, show_link=user.role == "teacher" or link_is_open(row)) for row in rows
+    ]
 
 
 @router.get("/sessions/{session_id}/recording")

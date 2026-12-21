@@ -18,6 +18,11 @@ class Settings(BaseSettings):
     # Salles de visio créées automatiquement pour les séances en ligne (Jitsi). Une instance
     # hébergée par vos soins se règle ici : MEETING_BASE_URL=https://visio.exemple.tn
     meeting_base_url: str = "https://meet.jit.si"
+    # Jitsi hébergé par vos soins avec authentification par jeton : identifiant et secret communs
+    # (JWT_APP_ID / JWT_APP_SECRET de Jitsi). Sans secret, les liens restent ouverts à tous.
+    jitsi_jwt_app_id: str = "edunova"
+    jitsi_jwt_secret: str = ""
+    jitsi_xmpp_domain: str = "meet.jitsi"
     # Enregistrements des séances de classe : dossier (volume) et jeton de l'enregistreur Jibri.
     # Sans jeton, la réception des enregistrements reste fermée.
     recordings_dir: str = "/data/recordings"

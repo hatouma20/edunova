@@ -5,6 +5,7 @@ from datetime import UTC, datetime
 from sqlalchemy import ColumnElement, func, or_, select
 from sqlalchemy.orm import Session, aliased
 
+from app.core import meeting
 from app.core.errors import ApiError
 from app.modules.booking.models import ACTIVE_STATUSES, Booking, Review, TeacherSlot
 from app.modules.booking.schemas import BookingOut, SlotOut
@@ -54,8 +55,15 @@ def new_meeting_link(base_url: str) -> str:
 
 def slot_out(db: Session, slot: TeacherSlot, *, own: bool = False) -> SlotOut:
     """`own` : la liste de l'enseignant, seule à montrer les liens de séance."""
+    owner = db.get(User, slot.teacher_id) if own and slot.meeting_url else None
     return SlotOut(
-        meeting_url=slot.meeting_url if own else None,
+        meeting_url=(
+            meeting.signed(
+                db, slot.meeting_url, name=owner.full_name if owner else "", moderator=True
+            )
+            if own
+            else None
+        ),
         recording_url=slot.recording_url if own else None,
         id=slot.id,
         starts_at=slot.starts_at,
@@ -153,22 +161,24 @@ def list_bookings(db: Session, user: User, booking_id: uuid.UUID | None = None) 
             student_id=booking.student_id,
             student_name=student_name,
             reviewed=review_id is not None,
-            **links(user, booking, slot),
+            **links(db, user, booking, slot),
         )
         for booking, slot, teacher_name, student_name, review_id in db.execute(query)
     ]
 
 
-def links(user: User, booking: Booking, slot: TeacherSlot) -> dict[str, str | None]:
+def links(db: Session, user: User, booking: Booking, slot: TeacherSlot) -> dict[str, str | None]:
     """L'enseignant voit toujours ses liens ; l'élève et ses parents seulement ceux d'une séance
     en ligne confirmée (le lien d'enregistrement, une fois la séance finie)."""
-    if user.role == "teacher":
-        return {"meeting_url": slot.meeting_url, "recording_url": slot.recording_url}
+    teacher = user.role == "teacher"
+    link = meeting.signed(db, slot.meeting_url, name=user.full_name, moderator=teacher)
+    if teacher:
+        return {"meeting_url": link, "recording_url": slot.recording_url}
     if booking.status != "confirmed" or slot.cancelled_at or slot.mode != "online":
         return {"meeting_url": None, "recording_url": None}
     finished = slot.ends_at <= datetime.now(UTC)
     return {
-        "meeting_url": slot.meeting_url if not finished else None,
+        "meeting_url": link if not finished else None,
         "recording_url": slot.recording_url if finished else None,
     }
 

@@ -12,6 +12,10 @@
 ## Réglages (.env.prod)
 - `RECORDING_TOKEN` : long secret aléatoire (`openssl rand -hex 32`). Vide = réception fermée.
 - `MEETING_BASE_URL` : adresse de votre Jitsi (par défaut `https://meet.jit.si`, qui n'enregistre pas).
+- `JITSI_JWT_APP_ID` (défaut `edunova`) et `JITSI_JWT_SECRET` : authentification par jeton d'un Jitsi hébergé.
+  Ils doivent être identiques à `JWT_APP_ID` / `JWT_APP_SECRET` de Jitsi. EduNova signe alors chaque lien
+  de salle (`?jwt=…`, valable 8 h) : l'enseignant y est modérateur et seul à pouvoir enregistrer, personne
+  d'autre ne peut créer de salle sur votre serveur. Sans secret, les liens restent ouverts.
 
 ## Enregistrement automatique (Jibri)
 `deploy/visio/finalize.sh` est le script de fin d'enregistrement de Jibri (`finalize_recording_script_path`).

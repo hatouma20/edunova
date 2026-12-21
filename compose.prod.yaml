@@ -41,6 +41,10 @@ services:
       AI_URL: ${AI_URL:-}
       # Enregistrements des séances en direct : sans jeton, la réception reste fermée.
       RECORDING_TOKEN: ${RECORDING_TOKEN:-}
+      # Visio hébergée (voir docs/VISIO.md) : adresse de Jitsi et secret des jetons d'accès.
+      MEETING_BASE_URL: ${MEETING_BASE_URL:-https://meet.jit.si}
+      JITSI_JWT_APP_ID: ${JITSI_JWT_APP_ID:-edunova}
+      JITSI_JWT_SECRET: ${JITSI_JWT_SECRET:-}
     volumes:
       - recordings:/data/recordings
     depends_on:
