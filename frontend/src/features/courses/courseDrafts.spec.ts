@@ -140,14 +140,19 @@ describe('adding lessons from a document or the assistant', () => {
     expect(wrapper.find('[data-test="draft-lesson"] textarea').exists()).toBe(false)
   })
 
-  it('extracts editable text by default and lets the teacher ask for the page images instead', async () => {
+  it('imports the PDF faithfully by default and lets the teacher ask for text only or the page images', async () => {
     const { wrapper, calls } = await open()
     await choose(wrapper, new File(['%PDF-1.4'], 'Le cours.pdf', { type: 'application/pdf' }))
-    expect(calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=text&name=Le%20cours.pdf')
+    expect(calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=faithful&name=Le%20cours.pdf')
 
     const again = await open()
     await again.wrapper.get('[data-test="pdf-mode"] input[value="pages"]').setValue(true)
     await choose(again.wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
     expect(again.calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=pages')
+
+    const textOnly = await open()
+    await textOnly.wrapper.get('[data-test="pdf-mode"] input[value="text"]').setValue(true)
+    await choose(textOnly.wrapper, new File(['%PDF-1.4'], 'cours.pdf', { type: 'application/pdf' }))
+    expect(textOnly.calls.find((call) => call.key === 'POST /teacher/courses/c1/import')?.url).toContain('mode=text')
   })
 })

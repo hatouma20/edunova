@@ -509,6 +509,8 @@
       "attachOriginal": "Also attach the original file to the first lesson (exact layout, 5 MB maximum)",
       "preview": "Formatting preview",
       "pdfMode": "For a PDF:",
+      "mode_faithful": "Faithful to the PDF (recommended)",
+      "mode_faithful_hint": "readable text stays editable; formulas, diagrams, tables and Arabic text are kept exactly as they are, as images you can move or delete",
       "mode_pages": "Keep the layout",
       "mode_pages_hint": "each page becomes an image identical to the PDF, but not editable (60 pages at most)",
       "mode_text": "Editable text (recommended)",

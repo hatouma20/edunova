@@ -509,6 +509,8 @@
       "attachOriginal": "Joindre aussi le fichier d'origine à la première leçon (mise en page exacte, 5 Mo maximum)",
       "preview": "Aperçu de la mise en forme",
       "pdfMode": "Pour un PDF :",
+      "mode_faithful": "Fidèle au PDF (recommandé)",
+      "mode_faithful_hint": "le texte lisible reste modifiable ; formules, schémas, tableaux et textes en arabe sont repris tels quels, en images exactes que l'on peut déplacer ou supprimer",
       "mode_pages": "Garder la mise en page",
       "mode_pages_hint": "chaque page devient une image identique au PDF, mais non modifiable (60 pages au plus)",
       "mode_text": "Texte modifiable (recommandé)",

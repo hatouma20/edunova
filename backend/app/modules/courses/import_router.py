@@ -8,7 +8,7 @@ from fastapi import APIRouter, Depends, Request
 from pydantic import BaseModel
 
 from app.core.errors import ApiError
-from app.modules.courses import images, importer
+from app.modules.courses import images, importer, pdf_faithful
 from app.modules.courses.schemas import Title
 from app.modules.courses.teacher_router import Teacher, own_course
 from app.modules.users.deps import Db
@@ -50,7 +50,7 @@ def import_document(
     teacher: Teacher,  # avant le corps : un inconnu ne doit rien pouvoir envoyer
     data: Annotated[bytes, Depends(document_body)],
     db: Db,
-    mode: Literal["text", "pages"] = "text",
+    mode: Literal["text", "pages", "faithful"] = "text",
     name: str = "",
     target: Literal["lesson", "question"] = "lesson",
 ) -> ImportDraft:
@@ -64,10 +64,19 @@ def import_document(
         document, truncated = importer.pdf_pages(data)
         lessons = importer.page_lessons(document.blocks, course_title(name))
     else:
-        document = importer.read(data)
-        blocks = document.blocks
         limit = importer.QUESTION_LIMIT if questions else importer.LESSON_LIMIT
-        lessons, truncated = importer.to_lessons(blocks, language, limit) if blocks else ([], False)
+        if mode == "faithful" and data.startswith(b"%PDF-"):
+            # Texte sûr en texte, formules et figures en image exacte (voir pdf_faithful.py).
+            document, cut = pdf_faithful.pdf_faithful(data)
+        else:
+            document, cut = importer.read(data), False
+        blocks = document.blocks
+        lessons, truncated = (
+            importer.to_lessons(blocks, language, limit, course_title(name) if name else "")
+            if blocks
+            else ([], False)
+        )
+        truncated = truncated or cut
     if not lessons:
         raise ApiError(422, "import_empty", "No readable text was found in this document")
     # Seules les images des leçons gardées sont enregistrées.

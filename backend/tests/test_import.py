@@ -8,7 +8,7 @@ from typing import Any
 import pytest
 from fastapi.testclient import TestClient
 
-from app.modules.courses import importer
+from app.modules.courses import importer, pdf_faithful
 from tests.conftest import Signup
 from tests.helpers import approved_teacher
 from tests.test_courses import COURSE
@@ -23,9 +23,12 @@ EQUATIONS = (
 
 
 def pdf(lines: list[str]) -> bytes:
-    stream = (
+    return pdf_from(
         "BT /F1 12 Tf 72 720 Td 16 TL\n" + "\n".join(f"({line}) Tj T*" for line in lines) + "\nET"
     )
+
+
+def pdf_from(stream: str) -> bytes:
     objects = [
         "<</Type/Catalog/Pages 2 0 R>>",
         "<</Type/Pages/Kids[3 0 R]/Count 1>>",
@@ -246,3 +249,100 @@ def test_only_the_author_may_import(signup: Signup, admin: TestClient) -> None:
 
     assert send(intruder, course_id, data).status_code == 404
     assert send(signup("student"), course_id, data).status_code == 403
+
+
+def at(x: int, y: int, text: str) -> str:
+    return f"BT /F1 12 Tf {x} {y} Td ({text}) Tj ET\n"
+
+
+FIGURE = "200 450 m 320 450 l 260 560 l h S\n"  # un triangle tracé : ce n'est pas une image du PDF
+BEFORE = "The triangle ABC has three sides and three angles that we study here."
+AFTER = "The sum of the three angles of a triangle is always one hundred and eighty."
+
+
+def faithful(teacher: TestClient, course_id: str, data: bytes, **query: str) -> Any:
+    params = "&".join(["mode=faithful", *(f"{k}={v}" for k, v in query.items())])
+    return teacher.post(f"/api/v1/teacher/courses/{course_id}/import?{params}", content=data)
+
+
+def test_faithful_keeps_readable_text_and_turns_a_drawing_into_an_exact_image(
+    owner: tuple[TestClient, str],
+) -> None:
+    teacher, course_id = owner
+    stream = at(72, 720, BEFORE) + FIGURE + at(72, 380, AFTER)
+    response = faithful(teacher, course_id, pdf_from(stream))
+    assert response.status_code == 200, response.text
+    lesson = response.json()["lessons"][0]
+    figure, last = lesson["content"].split("\n\n")  # la première ligne titre la leçon
+    assert lesson["title"] == BEFORE and last == AFTER
+    assert figure.startswith("![](img:") and figure.endswith(")")
+    image = teacher.get(f"/api/v1/courses/{course_id}/images/{figure[8:-1]}")
+    assert image.status_code == 200
+    assert image.headers["content-type"] == "image/png"
+
+
+def test_faithful_turns_a_stacked_fraction_into_an_image(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    fraction = at(100, 600, "1") + "95 596 m 115 596 l S\n" + at(100, 586, "2")
+    stream = at(72, 720, BEFORE) + fraction + at(72, 500, AFTER)
+    content = faithful(teacher, course_id, pdf_from(stream)).json()["lessons"][0]["content"]
+    parts = content.split("\n\n")
+    assert len(parts) == 2 and parts[0].startswith("![](img:") and parts[1] == AFTER
+
+
+def test_faithful_on_a_plain_text_pdf_gives_the_same_text_and_no_image(
+    owner: tuple[TestClient, str],
+) -> None:
+    teacher, course_id = owner
+    data = pdf([BEFORE, AFTER])
+    plain = send(teacher, course_id, data).json()["lessons"]
+    exact = faithful(teacher, course_id, data).json()["lessons"]
+    assert exact == plain
+    assert "img:" not in exact[0]["content"]
+
+
+def test_faithful_also_cuts_an_exam_into_parts_that_fit_a_question(
+    owner: tuple[TestClient, str],
+) -> None:
+    teacher, course_id = owner
+    stream = "".join(at(72, 760 - 30 * i, f"{BEFORE} {i}") + FIGURE for i in range(1))
+    response = faithful(teacher, course_id, pdf_from(stream), target="question", name="Examen.pdf")
+    assert response.status_code == 200
+    for lesson in response.json()["lessons"]:
+        assert len(lesson["content"]) + len(lesson["title"]) <= 2000
+
+
+def test_faithful_leaves_a_word_document_as_it_is(owner: tuple[TestClient, str]) -> None:
+    teacher, course_id = owner
+    data = docx(
+        [
+            ("Chapitre 1", "Heading1"),
+            (FRACTIONS, None),
+            ("Chapitre 2", "Heading1"),
+            (EQUATIONS, None),
+        ]
+    )
+    response = faithful(teacher, course_id, data)
+    assert [lesson["title"] for lesson in response.json()["lessons"]] == [
+        "Chapitre 1",
+        "Chapitre 2",
+    ]
+
+
+def test_right_to_left_and_lost_symbols_are_never_trusted_as_text() -> None:
+    def chars(text: str) -> list[pdf_faithful.Char]:
+        return [pdf_faithful.Char(c, 10.0 * i, 0, 10.0 * i + 8, 10) for i, c in enumerate(text)]
+
+    assert pdf_faithful.readable(chars("Un triangle ABC"))
+    assert not pdf_faithful.readable(chars("المثلثات المتقايسة"))
+    assert not pdf_faithful.readable(
+        chars("AB \uf05bAC\uf05d")
+    )  # crochets d'une police de formules
+    assert not pdf_faithful.readable(chars("lettre \ufffd"))
+
+
+def test_a_scanned_page_stays_an_image_even_with_a_text_layer() -> None:
+    page = pdf_faithful.Band(10, 30, [pdf_faithful.Char("a", 0, 10, 8, 30)])
+    ink = pdf_faithful.Image.new("L", (100, 60), 255)
+    pdf_faithful.classify(ink, [page], [(0.0, 0.0, 100.0, 60.0)], [])
+    assert page.kind == "image"

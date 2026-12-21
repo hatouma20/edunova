@@ -83,6 +83,10 @@
   l'utilisateur non privilégié du conteneur. Si ce risque est jugé trop grand, retirer le paquet du
   Dockerfile : l'import répond alors « .doc non pris en charge » et reste ouvert au .docx et au PDF.
 - Un PDF scanné n'a pas de texte : l'import le dit (aucune reconnaissance de caractères).
+- Mode « fidèle » (défaut pour un PDF) : la page est dessinée par pdfium puis découpée en lignes ; le texte
+  n'est gardé que pour une ligne sûre (gauche→droite, encre couverte par le texte, sans fraction, tableau
+  ni image derrière), le reste devient des morceaux d'image ré-encodés (PNG gris ou JPEG), 200 au plus,
+  60 pages au plus. Aucun modèle d'IA n'intervient, aucun code du PDF n'est exécuté.
 - Images importées (PDF, .docx) : décodées puis ré-encodées en JPEG/PNG (rien du fichier d'origine
   n'est servi), au plus 30 par import, 1,5 Mo chacune, 40 Mo par cours ; seuls PNG/JPEG/GIF/BMP
   sont lus. Elles ne se lisent qu'avec le droit de lire le cours (`GET /courses/{id}/images/{id}`)

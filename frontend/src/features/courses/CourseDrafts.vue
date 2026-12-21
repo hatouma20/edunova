@@ -26,8 +26,9 @@ const added = ref(0)
 // Le fichier importé, joint tel quel à la première leçon (PDF et .docx seulement).
 const original = ref<File | null>(null)
 const attachOriginal = ref(true)
-// PDF : `text` (par défaut) met le texte dans l'éditeur, modifiable ; `pages` garde la mise en page en images.
-const pdfMode = ref<'pages' | 'text'>('text')
+// PDF : `faithful` (par défaut) garde le texte sûr modifiable et reprend le reste en images exactes ;
+// `text` ne garde que le texte ; `pages` met chaque page en image.
+const pdfMode = ref<'faithful' | 'text' | 'pages'>('faithful')
 const canAttach = computed(() => {
   const file = original.value
   return source.value === 'import' && !!file && file.size <= MAX_ATTACHMENT && /\.(pdf|docx)$/i.test(file.name)
@@ -105,7 +106,7 @@ async function addAll() {
       <p class="muted">{{ t('courses.quick.importHint') }}</p>
       <fieldset class="flex flex-col gap-1.5 text-sm" data-test="pdf-mode">
         <legend class="mb-1 font-semibold">{{ t('courses.quick.pdfMode') }}</legend>
-        <label v-for="option in (['pages', 'text'] as const)" :key="option" class="flex items-start gap-2">
+        <label v-for="option in (['faithful', 'text', 'pages'] as const)" :key="option" class="flex items-start gap-2">
           <input v-model="pdfMode" type="radio" name="pdf-mode" :value="option" class="mt-1 size-4" />
           <span><strong>{{ t(`courses.quick.mode_${option}`) }}</strong> — {{ t(`courses.quick.mode_${option}_hint`) }}</span>
         </label>

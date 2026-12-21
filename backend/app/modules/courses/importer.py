@@ -60,6 +60,7 @@ HEADING = re.compile(
 )
 SENTENCE_END = ".!?:;…؟)"
 IMAGE_LINE = re.compile(r"!\[\]\(img:\d+\)")
+IMAGE_WEIGHT = 120  # une image compte autant de caractères : sa ligne s'allonge à l'enregistrement
 # Titres de secours, dans la langue du cours.
 PART = {"fr": "Partie", "en": "Part", "ar": "جزء"}
 INTRO = {"fr": "Introduction", "en": "Introduction", "ar": "مقدمة"}
@@ -521,18 +522,23 @@ def read(data: bytes) -> Document:
     raise ApiError(415, "import_unsupported", "Only PDF and Word files are accepted")
 
 
+def size(text: str) -> int:
+    """Longueur d'un texte ; une image compte IMAGE_WEIGHT (sa ligne s'allonge au stockage)."""
+    return len(text) + sum(IMAGE_WEIGHT - len(m.group()) for m in IMAGE_LINE.finditer(text))
+
+
 def chunks(
     text: str, title: str, limit: int = LESSON_LIMIT, target: int = LESSON_CHARS
 ) -> list[tuple[str, str]]:
     """Coupe un texte trop long en parties de taille raisonnable, à la fin d'un paragraphe."""
-    if len(text) <= limit:
+    if size(text) <= limit:
         return [(title, text)]
     parts, current = [], ""
     for paragraph in text.split("\n\n"):
         while len(paragraph) > limit:  # un paragraphe démesuré : coupe sèche
             parts.append(paragraph[:target])
             paragraph = paragraph[target:]
-        if current and len(current) + len(paragraph) > target:
+        if current and size(current) + size(paragraph) > target:
             parts.append(current)
             current = ""
         current = f"{current}\n\n{paragraph}" if current else paragraph
@@ -579,11 +585,12 @@ def weave(parts: list[str]) -> str:
 
 
 def to_lessons(
-    blocks: list[Block], language: str = "fr", limit: int = LESSON_LIMIT
+    blocks: list[Block], language: str = "fr", limit: int = LESSON_LIMIT, fallback: str = ""
 ) -> tuple[list[tuple[str, str]], bool]:
     """Les leçons (titre, texte balisé) et un drapeau : le document a été tronqué.
 
-    `limit` : taille maximale d'une partie (celle d'une question d'examen est plus petite)."""
+    `limit` : taille maximale d'une partie (celle d'une question d'examen est plus petite) ;
+    `fallback` : titre d'une leçon que le document ne titre pas (sinon « Partie 1 »)."""
     target = min(LESSON_CHARS, limit)
 
     def chunks_of(text: str, title: str) -> list[tuple[str, str]]:
@@ -597,7 +604,9 @@ def to_lessons(
         first = plain(blocks[0].text)
         titled = len(blocks) > 1 and len(first) <= 90 and not blocks[0].text.startswith("![")
         body = weave([render(b, cut) for b in (blocks[1:] if titled else blocks)])
-        lessons = chunks_of(body, short(first, 80) if titled else f"{PART[language]} 1")
+        lessons = chunks_of(
+            body, short(first, 80) if titled else (fallback or f"{PART[language]} 1")
+        )
     else:
         title = ""
         section: list[str] = []
@@ -609,7 +618,11 @@ def to_lessons(
             else:
                 section.append(render(block, cut))
         lessons += chunks_of(weave(section), title or INTRO[language])
-    kept = [(t if len(t) >= 3 else PART[language], c) for t, c in lessons if len(c.strip()) >= 20]
+    kept = [
+        (t if len(t) >= 3 else PART[language], c)
+        for t, c in lessons
+        if len(c.strip()) >= 20 or IMAGE_LINE.search(c)
+    ]
     return kept[:MAX_LESSONS], len(kept) > MAX_LESSONS or sum(
         len(b.text) for b in blocks
     ) > MAX_TEXT

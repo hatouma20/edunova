@@ -60,7 +60,7 @@ async function importFile(event: Event) {
   if (file.size > MAX_IMPORT) importing.error.value = 'file_too_large'
   else {
     await importing.run(async () => {
-      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `/teacher/courses/${props.courseId}/import?target=question&name=${encodeURIComponent(file.name)}`, file)
+      const draft = await api<{ lessons: { title: string; content: string }[]; truncated: boolean }>('POST', `/teacher/courses/${props.courseId}/import?mode=faithful&target=question`, file)
       form.questions = form.questions.filter((q) => q.prompt.trim() || q.choices.trim())
       for (const part of draft.lessons) {
         const heading = GENERIC_TITLE.test(part.title.trim()) ? '' : `**${part.title.trim()}**\n\n`
