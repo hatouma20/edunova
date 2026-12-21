@@ -3109,5 +3109,551 @@
     ]
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "1re année secondaire : calcul algébrique, équations et problèmes",
+  "d": "Identités remarquables, équations et inéquations, mise en équation ; série pilote et contrôle corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Calcul algébrique et identités remarquables",
+    "## 🎯 Les trois identités\n> **Théorème (identités remarquables) :**\n> $(a+b)^{2} = a^{2}+2ab+b^{2}$ ; $(a-b)^{2} = a^{2}-2ab+b^{2}$ ; $(a-b)(a+b) = a^{2}-b^{2}$.\n\n**Factoriser** = transformer une somme en produit : facteur commun, identité remarquable, ou regroupement.\n\n⚠️ **Piège :** $(a+b)^{2}\\ne a^{2}+b^{2}$ : il manque le double produit $2ab$.",
+    [
+     [
+      "Le développement de $(x+3)^{2}$ est :",
+      [
+       "$x^{2}+6x+9$",
+       "$x^{2}+9$",
+       "$x^{2}+3x+9$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** $(a+b)^{2} = a^{2}+2ab+b^{2}$.\n\n**Solution :** $a=x$, $b=3$ donne $x^{2}+6x+9$.\n\n**Pourquoi les autres choix sont faux :**\n- $x^{2}+9$ : on a oublié le double produit $2\\times x\\times3 = 6x$\n- $x^{2}+3x+9$ : le double produit vaut $6x$ et non $3x$"
+     ],
+     [
+      "La factorisation de $x^{2}-16$ est :",
+      [
+       "$(x-4)(x+4)$",
+       "$(x-4)^{2}$",
+       "$(x-8)(x+2)$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** $a^{2}-b^{2} = (a-b)(a+b)$.\n\n**Solution :** $16 = 4^{2}$.\n\n**Pourquoi les autres choix sont faux :**\n- $(x-4)^{2}$ : ce carré donnerait $x^{2}-8x+16$\n- $(x-8)(x+2)$ : ce produit donne $x^{2}-6x-16$ : le terme en $x$ n'existe pas dans $x^{2}-16$"
+     ],
+     [
+      "$\\dfrac{x^{2}-9}{x-3}$ avec $x\\ne3$ se simplifie en :",
+      [
+       "$x+3$",
+       "$x-3$",
+       "$x^{2}-3$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** $x^{2}-9 = (x-3)(x+3)$.\n\n**Solution :** On simplifie le facteur commun $x-3\\neq0$.\n\n**Pourquoi les autres choix sont faux :**\n- $x-3$ : on a gardé le mauvais facteur\n- $x^{2}-3$ : on ne peut pas simplifier des termes d'une somme"
+     ]
+    ]
+   ],
+   [
+    "Équations et inéquations du premier degré",
+    "## 🛠️ Règles\n> **Propriété :** on peut ajouter ou soustraire le même nombre aux deux membres ; on peut multiplier par un nombre non nul. Multiplier ou diviser par un nombre **négatif** change le sens d'une inégalité.\n\n- **Produit nul :** $AB=0\\iff A=0$ ou $B=0$.\n- **Tableau de signes** pour un produit ou un quotient.\n\n⚠️ **Piège :** $-2x<6\\iff x>-3$ (le sens change).",
+    [
+     [
+      "La solution de $3x-5 = 2x+4$ est :",
+      [
+       "$x = 9$",
+       "$x = -1$",
+       "$x = \\dfrac95$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** on ajoute ou retranche le même terme aux deux membres.\n\n**Solution :** $3x-2x = 4+5$ donc $x = 9$.\n\n**Pourquoi les autres choix sont faux :**\n- $x = -1$ : on a retranché au lieu d'additionner $5$ : $x = 4+5$\n- $x = \\dfrac95$ : on a regroupé $3x$ et $2x$ en $5x$ par erreur"
+     ],
+     [
+      "L'inéquation $-2x\\ge6$ a pour solutions :",
+      [
+       "$x\\le-3$",
+       "$x\\ge-3$",
+       "$x\\le3$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** diviser par un nombre négatif inverse l'inégalité.\n\n**Solution :** $x\\le\\dfrac{6}{-2} = -3$.\n\n**Pourquoi les autres choix sont faux :**\n- $x\\ge-3$ : on a oublié d'inverser le sens en divisant par $-2$\n- $x\\le3$ : $\\dfrac{6}{-2} = -3$ et non $3$"
+     ],
+     [
+      "Les solutions de $(x-2)(x+5) = 0$ sont :",
+      [
+       "$2$ et $-5$",
+       "$-2$ et $5$",
+       "seulement $2$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** un produit est nul si et seulement si l'un des facteurs est nul.\n\n**Solution :** $x-2=0$ ou $x+5=0$.\n\n**Pourquoi les autres choix sont faux :**\n- $-2$ et $5$ : chaque facteur nul donne $x = $ l'opposé de la constante\n- seulement $2$ : le facteur $x+5$ s'annule aussi"
+     ]
+    ]
+   ],
+   [
+    "Mettre un problème en équation",
+    "## 🧩 Méthode\n1. **Choisir** l'inconnue et son domaine.\n2. **Traduire** chaque phrase en égalité.\n3. **Résoudre** puis **contrôler** dans l'énoncé.\n4. **Conclure** avec une phrase.\n\n> **Propriété :** deux inconnues exigent deux équations ; par substitution ou combinaison on se ramène à une seule.\n\n⚠️ **Piège :** vérifier que la solution est compatible avec le contexte (entier, positif…).",
+    [
+     [
+      "La somme de deux nombres est $20$ et leur différence $6$. Le plus grand est :",
+      [
+       "$13$",
+       "$14$",
+       "$7$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** on additionne les deux équations : $2x = 26$.\n\n**Solution :** $x+y = 20$ et $x-y = 6$ donnent $x=13$, $y=7$.\n\n**Pourquoi les autres choix sont faux :**\n- $14$ : $14+6=20$ donne la somme, mais la différence serait $8$\n- $7$ : c'est le plus petit"
+     ],
+     [
+      "Un train roule à $80$ km/h pendant $2{,}5$ h. La distance parcourue est :",
+      [
+       "$200$ km",
+       "$32$ km",
+       "$82{,}5$ km"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $d = v\\times t$.\n\n**Solution :** $80\\times2{,}5 = 200$.\n\n**Pourquoi les autres choix sont faux :**\n- $32$ km : on a divisé $80$ par $2{,}5$\n- $82{,}5$ km : on a additionné au lieu de multiplier"
+     ],
+     [
+      "Un nombre augmenté de son tiers vaut $24$. Ce nombre est :",
+      [
+       "$18$",
+       "$16$",
+       "$21$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $x+\\dfrac x3 = \\dfrac{4x}3$.\n\n**Solution :** $\\dfrac{4x}3 = 24\\iff x = 18$.\n\n**Pourquoi les autres choix sont faux :**\n- $16$ : $16+\\dfrac{16}{3}\\neq24$\n- $21$ : on a calculé $24-3$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : calcul algébrique, équations et problèmes",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez les théorèmes utilisés.",
+   [],
+   [
+    [
+     "**Exercice 1 — Factorisations.** Factoriser : a) $9x^{2}-25$ ; b) $x^{2}+10x+25-4y^{2}$ ; c) $(2x+1)^{2}-(x-3)^{2}$.\nSimplifier ensuite $\\dfrac{x^{2}-4}{x^{2}+4x+4}$ en précisant les valeurs interdites.",
+     "**Théorème :** $a^{2}-b^{2} = (a-b)(a+b)$.\n\na) $9x^{2}-25 = (3x-5)(3x+5)$. b) $(x+5)^{2}-(2y)^{2} = (x+5-2y)(x+5+2y)$. c) $(2x+1-x+3)(2x+1+x-3) = (x+4)(3x-2)$.\n\nSimplification : $\\dfrac{(x-2)(x+2)}{(x+2)^{2}} = \\dfrac{x-2}{x+2}$ avec $x\\ne-2$ (valeur interdite). *Contrôle :* pour $x=0$, $\\dfrac{-4}{4} = -1$ et $\\dfrac{-2}{2} = -1$ ✓.",
+     5
+    ],
+    [
+     "**Exercice 2 — Résolutions.** Résoudre dans $\\mathbb{R}$ : a) $\\dfrac{2x-1}{3}-\\dfrac{x+2}{4} = 1$ ; b) $(3x-2)(x+4) = (3x-2)(2x-1)$ ; c) $\\dfrac{3-x}{2}\\le\\dfrac{x+1}{3}$.",
+     "**Propriété :** on multiplie les deux membres par un nombre non nul.\n\na) ×12 : $4(2x-1)-3(x+2) = 12$ donc $5x-10 = 12$, $x = \\dfrac{22}5$.\nb) **Produit nul :** $(3x-2)[(x+4)-(2x-1)] = 0$ donc $(3x-2)(5-x) = 0$, $x=\\dfrac23$ ou $x=5$.\nc) ×6 : $9-3x\\le2x+2$ donc $7\\le5x$, soit $x\\ge\\dfrac75$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Un problème de mélange.** Un épicier mélange du thé à $12$ DT/kg et du thé à $20$ DT/kg pour obtenir $30$ kg à $15$ DT/kg.\n1. Quelles quantités de chaque thé ? 2. Quel serait le prix du kilogramme si l'on inversait les quantités ?",
+     "**Propriété :** deux inconnues, deux équations. Soit $x$ kg à $12$ DT et $y$ kg à $20$ DT : $x+y = 30$ et $12x+20y = 450$.\n\nEn substituant $x = 30-y$ : $360+8y = 450$, donc $y = 11{,}25$ et $x = 18{,}75$ kg.\n\nSi on inverse : $\\dfrac{11{,}25\\times12+18{,}75\\times20}{30} = \\dfrac{135+375}{30} = 17$ DT/kg.",
+     5
+    ],
+    [
+     "**Exercice 4 — Distance et vitesse.** Un cycliste part de A vers B à $20$ km/h. Une heure plus tard, une moto part de A à $50$ km/h.\n1. Au bout de combien de temps la moto rattrape-t-elle le cycliste ?\n2. À quelle distance de A ?\n3. B est à $60$ km : qui arrive le premier et avec quelle avance ?",
+     "**Formule :** $d = v\\,t$. Soit $t$ le temps de la moto : $50t = 20(t+1)$, donc $30t = 20$ et $t = \\dfrac23$ h $= 40$ min.\n\n2. $d = 50\\times\\dfrac23\\approx33{,}3$ km.\n3. La moto met $\\dfrac{60}{50} = 1{,}2$ h et arrive à l'instant $1+1{,}2 = 2{,}2$ h ; le cycliste met $\\dfrac{60}{20} = 3$ h : la moto arrive la première avec $0{,}8$ h $=48$ min d'avance.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : algèbre et équations (2h)",
+   "Six exercices de 1re année secondaire, aucun QCM, barème sur 20.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Développer et réduire.** Développer et réduire l'expression $A = (2x-3)^{2}-(x+1)(x-1)$ en justifiant les identités remarquables employées, puis calculer $A$ pour $x=2$.",
+     "**Théorème :** $(a-b)^{2} = a^{2}-2ab+b^{2}$ et $(x+1)(x-1) = x^{2}-1$.\n\n$A = 4x^{2}-12x+9-(x^{2}-1) = 3x^{2}-12x+10$. Pour $x=2$ : $12-24+10 = -2$. *Contrôle direct :* $(1)^{2}-(3)(1) = 1-3 = -2$ ✓.\n\n**Méthode :** on développe d'abord chaque produit remarquable séparément, puis on soustrait en pensant aux parenthèses : le signe $-$ devant la seconde parenthèse change le signe de **chaque** terme à l'intérieur.",
+     3
+    ],
+    [
+     "**Exercice 2 — Équation produit.** Résoudre dans $\\mathbb{R}$ l'équation $(x-1)(2x+3)-(x-1)(x+5) = 0$ après avoir factorisé l'expression, en détaillant chaque étape et en vérifiant les solutions.",
+     "**Propriété :** un produit est nul si et seulement si un facteur est nul. On met $x-1$ en facteur commun : $(x-1)\\big[(2x+3)-(x+5)\\big] = (x-1)(x-2)$.\n\nLes solutions sont $x=1$ et $x=2$. *Vérification :* pour $x=2$, $(1)(7)-(1)(7) = 0$ ✓.\n\n**Piège évité :** on ne divise jamais les deux membres par $x-1$ (il pourrait être nul, on perdrait la solution $x=1$) ; on factorise.",
+     3
+    ],
+    [
+     "**Exercice 3 — Inéquation.** Résoudre $\\dfrac{x-1}{2}-\\dfrac{2x+1}{3}>1$ et représenter l'ensemble des solutions sous forme d'intervalle.",
+     "**Propriété :** on multiplie par $6>0$ (le sens est conservé) : $3(x-1)-2(2x+1)>6$, donc $-x-5>6$, $-x>11$.\n\nEn divisant par $-1$, le sens change : $x<-11$, soit $S = ]-\\infty,-11[$. *Contrôle :* $x=-12$ donne $\\dfrac{-13}{2}-\\dfrac{-23}3 = -6{,}5+7{,}67>1$ ✓ ; en revanche $x=0$ donne $-0{,}5-0{,}33<1$ : la valeur est bien rejetée.\n\n**Représentation :** sur la droite réelle, on colore tout ce qui est à gauche de $-11$, le crochet $-11$ étant ouvert car l'inégalité est stricte.",
+     3
+    ],
+    [
+     "**Exercice 4 — Problème d'âges.** Un père a $36$ ans et son fils $8$ ans. Dans combien d'années l'âge du père sera-t-il le triple de celui du fils ?",
+     "**Propriété (mise en équation) :** soit $x$ le nombre d'années : $36+x = 3(8+x)$, donc $36+x = 24+3x$ et $12 = 2x$, $x = 6$.\n\nDans $6$ ans : père $42$ ans, fils $14$ ans, et $3\\times14 = 42$ ✓. La solution est positive, donc cohérente avec l'énoncé.\n\n**Conclusion rédigée :** dans $6$ ans, le père aura exactement le triple de l'âge de son fils. *Remarque :* aujourd'hui le rapport vaut $\\dfrac{36}{8} = 4{,}5$ et il diminue avec le temps.",
+     3
+    ],
+    [
+     "**Exercice 5 — Système.** Résoudre le système $\\begin{cases}2x+3y = 12\\\\ x-y = 1\\end{cases}$ par la méthode de substitution, vérifier la solution dans les deux équations, puis l'interpréter graphiquement.",
+     "**Propriété :** de $x = y+1$, on substitue : $2(y+1)+3y = 12$ donc $5y = 10$, $y = 2$ et $x = 3$.\n\n*Interprétation :* les droites $2x+3y=12$ et $x-y=1$ se coupent au point unique $(3,2)$ ; *vérification :* $6+6=12$ ✓ et $3-2=1$ ✓.\n\n**Remarque :** par combinaison, $2(x-y)=2$ puis $5y=10$ redonne le même résultat ; un système de deux droites non parallèles admet toujours une unique solution.",
+     4
+    ],
+    [
+     "**Exercice 6 — Calcul littéral.** Montrer que pour tout réel $x$ on a l'égalité $(x+1)^{2}-(x-1)^{2} = 4x$, puis en déduire le calcul mental de $1001^{2}-999^{2}$ en précisant la valeur de $x$ choisie.",
+     "**Théorème :** $a^{2}-b^{2} = (a-b)(a+b)$ avec $a = x+1$ et $b=x-1$ : $(2)(2x) = 4x$.\n\nAvec $x = 1000$ : $1001^{2}-999^{2} = 4\\times1000 = 4000$. *Contrôle :* $1002001-998001 = 4000$ ✓.\n\n**Méthode alternative :** en développant, $(x^{2}+2x+1)-(x^{2}-2x+1) = 4x$ : les termes en $x^{2}$ et les constantes s'annulent, seul reste le double produit, deux fois.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "1re année secondaire : fonctions, vecteurs et géométrie plane",
+  "d": "Fonctions de référence, repères, vecteurs, Pythagore, Thalès et trigonométrie ; série pilote et contrôle corrigés.",
+  "lessons": [
+   [
+    "Fonctions de référence et variations",
+    "## 📈 Rappels\n- $x\\mapsto ax+b$ : droite ; $x\\mapsto x^{2}$ : parabole (paire) ; $x\\mapsto\\dfrac1x$ : hyperbole (impaire, $x\\neq0$).\n\n> **Définition :** $f$ est croissante sur $I$ si $x_1<x_2\\Rightarrow f(x_1)\\le f(x_2)$ ; décroissante si $f(x_1)\\ge f(x_2)$.\n> **Propriété :** $x\\mapsto x^{2}$ est décroissante sur $]-\\infty,0]$ et croissante sur $[0,+\\infty[$.\n\n⚠️ **Piège :** $\\dfrac1x$ est décroissante sur chaque intervalle $]-\\infty,0[$ et $]0,+\\infty[$, **pas** sur $\\mathbb{R}^*$ tout entier.",
+    [
+     [
+      "L'ensemble de définition de $f(x)=\\dfrac{1}{x-2}$ est :",
+      [
+       "$\\mathbb{R}\\setminus\\{2\\}$",
+       "$\\mathbb{R}$",
+       "$\\mathbb{R}^{*}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** une fraction n'existe que si le dénominateur est non nul.\n\n**Solution :** $x-2\\ne0\\iff x\\ne2$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\mathbb{R}$ : le dénominateur s'annule en $x=2$\n- $\\mathbb{R}^{*}$ : la valeur interdite est $2$, non $0$"
+     ],
+     [
+      "La fonction $x\\mapsto x^{2}$ est :",
+      [
+       "décroissante sur $]-\\infty,0]$ et croissante sur $[0,+\\infty[$",
+       "croissante sur $\\mathbb{R}$",
+       "décroissante sur $\\mathbb{R}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** variations de la fonction carré.\n\n**Solution :** Le minimum est $f(0) = 0$.\n\n**Pourquoi les autres choix sont faux :**\n- croissante sur $\\mathbb{R}$ : $(-3)^{2} = 9>(-2)^{2} = 4$ alors que $-3<-2$\n- décroissante sur $\\mathbb{R}$ : $2^{2}>1^{2}$ avec $2>1$"
+     ],
+     [
+      "La fonction $f(x) = -2x+5$ est :",
+      [
+       "strictement décroissante",
+       "strictement croissante",
+       "constante"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** le signe de $a$ donne le sens de variation de $ax+b$.\n\n**Solution :** $a=-2<0$.\n\n**Pourquoi les autres choix sont faux :**\n- strictement croissante : le coefficient directeur $-2$ est négatif\n- constante : elle varie dès que $a\\neq0$"
+     ]
+    ]
+   ],
+   [
+    "Vecteurs, repères et droites",
+    "## ➡️ Coordonnées\n> **Formule :** pour $A(x_A,y_A)$ et $B(x_B,y_B)$ : $\\overrightarrow{AB}(x_B-x_A,y_B-y_A)$ ; milieu $I\\left(\\dfrac{x_A+x_B}2,\\dfrac{y_A+y_B}2\\right)$ ; $AB = \\sqrt{(x_B-x_A)^{2}+(y_B-y_A)^{2}}$.\n> **Propriété :** $ABCD$ est un parallélogramme $\\iff\\overrightarrow{AB} = \\overrightarrow{DC}$.\n\n⚠️ **Piège :** $\\overrightarrow{AB}$ = arrivée **moins** départ.",
+    [
+     [
+      "Pour $A(1,2)$ et $B(4,6)$, la distance $AB$ vaut :",
+      [
+       "$5$",
+       "$7$",
+       "$25$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $AB = \\sqrt{(x_B-x_A)^{2}+(y_B-y_A)^{2}}$.\n\n**Solution :** $\\sqrt{9+16} = 5$.\n\n**Pourquoi les autres choix sont faux :**\n- $7$ : on a additionné les différences au lieu d'utiliser Pythagore\n- $25$ : c'est $AB^{2}$"
+     ],
+     [
+      "Le milieu de $[AB]$ avec $A(2,-1)$ et $B(6,5)$ est :",
+      [
+       "$(4,2)$",
+       "$(8,4)$",
+       "$(2,3)$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** milieu $=$ demi-somme des coordonnées.\n\n**Solution :** $\\left(\\dfrac{8}2,\\dfrac42\\right)$.\n\n**Pourquoi les autres choix sont faux :**\n- $(8,4)$ : c'est la somme, il faut diviser par $2$\n- $(2,3)$ : c'est le vecteur $\\overrightarrow{AB}/2$"
+     ],
+     [
+      "$A(0,0)$, $B(3,1)$, $C(5,4)$ : le point $D$ rendant $ABCD$ parallélogramme est :",
+      [
+       "$(2,3)$",
+       "$(8,5)$",
+       "$(3,4)$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\overrightarrow{AB} = \\overrightarrow{DC}$.\n\n**Solution :** $D = C-\\overrightarrow{AB} = (5-3,4-1) = (2,3)$.\n\n**Pourquoi les autres choix sont faux :**\n- $(8,5)$ : c'est $B+C$, non $C-B+A$\n- $(3,4)$ : on a mélangé les coordonnées"
+     ]
+    ]
+   ],
+   [
+    "Géométrie plane : Thalès, Pythagore et trigonométrie",
+    "## 📐 Les trois théorèmes\n> **Théorème de Pythagore :** dans un triangle rectangle d'hypoténuse $c$, $a^{2}+b^{2} = c^{2}$ ; la réciproque permet de prouver qu'un triangle est rectangle.\n> **Théorème de Thalès :** si $(MN)\\parallel(BC)$ avec $M\\in(AB)$, $N\\in(AC)$, alors $\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}$.\n> **Trigonométrie :** $\\cos = \\dfrac{\\text{adjacent}}{\\text{hypoténuse}}$, $\\sin = \\dfrac{\\text{opposé}}{\\text{hypoténuse}}$, $\\tan = \\dfrac{\\text{opposé}}{\\text{adjacent}}$.\n\n⚠️ **Piège :** pour appliquer la **réciproque** de Thalès, il faut comparer deux rapports **et** vérifier l'alignement avec le bon ordre des points.",
+    [
+     [
+      "Un triangle de côtés $5$, $12$, $13$ est :",
+      [
+       "rectangle",
+       "équilatéral",
+       "isocèle"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème (réciproque de Pythagore) :** si $a^{2}+b^{2} = c^{2}$ alors le triangle est rectangle.\n\n**Solution :** $25+144 = 169 = 13^{2}$.\n\n**Pourquoi les autres choix sont faux :**\n- équilatéral : les côtés sont distincts\n- isocèle : aucun côté n'est égal à un autre"
+     ],
+     [
+      "Dans un triangle $ABC$ rectangle en $A$ avec $AB=3$, $AC=4$, $\\sin\\widehat B$ vaut :",
+      [
+       "$\\dfrac45$",
+       "$\\dfrac35$",
+       "$\\dfrac43$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $\\sin=\\dfrac{\\text{opposé}}{\\text{hypoténuse}}$.\n\n**Solution :** $BC=5$ et le côté opposé à $B$ est $AC=4$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac35$ : c'est $\\cos\\widehat B$\n- $\\dfrac43$ : c'est $\\tan\\widehat B$"
+     ],
+     [
+      "$(MN)\\parallel(BC)$, $AM=2$, $AB=5$, $BC=10$ : $MN$ vaut :",
+      [
+       "$4$",
+       "$2{,}5$",
+       "$25$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème de Thalès :** $\\dfrac{MN}{BC} = \\dfrac{AM}{AB}$.\n\n**Solution :** $MN = 10\\times\\dfrac25 = 4$.\n\n**Pourquoi les autres choix sont faux :**\n- $2{,}5$ : on a utilisé $\\dfrac{AB}{BC}$ au lieu de $\\dfrac{AM}{AB}$\n- $25$ : on a multiplié au lieu de proportionner"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : fonctions, vecteurs et géométrie",
+   "Quatre exercices de niveau très difficile, **sans QCM**.",
+   [],
+   [
+    [
+     "**Exercice 1 — Variations par définition.** Soit $f(x) = x^{2}-4x+1$ sur $\\mathbb{R}$.\n1. Montrer que $f(x)-f(2) = (x-2)^{2}$.\n2. En déduire le minimum de $f$ et son sens de variation.\n3. Étudier de même $g(x) = \\dfrac{1}{x}$ sur $]0,+\\infty[$ : comparer $g(a)$ et $g(b)$ pour $0<a<b$.",
+     "**Propriété :** $f(2) = 4-8+1 = -3$ et $f(x)+3 = x^{2}-4x+4 = (x-2)^{2}$ ; donc $f(x)-f(2)\\ge0$.\n\n**Définition :** $f(x)\\ge f(2) = -3$ : minimum $-3$ atteint en $x=2$ ; $f$ décroît sur $]-\\infty,2]$ et croît sur $[2,+\\infty[$.\n\n3. $g(a)-g(b) = \\dfrac{b-a}{ab}>0$ car $b>a>0$ : $g$ est strictement décroissante sur $]0,+\\infty[$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Repère.** $A(-1,2)$, $B(3,4)$, $C(5,0)$. 1. Calculer $AB$, $BC$, $AC$ ; que peut-on dire de $ABC$ ?\n2. Déterminer $D$ pour que $ABCD$ soit un parallélogramme. 3. Calculer l'aire de $ABC$.",
+     "**Formule :** $AB^{2} = 16+4 = 20$, $BC^{2} = 4+16 = 20$, $AC^{2} = 36+4 = 40$ : $AB = BC$ et $AB^{2}+BC^{2} = AC^{2}$.\n\n**Théorème (réciproque de Pythagore) :** $ABC$ est rectangle isocèle en $B$.\n\n**Propriété :** $\\overrightarrow{AB} = \\overrightarrow{DC}$ donne $D = A+C-B = (1,-2)$. Aire $=\\dfrac{AB\\times BC}2 = \\dfrac{20}2 = 10$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Thalès et hauteur.** Un arbre projette une ombre de $12$ m au moment où un piquet de $1{,}5$ m a une ombre de $2$ m. Calculer la hauteur de l'arbre. Justifier le parallélisme des rayons du soleil et le calcul par le théorème utilisé.",
+     "**Théorème de Thalès :** les rayons du soleil sont parallèles, donc les triangles sont semblables : $\\dfrac{h}{12} = \\dfrac{1{,}5}{2}$.\n\nAlors $h = 12\\times0{,}75 = 9$ m. *Contrôle :* le rapport hauteur/ombre est $0{,}75$ dans les deux cas ✓. *Remarque :* la hauteur est proportionnelle à l'ombre à un instant donné, ce qui est exactement le résultat du théorème.",
+     5
+    ],
+    [
+     "**Exercice 4 — Trigonométrie.** Dans un triangle $ABC$ rectangle en $A$, $BC = 10$ et $\\widehat B = 30^\\circ$. Calculer $AB$ et $AC$, puis l'aire, puis vérifier par Pythagore.",
+     "**Définition :** $\\cos30^\\circ = \\dfrac{AB}{10}$ donc $AB = 10\\times\\dfrac{\\sqrt3}{2} = 5\\sqrt3$ ; $\\sin30^\\circ = \\dfrac{AC}{10}$ donc $AC = 5$.\n\nAire $=\\dfrac{5\\sqrt3\\times5}{2} = \\dfrac{25\\sqrt3}2\\approx21{,}7$. **Pythagore :** $75+25 = 100 = BC^{2}$ ✓.\n\n*Contrôle d'angle :* $\\tan30^\\circ = \\dfrac{AC}{AB} = \\dfrac{5}{5\\sqrt3} = \\dfrac1{\\sqrt3}\\approx0{,}577$ ✓.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : fonctions et géométrie (2h)",
+   "Six exercices de 1re année secondaire, aucun QCM, barème sur 20.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Ensemble de définition.** Donner l'ensemble de définition de $f(x) = \\dfrac{3}{x^{2}-1}$ et de $g(x) = \\sqrt{2x-4}$ en justifiant chaque condition (dénominateur non nul, radicande positif), puis calculer $f(2)$ et $g(10)$.",
+     "**Définition :** $f$ existe si $x^{2}-1\\neq0$, soit $x\\ne\\pm1$ : $D_f = \\mathbb{R}\\setminus\\{-1,1\\}$.\n\n$g$ existe si $2x-4\\ge0\\iff x\\ge2$ : $D_g = [2,+\\infty[$. *Contrôle :* $g(1)$ n'existe pas car $-2<0$ ; $g(2) = 0$ existe bien.\n\nValeurs demandées : $f(2) = \\dfrac{3}{3} = 1$ et $g(10) = \\sqrt{16} = 4$. **Rappel :** $x^{2}-1 = (x-1)(x+1)$, d'où les deux valeurs interdites.",
+     3
+    ],
+    [
+     "**Exercice 2 — Droite.** Déterminer l'équation réduite de la droite $(AB)$ pour $A(1,5)$ et $B(4,-1)$ en calculant le coefficient directeur, puis vérifier de deux façons si le point $C(2,3)$ lui appartient.",
+     "**Formule :** $a = \\dfrac{-1-5}{4-1} = -2$, $b = 5+2 = 7$ : $y = -2x+7$.\n\nPour $C$ : $-2\\times2+7 = 3$ donc $C\\in(AB)$ ; **Propriété :** trois points alignés ont des vecteurs $\\overrightarrow{AB}(3,-6)$ et $\\overrightarrow{AC}(1,-2)$ colinéaires : $3\\times(-2)-(-6)\\times1 = 0$ ✓. Le coefficient directeur négatif $-2$ indique que la droite descend de $2$ unités quand $x$ augmente de $1$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Pythagore.** Un triangle $ABC$ a pour côtés $AB = 7$, $AC = 24$, $BC = 25$. Montrer qu'il est rectangle en précisant le sommet de l'angle droit, calculer son aire de deux façons et en déduire la hauteur issue de $A$.",
+     "**Théorème (réciproque de Pythagore) :** $49+576 = 625 = 25^{2}$ : rectangle en $A$.\n\nAire $=\\dfrac{7\\times24}{2} = 84$ ; la hauteur issue de $A$ vérifie $\\dfrac{25\\times h}{2} = 84$, donc $h = \\dfrac{168}{25} = 6{,}72$.\n\n**Remarque :** l'aire se calcule avec les deux côtés de l'angle droit ($\\tfrac12\\times7\\times24$) ou avec l'hypoténuse et sa hauteur ($\\tfrac12\\times25\\times h$) : l'égalité des deux donne $h$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Thalès.** Dans $ABC$, $M\\in[AB]$, $N\\in[AC]$ avec $AM = 3$, $AB = 7$, $AN = 4{,}5$, $AC = 10{,}5$. Montrer que $(MN)\\parallel(BC)$ puis calculer $MN$ sachant que $BC = 14$.",
+     "**Théorème (réciproque de Thalès) :** $\\dfrac{AM}{AB} = \\dfrac37$ et $\\dfrac{AN}{AC} = \\dfrac{4{,}5}{10{,}5} = \\dfrac37$ : les rapports sont égaux et les points sont alignés dans le même ordre, donc $(MN)\\parallel(BC)$.\n\nAlors $MN = BC\\times\\dfrac37 = 14\\times\\dfrac37 = 6$ (Thalès direct). *Contrôle :* $\\dfrac{MN}{BC} = \\dfrac6{14} = \\dfrac37$ ✓ ; le coefficient de réduction de $ABC$ vers $AMN$ est $\\dfrac37$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Variations.** Étudier le sens de variation de $f(x) = -x^{2}+6x$ sur $\\mathbb{R}$ en vérifiant d'abord que $f(x) = 9-(x-3)^{2}$, déterminer son maximum, puis résoudre l'inéquation $f(x)\\ge5$.",
+     "**Propriété :** $f(x) = 9-(x-3)^{2}\\le9$ avec égalité en $x=3$ : maximum $9$ ; $f$ croît sur $]-\\infty,3]$ et décroît sur $[3,+\\infty[$.\n\n$f(x)\\ge5\\iff(x-3)^{2}\\le4\\iff1\\le x\\le5$ : $S = [1,5]$. *Contrôle :* $f(1) = 5$ et $f(5) = 5$ ✓. **Vérification de la forme :** $9-(x-3)^{2} = 9-x^{2}+6x-9 = -x^{2}+6x$ ✓. La courbe est une parabole tournée vers le bas de sommet $(3,9)$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Vecteurs.** Soit $A(0,1)$, $B(4,3)$, $C(6,7)$. Calculer $\\overrightarrow{AB}$, $\\overrightarrow{AC}$, montrer que $A,B,C$ ne sont pas alignés, et déterminer le milieu $I$ de $[BC]$ puis $D$ tel que $ABDC$ soit un parallélogramme.",
+     "**Formule :** $\\overrightarrow{AB}(4,2)$ et $\\overrightarrow{AC}(6,6)$ ; $4\\times6-2\\times6 = 12\\neq0$ donc non colinéaires : $A,B,C$ ne sont pas alignés.\n\nMilieu de $[BC]$ : $I(5,5)$. **Propriété :** les diagonales d'un parallélogramme ont même milieu ; pour $ABDC$ ce sont $[AD]$ et $[BC]$, donc $D = 2I-A = (10,9)$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s1",
+  "g": "fr",
+  "t": "1re année secondaire : statistiques, probabilités et proportionnalité",
+  "d": "Statistiques, probabilités, dénombrement, pourcentages et échelles ; série pilote et contrôle corrigés.",
+  "lessons": [
+   [
+    "Statistiques : lire et résumer une série",
+    "## 📊 Les indicateurs\n> **Définition :** moyenne $\\bar x = \\dfrac{\\sum n_ix_i}N$ ; médiane ; mode ; étendue $= x_{max}-x_{min}$.\n\n- On regroupe en **classes** et on utilise le **centre** des classes.\n- Un diagramme en boîte résume $Q_1$, médiane, $Q_3$.\n\n⚠️ **Piège :** ne pas confondre fréquence et effectif : $f_i = \\dfrac{n_i}N$.",
+    [
+     [
+      "La série $3,\\ 5,\\ 5,\\ 7,\\ 10$ a pour moyenne :",
+      [
+       "$6$",
+       "$5$",
+       "$30$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** moyenne $=$ somme $/$ effectif.\n\n**Solution :** $\\dfrac{30}{5} = 6$.\n\n**Pourquoi les autres choix sont faux :**\n- $5$ : c'est la médiane et le mode\n- $30$ : on a oublié de diviser par $5$"
+     ],
+     [
+      "L'effectif total vaut $40$ et l'effectif d'une valeur $8$. Sa fréquence est :",
+      [
+       "$20\\,\\%$",
+       "$8\\,\\%$",
+       "$5\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $f = \\dfrac nN$.\n\n**Solution :** $\\dfrac8{40} = 0{,}2$.\n\n**Pourquoi les autres choix sont faux :**\n- $8\\,\\%$ : la fréquence se calcule par rapport à l'effectif total\n- $5\\,\\%$ : on a calculé $\\dfrac{40}{8}$"
+     ],
+     [
+      "L'étendue de $12,\\ 3,\\ 8,\\ 20$ est :",
+      [
+       "$17$",
+       "$20$",
+       "$10{,}75$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** étendue $=$ max $-$ min.\n\n**Solution :** $20-3 = 17$.\n\n**Pourquoi les autres choix sont faux :**\n- $20$ : c'est le maximum\n- $10{,}75$ : c'est la moyenne"
+     ]
+    ]
+   ],
+   [
+    "Probabilités : événements et dénombrement",
+    "## 🎲 Les règles\n> **Propriété :** pour des issues équiprobables, $P(A) = \\dfrac{\\text{cas favorables}}{\\text{cas possibles}}$ ; $P(\\bar A) = 1-P(A)$ ; $P(A\\cup B) = P(A)+P(B)-P(A\\cap B)$.\n\n- **Arbre** pondéré : on multiplie le long d'une branche, on additionne les branches.\n- **Dénombrement :** $n$ choix puis $p$ choix donnent $n\\times p$ possibilités.\n\n⚠️ **Piège :** $P(A\\cup B)$ n'est la somme que si $A$ et $B$ sont **incompatibles**.",
+    [
+     [
+      "On lance un dé équilibré. $P(\\text{nombre pair})$ vaut :",
+      [
+       "$\\dfrac12$",
+       "$\\dfrac16$",
+       "$\\dfrac13$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** cas favorables sur cas possibles.\n\n**Solution :** $\\dfrac36 = \\dfrac12$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac16$ : il y a trois faces paires\n- $\\dfrac13$ : $2$ faces ne suffisent pas, il y en a $3$"
+     ],
+     [
+      "On tire une carte d'un jeu de $32$. $P(\\text{ni un as})$ vaut :",
+      [
+       "$\\dfrac78$",
+       "$\\dfrac18$",
+       "$\\dfrac{4}{32}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $P(\\bar A) = 1-P(A)$.\n\n**Solution :** $1-\\dfrac4{32} = \\dfrac78$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac18$ : c'est $P(\\text{as})$\n- $\\dfrac{4}{32}$ : même erreur : c'est la probabilité de l'as"
+     ],
+     [
+      "Combien de codes de $2$ chiffres ($0$ à $9$) peut-on écrire ?",
+      [
+       "$100$",
+       "$20$",
+       "$90$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $10\\times10$ choix.\n\n**Solution :** Chaque position a $10$ possibilités.\n\n**Pourquoi les autres choix sont faux :**\n- $20$ : on a additionné au lieu de multiplier\n- $90$ : le chiffre $0$ est autorisé en première place"
+     ]
+    ]
+   ],
+   [
+    "Pourcentages, proportionnalité et échelles",
+    "## 📏 Rappels\n> **Propriété :** deux grandeurs sont proportionnelles si leur rapport est constant ; $\\dfrac ab = \\dfrac cd\\iff ad = bc$ (produit en croix).\n\n- **Échelle** $=\\dfrac{\\text{longueur sur le plan}}{\\text{longueur réelle}}$.\n- **Pourcentage :** $\\dfrac{\\text{partie}}{\\text{total}}\\times100$.\n\n⚠️ **Piège :** les **aires** sont multipliées par $k^{2}$ si les longueurs sont multipliées par $k$.",
+    [
+     [
+      "Sur un plan à l'échelle $\\dfrac1{500}$, une longueur mesure $4$ cm. La longueur réelle est :",
+      [
+       "$20$ m",
+       "$2$ m",
+       "$125$ m"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** échelle $=\\dfrac{\\text{plan}}{\\text{réel}}$.\n\n**Solution :** $4\\times500 = 2000$ cm.\n\n**Pourquoi les autres choix sont faux :**\n- $2$ m : $2000\\text{ cm} = 20$ m, pas $2$ m\n- $125$ m : on a divisé par $500$ au lieu de multiplier"
+     ],
+     [
+      "Si les côtés d'un carré sont doublés, son aire est multipliée par :",
+      [
+       "$4$",
+       "$2$",
+       "$8$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** longueurs $\\times k$, aires $\\times k^{2}$.\n\n**Solution :** $k=2$, $k^{2}=4$.\n\n**Pourquoi les autres choix sont faux :**\n- $2$ : l'aire varie comme le carré du coefficient\n- $8$ : ce serait pour un volume"
+     ],
+     [
+      "$18$ élèves sur $30$ sont des filles. Le pourcentage est :",
+      [
+       "$60\\,\\%$",
+       "$18\\,\\%$",
+       "$40\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $\\dfrac{\\text{partie}}{\\text{total}}\\times100$.\n\n**Solution :** $\\dfrac{18}{30} = 0{,}6$.\n\n**Pourquoi les autres choix sont faux :**\n- $18\\,\\%$ : il faut rapporter au total $30$\n- $40\\,\\%$ : c'est le pourcentage de garçons"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : statistiques, probabilités et proportionnalité",
+   "Quatre exercices difficiles **sans QCM**. Justifier par la définition ou la propriété utilisée.",
+   [],
+   [
+    [
+     "**Exercice 1 — Série par classes.** Les salaires (en DT) de $50$ employés : $[400;600[$ : $10$ ; $[600;800[$ : $20$ ; $[800;1000[$ : $15$ ; $[1000;1400[$ : $5$.\n1. Calculer le salaire moyen. 2. Déterminer la classe médiane. 3. Si chaque salaire augmente de $10\\,\\%$ puis de $20$ DT, quelle nouvelle moyenne ?",
+     "**Définition :** centres $500,700,900,1200$ : $\\bar x = \\dfrac{5000+14000+13500+6000}{50} = \\dfrac{38500}{50} = 770$ DT.\n\nLa médiane est entre les 25e et 26e valeurs : effectifs cumulés $10$, $30$ : classe médiane $[600;800[$.\n\n**Propriété :** la moyenne suit la même transformation affine : $\\bar y = 1{,}1\\times770+20 = 867$ DT.",
+     5
+    ],
+    [
+     "**Exercice 2 — Probabilités à deux dés.** On lance deux dés équilibrés. Calculer $P(\\text{somme}=7)$, $P(\\text{somme}\\ge10)$, $P(\\text{double})$ et $P(\\text{somme paire}\\mid\\text{double})$ (justifier).",
+     "**Propriété :** $36$ issues équiprobables. Somme $7$ : $6$ cas, $P = \\dfrac16$.\n\nSomme $\\ge10$ : $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$ soit $6$ cas, $P=\\dfrac16$. Double : $6$ cas, $P = \\dfrac16$. Un double a toujours une somme paire (somme $=2a$) : la probabilité conditionnelle vaut $1$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Échelle, aire et volume.** Une maquette est à l'échelle $\\dfrac1{50}$. 1. Un mur mesure $4$ cm : longueur réelle ? 2. La maquette a une surface de $12\\ \\text{cm}^{2}$ : surface réelle ? 3. Son volume est de $200\\ \\text{cm}^{3}$ : volume réel ?",
+     "**Propriété :** longueurs $\\times50$ : $4\\times50 = 200$ cm $=2$ m.\n\nAires $\\times50^{2} = 2500$ : $30\\,000\\ \\text{cm}^{2} = 3\\ \\text{m}^{2}$. Volumes $\\times50^{3} = 125\\,000$ : $25\\,000\\,000\\ \\text{cm}^{3} = 25\\ \\text{m}^{3}$.\n\n*Contrôle :* $25\\ \\text{m}^{3} = 25\\times10^{6}\\ \\text{cm}^{3}$ ✓ ; **à retenir :** passer d'une longueur à une aire élève le coefficient au carré, d'une longueur à un volume au cube.",
+     5
+    ],
+    [
+     "**Exercice 4 — Tirages avec arbre.** Une urne contient $4$ boules rouges et $6$ noires. On tire deux boules **sans remise**. Calculer $P(\\text{deux rouges})$, $P(\\text{deux de même couleur})$, $P(\\text{au moins une rouge})$.",
+     "**Propriété (arbre pondéré) :** $P(RR) = \\dfrac4{10}\\times\\dfrac39 = \\dfrac{2}{15}$ ; $P(NN) = \\dfrac6{10}\\times\\dfrac59 = \\dfrac13$.\n\nMême couleur : $\\dfrac2{15}+\\dfrac13 = \\dfrac{7}{15}$. Au moins une rouge $=1-P(NN) = 1-\\dfrac13 = \\dfrac23$ (événement contraire de « deux noires »).\n\n*Vérification :* $P(RN)+P(NR) = 2\\times\\dfrac4{10}\\times\\dfrac69 = \\dfrac{8}{15}$ ; $\\dfrac{8}{15}+\\dfrac2{15} = \\dfrac{10}{15} = \\dfrac23$ ✓.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : statistiques et probabilités (2h)",
+   "Six exercices de 1re année secondaire, aucun QCM, barème sur 20.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Moyenne et médiane.** Les notes : $8,\\ 9,\\ 11,\\ 12,\\ 12,\\ 14,\\ 15,\\ 19$. Calculer moyenne, médiane, étendue et interpréter l'écart entre moyenne et médiane.",
+     "**Définition :** somme $=100$, moyenne $12{,}5$ ; médiane $=\\dfrac{12+12}{2} = 12$ ; étendue $=19-8 = 11$.\n\nLa moyenne est légèrement supérieure à la médiane à cause des notes élevées ($19$) : la série est un peu étirée vers le haut.\n\n*Contrôle :* $8+9+11+12+12+14+15+19 = 100$ ✓ ; la médiane est la moyenne des 4e et 5e valeurs ($N = 8$ est pair). **Propriété :** la médiane est insensible à la valeur extrême $19$, la moyenne non.",
+     3
+    ],
+    [
+     "**Exercice 2 — Fréquences.** Dans une classe de $25$ élèves, $40\\,\\%$ pratiquent le football. Combien d'élèves ? Si $6$ en plus s'y mettent, quel est le nouveau pourcentage ?",
+     "**Définition :** $0{,}4\\times25 = 10$ élèves. Après $+6$ : $\\dfrac{16}{25} = 0{,}64$, soit $64\\,\\%$.\n\n**Propriété :** le pourcentage a augmenté de $24$ points, soit une hausse relative de $60\\,\\%$ de l'effectif ($\\dfrac{16-10}{10}$).\n\n**Piège :** ne pas confondre « points de pourcentage » et « pourcentage d'augmentation » : passer de $40\\,\\%$ à $64\\,\\%$ est une hausse de $24$ points, mais de $60\\,\\%$ en valeur relative.",
+     3
+    ],
+    [
+     "**Exercice 3 — Dé truqué.** Un dé à six faces est truqué : la face $6$ sort avec la probabilité $0{,}25$ et les cinq autres faces sont équiprobables. Calculer $P(1)$ puis $P(\\text{pair})$ en justifiant chaque étape.",
+     "**Propriété :** la somme des probabilités vaut $1$ : $5p+0{,}25 = 1$, $p = 0{,}15$.\n\n$P(\\text{pair}) = P(2)+P(4)+P(6) = 0{,}15+0{,}15+0{,}25 = 0{,}55$ ; vérification : $P(\\text{impair}) = 0{,}45 = 1-0{,}55$ ✓. Chaque face autre que $6$ a donc la même probabilité $0{,}15$, et $5\\times0{,}15+0{,}25 = 1$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 4 — Dénombrement.** Un code est formé d'une lettre parmi $26$ suivie de deux chiffres (de $0$ à $9$). Combien de codes distincts existe-t-il ? Combien en existe-t-il dont les deux chiffres sont différents ? Justifier par un schéma de choix successifs.",
+     "**Propriété (principe multiplicatif) :** $26\\times10\\times10 = 2600$ codes.\n\nAvec deux chiffres différents : $26\\times10\\times9 = 2340$ codes. Le nombre de codes à chiffres identiques est $26\\times10 = 260$ ; on a bien $2600-260 = 2340$. *Schéma :* $26$ choix, puis $10$, puis $9$ (le second chiffre ne peut pas être égal au premier).",
+     3
+    ],
+    [
+     "**Exercice 5 — Pourcentages successifs.** Un prix baisse de $15\\,\\%$ puis augmente de $15\\,\\%$. Montrer que le prix final est inférieur au prix initial et calculer la variation globale.",
+     "**Propriété :** on multiplie les coefficients : $0{,}85\\times1{,}15 = 0{,}9775$.\n\nLe prix final vaut $97{,}75\\,\\%$ du prix initial : baisse globale de $2{,}25\\,\\%$. Les taux ne s'additionnent pas ; la hausse s'applique à un prix plus faible que le prix de départ.\n\n*Exemple numérique :* $100$ DT devient $85$ DT, puis $85\\times1{,}15 = 97{,}75$ DT ✓.",
+     4
+    ],
+    [
+     "**Exercice 6 — Proportionnalité.** $12$ ouvriers construisent un mur en $15$ jours. Combien de jours pour $9$ ouvriers ? Combien d'ouvriers pour finir en $10$ jours ?",
+     "**Propriété :** ouvriers et durée sont inversement proportionnels : $12\\times15 = 180$ jours-ouvriers.\n\n$9$ ouvriers : $\\dfrac{180}{9} = 20$ jours ; en $10$ jours : $\\dfrac{180}{10} = 18$ ouvriers. Le produit reste constant, ce qui confirme la proportionnalité inverse.\n\n*Contrôle :* $9\\times20 = 180$ ✓ et $18\\times10 = 180$ ✓. **Limite du modèle :** on suppose que tous les ouvriers travaillent au même rythme sans se gêner.",
+     4
+    ]
+   ]
+  ]
  }
 ]
