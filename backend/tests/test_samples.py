@@ -203,3 +203,19 @@ def test_every_figure_call_in_a_lesson_is_well_formed() -> None:
                         match = call.match(line.strip())
                         assert match and match.group(1) in FIGURES, line
     assert found > 20
+
+
+def test_concours_courses_use_the_pedagogical_format() -> None:
+    """Préparation au concours : QCM dont la correction cite la règle et explique chaque erreur."""
+    concours = [s for s in SAMPLES if s["title"].startswith("مناظرة المعاهد النموذجية")]
+    assert len(concours) == 4
+    for sample in concours:
+        assert sample["level"] == "b9" and sample["language"] == "ar"
+        assert len(sample["lessons"]) == 5
+        for lesson in sample["lessons"]:
+            assert len(lesson["questions"]) >= 4, lesson["title"]
+            for question in lesson["questions"]:
+                assert "المبرهنة / القاعدة" in question["explanation"], question["prompt"]
+                assert "لماذا الخيارات الأخرى خاطئة" in question["explanation"], question["prompt"]
+                assert len(question["choices"]) >= 3, question["prompt"]
+        assert sample["exam"]["duration_minutes"] >= 120
