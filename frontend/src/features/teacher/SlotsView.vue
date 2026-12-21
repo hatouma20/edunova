@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { reactive } from 'vue'
+import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { api } from '../../api/client'
 import type { Slot } from '../../api/types'
@@ -7,7 +7,7 @@ import ErrorMessage from '../../components/ErrorMessage.vue'
 import PageHeader from '../../components/PageHeader.vue'
 import StateBlock from '../../components/StateBlock.vue'
 import MeetingLink from '../bookings/MeetingLink.vue'
-import { toTunisIso } from '../../lib/format'
+import { fromIso, toTunisIso } from '../../lib/format'
 import { useAction, useFormat, useLoad } from '../../lib/use'
 
 const { t } = useI18n()
@@ -21,6 +21,26 @@ async function add() {
   const ends = new Date(new Date(starts).getTime() + form.minutes * 60_000).toISOString()
   const body = { starts_at: starts, ends_at: ends, capacity: form.capacity, mode: form.mode }
   if (await action.run(() => api('POST', '/teacher/slots', body))) await reload()
+}
+
+// Modifier un créneau à venir : début, durée et places ; les élèves inscrits sont prévenus.
+const editing = ref('')
+const edit = reactive({ start: '', minutes: 60, capacity: 1 })
+
+function startEdit(slot: Slot) {
+  editing.value = slot.id
+  edit.start = fromIso(slot.starts_at)
+  edit.minutes = Math.round((new Date(slot.ends_at).getTime() - new Date(slot.starts_at).getTime()) / 60_000)
+  edit.capacity = slot.capacity
+}
+
+async function saveEdit(slot: Slot) {
+  const starts = toTunisIso(edit.start)
+  const ends = new Date(new Date(starts).getTime() + edit.minutes * 60_000).toISOString()
+  if (await action.run(() => api('PATCH', `/teacher/slots/${slot.id}`, { starts_at: starts, ends_at: ends, capacity: edit.capacity }))) {
+    editing.value = ''
+    await reload()
+  }
 }
 
 async function remove(slot: Slot) {
@@ -52,7 +72,16 @@ async function remove(slot: Slot) {
           <span class="pill pill-neutral">{{ t(`teachers.${slot.mode}`) }}</span>
           <span class="pill" :class="slot.remaining ? 'pill-success' : 'pill-warn'">{{ t('teachers.places', { count: slot.remaining }) }}</span>
         </span>
-        <button class="btn-light" @click="remove(slot)">{{ t('slots.remove') }}</button>
+        <span class="flex gap-2">
+          <button class="btn-light" data-test="edit-slot" @click="editing === slot.id ? (editing = '') : startEdit(slot)">{{ t('slots.edit') }}</button>
+          <button class="btn-light" @click="remove(slot)">{{ t('slots.remove') }}</button>
+        </span>
+        <form v-if="editing === slot.id" class="grid w-full gap-3 rounded-xl bg-slate-50 p-3 sm:grid-cols-4" data-test="edit-slot-form" @submit.prevent="saveEdit(slot)">
+          <label class="field">{{ t('slots.startsAt') }}<input v-model="edit.start" type="datetime-local" class="input" required /></label>
+          <label class="field">{{ t('slots.duration') }}<input v-model.number="edit.minutes" type="number" min="15" max="240" step="15" class="input" required /></label>
+          <label class="field">{{ t('slots.capacity') }}<input v-model.number="edit.capacity" type="number" min="1" max="30" class="input" required /></label>
+          <button class="btn self-end" :disabled="action.busy.value">{{ t('common.save') }}</button>
+        </form>
         <MeetingLink v-if="slot.mode === 'online'" class="w-full" :url="slot.meeting_url" :slot-id="slot.id" renewable @changed="reload" />
       </li>
     </ul>

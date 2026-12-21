@@ -227,7 +227,8 @@ def encode_crop(image: Image.Image) -> Picture | None:
     """PNG en niveaux de gris pour un trait net quand la page est sans couleur, JPEG sinon."""
     red, green, blue = image.split()
     grey = all(
-        ImageChops.difference(a, b).getextrema()[1] <= 12 for a, b in ((red, green), (green, blue))
+        max(i for i, n in enumerate(ImageChops.difference(a, b).histogram()) if n) <= 12
+        for a, b in ((red, green), (green, blue))
     )
     if grey:
         out = io.BytesIO()

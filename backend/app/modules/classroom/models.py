@@ -27,3 +27,21 @@ class ClassSession(Base):
     recording_file: Mapped[str | None] = mapped_column(String(200))
     recording_size: Mapped[int | None]
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class SessionResponse(Base):
+    """La réponse d'un élève (ou de son parent) à l'invitation : je participe ou non."""
+
+    __tablename__ = "session_responses"
+    __table_args__ = (CheckConstraint("answer IN ('yes','no')", "answer"),)
+
+    session_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("class_sessions.id", ondelete="CASCADE"), primary_key=True
+    )
+    user_id: Mapped[uuid.UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    answer: Mapped[str] = mapped_column(String(3))
+    answered_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now()
+    )

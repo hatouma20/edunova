@@ -30,6 +30,20 @@ class SlotIn(BaseModel):
         return self
 
 
+class SlotEdit(BaseModel):
+    """Horaire et places d'un créneau à venir (le mode ne change pas)."""
+
+    starts_at: AwareDatetime
+    ends_at: AwareDatetime
+    capacity: Annotated[int, Field(ge=1, le=30)] = 1
+
+    @model_validator(mode="after")
+    def plausible_duration(self) -> "SlotEdit":
+        if not timedelta(minutes=15) <= self.ends_at - self.starts_at <= timedelta(hours=4):
+            raise ValueError("a lesson lasts between 15 minutes and 4 hours")
+        return self
+
+
 class SlotOut(BaseModel):
     id: uuid.UUID
     starts_at: datetime
@@ -38,16 +52,15 @@ class SlotOut(BaseModel):
     remaining: int
     mode: str
     meeting_url: str | None = None  # seulement dans la liste de l'enseignant
-    recording_url: str | None = None
+    recording_url: str | None = None  # adresse de la vidéo reçue de l'enregistreur
 
 
 class MeetingIn(BaseModel):
-    """Liens collés par l'enseignant : https seulement, sans identifiants dans l'adresse."""
+    """Lien d'un autre outil de visio collé par l'enseignant : https, sans identifiants."""
 
     meeting_url: str | None = None
-    recording_url: str | None = None
 
-    @field_validator("meeting_url", "recording_url")
+    @field_validator("meeting_url")
     @classmethod
     def https_link(cls, value: str | None) -> str | None:
         value = (value or "").strip()

@@ -36,26 +36,42 @@ describe('online lesson links', () => {
     const { wrapper } = await visit('/bookings')
 
     const form = wrapper.get('[data-test="meeting-form"]')
-    expect(form.findAll('input')).toHaveLength(1) // pas d'enregistrement avant la séance
+    expect(form.findAll('input')).toHaveLength(1)
     await form.get('input').setValue('https://meet.example.org/abc')
     await form.trigger('submit')
     await settle()
 
     const put = calls.find((call) => call.key === 'PUT /teacher/slots/sl1/meeting')
-    expect(put?.body).toEqual({ meeting_url: 'https://meet.example.org/abc', recording_url: null })
+    expect(put?.body).toEqual({ meeting_url: 'https://meet.example.org/abc' })
   })
 
-  it('asks the teacher for the recording once the lesson is over, and shows it to the student', async () => {
-    fakeApi({ 'GET /auth/me': session('teacher'), 'GET /bookings': [lesson({ ...past, meeting_url: 'https://meet.example.org/abc' })] })
+  it('has no recording field: the recording is automatic, with a link, a wait message and a confirmed deletion', async () => {
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /bookings': [lesson({ ...past, meeting_url: 'https://meet.example.org/abc', recording_url: '/api/v1/bookings/b1/recording' })],
+      'DELETE /teacher/slots/sl1/recording': {},
+    })
     const { wrapper } = await visit('/bookings')
     await wrapper.findAll('main button').find((button) => button.text().startsWith('Past'))!.trigger('click')
-    const inputs = wrapper.get('[data-test="meeting-form"]').findAll('input')
-    expect(inputs).toHaveLength(1) // la séance est finie : seul l'enregistrement se colle
+    expect(wrapper.find('[data-test="meeting-form"]').exists()).toBe(false) // finie : plus rien à coller
+    expect(wrapper.get('[data-test="open-recording"]').attributes('href')).toBe('/api/v1/bookings/b1/recording')
 
-    fakeApi({ 'GET /auth/me': session('student', { birth_date: '2000-01-01' }), 'GET /bookings': [lesson({ ...past, recording_url: 'https://videos.example.org/r1' })] })
+    await wrapper.get('[data-test="delete-recording"]').trigger('click') // premier clic : demande confirmation
+    expect(calls.some((call) => call.key === 'DELETE /teacher/slots/sl1/recording')).toBe(false)
+    await wrapper.get('[data-test="delete-recording"]').trigger('click')
+    await settle()
+    expect(calls.some((call) => call.key === 'DELETE /teacher/slots/sl1/recording')).toBe(true)
+
+    fakeApi({ 'GET /auth/me': session('student', { birth_date: '2000-01-01' }), 'GET /bookings': [lesson({ ...past })] })
     const student = (await visit('/bookings')).wrapper
     await student.findAll('main button').find((button) => button.text().startsWith('Past'))!.trigger('click')
-    expect(student.get('[data-test="open-recording"]').attributes('href')).toBe('https://videos.example.org/r1')
+    expect(student.find('[data-test="open-recording"]').exists()).toBe(false)
+    expect(student.find('[data-test="recording-later"]').exists()).toBe(true)
+
+    fakeApi({ 'GET /auth/me': session('student', { birth_date: '2000-01-01' }), 'GET /bookings': [lesson({ ...past, recording_url: '/api/v1/bookings/b1/recording' })] })
+    const watching = (await visit('/bookings')).wrapper
+    await watching.findAll('main button').find((button) => button.text().startsWith('Past'))!.trigger('click')
+    expect(watching.find('[data-test="delete-recording"]').exists()).toBe(false) // seul l'enseignant supprime
   })
 
   it('offers nothing for an in-person lesson', async () => {
@@ -121,5 +137,31 @@ describe('slot without a room', () => {
     await settle()
 
     expect(calls.some((call) => call.key === 'POST /teacher/slots/sl1/meeting/generate')).toBe(true)
+  })
+})
+
+describe('editing a slot', () => {
+  it('lets the teacher change the time and the places of an upcoming slot', async () => {
+    const slot = { id: 'sl1', starts_at: '2027-01-05T17:00:00Z', ends_at: '2027-01-05T18:00:00Z', capacity: 1, remaining: 1, mode: 'online', meeting_url: 'https://meet.jit.si/EduNova-ab' }
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /teacher/slots': [slot],
+      'PATCH /teacher/slots/sl1': slot,
+    })
+    const { wrapper } = await visit('/teacher/slots')
+
+    await wrapper.get('[data-test="edit-slot"]').trigger('click')
+    const form = wrapper.get('[data-test="edit-slot-form"]')
+    expect((form.get('input[type="datetime-local"]').element as HTMLInputElement).value).toBe('2027-01-05T18:00') // heure de Tunis
+    await form.get('input[type="datetime-local"]').setValue('2027-01-06T10:00')
+    await form.get('input[max="30"]').setValue('3')
+    await form.trigger('submit')
+    await settle()
+
+    expect(calls.find((call) => call.key === 'PATCH /teacher/slots/sl1')?.body).toEqual({
+      starts_at: '2027-01-06T10:00:00+01:00',
+      ends_at: new Date(new Date('2027-01-06T10:00:00+01:00').getTime() + 3_600_000).toISOString(),
+      capacity: 3,
+    })
   })
 })

@@ -103,6 +103,9 @@
 ## Mineurs
 - Un élève de moins de 18 ans est créé par son parent, sans e-mail.
 - Il ne peut pas réserver ; les avis sont publiés sans nom d'auteur.
+- Les séances en visio sont enregistrées automatiquement (voir docs/VISIO.md) : la vidéo n'est lisible que
+  par l'enseignant, les inscrits au cours (ou la réservation confirmée) et leurs parents, jamais en accès
+  public ; l'enseignant peut la supprimer. Recueillir l'accord des familles avant d'enregistrer des mineurs.
 
 ## Limites connues (à traiter avant la mise en ligne)
 - La date de naissance et le lien de parenté sont déclaratifs, et aucun e-mail n'est vérifié.

@@ -326,7 +326,9 @@
     "add": "Ajouter le créneau",
     "remove": "Annuler le créneau",
     "empty": "Vous n’avez aucun créneau à venir.",
-    "intro": "Publiez les créneaux où vous êtes disponible ; les familles réservent parmi eux."
+    "intro": "Publiez les créneaux où vous êtes disponible ; les familles réservent parmi eux.",
+    "edit": "Modifier le créneau",
+    "editing": "Modifier : début, durée et places"
   },
   "bookings": {
     "empty": "Aucune séance pour le moment.",
@@ -351,16 +353,18 @@
     "join": "Rejoindre la séance",
     "watchRecording": "Voir l'enregistrement",
     "meetingLink": "Lien de la visio (Meet, Zoom, Jitsi…)",
-    "recordingLink": "Lien de l'enregistrement",
-    "meetingHint": "Le lien ci-dessus est créé pour cette séance : l'élève et ses parents le voient dès qu'elle est confirmée. Jitsi peut vous demander de vous connecter pour ouvrir la salle.",
-    "recordingHint": "Après la séance, collez le lien de l'enregistrement. Enregistrer des mineurs suppose l'accord des familles : ne partagez ce lien qu'ici, avec un accès limité.",
+    "meetingHint": "Le lien ci-dessus est créé pour cette séance : l'élève et ses parents le voient dès qu'elle est confirmée. L'enregistrement démarre tout seul quand vous entrez dans la salle ; la vidéo arrive ici quelques minutes après la fin.",
     "ownLink": "Lien de la visio, créé automatiquement : envoyez-le à l'élève ou laissez-le le voir ici",
     "copyLink": "Copier le lien",
     "copied": "Lien copié",
     "openLink": "Ouvrir",
     "newLink": "Nouveau lien",
     "otherTool": "Utiliser un autre outil de visio (Zoom, Meet…) : collez son lien ici",
-    "createLink": "Créer le lien"
+    "createLink": "Créer le lien",
+    "recording": "Enregistrement",
+    "deleteRecording": "Supprimer l'enregistrement",
+    "confirmDeleteRecording": "Supprimer l'enregistrement définitivement ?",
+    "recordingLater": "L'enregistrement apparaîtra ici quelques minutes après la fin de la séance."
   },
   "children": {
     "add": "Ajouter un enfant",
@@ -397,7 +401,7 @@
     "profile_approved": "Votre profil a été validé.",
     "profile_rejected": "Votre profil a été refusé.",
     "homework_published": "Nouveau devoir « {title} », à rendre avant le {at}.",
-    "class_session_new": "Nouvelle séance en direct « {title} » ({course}), le {at}. Le lien s’ouvre dans le cours 30 minutes avant.",
+    "class_session_new": "Invitation à la séance en direct « {title} » ({course}), le {at}. Répondez « Je participe » dans le cours ; le lien s’ouvre 30 minutes avant.",
     "class_session_cancelled": "Séance « {title} » ({course}) annulée.",
     "class_recording_ready": "L’enregistrement de la séance « {title} » ({course}) est disponible dans le cours.",
     "exam_published": "Nouvel examen « {title} », à passer avant le {at}.",
@@ -410,11 +414,13 @@
     "request_accepted": "{teacher} a accepté votre demande de séance : consultez ses créneaux pour réserver.",
     "request_declined": "{teacher} ne peut pas donner suite à votre demande de séance.",
     "meeting_link": "Le lien de visio de la séance du {at} est disponible.",
-    "recording_ready": "L'enregistrement de la séance du {at} est disponible."
+    "recording_ready": "L'enregistrement de la séance du {at} est disponible.",
+    "class_session_changed": "La séance « {title} » ({course}) a changé : elle a lieu le {at}.",
+    "slot_changed": "Votre séance a été déplacée : nouvel horaire le {at}."
   },
   "classroom": {
     "title": "Séances en direct",
-    "hint": "Planifiez une séance : le lien de visio est créé et envoyé à tous les élèves inscrits. Pour garder la séance, ouvrez le menu « Plus d’actions » (⋯) de la salle puis « Enregistrer » : la vidéo arrive dans le cours quelques minutes après l’arrêt.",
+    "hint": "Planifiez une séance : chaque élève inscrit (et son parent) reçoit l’invitation avec le lien et répond « Je participe » ou « Je ne viens pas ». La salle est créée pour vous ; l’enregistrement démarre tout seul quand vous y entrez et la vidéo arrive dans le cours quelques minutes après la fin.",
     "name": "Titre de la séance",
     "start": "Début",
     "duration": "Durée (min)",
@@ -424,8 +430,20 @@
     "linkLater": "Le lien s’ouvre 30 minutes avant le début.",
     "watch": "Revoir l’enregistrement",
     "hide": "Masquer la vidéo",
-    "noRecording": "Pas d’enregistrement pour l’instant (à lancer depuis la salle).",
-    "cancel": "Annuler la séance"
+    "noRecording": "Pas encore d’enregistrement (il démarre quand vous entrez dans la salle).",
+    "cancel": "Annuler la séance",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "deleteRecording": "Supprimer l’enregistrement",
+    "confirmDelete": "Confirmer la suppression",
+    "answerYes": "Je participe",
+    "answerNo": "Je ne viens pas",
+    "yourAnswerYes": "Vous participez.",
+    "yourAnswerNo": "Vous ne venez pas.",
+    "responses": "Réponses des élèves",
+    "noAnswers": "Aucune réponse pour le moment.",
+    "coming": "participe",
+    "absent": "ne vient pas"
   },
   "courses": {
     "title": "Titre",

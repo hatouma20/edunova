@@ -64,7 +64,9 @@ def slot_out(db: Session, slot: TeacherSlot, *, own: bool = False) -> SlotOut:
             if own
             else None
         ),
-        recording_url=slot.recording_url if own else None,
+        recording_url=f"/api/v1/teacher/slots/{slot.id}/recording"
+        if own and slot.recording_file
+        else None,
         id=slot.id,
         starts_at=slot.starts_at,
         ends_at=slot.ends_at,
@@ -172,14 +174,15 @@ def links(db: Session, user: User, booking: Booking, slot: TeacherSlot) -> dict[
     en ligne confirmée (le lien d'enregistrement, une fois la séance finie)."""
     teacher = user.role == "teacher"
     link = meeting.signed(db, slot.meeting_url, name=user.full_name, moderator=teacher)
+    recording = f"/api/v1/bookings/{booking.id}/recording" if slot.recording_file else None
     if teacher:
-        return {"meeting_url": link, "recording_url": slot.recording_url}
+        return {"meeting_url": link, "recording_url": recording}
     if booking.status != "confirmed" or slot.cancelled_at or slot.mode != "online":
         return {"meeting_url": None, "recording_url": None}
     finished = slot.ends_at <= datetime.now(UTC)
     return {
         "meeting_url": link if not finished else None,
-        "recording_url": slot.recording_url if finished else None,
+        "recording_url": recording if finished else None,
     }
 
 

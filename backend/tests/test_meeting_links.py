@@ -1,6 +1,7 @@
-"""Lien de visio et lien d'enregistrement collés par l'enseignant sur une séance en ligne."""
+"""Salle de visio d'une séance en ligne : créée par le serveur, enregistrée sans rien coller."""
 
 import re
+from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
@@ -12,7 +13,7 @@ from tests.helpers import approved_teacher, slot_payload
 SLOTS = "/api/v1/teacher/slots"
 BOOKINGS = "/api/v1/bookings"
 MEET = "https://meet.example.org/abc-defg-hij"
-RECORDING = "https://videos.example.org/enregistrement-42"
+TOKEN = "jeton-de-test-assez-long"
 
 
 def confirmed_lesson(teacher: TestClient, student: TestClient) -> tuple[str, str]:
@@ -118,26 +119,102 @@ def test_only_the_owner_sets_links_and_only_for_online_lessons(
     assert refused.json()["error"]["code"] == "slot_not_online"
 
 
-def test_the_recording_comes_after_the_lesson_and_replaces_the_link_for_the_student(
-    app: FastAPI, signup: Signup, admin: TestClient
+def record(app: FastAPI, teacher: TestClient, url: str, data: bytes = b"\x00 ftypmp42") -> int:
+    """La vidéo que l'enregistreur (Jibri) envoie en fin de séance."""
+    return teacher.post(
+        f"/api/v1/internal/recordings/{url.rsplit('/', 1)[-1].lower()}",
+        content=data,
+        headers={"X-Recording-Token": TOKEN},
+    ).status_code
+
+
+def test_the_recording_arrives_by_itself_and_the_student_watches_it(
+    app: FastAPI, signup: Signup, admin: TestClient, tmp_path: Path
 ) -> None:
+    app.state.settings.recordings_dir = str(tmp_path)
+    app.state.settings.recording_token = TOKEN
+    teacher, _ = approved_teacher(signup, admin)
+    student, outsider = signup("student"), signup("student", "other@example.com")
+    slot_id, booking_id = confirmed_lesson(teacher, student)
+    room = teacher.get(SLOTS).json()[0]["meeting_url"]
+
+    assert student.get(BOOKINGS).json()[0]["recording_url"] is None
+    assert record(app, teacher, room) == 204
+    finish(app)
+
+    seen = student.get(BOOKINGS).json()[0]
+    assert seen["recording_url"] == f"{BOOKINGS}/{booking_id}/recording"
+    assert seen["meeting_url"] is None  # la séance est finie : plus de lien à rejoindre
+    video = student.get(seen["recording_url"])
+    assert video.status_code == 200 and video.content.endswith(b"mp42")
+    assert teacher.get(f"{SLOTS}/{slot_id}/recording").status_code == 200
+    assert outsider.get(seen["recording_url"]).status_code == 404
+    kinds = [n["type"] for n in student.get("/api/v1/notifications").json()["items"]]
+    assert "recording_ready" in kinds
+
+
+def test_the_teacher_deletes_a_recording_and_the_file_goes(
+    app: FastAPI, signup: Signup, admin: TestClient, tmp_path: Path
+) -> None:
+    app.state.settings.recordings_dir = str(tmp_path)
+    app.state.settings.recording_token = TOKEN
     teacher, _ = approved_teacher(signup, admin)
     student = signup("student")
     slot_id, _ = confirmed_lesson(teacher, student)
-    put(teacher, slot_id, meeting_url=MEET)
+    record(app, teacher, teacher.get(SLOTS).json()[0]["meeting_url"])
+    assert len(list(tmp_path.iterdir())) == 1
 
-    early = put(teacher, slot_id, meeting_url=MEET, recording_url=RECORDING)
-    assert early.json()["error"]["code"] == "recording_too_early"
+    assert student.delete(f"{SLOTS}/{slot_id}/recording").status_code == 403
+    assert teacher.delete(f"{SLOTS}/{slot_id}/recording").status_code == 204
+    assert list(tmp_path.iterdir()) == []
+    assert teacher.get(SLOTS).json()[0]["recording_url"] is None
+    assert teacher.delete(f"{SLOTS}/{slot_id}/recording").status_code == 404
 
-    finish(app)
-    assert put(teacher, slot_id, meeting_url=MEET).json()["error"]["code"] == "lesson_over"
-    assert put(teacher, slot_id, recording_url=RECORDING).status_code == 200
 
-    seen = student.get(BOOKINGS).json()[0]
-    assert seen["recording_url"] == RECORDING
-    assert seen["meeting_url"] is None  # la séance est finie : plus de lien à rejoindre
+def test_the_slot_can_be_moved_and_its_students_are_told(signup: Signup, admin: TestClient) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    student = signup("student")
+    slot_id, _ = confirmed_lesson(teacher, student)
+    later = slot_payload(hours_from_now=96, capacity=2)
+
+    changed = teacher.patch(
+        f"{SLOTS}/{slot_id}", json={k: later[k] for k in ("starts_at", "ends_at", "capacity")}
+    )
+    assert changed.status_code == 200, changed.text
+    assert changed.json()["capacity"] == 2
+    assert changed.json()["starts_at"].startswith(str(later["starts_at"])[:13])
     kinds = [n["type"] for n in student.get("/api/v1/notifications").json()["items"]]
-    assert "recording_ready" in kinds
+    assert "slot_changed" in kinds
+
+
+def test_a_slot_cannot_be_edited_below_its_bookings_into_the_past_or_by_a_stranger(
+    signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    other, _ = approved_teacher(signup, admin, "other@example.com")
+    first, second = signup("student", "a@example.com"), signup("student", "b@example.com")
+    slot_id = teacher.post(SLOTS, json=slot_payload(capacity=2)).json()["id"]
+    for who in (first, second):
+        who.post(BOOKINGS, json={"slot_id": slot_id})
+    same = slot_payload(capacity=2)
+
+    def edit(client: TestClient, **changes: object):  # type: ignore[no-untyped-def]
+        keys = ("starts_at", "ends_at", "capacity")
+        return client.patch(f"{SLOTS}/{slot_id}", json={**{k: same[k] for k in keys}, **changes})
+
+    assert edit(teacher, capacity=1).json()["error"]["code"] == "capacity_below_bookings"
+    assert edit(other).status_code == 404
+    past = slot_payload(hours_from_now=-5)
+    assert edit(teacher, starts_at=past["starts_at"], ends_at=past["ends_at"]).status_code == 422
+
+
+def test_pasting_another_tools_link_does_not_take_a_recording_link_any_more(
+    signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    slot_id, _ = confirmed_lesson(teacher, signup("student"))
+    seen = put(teacher, slot_id, meeting_url=MEET, recording_url="https://x.example.org/r")
+    assert seen.status_code == 200 and seen.json()["recording_url"] is None
 
 
 def test_an_online_slot_gets_its_own_unguessable_room_automatically(

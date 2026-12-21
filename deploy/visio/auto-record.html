@@ -1,0 +1,30 @@
+<!-- Démarre l'enregistrement tout seul quand l'enseignant (modérateur) entre dans la salle.
+     À monter dans le conteneur web de Jitsi : /usr/share/jitsi-meet/plugin.head.html (lecture seule).
+     Les élèves (participants) n'ont pas la main : rien ne se passe pour eux. Image Jitsi figée
+     (stable-11509-2) : ce script lit l'objet interne APP.conference, à revérifier à chaque mise à jour. -->
+<script>
+  (function () {
+    var tries = 0;
+    var timer = setInterval(function () {
+      tries += 1;
+      if (tries > 90) return clearInterval(timer); // on renonce après ~3 minutes
+      try {
+        var room = window.APP && window.APP.conference && window.APP.conference._room;
+        if (!room || !room.isJoined() || !room.isModerator()) return;
+        var state = window.APP.store.getState()['features/recording'];
+        var running = ((state && state.sessionDatas) || []).some(function (s) {
+          return s.mode === 'file' && (s.status === 'on' || s.status === 'pending');
+        });
+        if (running) return clearInterval(timer);
+        clearInterval(timer);
+        setTimeout(function () {
+          room.startRecording({ mode: 'file' }).catch(function (error) {
+            console.warn('EduNova : enregistrement automatique impossible', error);
+          });
+        }, 3000);
+      } catch (error) {
+        /* la page de Jitsi n'est pas prête : on réessaie */
+      }
+    }, 2000);
+  })();
+</script>

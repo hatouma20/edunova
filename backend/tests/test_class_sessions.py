@@ -158,3 +158,77 @@ def test_cancelling_a_session_tells_the_students_and_removes_the_video(
 
     assert not list(tmp_path.iterdir())
     assert room.student.get(f"/api/v1/courses/{room.course_id}/sessions").json() == []
+
+
+def test_the_student_answers_the_invitation_and_the_teacher_sees_who_comes(
+    signup: Signup, admin: TestClient, app: FastAPI, tmp_path: Path
+) -> None:
+    room = Class(signup, admin, app, tmp_path)
+    session = room.create()
+    coming = f"/api/v1/sessions/{session['id']}/response"
+    follow = f"/api/v1/courses/{room.course_id}/sessions"
+    second = signup("student", "second@example.com")
+    second.post(f"/api/v1/courses/{room.course_id}/enroll", json={})
+    outsider = signup("student", "outsider@example.com")
+
+    assert room.student.get(follow).json()[0]["answer"] is None
+    assert room.student.put(coming, json={"answer": "yes"}).json()["answer"] == "yes"
+    assert second.put(coming, json={"answer": "no"}).status_code == 200
+    assert room.student.put(coming, json={"answer": "no"}).json()["answer"] == "no"  # elle change
+    assert room.student.put(coming, json={"answer": "maybe"}).status_code == 422
+    assert outsider.put(coming, json={"answer": "yes"}).status_code == 404
+    assert room.teacher.put(coming, json={"answer": "yes"}).status_code == 404
+
+    teacher_view = room.teacher.get(room.url).json()[0]
+    assert sorted(r["answer"] for r in teacher_view["responses"]) == ["no", "no"]
+    assert (
+        room.student.get(follow).json()[0]["responses"] == []
+    )  # les autres réponses restent privées
+
+
+def test_no_answer_after_the_session_is_over(
+    signup: Signup, admin: TestClient, app: FastAPI, tmp_path: Path
+) -> None:
+    room = Class(signup, admin, app, tmp_path)
+    session = room.create()
+    room.move(-200)
+    over = room.student.put(f"/api/v1/sessions/{session['id']}/response", json={"answer": "yes"})
+    assert over.json()["error"]["code"] == "session_over"
+
+
+def test_the_teacher_moves_a_session_and_everyone_is_told(
+    signup: Signup, admin: TestClient, app: FastAPI, tmp_path: Path
+) -> None:
+    room = Class(signup, admin, app, tmp_path)
+    session = room.create()
+    edit = f"/api/v1/teacher/sessions/{session['id']}"
+    intruder, _ = approved_teacher(signup, admin, "intruder@example.com")
+
+    moved = room.teacher.patch(
+        edit, json=body(hours=72, title="Nouveau titre", duration_minutes=90)
+    )
+    assert moved.status_code == 200, moved.text
+    assert moved.json()["title"] == "Nouveau titre"
+    assert moved.json()["meeting_url"] == session["meeting_url"]  # la salle ne change pas
+    kinds = [n["type"] for n in room.student.get("/api/v1/notifications").json()["items"]]
+    assert "class_session_changed" in kinds
+    assert intruder.patch(edit, json=body()).status_code == 404
+    past = room.teacher.patch(edit, json=body(hours=-3))
+    assert past.json()["error"]["code"] == "session_in_the_past"
+    room.move(-200)
+    assert room.teacher.patch(edit, json=body()).json()["error"]["code"] == "session_over"
+
+
+def test_the_teacher_deletes_the_video_of_a_session(
+    signup: Signup, admin: TestClient, app: FastAPI, tmp_path: Path
+) -> None:
+    room = Class(signup, admin, app, tmp_path)
+    session = room.create()
+    url = f"/api/v1/teacher/sessions/{session['id']}/recording"
+    assert room.teacher.delete(url).status_code == 404  # rien à supprimer
+    room.record(session)
+
+    assert room.student.delete(url).status_code == 403
+    assert room.teacher.delete(url).status_code == 204
+    assert list(tmp_path.iterdir()) == []
+    assert room.teacher.get(room.url).json()[0]["has_recording"] is False

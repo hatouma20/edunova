@@ -18,14 +18,24 @@ const action = useAction()
 const slots = ref<Slot[]>()
 const target = ref('')
 const review = reactive({ rating: 5, comment: '' })
-// Liens de la séance en ligne : l'enseignant les colle, l'élève et ses parents les ouvrent.
-const links = reactive({ meeting: props.booking.meeting_url ?? '', recording: props.booking.recording_url ?? '' })
+// La salle est créée par le serveur ; l'enseignant peut la remplacer par le lien d'un autre outil.
+// L'enregistrement est automatique : plus rien à coller.
+const links = reactive({ meeting: props.booking.meeting_url ?? '' })
+const confirmingRecording = ref(false)
 const online = computed(() => props.booking.mode === 'online' && props.booking.status !== 'cancelled')
-const started = computed(() => new Date(props.booking.starts_at) <= new Date())
 
 async function saveLinks() {
-  const body = { meeting_url: links.meeting || null, recording_url: links.recording || null }
+  const body = { meeting_url: links.meeting || null }
   if (await action.run(() => api('PUT', `/teacher/slots/${props.booking.slot_id}/meeting`, body))) emit('changed')
+}
+
+async function deleteRecording() {
+  if (!confirmingRecording.value) {
+    confirmingRecording.value = true
+    return
+  }
+  confirmingRecording.value = false
+  if (await action.run(() => api('DELETE', `/teacher/slots/${props.booking.slot_id}/recording`))) emit('changed')
 }
 
 const isTeacher = computed(() => auth.user?.role === 'teacher')
@@ -65,19 +75,19 @@ async function showSlots() {
       <a v-if="booking.recording_url" :href="booking.recording_url" target="_blank" rel="noopener noreferrer" class="btn-light" data-test="open-recording">
         <AppIcon name="play" class="size-4" />{{ t('bookings.watchRecording') }}
       </a>
+      <button v-if="booking.recording_url && isTeacher" type="button" class="btn-light" data-test="delete-recording" :disabled="action.busy.value" @click="deleteRecording">
+        {{ confirmingRecording ? t('classroom.confirmDelete') : t('bookings.deleteRecording') }}
+      </button>
     </div>
+    <p v-if="online && finished && !booking.recording_url" class="muted text-sm" data-test="recording-later">{{ t('bookings.recordingLater') }}</p>
     <MeetingLink v-if="isTeacher && online && !finished" :url="booking.meeting_url" :slot-id="booking.slot_id" renewable @changed="emit('changed')" />
-    <form v-if="isTeacher && online" class="flex flex-col gap-2 rounded-xl bg-slate-50 p-3" data-test="meeting-form" @submit.prevent="saveLinks">
-      <label v-if="!finished" class="field">
+    <form v-if="isTeacher && online && !finished" class="flex flex-col gap-2 rounded-xl bg-slate-50 p-3" data-test="meeting-form" @submit.prevent="saveLinks">
+      <label class="field">
         {{ t('bookings.otherTool') }}
         <input v-model="links.meeting" type="url" pattern="https://.*" maxlength="300" class="input" placeholder="https://" dir="ltr" />
       </label>
-      <label v-if="started" class="field">
-        {{ t('bookings.recordingLink') }}
-        <input v-model="links.recording" type="url" pattern="https://.*" maxlength="300" class="input" placeholder="https://" dir="ltr" />
-      </label>
-      <p class="muted text-xs">{{ started ? t('bookings.recordingHint') : t('bookings.meetingHint') }}</p>
-      <button class="btn w-fit">{{ t('common.save') }}</button>
+      <p class="muted text-xs">{{ t('bookings.meetingHint') }}</p>
+      <button v-if="!finished" class="btn w-fit">{{ t('common.save') }}</button>
     </form>
     <div v-if="upcoming && canManage" class="flex flex-wrap gap-2">
       <button v-if="isTeacher && booking.status === 'pending'" class="btn" @click="send('confirm')">{{ t('bookings.accept') }}</button>

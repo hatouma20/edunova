@@ -1,8 +1,10 @@
 import uuid
 from datetime import UTC, datetime
+from pathlib import Path
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, Request
+from fastapi.responses import FileResponse
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 
@@ -15,6 +17,7 @@ from app.modules.booking.schemas import (
     LessonReviewIn,
     MeetingIn,
     RescheduleIn,
+    SlotEdit,
     SlotIn,
     SlotOut,
 )
@@ -99,7 +102,7 @@ def cancel_slot(slot_id: uuid.UUID, teacher: Teacher, db: Db) -> None:
 
 @router.put("/teacher/slots/{slot_id}/meeting")
 def set_meeting(slot_id: uuid.UUID, body: MeetingIn, teacher: Teacher, db: Db) -> SlotOut:
-    """Colle le lien de visio (avant la séance) puis celui de l'enregistrement (après)."""
+    """Remplace la salle automatique par le lien d'un autre outil de visio (sans enregistrement)."""
     slot = db.scalar(
         select(TeacherSlot)
         .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
@@ -107,27 +110,101 @@ def set_meeting(slot_id: uuid.UUID, body: MeetingIn, teacher: Teacher, db: Db) -
     )
     if slot is None or slot.cancelled_at:
         raise service.NOT_FOUND
-    now = datetime.now(UTC)
     if body.meeting_url and slot.mode != "online":
         raise ApiError(422, "slot_not_online", "Only an online lesson has a meeting link")
-    if body.meeting_url and slot.ends_at <= now:
+    if body.meeting_url and slot.ends_at <= datetime.now(UTC):
         raise ApiError(409, "lesson_over", "This lesson is over")
-    if body.recording_url and slot.starts_at > now:
-        raise ApiError(409, "recording_too_early", "The recording comes after the lesson")
-    new_meeting = body.meeting_url and body.meeting_url != slot.meeting_url
-    new_recording = body.recording_url and body.recording_url != slot.recording_url
-    slot.meeting_url, slot.recording_url = body.meeting_url, body.recording_url
-    if new_meeting or new_recording:
-        confirmed = db.scalars(
-            select(Booking.student_id).where(
-                Booking.slot_id == slot.id, Booking.status == "confirmed"
-            )
-        ).all()
-        family = {person for student in confirmed for person in service.family_of(db, student)}
-        kind = "meeting_link" if new_meeting else "recording_ready"
-        notify(db, family, kind, at=service.iso(slot))
+    if body.meeting_url != slot.meeting_url:
+        slot.meeting_url = body.meeting_url
+        if body.meeting_url:
+            confirmed = db.scalars(
+                select(Booking.student_id).where(
+                    Booking.slot_id == slot.id, Booking.status == "confirmed"
+                )
+            ).all()
+            family = {p for student in confirmed for p in service.family_of(db, student)}
+            notify(db, family, "meeting_link", at=service.iso(slot))
     db.commit()
     return service.slot_out(db, slot, own=True)
+
+
+@router.patch("/teacher/slots/{slot_id}")
+def edit_slot(slot_id: uuid.UUID, body: SlotEdit, teacher: Teacher, db: Db) -> SlotOut:
+    """Change l'horaire ou le nombre de places d'un créneau à venir ; les inscrits sont prévenus."""
+    slot = db.scalar(
+        select(TeacherSlot)
+        .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
+        .with_for_update()
+    )
+    now = datetime.now(UTC)
+    if slot is None or slot.cancelled_at or slot.starts_at <= now:
+        raise service.NOT_FOUND
+    if body.starts_at <= now:
+        raise ApiError(422, "slot_in_the_past", "A slot must start in the future")
+    if body.capacity < service.taken_places(db, slot.id):
+        raise ApiError(409, "capacity_below_bookings", "More students are already booked")
+    moved = (body.starts_at, body.ends_at) != (slot.starts_at, slot.ends_at)
+    slot.starts_at, slot.ends_at, slot.capacity = body.starts_at, body.ends_at, body.capacity
+    if moved:
+        booked = db.scalars(
+            select(Booking.student_id).where(
+                Booking.slot_id == slot.id, Booking.status.in_(ACTIVE_STATUSES)
+            )
+        ).all()
+        family = {p for student in booked for p in service.family_of(db, student)}
+        notify(db, family, "slot_changed", at=service.iso(slot))
+    try:
+        db.commit()
+    except IntegrityError as exc:
+        db.rollback()
+        raise ApiError(409, "slot_overlap", "This slot overlaps another one") from exc
+    return service.slot_out(db, slot, own=True)
+
+
+def recording_response(request: Request, slot: TeacherSlot) -> FileResponse:
+    if not slot.recording_file:
+        raise service.NOT_FOUND
+    path = Path(request.app.state.settings.recordings_dir) / slot.recording_file
+    if not path.is_file():
+        raise service.NOT_FOUND
+    return FileResponse(
+        path, media_type="video/mp4", headers={"Cache-Control": "private, no-store"}
+    )
+
+
+@router.get("/teacher/slots/{slot_id}/recording")
+def teacher_recording(
+    slot_id: uuid.UUID, teacher: Teacher, request: Request, db: Db
+) -> FileResponse:
+    slot = db.get(TeacherSlot, slot_id)
+    if slot is None or slot.teacher_id != teacher.id:
+        raise service.NOT_FOUND
+    return recording_response(request, slot)
+
+
+@router.delete("/teacher/slots/{slot_id}/recording", status_code=204)
+def delete_recording(slot_id: uuid.UUID, teacher: Teacher, request: Request, db: Db) -> None:
+    slot = db.scalar(
+        select(TeacherSlot)
+        .where(TeacherSlot.id == slot_id, TeacherSlot.teacher_id == teacher.id)
+        .with_for_update()
+    )
+    if slot is None or not slot.recording_file:
+        raise service.NOT_FOUND
+    (Path(request.app.state.settings.recordings_dir) / slot.recording_file).unlink(missing_ok=True)
+    slot.recording_file = slot.recording_size = None
+    db.commit()
+
+
+@router.get("/bookings/{booking_id}/recording")
+def booking_recording(
+    booking_id: uuid.UUID, user: CurrentUser, request: Request, db: Db
+) -> FileResponse:
+    """La vidéo d'une séance : l'enseignant, l'élève et ses parents (réservation confirmée)."""
+    booking, slot = service.own_booking(db, user, booking_id)
+    if user.role != "teacher" and (booking.status != "confirmed" or slot.cancelled_at):
+        raise service.NOT_FOUND
+    return recording_response(request, slot)
 
 
 @router.post("/teacher/slots/{slot_id}/meeting/generate")

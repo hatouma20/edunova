@@ -9,13 +9,14 @@ from pathlib import Path
 
 from fastapi import APIRouter, Header, Request
 from fastapi.responses import FileResponse
-from sqlalchemy import select
+from sqlalchemy import func, select
 
 from app.core import meeting
 from app.core.errors import ApiError
+from app.modules.booking.models import Booking, TeacherSlot
 from app.modules.booking.service import family_of, new_meeting_link
-from app.modules.classroom.models import ClassSession
-from app.modules.classroom.schemas import SessionIn, SessionOut
+from app.modules.classroom.models import ClassSession, SessionResponse
+from app.modules.classroom.schemas import ResponseIn, ResponseOut, SessionIn, SessionOut
 from app.modules.courses.models import Course, Enrollment
 from app.modules.courses.teacher_router import NOT_FOUND, Teacher, own_course
 from app.modules.notifications.service import notify
@@ -47,8 +48,23 @@ def out(db: Db, session: ClassSession, user: User, *, show_link: bool) -> Sessio
     link = meeting.signed(
         db, session.meeting_url, name=user.full_name, moderator=user.role == "teacher"
     )
+    answers = list(
+        db.execute(
+            select(SessionResponse.user_id, User.full_name, SessionResponse.answer)
+            .join(User, User.id == SessionResponse.user_id)
+            .where(SessionResponse.session_id == session.id)
+            .order_by(User.full_name)
+        )
+    )
+    mine = next((answer for who, _, answer in answers if who == user.id), None)
     return SessionOut(
         id=session.id,
+        answer=mine,
+        responses=(
+            [ResponseOut(name=name, answer=answer) for _, name, answer in answers]
+            if user.role == "teacher"
+            else []
+        ),
         course_id=session.course_id,
         title=session.title,
         starts_at=session.starts_at,
@@ -124,6 +140,45 @@ def create(
     return out(db, session, teacher, show_link=True)
 
 
+@router.patch("/teacher/sessions/{session_id}")
+def edit(session_id: uuid.UUID, body: SessionIn, teacher: Teacher, db: Db) -> SessionOut:
+    """Change le titre ou l'horaire d'une séance à venir ; les inscrits sont prévenus."""
+    session = db.get(ClassSession, session_id)
+    if session is None:
+        raise NOT_FOUND
+    course = own_course(db, teacher, session.course_id)
+    if session.ends_at <= now():
+        raise ApiError(409, "session_over", "This session is over")
+    if body.starts_at < now() - timedelta(minutes=5):
+        raise ApiError(422, "session_in_the_past", "The session must start in the future")
+    ends_at = body.starts_at + timedelta(minutes=body.duration_minutes)
+    moved = (body.starts_at, ends_at) != (session.starts_at, session.ends_at)
+    session.title, session.starts_at, session.ends_at = body.title, body.starts_at, ends_at
+    if moved:
+        notify(
+            db,
+            audience(db, course.id),
+            "class_session_changed",
+            title=body.title,
+            course=course.title,
+            at=body.starts_at.astimezone(UTC).isoformat(),
+        )
+    db.commit()
+    return out(db, session, teacher, show_link=True)
+
+
+@router.delete("/teacher/sessions/{session_id}/recording", status_code=204)
+def delete_recording(session_id: uuid.UUID, teacher: Teacher, db: Db, request: Request) -> None:
+    session = db.get(ClassSession, session_id)
+    if session is None or not session.recording_file:
+        raise NOT_FOUND
+    own_course(db, teacher, session.course_id)
+    folder = Path(request.app.state.settings.recordings_dir)
+    (folder / session.recording_file).unlink(missing_ok=True)
+    session.recording_file = session.recording_size = None
+    db.commit()
+
+
 @router.delete("/teacher/sessions/{session_id}", status_code=204)
 def cancel(session_id: uuid.UUID, teacher: Teacher, db: Db, request: Request) -> None:
     session = db.get(ClassSession, session_id)
@@ -163,6 +218,23 @@ def follower_list(course_id: uuid.UUID, user: CurrentUser, db: Db) -> list[Sessi
     ]
 
 
+@router.put("/sessions/{session_id}/response")
+def respond(session_id: uuid.UUID, body: ResponseIn, user: CurrentUser, db: Db) -> SessionOut:
+    """« Je participe » ou « Je ne viens pas » : réponse de l'élève ou de son parent."""
+    session = db.get(ClassSession, session_id)
+    if session is None or user.role == "teacher" or not may_follow(db, user, session.course_id):
+        raise NOT_FOUND
+    if session.ends_at <= now():
+        raise ApiError(409, "session_over", "This session is over")
+    existing = db.get(SessionResponse, (session.id, user.id))
+    if existing:
+        existing.answer = body.answer
+    else:
+        db.add(SessionResponse(session_id=session.id, user_id=user.id, answer=body.answer))
+    db.commit()
+    return out(db, session, user, show_link=link_is_open(session))
+
+
 @router.get("/sessions/{session_id}/recording")
 def watch(session_id: uuid.UUID, user: CurrentUser, db: Db, request: Request) -> FileResponse:
     session = db.get(ClassSession, session_id)
@@ -196,31 +268,43 @@ async def receive_recording(
     if not ROOM.match(room):
         raise NOT_FOUND
     session = db.scalar(select(ClassSession).where(ClassSession.room == room))
-    if session is None:
+    # Sinon c'est la salle d'une séance individuelle (créneau de l'enseignant).
+    slot = (
+        None
+        if session
+        else db.scalar(
+            select(TeacherSlot).where(
+                func.lower(TeacherSlot.meeting_url).like(f"%/{room}"),
+                TeacherSlot.cancelled_at.is_(None),
+            )
+        )
+    )
+    target = session or slot
+    if target is None:
         raise NOT_FOUND
     folder = Path(settings.recordings_dir)
     folder.mkdir(parents=True, exist_ok=True)
-    name = f"{session.id}-{secrets.token_hex(4)}.mp4"
+    name = f"{'slot-' if slot else ''}{target.id}-{secrets.token_hex(4)}.mp4"
     size = 0
     try:
-        with open(folder / name, "wb") as target:
+        with open(folder / name, "wb") as handle:
             async for chunk in request.stream():
                 size += len(chunk)
                 if size > MAX_RECORDING:
                     raise ApiError(413, "too_large", "Recording too large")
-                target.write(chunk)
+                handle.write(chunk)
     except ApiError:
         (folder / name).unlink(missing_ok=True)
         raise
     if size == 0:
         (folder / name).unlink(missing_ok=True)
         raise ApiError(422, "empty_recording", "Empty recording")
-    previous = session.recording_file
-    session.recording_file = name
-    session.recording_size = size
+    previous = target.recording_file
+    target.recording_file = name
+    target.recording_size = size
     if previous:
         (folder / previous).unlink(missing_ok=True)
-    else:
+    elif session:
         course = db.get(Course, session.course_id)
         notify(
             db,
@@ -229,4 +313,12 @@ async def receive_recording(
             title=session.title,
             course=course.title if course else "",
         )
+    elif slot:
+        booked = db.scalars(
+            select(Booking.student_id).where(
+                Booking.slot_id == slot.id, Booking.status == "confirmed"
+            )
+        ).all()
+        family = {person for student in booked for person in family_of(db, student)}
+        notify(db, family, "recording_ready", at=slot.starts_at.astimezone(UTC).isoformat())
     db.commit()

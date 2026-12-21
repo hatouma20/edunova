@@ -326,7 +326,9 @@
     "add": "Add the slot",
     "remove": "Cancel the slot",
     "empty": "You have no upcoming slot.",
-    "intro": "Publish the times you are available; families book among them."
+    "intro": "Publish the times you are available; families book among them.",
+    "edit": "Edit slot",
+    "editing": "Edit: start, length and places"
   },
   "bookings": {
     "empty": "No lesson yet.",
@@ -351,16 +353,18 @@
     "join": "Join the lesson",
     "watchRecording": "Watch the recording",
     "meetingLink": "Video call link (Meet, Zoom, Jitsi…)",
-    "recordingLink": "Recording link",
-    "meetingHint": "The link above is created for this lesson: the student and parents see it once it is confirmed. Jitsi may ask you to sign in to open the room.",
-    "recordingHint": "After the lesson, paste the recording link. Recording minors requires the families' agreement: only share this link here, with limited access.",
+    "meetingHint": "The link above is created for this lesson: the student and parents see it as soon as it is confirmed. Recording starts by itself when you enter the room; the video appears here a few minutes after the end.",
     "ownLink": "Video call link, created automatically: send it to the student or let them see it here",
     "copyLink": "Copy the link",
     "copied": "Link copied",
     "openLink": "Open",
     "newLink": "New link",
     "otherTool": "Use another video tool (Zoom, Meet…): paste its link here",
-    "createLink": "Create the link"
+    "createLink": "Create the link",
+    "recording": "Recording",
+    "deleteRecording": "Delete the recording",
+    "confirmDeleteRecording": "Delete the recording for good?",
+    "recordingLater": "The recording will appear here a few minutes after the lesson ends."
   },
   "children": {
     "add": "Add a child",
@@ -397,7 +401,7 @@
     "profile_approved": "Your profile has been approved.",
     "profile_rejected": "Your profile has been rejected.",
     "homework_published": "New homework “{title}”, due by {at}.",
-    "class_session_new": "New live session “{title}” ({course}) on {at}. The link opens in the course 30 minutes before.",
+    "class_session_new": "Invitation to the live session “{title}” ({course}) on {at}. Answer “I will attend” in the course; the link opens 30 minutes before.",
     "class_session_cancelled": "Session “{title}” ({course}) was cancelled.",
     "class_recording_ready": "The recording of “{title}” ({course}) is available in the course.",
     "exam_published": "New exam “{title}”, to take by {at}.",
@@ -410,11 +414,13 @@
     "request_accepted": "{teacher} accepted your session request: check their slots to book.",
     "request_declined": "{teacher} cannot follow up on your session request.",
     "meeting_link": "The video link for the lesson on {at} is available.",
-    "recording_ready": "The recording of the lesson on {at} is available."
+    "recording_ready": "The recording of the lesson on {at} is available.",
+    "class_session_changed": "The session “{title}” ({course}) has changed: it now takes place on {at}.",
+    "slot_changed": "Your lesson was moved: new time {at}."
   },
   "classroom": {
     "title": "Live sessions",
-    "hint": "Schedule a session: the video link is created and sent to every enrolled student. To keep the session, open the room’s “More actions” menu (⋯) then “Record”: the video appears in the course a few minutes after you stop.",
+    "hint": "Plan a session: every enrolled student (and parent) gets the invitation with the link and answers “I will attend” or “I cannot come”. The room is created for you; recording starts by itself when you enter it and the video reaches the course a few minutes after the end.",
     "name": "Session title",
     "start": "Start",
     "duration": "Length (min)",
@@ -424,8 +430,20 @@
     "linkLater": "The link opens 30 minutes before the start.",
     "watch": "Watch the recording",
     "hide": "Hide the video",
-    "noRecording": "No recording yet (start it from inside the room).",
-    "cancel": "Cancel the session"
+    "noRecording": "No recording yet (it starts when you enter the room).",
+    "cancel": "Cancel the session",
+    "edit": "Edit",
+    "save": "Save",
+    "deleteRecording": "Delete the recording",
+    "confirmDelete": "Confirm deletion",
+    "answerYes": "I will attend",
+    "answerNo": "I cannot come",
+    "yourAnswerYes": "You are attending.",
+    "yourAnswerNo": "You are not coming.",
+    "responses": "Student answers",
+    "noAnswers": "No answer yet.",
+    "coming": "attends",
+    "absent": "is not coming"
   },
   "courses": {
     "title": "Title",
