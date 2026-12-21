@@ -12,7 +12,8 @@ import { useAction, useFormat, useLoad } from '../../lib/use'
 
 const { t } = useI18n()
 const { date } = useFormat()
-const form = reactive({ start: '', minutes: 60, capacity: 1, mode: 'online' })
+const form = reactive({ start: '', minutes: 60, capacity: 1, mode: 'online', weeks: 1 })
+const outcome = ref<{ created: number; skipped: number } | null>(null)
 const { data, error, loading, reload } = useLoad(() => api<Slot[]>('GET', '/teacher/slots'))
 const action = useAction()
 
@@ -20,6 +21,16 @@ async function add() {
   const starts = toTunisIso(form.start)
   const ends = new Date(new Date(starts).getTime() + form.minutes * 60_000).toISOString()
   const body = { starts_at: starts, ends_at: ends, capacity: form.capacity, mode: form.mode }
+  outcome.value = null
+  if (form.weeks > 1) {
+    // Le même créneau chaque semaine ; une semaine déjà occupée est ignorée et signalée.
+    const ok = await action.run(async () => {
+      const series = await api<{ created: unknown[]; skipped: unknown[] }>('POST', '/teacher/slots/series', { ...body, weeks: form.weeks })
+      outcome.value = { created: series.created.length, skipped: series.skipped.length }
+    })
+    if (ok) await reload()
+    return
+  }
   if (await action.run(() => api('POST', '/teacher/slots', body))) await reload()
 }
 
@@ -61,9 +72,18 @@ async function remove(slot: Slot) {
         <option v-for="code in ['online', 'in_person']" :key="code" :value="code">{{ t(`teachers.${code}`) }}</option>
       </select>
     </label>
+    <label class="field sm:col-span-2">
+      {{ t('slots.repeat') }}
+      <input v-model.number="form.weeks" type="number" min="1" max="26" class="input w-28" data-test="weeks" required />
+      <span class="muted text-xs">{{ t('slots.repeatHint') }}</span>
+    </label>
     <button class="btn sm:col-span-4" :disabled="action.busy.value">{{ t('slots.add') }}</button>
   </form>
   <ErrorMessage :code="action.error.value" class="mb-4" />
+  <p v-if="outcome" class="card mb-4 text-sm" role="status" data-test="series-result">
+    {{ t('slots.seriesDone', { count: outcome.created }) }}
+    <span v-if="outcome.skipped"> {{ t('slots.seriesSkipped', { count: outcome.skipped }) }}</span>
+  </p>
   <StateBlock :loading="loading && !data" :error="error" :empty="!data?.length" :empty-text="t('slots.empty')">
     <ul class="flex flex-col gap-2">
       <li v-for="slot in data" :key="slot.id" class="card flex flex-wrap items-center justify-between gap-3 p-4">

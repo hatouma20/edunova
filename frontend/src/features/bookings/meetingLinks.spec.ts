@@ -165,3 +165,40 @@ describe('editing a slot', () => {
     })
   })
 })
+
+describe('repeating a slot', () => {
+  it('creates the same slot every week and tells the teacher what was skipped', async () => {
+    const calls = fakeApi({
+      'GET /auth/me': session('teacher'),
+      'GET /teacher/slots': [],
+      'POST /teacher/slots/series': { created: [{}, {}, {}], skipped: ['2027-02-02T17:00:00Z'] },
+    })
+    const { wrapper } = await visit('/teacher/slots')
+    const form = wrapper.get('form')
+
+    await form.get('input[type="datetime-local"]').setValue('2027-01-05T18:00')
+    await form.get('[data-test="weeks"]').setValue('4')
+    await form.trigger('submit')
+    await settle()
+
+    const sent = calls.find((call) => call.key === 'POST /teacher/slots/series')
+    expect(sent?.body).toMatchObject({ weeks: 4, capacity: 1, mode: 'online', starts_at: '2027-01-05T18:00:00+01:00' })
+    expect(calls.some((call) => call.key === 'POST /teacher/slots')).toBe(false)
+    expect(wrapper.get('[data-test="series-result"]').text()).toContain('3')
+    expect(wrapper.get('[data-test="series-result"]').text()).toContain('1')
+  })
+
+  it('keeps a single slot when the repetition stays at 1', async () => {
+    const calls = fakeApi({ 'GET /auth/me': session('teacher'), 'GET /teacher/slots': [], 'POST /teacher/slots': {} })
+    const { wrapper } = await visit('/teacher/slots')
+    const form = wrapper.get('form')
+
+    await form.get('input[type="datetime-local"]').setValue('2027-01-05T18:00')
+    await form.trigger('submit')
+    await settle()
+
+    expect(calls.some((call) => call.key === 'POST /teacher/slots')).toBe(true)
+    expect(calls.some((call) => call.key === 'POST /teacher/slots/series')).toBe(false)
+  })
+})
+

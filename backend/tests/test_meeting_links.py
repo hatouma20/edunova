@@ -1,6 +1,7 @@
 """Salle de visio d'une séance en ligne : créée par le serveur, enregistrée sans rien coller."""
 
 import re
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from fastapi import FastAPI
@@ -290,3 +291,56 @@ def test_rooms_are_for_the_owner_online_and_unfinished_lessons_only(
     assert refused.json()["error"]["code"] == "slot_not_online"
     finish(app, online)
     assert teacher.post(f"{SLOTS}/{online}{generate}").json()["error"]["code"] == "lesson_over"
+
+
+def test_a_slot_can_be_repeated_every_week_with_a_room_of_its_own(
+    signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    first = slot_payload(hours_from_now=48)
+
+    made = teacher.post(f"{SLOTS}/series", json={**first, "weeks": 4})
+
+    assert made.status_code == 201, made.text
+    created = made.json()["created"]
+    assert len(created) == 4 and made.json()["skipped"] == []
+    starts = [datetime.fromisoformat(slot["starts_at"]) for slot in created]
+    assert [b - a for a, b in zip(starts, starts[1:], strict=False)] == [timedelta(weeks=1)] * 3
+    assert len({slot["meeting_url"] for slot in created}) == 4  # une salle par séance
+    assert len(teacher.get(SLOTS).json()) == 4
+
+
+def test_a_busy_week_is_skipped_and_the_others_are_kept(signup: Signup, admin: TestClient) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    first = slot_payload(hours_from_now=48)
+    teacher.post(
+        SLOTS, json={**first, "starts_at": _shift(first, 1)[0], "ends_at": _shift(first, 1)[1]}
+    )
+
+    made = teacher.post(f"{SLOTS}/series", json={**first, "weeks": 3})
+
+    assert made.status_code == 201
+    assert len(made.json()["created"]) == 2 and len(made.json()["skipped"]) == 1
+    assert len(teacher.get(SLOTS).json()) == 3
+
+
+def test_a_series_that_fits_nowhere_is_refused_and_its_limits_are_checked(
+    signup: Signup, admin: TestClient
+) -> None:
+    teacher, _ = approved_teacher(signup, admin)
+    first = slot_payload(hours_from_now=48)
+    teacher.post(f"{SLOTS}/series", json={**first, "weeks": 2})
+
+    again = teacher.post(f"{SLOTS}/series", json={**first, "weeks": 2})
+    assert again.json()["error"]["code"] == "slot_overlap"
+    assert teacher.post(f"{SLOTS}/series", json={**first, "weeks": 1}).status_code == 422
+    assert teacher.post(f"{SLOTS}/series", json={**first, "weeks": 27}).status_code == 422
+    past = slot_payload(hours_from_now=-5)
+    assert teacher.post(f"{SLOTS}/series", json={**past, "weeks": 3}).status_code == 422
+    assert signup("student").post(f"{SLOTS}/series", json={**first, "weeks": 3}).status_code == 403
+
+
+def _shift(slot: dict[str, object], weeks: int) -> tuple[str, str]:
+    start = datetime.fromisoformat(str(slot["starts_at"])) + timedelta(weeks=weeks)
+    end = datetime.fromisoformat(str(slot["ends_at"])) + timedelta(weeks=weeks)
+    return start.isoformat(), end.isoformat()

@@ -30,6 +30,15 @@ class SlotIn(BaseModel):
         return self
 
 
+MAX_WEEKS = 26
+
+
+class SlotSeriesIn(SlotIn):
+    """Le même créneau chaque semaine, à la même heure, `weeks` fois (la première comprise)."""
+
+    weeks: Annotated[int, Field(ge=2, le=MAX_WEEKS)]
+
+
 class SlotEdit(BaseModel):
     """Horaire et places d'un créneau à venir (le mode ne change pas)."""
 
@@ -53,6 +62,11 @@ class SlotOut(BaseModel):
     mode: str
     meeting_url: str | None = None  # seulement dans la liste de l'enseignant
     recording_url: str | None = None  # adresse de la vidéo reçue de l'enregistreur
+
+
+class SeriesOut(BaseModel):
+    created: list[SlotOut]
+    skipped: list[datetime]  # semaines ignorées : un créneau existait déjà à cette heure
 
 
 class MeetingIn(BaseModel):

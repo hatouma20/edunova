@@ -1,5 +1,5 @@
 import uuid
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Annotated
 
@@ -17,9 +17,11 @@ from app.modules.booking.schemas import (
     LessonReviewIn,
     MeetingIn,
     RescheduleIn,
+    SeriesOut,
     SlotEdit,
     SlotIn,
     SlotOut,
+    SlotSeriesIn,
 )
 from app.modules.notifications.service import notify
 from app.modules.teachers.models import TeacherProfile
@@ -78,6 +80,43 @@ def create_slot(body: SlotIn, teacher: Teacher, request: Request, db: Db) -> Slo
         db.rollback()
         raise ApiError(409, "slot_overlap", "This slot overlaps another one") from exc
     return service.slot_out(db, slot, own=True)
+
+
+@router.post("/teacher/slots/series", status_code=201)
+def create_series(body: SlotSeriesIn, teacher: Teacher, request: Request, db: Db) -> SeriesOut:
+    """Répète un créneau chaque semaine. Une semaine déjà occupée est ignorée, pas bloquante."""
+    profile = db.get(TeacherProfile, teacher.id)
+    if not profile or profile.status != "approved":
+        raise ApiError(403, "profile_not_approved", "Your profile must be approved first")
+    if body.starts_at <= datetime.now(UTC):
+        raise ApiError(422, "slot_in_the_past", "A slot must start in the future")
+    base = body.model_dump(exclude={"weeks"})
+    base_url = request.app.state.settings.meeting_base_url
+    created: list[TeacherSlot] = []
+    skipped: list[datetime] = []
+    for week in range(body.weeks):
+        shift = timedelta(weeks=week)
+        slot = TeacherSlot(
+            teacher_id=teacher.id,
+            **{**base, "starts_at": body.starts_at + shift, "ends_at": body.ends_at + shift},
+        )
+        if slot.mode == "online":  # une salle à elle pour chaque séance
+            slot.meeting_url = service.new_meeting_link(base_url)
+        try:
+            with db.begin_nested():
+                db.add(slot)
+                db.flush()
+        except IntegrityError:
+            skipped.append(slot.starts_at)
+            continue
+        created.append(slot)
+    if not created:
+        db.rollback()
+        raise ApiError(409, "slot_overlap", "This slot overlaps another one")
+    db.commit()
+    return SeriesOut(
+        created=[service.slot_out(db, slot, own=True) for slot in created], skipped=skipped
+    )
 
 
 @router.delete("/teacher/slots/{slot_id}", status_code=204)

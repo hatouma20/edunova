@@ -328,7 +328,11 @@
     "empty": "Vous n’avez aucun créneau à venir.",
     "intro": "Publiez les créneaux où vous êtes disponible ; les familles réservent parmi eux.",
     "edit": "Modifier le créneau",
-    "editing": "Modifier : début, durée et places"
+    "editing": "Modifier : début, durée et places",
+    "repeat": "Répéter chaque semaine (nombre de semaines)",
+    "repeatHint": "1 = une seule fois. Exemple : 8 crée le même créneau chaque semaine à la même heure pendant 8 semaines ; une semaine déjà occupée est ignorée.",
+    "seriesDone": "{count} créneaux créés.",
+    "seriesSkipped": "{count} semaine(s) ignorée(s) : un créneau existait déjà à cette heure."
   },
   "bookings": {
     "empty": "Aucune séance pour le moment.",

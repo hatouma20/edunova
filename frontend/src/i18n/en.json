@@ -328,7 +328,11 @@
     "empty": "You have no upcoming slot.",
     "intro": "Publish the times you are available; families book among them.",
     "edit": "Edit slot",
-    "editing": "Edit: start, length and places"
+    "editing": "Edit: start, length and places",
+    "repeat": "Repeat every week (number of weeks)",
+    "repeatHint": "1 = once only. Example: 8 creates the same slot every week at the same time for 8 weeks; a week that is already taken is skipped.",
+    "seriesDone": "{count} slots created.",
+    "seriesSkipped": "{count} week(s) skipped: a slot already existed at that time."
   },
   "bookings": {
     "empty": "No lesson yet.",
