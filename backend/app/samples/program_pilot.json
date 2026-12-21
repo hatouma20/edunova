@@ -1462,5 +1462,1103 @@
     ]
    ]
   ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "3e année Mathématiques : limites, continuité et asymptotes",
+  "d": "Cours complet de la 3e année section mathématiques : limites et formes indéterminées, théorème des gendarmes, continuité, théorème des valeurs intermédiaires, asymptotes ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : limites de fonctions",
+    "## 🎯 Les réflexes qui font gagner du temps\n## 1) Limites à l'infini\n- Polynôme : la limite est celle du **terme de plus haut degré**.\n- Fraction rationnelle : quotient des termes de plus haut degré.\n- $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac1{x^{n}} = 0$ ; $\\sqrt{x^2} = \\lvert x\\rvert$ (attention en $-\\infty$).\n\n## 2) Les quatre formes indéterminées\n$\\infty-\\infty$ ; $\\dfrac\\infty\\infty$ ; $\\dfrac00$ ; $0\\times\\infty$. **On ne conclut jamais directement** : on transforme.\n\n| Situation | Technique |\n|---|---|\n| polynôme / fraction | factoriser le terme dominant |\n| racines carrées | **multiplier par la quantité conjuguée** |\n| $\\dfrac00$ avec polynômes | factoriser et simplifier |\n| $\\dfrac{\\sin}{x}$ | limite de référence $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x} = 1$ |\n\n## 3) Théorèmes de comparaison\n> **Théorème des gendarmes :** si $g(x)\\le f(x)\\le h(x)$ et $\\lim g = \\lim h = \\ell$, alors $\\lim f = \\ell$.\n> **Comparaison :** si $f\\ge g$ et $\\lim g = +\\infty$ alors $\\lim f = +\\infty$.\n\n⚠️ **Piège :** en $-\\infty$, $\\sqrt{x^{2}} = -x$ et non $x$.",
+    [
+     [
+      "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{2x^{2}-3x+1}{x^{2}+5}$ vaut :",
+      [
+       "$2$",
+       "$+\\infty$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** Fraction rationnelle en $\\pm\\infty$ : on garde les termes de plus haut degré.\n\n**Solution :** $\\dfrac{2x^{2}}{x^{2}} = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $+\\infty$ : numérateur et dénominateur ont le **même** degré : le quotient tend vers le rapport des coefficients\n- $0$ : cela arriverait si le degré du dénominateur était strictement supérieur"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to+\\infty}\\left(\\sqrt{x^{2}+x}-x\\right)$ vaut :",
+      [
+       "$\\dfrac12$",
+       "$0$",
+       "$+\\infty$"
+      ],
+      0,
+      "**Théorème / Règle :** **Quantité conjuguée :** $(\\sqrt A-\\sqrt B)(\\sqrt A+\\sqrt B) = A-B$.\n\n**Solution :** $\\dfrac{x}{\\sqrt{x^{2}+x}+x} = \\dfrac{1}{\\sqrt{1+\\frac1x}+1}\\to\\dfrac12$.\n\n**Pourquoi les autres choix sont faux :**\n- $0$ : $\\sqrt{x^2+x}\\sim x$ ne permet pas de conclure : c'est une forme $\\infty-\\infty$ à lever\n- $+\\infty$ : la différence est bornée : elle tend vers une constante"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin3x}{x}$ vaut :",
+      [
+       "$3$",
+       "$1$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** Limite de référence : $\\displaystyle\\lim_{u\\to0}\\dfrac{\\sin u}{u} = 1$.\n\n**Solution :** $\\dfrac{\\sin3x}{x} = 3\\cdot\\dfrac{\\sin3x}{3x}\\to3\\times1$.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ : la limite de référence suppose le **même** argument au numérateur et au dénominateur : ici $3x$ contre $x$\n- $0$ : c'est une forme $\\dfrac00$ indéterminée, non nulle"
+     ]
+    ]
+   ],
+   [
+    "Continuité et théorème des valeurs intermédiaires",
+    "## 🔗 Continuité\n> **Définition :** $f$ est continue en $a$ si $\\displaystyle\\lim_{x\\to a}f(x) = f(a)$ (limites à gauche et à droite égales à $f(a)$).\n\n- Les polynômes, fractions rationnelles, racines, $\\sin$ et $\\cos$ sont continus sur leur domaine.\n- **Prolongement par continuité** en $a$ : si $\\lim_{x\\to a}f(x) = \\ell$ existe, on pose $f(a) = \\ell$.\n\n## 🧩 Théorèmes\n> **Théorème des valeurs intermédiaires :** si $f$ est continue sur $[a,b]$, alors $f$ prend toutes les valeurs comprises entre $f(a)$ et $f(b)$.\n> **Corollaire :** continue **et strictement monotone** : la solution est **unique**.\n> **Image d'un segment :** l'image par une fonction continue d'un segment $[a,b]$ est un segment $[m,M]$.\n\n## ✍️ Rédaction\nToujours citer : « $f$ est continue sur… », « strictement monotone sur… », « $f(a)f(b)<0$ ».\n\n⚠️ **Piège :** sans la stricte monotonie, le TVI garantit **au moins** une solution, pas une seule.",
+    [
+     [
+      "$f(x) = \\dfrac{x^{2}-1}{x-1}$ pour $x\\ne1$. Pour la prolonger par continuité en $1$, on pose $f(1) =$ :",
+      [
+       "$2$",
+       "$0$",
+       "$1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Prolongement par continuité :** poser $f(a) = \\lim_{x\\to a}f(x)$.\n\n**Solution :** $\\dfrac{x^{2}-1}{x-1} = x+1\\to2$.\n\n**Pourquoi les autres choix sont faux :**\n- $0$ : le numérateur s'annule mais le quotient simplifié $x+1$ tend vers $2$\n- $1$ : $\\lim_{x\\to1}(x+1) = 2$, pas $1$"
+     ],
+     [
+      "$f$ est continue sur $[-1,1]$ avec $f(-1) = -2$ et $f(1) = 3$. On peut affirmer que $f(x) = 0$ :",
+      [
+       "admet au moins une solution dans $]-1,1[$",
+       "admet exactement une solution",
+       "n'admet aucune solution"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème des valeurs intermédiaires.**\n\n**Solution :** $f$ continue et $f(-1)f(1) = -6<0$.\n\n**Pourquoi les autres choix sont faux :**\n- admet exactement une solution : sans stricte monotonie, il peut y en avoir plusieurs\n- n'admet aucune solution : $0$ est compris entre $-2$ et $3$ : le TVI s'applique"
+     ],
+     [
+      "L'image du segment $[-1,2]$ par $x\\mapsto x^{2}$ est :",
+      [
+       "$[0,4]$",
+       "$[1,4]$",
+       "$[-1,2]$"
+      ],
+      0,
+      "**Théorème / Règle :** **Image d'un segment par une fonction continue :** un segment $[m,M]$, avec $m$ = minimum et $M$ = maximum.\n\n**Solution :** Minimum $0$ (en $0$) et maximum $\\max(1,4) = 4$ (en $2$).\n\n**Pourquoi les autres choix sont faux :**\n- $[1,4]$ : on a oublié que le minimum $0$ est atteint en $x=0\\in[-1,2]$\n- $[-1,2]$ : on a recopié l'intervalle de départ : l'image est celle des **valeurs** $x^{2}$"
+     ]
+    ]
+   ],
+   [
+    "Asymptotes et branches infinies",
+    "## 📐 Comment déterminer les asymptotes\n| Limite | Conclusion |\n|---|---|\n| $\\displaystyle\\lim_{x\\to a}f(x) = \\pm\\infty$ | **asymptote verticale** $x = a$ |\n| $\\displaystyle\\lim_{x\\to\\pm\\infty}f(x) = \\ell$ | **asymptote horizontale** $y = \\ell$ |\n| $\\displaystyle\\lim_{x\\to\\pm\\infty}\\big(f(x)-(ax+b)\\big) = 0$ | **asymptote oblique** $y = ax+b$ |\n| $\\dfrac{f(x)}{x}\\to\\infty$ | branche parabolique de direction $(Oy)$ |\n\n## 🔧 Pour une fraction rationnelle\nFaire la **division euclidienne** : $f(x) = ax+b+\\dfrac{r(x)}{q(x)}$ avec $\\dfrac{r(x)}{q(x)}\\to0$.\n\nLa **position** de la courbe par rapport à l'asymptote se lit sur le signe de $\\dfrac{r(x)}{q(x)}$.\n\n⚠️ **Piège :** pour une asymptote oblique, calculer d'abord $a = \\displaystyle\\lim\\dfrac{f(x)}{x}$ puis $b = \\lim(f(x)-ax)$.",
+    [
+     [
+      "$f(x) = \\dfrac{2x^{2}+x-1}{x-1}$ admet en $\\pm\\infty$ l'asymptote oblique :",
+      [
+       "$y = 2x+3$",
+       "$y = 2x$",
+       "$y = 2x+1$"
+      ],
+      0,
+      "**Théorème / Règle :** **Division euclidienne :** $2x^{2}+x-1 = (x-1)(2x+3)+2$.\n\n**Solution :** $f(x) = 2x+3+\\dfrac{2}{x-1}$ et $\\dfrac2{x-1}\\to0$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = 2x$ : on a oublié le terme constant : la division donne $2x+3+\\dfrac2{x-1}$\n- $y = 2x+1$ : on a repris le coefficient du numérateur sans effectuer la division"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{\\sin x}{x}$ vaut :",
+      [
+       "$0$",
+       "$1$",
+       "elle n'existe pas"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème des gendarmes :** $-\\dfrac1x\\le\\dfrac{\\sin x}{x}\\le\\dfrac1x$.\n\n**Solution :** Les deux bornes tendent vers $0$ en $+\\infty$.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ : la limite de référence $\\sin u/u\\to1$ est en $0$, pas en $+\\infty$\n- elle n'existe pas : $\\sin x$ oscille mais reste **bornée** : le quotient est encadré par $\\pm\\frac1x$"
+     ],
+     [
+      "Pour $f(x)=\\dfrac{2x^{2}+x-1}{x-1}$, la courbe est située par rapport à son asymptote oblique :",
+      [
+       "au-dessus pour $x>1$",
+       "toujours au-dessus",
+       "toujours au-dessous"
+      ],
+      0,
+      "**Théorème / Règle :** Position : signe de $f(x)-(ax+b)$.\n\n**Solution :** $f(x)-(2x+3) = \\dfrac{2}{x-1}$, positif si $x>1$, négatif si $x<1$.\n\n**Pourquoi les autres choix sont faux :**\n- toujours au-dessus : le signe de $\\dfrac{2}{x-1}$ change en $x=1$ : au-dessous pour $x<1$\n- toujours au-dessous : pour $x>1$, $\\dfrac{2}{x-1}>0$ : la courbe est au-dessus"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : limites, continuité et asymptotes",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Levez chaque forme indéterminée par une méthode citée.",
+   [],
+   [
+    [
+     "**Exercice 1 — Limites avec formes indéterminées.** Calculer, en justifiant :\na) $\\displaystyle\\lim_{x\\to+\\infty}\\left(\\sqrt{x^{2}+4x}-x\\right)$ ; b) $\\displaystyle\\lim_{x\\to1}\\dfrac{x^{3}-1}{x^{2}-1}$ ;\nc) $\\displaystyle\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^{2}}$ ; d) $\\displaystyle\\lim_{x\\to-\\infty}\\left(x+\\sqrt{x^{2}+1}\\right)$.",
+     "**Propriété et méthodes :** quantité conjuguée, factorisation, limite de référence $\\dfrac{\\sin u}{u}\\to1$.\n\na) **Quantité conjuguée :** $\\sqrt{x^{2}+4x}-x = \\dfrac{4x}{\\sqrt{x^{2}+4x}+x} = \\dfrac{4}{\\sqrt{1+4/x}+1}\\to\\dfrac42 = 2$.\nb) On factorise : $\\dfrac{(x-1)(x^{2}+x+1)}{(x-1)(x+1)} = \\dfrac{x^{2}+x+1}{x+1}\\to\\dfrac32$.\nc) $1-\\cos x = 2\\sin^{2}\\dfrac x2$, donc $\\dfrac{1-\\cos x}{x^{2}} = \\dfrac12\\left(\\dfrac{\\sin(x/2)}{x/2}\\right)^{2}\\to\\dfrac12$.\nd) $x+\\sqrt{x^{2}+1} = \\dfrac{1}{\\sqrt{x^{2}+1}-x}$ (conjuguée), et le dénominateur tend vers $+\\infty$ quand $x\\to-\\infty$ : la limite est $0$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Fraction rationnelle.** Soit $f(x) = \\dfrac{2x^{2}+x-1}{x-1}$ de courbe $\\mathcal{C}$.\n1. Déterminer le domaine et les limites en $1^{-}$, $1^{+}$.\n2. Montrer que $f(x) = 2x+3+\\dfrac{2}{x-1}$.\n3. En déduire que $\\mathcal{C}$ admet une asymptote oblique $\\Delta$ et préciser leurs positions relatives.\n4. Résoudre $f(x) = 0$.",
+     "**1.** Domaine $\\mathbb{R}\\setminus\\{1\\}$. Le numérateur vaut $2$ en $x=1$ ; quand $x\\to1^{+}$, $x-1\\to0^{+}$ donc $f\\to+\\infty$ ; quand $x\\to1^{-}$, $f\\to-\\infty$ : asymptote verticale $x=1$.\n\n**2.** **Propriété (division euclidienne) :** $(x-1)(2x+3)+2 = 2x^{2}+x-3+2 = 2x^{2}+x-1$ ✓, donc $f(x) = 2x+3+\\dfrac2{x-1}$.\n\n**3.** Comme $\\dfrac2{x-1}\\to0$ en $\\pm\\infty$, $\\Delta : y = 2x+3$ est asymptote oblique. Position : $f(x)-(2x+3) = \\dfrac{2}{x-1}$, positif pour $x>1$ ($\\mathcal{C}$ au-dessus), négatif pour $x<1$.\n\n**4.** $f(x) = 0\\iff2x^{2}+x-1 = (2x-1)(x+1) = 0\\iff x = \\dfrac12$ ou $x=-1$ (aucune racine interdite).",
+     5
+    ],
+    [
+     "**Exercice 3 — Continuité et dérivabilité.** Soit $f$ définie par $f(x) = x^{2}+1$ si $x\\le1$ et $f(x) = ax+b$ si $x>1$.\n1. Déterminer une relation entre $a$ et $b$ pour que $f$ soit continue en $1$.\n2. Calculer les nombres dérivés à gauche et à droite en $1$ ; en déduire $a$ et $b$ pour que $f$ soit dérivable en $1$.\n3. Soit $g(x) = \\dfrac{x^{2}-4}{x-2}$ pour $x\\ne2$. Comment prolonger $g$ par continuité en $2$ ?",
+     "**1.** **Définition :** continuité en $1$ $\\iff\\lim_{x\\to1^{-}}f = \\lim_{x\\to1^{+}}f = f(1)$. $\\lim_{1^{-}}f = f(1) = 2$ et $\\lim_{1^{+}}f = a+b$ : il faut $a+b = 2$.\n\n**2.** À gauche : $f'_g(1) = 2\\cdot1 = 2$. À droite : $f'_d(1) = a$. **Critère :** $f$ est dérivable en $1$ si $f$ est continue et si les deux nombres dérivés sont égaux : $a=2$, puis $b = 2-a = 0$ : $f(x) = 2x$ pour $x>1$.\n\n**3.** $g(x) = \\dfrac{(x-2)(x+2)}{x-2} = x+2\\to4$ en $2$. **Prolongement par continuité :** on pose $g(2) = 4$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Théorème des valeurs intermédiaires.** Soit $f(x) = x^{3}+x-1$ sur $\\mathbb{R}$.\n1. Étudier le sens de variation de $f$ et ses limites en $\\pm\\infty$.\n2. Montrer que $f(x) = 0$ admet une unique solution $\\alpha$ et que $0<\\alpha<1$.\n3. Donner un encadrement de $\\alpha$ d'amplitude $0{,}01$.",
+     "**1.** $f'(x) = 3x^{2}+1>0$ : $f$ est strictement croissante ; $\\lim_{+\\infty}f = +\\infty$ et $\\lim_{-\\infty}f = -\\infty$ (terme dominant $x^{3}$).\n\n**2.** **Théorème (corollaire du TVI) :** $f$ est continue (polynôme), strictement croissante sur $\\mathbb{R}$ et change de signe, donc l'équation $f(x)=0$ a une **unique** solution $\\alpha$. Comme $f(0) = -1<0$ et $f(1) = 1>0$, on a $0<\\alpha<1$.\n\n**3.** Par balayage : $f(0{,}6) = -0{,}184<0$ et $f(0{,}7) = 0{,}043>0$ donc $\\alpha\\in]0{,}6;0{,}7[$. Puis $f(0{,}68)\\approx-0{,}0056<0$ et $f(0{,}69)\\approx0{,}0185>0$ : $0{,}68<\\alpha<0{,}69$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : limites, continuité et asymptotes (2 heures)",
+   "Six exercices de niveau 3e année mathématiques. **Aucun QCM.** Barème sur 20 points. Citez les théorèmes utilisés.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Racines et conjuguée.** Calculer $\\displaystyle\\lim_{x\\to+\\infty}\\left(x-\\sqrt{x^{2}-1}\\right)$ et $\\displaystyle\\lim_{x\\to-\\infty}\\left(x-\\sqrt{x^{2}-1}\\right)$. Expliquer pourquoi les deux résultats diffèrent.",
+     "**En $+\\infty$ :** **propriété de la quantité conjuguée**, $x-\\sqrt{x^{2}-1} = \\dfrac{x^{2}-(x^{2}-1)}{x+\\sqrt{x^{2}-1}} = \\dfrac{1}{x+\\sqrt{x^{2}-1}}\\to0$ car le dénominateur tend vers $+\\infty$.\n\n**En $-\\infty$ :** il n'y a pas de forme indéterminée : $x\\to-\\infty$ et $-\\sqrt{x^{2}-1}\\to-\\infty$, donc la somme tend vers $-\\infty$.\n\nLa différence vient du fait que $\\sqrt{x^{2}} = \\lvert x\\rvert$ : en $+\\infty$, $\\sqrt{x^{2}-1}\\approx x$ compense $x$ ; en $-\\infty$, $\\sqrt{x^{2}-1}\\approx-x$ s'ajoute au lieu de se retrancher.",
+     3
+    ],
+    [
+     "**Exercice 2 — Comparaison.** Calculer, en citant le théorème : a) $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{x+\\sin x}{x}$ ; b) $\\displaystyle\\lim_{x\\to+\\infty}(2x+\\cos x)$.",
+     "a) $\\dfrac{x+\\sin x}{x} = 1+\\dfrac{\\sin x}{x}$. **Théorème des gendarmes :** $\\left\\lvert\\dfrac{\\sin x}{x}\\right\\rvert\\le\\dfrac1x\\to0$, donc $\\dfrac{\\sin x}{x}\\to0$ et la limite vaut $1$.\n\nb) Comme $\\cos x\\ge-1$, on a $2x+\\cos x\\ge2x-1$. **Théorème de comparaison :** $2x-1\\to+\\infty$, donc $\\lim(2x+\\cos x) = +\\infty$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Prolongement.** Soit $f(x) = \\dfrac{x^{2}-3x+2}{x^{2}-1}$.\n1. Déterminer le domaine, simplifier $f(x)$ et calculer la limite en $1$.\n2. Prolonger $f$ par continuité en $1$.\n3. Donner les asymptotes de la courbe.",
+     "**1.** Domaine $\\mathbb{R}\\setminus\\{-1,1\\}$. $x^{2}-3x+2 = (x-1)(x-2)$ et $x^{2}-1 = (x-1)(x+1)$, donc $f(x) = \\dfrac{x-2}{x+1}$ pour $x\\ne\\pm1$ ; en $1$ la limite est $\\dfrac{1-2}{1+1} = -\\dfrac12$.\n\n**2.** **Définition (prolongement par continuité) :** on pose $f(1) = -\\dfrac12$.\n\n**3.** $x=-1$ est asymptote verticale (le numérateur simplifié vaut $-3\\ne0$) ; $\\lim_{\\pm\\infty}f = 1$ : asymptote horizontale $y=1$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Équation trigonométrique.** Soit $f(x) = x-\\cos x$ sur $\\left[0,\\dfrac\\pi2\\right]$. Montrer que l'équation $f(x) = 0$ admet une unique solution $\\alpha$ et donner un encadrement d'amplitude $0{,}05$.",
+     "$f'(x) = 1+\\sin x\\ge0$, nulle seulement en des points isolés (ici jamais sur $\\left[0,\\frac\\pi2\\right]$ car $\\sin x\\ge0$, donc $f'\\ge1>0$) : $f$ est strictement croissante et continue. $f(0) = -1<0$ et $f\\left(\\dfrac\\pi2\\right) = \\dfrac\\pi2>0$.\n\n**Théorème (corollaire du TVI) :** il existe une unique solution $\\alpha\\in\\left]0,\\dfrac\\pi2\\right[$. Par balayage : $f(0{,}7)\\approx-0{,}065<0$ et $f(0{,}75)\\approx0{,}018>0$, donc $0{,}70<\\alpha<0{,}75$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Étude d'une fonction à radical.** Soit $f(x) = x+\\sqrt{x^{2}+1}$ sur $\\mathbb{R}$.\n1. Calculer les limites de $f$ en $+\\infty$ et en $-\\infty$ (en $-\\infty$, utiliser la quantité conjuguée).\n2. Montrer que $f$ est strictement croissante.\n3. Montrer que $f(x)>0$ pour tout $x$ et résoudre $f(x) = 2$.",
+     "**1.** En $+\\infty$ : $f\\to+\\infty$ (somme de deux termes qui tendent vers $+\\infty$). En $-\\infty$ : **propriété de la quantité conjuguée** $x+\\sqrt{x^{2}+1} = \\dfrac{1}{\\sqrt{x^{2}+1}-x}\\to0^{+}$ : asymptote $y=0$.\n\n**2.** $f'(x) = 1+\\dfrac{x}{\\sqrt{x^{2}+1}}$. Comme $\\lvert x\\rvert<\\sqrt{x^{2}+1}$, on a $\\dfrac{x}{\\sqrt{x^{2}+1}}>-1$ donc $f'(x)>0$ : $f$ est strictement croissante.\n\n**3.** D'après l'expression $\\dfrac{1}{\\sqrt{x^{2}+1}-x}$ (dénominateur positif), $f>0$. Résolution : $\\sqrt{x^{2}+1} = 2-x$ impose $x\\le2$ ; en élevant au carré $x^{2}+1 = 4-4x+x^{2}$ donc $x = \\dfrac34$ ; vérification : $0{,}75+1{,}25 = 2$ ✓.",
+     4
+    ],
+    [
+     "**Exercice 6 — Problème de synthèse.** Soit $g(x) = \\dfrac{x^{2}+1}{x}$ sur $]0,+\\infty[$.\n1. Calculer les limites de $g$ en $0^{+}$ et en $+\\infty$ ; en déduire les asymptotes.\n2. Montrer que $g(x) = x+\\dfrac1x$ et étudier les variations de $g$.\n3. Montrer que, pour tout $x>0$, $x+\\dfrac1x\\ge2$.\n4. Déterminer le nombre de solutions de $g(x) = m$ selon la valeur de $m$.",
+     "**1.** En $0^{+}$ : numérateur $\\to1$, dénominateur $\\to0^{+}$, donc $g\\to+\\infty$ : asymptote $x=0$. En $+\\infty$ : $g\\to+\\infty$ ; $g(x)-x = \\dfrac1x\\to0$ : asymptote oblique $y=x$.\n\n**2.** $g(x) = x+\\dfrac1x$ et $g'(x) = 1-\\dfrac1{x^{2}} = \\dfrac{(x-1)(x+1)}{x^{2}}$ : $g$ décroît sur $]0,1]$ puis croît sur $[1,+\\infty[$, minimum $g(1) = 2$.\n\n**3.** Le minimum est $2$, donc $x+\\dfrac1x\\ge2$ (c'est l'inégalité $\\left(\\sqrt x-\\dfrac{1}{\\sqrt x}\\right)^{2}\\ge0$).\n\n**4.** **Théorème des valeurs intermédiaires** sur chacune des deux branches monotones : si $m<2$, aucune solution ; si $m=2$, une solution ($x=1$) ; si $m>2$, **deux** solutions.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "mathematics",
+  "g": "fr",
+  "t": "3e année Mathématiques : dérivation, étude de fonctions et suites",
+  "d": "Cours complet de la 3e année section mathématiques : dérivation, tangentes, variations et extrema, optimisation, suites arithmétiques, géométriques et récurrentes ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : dérivation",
+    "## 🎯 La dérivée en un coup d'œil\n> **Définition :** $f$ est dérivable en $a$ si $\\displaystyle\\lim_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}$ existe ; ce nombre est $f'(a)$, la **pente de la tangente** en $a$.\n\n| $f$ | $f'$ |\n|---|---|\n| $x^{n}$ | $nx^{n-1}$ |\n| $\\sqrt x$ | $\\dfrac{1}{2\\sqrt x}$ |\n| $\\dfrac1x$ | $-\\dfrac1{x^{2}}$ |\n| $\\sin x$ ; $\\cos x$ | $\\cos x$ ; $-\\sin x$ |\n\n## Règles de dérivation\n- $(u+v)' = u'+v'$ ; $(ku)' = ku'$.\n- **Produit :** $(uv)' = u'v+uv'$.\n- **Quotient :** $\\left(\\dfrac uv\\right)' = \\dfrac{u'v-uv'}{v^{2}}$.\n- **Composée :** $(f\\circ u)' = u'\\cdot f'(u)$, donc $(u^{n})' = nu'u^{n-1}$ et $(\\sqrt u)' = \\dfrac{u'}{2\\sqrt u}$.\n\n## Tangente\n> **Propriété :** l'équation de la tangente en $a$ est $y = f'(a)(x-a)+f(a)$.\n\n⚠️ **Piège :** $f$ dérivable $\\Rightarrow$ $f$ continue, mais **la réciproque est fausse** ($\\lvert x\\rvert$ en $0$).",
+    [
+     [
+      "La dérivée de $f(x) = \\dfrac{x^{2}}{x+1}$ est :",
+      [
+       "$\\dfrac{x^{2}+2x}{(x+1)^{2}}$",
+       "$\\dfrac{2x}{1}$",
+       "$\\dfrac{2x(x+1)+x^{2}}{(x+1)^{2}}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule (dérivée d'un quotient) :** $\\left(\\dfrac uv\\right)' = \\dfrac{u'v-uv'}{v^{2}}$.\n\n**Solution :** $\\dfrac{2x(x+1)-x^{2}\\cdot1}{(x+1)^{2}} = \\dfrac{x^{2}+2x}{(x+1)^{2}}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{2x}{1}$ : on a dérivé numérateur et dénominateur séparément : la règle du quotient est $\\dfrac{u'v-uv'}{v^{2}}$\n- $\\dfrac{2x(x+1)+x^{2}}{(x+1)^{2}}$ : le signe de $uv'$ est faux : c'est $u'v-uv'$ au numérateur"
+     ],
+     [
+      "La dérivée de $f(x) = \\sqrt{x^{2}+1}$ est :",
+      [
+       "$\\dfrac{x}{\\sqrt{x^{2}+1}}$",
+       "$\\dfrac{1}{2\\sqrt{x^{2}+1}}$",
+       "$\\dfrac{2x}{\\sqrt{x^{2}+1}}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule (dérivée d'une composée) :** $(\\sqrt u)' = \\dfrac{u'}{2\\sqrt u}$.\n\n**Solution :** $\\dfrac{2x}{2\\sqrt{x^{2}+1}} = \\dfrac{x}{\\sqrt{x^{2}+1}}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{1}{2\\sqrt{x^{2}+1}}$ : on a oublié le facteur $u' = 2x$ de $(\\sqrt u)' = \\dfrac{u'}{2\\sqrt u}$\n- $\\dfrac{2x}{\\sqrt{x^{2}+1}}$ : il manque le facteur $\\dfrac12$ dans $\\dfrac{u'}{2\\sqrt u}$"
+     ],
+     [
+      "L'équation de la tangente à $y = x^{2}$ au point d'abscisse $3$ est :",
+      [
+       "$y = 6x-9$",
+       "$y = 6x$",
+       "$y = 9x-18$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété (tangente) :** $y = f'(a)(x-a)+f(a)$.\n\n**Solution :** $f'(3) = 6$, $f(3) = 9$ : $y = 6(x-3)+9 = 6x-9$.\n\n**Pourquoi les autres choix sont faux :**\n- $y = 6x$ : la tangente ne passe pas par l'origine : elle passe par $(3,9)$\n- $y = 9x-18$ : la pente est $f'(3) = 6$, non $9$ (qui est $f(3)$)"
+     ]
+    ]
+   ],
+   [
+    "Étude de fonctions : variations, extrema et optimisation",
+    "## 🧭 De la dérivée aux variations\n> **Théorème :** sur un intervalle $I$, si $f'\\ge0$ alors $f$ est croissante ; si $f'\\le0$, décroissante ; si $f' = 0$, constante. Si $f'$ ne s'annule qu'en des points isolés, la monotonie est **stricte**.\n> **Extremum :** si $f'$ s'annule en $a$ **en changeant de signe**, $f$ admet un extremum local en $a$.\n\n## ✍️ Plan d'étude\n1. Domaine, parité, périodicité éventuelle.\n2. Limites aux bornes, asymptotes.\n3. $f'$, signe, tableau.\n4. Tangentes remarquables.\n5. Courbe.\n\n## 🏭 Optimisation\nÉcrire la grandeur à optimiser en fonction d'**une seule variable**, préciser son domaine, dériver, conclure avec l'unité.\n\n⚠️ **Piège :** $f'(a) = 0$ ne suffit pas pour un extremum : $x^{3}$ a $f'(0)=0$ mais est strictement croissante.",
+    [
+     [
+      "$f(x) = x^{3}-3x$. Le tableau de variation de $f$ est :",
+      [
+       "croissante sur $]-\\infty,-1]$, décroissante sur $[-1,1]$, croissante sur $[1,+\\infty[$",
+       "croissante sur $\\mathbb{R}$",
+       "décroissante sur $]-\\infty,-1]$ puis croissante"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** le signe de $f'$ donne le sens de variation.\n\n**Solution :** $f'(x) = 3(x^{2}-1)$ : positive pour $x<-1$ et $x>1$, négative entre $-1$ et $1$ ; maximum $f(-1) = 2$, minimum $f(1) = -2$.\n\n**Pourquoi les autres choix sont faux :**\n- croissante sur $\\mathbb{R}$ : $f'(x) = 3x^{2}-3 = 3(x-1)(x+1)$ change de signe en $\\pm1$\n- décroissante sur $]-\\infty,-1]$ puis croissante : il y a deux changements de signe de $f'$ : trois intervalles"
+     ],
+     [
+      "On dispose de $20$ m de grillage pour clôturer un enclos rectangulaire. L'aire maximale est :",
+      [
+       "$25\\ \\text{m}^{2}$",
+       "$100\\ \\text{m}^{2}$",
+       "$50\\ \\text{m}^{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Optimisation :** exprimer l'aire avec une variable, $A(x) = x(10-x)$, et chercher où $A'(x) = 0$.\n\n**Solution :** $A'(x) = 10-2x = 0\\iff x = 5$ (le carré) ; $A(5) = 25$.\n\n**Pourquoi les autres choix sont faux :**\n- $100\\ \\text{m}^{2}$ : on a pris $10\\times10$ comme si le périmètre valait $40$ : ici la demi-somme $L+\\ell$ vaut $10$\n- $50\\ \\text{m}^{2}$ : pour $L+\\ell = 10$, l'aire maximale est $5\\times5$, pas $5\\times10$"
+     ],
+     [
+      "Si $f'(a) = 0$ et $f'$ ne change pas de signe en $a$, alors :",
+      [
+       "$f$ n'a pas d'extremum en $a$",
+       "$f$ a un maximum en $a$",
+       "$f$ a un minimum en $a$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** extremum local $\\iff$ $f'$ s'annule **et change de signe**.\n\n**Solution :** Exemple : $f(x) = x^{3}$, $f'(0) = 0$ mais $f$ est strictement croissante.\n\n**Pourquoi les autres choix sont faux :**\n- $f$ a un maximum en $a$ : il faut un changement de signe de $+$ à $-$\n- $f$ a un minimum en $a$ : il faut un changement de signe de $-$ à $+$"
+     ]
+    ]
+   ],
+   [
+    "Suites numériques : variations, récurrence et limites",
+    "## 🔢 Les trois familles\n| | Définition | Terme général | Somme $S_n$ |\n|---|---|---|---|\n| arithmétique | $u_{n+1} = u_n+r$ | $u_p+(n-p)r$ | $\\text{nb}\\times\\dfrac{\\text{1er}+\\text{dernier}}{2}$ |\n| géométrique | $u_{n+1} = qu_n$ | $u_pq^{n-p}$ | $\\text{1er}\\times\\dfrac{1-q^{\\text{nb}}}{1-q}$ |\n\n## 📈 Limites\n> **Propriété :** si $\\lvert q\\rvert<1$, $q^{n}\\to0$ ; si $q>1$, $q^{n}\\to+\\infty$ ; si $q\\le-1$, la suite $(q^{n})$ n'a pas de limite.\n> **Théorème de convergence monotone :** croissante et majorée $\\Rightarrow$ convergente.\n\n## ✅ Récurrence\nInitialisation, hérédité, conclusion. Pour $u_{n+1} = f(u_n)$ : étudier $f$, trouver un **intervalle stable**, montrer la monotonie, passer à la limite $\\ell = f(\\ell)$.\n\n⚠️ **Piège :** $(-2)^{n}$ n'a pas de limite : il alterne entre $+\\infty$ et $-\\infty$.",
+    [
+     [
+      "$(u_n)$ est géométrique de premier terme $u_0 = 3$ et de raison $2$. La somme $u_0+\\dots+u_9$ vaut :",
+      [
+       "$3069$",
+       "$3\\times10 = 30$",
+       "$3\\times2^{10} = 3072$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** somme géométrique $= \\text{1er terme}\\times\\dfrac{q^{\\text{nb de termes}}-1}{q-1}$ pour $q\\ne1$.\n\n**Solution :** $3\\times\\dfrac{2^{10}-1}{2-1} = 3\\times1023 = 3069$.\n\n**Pourquoi les autres choix sont faux :**\n- $3\\times10 = 30$ : on a pris $10$ termes égaux à $3$ : la suite n'est pas constante\n- $3\\times2^{10} = 3072$ : il manque le « $-1$ » : $S = u_0\\dfrac{q^{n}-1}{q-1}$"
+     ],
+     [
+      "La suite $u_n = \\left(-\\dfrac12\\right)^{n}$ :",
+      [
+       "converge vers $0$",
+       "diverge car elle alterne de signe",
+       "tend vers $-\\infty$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\lvert q\\rvert<1\\Rightarrow q^{n}\\to0$.\n\n**Solution :** $\\left\\lvert\\left(-\\dfrac12\\right)^{n}\\right\\rvert = \\dfrac1{2^{n}}\\to0$.\n\n**Pourquoi les autres choix sont faux :**\n- diverge car elle alterne de signe : elle alterne de signe mais $\\lvert u_n\\rvert\\to0$ : la limite existe et vaut $0$\n- tend vers $-\\infty$ : $\\lvert q\\rvert = \\frac12<1$, donc $q^{n}$ est de plus en plus petit en valeur absolue"
+     ],
+     [
+      "$u_0 = 1$ et $u_{n+1} = \\dfrac{u_n}{2}+1$. Si la suite converge vers $\\ell$, alors :",
+      [
+       "$\\ell = 2$",
+       "$\\ell = 1$",
+       "$\\ell = 0$"
+      ],
+      0,
+      "**Théorème / Règle :** Si $u_{n+1} = f(u_n)$ avec $f$ continue et $u_n\\to\\ell$, alors $\\ell = f(\\ell)$.\n\n**Solution :** $\\ell = \\dfrac\\ell2+1\\iff\\dfrac\\ell2 = 1\\iff\\ell = 2$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\ell = 1$ : $\\ell$ doit vérifier $\\ell = \\dfrac\\ell2+1$ ; $1$ ne vérifie pas cette équation\n- $\\ell = 0$ : $0\\ne\\dfrac02+1$ : ce n'est pas un point fixe"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : dérivation, étude de fonctions et suites",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Justifiez chaque variation par le signe de la dérivée.",
+   [],
+   [
+    [
+     "**Exercice 1 — Dérivées et tangentes.** Soit $f(x) = \\dfrac{x^{2}}{x+1}$ sur $]-1,+\\infty[$.\n1. Calculer $f'(x)$ et étudier son signe.\n2. Dresser le tableau de variation de $f$.\n3. Écrire l'équation de la tangente à la courbe au point d'abscisse $1$.\n4. Montrer que la courbe admet l'asymptote oblique $y = x-1$ en $+\\infty$.",
+     "**1.** **Formule (dérivée d'un quotient) :** $f'(x) = \\dfrac{2x(x+1)-x^{2}}{(x+1)^{2}} = \\dfrac{x(x+2)}{(x+1)^{2}}$. Sur $]-1,+\\infty[$, $x+2>0$ et $(x+1)^{2}>0$ : $f'$ a le signe de $x$.\n\n**2.** $f$ décroît sur $]-1,0]$ de $+\\infty$ à $f(0)=0$, puis croît sur $[0,+\\infty[$ vers $+\\infty$. Minimum $f(0) = 0$.\n\n**3.** $f(1) = \\dfrac12$ et $f'(1) = \\dfrac{3}{4}$. **Propriété (tangente) :** $y = \\dfrac34(x-1)+\\dfrac12 = \\dfrac34x-\\dfrac14$.\n\n**4.** Division : $\\dfrac{x^{2}}{x+1} = x-1+\\dfrac{1}{x+1}$ et $\\dfrac1{x+1}\\to0$ : $y = x-1$ est asymptote oblique ; la courbe est au-dessus car $\\dfrac1{x+1}>0$.",
+     5
+    ],
+    [
+     "**Exercice 2 — Optimisation.** Une boîte sans couvercle est fabriquée à partir d'un carré de carton de $30$ cm de côté en découpant un carré de côté $x$ à chaque coin puis en repliant.\n1. Exprimer le volume $V(x)$ en fonction de $x$ et préciser le domaine.\n2. Étudier les variations de $V$.\n3. Quelle valeur de $x$ maximise le volume ? Donner le volume maximal.",
+     "**1.** La base est un carré de côté $30-2x$ et la hauteur vaut $x$ : $V(x) = x(30-2x)^{2}$ avec $0<x<15$.\n\n**2.** **Formule du produit :** $V'(x) = (30-2x)^{2}+x\\cdot2(30-2x)(-2) = (30-2x)\\big[(30-2x)-4x\\big] = (30-2x)(30-6x) = 2(15-x)\\cdot6(5-x) = 12(15-x)(5-x)$. Sur $]0,15[$, $15-x>0$, donc $V'$ a le signe de $5-x$ : $V$ croît sur $]0,5]$ puis décroît sur $[5,15[$.\n\n**3.** **Théorème :** maximum en $x=5$ car $V'$ passe de $+$ à $-$. $V(5) = 5\\times20^{2} = 2000\\ \\text{cm}^{3}$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Équation et nombre de solutions.** Soit $f(x) = x^{3}-3x+1$.\n1. Étudier les variations de $f$ et calculer ses extrema.\n2. Montrer que $f(x) = 0$ admet exactement trois solutions réelles $\\alpha<\\beta<\\gamma$.\n3. Localiser chacune entre deux entiers consécutifs.",
+     "**1.** $f'(x) = 3x^{2}-3 = 3(x-1)(x+1)$ : $f$ croît sur $]-\\infty,-1]$, décroît sur $[-1,1]$, croît sur $[1,+\\infty[$. Maximum local $f(-1) = 3$ et minimum local $f(1) = -1$.\n\n**2.** **Théorème des valeurs intermédiaires** (continuité + stricte monotonie) sur chacun des trois intervalles : sur $]-\\infty,-1]$, $f$ va de $-\\infty$ à $3$ (une solution) ; sur $[-1,1]$ de $3$ à $-1$ (une solution) ; sur $[1,+\\infty[$ de $-1$ à $+\\infty$ (une solution). Il y a donc exactement trois solutions.\n\n**3.** $f(-2) = -1<0$ et $f(-1)=3>0$ donc $\\alpha\\in]-2,-1[$ ; $f(0) = 1>0$ et $f(1) = -1<0$ donc $\\beta\\in]0,1[$ ; $f(1)=-1<0$ et $f(2) = 3>0$ donc $\\gamma\\in]1,2[$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Suite récurrente.** On pose $u_0 = 1$ et $u_{n+1} = \\dfrac{u_n}{2}+1$.\n1. Montrer par récurrence que $1\\le u_n<2$ pour tout $n$.\n2. Montrer que $(u_n)$ est croissante.\n3. Montrer que $(u_n)$ converge et déterminer sa limite.\n4. On pose $v_n = u_n-2$. Montrer que $(v_n)$ est géométrique et retrouver $u_n$.",
+     "**1.** *Initialisation :* $u_0 = 1\\in[1,2[$. *Hérédité :* si $1\\le u_n<2$ alors $\\dfrac12\\le\\dfrac{u_n}{2}<1$ donc $\\dfrac32\\le u_{n+1}<2$ : donc $1\\le u_{n+1}<2$.\n\n**2.** $u_{n+1}-u_n = 1-\\dfrac{u_n}{2} = \\dfrac{2-u_n}{2}>0$ car $u_n<2$ : la suite est croissante.\n\n**3.** **Théorème de convergence monotone :** croissante et majorée par $2$, donc convergente vers $\\ell$ vérifiant $\\ell = \\dfrac\\ell2+1$, soit $\\ell=2$.\n\n**4.** $v_{n+1} = u_{n+1}-2 = \\dfrac{u_n}{2}-1 = \\dfrac12(u_n-2) = \\dfrac12v_n$ : suite **géométrique** de raison $\\dfrac12$ et $v_0=-1$, donc $v_n = -\\left(\\dfrac12\\right)^{n}$ et $u_n = 2-\\dfrac{1}{2^{n}}$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : dérivation, fonctions et suites (2 heures)",
+   "Six exercices de niveau 3e année mathématiques. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Dérivées.** Calculer la dérivée de : a) $f(x) = (3x^{2}-1)^{4}$ ; b) $g(x) = x\\sqrt{x+1}$ ; c) $h(x) = \\dfrac{\\sin x}{x}$ (sur $]0,+\\infty[$).",
+     "**Formules :** $(u^{n})' = nu'u^{n-1}$, $(uv)' = u'v+uv'$, $\\left(\\dfrac uv\\right)' = \\dfrac{u'v-uv'}{v^{2}}$.\n\na) $f'(x) = 4\\cdot6x\\,(3x^{2}-1)^{3} = 24x(3x^{2}-1)^{3}$.\nb) $g'(x) = \\sqrt{x+1}+x\\cdot\\dfrac{1}{2\\sqrt{x+1}} = \\dfrac{2(x+1)+x}{2\\sqrt{x+1}} = \\dfrac{3x+2}{2\\sqrt{x+1}}$.\nc) $h'(x) = \\dfrac{x\\cos x-\\sin x}{x^{2}}$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Tangente.** Soit $f(x) = x^{3}-2x+1$. Déterminer les points de la courbe où la tangente est parallèle à la droite $y = x+5$ et écrire l'équation de chacune de ces tangentes.",
+     "**Propriété :** deux droites sont parallèles si elles ont la même pente. La tangente en $a$ a pour pente $f'(a) = 3a^{2}-2$ ; on veut $3a^{2}-2 = 1$, donc $a^{2}=1$ et $a=\\pm1$.\n\nEn $a=1$ : $f(1) = 0$, tangente $y = 1\\cdot(x-1)+0 = x-1$.\nEn $a=-1$ : $f(-1) = -1+2+1 = 2$, tangente $y = 1\\cdot(x+1)+2 = x+3$.\n\nLes deux tangentes ont bien pour pente $1$ comme la droite donnée.",
+     3
+    ],
+    [
+     "**Exercice 3 — Monotonie.** Étudier les variations de $f(x) = \\dfrac{x}{x^{2}+1}$ sur $\\mathbb{R}$, déterminer ses extrema et sa limite en $\\pm\\infty$. Montrer que $-\\dfrac12\\le f(x)\\le\\dfrac12$.",
+     "**Formule du quotient :** $f'(x) = \\dfrac{(x^{2}+1)-x\\cdot2x}{(x^{2}+1)^{2}} = \\dfrac{1-x^{2}}{(x^{2}+1)^{2}}$, du signe de $1-x^{2}$ : $f$ décroît sur $]-\\infty,-1]$, croît sur $[-1,1]$, décroît sur $[1,+\\infty[$.\n\nExtrema : $f(-1) = -\\dfrac12$ (minimum) et $f(1) = \\dfrac12$ (maximum). En $\\pm\\infty$ : $f(x)\\sim\\dfrac1x\\to0$.\n\nComme les extrema globaux sont $-\\dfrac12$ et $\\dfrac12$ et que $f\\to0$ aux infinis, on a $-\\dfrac12\\le f(x)\\le\\dfrac12$ pour tout $x$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Suite arithmétique et géométrique.** 1. $(u_n)$ est arithmétique avec $u_3 = 11$ et $u_7 = 23$. Déterminer $r$, $u_0$ et la somme $u_0+\\dots+u_{19}$.\n2. $(v_n)$ est géométrique avec $v_1 = 6$ et $v_3 = 24$ ($q>0$). Déterminer $q$ et $v_0$.",
+     "**1.** **Propriété :** $u_7-u_3 = 4r$, donc $r = \\dfrac{12}{4} = 3$ ; $u_0 = u_3-3r = 2$. **Formule :** $S = 20\\times\\dfrac{u_0+u_{19}}{2}$ avec $u_{19} = 2+57 = 59$ : $S = 20\\times\\dfrac{61}{2} = 610$.\n\n**2.** $v_3 = v_1q^{2}$ donc $q^{2} = 4$ et $q=2$ (car $q>0$) ; $v_0 = \\dfrac{v_1}{q} = 3$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Suite et fonction.** On définit $u_0 = 0$ et $u_{n+1} = \\sqrt{u_n+6}$.\n1. Montrer que $0\\le u_n<3$ pour tout $n$.\n2. Montrer que $(u_n)$ est croissante.\n3. Déterminer sa limite.",
+     "**1.** *Récurrence.* $u_0=0\\in[0,3[$. Si $0\\le u_n<3$ alors $6\\le u_n+6<9$ donc $\\sqrt6\\le u_{n+1}<3$.\n\n**2.** $u_{n+1}>u_n\\iff\\sqrt{u_n+6}>u_n\\iff u_n+6>u_n^{2}$ ($u_n\\ge0$) $\\iff(3-u_n)(u_n+2)>0$, vrai car $u_n<3$.\n\n**3.** **Théorème de convergence monotone :** croissante et majorée, elle converge vers $\\ell\\in[0,3]$ avec $\\ell = \\sqrt{\\ell+6}$, donc $\\ell^{2}-\\ell-6 = 0$, de racines $3$ et $-2$ : $\\ell = 3$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Fonction composée.** Soit $f(x) = \\sqrt{x^{2}+2x+5}$.\n1. Justifier que $f$ est définie et dérivable sur $\\mathbb{R}$.\n2. Calculer $f'(x)$ et dresser le tableau de variation.\n3. Montrer que la droite $y = x+1$ est asymptote oblique en $+\\infty$.",
+     "**1.** $x^{2}+2x+5 = (x+1)^{2}+4\\ge4>0$ : le radicande est strictement positif, donc $f$ est définie et dérivable sur $\\mathbb{R}$ (composée de fonctions dérivables).\n\n**2.** **Formule (dérivée d'une composée) :** $f'(x) = \\dfrac{2x+2}{2\\sqrt{x^{2}+2x+5}} = \\dfrac{x+1}{\\sqrt{x^{2}+2x+5}}$, du signe de $x+1$ : $f$ décroît sur $]-\\infty,-1]$ puis croît ; minimum $f(-1) = 2$ ; $\\lim_{\\pm\\infty}f = +\\infty$.\n\n**3.** $f(x)-(x+1) = \\dfrac{x^{2}+2x+5-(x+1)^{2}}{f(x)+x+1} = \\dfrac{4}{f(x)+x+1}\\to0$ (le dénominateur tend vers $+\\infty$) : asymptote oblique $y=x+1$.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "experimental",
+  "g": "fr",
+  "t": "3e année Sciences expérimentales : fonctions, trigonométrie et suites",
+  "d": "Cours complet de la 3e année sciences expérimentales : limites, asymptotes, dérivation, optimisation, trigonométrie, suites, dénombrement et probabilités ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : fonctions, limites et trigonométrie",
+    "## 🎯 L'essentiel de la 3e année sciences\n## 1) Limites et asymptotes\n- Fraction rationnelle en $\\pm\\infty$ : rapport des termes dominants.\n- **Asymptote verticale** $x=a$ si $\\lim_{x\\to a}f = \\pm\\infty$ ; **horizontale** $y=\\ell$ si $\\lim_{\\pm\\infty}f=\\ell$ ; **oblique** $y=ax+b$ si $f(x)-(ax+b)\\to0$.\n- Limite de référence : $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin x}{x} = 1$.\n\n## 2) Trigonométrie\n> **Propriété :** $\\cos^{2}x+\\sin^{2}x = 1$ ; $\\cos(a+b) = \\cos a\\cos b-\\sin a\\sin b$ ; $\\cos2x = 2\\cos^{2}x-1$ ; $\\sin2x = 2\\sin x\\cos x$.\n\nValeurs usuelles : $\\cos\\dfrac\\pi3 = \\dfrac12$, $\\sin\\dfrac\\pi6 = \\dfrac12$, $\\cos\\dfrac\\pi4 = \\sin\\dfrac\\pi4 = \\dfrac{\\sqrt2}{2}$.\n\n## 3) Équations\n- $\\cos x = \\cos a\\iff x = \\pm a+2k\\pi$ ; $\\sin x = \\sin a\\iff x = a+2k\\pi$ ou $x = \\pi-a+2k\\pi$.\n- Équation du second degré en $\\cos x$ : poser $t=\\cos x$ avec $t\\in[-1,1]$.\n\n⚠️ **Piège :** $\\cos x = 2$ n'a aucune solution : toujours vérifier $t\\in[-1,1]$.",
+    [
+     [
+      "Les solutions de $2\\cos^{2}x-\\cos x-1 = 0$ sur $[0,2\\pi]$ sont :",
+      [
+       "$0$, $\\dfrac{2\\pi}{3}$, $\\dfrac{4\\pi}{3}$ et $2\\pi$",
+       "$0$ et $2\\pi$ seulement",
+       "$\\dfrac{\\pi}{3}$ et $\\dfrac{5\\pi}{3}$"
+      ],
+      0,
+      "**Théorème / Règle :** En posant $t = \\cos x$ : $2t^{2}-t-1 = (t-1)(2t+1)$.\n\n**Solution :** $t=1$ donne $x=0$ ou $2\\pi$ ; $t=-\\dfrac12$ donne $x = \\dfrac{2\\pi}3$ ou $\\dfrac{4\\pi}{3}$.\n\n**Pourquoi les autres choix sont faux :**\n- $0$ et $2\\pi$ seulement : on a oublié la racine $t=-\\dfrac12$ qui donne $\\cos x = -\\dfrac12$\n- $\\dfrac{\\pi}{3}$ et $\\dfrac{5\\pi}{3}$ : ce sont les solutions de $\\cos x = +\\dfrac12$, de signe contraire"
+     ],
+     [
+      "$\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin2x}{x}$ vaut :",
+      [
+       "$2$",
+       "$1$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** **Limite de référence :** $\\dfrac{\\sin u}{u}\\to1$ quand $u\\to0$.\n\n**Solution :** $\\dfrac{\\sin2x}{x} = 2\\cdot\\dfrac{\\sin2x}{2x}\\to2$.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ : le facteur $2$ à l'intérieur du sinus multiplie la limite de référence\n- $0$ : forme indéterminée $\\dfrac00$ : on utilise la limite de référence"
+     ],
+     [
+      "$\\cos2x$ peut s'écrire :",
+      [
+       "$1-2\\sin^{2}x$",
+       "$2\\cos x$",
+       "$1+2\\sin^{2}x$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule de duplication :** $\\cos2x = \\cos^{2}x-\\sin^{2}x$.\n\n**Solution :** Avec $\\cos^{2}x = 1-\\sin^{2}x$ : $\\cos2x = 1-2\\sin^{2}x$.\n\n**Pourquoi les autres choix sont faux :**\n- $2\\cos x$ : $\\cos$ n'est pas linéaire : $\\cos2x\\ne2\\cos x$\n- $1+2\\sin^{2}x$ : le signe est négatif : $\\cos2x = \\cos^{2}x-\\sin^{2}x = 1-2\\sin^{2}x$"
+     ]
+    ]
+   ],
+   [
+    "Dérivation, tangente et optimisation",
+    "## 📈 Dérivée et variations\n> **Théorème :** $f'>0$ sur $I$ $\\Rightarrow$ $f$ strictement croissante sur $I$ ; $f'<0\\Rightarrow$ strictement décroissante.\n> **Propriété :** tangente en $a$ : $y = f'(a)(x-a)+f(a)$.\n\nRègles : $(uv)' = u'v+uv'$ ; $\\left(\\dfrac uv\\right)' = \\dfrac{u'v-uv'}{v^{2}}$ ; $(u^{n})' = nu'u^{n-1}$ ; $(\\sqrt u)' = \\dfrac{u'}{2\\sqrt u}$.\n\n## 🔧 Problèmes d'optimisation\n1. Choisir la variable ; 2. exprimer la grandeur ; 3. domaine ; 4. dériver ; 5. conclure avec l'unité.\n\n## 🔄 Centre de symétrie\nSi $f(a+h)+f(a-h) = 2b$ pour tout $h$, le point $(a,b)$ est un centre de symétrie.\n\n⚠️ **Piège :** vérifier que la valeur trouvée appartient au **domaine** de la variable.",
+    [
+     [
+      "$f(x) = \\dfrac{2x+1}{x-1}$. $f'(x)$ vaut :",
+      [
+       "$\\dfrac{-3}{(x-1)^{2}}$",
+       "$\\dfrac{2}{1}$",
+       "$\\dfrac{3}{(x-1)^{2}}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule du quotient :** $\\left(\\dfrac uv\\right)' = \\dfrac{u'v-uv'}{v^{2}}$.\n\n**Solution :** $\\dfrac{2(x-1)-(2x+1)}{(x-1)^{2}} = \\dfrac{-3}{(x-1)^{2}}<0$ : $f$ est décroissante sur chaque intervalle de son domaine.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{2}{1}$ : on a dérivé le haut et le bas séparément\n- $\\dfrac{3}{(x-1)^{2}}$ : le numérateur est $u'v-uv' = 2(x-1)-(2x+1) = -3$ : signe négatif"
+     ],
+     [
+      "Parmi les cylindres de volume fixe, celui qui a la plus petite surface totale a une hauteur égale à :",
+      [
+       "$2r$ (le diamètre)",
+       "$r$",
+       "$4r$"
+      ],
+      0,
+      "**Théorème / Règle :** **Optimisation :** $S(r) = 2\\pi r^{2}+\\dfrac{2V}{r}$ et $S'(r) = 4\\pi r-\\dfrac{2V}{r^{2}} = 0\\iff V = 2\\pi r^{3}$.\n\n**Solution :** Comme $V = \\pi r^{2}h$, on obtient $\\pi r^{2}h = 2\\pi r^{3}$ donc $h = 2r$.\n\n**Pourquoi les autres choix sont faux :**\n- $r$ : avec $h=r$ la surface n'est pas minimale : $S'(r)\\ne0$\n- $4r$ : $S(r) = 2\\pi r^{2}+\\dfrac{2V}{r}$ s'annule en dérivée pour $h=2r$"
+     ],
+     [
+      "Si $f(x) = (x-2)^{3}-3(x-2)$, le point $(2,0)$ est :",
+      [
+       "un centre de symétrie de la courbe",
+       "un maximum local",
+       "un point où la tangente est horizontale"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $f(2+h) = -f(2-h)$ (fonction impaire en $h$).\n\n**Solution :** $f(2+h)+f(2-h) = 0 = 2\\times0$ donc $(2,0)$ est centre de symétrie.\n\n**Pourquoi les autres choix sont faux :**\n- un maximum local : $f(2+h) = h^{3}-3h$ prend des valeurs positives et négatives de part et d'autre : pas d'extremum en $2$\n- un point où la tangente est horizontale : $f'(2) = -3\\ne0$"
+     ]
+    ]
+   ],
+   [
+    "Suites, probabilités et dénombrement",
+    "## 🔢 Suites\n- Arithmétique : $u_n = u_0+nr$, somme $=\\text{nb}\\times\\dfrac{\\text{1er}+\\text{dernier}}{2}$.\n- Géométrique : $u_n = u_0q^{n}$, somme $=u_0\\dfrac{1-q^{\\text{nb}}}{1-q}$.\n- $u_{n+1} = au_n+b$ : $v_n = u_n-\\ell$ avec $\\ell=\\dfrac b{1-a}$ est géométrique de raison $a$.\n\n## 🎲 Dénombrement et probabilités\n- $A_n^{p} = \\dfrac{n!}{(n-p)!}$ ; $\\dbinom np = \\dfrac{n!}{p!(n-p)!}$.\n- Équiprobabilité : $P(A) = \\dfrac{\\text{cas favorables}}{\\text{cas possibles}}$.\n- $E(X) = \\sum x_ip_i$.\n\n⚠️ **Piège :** tirage **avec ou sans remise** : les calculs ne sont pas les mêmes.",
+    [
+     [
+      "Une urne contient $3$ boules rouges et $2$ bleues. On tire $2$ boules simultanément. $P(\\text{2 rouges})$ vaut :",
+      [
+       "$\\dfrac{3}{10}$",
+       "$\\dfrac{9}{25}$",
+       "$\\dfrac{3}{5}$"
+      ],
+      0,
+      "**Théorème / Règle :** $P = \\dfrac{\\dbinom32}{\\dbinom52}$ (tirage simultané, équiprobabilité).\n\n**Solution :** $\\dfrac{3}{10}$ car $\\dbinom32 = 3$ et $\\dbinom52 = 10$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac{9}{25}$ : c'est le tirage **avec remise** : $\\left(\\frac35\\right)^{2}$\n- $\\dfrac{3}{5}$ : c'est la probabilité qu'**une** boule soit rouge"
+     ],
+     [
+      "$u_0 = 6$ et $u_{n+1} = \\dfrac23u_n+5$. Le point fixe est $\\ell$ et $v_n = u_n-\\ell$ est géométrique de raison $\\dfrac23$ avec :",
+      [
+       "$\\ell = 15$",
+       "$\\ell = 5$",
+       "$\\ell = 7{,}5$"
+      ],
+      0,
+      "**Théorème / Règle :** $\\ell = a\\ell+b\\iff\\ell = \\dfrac{b}{1-a}$.\n\n**Solution :** $\\ell = \\dfrac{5}{1/3} = 15$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\ell = 5$ : $\\ell$ vérifie $\\ell = \\frac23\\ell+5$ ; $5$ ne convient pas\n- $\\ell = 7{,}5$ : on a divisé $5$ par $\\frac23$ au lieu de $1-\\frac23$"
+     ],
+     [
+      "La somme $20+22+24+\\dots+48$ (15 termes arithmétiques) vaut :",
+      [
+       "$510$",
+       "$720$",
+       "$300$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** somme arithmétique $=\\text{nb de termes}\\times\\dfrac{\\text{premier}+\\text{dernier}}{2}$.\n\n**Solution :** $15\\times\\dfrac{20+48}{2} = 15\\times34 = 510$.\n\n**Pourquoi les autres choix sont faux :**\n- $720$ : on a pris le dernier terme $48$ comme moyenne : la moyenne des termes est $\\dfrac{20+48}{2}=34$\n- $300$ : on a pris le premier terme $20$ comme moyenne"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : fonctions, optimisation, suites et trigonométrie (sciences expérimentales)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez la propriété ou le théorème utilisé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Fonction rationnelle.** Soit $f(x) = \\dfrac{x^{2}-4x+3}{x-2}$.\n1. Montrer que $f(x) = x-2-\\dfrac{1}{x-2}$.\n2. Déterminer les asymptotes de la courbe.\n3. Calculer $f'(x)$ et dresser le tableau de variation.\n4. Résoudre $f(x) = 0$.",
+     "**1.** **Propriété (division euclidienne) :** $(x-2)^{2}-1 = x^{2}-4x+3$ donc $\\dfrac{x^{2}-4x+3}{x-2} = x-2-\\dfrac1{x-2}$.\n\n**2.** Domaine $\\mathbb{R}\\setminus\\{2\\}$. $\\lim_{x\\to2^{\\pm}}f = \\mp\\infty$ (le numérateur vaut $-1$ en $2$) : asymptote verticale $x=2$. Comme $-\\dfrac1{x-2}\\to0$ : asymptote oblique $y=x-2$.\n\n**3.** $f'(x) = 1+\\dfrac{1}{(x-2)^{2}}>0$ : $f$ est strictement croissante sur $]-\\infty,2[$ et sur $]2,+\\infty[$.\n\n**4.** $f(x) = 0\\iff x^{2}-4x+3 = (x-1)(x-3) = 0$ donc $x=1$ ou $x=3$.",
+     5
+    ],
+    [
+     "**Exercice 2 — La canette.** Une canette cylindrique de rayon $r$ et de hauteur $h$ (en cm) doit contenir $330\\ \\text{cm}^{3}$. On veut minimiser la surface de métal $S = 2\\pi r^{2}+2\\pi rh$.\n1. Exprimer $h$ puis $S$ en fonction de $r$.\n2. Étudier les variations de $S$ sur $]0,+\\infty[$.\n3. Déterminer $r$ et $h$ optimaux (à $0{,}01$ cm près) puis la surface minimale.",
+     "**1.** $\\pi r^{2}h = 330$ donc $h = \\dfrac{330}{\\pi r^{2}}$ et $S(r) = 2\\pi r^{2}+\\dfrac{660}{r}$.\n\n**2.** **Formule :** $S'(r) = 4\\pi r-\\dfrac{660}{r^{2}} = \\dfrac{4\\pi r^{3}-660}{r^{2}}$, du signe de $4\\pi r^{3}-660$ : $S$ décroît puis croît ; $S'=0\\iff r^{3} = \\dfrac{165}{\\pi}$.\n\n**3.** $r = \\left(\\dfrac{165}{\\pi}\\right)^{1/3}\\approx3{,}74$ cm et $h = \\dfrac{330}{\\pi r^{2}}\\approx7{,}49$ cm, soit $h = 2r$ (**théorème** de la canette optimale). $S_{min}\\approx2\\pi\\cdot14{,}03+\\dfrac{660}{3{,}745}\\approx264{,}4\\ \\text{cm}^{2}$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Suite récurrente affine.** On pose $u_0 = 6$ et $u_{n+1} = \\dfrac23u_n+5$.\n1. Calculer $u_1$, $u_2$.\n2. On pose $v_n = u_n-15$. Montrer que $(v_n)$ est géométrique et exprimer $u_n$.\n3. Déterminer la limite de $(u_n)$.\n4. À partir de quel rang a-t-on $u_n>14$ ?",
+     "**1.** $u_1 = 4+5 = 9$ et $u_2 = 6+5 = 11$.\n\n**2.** $v_{n+1} = u_{n+1}-15 = \\dfrac23u_n-10 = \\dfrac23(u_n-15) = \\dfrac23v_n$ : suite **géométrique** de raison $\\dfrac23$ et de premier terme $v_0 = -9$. Donc $u_n = 15-9\\left(\\dfrac23\\right)^{n}$.\n\n**3.** **Propriété :** $\\lvert q\\rvert<1\\Rightarrow q^{n}\\to0$, donc $u_n\\to15$.\n\n**4.** $u_n>14\\iff9\\left(\\dfrac23\\right)^{n}<1\\iff n\\ln\\dfrac23<-\\ln9\\iff n>\\dfrac{\\ln9}{\\ln1{,}5}\\approx5{,}42$ (on inverse l'inégalité car $\\ln\\dfrac23<0$). Donc dès $n=6$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Trigonométrie.** 1. Résoudre dans $[0,2\\pi]$ l'équation $2\\cos^{2}x-\\cos x-1 = 0$.\n2. Résoudre dans $[0,2\\pi]$ l'inéquation $\\sin x\\ge\\dfrac12$.\n3. Montrer que $\\dfrac{\\sin2x}{1+\\cos2x} = \\tan x$ pour $x\\ne\\dfrac\\pi2+k\\pi$.",
+     "**1.** On pose $t = \\cos x\\in[-1,1]$ : $2t^{2}-t-1 = (t-1)(2t+1) = 0$ donc $t=1$ ou $t=-\\dfrac12$. Alors $x\\in\\{0,2\\pi\\}$ ou $x\\in\\left\\{\\dfrac{2\\pi}{3},\\dfrac{4\\pi}{3}\\right\\}$.\n\n**2.** $\\sin x = \\dfrac12$ en $\\dfrac\\pi6$ et $\\dfrac{5\\pi}6$. Sur le cercle trigonométrique, $\\sin x\\ge\\dfrac12$ pour $x\\in\\left[\\dfrac\\pi6,\\dfrac{5\\pi}6\\right]$.\n\n**3.** **Formules de duplication :** $\\sin2x = 2\\sin x\\cos x$ et $1+\\cos2x = 2\\cos^{2}x$. Donc $\\dfrac{\\sin2x}{1+\\cos2x} = \\dfrac{2\\sin x\\cos x}{2\\cos^{2}x} = \\dfrac{\\sin x}{\\cos x} = \\tan x$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : sciences expérimentales, 3e année (2 heures)",
+   "Six exercices de niveau 3e année sciences expérimentales. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Limites.** Calculer : a) $\\displaystyle\\lim_{x\\to+\\infty}\\dfrac{2x^{2}+x}{x^{2}-1}$ ; b) $\\displaystyle\\lim_{x\\to2^{+}}\\dfrac{x+1}{x-2}$ ; c) $\\displaystyle\\lim_{x\\to0}\\dfrac{\\sin2x}{x}$.",
+     "**Propriété :** limite d'une fraction rationnelle en $\\pm\\infty$ = rapport des termes dominants ; limite de référence $\\dfrac{\\sin u}{u}\\to1$.\n\na) $\\dfrac{2x^{2}}{x^{2}} = 2$.\nb) Numérateur $\\to3$, dénominateur $\\to0^{+}$ : la limite est $+\\infty$.\nc) $\\dfrac{\\sin2x}{x} = 2\\dfrac{\\sin2x}{2x}\\to2$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Étude de $f(x) = \\dfrac{2x+1}{x-1}$.** Déterminer le domaine, les asymptotes, le sens de variation, puis l'équation de la tangente au point d'abscisse $2$.",
+     "Domaine $\\mathbb{R}\\setminus\\{1\\}$. $\\lim_{\\pm\\infty}f = 2$ : asymptote horizontale $y=2$ ; en $1^{\\pm}$, $f\\to\\pm\\infty$ : asymptote verticale $x=1$.\n\n**Formule du quotient :** $f'(x) = \\dfrac{2(x-1)-(2x+1)}{(x-1)^{2}} = \\dfrac{-3}{(x-1)^{2}}<0$ : $f$ est décroissante sur chaque intervalle.\n\n**Propriété (tangente) :** $f(2) = 5$ et $f'(2) = -3$, donc $y = -3(x-2)+5 = -3x+11$.",
+     3
+    ],
+    [
+     "**Exercice 3 — Croissance d'une population.** Une population de $500$ individus augmente de $4\\,\\%$ par an. Exprimer l'effectif $u_n$ après $n$ années puis déterminer le nombre d'années nécessaire pour doubler.",
+     "**Propriété :** une augmentation de $4\\,\\%$ multiplie par $1{,}04$, donc $(u_n)$ est géométrique de raison $1{,}04$ : $u_n = 500\\times1{,}04^{n}$.\n\nOn cherche $u_n\\ge1000\\iff1{,}04^{n}\\ge2\\iff n\\ge\\dfrac{\\ln2}{\\ln1{,}04}\\approx17{,}67$ ($\\ln$ est croissante). Il faut donc **$18$ ans**.",
+     3
+    ],
+    [
+     "**Exercice 4 — Tirage.** Une urne contient $3$ boules rouges et $2$ bleues. On tire simultanément $2$ boules. Calculer la probabilité de tirer $0$, $1$ ou $2$ boules rouges, puis l'espérance du nombre $X$ de boules rouges.",
+     "**Propriété :** équiprobabilité, $P = \\dfrac{\\text{cas favorables}}{\\dbinom52 = 10}$.\n\n$P(X=0) = \\dfrac{\\dbinom22}{10} = \\dfrac1{10}$ ; $P(X=1) = \\dfrac{3\\times2}{10} = \\dfrac6{10}$ ; $P(X=2) = \\dfrac{\\dbinom32}{10} = \\dfrac3{10}$ (somme $=1$).\n\n**Définition :** $E(X) = 0\\times0{,}1+1\\times0{,}6+2\\times0{,}3 = 1{,}2$ boule rouge en moyenne.",
+     3
+    ],
+    [
+     "**Exercice 5 — Étude d'un polynôme.** Soit $f(x) = x^{3}-6x^{2}+9x-2$.\n1. Étudier les variations de $f$.\n2. Montrer que le point $I(2,0)$ est centre de symétrie en calculant $f(2+h)$.\n3. En déduire les trois solutions de $f(x)=0$.",
+     "**1.** **Théorème :** le signe de $f'$ donne les variations. $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; $f(1) = 2$ et $f(3) = -2$.\n\n**2.** $f(2+h) = (2+h)^{3}-6(2+h)^{2}+9(2+h)-2 = h^{3}-3h$. Cette expression est **impaire** en $h$ : $f(2+h)+f(2-h) = 0$, donc $I(2,0)$ est un centre de symétrie.\n\n**3.** $f(2+h) = h(h^{2}-3) = 0\\iff h=0$ ou $h=\\pm\\sqrt3$. Les solutions sont $2-\\sqrt3\\approx0{,}27$, $2$ et $2+\\sqrt3\\approx3{,}73$ (conforme au tableau de variation : une solution sur chaque intervalle monotone).",
+     4
+    ],
+    [
+     "**Exercice 6 — Un amphithéâtre.** La première rangée compte $20$ places et chaque rangée suivante $2$ places de plus que la précédente. Il y a $15$ rangées.\n1. Quel est le nombre de places de la dernière rangée ?\n2. Combien de places au total ?\n3. Combien de rangées faudrait-il pour dépasser $1000$ places ?",
+     "**1.** **Propriété :** suite arithmétique de premier terme $20$ et de raison $2$ : $u_{n} = 20+2(n-1)$ pour la rangée $n$. Rangée $15$ : $u_{15} = 20+28 = 48$.\n\n**2.** **Formule :** $S_{15} = 15\\times\\dfrac{20+48}{2} = 15\\times34 = 510$ places.\n\n**3.** $S_n = n\\times\\dfrac{20+20+2(n-1)}{2} = n(19+n) = n^{2}+19n$. $S_n>1000\\iff n^{2}+19n-1000>0$ ; le discriminant $361+4000 = 4361$ ($\\sqrt{4361}\\approx66{,}04$) donne $n>\\dfrac{-19+66{,}04}{2}\\approx23{,}5$ : il faut **$24$ rangées** (vérification : $24^{2}+19\\times24 = 1032$).",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "economy",
+  "g": "fr",
+  "t": "3e année Économie et gestion : taux, suites et fonctions économiques",
+  "d": "Cours complet de la 3e année économie et gestion : taux d'évolution et indices, suites arithmétiques et géométriques, intérêts, trinôme, coût moyen et statistiques ; série pilote et contrôle de synthèse corrigés avec les formules.",
+  "lessons": [
+   [
+    "Le cours en une page : taux d'évolution et indices",
+    "## 🎯 Pourcentages : les trois idées\n- Une évolution de $t\\,\\%$ correspond au **coefficient multiplicateur** $CM = 1+\\dfrac{t}{100}$.\n- **Évolutions successives :** on multiplie les coefficients.\n- **Évolution réciproque :** si $CM = c$, le coefficient réciproque est $\\dfrac1c$.\n\n> **Formules :** taux d'évolution $=\\dfrac{V_{finale}-V_{initiale}}{V_{initiale}}$ ; taux moyen sur $n$ périodes : $CM^{1/n}-1$.\n\n## 📊 Indices\nIndice en base $100$ : $I_t = 100\\times\\dfrac{V_t}{V_0}$. Un indice de $112$ signifie $+12\\,\\%$ par rapport à la base.\n\n⚠️ **Piège :** une hausse de $25\\,\\%$ ne se compense **pas** par une baisse de $25\\,\\%$ mais de $20\\,\\%$ ($\\dfrac1{1{,}25} = 0{,}8$).",
+    [
+     [
+      "Après une hausse de $25\\,\\%$, quelle baisse ramène au prix initial ?",
+      [
+       "$20\\,\\%$",
+       "$25\\,\\%$",
+       "$75\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** évolution réciproque, $CM' = \\dfrac{1}{CM}$.\n\n**Solution :** $\\dfrac{1}{1{,}25} = 0{,}8 = 1-0{,}2$ : baisse de $20\\,\\%$.\n\n**Pourquoi les autres choix sont faux :**\n- $25\\,\\%$ : $1{,}25\\times0{,}75 = 0{,}9375\\ne1$ : la baisse porte sur un prix plus élevé\n- $75\\,\\%$ : $75\\,\\%$ serait le complément à $100\\,\\%$ : le calcul correct utilise l'inverse du coefficient"
+     ],
+     [
+      "Un prix passe de $80$ DT à $92$ DT. Le taux d'évolution est :",
+      [
+       "$+15\\,\\%$",
+       "$+12\\,\\%$",
+       "$+13{,}0\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $t = \\dfrac{V_f-V_i}{V_i}$.\n\n**Solution :** $\\dfrac{92-80}{80} = \\dfrac{12}{80} = 0{,}15$.\n\n**Pourquoi les autres choix sont faux :**\n- $+12\\,\\%$ : $12$ est la variation **absolue** en DT, pas relative\n- $+13{,}0\\,\\%$ : on a divisé par la valeur finale $92$ au lieu de la valeur initiale $80$"
+     ],
+     [
+      "Une hausse totale de $21\\,\\%$ en deux ans correspond à un taux annuel moyen de :",
+      [
+       "$10\\,\\%$",
+       "$10{,}5\\,\\%$",
+       "$21\\,\\%$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** taux moyen $= CM^{1/n}-1$.\n\n**Solution :** $1{,}21^{1/2} = 1{,}1$ donc $10\\,\\%$ par an.\n\n**Pourquoi les autres choix sont faux :**\n- $10{,}5\\,\\%$ : on a divisé $21$ par $2$ : les taux ne s'additionnent pas, les coefficients se multiplient\n- $21\\,\\%$ : c'est le taux global, non le taux annuel"
+     ]
+    ]
+   ],
+   [
+    "Suites en économie : intérêts, salaires et dépréciation",
+    "## 💼 Deux modèles\n| | Évolution | Suite | Forme |\n|---|---|---|---|\n| **linéaire** | on ajoute la même somme | arithmétique | $u_n = u_0+nr$ |\n| **exponentielle** | on multiplie par le même coefficient | géométrique | $u_n = u_0q^{n}$ |\n\n## 💰 Intérêts\n- **Simples :** $C_n = C_0(1+nt)$. **Composés :** $C_n = C_0(1+t)^{n}$.\n\n## 📉 Dépréciation\nAmortissement **linéaire** : perte constante. Amortissement **dégressif** : perte de $x\\,\\%$ chaque année, valeur $V_0(1-x)^{n}$.\n\n> **Formules :** somme arithmétique $=\\text{nb}\\times\\dfrac{\\text{1er}+\\text{dernier}}{2}$ ; somme géométrique $=\\text{1er}\\times\\dfrac{q^{\\text{nb}}-1}{q-1}$.\n\n⚠️ **Piège :** compter correctement le **nombre de termes** : de $u_0$ à $u_9$ il y a $10$ termes.",
+    [
+     [
+      "On place $1000$ DT à $5\\,\\%$ pendant $4$ ans. Avec des intérêts **composés**, le capital final est :",
+      [
+       "$\\approx1215{,}51$ DT",
+       "$1200$ DT",
+       "$1050^{4}$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $C_n = C_0(1+t)^{n}$.\n\n**Solution :** $1000\\times1{,}05^{4} = 1000\\times1{,}21550625\\approx1215{,}51$.\n\n**Pourquoi les autres choix sont faux :**\n- $1200$ DT : c'est le résultat en intérêts **simples** : $1000(1+4\\times0{,}05)$\n- $1050^{4}$ DT : le facteur est $1{,}05$ appliqué au capital, non $1050^{4}$"
+     ],
+     [
+      "Une machine de $20\\,000$ DT perd $15\\,\\%$ de sa valeur chaque année. Sa valeur après $3$ ans est :",
+      [
+       "$12\\,282{,}50$ DT",
+       "$11\\,000$ DT",
+       "$20\\,000\\times0{,}15^{3}$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** valeur $=V_0(1-x)^{n}$ (suite géométrique de raison $0{,}85$).\n\n**Solution :** $20000\\times0{,}85^{3} = 20000\\times0{,}614125 = 12\\,282{,}50$.\n\n**Pourquoi les autres choix sont faux :**\n- $11\\,000$ DT : c'est un amortissement **linéaire** de $3000$ DT par an, non dégressif\n- $20\\,000\\times0{,}15^{3}$ DT : le coefficient est $1-0{,}15 = 0{,}85$, non $0{,}15$"
+     ],
+     [
+      "Un salaire de $1200$ DT augmente de $50$ DT chaque année. Le total perçu sur $10$ ans est :",
+      [
+       "$14\\,250$ DT",
+       "$12\\,000$ DT",
+       "$16\\,500$ DT"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** somme arithmétique $=\\text{nb}\\times\\dfrac{\\text{premier}+\\text{dernier}}{2}$.\n\n**Solution :** Dernier terme $1200+9\\times50 = 1650$ ; total $10\\times\\dfrac{1200+1650}{2} = 14\\,250$.\n\n**Pourquoi les autres choix sont faux :**\n- $12\\,000$ DT : on a oublié les augmentations : c'est $10\\times1200$\n- $16\\,500$ DT : on a pris le dernier salaire $1650$ pour les $10$ années"
+     ]
+    ]
+   ],
+   [
+    "Fonctions : trinôme du second degré, dérivation et coût moyen",
+    "## 📐 Le trinôme $ax^{2}+bx+c$\n- Racines : $\\Delta = b^{2}-4ac$ ; si $\\Delta>0$, $x = \\dfrac{-b\\pm\\sqrt\\Delta}{2a}$.\n- **Sommet** de la parabole : $x_S = -\\dfrac{b}{2a}$ ; maximum si $a<0$, minimum si $a>0$.\n- Signe : **du signe de $a$ à l'extérieur des racines**, du signe de $-a$ entre elles.\n\n## 📈 Dérivation\n> **Propriété :** $f'(a)$ est la pente de la tangente ; $f'>0\\Rightarrow f$ croissante.\n\n## 🏭 Coût moyen\n$C_M(q) = \\dfrac{C(q)}{q}$ est minimal lorsque $C_M(q) = C'(q)$.\n\n⚠️ **Piège :** pour un problème économique, la solution doit être un **nombre d'unités entier et positif**.",
+    [
+     [
+      "$B(q) = -2q^{2}+80q-300$. La production qui maximise $B$ est :",
+      [
+       "$q = 20$",
+       "$q = 40$",
+       "$q = 80$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** le sommet est en $x_S = -\\dfrac{b}{2a}$.\n\n**Solution :** $-\\dfrac{80}{-4} = 20$ ; $B(20) = -800+1600-300 = 500$.\n\n**Pourquoi les autres choix sont faux :**\n- $q = 40$ : on a oublié de diviser par $2a$ : $x_S = -\\dfrac{80}{2\\times(-2)} = 20$\n- $q = 80$ : $80$ est le coefficient $b$, non l'abscisse du sommet"
+     ],
+     [
+      "Le bénéfice $B(q) = -2q^{2}+80q-300$ est positif pour $q$ dans :",
+      [
+       "$[20-5\\sqrt{10},\\,20+5\\sqrt{10}]\\approx[4{,}19;\\,35{,}81]$",
+       "$]-\\infty;4{,}19]\\cup[35{,}81;+\\infty[$",
+       "$[0;20]$"
+      ],
+      0,
+      "**Théorème / Règle :** **Règle :** un trinôme est du signe de $-a$ entre ses racines.\n\n**Solution :** $B(q)=0\\iff q^{2}-40q+150=0$, $\\Delta = 1000$, $q = 20\\pm5\\sqrt{10}$.\n\n**Pourquoi les autres choix sont faux :**\n- $]-\\infty;4{,}19]\\cup[35{,}81;+\\infty[$ : ce serait le signe de $a=-2$ (négatif) à l'extérieur des racines : le trinôme est positif **entre** les racines\n- $[0;20]$ : $20$ est l'abscisse du sommet, pas une racine"
+     ],
+     [
+      "Avec $C(q) = q^{2}+4q+36$, le coût moyen est minimal pour :",
+      [
+       "$q = 6$",
+       "$q = 36$",
+       "$q = 2$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $C_M'(q) = 0\\iff C_M(q) = C'(q)$.\n\n**Solution :** $C_M(q) = q+4+\\dfrac{36}{q}$, dérivée $1-\\dfrac{36}{q^{2}} = 0$ donc $q=6$ ; $C_M(6) = 16 = C'(6)$.\n\n**Pourquoi les autres choix sont faux :**\n- $q = 36$ : $36$ est le coût fixe, non la quantité optimale\n- $q = 2$ : $q=2$ annule $C'(q)=2q+4$ seulement si $q=-2$ : ce n'est pas le critère $C_M = C'$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : pourcentages, suites et fonctions économiques",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Interprétez chaque résultat avec ses unités.",
+   [],
+   [
+    [
+     "**Exercice 1 — Évolutions successives.** Le prix d'un produit est $100$ DT en 2019. Il augmente de $8\\,\\%$ en 2020, baisse de $5\\,\\%$ en 2021, puis augmente de $10\\,\\%$ en 2022.\n1. Calculer le prix en 2022 et le taux d'évolution global de 2019 à 2022.\n2. Calculer le taux annuel moyen.\n3. Quel taux réciproque ramènerait le prix à $100$ DT ?",
+     "**1.** **Formule :** coefficients multiplicateurs successifs : $1{,}08\\times0{,}95\\times1{,}10 = 1{,}1286$. Prix en 2022 : $112{,}86$ DT ; taux global $+12{,}86\\,\\%$.\n\n**2.** **Formule :** taux moyen $=CM^{1/3}-1 = 1{,}1286^{1/3}-1\\approx1{,}0412-1 = 4{,}12\\,\\%$ par an.\n\n**3.** Le coefficient réciproque est $\\dfrac{1}{1{,}1286}\\approx0{,}886$ : il faudrait une baisse d'environ **$11{,}4\\,\\%$**.",
+     5
+    ],
+    [
+     "**Exercice 2 — Deux contrats de salaire.** L'entreprise A propose $1200$ DT la première année puis $+60$ DT chaque année. L'entreprise B propose $1100$ DT puis $+4\\,\\%$ par an.\n1. Quel type de suite décrit chaque salaire ? Exprimer le salaire de l'année $n$ (l'année $0$ est la première).\n2. Comparer les salaires de la $10^{e}$ année ($n=9$) et le total perçu en $10$ ans.\n3. À partir de quelle année B dépasse-t-elle A ?",
+     "**1.** **Propriété :** A est **arithmétique** : $a_n = 1200+60n$ ; B est **géométrique** de raison $1{,}04$ : $b_n = 1100\\times1{,}04^{n}$.\n\n**2.** $a_9 = 1740$ et $b_9 = 1100\\times1{,}04^{9}\\approx1565{,}64$. **Formules :** total A $=10\\times\\dfrac{1200+1740}{2} = 14\\,700$ ; total B $=1100\\times\\dfrac{1{,}04^{10}-1}{0{,}04}\\approx13\\,206{,}72$. A est plus avantageux sur $10$ ans.\n\n**3.** $b_{19}\\approx2317{,}5<a_{19} = 2340$ et $b_{20}\\approx2410{,}2>a_{20} = 2400$ : l'exponentielle finit par l'emporter, à partir de $n = 20$ (la $21^{e}$ année).",
+     5
+    ],
+    [
+     "**Exercice 3 — Bénéfice (trinôme).** Le bénéfice d'une entreprise pour $q$ unités vendues est $B(q) = -2q^{2}+80q-300$ (en DT).\n1. Dresser le tableau de variation de $B$ et déterminer son maximum.\n2. Déterminer les valeurs de $q$ pour lesquelles l'entreprise est bénéficiaire.\n3. Quel est le seuil de rentabilité entier ?",
+     "**1.** **Propriété :** le sommet est en $x_S = -\\dfrac{b}{2a} = 20$. Comme $a=-2<0$, $B$ croît sur $[0,20]$ puis décroît ; maximum $B(20) = 500$ DT.\n\n**2.** En simplifiant par $-2$ : $q^{2}-40q+150 = 0$, $\\Delta = 1000$, $q = 20\\pm5\\sqrt{10}\\approx4{,}19$ ou $35{,}81$. **Règle :** un trinôme de coefficient dominant négatif est positif **entre** ses racines : $B(q)>0$ pour $q\\in]4{,}19;35{,}81[$.\n\n**3.** La plus petite quantité entière rentable est **$5$ unités** ($B(5) = -50+400-300 = 50>0$ alors que $B(4) = -32+320-300 = -12<0$).",
+     5
+    ],
+    [
+     "**Exercice 4 — Coût moyen.** Le coût total de fabrication de $q$ articles ($q>0$) est $C(q) = q^{2}+4q+36$ (en DT).\n1. Exprimer le coût moyen $C_M(q)$.\n2. Étudier ses variations et déterminer son minimum.\n3. Vérifier que, en ce point, $C_M(q) = C'(q)$ et interpréter.",
+     "**1.** $C_M(q) = \\dfrac{C(q)}{q} = q+4+\\dfrac{36}{q}$.\n\n**2.** $C_M'(q) = 1-\\dfrac{36}{q^{2}} = \\dfrac{(q-6)(q+6)}{q^{2}}$, du signe de $q-6$ : $C_M$ décroît sur $]0,6]$ puis croît ; **minimum** $C_M(6) = 6+4+6 = 16$ DT par article.\n\n**3.** $C'(q) = 2q+4$ donc $C'(6) = 16 = C_M(6)$ : **propriété** du minimum du coût moyen, il est atteint quand le coût d'une unité supplémentaire égale le coût moyen. Au-delà, produire une unité de plus coûte plus que la moyenne.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : économie et gestion, 3e année (2 heures)",
+   "Six exercices de niveau 3e année économie et gestion. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — TVA et remises.** 1. Un article coûte $238$ DT TTC avec une TVA de $19\\,\\%$. Quel est son prix hors taxe ?\n2. Un commerçant accorde une remise de $15\\,\\%$ puis une seconde remise de $10\\,\\%$. Quelle est la remise globale ?",
+     "**1.** **Formule :** $TTC = HT\\times1{,}19$, donc $HT = \\dfrac{238}{1{,}19} = 200$ DT.\n\n**2.** **Formule :** coefficients successifs, $0{,}85\\times0{,}90 = 0{,}765$, soit une remise globale de **$23{,}5\\,\\%$** (et non $25\\,\\%$ : les taux ne s'additionnent pas, car la seconde remise s'applique à un prix déjà réduit). Un article à $100$ DT coûte donc $76{,}50$ DT après les deux remises.",
+     3
+    ],
+    [
+     "**Exercice 2 — Intérêts.** On place $5000$ DT à $4\\,\\%$ par an. Calculer le capital au bout de $6$ ans avec des intérêts simples puis composés, et le nombre d'années nécessaire pour doubler en intérêts composés.",
+     "**Formules :** simples $C_n = C_0(1+nt)$ ; composés $C_n = C_0(1+t)^{n}$.\n\nSimples : $5000(1+6\\times0{,}04) = 6200$ DT. Composés : $5000\\times1{,}04^{6}\\approx5000\\times1{,}265319 = 6326{,}60$ DT.\n\nDoublement : $1{,}04^{n}\\ge2\\iff n\\ge\\dfrac{\\ln2}{\\ln1{,}04}\\approx17{,}67$, soit **$18$ ans**.",
+     3
+    ],
+    [
+     "**Exercice 3 — Dérivée et tangente.** Soit $f(x) = x^{2}-6x+5$. Étudier ses variations, trouver ses racines et écrire l'équation de la tangente au point d'abscisse $4$.",
+     "**Propriété :** $f'(x) = 2x-6$, du signe de $x-3$ : $f$ décroît sur $]-\\infty,3]$ puis croît ; minimum $f(3) = -4$. Racines : $(x-1)(x-5) = 0$, soit $1$ et $5$.\n\n**Propriété (tangente) :** en $a=4$, $f(4) = 16-24+5 = -3$ et $f'(4) = 8-6 = 2$, donc $y = f'(4)(x-4)+f(4) = 2(x-4)-3 = 2x-11$. La tangente est croissante car le point $4$ est situé à droite du sommet $x=3$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Statistiques.** Une série prend les valeurs $10,12,14,16$ avec les effectifs $2,5,8,5$. Calculer la moyenne, la médiane, la variance et l'écart type.",
+     "**Formule :** $\\bar x = \\dfrac{\\sum n_ix_i}{N}$ avec $N = 20$ : $\\bar x = \\dfrac{20+60+112+80}{20} = 13{,}6$.\n\n**Médiane :** les $10^{e}$ et $11^{e}$ valeurs sont toutes deux égales à $14$ (effectifs cumulés $2,7,15,20$) : médiane $14$.\n\n**Formule :** $V = \\dfrac{\\sum n_ix_i^{2}}{N}-\\bar x^{2} = \\dfrac{200+720+1568+1280}{20}-13{,}6^{2} = 188{,}4-184{,}96 = 3{,}44$ et $\\sigma = \\sqrt{3{,}44}\\approx1{,}85$.",
+     3
+    ],
+    [
+     "**Exercice 5 — Recette et bénéfice.** Une entreprise vend $q$ unités ; la recette est $R(q) = 60q-q^{2}$ et le coût $C(q) = 10q+100$ (en DT).\n1. Exprimer le bénéfice $B(q)$ et trouver la production qui le maximise.\n2. Déterminer l'intervalle de production entière rentable.\n3. Vérifier que $R'(q) = C'(q)$ en ce point.",
+     "**1.** $B(q) = R(q)-C(q) = -q^{2}+50q-100$. **Propriété :** sommet en $-\\dfrac{50}{-2} = 25$ ; $B(25) = -625+1250-100 = 525$ DT.\n\n**2.** $B(q) = 0\\iff q = 25\\pm\\sqrt{525}\\approx2{,}09$ ou $47{,}91$. Le trinôme est positif entre ses racines : productions entières rentables $3\\le q\\le47$.\n\n**3.** $R'(q) = 60-2q$ et $C'(q) = 10$ : $R'(25) = 10 = C'(25)$ ✓ (recette marginale égale au coût marginal).",
+     4
+    ],
+    [
+     "**Exercice 6 — Remboursement.** On rembourse un emprunt en versant $400$ DT à la fin du premier mois puis $20$ DT de moins chaque mois suivant (jusqu'à épuisement). \n1. Quel est le montant du $10^{e}$ versement ?\n2. Combien de versements non nuls ?\n3. Quelle somme totale sera remboursée ?",
+     "**1.** **Propriété :** suite arithmétique de premier terme $400$ et de raison $-20$ : $u_n = 400-20(n-1)$, donc $u_{10} = 400-180 = 220$ DT.\n\n**2.** Les versements non nuls vérifient $400-20(n-1)>0\\iff n<21$, soit $n\\le20$ ; le $20^{e}$ vaut $400-380 = 20$ DT : **$20$ versements**.\n\n**3.** **Formule :** $S = 20\\times\\dfrac{400+20}{2} = 20\\times210 = 4200$ DT.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "technical",
+  "g": "fr",
+  "t": "3e année Sciences techniques : nombres complexes, fonctions et mouvement",
+  "d": "Cours complet de la 3e année sciences techniques : nombres complexes, second degré, études de fonctions, cinématique, trigonométrie et grandeurs sinusoïdales ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : les nombres complexes",
+    "## 🎯 Les bases à connaître\nUn complexe s'écrit $z = a+ib$ avec $i^{2} = -1$ ; $a = \\operatorname{Re}z$ et $b = \\operatorname{Im}z$.\n\n- **Conjugué :** $\\bar z = a-ib$ ; $z\\bar z = a^{2}+b^{2} = \\lvert z\\rvert^{2}$.\n- **Module :** $\\lvert z\\rvert = \\sqrt{a^{2}+b^{2}}$ ; $\\lvert zz'\\rvert = \\lvert z\\rvert\\lvert z'\\rvert$.\n- **Inverse :** $\\dfrac1z = \\dfrac{\\bar z}{\\lvert z\\rvert^{2}}$ (multiplier par le conjugué).\n\n> **Propriété :** $z$ est réel $\\iff z = \\bar z$ ; $z$ est imaginaire pur $\\iff z = -\\bar z$.\n> **Théorème :** si $\\Delta<0$, l'équation $az^{2}+bz+c = 0$ ($a,b,c$ réels) a deux solutions conjuguées $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a}$.\n\n⚠️ **Piège :** $i^{2} = -1$ ; en développant $(a+ib)(c+id)$ le terme $ib\\cdot id = -bd$.",
+    [
+     [
+      "$(2+3i)(1-i)$ vaut :",
+      [
+       "$5+i$",
+       "$-1+i$",
+       "$2-3i$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $i^{2} = -1$ et distributivité.\n\n**Solution :** $2-2i+3i-3i^{2} = 2+i+3 = 5+i$.\n\n**Pourquoi les autres choix sont faux :**\n- $-1+i$ : $-3i\\cdot i\\cdot(-1)$ : le terme $-3i^{2}$ vaut $+3$, non $-3$\n- $2-3i$ : on a multiplié partie réelle par partie réelle et imaginaire par imaginaire : il faut développer entièrement"
+     ],
+     [
+      "$\\dfrac{1}{1+i}$ s'écrit sous forme algébrique :",
+      [
+       "$\\dfrac{1-i}{2}$",
+       "$1-i$",
+       "$\\dfrac{1+i}{2}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Inverse :** $\\dfrac1z = \\dfrac{\\bar z}{z\\bar z}$.\n\n**Solution :** $\\dfrac{1-i}{(1+i)(1-i)} = \\dfrac{1-i}{2}$.\n\n**Pourquoi les autres choix sont faux :**\n- $1-i$ : on a oublié de diviser par $\\lvert1+i\\rvert^{2} = 2$\n- $\\dfrac{1+i}{2}$ : il faut multiplier par le **conjugué** $1-i$, pas par $1+i$"
+     ],
+     [
+      "Les solutions de $z^{2}+2z+10 = 0$ sont :",
+      [
+       "$-1+3i$ et $-1-3i$",
+       "$-1+9i$ et $-1-9i$",
+       "$1+3i$ et $1-3i$"
+      ],
+      0,
+      "**Théorème / Règle :** **Théorème :** $\\Delta<0\\Rightarrow z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a}$.\n\n**Solution :** $\\Delta = 4-40 = -36$ donc $z = \\dfrac{-2\\pm6i}{2} = -1\\pm3i$.\n\n**Pourquoi les autres choix sont faux :**\n- $-1+9i$ et $-1-9i$ : on a oublié la racine carrée : $\\sqrt{-\\Delta} = \\sqrt{36} = 6$, puis on divise par $2a = 2$\n- $1+3i$ et $1-3i$ : la partie réelle est $-\\dfrac{b}{2a} = -1$"
+     ]
+    ]
+   ],
+   [
+    "Polynômes et études de fonctions",
+    "## 📐 Fonctions polynômes\n- $f(x) = ax^{3}+bx^{2}+cx+d$ : dérivée $f'(x) = 3ax^{2}+2bx+c$.\n> **Théorème :** $f'>0\\Rightarrow f$ strictement croissante ; $f'<0\\Rightarrow$ strictement décroissante ; extremum local quand $f'$ **change de signe**.\n- **Factorisation :** si $f(a) = 0$ alors $x-a$ divise $f(x)$.\n\n## ✍️ Plan d'étude\nDomaine $\\to$ limites $\\to$ dérivée $\\to$ signe $\\to$ tableau $\\to$ tangente $\\to$ courbe.\n\n## ⚙️ Cinématique\nPosition $x(t)$, vitesse $v(t) = x'(t)$, accélération $a(t) = v'(t)$. La vitesse s'annule au changement de sens.\n\n⚠️ **Piège :** la **distance parcourue** n'est pas $\\lvert x(b)-x(a)\\rvert$ si le mobile change de sens.",
+    [
+     [
+      "$f(x) = x^{3}-6x^{2}+9x$ a pour dérivée :",
+      [
+       "$3(x-1)(x-3)$",
+       "$3x^{2}-12x+9x$",
+       "$3(x-1)(x+3)$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $(x^{n})' = nx^{n-1}$ puis factorisation.\n\n**Solution :** $f'(x) = 3x^{2}-12x+9 = 3(x^{2}-4x+3) = 3(x-1)(x-3)$.\n\n**Pourquoi les autres choix sont faux :**\n- $3x^{2}-12x+9x$ : le dernier terme se dérive en $9$, non $9x$\n- $3(x-1)(x+3)$ : les racines de $3x^{2}-12x+9$ sont $1$ et $3$ (somme $4$, produit $3$)"
+     ],
+     [
+      "Pour $x(t) = t^{3}-6t^{2}+9t$, la vitesse s'annule en :",
+      [
+       "$t = 1$ et $t = 3$",
+       "$t = 0$ et $t = 3$",
+       "$t = 2$"
+      ],
+      0,
+      "**Théorème / Règle :** $v(t) = x'(t) = 3t^{2}-12t+9$.\n\n**Solution :** $3(t-1)(t-3) = 0$ donc $t=1$ ou $t=3$.\n\n**Pourquoi les autres choix sont faux :**\n- $t = 0$ et $t = 3$ : $v(0) = 9\\ne0$ : à $t=0$ la vitesse est positive\n- $t = 2$ : $t=2$ annule l'**accélération** $a(t) = 6t-12$, pas la vitesse"
+     ],
+     [
+      "Le mobile précédent part de $x(0)=0$, atteint $x(1)=4$, revient à $x(3)=0$, puis $x(4) = 4$. La distance parcourue sur $[0,4]$ est :",
+      [
+       "$12$",
+       "$4$",
+       "$8$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** distance $=$ somme des déplacements sur chaque intervalle où le mobile ne change pas de sens.\n\n**Solution :** $4$ (de $0$ à $1$) $+4$ (de $1$ à $3$) $+4$ (de $3$ à $4$) $= 12$.\n\n**Pourquoi les autres choix sont faux :**\n- $4$ : c'est $\\lvert x(4)-x(0)\\rvert$ : on a ignoré les aller-retours\n- $8$ : on a oublié le dernier trajet de $x(3)=0$ à $x(4)=4$"
+     ]
+    ]
+   ],
+   [
+    "Trigonométrie et suites en sciences techniques",
+    "## 🌀 Trigonométrie\n> **Propriété :** $\\cos^{2}x+\\sin^{2}x = 1$ ; $\\cos(a\\pm b)$, $\\sin(a\\pm b)$ ; $\\sin2x = 2\\sin x\\cos x$.\n\nValeurs : $\\sin\\dfrac\\pi3 = \\dfrac{\\sqrt3}{2}$, $\\cos\\dfrac\\pi3 = \\dfrac12$, $\\sin\\dfrac\\pi6 = \\dfrac12$.\n\n- $\\sin x = \\sin a\\iff x = a+2k\\pi$ ou $x = \\pi-a+2k\\pi$.\n- Une grandeur sinusoïdale : $a\\cos(\\omega t+\\varphi)$ ; période $T = \\dfrac{2\\pi}{\\omega}$.\n\n## 🔢 Suites\nArithmétique $u_n = u_0+nr$ ; géométrique $u_n = u_0q^{n}$.\n\n⚠️ **Piège :** régler la calculatrice en **radians** pour les angles exprimés avec $\\pi$.",
+    [
+     [
+      "Les solutions de $\\sin x = \\dfrac{\\sqrt3}{2}$ sur $[0,2\\pi]$ sont :",
+      [
+       "$\\dfrac\\pi3$ et $\\dfrac{2\\pi}{3}$",
+       "$\\dfrac\\pi3$ seulement",
+       "$\\dfrac\\pi3$ et $\\dfrac{4\\pi}{3}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $\\sin x = \\sin a\\iff x = a$ ou $x = \\pi-a$ (modulo $2\\pi$).\n\n**Solution :** $a = \\dfrac\\pi3$ et $\\pi-a = \\dfrac{2\\pi}{3}$.\n\n**Pourquoi les autres choix sont faux :**\n- $\\dfrac\\pi3$ seulement : le sinus est positif dans **deux** quadrants : $x$ et $\\pi-x$\n- $\\dfrac\\pi3$ et $\\dfrac{4\\pi}{3}$ : $\\dfrac{4\\pi}{3}$ a un sinus négatif ; la deuxième solution est $\\pi-\\dfrac\\pi3$"
+     ],
+     [
+      "La période de $u(t) = 5\\cos(100\\pi t)$ est :",
+      [
+       "$0{,}02\\ \\text{s}$",
+       "$100\\pi\\ \\text{s}$",
+       "$0{,}2\\ \\text{s}$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $T = \\dfrac{2\\pi}{\\omega}$.\n\n**Solution :** $\\dfrac{2\\pi}{100\\pi} = 0{,}02$ s, soit une fréquence de $50$ Hz.\n\n**Pourquoi les autres choix sont faux :**\n- $100\\pi\\ \\text{s}$ : $100\\pi$ est la **pulsation** $\\omega$ ; la période est $2\\pi/\\omega$\n- $0{,}2\\ \\text{s}$ : $\\dfrac{2\\pi}{100\\pi} = 0{,}02$"
+     ],
+     [
+      "$(v_n)$ est géométrique avec $v_0 = 2$ et $q = 3$. $v_4$ vaut :",
+      [
+       "$162$",
+       "$14$",
+       "$54$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $v_n = v_0q^{n}$.\n\n**Solution :** $2\\times3^{4} = 2\\times81 = 162$.\n\n**Pourquoi les autres choix sont faux :**\n- $14$ : $2+4\\times3$ serait une suite **arithmétique**\n- $54$ : $v_3 = 54$ ; $v_4 = 2\\times3^{4}$ car on part de $v_0$"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : complexes, fonctions et cinématique (sciences techniques)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Citez la propriété ou le théorème utilisé.",
+   [],
+   [
+    [
+     "**Exercice 1 — Calculs complexes.** Soit $z = \\dfrac{3+i}{1-2i}$.\n1. Écrire $z$ sous forme algébrique.\n2. Calculer $\\lvert z\\rvert$ de deux façons.\n3. Calculer $z\\bar z$ et $z+\\bar z$ ; que représentent-ils ?",
+     "**1.** **Propriété :** on multiplie par le conjugué du dénominateur : $z = \\dfrac{(3+i)(1+2i)}{(1-2i)(1+2i)} = \\dfrac{3+6i+i+2i^{2}}{5} = \\dfrac{1+7i}{5} = \\dfrac15+\\dfrac75i$.\n\n**2.** Par la forme algébrique : $\\lvert z\\rvert = \\dfrac{\\sqrt{1+49}}{5} = \\dfrac{\\sqrt{50}}{5} = \\sqrt2$. Par le quotient : $\\dfrac{\\lvert3+i\\rvert}{\\lvert1-2i\\rvert} = \\dfrac{\\sqrt{10}}{\\sqrt5} = \\sqrt2$.\n\n**3.** $z\\bar z = \\lvert z\\rvert^{2} = 2$ et $z+\\bar z = 2\\operatorname{Re}z = \\dfrac25$ : le premier est le carré du module, le second le double de la partie réelle.",
+     5
+    ],
+    [
+     "**Exercice 2 — Second degré.** Résoudre dans $\\mathbb{C}$ : $z^{2}-4z+13 = 0$.\n1. Calculer $\\Delta$ et donner les solutions $z_1$ et $z_2$.\n2. Vérifier la somme et le produit des racines.\n3. Placer les points $M_1(z_1)$ et $M_2(z_2)$ et calculer la distance $M_1M_2$.",
+     "**1.** $\\Delta = 16-52 = -36<0$. **Théorème :** $z = \\dfrac{-b\\pm i\\sqrt{-\\Delta}}{2a} = \\dfrac{4\\pm6i}{2}$, soit $z_1 = 2+3i$ et $z_2 = 2-3i$.\n\n**2.** Somme $z_1+z_2 = 4 = -\\dfrac ba$ ; produit $z_1z_2 = 4+9 = 13 = \\dfrac ca$ ✓.\n\n**3.** $M_1(2,3)$ et $M_2(2,-3)$ sont symétriques par rapport à l'axe des abscisses ; $M_1M_2 = \\lvert z_1-z_2\\rvert = \\lvert6i\\rvert = 6$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Circuit en courant alternatif.** Un dipôle de résistance $R = 30\\ \\Omega$ et de réactance $X = 40\\ \\Omega$ a pour impédance complexe $Z = R+iX$. Il est soumis à la tension efficace $U = 100$ V.\n1. Calculer $\\lvert Z\\rvert$.\n2. En déduire l'intensité efficace $I = \\dfrac{U}{\\lvert Z\\rvert}$.\n3. Calculer le facteur de puissance $\\cos\\varphi = \\dfrac{R}{\\lvert Z\\rvert}$ puis la puissance active $P = UI\\cos\\varphi$.",
+     "**1.** **Définition :** $\\lvert Z\\rvert = \\sqrt{R^{2}+X^{2}} = \\sqrt{900+1600} = 50\\ \\Omega$.\n\n**2.** $I = \\dfrac{100}{50} = 2$ A.\n\n**3.** $\\cos\\varphi = \\dfrac{30}{50} = 0{,}6$ (soit $\\varphi\\approx53{,}1^{\\circ}$ : circuit inductif). La puissance active est $P = UI\\cos\\varphi = 100\\times2\\times0{,}6 = 120$ W. On vérifie aussi $P = RI^{2} = 30\\times4 = 120$ W.",
+     5
+    ],
+    [
+     "**Exercice 4 — Étude de $f(x) = x^{3}-6x^{2}+9x$.**\n1. Factoriser $f(x)$ et résoudre $f(x) = 0$.\n2. Calculer $f'(x)$ et dresser le tableau de variation.\n3. Écrire l'équation de la tangente au point d'abscisse $0$.\n4. Combien de solutions l'équation $f(x) = 2$ admet-elle ?",
+     "**1.** $f(x) = x(x^{2}-6x+9) = x(x-3)^{2}$, donc $f(x) = 0\\iff x=0$ ou $x=3$ (racine double).\n\n**2.** **Théorème :** $f'(x) = 3x^{2}-12x+9 = 3(x-1)(x-3)$ : $f$ croît sur $]-\\infty,1]$, décroît sur $[1,3]$, croît sur $[3,+\\infty[$ ; maximum local $f(1) = 4$ et minimum local $f(3) = 0$.\n\n**3.** **Propriété (tangente) :** $f(0) = 0$ et $f'(0) = 9$ : $y = 9x$.\n\n**4.** $0<2<4$. Par le **théorème des valeurs intermédiaires** sur chacun des trois intervalles monotones : sur $]-\\infty,1]$, $f$ va de $-\\infty$ à $4$ (une solution) ; sur $[1,3]$, de $4$ à $0$ (une solution) ; sur $[3,+\\infty[$, de $0$ à $+\\infty$ (une solution). Il y a donc **trois** solutions.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : sciences techniques, 3e année (2 heures)",
+   "Six exercices de niveau 3e année sciences techniques. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Calculs.** Soit $z = (1+2i)^{2}$. Calculer $z$ sous forme algébrique, son module, et vérifier que $\\lvert z\\rvert = \\lvert1+2i\\rvert^{2}$. Donner aussi le conjugué $\\bar z$ et le produit $z\\bar z$.",
+     "**Propriété :** $\\lvert zz'\\rvert = \\lvert z\\rvert\\lvert z'\\rvert$ et $i^{2}=-1$.\n\n$z = 1+4i+4i^{2} = -3+4i$. Module : $\\lvert z\\rvert = \\sqrt{9+16} = 5$. D'autre part $\\lvert1+2i\\rvert = \\sqrt5$ donc $\\lvert1+2i\\rvert^{2} = 5$ ✓ : le module d'un carré est le carré du module. Enfin $\\bar z = -3-4i$ et $z\\bar z = 9+16 = 25 = \\lvert z\\rvert^{2}$, ce qui confirme la propriété $z\\bar z = \\lvert z\\rvert^{2}$.",
+     3
+    ],
+    [
+     "**Exercice 2 — Équation.** Résoudre dans $\\mathbb{C}$ : $z^{2}+2z+10 = 0$. Vérifier que les solutions sont conjuguées, calculer leur module puis leur somme et leur produit.",
+     "**Théorème :** $\\Delta = 4-40 = -36<0$, donc $z = \\dfrac{-2\\pm6i}{2} = -1\\pm3i$.\n\nLes deux solutions $-1+3i$ et $-1-3i$ sont conjuguées (coefficients réels). Module commun : $\\sqrt{1+9} = \\sqrt{10}$ ; leur produit $z_1z_2 = 10 = \\dfrac ca$ ✓ et leur somme $z_1+z_2 = -2 = -\\dfrac ba$ ✓ (relations de Viète), ce qui permet de contrôler le résultat.",
+     3
+    ],
+    [
+     "**Exercice 3 — Trigonométrie.** Résoudre dans l'intervalle $[0,2\\pi]$ les équations : a) $\\sin x = \\dfrac{\\sqrt3}{2}$ ; b) $2\\cos x-1 = 0$. Placer les solutions sur le cercle trigonométrique.",
+     "**Propriété :** $\\sin x = \\sin a\\iff x = a$ ou $x=\\pi-a$ ; $\\cos x = \\cos a\\iff x=\\pm a$ (modulo $2\\pi$).\n\na) $\\dfrac{\\sqrt3}2 = \\sin\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = \\dfrac{2\\pi}{3}$.\nb) $\\cos x = \\dfrac12 = \\cos\\dfrac\\pi3$ donc $x = \\dfrac\\pi3$ ou $x = -\\dfrac\\pi3+2\\pi = \\dfrac{5\\pi}{3}$.",
+     3
+    ],
+    [
+     "**Exercice 4 — Tangente.** Soit $f(x) = x^{2}-4x+3$ définie sur $\\mathbb{R}$. Étudier ses variations, trouver ses racines, puis écrire la tangente au point d'abscisse $0$.",
+     "**Propriété :** $f'(x) = 2x-4$, du signe de $x-2$ : $f$ décroît sur $]-\\infty,2]$ puis croît ; minimum $f(2) = -1$. Racines : $(x-1)(x-3) = 0$, soit $1$ et $3$.\n\n**Tangente en $0$ :** $f(0) = 3$ et $f'(0) = -4$ : $y = f'(0)(x-0)+f(0) = -4x+3$. Cette droite coupe l'axe des abscisses en $x = \\dfrac34$ et la parabole est située au-dessus d'elle (la fonction est convexe).",
+     3
+    ],
+    [
+     "**Exercice 5 — Mouvement.** La position (en mètres) d'un mobile est $x(t) = t^{3}-6t^{2}+9t$, $t\\ge0$ en secondes.\n1. Calculer la vitesse et l'accélération.\n2. À quels instants le mobile s'arrête-t-il ? Quelle est alors sa position ?\n3. Calculer la distance parcourue entre $t=0$ et $t=4$.",
+     "**1.** **Définitions :** $v = x'$ et $a = v'$ : $v(t) = 3t^{2}-12t+9 = 3(t-1)(t-3)$ et $a(t) = 6t-12$.\n\n**2.** $v = 0\\iff t=1$ ou $t=3$ : $x(1) = 4$ m et $x(3) = 0$ m. Le mobile change de sens à ces instants (la vitesse change de signe).\n\n**3.** Le mobile va de $0$ à $4$ ($4$ m), revient à $0$ ($4$ m), puis repart à $x(4) = 4$ ($4$ m) : distance parcourue $12$ m (alors que le déplacement net n'est que de $4$ m).",
+     4
+    ],
+    [
+     "**Exercice 6 — Régime sinusoïdal.** Une tension vaut $u(t) = 220\\sqrt2\\cos(100\\pi t)$ (volts, $t$ en secondes).\n1. Donner l'amplitude, la pulsation, la période et la fréquence.\n2. Calculer $u(0)$ et $u(0{,}005)$.\n3. Résoudre $u(t) = 220$ sur $[0;0{,}02]$.",
+     "**1.** **Propriété :** $T = \\dfrac{2\\pi}{\\omega}$. Amplitude $220\\sqrt2\\approx311$ V ; pulsation $100\\pi$ rad/s ; période $T = 0{,}02$ s ; fréquence $f = \\dfrac1T = 50$ Hz.\n\n**2.** $u(0) = 220\\sqrt2\\approx311$ V ; $u(0{,}005) = 220\\sqrt2\\cos\\left(\\dfrac\\pi2\\right) = 0$ V.\n\n**3.** $\\cos(100\\pi t) = \\dfrac{1}{\\sqrt2} = \\cos\\dfrac\\pi4$ donc $100\\pi t = \\pm\\dfrac\\pi4+2k\\pi$. Sur $[0;0{,}02]$ : $t = 0{,}0025$ s ou $t = 0{,}0175$ s.",
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "s": "math",
+  "l": "s3",
+  "f": "computing",
+  "g": "fr",
+  "t": "3e année Informatique : logique, numération, congruences et récurrence",
+  "d": "Cours complet de la 3e année sciences informatiques : logique propositionnelle, bases de numération, division euclidienne, congruences, suites, récurrence et algorithmes ; série pilote et contrôle de synthèse corrigés avec les théorèmes.",
+  "lessons": [
+   [
+    "Le cours en une page : logique et numération",
+    "## 🎯 Logique propositionnelle\n- Connecteurs : $\\neg p$ (non), $p\\wedge q$ (et), $p\\vee q$ (ou), $p\\Rightarrow q$ (implique), $p\\Leftrightarrow q$.\n> **Propriétés :** $p\\Rightarrow q\\equiv\\neg p\\vee q$ ; **contraposée :** $p\\Rightarrow q\\equiv\\neg q\\Rightarrow\\neg p$ ; **De Morgan :** $\\neg(p\\wedge q)\\equiv\\neg p\\vee\\neg q$.\n\nUne **tautologie** est vraie pour toutes les valeurs de vérité des variables ; on la prouve par table de vérité.\n\n## 🔢 Numération\n> **Définition :** $\\overline{a_n\\dots a_0}^{\\,b} = \\sum a_kb^{k}$.\n\nDécimal $\\to$ base $b$ : divisions successives par $b$. Binaire $\\to$ hexadécimal : paquets de $4$ bits.\n\n⚠️ **Piège :** $p\\Rightarrow q$ est **vraie** quand $p$ est fausse, quel que soit $q$.",
+    [
+     [
+      "La proposition $p\\Rightarrow q$ est fausse dans le seul cas où :",
+      [
+       "$p$ est vraie et $q$ est fausse",
+       "$p$ est fausse et $q$ est vraie",
+       "$p$ et $q$ sont fausses"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $p\\Rightarrow q\\equiv\\neg p\\vee q$.\n\n**Solution :** $\\neg p\\vee q$ n'est faux que si $\\neg p$ est faux ($p$ vraie) et $q$ faux.\n\n**Pourquoi les autres choix sont faux :**\n- $p$ est fausse et $q$ est vraie : une prémisse fausse rend l'implication vraie\n- $p$ et $q$ sont fausses : avec $p$ fausse, $p\\Rightarrow q$ est vraie"
+     ],
+     [
+      "La contraposée de « si $n$ est pair alors $n^{2}$ est pair » est :",
+      [
+       "« si $n^{2}$ est impair alors $n$ est impair »",
+       "« si $n$ est impair alors $n^{2}$ est impair »",
+       "« si $n^{2}$ est pair alors $n$ est pair »"
+      ],
+      0,
+      "**Théorème / Règle :** **Contraposée :** $p\\Rightarrow q\\equiv\\neg q\\Rightarrow\\neg p$.\n\n**Solution :** On nie $q$ (« $n^{2}$ est pair ») et $p$, et on les échange.\n\n**Pourquoi les autres choix sont faux :**\n- « si $n$ est impair alors $n^{2}$ est impair » : c'est la **négation des deux membres** sans les échanger (la contraire), non la contraposée\n- « si $n^{2}$ est pair alors $n$ est pair » : c'est la **réciproque**"
+     ],
+     [
+      "$1101011_2$ vaut en décimal :",
+      [
+       "$107$",
+       "$1101011$",
+       "$214$"
+      ],
+      0,
+      "**Théorème / Règle :** **Définition :** $\\sum a_k2^{k}$.\n\n**Solution :** $64+32+8+2+1 = 107$.\n\n**Pourquoi les autres choix sont faux :**\n- $1101011$ : on a lu les bits comme un nombre décimal\n- $214$ : on a décalé les puissances de $2$ d'un cran (multiplication par $2$)"
+     ]
+    ]
+   ],
+   [
+    "Arithmétique élémentaire et congruences",
+    "## ➗ Division euclidienne et congruences\n> **Théorème :** pour $a\\in\\mathbb{Z}$ et $b>0$ il existe un unique couple $(q,r)$ avec $a = bq+r$ et $0\\le r<b$.\n- $a\\equiv b\\ (n)\\iff n\\mid a-b$ ; on peut additionner, multiplier, élever à une puissance.\n\n## 🔁 Périodicité des puissances\nPour $a^{k}\\bmod n$, chercher la **période** puis réduire l'exposant.\n\n## ⏱️ Application : calendrier\nUn jour de la semaine se calcule avec les restes modulo $7$.\n\n⚠️ **Piège :** un reste est **toujours positif** et strictement inférieur au diviseur.",
+    [
+     [
+      "Le reste de la division de $2025$ par $7$ est :",
+      [
+       "$2$",
+       "$3$",
+       "$0$"
+      ],
+      0,
+      "**Théorème / Règle :** **Division euclidienne :** $a = bq+r$ avec $0\\le r<b$.\n\n**Solution :** $2025 = 7\\times289+2$.\n\n**Pourquoi les autres choix sont faux :**\n- $3$ : $7\\times289 = 2023$ et $2025-2023 = 2$\n- $0$ : $2025$ n'est pas multiple de $7$ ($7\\times289 = 2023$)"
+     ],
+     [
+      "Le chiffre des unités de $3^{2025}$ est :",
+      [
+       "$3$",
+       "$1$",
+       "$7$"
+      ],
+      0,
+      "**Théorème / Règle :** **Propriété :** $3^{4} = 81\\equiv1\\pmod{10}$.\n\n**Solution :** $2025 = 4\\times506+1$ donc $3^{2025}\\equiv3^{1} = 3\\pmod{10}$.\n\n**Pourquoi les autres choix sont faux :**\n- $1$ : la période de $3^{k}$ modulo $10$ est $4$ ($3,9,7,1$) et $2025\\equiv1\\pmod4$\n- $7$ : $7$ correspond à l'exposant $\\equiv3\\pmod4$"
+     ],
+     [
+      "Pour tout entier $n$, $n^{2}+n$ est :",
+      [
+       "pair",
+       "impair",
+       "multiple de $3$"
+      ],
+      0,
+      "**Théorème / Règle :** $n^{2}+n = n(n+1)$ est un produit de **deux entiers consécutifs**.\n\n**Solution :** L'un des deux est pair : le produit est pair.\n\n**Pourquoi les autres choix sont faux :**\n- impair : $n=2$ donne $6$ : pair\n- multiple de $3$ : $n=1$ donne $2$, non multiple de $3$"
+     ]
+    ]
+   ],
+   [
+    "Suites, récurrence et algorithmes",
+    "## 🔢 Suites usuelles\n- Arithmétique : $u_n = u_0+nr$ ; géométrique : $u_n = u_0q^{n}$.\n- Sommes : $\\displaystyle\\sum_{k=1}^{n}k = \\dfrac{n(n+1)}{2}$ ; $\\displaystyle\\sum_{k=0}^{n}q^{k} = \\dfrac{q^{n+1}-1}{q-1}$.\n\n## 🔁 Récurrence\n> **Théorème :** initialisation $+$ hérédité $\\Rightarrow$ propriété vraie pour tout $n\\ge n_0$.\n\n## 💻 Algorithmes\nUne boucle « pour $i$ de $1$ à $n$ » accumule une somme : la valeur finale est la somme des termes.\n\n⚠️ **Piège :** compter correctement les termes d'une boucle ($n$ itérations, pas $n+1$).",
+    [
+     [
+      "$1+2+3+\\dots+10$ vaut :",
+      [
+       "$55$",
+       "$50$",
+       "$100$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $\\sum_{k=1}^{n}k = \\dfrac{n(n+1)}{2}$.\n\n**Solution :** $\\dfrac{10\\times11}{2} = 55$.\n\n**Pourquoi les autres choix sont faux :**\n- $50$ : on a arrondi : $\\dfrac{10\\times11}{2} = 55$\n- $100$ : on a pris $10\\times10$ : la formule contient le facteur $\\dfrac12$"
+     ],
+     [
+      "$u_0 = 0$ et $u_{n+1} = 2u_n+1$. Le terme $u_4$ vaut :",
+      [
+       "$15$",
+       "$8$",
+       "$16$"
+      ],
+      0,
+      "**Théorème / Règle :** Calcul de proche en proche : $u_{n+1} = 2u_n+1$.\n\n**Solution :** $u_1=1$, $u_2=3$, $u_3=7$, $u_4=15 = 2^{4}-1$.\n\n**Pourquoi les autres choix sont faux :**\n- $8$ : $2^{3}$ est $u_3+1$ : ici $u_4 = 2^{4}-1$\n- $16$ : il manque le « $-1$ » : $u_n = 2^{n}-1$"
+     ],
+     [
+      "L'algorithme $S\\leftarrow0$ ; pour $i$ de $1$ à $10$ : $S\\leftarrow S+i^{2}$ donne à la fin $S =$ :",
+      [
+       "$385$",
+       "$55$",
+       "$100$"
+      ],
+      0,
+      "**Théorème / Règle :** **Formule :** $\\sum_{i=1}^{n}i^{2} = \\dfrac{n(n+1)(2n+1)}{6}$.\n\n**Solution :** $\\dfrac{10\\times11\\times21}{6} = 385$.\n\n**Pourquoi les autres choix sont faux :**\n- $55$ : c'est la somme des **entiers**, non de leurs carrés\n- $100$ : $10^{2}$ est le dernier terme, pas la somme"
+     ]
+    ]
+   ]
+  ],
+  "homework": [
+   "Série pilote : logique, numération, congruences et récurrence (sciences informatiques)",
+   "Quatre exercices de niveau très difficile, **sans QCM**. Justifiez chaque équivalence ou récurrence.",
+   [],
+   [
+    [
+     "**Exercice 1 — Logique.** 1. Dresser la table de vérité de $(p\\Rightarrow q)$ et de $(\\neg q\\Rightarrow\\neg p)$ et conclure.\n2. Montrer que $\\neg(p\\wedge q)\\equiv\\neg p\\vee\\neg q$.\n3. Écrire la négation de « tout entier pair est multiple de $4$ » et dire laquelle des deux propositions est vraie.",
+     "**1.** Pour $(p,q) = (V,V),(V,F),(F,V),(F,F)$ : $p\\Rightarrow q$ vaut $V,F,V,V$ et $\\neg q\\Rightarrow\\neg p$ vaut $V,F,V,V$. Les colonnes sont identiques : **propriété** — une implication est équivalente à sa contraposée.\n\n**2.** La table de $\\neg(p\\wedge q)$ donne $F,V,V,V$ ; celle de $\\neg p\\vee\\neg q$ donne aussi $F,V,V,V$ : c'est la **loi de De Morgan**.\n\n**3.** La négation de « $\\forall n$ pair, $4\\mid n$ » est « il existe un entier pair qui n'est pas multiple de $4$ » ; elle est vraie ($n=2$), donc la proposition initiale est **fausse**.",
+     5
+    ],
+    [
+     "**Exercice 2 — Numération.** 1. Convertir $1101011_2$ en décimal, en octal et en hexadécimal.\n2. Calculer en binaire $1101011_2+101101_2$ et vérifier en décimal.\n3. Combien de valeurs distinctes peut-on coder sur $10$ bits ? Quelle est la plus grande valeur entière non signée ?",
+     "**1.** **Définition :** $1101011_2 = 64+32+8+2+1 = 107$. En paquets de $3$ bits : $001\\ 101\\ 011 = 153_8$ ; en paquets de $4$ bits : $0110\\ 1011 = 6\\mathrm B_{16}$.\n\n**2.** $101101_2 = 45$ et $107+45 = 152 = 128+16+8 = 10011000_2$. L'addition binaire avec retenues donne la même écriture.\n\n**3.** **Propriété :** $n$ bits codent $2^{n}$ valeurs ; avec $10$ bits : $2^{10} = 1024$ valeurs, de $0$ à $2^{10}-1 = 1023$.",
+     5
+    ],
+    [
+     "**Exercice 3 — Restes.** 1. Quel jour de la semaine sera-t-il $2025$ jours après un lundi ?\n2. Déterminer le chiffre des unités de $3^{2025}$.\n3. Montrer que pour tout entier $n$, $n^{3}-n$ est divisible par $3$.",
+     "**1.** **Théorème (division euclidienne) :** $2025 = 7\\times289+2$ donc le reste vaut $2$ : deux jours après un lundi, **mercredi**.\n\n**2.** $3^{4} = 81\\equiv1\\pmod{10}$ ; $2025 = 4\\times506+1$, donc $3^{2025}\\equiv3\\pmod{10}$ : le chiffre des unités est $3$.\n\n**3.** $n^{3}-n = (n-1)n(n+1)$ est le produit de **trois entiers consécutifs** : l'un d'eux est multiple de $3$ (les restes modulo $3$ de trois consécutifs sont $0,1,2$ dans un certain ordre). Donc $3\\mid n^{3}-n$.",
+     5
+    ],
+    [
+     "**Exercice 4 — Sommes et récurrence.** 1. Calculer $\\displaystyle\\sum_{k=0}^{9}(3k+2)$ et $\\displaystyle\\sum_{k=0}^{5}2\\cdot3^{k}$.\n2. Démontrer par récurrence que $1+2+\\dots+n = \\dfrac{n(n+1)}{2}$ pour tout $n\\ge1$.",
+     "**1.** **Formule arithmétique :** $\\sum_{k=0}^{9}(3k+2) = 10\\times\\dfrac{2+29}{2} = 155$. **Formule géométrique :** $\\sum_{k=0}^{5}2\\cdot3^{k} = 2\\times\\dfrac{3^{6}-1}{3-1} = 728$.\n\n**2.** *Initialisation :* $n=1$ : $1 = \\dfrac{1\\times2}{2}$. *Hérédité :* si $1+\\dots+n = \\dfrac{n(n+1)}{2}$, alors $1+\\dots+n+(n+1) = \\dfrac{n(n+1)}{2}+(n+1) = \\dfrac{(n+1)(n+2)}{2}$, ce qui est la propriété au rang $n+1$. **Théorème de récurrence :** la formule est vraie pour tout $n\\ge1$.",
+     5
+    ]
+   ]
+  ],
+  "exam": [
+   "Contrôle de synthèse : sciences informatiques, 3e année (2 heures)",
+   "Six exercices de niveau 3e année sciences informatiques. **Aucun QCM.** Barème sur 20 points.",
+   120,
+   [],
+   [
+    [
+     "**Exercice 1 — Table de vérité.** Dresser la table de vérité de $F = (p\\wedge\\neg q)\\vee(\\neg p\\wedge q)$ et reconnaître l'opération. Exprimer $F$ avec le seul connecteur « non-équivalence ».",
+     "**Définition :** $F$ est vrai exactement lorsque $p$ et $q$ ont des valeurs **différentes**. Pour $(p,q) = (V,V),(V,F),(F,V),(F,F)$ on obtient $F = F,V,V,F$.\n\nC'est le **OU exclusif** (XOR) : $F\\equiv\\neg(p\\Leftrightarrow q)$, c'est-à-dire « $p$ et $q$ ne sont pas équivalents ». En informatique, le XOR sert par exemple à comparer deux bits : le résultat vaut $1$ quand les bits diffèrent.",
+     3
+    ],
+    [
+     "**Exercice 2 — Numération.** Écrire $2025$ en binaire puis en hexadécimal, et vérifier le résultat en reconvertissant l'écriture hexadécimale en décimal.",
+     "**Méthode :** décomposition en puissances de $2$. $2025 = 1024+512+256+128+64+32+8+1 = 11111101001_2$.\n\nPar paquets de $4$ bits depuis la droite : $0111\\ 1110\\ 1001 = 7\\mathrm E9_{16}$. **Définition :** $7\\times256+14\\times16+9 = 1792+224+9 = 2025$ ✓. Le nombre $2025$ s'écrit donc sur $11$ bits, soit $3$ chiffres hexadécimaux.",
+     3
+    ],
+    [
+     "**Exercice 3 — PGCD.** Calculer le PGCD de $1071$ et $462$ avec l'algorithme d'Euclide et en déduire une simplification de la fraction $\\dfrac{462}{1071}$.",
+     "**Algorithme d'Euclide :** $1071 = 2\\times462+147$ ; $462 = 3\\times147+21$ ; $147 = 7\\times21$. Le dernier reste non nul est $21$ : $\\operatorname{PGCD}(1071,462) = 21$.\n\n**Propriété :** on simplifie une fraction en divisant numérateur et dénominateur par leur PGCD : $\\dfrac{462}{1071} = \\dfrac{22}{51}$, fraction irréductible.",
+     3
+    ],
+    [
+     "**Exercice 4 — Récurrence.** Démontrer par récurrence que, pour tout $n\\in\\mathbb{N}$, la suite définie par $u_0=0$ et $u_{n+1} = 2u_n+1$ vérifie $u_n = 2^{n}-1$.",
+     "*Initialisation :* $u_0 = 0 = 2^{0}-1$. *Hérédité :* supposons $u_n = 2^{n}-1$ (**hypothèse de récurrence**). Alors $u_{n+1} = 2(2^{n}-1)+1 = 2^{n+1}-2+1 = 2^{n+1}-1$.\n\n**Théorème de récurrence :** la propriété est vraie pour tout $n\\in\\mathbb{N}$. Vérification : $u_4 = 15 = 2^{4}-1$ ✓.",
+     3
+    ],
+    [
+     "**Exercice 5 — Algorithme.** On considère : $S\\leftarrow0$ ; pour $i$ de $1$ à $n$ : $S\\leftarrow S+i^{2}$.\n1. Quelle valeur contient $S$ pour $n=10$ ?\n2. Démontrer par récurrence la formule $S_n = \\dfrac{n(n+1)(2n+1)}{6}$.",
+     "**1.** $S_{10} = 1+4+9+\\dots+100 = 385$, valeur donnée aussi par la formule $\\dfrac{10\\times11\\times21}{6} = 385$.\n\n**2.** *Initialisation :* $n=1$ : $\\dfrac{1\\times2\\times3}{6} = 1$. *Hérédité :* si $S_n = \\dfrac{n(n+1)(2n+1)}{6}$, alors $S_{n+1} = S_n+(n+1)^{2} = \\dfrac{(n+1)\\big[n(2n+1)+6(n+1)\\big]}{6} = \\dfrac{(n+1)(2n^{2}+7n+6)}{6} = \\dfrac{(n+1)(n+2)(2n+3)}{6}$. **Théorème de récurrence :** la formule est vraie pour tout $n\\ge1$.",
+     4
+    ],
+    [
+     "**Exercice 6 — Congruences.** 1. Déterminer le reste de la division de $2^{100}$ par $7$.\n2. Montrer que pour tout entier $n$, $7$ divise $2^{3n}-1$.\n3. En déduire le reste de $2^{3n+1}$ et $2^{3n+2}$ modulo $7$.",
+     "**1.** $2^{3} = 8\\equiv1\\pmod7$ : période $3$. $100 = 3\\times33+1$ donc $2^{100}\\equiv2\\pmod7$.\n\n**2.** **Propriété :** $a\\equiv b\\ (n)\\Rightarrow a^{k}\\equiv b^{k}\\ (n)$. $2^{3n} = (2^{3})^{n}\\equiv1^{n} = 1$, donc $7\\mid2^{3n}-1$.\n\n**3.** $2^{3n+1} = 2\\cdot2^{3n}\\equiv2$ et $2^{3n+2} = 4\\cdot2^{3n}\\equiv4\\pmod7$ : les restes des puissances de $2$ modulo $7$ sont $1,2,4$ périodiquement.",
+     4
+    ]
+   ]
+  ]
  }
 ]
