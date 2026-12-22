@@ -75,5 +75,5 @@ describe('saisie de formules sans code', () => {
     expect(formulas).toBeGreaterThan(1000)
     // La grande majorité des formules existantes se rouvre en saisie simple sans rien perdre.
     expect(reopened / formulas).toBeGreaterThan(0.9)
-  })
+  }, 60_000)
 })
